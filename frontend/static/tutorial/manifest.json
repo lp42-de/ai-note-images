@@ -1,0 +1,31 @@
+{
+  "decks": [
+    {
+      "slug": "ssh-remote-development",
+      "coverImage": "/tutorial/oci-setup-guide/slide-01.webp",
+      "title": { "en": "SSH Remote Development: macOS ↔ A1 via iTerm" },
+      "description": { "en": "Complete guide to SSH-based remote development from macOS to Oracle Cloud A1. Covers tunneling, clipboard sync, editor setup, persistence, performance, and security hardening — based on live research of real gotchas." },
+      "publishedAt": "2026-04-29T18:30:00Z",
+      "slideCount": 10,
+      "languages": ["en"]
+    },
+    {
+      "slug": "oci-setup-guide",
+      "coverImage": "/tutorial/oci-setup-guide/slide-01.webp",
+      "title": { "en": "OCI Free Tier: From Zero to A1 ARM Instance" },
+      "description": { "en": "Complete foolproof guide with 29 granular slides — one action per slide. Covers account isolation rules (critical!), account signup, email verification, API key setup, OCI CLI configuration, VCN creation, instance launch, SSH connection, and resource verification. Every step shows exactly where you are and what to do next." },
+      "publishedAt": "2026-04-29T00:00:00Z",
+      "slideCount": 29,
+      "languages": ["en"]
+    },
+    {
+      "slug": "oci-storage-expansion",
+      "coverImage": "/tutorial/oci-storage-expansion/slide-01.webp",
+      "title": { "en": "Expand OCI A1 Block Storage: Add 50GB to Your Instance" },
+      "description": { "en": "Create a 50GB block volume in OCI Console, attach to A1 instance, format with XFS, mount to /mnt/data-expansion. Your Always Free tier includes 200GB total block storage — this guide shows how to use it efficiently." },
+      "publishedAt": "2026-04-30T00:00:00Z",
+      "slideCount": 12,
+      "languages": ["en"]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "heading": "What is `/config`?",
+    "body": "Type `/config` inside the Claude Code REPL to open an interactive settings menu. It exposes 13 user-level toggles — theme, model, vim mode, auto-compact, and more — and most changes apply instantly without a restart. Think of it as the friendly front door to your personal preferences. But it's only the tip of the iceberg: the real configuration lives elsewhere.",
+    "summary": "`/config` is the built-in interactive settings UI inside the Claude Code REPL. It surfaces 13 user-level toggles — appearance, model behavior, connectivity — and applies most changes immediately. It's the easiest way to tweak day-to-day preferences without leaving your session. However, it only touches a small slice of what Claude Code can actually be configured to do.",
+    "bridge": "Next: why `/config` is not the same as settings.json.",
+    "image_ref": "title-slide.svg"
+  },
+  {
+    "heading": "`/config` ≠ `settings.json`",
+    "body": "`/config` is a UI over a small subset of one settings file. The full `settings.json` system has five cascading layers, 50+ keys, and controls hooks, permissions, MCP servers, and environment variables — none of which `/config` touches. If `/config` is a flashlight pointed at a wall, `settings.json` is the entire building behind it.",
+    "summary": "`/config` and `settings.json` are not interchangeable. The slash command edits roughly a dozen user-level keys through a friendly UI. The full settings system spans five layers, 50+ keys, and governs hooks, permissions, MCP servers, and env vars. Anything beyond the basics — automation, allowlists, integrations — requires editing `settings.json` directly. Knowing the boundary saves hours of confusion.",
+    "bridge": "Now let's look at what `/config` actually controls.",
+    "image_ref": "config-vs-settings-comparison.svg"
+  },
+  {
+    "heading": "The 13 Toggles",
+    "body": "`/config` groups its 13 toggles into three buckets. Appearance: theme and progress bar. Model & Behavior: model, vim mode, auto-compact, effort level, and a few more. Connectivity: IDE integration and voice. Your daily drivers will be model, vim, and theme. A few toggles — notably IDE and voice — quietly require a session restart to take full effect.",
+    "summary": "The 13 toggles inside `/config` cluster into Appearance (theme, progress bar), Model & Behavior (model, vim, auto-compact, effort, etc.), and Connectivity (IDE, voice). Most users only ever touch model, vim, and theme. Most changes apply instantly, but connectivity-related toggles often need a session restart before they fully kick in. Knowing which is which prevents the classic 'I changed it but nothing happened' moment.",
+    "bridge": "For power users, slash commands are even faster than the menu.",
+    "image_ref": "toggles-grid.svg"
+  },
+  {
+    "heading": "Slash Commands: Shortcuts",
+    "body": "Skip the menu with targeted slash commands: `/model` switches the session model, `/fast` jumps to a low-latency model, `/vim` toggles vim mode, `/permissions` manages allow/deny rules, `/effort` persists effort level, and `/voice` enables dictation. Most of these change only the current session — to make changes permanent, use `/config` or edit `settings.json` directly.",
+    "summary": "Slash commands are session-level shortcuts for the most-used toggles: `/model`, `/fast`, `/vim`, `/permissions`, `/effort`, and `/voice`. They're fast, but most are ephemeral — once your session ends, defaults return. For lasting changes, fall back to `/config` or edit `settings.json` directly. Mixing the two — slash for quick experiments, `/config` for keepers — is the working pattern.",
+    "bridge": "But why do some `/config` changes silently get ignored?",
+    "image_ref": "slash-commands-table.svg"
+  },
+  {
+    "heading": "Settings Layers (Quick Intro)",
+    "body": "Claude Code reads settings from five cascading layers: Managed (enterprise policy), CLI flags, Project local, Project shared, and User. `/config` only writes to the User layer. Anything set in a higher-priority layer silently overrides what you toggled — which is exactly why people say 'I changed it in `/config` but nothing happened.' Check higher layers first.",
+    "summary": "Claude Code merges settings from five layers in priority order: Managed → CLI flags → Project local → Project shared → User. `/config` writes only to the User layer, so any value set in a higher layer wins — silently. This single fact explains most 'my setting won't stick' bug reports. Before troubleshooting `/config`, always check whether a higher-priority layer is overriding you.",
+    "bridge": "Armed with that, let's debug `/config` like a pro.",
+    "image_ref": "layers-cascade-intro.svg"
+  },
+  {
+    "heading": "Troubleshooting `/config`",
+    "body": "Setting didn't apply? First, restart Claude Code — some toggles need it. Run `/status` to see which layer is currently winning. Reset everything with `claude config reset`; backups live at `~/.claude/backups/`. If your IDE won't connect, reinstall the extension and re-grant voice permissions. Most `/config` headaches surface — and resolve — right here.",
+    "summary": "When `/config` misbehaves: restart Claude Code, then run `/status` to see active sources and which layer is overriding you. `claude config reset` returns to defaults, and prior states are stashed in `~/.claude/backups/`. IDE integration issues usually resolve by reinstalling the extension and re-granting permissions; voice issues are almost always permission-related. With these moves, the vast majority of `/config` gotchas vanish quickly.",
+    "bridge": "You now know `/config` end-to-end — next deck goes deeper.",
+    "image_ref": "troubleshooting-cheat.svg"
+  }
+]

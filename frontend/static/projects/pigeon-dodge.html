@@ -1,0 +1,1958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Pigeon Dodge</title>
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Pigeon Dodge" />
+<meta property="og:description" content="Run through cobblestone streets, dodge charging pigeons, lead them to street performers for bonus points, and grab snacks from food vendors." />
+<meta property="og:image" content="https://note.kevin-personal.com/projects/thumbs/pigeon-dodge-square.jpg" />
+<meta property="og:image:secure_url" content="https://note.kevin-personal.com/projects/thumbs/pigeon-dodge-square.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:alt" content="Pigeon Dodge" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="1200" />
+<meta property="og:url" content="https://note.kevin-personal.com/projects/pigeon-dodge.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Pigeon Dodge" />
+<meta name="twitter:description" content="Run through cobblestone streets, dodge charging pigeons, lead them to street performers for bonus points, and grab snacks from food vendors." />
+<meta name="twitter:image" content="https://note.kevin-personal.com/projects/thumbs/pigeon-dodge-square.jpg" />
+<meta itemprop="name" content="Pigeon Dodge" />
+<meta itemprop="description" content="Run through cobblestone streets, dodge charging pigeons, lead them to street performers for bonus points, and grab snacks from food vendors." />
+<meta itemprop="image" content="https://note.kevin-personal.com/projects/thumbs/pigeon-dodge-square.jpg" />
+<link rel="image_src" href="https://note.kevin-personal.com/projects/thumbs/pigeon-dodge-square.jpg" />
+<meta name="description" content="Run through cobblestone streets, dodge charging pigeons, lead them to street performers for bonus points, and grab snacks from food vendors." />
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #1a1a2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  touch-action: none;
+}
+canvas {
+  border-radius: 8px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+#ui-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#start-screen, #game-over-screen {
+  pointer-events: all;
+  background: rgba(0,0,0,0.85);
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+  max-width: 400px;
+}
+#start-screen h1, #game-over-screen h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+#start-screen p, #game-over-screen p {
+  font-size: 0.9em;
+  color: #aaa;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+.btn {
+  background: #e94560;
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  font-size: 1.2em;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 16px;
+}
+.btn:hover { background: #c73650; }
+.hidden { display: none !important; }
+#mobile-controls {
+  position: fixed;
+  bottom: 24px;
+  left: 0; right: 0;
+  display: none;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 16px;
+  pointer-events: none;
+  z-index: 10;
+}
+.mobile-btn {
+  pointer-events: all;
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.18);
+  border: 3px solid rgba(255,255,255,0.5);
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  user-select: none;
+  touch-action: none;
+}
+.mobile-btn:active,
+.mobile-btn.pressed { background: rgba(255,100,100,0.45); transform: scale(0.92); }
+#mobile-left-group {
+  display: flex;
+  gap: 14px;
+}
+.mobile-btn.sprint {
+  width: 96px; height: 96px;
+  background: rgba(255,100,50,0.3);
+  border-color: rgba(255,200,100,0.7);
+  font-size: 18px;
+  font-weight: 900;
+}
+</style>
+</head>
+<body>
+<img src="https://note.kevin-personal.com/projects/thumbs/pigeon-dodge-square.jpg" alt="thumbnail" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" />
+
+<canvas id="game"></canvas>
+
+<div id="ui-overlay">
+  <div id="start-screen">
+    <h1>Pigeon Dodge</h1>
+    <p>Run through zigzag streets and dodge pigeons!</p>
+    <p><b>Keyboard:</b> Arrows to move, Up to sprint<br>
+    <b>Mobile:</b> Swipe or drag on screen to dodge<br>
+    Hold anywhere or tap RUN to sprint</p>
+    <p style="color:#e94560;">Vendors heal you! Lead pigeons to performers for bonus points!</p>
+    <button class="btn" id="start-btn">Play</button>
+  </div>
+  <div id="game-over-screen" class="hidden">
+    <h1>Game Over</h1>
+    <p id="final-score"></p>
+    <p id="final-cause"></p>
+    <button class="btn" id="restart-btn">Play Again</button>
+  </div>
+  <div id="win-screen" class="hidden">
+    <h1 style="color:#ffdd00;">You Win!</h1>
+    <p id="win-score"></p>
+    <p style="color:#ffdd00;">You dodged every pigeon and made it through!</p>
+    <button class="btn" style="background:#32cd32;" id="win-restart-btn">Play Again</button>
+  </div>
+</div>
+
+<div id="mobile-controls">
+  <div id="mobile-left-group">
+    <div class="mobile-btn" data-action="left">&larr;</div>
+    <div class="mobile-btn" data-action="right">&rarr;</div>
+  </div>
+  <div class="mobile-btn sprint" data-action="up">RUN</div>
+</div>
+
+<script>
+const canvas = document.getElementById('game');
+const ctx = canvas.getContext('2d');
+
+// ── Sprite system: load, process (remove white bg), extract animation frames ──
+const sprites = {};
+
+function removeWhiteBg(img, cropX, cropY, cropW, cropH, bgHint) {
+  const c = document.createElement('canvas');
+  const sw = cropW || img.width;
+  const sh = cropH || img.height;
+  c.width = sw; c.height = sh;
+  const cctx = c.getContext('2d');
+  cctx.drawImage(img, cropX || 0, cropY || 0, sw, sh, 0, 0, sw, sh);
+  const data = cctx.getImageData(0, 0, sw, sh);
+  const d = data.data;
+
+  // Always try to remove both white and dark backgrounds
+  // AI images typically have white, off-white, grey, or dark gradient bgs
+  for (let i = 0; i < d.length; i += 4) {
+    const r = d[i], g = d[i+1], b = d[i+2];
+    const brightness = (r + g + b) / 3;
+    const saturation = Math.max(r, g, b) - Math.min(r, g, b);
+
+    // Remove near-white pixels (bg)
+    if (brightness > 230 && saturation < 30) {
+      d[i+3] = 0;
+    } else if (brightness > 210 && saturation < 25) {
+      d[i+3] = Math.round(Math.max(0, (230 - brightness) / 20 * 255));
+    }
+    // Remove near-black pixels (dark bg) but only if low saturation
+    else if (brightness < 25 && saturation < 20) {
+      d[i+3] = 0;
+    } else if (brightness < 45 && saturation < 20) {
+      d[i+3] = Math.round(Math.max(0, (brightness - 25) / 20 * 255));
+    }
+
+    // If a bgHint color is provided, also remove pixels near that color
+    if (bgHint) {
+      const dr = r - bgHint[0], dg = g - bgHint[1], db = b - bgHint[2];
+      const dist = Math.sqrt(dr*dr + dg*dg + db*db);
+      if (dist < 35) {
+        d[i+3] = 0;
+      } else if (dist < 50) {
+        d[i+3] = Math.min(d[i+3], Math.round((dist - 35) / 15 * 255));
+      }
+    }
+  }
+  cctx.putImageData(data, 0, 0);
+  // Return the canvas directly - avoids async Image loading issues
+  return c;
+}
+
+// Extract sprite sheet into array of frames
+// cropH: fraction of image height to use (e.g., 0.55 = top 55% only)
+function extractFrames(img, cols, rows, cropH) {
+  const useH = cropH ? Math.floor(img.height * cropH) : img.height;
+  const fw = Math.floor(img.width / cols);
+  const fh = Math.floor(useH / (rows || 1));
+  // Sample bg color from the full original image corners
+  const tc = document.createElement('canvas');
+  tc.width = img.width; tc.height = img.height;
+  const tctx = tc.getContext('2d');
+  tctx.drawImage(img, 0, 0);
+  const td = tctx.getImageData(0, 0, img.width, img.height).data;
+  const corners = [[0,0],[img.width-1,0],[0,img.height-1],[img.width-1,img.height-1]];
+  let bgR=0, bgG=0, bgB=0;
+  for (const [x,y] of corners) {
+    const i = (y * img.width + x) * 4;
+    bgR += td[i]; bgG += td[i+1]; bgB += td[i+2];
+  }
+  const bgHint = [Math.round(bgR/4), Math.round(bgG/4), Math.round(bgB/4)];
+  const frames = [];
+  for (let r = 0; r < (rows || 1); r++) {
+    for (let c = 0; c < cols; c++) {
+      frames.push(removeWhiteBg(img, c * fw, r * fh, fw, fh, bgHint));
+    }
+  }
+  return frames;
+}
+
+// Sprite loading manifest - new sprites are proper horizontal strips
+const SPRITE_MANIFEST = {
+  girl_run:        { file: '/projects/pigeon-dodge/girl_run.webp', cols: 4, rows: 1 },
+  // 5 unique pigeon varieties (4 frames each, horizontal strip)
+  pigeon_1:        { file: '/projects/pigeon-dodge/pigeon_1.webp', cols: 4, rows: 1 },
+  pigeon_2:        { file: '/projects/pigeon-dodge/pigeon_2.webp', cols: 4, rows: 1 },
+  pigeon_3:        { file: '/projects/pigeon-dodge/pigeon_3.webp', cols: 4, rows: 1 },
+  pigeon_4:        { file: '/projects/pigeon-dodge/pigeon_4.webp', cols: 4, rows: 1 },
+  pigeon_5:        { file: '/projects/pigeon-dodge/pigeon_5.webp', cols: 4, rows: 1 },
+  // 5 unique street performers (4 frames each, horizontal strip)
+  performer_1:     { file: '/projects/pigeon-dodge/performer_1.webp', cols: 4, rows: 1 },
+  performer_2:     { file: '/projects/pigeon-dodge/performer_2.webp', cols: 4, rows: 1 },
+  performer_3:     { file: '/projects/pigeon-dodge/performer_3.webp', cols: 4, rows: 1 },
+  performer_4:     { file: '/projects/pigeon-dodge/performer_4.webp', cols: 4, rows: 1 },
+  performer_5:     { file: '/projects/pigeon-dodge/performer_5.webp', cols: 4, rows: 1 },
+  performer_cheer: { file: '/projects/pigeon-dodge/performer_cheer.webp', cols: 4, rows: 1 },
+  // 3 unique vendor stores (single images)
+  vendor_llaollao:   { file: '/projects/pigeon-dodge/vendor_llaollao.webp' },
+  vendor_ichiran:    { file: '/projects/pigeon-dodge/vendor_ichiran.webp' },
+  vendor_honeygrow:  { file: '/projects/pigeon-dodge/vendor_honeygrow.webp' },
+  street_tile:       { file: '/projects/pigeon-dodge/street_tile.webp' },
+  building_row:      { file: '/projects/pigeon-dodge/building_row.webp', cols: 6, rows: 1, cropH: 0.6 },
+  // Flying pigeons (when charging)
+  pigeon_fly_1:    { file: '/projects/pigeon-dodge/pigeon_fly_1.webp', cols: 4, rows: 1 },
+  pigeon_fly_2:    { file: '/projects/pigeon-dodge/pigeon_fly_2.webp', cols: 4, rows: 1 },
+  pigeon_fly_3:    { file: '/projects/pigeon-dodge/pigeon_fly_3.webp', cols: 4, rows: 1 },
+  pigeon_fly_4:    { file: '/projects/pigeon-dodge/pigeon_fly_4.webp', cols: 4, rows: 1 },
+  pigeon_fly_5:    { file: '/projects/pigeon-dodge/pigeon_fly_5.webp', cols: 4, rows: 1 },
+  // Cars (3 varieties, 4 frames each)
+  car_1:           { file: '/projects/pigeon-dodge/car_1.webp', cols: 4, rows: 1 },
+  car_2:           { file: '/projects/pigeon-dodge/car_2.webp', cols: 4, rows: 1 },
+  car_3:           { file: '/projects/pigeon-dodge/car_3.webp', cols: 4, rows: 1 },
+  // Cafes (3 static varieties)
+  cafe_1:          { file: '/projects/pigeon-dodge/cafe_1.webp' },
+  cafe_2:          { file: '/projects/pigeon-dodge/cafe_2.webp' },
+  cafe_3:          { file: '/projects/pigeon-dodge/cafe_3.webp' },
+  // Legacy fallbacks
+  pigeon_walk:     { file: '/projects/pigeon-dodge/pigeon_walk.webp', cols: 4, rows: 1 },
+  performer_play:  { file: '/projects/pigeon-dodge/performer_play.webp', cols: 4, rows: 1 },
+  girl:            { file: '/projects/pigeon-dodge/girl.webp', cols: 3, rows: 2 },
+  pigeon:          { file: '/projects/pigeon-dodge/pigeon.webp' },
+  performer:       { file: '/projects/pigeon-dodge/performer.webp' },
+};
+
+let spritesLoaded = 0;
+const spriteTotal = Object.keys(SPRITE_MANIFEST).length;
+
+for (const [name, cfg] of Object.entries(SPRITE_MANIFEST)) {
+  const img = new Image();
+  const spriteName = name;
+  img.onload = () => {
+    if (cfg.cols) {
+      sprites[spriteName + '_frames'] = extractFrames(img, cfg.cols, cfg.rows || 1, cfg.cropH);
+      sprites[spriteName] = sprites[spriteName + '_frames'][0];
+    } else {
+      sprites[spriteName] = removeWhiteBg(img);
+    }
+    spritesLoaded++;
+  };
+  img.onerror = () => { spritesLoaded++; };
+  img.src = cfg.file;
+}
+
+// Helper: get animation frame from a sprite set
+// Frames can be Canvas elements or Image elements
+function getFrame(baseName, animTime, fps) {
+  const frames = sprites[baseName + '_frames'];
+  if (!frames || frames.length === 0) return sprites[baseName] || null;
+  const idx = Math.floor(Math.abs(animTime) * (fps || 8)) % frames.length;
+  const f = frames[idx];
+  if (!f) return null;
+  // Canvas elements are always drawable; Image elements need .complete
+  if (f instanceof HTMLCanvasElement) return f.width > 0 ? f : null;
+  return (f.complete && f.width > 0) ? f : null;
+}
+
+// Helper: check if a sprite (canvas or image) is drawable
+function isDrawable(s) {
+  if (!s) return false;
+  if (s instanceof HTMLCanvasElement) return s.width > 0;
+  return s.complete && s.width > 0;
+}
+
+// Responsive canvas — mobile uses near-full width, leave room for controls
+const isMobile = /Mobi|Android/i.test(navigator.userAgent) || window.innerWidth < 600;
+const W = isMobile ? Math.min(window.innerWidth, 480) : 560;
+const H = isMobile ? Math.min(window.innerHeight - 120, 900) : 720; // leave 120px for mobile controls
+canvas.width = W;
+canvas.height = H;
+
+if (isMobile) {
+  document.getElementById('mobile-controls').style.display = 'flex';
+}
+
+// Game state
+let game = null;
+
+const BLOCK_HEIGHT = 900;
+const STREET_WIDTH = 240; // wider street to fit more
+const PLAYER_SIZE = 24;
+const AUTO_SCROLL_SPEED = 90; // pixels per second the world scrolls
+const HP_COST_PER_BLOCK = 0.5; // running each block costs HP
+
+// Street segment types
+function generateBlock(index, prevAngle) {
+  // Smoother transitions: new angle is a deviation from the previous block's angle
+  // rather than a totally random new angle. This creates flowing streets.
+  const prev = prevAngle ?? 0;
+  const isVertical = Math.random() < 0.3;
+  let angle;
+  if (isVertical) {
+    // Gentle pull toward vertical
+    angle = prev * 0.3;
+  } else {
+    // Deviate from previous angle by ±20° max, clamped to ±40°
+    const delta = (Math.random() - 0.5) * 40;
+    angle = Math.max(-40, Math.min(40, prev + delta));
+  }
+
+  // All entities must stay within the street: clamp x to (-halfStreet+margin, halfStreet-margin)
+  const entityMargin = 30;
+  const entityRange = STREET_WIDTH / 2 - entityMargin;
+
+  // More pigeons per block (2-5)
+  const pigeonCount = index === 0 ? 1 : 2 + Math.floor(Math.random() * 3) + Math.min(Math.floor(index / 4), 2);
+  const pigeons = [];
+  for (let i = 0; i < pigeonCount; i++) {
+    pigeons.push({
+      x: (Math.random() - 0.5) * 2 * entityRange,
+      y: (i + 0.5) * (BLOCK_HEIGHT / pigeonCount) + (Math.random() - 0.5) * 60,
+      vx: (Math.random() - 0.5) * 0.5,
+      vy: 0,
+      frame: Math.random() * Math.PI * 2,
+      fleeing: false,  // being attracted to food / performer
+      flying: false,   // flying animation (when charging/attracted)
+      hit: false,
+      variety: 1 + Math.floor(Math.random() * 5),
+    });
+  }
+
+  // Vendors — placed ON the street, not on sidewalk
+  const vendors = [];
+  if (index > 0) {
+    const vendorChances = index > 3 ? 2 : 1;
+    for (let v = 0; v < vendorChances; v++) {
+      if (Math.random() < 0.35) {
+        const types = ['llaollao', 'ichiran', 'honeygrow'];
+        const hpValues = { llaollao: 3, ichiran: 1, honeygrow: 2 };
+        const colors = { llaollao: '#ff69b4', ichiran: '#ff4500', honeygrow: '#32cd32' };
+        const type = types[Math.floor(Math.random() * types.length)];
+        vendors.push({
+          type,
+          hp: hpValues[type],
+          color: colors[type],
+          x: (Math.random() < 0.5 ? -1 : 1) * (entityRange * 0.6),
+          y: BLOCK_HEIGHT * (0.15 + v * 0.4) + Math.random() * BLOCK_HEIGHT * 0.25,
+          collected: false,
+        });
+      }
+    }
+  }
+
+  // Performers — on the street edges
+  const performers = [];
+  if (index > 1) {
+    const perfCount = Math.random() < 0.3 ? (Math.random() < 0.4 ? 2 : 1) : 0;
+    for (let pf = 0; pf < perfCount; pf++) {
+      performers.push({
+        x: (Math.random() < 0.5 ? -1 : 1) * (entityRange * 0.85),
+        y: BLOCK_HEIGHT * (0.2 + pf * 0.4) + Math.random() * BLOCK_HEIGHT * 0.25,
+        cheering: false,
+        cheerTimer: 0,
+        pigeonLed: false,
+        playerVisited: false,
+        variety: 1 + Math.floor(Math.random() * 5),
+      });
+    }
+  }
+
+  // Cars — spawn in the middle lane, moving toward the player
+  const cars = [];
+  if (index > 1 && Math.random() < 0.45) {
+    const carCount = 1 + (Math.random() < 0.3 ? 1 : 0);
+    for (let c = 0; c < carCount; c++) {
+      cars.push({
+        x: (Math.random() < 0.5 ? -1 : 1) * (entityRange * 0.4), // one of 2 lanes
+        y: BLOCK_HEIGHT * (0.15 + c * 0.5) + Math.random() * BLOCK_HEIGHT * 0.2,
+        vy: -80 - Math.random() * 60, // driving toward player (down screen)
+        variety: 1 + Math.floor(Math.random() * 3),
+        frame: Math.random(),
+      });
+    }
+  }
+
+  // Cafes — attract pigeons, placed on sidewalk edge
+  const cafes = [];
+  if (index > 2 && Math.random() < 0.35) {
+    cafes.push({
+      variety: 1 + Math.floor(Math.random() * 3),
+      x: (Math.random() < 0.5 ? -1 : 1) * (entityRange * 0.85),
+      y: BLOCK_HEIGHT * (0.3 + Math.random() * 0.4),
+      attracted: false, // true once player gets close
+    });
+  }
+
+  return {
+    index,
+    isVertical,
+    angle,
+    currentAngle: angle,
+    pigeons,
+    vendors,
+    performers,
+    cars,
+    cafes,
+    passed: false,
+  };
+}
+
+function initGame() {
+  const blocks = [];
+  for (let i = 0; i < 8; i++) {
+    const prev = i > 0 ? blocks[i - 1].angle : 0;
+    blocks.push(generateBlock(i, prev));
+  }
+
+  game = {
+    state: 'playing',
+    player: {
+      x: 0,             // offset from street center (left/right, perpendicular to street)
+      worldY: 0,        // how far along the path she's run
+      screenY: H * 0.82, // where she appears on screen (bottom area)
+      hp: 3,
+      maxHp: 3,
+      extraHp: 0,
+      blocksAt0Hp: 0,
+      animFrame: 0,
+      facing: 1,
+      bobble: 0,
+      invincible: 0,
+      bodyAngle: 0,     // current visual rotation (smoothly follows street angle)
+    },
+    blocks,
+    cumulativeX: 0,     // accumulated X offset from passed blocks
+    currentBlockIndex: 0,
+    score: 0,
+    blocksPassed: 0,
+    deathCause: '',
+    keys: { left: false, right: false, up: false, rotL: false, rotR: false },
+    particles: [],
+    floatingTexts: [],
+    shakeMag: 0,
+    time: 0,
+  };
+}
+
+// Input handling
+const keys = {};
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') { if (game) game.keys.left = true; e.preventDefault(); }
+  if (e.key === 'ArrowRight') { if (game) game.keys.right = true; e.preventDefault(); }
+  if (e.key === 'ArrowUp') { if (game) game.keys.up = true; e.preventDefault(); }
+  if (e.key === 'a' || e.key === 'A') { if (game) game.keys.rotL = true; }
+  if (e.key === 'd' || e.key === 'D') { if (game) game.keys.rotR = true; }
+});
+document.addEventListener('keyup', e => {
+  if (e.key === 'ArrowLeft') { if (game) game.keys.left = false; }
+  if (e.key === 'ArrowRight') { if (game) game.keys.right = false; }
+  if (e.key === 'ArrowUp') { if (game) game.keys.up = false; }
+  if (e.key === 'a' || e.key === 'A') { if (game) game.keys.rotL = false; }
+  if (e.key === 'd' || e.key === 'D') { if (game) game.keys.rotR = false; }
+});
+
+// ── Mobile controls ──
+// Button touches — track by touch identifier so multi-touch works
+const activeTouches = {}; // touchId -> action
+document.querySelectorAll('.mobile-btn').forEach(btn => {
+  const action = btn.dataset.action;
+  btn.addEventListener('touchstart', e => {
+    e.preventDefault();
+    for (const t of e.changedTouches) {
+      activeTouches[t.identifier] = action;
+    }
+    if (game) game.keys[action] = true;
+    btn.classList.add('pressed');
+  }, { passive: false });
+  const release = e => {
+    e.preventDefault();
+    for (const t of e.changedTouches) {
+      delete activeTouches[t.identifier];
+    }
+    // If no other finger is holding this action, release it
+    const stillHeld = Object.values(activeTouches).includes(action);
+    if (!stillHeld && game) game.keys[action] = false;
+    if (!stillHeld) btn.classList.remove('pressed');
+  };
+  btn.addEventListener('touchend', release, { passive: false });
+  btn.addEventListener('touchcancel', release, { passive: false });
+});
+
+// Canvas swipe controls — drag left/right on the canvas to move the girl
+// Touch and hold anywhere on canvas to sprint
+let canvasTouchId = null;
+let canvasTouchStartX = 0;
+let canvasTouchLastX = 0;
+let canvasHoldTimer = null;
+canvas.addEventListener('touchstart', e => {
+  e.preventDefault();
+  if (canvasTouchId === null && e.touches.length > 0) {
+    const t = e.touches[0];
+    canvasTouchId = t.identifier;
+    canvasTouchStartX = t.clientX;
+    canvasTouchLastX = t.clientX;
+    // Auto-sprint after 200ms hold
+    canvasHoldTimer = setTimeout(() => {
+      if (game && canvasTouchId !== null) game.keys.up = true;
+    }, 200);
+  }
+}, { passive: false });
+canvas.addEventListener('touchmove', e => {
+  e.preventDefault();
+  if (!game) return;
+  for (const t of e.touches) {
+    if (t.identifier === canvasTouchId) {
+      const dx = t.clientX - canvasTouchLastX;
+      canvasTouchLastX = t.clientX;
+      // Proportional movement — direct control feel
+      game.player.x += dx * 1.2;
+      const halfStreet = STREET_WIDTH / 2 - PLAYER_SIZE / 2;
+      game.player.x = Math.max(-halfStreet, Math.min(halfStreet, game.player.x));
+      game.player.facing = dx > 0 ? 1 : (dx < 0 ? -1 : game.player.facing);
+    }
+  }
+}, { passive: false });
+const endCanvasTouch = e => {
+  e.preventDefault();
+  for (const t of e.changedTouches) {
+    if (t.identifier === canvasTouchId) {
+      canvasTouchId = null;
+      if (canvasHoldTimer) clearTimeout(canvasHoldTimer);
+      canvasHoldTimer = null;
+      // Only release up if it's not being held by a button
+      if (game && !Object.values(activeTouches).includes('up')) game.keys.up = false;
+    }
+  }
+};
+canvas.addEventListener('touchend', endCanvasTouch, { passive: false });
+canvas.addEventListener('touchcancel', endCanvasTouch, { passive: false });
+
+function getCurrentBlock() {
+  if (!game) return null;
+  const idx = Math.floor(game.player.worldY / BLOCK_HEIGHT);
+  return game.blocks.find(b => b.index === idx) || game.blocks[0];
+}
+
+// Get the street center X at a given worldY
+function getStreetCenterX(worldY) {
+  if (!game) return 0;
+  const blockIdx = Math.floor(worldY / BLOCK_HEIGHT);
+  const block = game.blocks.find(b => b.index === blockIdx);
+  if (!block) return game.cumulativeX;
+  const progress = worldY - blockIdx * BLOCK_HEIGHT;
+  const angleRad = block.currentAngle * Math.PI / 180;
+  // cumulativeX accounts for all blocks before currentBlockIndex
+  // For blocks between currentBlockIndex and blockIdx, sum their contributions
+  let extraX = 0;
+  for (let i = game.currentBlockIndex; i < blockIdx; i++) {
+    const b = game.blocks.find(bl => bl.index === i);
+    if (b) extraX += Math.sin(b.currentAngle * Math.PI / 180) * BLOCK_HEIGHT;
+  }
+  return game.cumulativeX + extraX + Math.sin(angleRad) * progress;
+}
+
+// Get block start X (cumulative offset at block start)
+function getBlockStartX(blockIndex) {
+  if (!game) return 0;
+  let x = game.cumulativeX;
+  if (blockIndex >= game.currentBlockIndex) {
+    // Sum forward for blocks at or after the current one
+    for (let i = game.currentBlockIndex; i < blockIndex; i++) {
+      const b = game.blocks.find(bl => bl.index === i);
+      if (b) x += Math.sin(b.currentAngle * Math.PI / 180) * BLOCK_HEIGHT;
+    }
+  } else {
+    // Subtract backward for blocks BEFORE the current one (visible blocks
+    // behind the player). cumulativeX is the current block's entry X; we
+    // step back through each prior block's sin(angle) contribution.
+    for (let i = game.currentBlockIndex - 1; i >= blockIndex; i--) {
+      const b = game.blocks.find(bl => bl.index === i);
+      if (b) x -= Math.sin(b.currentAngle * Math.PI / 180) * BLOCK_HEIGHT;
+    }
+  }
+  return x;
+}
+
+function addParticle(x, y, color, count = 5) {
+  for (let i = 0; i < count; i++) {
+    game.particles.push({
+      x, y,
+      vx: (Math.random() - 0.5) * 4,
+      vy: (Math.random() - 0.5) * 4 - 2,
+      life: 1,
+      color,
+      size: 2 + Math.random() * 3,
+    });
+  }
+}
+
+function addFloatingText(x, y, text, color = '#fff') {
+  game.floatingTexts.push({ x, y, text, color, life: 1, vy: -1.5 });
+}
+
+function update(dt) {
+  if (!game || game.state !== 'playing') return;
+
+  game.time += dt;
+  const p = game.player;
+  // Animate faster when sprinting for a nice running feel
+  const animSpeed = game.keys.up ? 8 : 5;
+  p.animFrame += dt * animSpeed;
+  p.bobble = Math.sin(p.animFrame * 2) * 2;
+
+  if (p.invincible > 0) p.invincible -= dt;
+
+  // Auto-scroll: the girl naturally runs forward, faster with up key
+  const speed = game.keys.up ? AUTO_SCROLL_SPEED * 2.2 : AUTO_SCROLL_SPEED;
+  p.worldY += speed * dt;
+
+  // Find which block the player is currently in
+  const playerBlock = Math.floor(p.worldY / BLOCK_HEIGHT);
+  const block = game.blocks.find(b => b.index === playerBlock) || game.blocks[0];
+
+  // Street angle is fixed (no rotation)
+  const currentlyVert = Math.abs(block.currentAngle) < 3;
+
+  // Player movement
+  const moveSpeed = 150;
+  const halfStreet = STREET_WIDTH / 2 - PLAYER_SIZE / 2;
+
+  if (game.keys.left) { p.x -= moveSpeed * dt; p.facing = -1; }
+  if (game.keys.right) { p.x += moveSpeed * dt; p.facing = 1; }
+  p.x = Math.max(-halfStreet, Math.min(halfStreet, p.x));
+
+  // Camera follows the girl: when sprinting she moves to ~center, otherwise drifts to bottom
+  const targetScreenY = game.keys.up ? H * 0.45 : H * 0.82;
+  p.screenY += (targetScreenY - p.screenY) * 3 * dt;
+
+  // Clamp screen position
+  p.screenY = Math.max(H * 0.2, Math.min(H * 0.88, p.screenY));
+
+  // Smoothly rotate girl's body to match street angle
+  const targetAngle = block.currentAngle * Math.PI / 180;
+  p.bodyAngle += (targetAngle - p.bodyAngle) * 5 * dt;
+
+  // Check block transitions
+  if (playerBlock > game.currentBlockIndex) {
+    // Accumulate X offset from passed blocks
+    for (let i = game.currentBlockIndex; i < playerBlock; i++) {
+      const passedBlock = game.blocks.find(b => b.index === i);
+      if (passedBlock) {
+        game.cumulativeX += Math.sin(passedBlock.currentAngle * Math.PI / 180) * BLOCK_HEIGHT;
+        if (!passedBlock.passed) {
+          passedBlock.passed = true;
+          game.score += 1;
+          game.blocksPassed += 1;
+          // Running costs HP
+          p.hp = Math.max(p.hp - HP_COST_PER_BLOCK, 0);
+
+          // Win at 50 score
+          if (game.score >= 50) {
+            game.state = 'won';
+            showWin();
+            return;
+          }
+
+          if (p.hp <= 0) {
+            p.blocksAt0Hp += 1;
+            if (p.blocksAt0Hp >= 2) {
+              game.state = 'dead';
+              game.deathCause = 'Collapsed from pigeon injuries!';
+              showGameOver();
+              return;
+            }
+          }
+        }
+      }
+    }
+    game.currentBlockIndex = playerBlock;
+
+    // Generate new blocks ahead, passing prev angle for smooth transitions
+    const maxIdx = Math.max(...game.blocks.map(b => b.index));
+    if (game.currentBlockIndex + 5 > maxIdx) {
+      let prevAngle = game.blocks.find(b => b.index === maxIdx)?.angle ?? 0;
+      for (let i = 0; i < 4; i++) {
+        const newBlock = generateBlock(maxIdx + 1 + i, prevAngle);
+        game.blocks.push(newBlock);
+        prevAngle = newBlock.angle;
+      }
+    }
+    // Remove old blocks
+    game.blocks = game.blocks.filter(b => b.index >= game.currentBlockIndex - 2);
+  }
+
+  // Helper: convert world Y to screen Y
+  // Higher worldY = further ahead = higher on screen (lower screen Y value)
+  function worldToScreenY(wy) {
+    return p.screenY - (wy - p.worldY);
+  }
+
+  // Extra HP makes pigeons fly toward you
+  const hasExtra = p.hp > p.maxHp;
+
+  // Update pigeons on all visible blocks
+  const visibleBlockIndices = game.blocks.filter(b =>
+    b.index >= game.currentBlockIndex - 1 && b.index <= game.currentBlockIndex + 3
+  );
+  for (const vBlock of visibleBlockIndices) {
+    // Check if player is near any cafe in this block → attract pigeons
+    let cafeAttract = null;
+    for (const cafe of vBlock.cafes || []) {
+      const cafeWorldY = vBlock.index * BLOCK_HEIGHT + cafe.y;
+      const dx = p.x - cafe.x;
+      const dy = p.worldY - cafeWorldY;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist < 250) {
+        cafe.attracted = true;
+        cafeAttract = { x: cafe.x, y: cafe.y, worldY: cafeWorldY, blockIdx: vBlock.index };
+      }
+    }
+
+    for (const pigeon of vBlock.pigeons) {
+      if (pigeon.hit) continue;
+
+      pigeon.frame += dt * 3;
+      const pigeonWorldY = vBlock.index * BLOCK_HEIGHT + pigeon.y;
+
+      // Default: not flying unless actively moving toward something
+      pigeon.flying = false;
+
+      if (cafeAttract && !pigeon.fleeing) {
+        // Fly toward cafe
+        const dx = cafeAttract.x - pigeon.x;
+        const dy = cafeAttract.y - pigeon.y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist > 8) {
+          pigeon.x += (dx / dist) * 120 * dt;
+          pigeon.y += (dy / dist) * 120 * dt;
+          pigeon.flying = true;
+        } else {
+          // Resting at cafe
+          pigeon.restingAtCafe = true;
+        }
+      } else if (hasExtra && !pigeon.fleeing) {
+        const dx = p.x - pigeon.x;
+        const dy = p.worldY - pigeonWorldY;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist > 5) {
+          pigeon.x += (dx / dist) * 60 * dt;
+          pigeon.y += (dy / dist) * 60 * dt;
+          pigeon.flying = true;
+        }
+      } else if (pigeon.fleeing) {
+        pigeon.x += pigeon.vx * 200 * dt;
+        pigeon.vy -= 100 * dt;
+        pigeon.y += pigeon.vy * dt;
+        pigeon.flying = true;
+      } else if (!pigeon.restingAtCafe) {
+        // Idle: tiny wobble but not "walking" — mostly pecking in place
+        pigeon.x += Math.sin(pigeon.frame * 0.4) * 2 * dt;
+      }
+
+      // Clamp pigeon x to stay on street
+      const halfStreet = STREET_WIDTH / 2 - 20;
+      pigeon.x = Math.max(-halfStreet, Math.min(halfStreet, pigeon.x));
+
+      // Collision with player
+      if (!pigeon.fleeing && p.invincible <= 0) {
+        const dx = p.x - pigeon.x;
+        const dy = p.worldY - pigeonWorldY;
+        if (Math.abs(dx) < 20 && Math.abs(dy) < 25) {
+          pigeon.hit = true;
+          p.hp = Math.max(p.hp - 1, 0);
+          p.invincible = 0.8;
+          game.shakeMag = 8;
+          const sy = worldToScreenY(pigeonWorldY);
+          addParticle(W / 2 + p.x, sy, '#888', 8);
+          addFloatingText(W / 2 + p.x, sy - 20, '-1 HP', '#ff4444');
+        }
+      }
+
+      // Collision pigeon with performers
+      for (const perf of vBlock.performers) {
+        if (perf.pigeonLed || pigeon.hit) continue;
+        const perfWorldY = vBlock.index * BLOCK_HEIGHT + perf.y;
+        const dx = perf.x - pigeon.x;
+        const dy = perfWorldY - pigeonWorldY;
+        if (Math.abs(dx) < 30 && Math.abs(dy) < 30) {
+          perf.pigeonLed = true;
+          perf.cheering = true;
+          perf.cheerTimer = 2;
+          pigeon.fleeing = true;
+          pigeon.vx = pigeon.x > 0 ? 1 : -1;
+          pigeon.vy = -2;
+          game.score += 4;
+          if (game.score >= 50) { game.state = 'won'; showWin(); return; }
+          const sy = worldToScreenY(perfWorldY);
+          addParticle(W / 2 + perf.x, sy, '#ffdd00', 15);
+          addFloatingText(W / 2 + perf.x, sy - 20, '+4 HAHA!', '#ffdd00');
+          break;
+        }
+      }
+    }
+
+    // Performer cheer timers
+    for (const perf of vBlock.performers) {
+      if (perf.cheering) {
+        perf.cheerTimer -= dt;
+        if (perf.cheerTimer <= 0) perf.cheering = false;
+      }
+    }
+
+    // Cars — drive down screen, push player if too close
+    for (const car of vBlock.cars || []) {
+      // Car moves through the block (in world-y direction — toward lower worldY = toward player)
+      // Actually cars should drive "away" from player (up the street) from player's perspective
+      // which means car.y decreases (moves toward block entry/bottom of visible screen)
+      car.y += car.vy * dt;
+      car.frame += dt * 8; // wheel spin
+
+      const carWorldY = vBlock.index * BLOCK_HEIGHT + car.y;
+      const dx = p.x - car.x;
+      const dy = p.worldY - carWorldY;
+
+      // Wide but short collision box (car shape)
+      if (Math.abs(dx) < 40 && Math.abs(dy) < 60) {
+        // Push player to the side
+        p.x += (dx > 0 ? 1 : -1) * 200 * dt;
+        // Also slow them down
+        if (p.invincible <= 0 && Math.abs(dx) < 25 && Math.abs(dy) < 35) {
+          p.hp = Math.max(p.hp - 0.5, 0);
+          p.invincible = 1;
+          game.shakeMag = 10;
+          const sy = worldToScreenY(carWorldY);
+          addFloatingText(W / 2 + p.x, sy - 20, 'HONK!', '#ffaa00');
+        }
+      }
+    }
+
+    // Vendor collisions
+    for (const vendor of vBlock.vendors) {
+      if (vendor.collected) continue;
+      const vendWorldY = vBlock.index * BLOCK_HEIGHT + vendor.y;
+      const dx = p.x - vendor.x;
+      const dy = p.worldY - vendWorldY;
+      if (Math.abs(dx) < 35 && Math.abs(dy) < 35) {
+        vendor.collected = true;
+        const heal = vendor.hp;
+        p.hp = Math.min(p.hp + heal, p.maxHp + 3);
+        if (p.hp > p.maxHp) p.extraHp = p.hp - p.maxHp;
+        const sy = worldToScreenY(vendWorldY);
+        addParticle(W / 2 + vendor.x, sy, vendor.color, 10);
+        addFloatingText(W / 2 + vendor.x, sy - 20, `+${heal} HP`, '#00ff88');
+        if (p.hp > 0) p.blocksAt0Hp = 0;
+      }
+    }
+
+    // Player-performer collision: 3 seconds of safety
+    for (const perf of vBlock.performers) {
+      if (perf.playerVisited) continue;
+      const perfWorldY = vBlock.index * BLOCK_HEIGHT + perf.y;
+      const dx = p.x - perf.x;
+      const dy = p.worldY - perfWorldY;
+      if (Math.abs(dx) < 30 && Math.abs(dy) < 30) {
+        perf.playerVisited = true;
+        perf.cheering = true;
+        perf.cheerTimer = 3;
+        p.invincible = 3;
+        const sy = worldToScreenY(perfWorldY);
+        addParticle(W / 2 + perf.x, sy, '#ffdd00', 12);
+        addFloatingText(W / 2 + perf.x, sy - 20, 'SAFE 3s!', '#ffdd00');
+      }
+    }
+  }
+
+  // Update particles
+  for (const part of game.particles) {
+    part.x += part.vx;
+    part.y += part.vy;
+    part.vy += 0.1;
+    part.life -= dt * 2;
+  }
+  game.particles = game.particles.filter(p => p.life > 0);
+
+  // Update floating texts
+  for (const ft of game.floatingTexts) {
+    ft.y += ft.vy;
+    ft.life -= dt;
+  }
+  game.floatingTexts = game.floatingTexts.filter(ft => ft.life > 0);
+
+  // Shake decay
+  if (game.shakeMag > 0) game.shakeMag *= 0.9;
+  if (game.shakeMag < 0.1) game.shakeMag = 0;
+}
+
+function drawPlayer(cx, py) {
+  const p = game.player;
+  const x = cx;
+  const y = py;
+
+  ctx.save();
+  ctx.translate(x, y);
+  // Rotate body to match street direction (visual turn)
+  ctx.rotate(p.bodyAngle);
+  if (p.facing < 0) ctx.scale(-1, 1);
+
+  // Blink when invincible
+  if (p.invincible > 0 && Math.sin(p.invincible * 20) > 0) {
+    ctx.globalAlpha = 0.4;
+  }
+
+  // Try new sprite sheet first, then legacy, then canvas fallback
+  const girlFps = game.keys.up ? 12 : 8;
+  const girlFrame = getFrame('girl_run', game.time, girlFps) || getFrame('girl', game.time, girlFps);
+  if (isDrawable(girlFrame)) {
+    // Subtle ground shadow
+    ctx.fillStyle = 'rgba(0,0,0,0.15)';
+    ctx.beginPath();
+    ctx.ellipse(0, 28, 16, 5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // Draw sprite
+    ctx.drawImage(girlFrame, -34, -40, 68, 80);
+    ctx.restore();
+    return;
+  }
+
+  // Body (dress)
+  ctx.fillStyle = '#ff6b9d';
+  ctx.beginPath();
+  ctx.ellipse(0, 4, 10, 14, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Legs
+  const legSwing = Math.sin(p.animFrame * 2) * 5;
+  ctx.strokeStyle = '#ffd5a0';
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.moveTo(-4, 16);
+  ctx.lineTo(-4 - legSwing, 26);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(4, 16);
+  ctx.lineTo(4 + legSwing, 26);
+  ctx.stroke();
+
+  // Shoes
+  ctx.fillStyle = '#e94560';
+  ctx.beginPath();
+  ctx.ellipse(-4 - legSwing, 27, 4, 2, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.ellipse(4 + legSwing, 27, 4, 2, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Arms
+  const armSwing = Math.sin(p.animFrame * 2 + 1) * 4;
+  ctx.strokeStyle = '#ffd5a0';
+  ctx.lineWidth = 2.5;
+  ctx.beginPath();
+  ctx.moveTo(-8, 0);
+  ctx.lineTo(-14, 6 + armSwing);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(8, 0);
+  ctx.lineTo(14, 6 - armSwing);
+  ctx.stroke();
+
+  // Head
+  ctx.fillStyle = '#ffe0bd';
+  ctx.beginPath();
+  ctx.arc(0, -12, 9, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Hair (blonde)
+  ctx.fillStyle = '#ffd700';
+  ctx.beginPath();
+  ctx.arc(0, -15, 10, -Math.PI, -0.1);
+  ctx.fill();
+  // Side hair
+  ctx.beginPath();
+  ctx.ellipse(-8, -8, 4, 8, 0.3, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.ellipse(7, -6, 3, 6, -0.2, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Eyes
+  ctx.fillStyle = '#333';
+  ctx.beginPath();
+  ctx.arc(-3, -12, 1.5, 0, Math.PI * 2);
+  ctx.arc(3, -12, 1.5, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Mouth
+  ctx.strokeStyle = '#e88';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.arc(0, -8, 2, 0.1, Math.PI - 0.1);
+  ctx.stroke();
+
+  ctx.restore();
+}
+
+function drawPigeon(x, y, pigeon) {
+  ctx.save();
+  ctx.translate(x, y);
+
+  const wingFlap = Math.sin(pigeon.frame * 4) * 0.3;
+
+  // Animated pigeon sprite - variety-specific
+  const v = pigeon.variety || 1;
+  let pigeonFrame;
+  if (pigeon.flying || pigeon.fleeing) {
+    // Flying animation when attracted/charging
+    pigeonFrame = getFrame('pigeon_fly_' + v, game.time + pigeon.frame, 8)
+      || getFrame('pigeon_' + v, game.time + pigeon.frame, 4);
+  } else {
+    // Idle: just use the pecking frame (frame index 1) - head bobbing down
+    const frames = sprites['pigeon_' + v + '_frames'];
+    if (frames && frames.length > 1) {
+      // Subtle pecking: alternate between pecking (frame 1) and standing (frame 0)
+      const peck = Math.sin(game.time * 2 + pigeon.frame) > 0.3;
+      pigeonFrame = peck ? frames[1] : frames[0];
+    }
+  }
+  pigeonFrame = pigeonFrame || sprites.pigeon;
+
+  if (isDrawable(pigeonFrame)) {
+    // Flying pigeons have a bouncing shadow
+    ctx.fillStyle = 'rgba(0,0,0,0.12)';
+    ctx.beginPath();
+    const shadowSize = pigeon.flying ? 8 : 10;
+    ctx.ellipse(0, 10, shadowSize, 4, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Flying pigeons float above the ground
+    const flyOffset = pigeon.flying ? -4 + Math.sin(game.time * 8) * 3 : 0;
+    ctx.drawImage(pigeonFrame, -22, -22 + flyOffset, 44, 44);
+    ctx.restore();
+    return;
+  }
+
+  // Body
+  ctx.fillStyle = '#8899aa';
+  ctx.beginPath();
+  ctx.ellipse(0, 0, 10, 7, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Head
+  ctx.fillStyle = '#667788';
+  ctx.beginPath();
+  ctx.arc(8, -4, 5, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Iridescent neck
+  ctx.fillStyle = '#6b8e6b';
+  ctx.beginPath();
+  ctx.arc(6, -1, 3, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Eye
+  ctx.fillStyle = '#ff6600';
+  ctx.beginPath();
+  ctx.arc(10, -5, 1.5, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = '#000';
+  ctx.beginPath();
+  ctx.arc(10, -5, 0.8, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Beak
+  ctx.fillStyle = '#ffaa44';
+  ctx.beginPath();
+  ctx.moveTo(13, -4);
+  ctx.lineTo(17, -3);
+  ctx.lineTo(13, -2);
+  ctx.fill();
+
+  // Wings
+  ctx.fillStyle = '#99aabb';
+  ctx.save();
+  ctx.rotate(wingFlap);
+  ctx.beginPath();
+  ctx.ellipse(-2, -5, 8, 4, -0.3, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+
+  // Feet
+  ctx.strokeStyle = '#cc6644';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(-3, 6);
+  ctx.lineTo(-4, 10);
+  ctx.moveTo(-3, 10);
+  ctx.lineTo(-5, 10);
+  ctx.moveTo(3, 6);
+  ctx.lineTo(4, 10);
+  ctx.moveTo(3, 10);
+  ctx.lineTo(5, 10);
+  ctx.stroke();
+
+  // Tail
+  ctx.fillStyle = '#778899';
+  ctx.beginPath();
+  ctx.moveTo(-9, -1);
+  ctx.lineTo(-16, 0);
+  ctx.lineTo(-15, -3);
+  ctx.lineTo(-9, -3);
+  ctx.fill();
+
+  ctx.restore();
+}
+
+function drawVendor(x, y, vendor) {
+  ctx.save();
+  ctx.translate(x, y);
+
+  const spriteKey = 'vendor_' + vendor.type;
+  if (isDrawable(sprites[spriteKey])) {
+    // Gentle bobbing animation for vendors
+    const bob = Math.sin(game.time * 2 + vendor.y) * 1.5;
+    ctx.drawImage(sprites[spriteKey], -38, -32 + bob, 76, 64);
+    // HP text with glow
+    ctx.shadowColor = vendor.color;
+    ctx.shadowBlur = 6;
+    ctx.fillStyle = '#fff';
+    ctx.font = 'bold 11px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(`+${vendor.hp} HP`, 0, -28 + bob);
+    ctx.shadowBlur = 0;
+    ctx.restore();
+    return;
+  }
+
+  // Cart
+  ctx.fillStyle = vendor.color;
+  ctx.fillRect(-18, -12, 36, 24);
+  ctx.strokeStyle = '#fff';
+  ctx.lineWidth = 1.5;
+  ctx.strokeRect(-18, -12, 36, 24);
+
+  // Awning
+  ctx.fillStyle = vendor.color;
+  ctx.globalAlpha = 0.7;
+  ctx.beginPath();
+  ctx.moveTo(-22, -12);
+  ctx.lineTo(22, -12);
+  ctx.lineTo(18, -22);
+  ctx.lineTo(-18, -22);
+  ctx.fill();
+  ctx.globalAlpha = 1;
+
+  // Label
+  ctx.fillStyle = '#fff';
+  ctx.font = 'bold 7px sans-serif';
+  ctx.textAlign = 'center';
+  const labels = { llaollao: 'llaollao', ichiran: 'ICHIRAN', honeygrow: 'honeygrow' };
+  ctx.fillText(labels[vendor.type], 0, 2);
+
+  // HP indicator
+  ctx.font = 'bold 9px sans-serif';
+  ctx.fillStyle = '#fff';
+  ctx.fillText(`+${vendor.hp} HP`, 0, -14);
+
+  // Glow
+  ctx.shadowColor = vendor.color;
+  ctx.shadowBlur = 15;
+  ctx.beginPath();
+  ctx.arc(0, 0, 2, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.shadowBlur = 0;
+
+  ctx.restore();
+}
+
+function drawPerformer(x, y, performer) {
+  ctx.save();
+  ctx.translate(x, y);
+
+  // Animated performer sprite
+  if (performer.cheering) {
+    // Use cheer animation if available, else canvas fallback below
+    const cheerFrame = getFrame('performer_cheer', game.time, 4);
+    if (isDrawable(cheerFrame)) {
+      const bounce = Math.abs(Math.sin(game.time * 6)) * 4;
+      ctx.drawImage(cheerFrame, -28, -36 - bounce, 56, 68);
+      // Excitement particles
+      ctx.fillStyle = '#ffdd00';
+      ctx.font = 'bold 14px sans-serif';
+      ctx.textAlign = 'center';
+      const texts = ['HAHA!', 'LOL!', 'BRAVO!', 'WOO!'];
+      ctx.fillText(texts[Math.floor(game.time * 4) % texts.length], 0, -42 - bounce);
+      ctx.restore();
+      return;
+    }
+    // fall through to canvas cheering below
+  } else {
+    // Try variety-specific performer, then legacy fallbacks
+    const pv = performer.variety || 1;
+    const perfFrame = getFrame('performer_' + pv, game.time + pv, 4)
+      || getFrame('performer_play', game.time + pv, 4)
+      || sprites.performer;
+    if (isDrawable(perfFrame)) {
+      const sway = Math.sin(game.time * 3 + pv) * 2.5;
+      // Ground shadow
+      ctx.fillStyle = 'rgba(0,0,0,0.1)';
+      ctx.beginPath();
+      ctx.ellipse(0, 24, 14, 5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.drawImage(perfFrame, -28 + sway, -34, 56, 68);
+      // Music notes floating up with variety
+      const noteChars = ['\u266A', '\u266B', '\u2669', '\u266C'];
+      ctx.fillStyle = 'rgba(255,255,255,0.7)';
+      ctx.font = '13px sans-serif';
+      for (let n = 0; n < 2; n++) {
+        const nx = Math.sin(game.time * 2 + n * 3 + pv) * 18;
+        const ny = -20 + Math.sin(game.time * 1.5 + n * 2) * 10;
+        ctx.fillText(noteChars[(pv + n) % noteChars.length], nx, ny);
+      }
+      ctx.restore();
+      return;
+    }
+  }
+
+  // Hat
+  ctx.fillStyle = '#8b4513';
+  ctx.beginPath();
+  ctx.ellipse(0, -18, 12, 3, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillRect(-6, -28, 12, 12);
+
+  // Body
+  ctx.fillStyle = '#4a0e78';
+  ctx.beginPath();
+  ctx.ellipse(0, 0, 10, 14, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Face
+  ctx.fillStyle = '#d4a574';
+  ctx.beginPath();
+  ctx.arc(0, -14, 7, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Eyes
+  ctx.fillStyle = '#000';
+  ctx.beginPath();
+  ctx.arc(-2, -15, 1, 0, Math.PI * 2);
+  ctx.arc(2, -15, 1, 0, Math.PI * 2);
+  ctx.fill();
+
+  if (performer.cheering) {
+    // Arms up
+    ctx.strokeStyle = '#d4a574';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(-10, -2);
+    ctx.lineTo(-16, -18);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(10, -2);
+    ctx.lineTo(16, -18);
+    ctx.stroke();
+
+    // Laugh text
+    ctx.fillStyle = '#ffdd00';
+    ctx.font = 'bold 12px sans-serif';
+    ctx.textAlign = 'center';
+    const texts = ['HAHA!', 'LOL!', 'BRAVO!'];
+    ctx.fillText(texts[Math.floor(game.time * 3) % 3], 0, -35);
+  } else {
+    // Guitar/instrument
+    ctx.fillStyle = '#cd853f';
+    ctx.beginPath();
+    ctx.ellipse(12, 4, 5, 7, 0.3, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = '#8b4513';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(12, -3);
+    ctx.lineTo(12, -16);
+    ctx.stroke();
+
+    // Music notes
+    ctx.fillStyle = '#ddd';
+    ctx.font = '10px sans-serif';
+    const noteY = Math.sin(game.time * 2) * 4;
+    ctx.fillText('\u266A', 18, -10 + noteY);
+  }
+
+  ctx.restore();
+}
+
+function drawStreet(block, screenTopY, startX, endX) {
+  // Draw a connected street strip as a polygon.
+  // startX = center X at top (exit end), endX = center X at bottom (entry end)
+  //
+  // IMPORTANT: adjacent blocks share their boundary corners exactly — block N's
+  // top-left == block N+1's bottom-left (same Y AND same X). Any vertical
+  // overlap/extrapolation that uses THIS block's slope breaks that invariant
+  // because the neighbor has a different slope. That's what produced the
+  // V-shaped gaps at block seams.
+  //
+  // Fix: use OV=0 on the street/sidewalk/building polygons so the polygons
+  // share exact boundary corners with their neighbors.
+  const OV = 0;
+  const hw = STREET_WIDTH / 2;
+  const sw = 14; // sidewalk width
+  const bw = 80; // building zone width (bigger buildings)
+
+  const dx = (endX - startX) / BLOCK_HEIGHT;
+
+  const topY = screenTopY - OV;
+  const botY = screenTopY + BLOCK_HEIGHT + OV;
+  // With OV=0, topX == startX and botX == endX. (Keep the variables for minimal
+  // changes in the rest of the function and readability.)
+  const topX = startX - dx * OV;
+  const botX = endX + dx * OV;
+
+  // Buildings along left side
+  ctx.fillStyle = '#2a1a3e';
+  ctx.beginPath();
+  ctx.moveTo(topX - hw - sw, topY);
+  ctx.lineTo(topX - hw - sw - bw, topY);
+  ctx.lineTo(botX - hw - sw - bw, botY);
+  ctx.lineTo(botX - hw - sw, botY);
+  ctx.closePath();
+  ctx.fill();
+
+  // Buildings along right side
+  ctx.beginPath();
+  ctx.moveTo(topX + hw + sw, topY);
+  ctx.lineTo(topX + hw + sw + bw, topY);
+  ctx.lineTo(botX + hw + sw + bw, botY);
+  ctx.lineTo(botX + hw + sw, botY);
+  ctx.closePath();
+  ctx.fill();
+
+  // Draw buildings along the street
+  const buildingColors = ['#4a2255', '#2d4a6e', '#5a3a4a', '#2a5a4a', '#5a4a2a', '#3a2a5a', '#6a3030'];
+  const roofColors = ['#c94040', '#4080c0', '#c0a030', '#40a060', '#a06040', '#8050a0', '#50a0a0'];
+  const numBuildings = Math.floor(BLOCK_HEIGHT / 100);
+
+  // Use building sprite frames if available
+  const buildFrames = sprites.building_row_frames;
+
+  for (let i = 0; i < numBuildings; i++) {
+    const frac = (i + 0.5) / numBuildings;
+    const by = topY + frac * (botY - topY);
+    const bx = topX + (botX - topX) * frac;
+    const seed = block.index * 17 + i * 7;
+    const bh = 32 + Math.sin(seed * 1.7) * 12;
+    const bwid = 28 + Math.sin(seed * 2.3) * 8;
+
+    if (buildFrames && buildFrames.length > 0) {
+      // Draw individual building sprites from the row
+      const lIdx = Math.abs(seed) % buildFrames.length;
+      const rIdx = Math.abs(seed + 3) % buildFrames.length;
+      const lf = buildFrames[lIdx];
+      const rf = buildFrames[rIdx];
+      if (isDrawable(lf)) ctx.drawImage(lf, bx - hw - sw - 74, by - 42, 74, 84);
+      if (isDrawable(rf)) ctx.drawImage(rf, bx + hw + sw + 2, by - 42, 74, 84);
+    } else {
+      // Canvas fallback with more variety
+      const col = buildingColors[Math.abs(seed) % buildingColors.length];
+      const roof = roofColors[Math.abs(seed + 3) % roofColors.length];
+
+      // Left building - body
+      ctx.fillStyle = col;
+      ctx.fillRect(bx - hw - sw - bwid - 5, by - bh / 2, bwid, bh);
+      // Roof
+      ctx.fillStyle = roof;
+      ctx.fillRect(bx - hw - sw - bwid - 7, by - bh / 2 - 3, bwid + 4, 5);
+      // Windows (warm glow)
+      const winRows = Math.max(1, Math.floor(bh / 14));
+      const winCols = Math.max(1, Math.floor(bwid / 12));
+      for (let wr = 0; wr < winRows; wr++) {
+        for (let wc = 0; wc < winCols; wc++) {
+          const lit = Math.sin(seed + wr * 5 + wc * 3) > -0.3;
+          ctx.fillStyle = lit ? 'rgba(255,240,150,0.5)' : 'rgba(100,100,120,0.3)';
+          ctx.fillRect(
+            bx - hw - sw - bwid + 2 + wc * (bwid / winCols),
+            by - bh / 2 + 6 + wr * (bh / winRows),
+            5, 5
+          );
+        }
+      }
+      // Door on ground floor
+      ctx.fillStyle = '#2a1a1a';
+      ctx.fillRect(bx - hw - sw - bwid / 2 - 6, by + bh / 2 - 10, 7, 10);
+
+      // Right building
+      ctx.fillStyle = buildingColors[Math.abs(seed + 5) % buildingColors.length];
+      const rbwid = 26 + Math.sin(seed * 3.1) * 8;
+      const rbh = 30 + Math.sin(seed * 1.3) * 10;
+      ctx.fillRect(bx + hw + sw + 5, by - rbh / 2, rbwid, rbh);
+      ctx.fillStyle = roofColors[Math.abs(seed + 7) % roofColors.length];
+      ctx.fillRect(bx + hw + sw + 3, by - rbh / 2 - 3, rbwid + 4, 5);
+      const rwinRows = Math.max(1, Math.floor(rbh / 14));
+      const rwinCols = Math.max(1, Math.floor(rbwid / 12));
+      for (let wr = 0; wr < rwinRows; wr++) {
+        for (let wc = 0; wc < rwinCols; wc++) {
+          const lit = Math.sin(seed + 10 + wr * 4 + wc * 7) > -0.2;
+          ctx.fillStyle = lit ? 'rgba(255,240,150,0.5)' : 'rgba(100,100,120,0.3)';
+          ctx.fillRect(
+            bx + hw + sw + 8 + wc * (rbwid / rwinCols),
+            by - rbh / 2 + 6 + wr * (rbh / rwinRows),
+            5, 5
+          );
+        }
+      }
+      ctx.fillStyle = '#2a1a1a';
+      ctx.fillRect(bx + hw + sw + rbwid / 2 + 2, by + rbh / 2 - 10, 7, 10);
+    }
+  }
+
+  // Sidewalk edges
+  ctx.fillStyle = '#999';
+  ctx.beginPath();
+  ctx.moveTo(topX - hw - sw, topY);
+  ctx.lineTo(topX - hw, topY);
+  ctx.lineTo(botX - hw, botY);
+  ctx.lineTo(botX - hw - sw, botY);
+  ctx.closePath();
+  ctx.fill();
+  ctx.beginPath();
+  ctx.moveTo(topX + hw, topY);
+  ctx.lineTo(topX + hw + sw, topY);
+  ctx.lineTo(botX + hw + sw, botY);
+  ctx.lineTo(botX + hw, botY);
+  ctx.closePath();
+  ctx.fill();
+
+  // Street surface (parallelogram) - cobblestone base
+  ctx.fillStyle = '#5a5248';
+  ctx.beginPath();
+  ctx.moveTo(topX - hw, topY);
+  ctx.lineTo(topX + hw, topY);
+  ctx.lineTo(botX + hw, botY);
+  ctx.lineTo(botX - hw, botY);
+  ctx.closePath();
+  ctx.fill();
+
+  // Cobblestone pattern — clip to street shape, then draw stones
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(topX - hw, topY);
+  ctx.lineTo(topX + hw, topY);
+  ctx.lineTo(botX + hw, botY);
+  ctx.lineTo(botX - hw, botY);
+  ctx.closePath();
+  ctx.clip();
+
+  // Cobblestones: rows of staggered oval stones
+  const stoneSize = 14;
+  const stoneGap = 2;
+  const rowSize = stoneSize + stoneGap;
+  const blockSeed = block.index * 17;
+  const streetSlope = (endX - startX) / BLOCK_HEIGHT;
+  // Iterate rows from top to bottom of the street
+  for (let rowY = topY; rowY < botY; rowY += rowSize) {
+    const rowFrac = (rowY - topY) / (botY - topY);
+    const centerX = topX + (botX - topX) * rowFrac;
+    const rowOffset = (Math.floor(rowY / rowSize) % 2) * (rowSize / 2);
+    for (let sx = -hw - stoneSize; sx <= hw + stoneSize; sx += rowSize) {
+      const stoneX = centerX + sx + rowOffset;
+      // Small variation per stone
+      const variation = Math.sin(blockSeed + sx * 0.3 + rowY * 0.1) * 15;
+      const brightness = 95 + variation;
+      ctx.fillStyle = `rgb(${brightness}, ${brightness - 8}, ${brightness - 15})`;
+      ctx.beginPath();
+      ctx.ellipse(stoneX, rowY + rowSize / 2, stoneSize / 2 - 1, rowSize / 2 - 1, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+  ctx.restore();
+
+  // Darker edges for depth
+  ctx.fillStyle = 'rgba(40,36,30,0.6)';
+  ctx.beginPath();
+  ctx.moveTo(topX - hw, topY);
+  ctx.lineTo(topX - hw + 8, topY);
+  ctx.lineTo(botX - hw + 8, botY);
+  ctx.lineTo(botX - hw, botY);
+  ctx.closePath();
+  ctx.fill();
+  ctx.beginPath();
+  ctx.moveTo(topX + hw - 8, topY);
+  ctx.lineTo(topX + hw, topY);
+  ctx.lineTo(botX + hw, botY);
+  ctx.lineTo(botX + hw - 8, botY);
+  ctx.closePath();
+  ctx.fill();
+
+  // Center line: subtle lane divider (solid thin line for cobblestone feel, not dashed)
+  ctx.strokeStyle = 'rgba(200,180,140,0.25)';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(topX, topY);
+  ctx.lineTo(botX, botY);
+  ctx.stroke();
+
+  // Street details: manholes, cracks, patches
+  const detailCount = 4 + Math.floor(BLOCK_HEIGHT / 250);
+  for (let d = 0; d < detailCount; d++) {
+    const seed = block.index * 31 + d * 13;
+    const frac = (d + 0.3) / detailCount;
+    const dy = topY + frac * (botY - topY);
+    const dxBase = topX + (botX - topX) * frac;
+    const offsetFromCenter = Math.sin(seed * 2.7) * (hw * 0.6);
+
+    if (seed % 3 === 0) {
+      // Manhole cover
+      ctx.fillStyle = '#4a4a4a';
+      ctx.beginPath();
+      ctx.arc(dxBase + offsetFromCenter, dy, 6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = '#3a3a3a';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      // Cross pattern
+      ctx.beginPath();
+      ctx.moveTo(dxBase + offsetFromCenter - 4, dy);
+      ctx.lineTo(dxBase + offsetFromCenter + 4, dy);
+      ctx.moveTo(dxBase + offsetFromCenter, dy - 4);
+      ctx.lineTo(dxBase + offsetFromCenter, dy + 4);
+      ctx.stroke();
+    } else if (seed % 3 === 1) {
+      // Crack
+      ctx.strokeStyle = 'rgba(60,60,60,0.5)';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(dxBase + offsetFromCenter, dy - 8);
+      ctx.lineTo(dxBase + offsetFromCenter + 3, dy);
+      ctx.lineTo(dxBase + offsetFromCenter - 2, dy + 6);
+      ctx.stroke();
+    } else {
+      // Road patch
+      ctx.fillStyle = 'rgba(70,70,70,0.4)';
+      ctx.fillRect(dxBase + offsetFromCenter - 5, dy - 3, 10, 6);
+    }
+  }
+
+  // Sidewalk details: tree grates, lamp posts
+  for (let t = 0; t < 3; t++) {
+    const frac = (t + 0.5) / 3;
+    const ty = topY + frac * (botY - topY);
+    const tx = topX + (botX - topX) * frac;
+    // Left side tree
+    ctx.fillStyle = '#777';
+    ctx.fillRect(tx - hw - sw / 2 - 3, ty - 3, 6, 6);
+    ctx.fillStyle = '#2a6a2a';
+    ctx.beginPath();
+    ctx.arc(tx - hw - sw / 2, ty, 7, 0, Math.PI * 2);
+    ctx.fill();
+    // Right side lamp
+    ctx.fillStyle = '#888';
+    ctx.fillRect(tx + hw + sw / 2 - 1, ty - 8, 2, 8);
+    ctx.fillStyle = '#ffee88';
+    ctx.beginPath();
+    ctx.arc(tx + hw + sw / 2, ty - 9, 3, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // Crosswalk pattern at block boundary (bottom = entry, where streets connect)
+  const cwY = botY - 3;
+  const cwX = botX;
+  ctx.fillStyle = 'rgba(255,255,255,0.25)';
+  for (let stripe = -3; stripe <= 3; stripe++) {
+    ctx.fillRect(cwX + stripe * 12 - 4, cwY - 8, 8, 16);
+  }
+
+  // Block number
+  const midX = (startX + endX) / 2;
+  const midY = screenTopY + BLOCK_HEIGHT / 2;
+  ctx.fillStyle = 'rgba(255,255,255,0.06)';
+  ctx.font = 'bold 50px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText(`${block.index + 1}`, midX, midY + 15);
+
+
+  // Helper: entity.y goes 0 (block entry) to BLOCK_HEIGHT (block exit)
+  // On screen: entry = bottom (screenTopY + BLOCK_HEIGHT), exit = top (screenTopY)
+  // So screenEntityY = screenTopY + BLOCK_HEIGHT - entity.y
+  // frac: 0 = bottom of screen block, 1 = top of screen block
+  function entityScreenY(ey) {
+    return screenTopY + BLOCK_HEIGHT - ey;
+  }
+  function entityScreenX(ey) {
+    // Interpolate X from bottom (endX=entry) to top (startX=exit)
+    const frac = ey / BLOCK_HEIGHT; // 0=entry(bottom), 1=exit(top)
+    return endX + (startX - endX) * frac;
+  }
+
+  // Draw entities
+  // Pigeons
+  for (const pigeon of block.pigeons) {
+    if (pigeon.hit && !pigeon.fleeing) continue;
+    const px = entityScreenX(pigeon.y) + pigeon.x;
+    const py = entityScreenY(pigeon.y);
+    drawPigeon(px, py, pigeon);
+  }
+
+  // Vendors
+  for (const vendor of block.vendors) {
+    if (vendor.collected) continue;
+    const vx = entityScreenX(vendor.y) + vendor.x;
+    const vy = entityScreenY(vendor.y);
+    drawVendor(vx, vy, vendor);
+  }
+
+  // Performers
+  for (const perf of block.performers) {
+    const px = entityScreenX(perf.y) + perf.x;
+    const py = entityScreenY(perf.y);
+    drawPerformer(px, py, perf);
+  }
+
+  // Cafes (drawn before cars so cars drive past them)
+  for (const cafe of block.cafes || []) {
+    const cx = entityScreenX(cafe.y) + cafe.x;
+    const cy = entityScreenY(cafe.y);
+    drawCafe(cx, cy, cafe);
+  }
+
+  // Cars (drawn last so they're on top)
+  for (const car of block.cars || []) {
+    const cx = entityScreenX(car.y) + car.x;
+    const cy = entityScreenY(car.y);
+    drawCar(cx, cy, car);
+  }
+}
+
+function drawCar(x, y, car) {
+  ctx.save();
+  ctx.translate(x, y);
+  const carFrame = getFrame('car_' + (car.variety || 1), car.frame || 0, 8);
+  if (isDrawable(carFrame)) {
+    // Ground shadow
+    ctx.fillStyle = 'rgba(0,0,0,0.3)';
+    ctx.beginPath();
+    ctx.ellipse(2, 28, 32, 6, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.drawImage(carFrame, -36, -54, 72, 108);
+  } else {
+    // Fallback: simple car shape
+    const colors = {1: '#ffcc00', 2: '#cc3333', 3: '#3366cc'};
+    ctx.fillStyle = colors[car.variety] || '#888';
+    ctx.fillRect(-20, -40, 40, 80);
+    ctx.fillStyle = '#222';
+    ctx.fillRect(-18, -30, 36, 18);
+    ctx.fillRect(-18, 14, 36, 12);
+  }
+  ctx.restore();
+}
+
+function drawCafe(x, y, cafe) {
+  ctx.save();
+  ctx.translate(x, y);
+  const cafeSprite = sprites['cafe_' + (cafe.variety || 1)];
+  if (isDrawable(cafeSprite)) {
+    // Ground shadow
+    ctx.fillStyle = 'rgba(0,0,0,0.15)';
+    ctx.beginPath();
+    ctx.ellipse(0, 32, 40, 6, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.drawImage(cafeSprite, -44, -44, 88, 88);
+    // If attracted, show steam/aroma lines
+    if (cafe.attracted) {
+      ctx.fillStyle = 'rgba(255,255,255,0.4)';
+      ctx.font = '16px sans-serif';
+      ctx.textAlign = 'center';
+      const offset = Math.sin(game.time * 3) * 4;
+      ctx.fillText('\u2601', -12 + offset, -50);
+      ctx.fillText('\u2601', 8 - offset, -55);
+    }
+  } else {
+    // Fallback: brown cafe box
+    ctx.fillStyle = '#8b5a2b';
+    ctx.fillRect(-30, -30, 60, 60);
+    ctx.fillStyle = '#ffd700';
+    ctx.font = 'bold 10px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('CAFÉ', 0, 0);
+  }
+  ctx.restore();
+}
+
+function drawHUD() {
+  const p = game.player;
+
+  // HP bar background
+  const barW = 150;
+  ctx.fillStyle = 'rgba(0,0,0,0.6)';
+  ctx.fillRect(10, 10, barW + 10, 34);
+  ctx.strokeStyle = '#fff';
+  ctx.lineWidth = 1;
+  ctx.strokeRect(10, 10, barW + 10, 34);
+
+  // HP bar fill
+  const maxDisplay = Math.max(p.maxHp, Math.ceil(p.hp));
+  const hpFrac = p.hp / maxDisplay;
+  const barColor = p.hp > p.maxHp ? '#00ddff' : p.hp > 1 ? '#ff4444' : '#ff0000';
+  ctx.fillStyle = barColor;
+  ctx.fillRect(15, 15, hpFrac * barW, 12);
+  ctx.fillStyle = '#333';
+  ctx.fillRect(15 + hpFrac * barW, 15, (1 - hpFrac) * barW, 12);
+
+  // HP text
+  ctx.fillStyle = '#fff';
+  ctx.font = 'bold 10px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText(`HP: ${p.hp.toFixed(1)} / ${p.maxHp}`, 15 + barW / 2, 24);
+
+  // Hearts below bar
+  const totalHp = Math.ceil(p.hp);
+  for (let i = 0; i < Math.max(p.maxHp, totalHp); i++) {
+    const hx = 20 + i * 18;
+    const hy = 35;
+    if (i < Math.floor(p.hp)) {
+      ctx.fillStyle = i >= p.maxHp ? '#00ddff' : '#ff4444';
+      drawHeart(hx, hy, 6);
+    } else if (i < Math.ceil(p.hp) && p.hp % 1 > 0) {
+      ctx.fillStyle = '#ff8888';
+      drawHeart(hx, hy, 6);
+    } else {
+      ctx.fillStyle = '#333';
+      drawHeart(hx, hy, 6);
+    }
+  }
+
+  // Score
+  ctx.fillStyle = '#fff';
+  ctx.font = 'bold 18px sans-serif';
+  ctx.textAlign = 'right';
+  ctx.fillText(`Score: ${game.score}`, W - 15, 30);
+
+  // Block counter
+  ctx.font = '12px sans-serif';
+  ctx.fillStyle = '#aaa';
+  ctx.fillText(`Block ${game.currentBlockIndex + 1}`, W - 15, 48);
+
+  // Warning at 0 HP
+  if (p.hp <= 0) {
+    ctx.fillStyle = '#ff0000';
+    ctx.font = 'bold 14px sans-serif';
+    ctx.textAlign = 'center';
+    const blocksLeft = 2 - p.blocksAt0Hp;
+    ctx.fillText(`DANGER! ${blocksLeft} block${blocksLeft !== 1 ? 's' : ''} left!`, W / 2, 60);
+  }
+
+  // Extra HP indicator
+  if (p.hp > p.maxHp) {
+    ctx.fillStyle = '#00ddff';
+    ctx.font = 'bold 11px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('EXTRA HP - Pigeons attracted!', W / 2, H - 20);
+  }
+
+}
+
+function drawHeart(x, y, size) {
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(x, y + size / 4);
+  ctx.bezierCurveTo(x, y - size / 2, x - size, y - size / 2, x - size, y + size / 8);
+  ctx.bezierCurveTo(x - size, y + size / 2, x, y + size * 0.8, x, y + size);
+  ctx.bezierCurveTo(x, y + size * 0.8, x + size, y + size / 2, x + size, y + size / 8);
+  ctx.bezierCurveTo(x + size, y - size / 2, x, y - size / 2, x, y + size / 4);
+  ctx.fill();
+  ctx.restore();
+}
+
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+
+  // Background
+  const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
+  bgGrad.addColorStop(0, '#2d1b69');
+  bgGrad.addColorStop(1, '#1a1a2e');
+  ctx.fillStyle = bgGrad;
+  ctx.fillRect(0, 0, W, H);
+
+  // Building silhouettes on sides
+  ctx.fillStyle = '#16162e';
+  for (let i = 0; i < 6; i++) {
+    const bh = 100 + Math.sin(i * 1.7) * 60;
+    ctx.fillRect(0, H - bh - i * 80, 50 + Math.sin(i) * 20, bh + i * 80);
+    ctx.fillRect(W - 50 - Math.sin(i + 1) * 20, H - bh - i * 80, 50 + Math.sin(i + 1) * 20, bh + i * 80);
+  }
+
+  if (!game || game.state === 'idle') return;
+
+  ctx.save();
+  // Screen shake
+  if (game.shakeMag > 0) {
+    ctx.translate(
+      (Math.random() - 0.5) * game.shakeMag,
+      (Math.random() - 0.5) * game.shakeMag
+    );
+  }
+
+  // Draw visible blocks as connected streets scrolling from top to bottom
+  const p = game.player;
+  const playerStreetX = getStreetCenterX(p.worldY);
+
+  // Screen Y mapping: world point → screen
+  // Player at worldY appears at screenY (bottom of screen)
+  // Points AHEAD (higher worldY) appear ABOVE (lower screen Y)
+  // screenPosY = p.screenY - (worldPointY - p.worldY)
+
+  for (const block of game.blocks) {
+    const blockWorldEntry = block.index * BLOCK_HEIGHT;       // where player enters (lower worldY)
+    const blockWorldExit = blockWorldEntry + BLOCK_HEIGHT;    // where player exits (higher worldY)
+
+    // On screen: exit is at TOP (ahead), entry is at BOTTOM (behind/closer to player)
+    const screenExitY = p.screenY - (blockWorldExit - p.worldY);   // top of block on screen
+    const screenEntryY = p.screenY - (blockWorldEntry - p.worldY); // bottom of block on screen
+    // screenEntryY = screenExitY + BLOCK_HEIGHT
+
+    // Skip if off screen
+    if (screenExitY > H + 100 || screenEntryY < -100) continue;
+
+    // Street center X: entry (bottom) and exit (top)
+    const blockEntryWorldX = getBlockStartX(block.index);
+    const angleRad = block.currentAngle * Math.PI / 180;
+    const blockExitWorldX = blockEntryWorldX + Math.sin(angleRad) * BLOCK_HEIGHT;
+
+    const screenEntryX = W / 2 + (blockEntryWorldX - playerStreetX);
+    const screenExitX = W / 2 + (blockExitWorldX - playerStreetX);
+
+    // drawStreet expects: (block, topY, topCenterX, bottomCenterX)
+    drawStreet(block, screenExitY, screenExitX, screenEntryX);
+  }
+
+  // Draw player at screen position (centered on street + offset)
+  const playerScreenX = W / 2 + p.x;
+  drawPlayer(playerScreenX, p.screenY + p.bobble);
+
+  // Draw particles
+  for (const p of game.particles) {
+    ctx.globalAlpha = p.life;
+    ctx.fillStyle = p.color;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+
+  // Draw floating texts
+  for (const ft of game.floatingTexts) {
+    ctx.globalAlpha = ft.life;
+    ctx.fillStyle = ft.color;
+    ctx.font = 'bold 14px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(ft.text, ft.x, ft.y);
+  }
+  ctx.globalAlpha = 1;
+
+  ctx.restore();
+
+  drawHUD();
+}
+
+function showGameOver() {
+  document.getElementById('game-over-screen').classList.remove('hidden');
+  document.getElementById('final-score').textContent = `Score: ${game.score} | Blocks: ${game.blocksPassed}`;
+  document.getElementById('final-cause').textContent = game.deathCause;
+}
+
+function showWin() {
+  document.getElementById('win-screen').classList.remove('hidden');
+  document.getElementById('win-score').textContent = `Score: ${game.score} | Blocks: ${game.blocksPassed} | HP: ${game.player.hp.toFixed(1)}`;
+}
+
+// Game loop
+let lastTime = 0;
+function gameLoop(timestamp) {
+  const dt = Math.min((timestamp - lastTime) / 1000, 0.05);
+  lastTime = timestamp;
+
+  update(dt);
+  draw();
+
+  requestAnimationFrame(gameLoop);
+}
+
+// Start
+document.getElementById('start-btn').addEventListener('click', () => {
+  document.getElementById('start-screen').classList.add('hidden');
+  initGame();
+});
+
+document.getElementById('restart-btn').addEventListener('click', () => {
+  document.getElementById('game-over-screen').classList.add('hidden');
+  initGame();
+});
+
+document.getElementById('win-restart-btn').addEventListener('click', () => {
+  document.getElementById('win-screen').classList.add('hidden');
+  initGame();
+});
+
+draw(); // Initial draw
+requestAnimationFrame(gameLoop);
+</script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+{
+  "slug": "sumerian-dairy-east",
+  "title": {
+    "en": "Butter, Cheese, and a Letter Home"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Butter, Cheese, and a Letter Home"
+      },
+      "subheading": {
+        "en": "Did ancient Sumer have dairy? Oh, yes — they had 20 kinds of cheese. Did they send migrants to South Asia? No — but they sent carnelian-hunters, and someone wrote back."
+      },
+      "stats": [
+        {
+          "value": "320K",
+          "label": {
+            "en": "Sheep in a single Sumerian royal herd (Ur III, ~2100 BCE)"
+          },
+          "color": "#d4a040"
+        },
+        {
+          "value": "20",
+          "label": {
+            "en": "Kinds of cheese listed in a Sumerian-Akkadian lexicon"
+          },
+          "color": "#2a7a6a"
+        },
+        {
+          "value": "0%",
+          "label": {
+            "en": "Sumerian DNA detected in ancient South Asian genomes"
+          },
+          "color": "#c0392b"
+        }
+      ],
+      "bridge": {
+        "en": "Cuneiform accountants tracked every sheep. They also tracked every ship from the east."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s1-clay\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#d4a040\"/><stop offset=\"100%\" stop-color=\"#a8741a\"/></linearGradient></defs><rect x=\"180\" y=\"110\" width=\"440\" height=\"280\" rx=\"20\" fill=\"url(#s1-clay)\" opacity=\"0.6\"/><rect x=\"180\" y=\"110\" width=\"440\" height=\"280\" rx=\"20\" fill=\"none\" stroke=\"#8b6914\" stroke-width=\"2\"/><text x=\"400\" y=\"170\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"28\" fill=\"#3a2815\" font-weight=\"bold\">SUMER</text><text x=\"400\" y=\"195\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#3a2815\" opacity=\"0.7\">c. 4500 — 1900 BCE</text><line x1=\"260\" y1=\"220\" x2=\"540\" y2=\"220\" stroke=\"#8b6914\" stroke-width=\"1\" opacity=\"0.5\"/><text x=\"400\" y=\"255\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a2815\">𒌓 ga = milk</text><text x=\"400\" y=\"278\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a2815\">𒉌𒉣 i₃-nun = ghee</text><text x=\"400\" y=\"301\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a2815\">ga-ar₃ = cheese</text><text x=\"400\" y=\"345\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#8b6914\" font-style=\"italic\">Evidence: 110,000+ cuneiform tablets</text><text x=\"400\" y=\"365\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#8b6914\" font-style=\"italic\">Earliest dairy residue: 7000 BCE</text><text x=\"400\" y=\"430\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">A story of bureaucrats, butter, and a distant coast called Meluhha</text></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "A Civilization Built on Sheep"
+      },
+      "body": {
+        "en": "Sumer was obsessed with counting its animals. The Drehem archive alone — 13,500 surviving tablets — tracked up to 77,000 sheep and goats moving through the royal redistribution center every year.\n\nOne Ur III document lists 347,394 sheep. A single shepherd looked after 200. Temple records name the breeds: fat-tailed sheep, wool sheep, grass-fattened sheep, long-fleece Amorite sheep. Sheep outnumbered goats roughly 5 to 1."
+      },
+      "quote": {
+        "en": "The Nanna temple alone claimed 39,600 cows, 126,000 bulls, 180,000 wild cows — 'all taken by Nisaba,' goddess of writing."
+      },
+      "attribution": { "en": "" },
+      "bridge": {
+        "en": "The sheep gave wool and meat. The cows gave something that needed a whole industry to preserve."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">Ur III livestock counts (c. 2100-2000 BCE)</text><rect x=\"80\" y=\"130\" width=\"640\" height=\"270\" rx=\"10\" fill=\"#f5efe0\" opacity=\"0.4\"/><rect x=\"120\" y=\"160\" width=\"200\" height=\"70\" rx=\"6\" fill=\"#d4a040\" opacity=\"0.2\"/><text x=\"220\" y=\"188\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"22\" fill=\"#8b6914\" font-weight=\"bold\">320,000</text><text x=\"220\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8b6914\">sheep · Ur royal herd</text><rect x=\"350\" y=\"160\" width=\"200\" height=\"70\" rx=\"6\" fill=\"#2a7a6a\" opacity=\"0.15\"/><text x=\"450\" y=\"188\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"22\" fill=\"#1e5a4a\" font-weight=\"bold\">74,533</text><text x=\"450\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e5a4a\">Girsu temple count</text><rect x=\"120\" y=\"250\" width=\"200\" height=\"70\" rx=\"6\" fill=\"#c0392b\" opacity=\"0.15\"/><text x=\"220\" y=\"278\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"22\" fill=\"#8b1a10\" font-weight=\"bold\">13,500</text><text x=\"220\" y=\"300\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8b1a10\">Drehem tablets</text><rect x=\"350\" y=\"250\" width=\"200\" height=\"70\" rx=\"6\" fill=\"#8b7355\" opacity=\"0.25\"/><text x=\"450\" y=\"278\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"22\" fill=\"#3a3028\" font-weight=\"bold\">5 : 1</text><text x=\"450\" y=\"300\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\">sheep to goats</text><rect x=\"580\" y=\"205\" width=\"130\" height=\"70\" rx=\"6\" fill=\"#8b6914\" opacity=\"0.15\"/><text x=\"645\" y=\"235\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"20\" fill=\"#8b6914\" font-weight=\"bold\">10%</text><text x=\"645\" y=\"255\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b6914\">annual loss</text><text x=\"645\" y=\"269\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b6914\">accepted by law</text><text x=\"400\" y=\"370\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">Bureaucracy on a scale never before attempted · every animal named, aged, weighed</text></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The 4,500-Year-Old Milking Scene"
+      },
+      "body": {
+        "en": "In 1924, Leonard Woolley unearthed a limestone frieze from the temple of Ninhursag at Tell al-'Ubaid. It dates to about 2500 BCE. It is the most detailed dairy scene from the ancient world.\n\nCalves leave the byre. Men milk the cows from behind — not the side. Calves are tied to their mothers' necks to keep both calm. Another man churns butter. Another strains it. Another pours it into storage jars. The whole sequence is there, 4,500 years ago."
+      },
+      "quote": {
+        "en": "By then, milk had been a Mesopotamian staple for four thousand years — Tell Sabi Abyad pots show dairy residue from 6400 BCE."
+      },
+      "attribution": { "en": "" },
+      "bridge": {
+        "en": "The Sumerians couldn't digest raw milk as adults. So they turned everything into cheese, butter, and ghee."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">Tell al-'Ubaid frieze · c. 2500 BCE · Temple of Ninhursag</text><rect x=\"60\" y=\"130\" width=\"680\" height=\"230\" rx=\"10\" fill=\"#d4a040\" opacity=\"0.12\"/><rect x=\"60\" y=\"130\" width=\"680\" height=\"230\" rx=\"10\" fill=\"none\" stroke=\"#8b6914\" stroke-width=\"1.5\"/><rect x=\"90\" y=\"170\" width=\"120\" height=\"150\" rx=\"6\" fill=\"#8b7355\" opacity=\"0.3\"/><text x=\"150\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a2815\" font-weight=\"bold\">1. The Byre</text><text x=\"150\" y=\"220\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\">Reed cattle pen</text><text x=\"150\" y=\"236\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\">Calves inside</text><rect x=\"230\" y=\"170\" width=\"120\" height=\"150\" rx=\"6\" fill=\"#8b7355\" opacity=\"0.3\"/><text x=\"290\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a2815\" font-weight=\"bold\">2. Milking</text><text x=\"290\" y=\"220\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\">Cow from behind</text><text x=\"290\" y=\"236\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\">Calf at her neck</text><rect x=\"370\" y=\"170\" width=\"120\" height=\"150\" rx=\"6\" fill=\"#8b7355\" opacity=\"0.3\"/><text x=\"430\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a2815\" font-weight=\"bold\">3. Churning</text><text x=\"430\" y=\"220\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\">Leather skin</text><text x=\"430\" y=\"236\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\">→ butter</text><rect x=\"510\" y=\"170\" width=\"120\" height=\"150\" rx=\"6\" fill=\"#8b7355\" opacity=\"0.3\"/><text x=\"570\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a2815\" font-weight=\"bold\">4. Straining</text><text x=\"570\" y=\"220\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\">Separating</text><text x=\"570\" y=\"236\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\">whey & curds</text><rect x=\"630\" y=\"170\" width=\"85\" height=\"150\" rx=\"6\" fill=\"#d4a040\" opacity=\"0.3\"/><text x=\"672\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8b6914\" font-weight=\"bold\">5. Storage</text><text x=\"672\" y=\"220\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b6914\">Sealed jars</text><text x=\"672\" y=\"236\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b6914\">for the temple</text><path d=\"M210 280 L230 280\" stroke=\"#3a2815\" stroke-width=\"1.5\"/><path d=\"M350 280 L370 280\" stroke=\"#3a2815\" stroke-width=\"1.5\"/><path d=\"M490 280 L510 280\" stroke=\"#3a2815\" stroke-width=\"1.5\"/><path d=\"M610 280 L630 280\" stroke=\"#3a2815\" stroke-width=\"1.5\"/><text x=\"400\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">Limestone · bitumen · copper · now in the Iraq Museum, Baghdad</text></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Twenty Kinds of Cheese"
+      },
+      "body": {
+        "en": "A Sumerian-Akkadian bilingual dictionary from around 1900 BCE lists twenty distinct varieties of cheese. White cheese. Rich cheese. Sharp cheese. Fresh cheese. Salt cheese.\n\nGhee got its own word — i₃-nun, 'princely fat.' Ruler Gudea of Lagash specifically received 'good cow's butter' while lesser lords had to make do with 'sheep's butter of second quality.' There was a class system for butter."
+      },
+      "quote": {
+        "en": "A Dumuzi hymn: 'My shepherd, make your milk sweet and thick. Fill my holy churn with honey cheese.'"
+      },
+      "attribution": { "en": "Inanna, from a Sumerian temple hymn, c. 2000 BCE" },
+      "bridge": {
+        "en": "The Sumerians weren't just herders. They were also inventors."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">The world's oldest cheese menu · Sumer, c. 1900 BCE</text><g transform=\"translate(400, 260)\"><circle cx=\"0\" cy=\"0\" r=\"130\" fill=\"#d4a040\" opacity=\"0.15\"/><circle cx=\"0\" cy=\"0\" r=\"95\" fill=\"#d4a040\" opacity=\"0.2\"/><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#d4a040\" opacity=\"0.4\"/><text x=\"0\" y=\"-5\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"30\" fill=\"#3a2815\" font-weight=\"bold\">20</text><text x=\"0\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a2815\">varieties</text></g><text x=\"100\" y=\"160\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.75\">• white cheese</text><text x=\"100\" y=\"190\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.75\">• sharp cheese</text><text x=\"100\" y=\"220\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.75\">• fresh cheese</text><text x=\"100\" y=\"250\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.75\">• salt cheese</text><text x=\"100\" y=\"280\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.75\">• rich cheese</text><text x=\"100\" y=\"310\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.75\">• honey cheese</text><text x=\"100\" y=\"340\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.75\">• ...fourteen more</text><text x=\"700\" y=\"160\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#8b6914\">i₃-nun = ghee</text><text x=\"700\" y=\"180\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b6914\" opacity=\"0.7\">'princely fat'</text><text x=\"700\" y=\"220\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#8b6914\">ga = milk</text><text x=\"700\" y=\"260\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#8b6914\">ga-ar₃ = cheese</text><text x=\"700\" y=\"300\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#8b6914\">ga-áb-kù-ga</text><text x=\"700\" y=\"318\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b6914\" opacity=\"0.7\">milk from pure cows</text><text x=\"400\" y=\"440\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">A bilingual lexicon, written as a reference for Akkadian scribes learning older Sumerian</text></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The World's First Engineered Animal"
+      },
+      "body": {
+        "en": "Sumer's elite did not ride horses. Horses did not arrive until later. They rode the kunga — a hybrid between a female donkey and a male Syrian wild ass.\n\nEvery kunga was sterile. Each one had to be produced on purpose. They were bred at Tell Brak in northern Syria and sold for six times the price of a donkey. Then in 2022, a DNA paper in Science Advances confirmed it: the kunga is the oldest known animal humans engineered. It predates the mule by 1,500 years."
+      },
+      "quote": {
+        "en": "Kings drove kungas into battle on the Standard of Ur — a century before the horse reached Mesopotamia."
+      },
+      "attribution": { "en": "" },
+      "bridge": {
+        "en": "Sumer bred, counted, churned, stored. But what did Sumer send east — and what came back?"
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">The Kunga · world's earliest engineered hybrid · c. 2600 BCE</text><rect x=\"100\" y=\"170\" width=\"180\" height=\"100\" rx=\"8\" fill=\"#8b7355\" opacity=\"0.3\"/><text x=\"190\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a2815\" font-weight=\"bold\">Female domestic</text><text x=\"190\" y=\"217\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a2815\" font-weight=\"bold\">donkey</text><text x=\"190\" y=\"244\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\" opacity=\"0.7\">Equus africanus asinus</text><text x=\"300\" y=\"225\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"28\" fill=\"#8b6914\">×</text><rect x=\"320\" y=\"170\" width=\"180\" height=\"100\" rx=\"8\" fill=\"#8b7355\" opacity=\"0.3\"/><text x=\"410\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a2815\" font-weight=\"bold\">Male Syrian</text><text x=\"410\" y=\"217\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a2815\" font-weight=\"bold\">wild ass</text><text x=\"410\" y=\"244\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\" opacity=\"0.7\">(now extinct, 1927)</text><text x=\"530\" y=\"225\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"24\" fill=\"#8b6914\">→</text><rect x=\"555\" y=\"170\" width=\"170\" height=\"100\" rx=\"8\" fill=\"#d4a040\" opacity=\"0.35\"/><text x=\"640\" y=\"200\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"18\" fill=\"#3a2815\" font-weight=\"bold\">KUNGA</text><text x=\"640\" y=\"223\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a2815\">sterile · fast · strong</text><text x=\"640\" y=\"245\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a2815\" opacity=\"0.7\">6× a donkey's price</text><rect x=\"150\" y=\"310\" width=\"500\" height=\"70\" rx=\"8\" fill=\"#c0392b\" opacity=\"0.1\"/><text x=\"400\" y=\"335\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#8b1a10\" font-weight=\"bold\">Bred at Tell Brak (ancient Nagar) in northern Syria</text><text x=\"400\" y=\"355\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8b1a10\">Confirmed by Bennett et al. 2022, Science Advances (DNA from Umm el-Marra burials)</text><text x=\"400\" y=\"370\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8b1a10\">Predates the mule by 1,500 years</text></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Meluhha — The Sumerian Word for India"
+      },
+      "body": {
+        "en": "Sargon of Akkad boasted in 2334 BCE that 'ships from Meluhha' tied up at his quay. Gudea of Lagash bought carnelian and lapis lazuli from Meluhha. Naram-Sin fought rebels who included 'a man of Meluhha.'\n\nWhere was Meluhha? The scholarly consensus — reached through carnelian sourcing, seal parallels, and the Indus-style weights found at Ur — is that Meluhha was the Indus Valley Civilization. Modern Pakistan and north-western India, three thousand kilometres away by sea."
+      },
+      "quote": {
+        "en": "Asko Parpola suggests 'Meluhha' itself is a Dravidian loanword — mel-akam, 'highland country.'"
+      },
+      "attribution": { "en": "" },
+      "bridge": {
+        "en": "The proof isn't just in words. It is in the beads and seals still pulled from the desert."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">The Gulf trade corridor · c. 2500-1900 BCE</text><rect x=\"60\" y=\"200\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#c0392b\" opacity=\"0.2\"/><text x=\"125\" y=\"230\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#8b1a10\" font-weight=\"bold\">SUMER</text><text x=\"125\" y=\"253\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b1a10\">Ur · Lagash</text><text x=\"125\" y=\"270\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b1a10\">textiles · grain</text><text x=\"125\" y=\"284\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b1a10\">silver · oil</text><path d=\"M195 245 L280 245\" stroke=\"#8b6914\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/><rect x=\"285\" y=\"210\" width=\"110\" height=\"75\" rx=\"6\" fill=\"#d4a040\" opacity=\"0.3\"/><text x=\"340\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8b6914\" font-weight=\"bold\">DILMUN</text><text x=\"340\" y=\"253\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#8b6914\">(Bahrain)</text><text x=\"340\" y=\"269\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#8b6914\">entrepôt</text><path d=\"M400 245 L470 245\" stroke=\"#8b6914\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/><rect x=\"475\" y=\"210\" width=\"110\" height=\"75\" rx=\"6\" fill=\"#d4a040\" opacity=\"0.3\"/><text x=\"530\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8b6914\" font-weight=\"bold\">MAGAN</text><text x=\"530\" y=\"253\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#8b6914\">(Oman)</text><text x=\"530\" y=\"269\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#8b6914\">copper · diorite</text><path d=\"M590 245 L645 245\" stroke=\"#8b6914\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/><rect x=\"650\" y=\"200\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#2a7a6a\" opacity=\"0.2\"/><text x=\"695\" y=\"228\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#1e5a4a\" font-weight=\"bold\">MELUHHA</text><text x=\"695\" y=\"248\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e5a4a\">(Indus Valley)</text><text x=\"695\" y=\"263\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e5a4a\">carnelian · lapis</text><text x=\"695\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1e5a4a\">ivory · gold dust</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.6\">Mesopotamia</text><text x=\"695\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.6\">South Asia</text><text x=\"400\" y=\"370\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">~3,000 km sea route · Sargon 2334 BCE · Gudea ~2100 BCE · Indus script seals · Harappan weights</text></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Carnelian From Gujarat in the King's Tomb"
+      },
+      "body": {
+        "en": "At the Royal Cemetery of Ur — the one full of gold helmets and sacrificed servants — archaeologists pulled out etched carnelian beads. Kenoyer's isotope work proved they came from the Indus.\n\nTwenty-plus Indus-style seals have been found in Mesopotamian cities. Twenty-four haematite weights of Mesopotamian type turned up at Mohenjo-daro. An Indus-style seal at Ur shows a unicorn reading a tablet. Someone in Gujarat was making objects to be buried in Iraq."
+      },
+      "quote": {
+        "en": "At Guabba, near Girsu, there was an entire 'Meluhha village' — a neighbourhood of expat Indus traders living in Sumer."
+      },
+      "attribution": { "en": "" },
+      "bridge": {
+        "en": "Living among foreigners, they needed someone who spoke their language."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">What moved between the two civilizations</text><rect x=\"60\" y=\"140\" width=\"320\" height=\"260\" rx=\"10\" fill=\"#c0392b\" opacity=\"0.08\"/><text x=\"220\" y=\"170\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#8b1a10\" font-weight=\"bold\">FROM SUMER</text><text x=\"80\" y=\"205\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ textiles & wool</text><text x=\"80\" y=\"230\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ barley & grain</text><text x=\"80\" y=\"255\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ silver bars</text><text x=\"80\" y=\"280\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ sesame & perfumed oils</text><text x=\"80\" y=\"305\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ stone weights</text><text x=\"80\" y=\"330\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ bitumen</text><text x=\"80\" y=\"370\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b1a10\" opacity=\"0.7\" font-style=\"italic\">Little survives archaeologically</text><text x=\"80\" y=\"386\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b1a10\" opacity=\"0.7\" font-style=\"italic\">(textiles rot in damp monsoon)</text><rect x=\"420\" y=\"140\" width=\"320\" height=\"260\" rx=\"10\" fill=\"#2a7a6a\" opacity=\"0.08\"/><text x=\"580\" y=\"170\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#1e5a4a\" font-weight=\"bold\">FROM MELUHHA</text><text x=\"440\" y=\"205\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ carnelian beads (Gujarat)</text><text x=\"440\" y=\"230\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ lapis lazuli (Afghanistan)</text><text x=\"440\" y=\"255\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ ivory & elephant bone</text><text x=\"440\" y=\"280\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ gold dust</text><text x=\"440\" y=\"305\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ hardwoods (teak, sissoo)</text><text x=\"440\" y=\"330\" text-anchor=\"start\" font-family=\"Georgia,serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.8\">→ 20+ Indus seals</text><text x=\"440\" y=\"370\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e5a4a\" opacity=\"0.7\" font-style=\"italic\">Etched carnelian found in</text><text x=\"440\" y=\"386\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e5a4a\" opacity=\"0.7\" font-style=\"italic\">Ur Royal Cemetery, 2600-2450 BCE</text><path d=\"M380 270 L420 270\" stroke=\"#8b6914\" stroke-width=\"2\" stroke-dasharray=\"2 2\"/></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Interpreter of the Meluhhan Language"
+      },
+      "body": {
+        "en": "One tiny cylinder seal, carved in Akkad around 2020 BCE, carries the most astonishing single line of evidence for the whole trade. It reads: Shu-ilishu, eme-bal Meluhha. Shu-ilishu, interpreter of the Meluhhan language.\n\nWhich means there was a Meluhhan language. It was different enough from Sumerian and Akkadian that you needed a professional translator. And Shu-ilishu had a good enough living to commission his own seal."
+      },
+      "quote": {
+        "en": "The Indus script remains undeciphered. But somewhere in a temple vault, a man named Shu-ilishu once spoke it fluently."
+      },
+      "attribution": { "en": "" },
+      "bridge": {
+        "en": "So were the Meluhhans relatives of the Sumerians, or only customers?"
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">Shu-ilishu cylinder seal · c. 2020 BCE · Louvre Museum</text><rect x=\"230\" y=\"150\" width=\"340\" height=\"190\" rx=\"95\" fill=\"#8b7355\" opacity=\"0.35\"/><rect x=\"230\" y=\"150\" width=\"340\" height=\"190\" rx=\"95\" fill=\"none\" stroke=\"#3a2815\" stroke-width=\"1.5\" opacity=\"0.5\"/><text x=\"400\" y=\"210\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#3a2815\" font-style=\"italic\" opacity=\"0.8\">su-i-li-su</text><text x=\"400\" y=\"238\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#3a2815\" font-style=\"italic\" opacity=\"0.8\">eme-bal</text><text x=\"400\" y=\"266\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#3a2815\" font-style=\"italic\" opacity=\"0.8\">me-luh-ha</text><line x1=\"280\" y1=\"285\" x2=\"520\" y2=\"285\" stroke=\"#3a2815\" stroke-width=\"1\" opacity=\"0.3\"/><text x=\"400\" y=\"308\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a2815\" opacity=\"0.7\">'Shu-ilishu, translator of the Meluhhan tongue'</text><rect x=\"120\" y=\"380\" width=\"560\" height=\"75\" rx=\"8\" fill=\"#d4a040\" opacity=\"0.12\"/><text x=\"400\" y=\"408\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\">The Meluhhan language was unintelligible to Sumerian-speakers.</text><text x=\"400\" y=\"428\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\">It was common enough that Akkad needed dedicated translators.</text><text x=\"400\" y=\"448\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" font-style=\"italic\" opacity=\"0.7\">It may have been an early Dravidian language. We still don't know.</text></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The DNA Verdict"
+      },
+      "body": {
+        "en": "In 2019, two papers in Science and Cell sequenced the first Harappan genome — a woman from Rakhigarhi, buried around 2500 BCE — and 523 other ancient individuals across South and Central Asia.\n\nThe result: 73% of her ancestry was Iranian-related, but from a lineage that split from Mesopotamian farmers before farming even existed, more than 10,000 years ago. No Sumerian migration into South Asia. No Harappan migration into Mesopotamia either. The two civilizations traded. They did not merge."
+      },
+      "quote": {
+        "en": "The carnelian travelled. The grain travelled. The translators travelled. The genes, largely, did not."
+      },
+      "attribution": { "en": "Narasimhan et al. 2019; Shinde et al. 2019" },
+      "bridge": {
+        "en": "And yet there is one quiet exception — a Sumerian community living far, far from home."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">What ancient DNA actually shows · Rakhigarhi burial I6113</text><rect x=\"120\" y=\"130\" width=\"260\" height=\"260\" rx=\"12\" fill=\"#2a7a6a\" opacity=\"0.1\"/><text x=\"250\" y=\"160\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#1e5a4a\" font-weight=\"bold\">Harappan woman</text><text x=\"250\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e5a4a\">c. 2500 BCE</text><circle cx=\"250\" cy=\"270\" r=\"85\" fill=\"none\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.5\"/><path d=\"M 250 270 L 250 185 A 85 85 0 0 1 327 300 Z\" fill=\"#d4a040\" opacity=\"0.7\"/><path d=\"M 250 270 L 327 300 A 85 85 0 0 1 250 355 A 85 85 0 0 1 250 185 Z\" fill=\"#2a7a6a\" opacity=\"0.6\"/><text x=\"285\" y=\"230\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"20\" fill=\"#3a2815\" font-weight=\"bold\">73%</text><text x=\"210\" y=\"300\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"18\" fill=\"#1e5a4a\" font-weight=\"bold\">27%</text><text x=\"250\" y=\"378\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#8b6914\">Iranian-HG related (yellow)</text><text x=\"250\" y=\"393\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1e5a4a\">South Asian HG (green)</text><rect x=\"420\" y=\"130\" width=\"270\" height=\"260\" rx=\"12\" fill=\"#c0392b\" opacity=\"0.1\"/><text x=\"555\" y=\"160\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#8b1a10\" font-weight=\"bold\">Sumerian ancestry?</text><text x=\"435\" y=\"200\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\">The Iranian lineage in Harappans</text><text x=\"435\" y=\"218\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\">split from the lineage that later</text><text x=\"435\" y=\"236\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\">became Mesopotamian farmers</text><text x=\"435\" y=\"254\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" font-weight=\"bold\">more than 10,000 years ago —</text><text x=\"435\" y=\"272\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" font-weight=\"bold\">before anyone was a farmer.</text><text x=\"435\" y=\"305\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.8\">No steppe DNA yet. No Akkadian</text><text x=\"435\" y=\"323\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.8\">DNA. No Sumerian-specific</text><text x=\"435\" y=\"341\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.8\">signal at all.</text><text x=\"555\" y=\"375\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#8b1a10\" font-weight=\"bold\" font-style=\"italic\">Verdict: trade, not migration.</text></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "summary",
+      "heading": {
+        "en": "A Letter Home"
+      },
+      "quote": {
+        "en": "Ancient Sumer had twenty cheeses, three hundred thousand sheep, and a translator at the dock who could speak to the foreigners from the east. What Sumer sent east was barley, silver, and civilization's first receipts. What came back was carnelian, ivory — and four thousand years later, the certainty that those two great civilizations never mixed their blood, only their goods."
+      },
+      "attribution": { "en": "" },
+      "body": {
+        "en": "The dairy is real. Tell al-'Ubaid's milking frieze, the twenty-cheese lexicon, the 320,000 sheep of the Ur royal herd, the lipid residues from 7000 BCE — Sumer had one of the oldest and deepest dairy economies in human history.\n\nThe southeastern trade is real too. Meluhha, Dilmun, Magan — Sumer's ships reached the Indus and loaded up carnelian from Gujarat. Harappan traders lived at Guabba. An Akkadian interpreter carved his title on his seal.\n\nBut the migration people sometimes imagine — Sumerians marching east into India, seeding Dravidian language, founding the Harappans — is not what the DNA says. The peoples were already different when farming began. What Sumer gave Asia was dairy technology, bureaucracy, and the first proof of long-distance trade. What Asia gave Sumer was the realisation that they were not alone."
+      },
+      "cards": [
+        {
+          "title": { "en": "Dairy: yes" },
+          "body": { "en": "Butter, ghee, twenty cheeses, temple rations, the world's oldest milking scene, 7,000-year-old lipid residues in pottery." }
+        },
+        {
+          "title": { "en": "Trade: yes" },
+          "body": { "en": "Carnelian from Gujarat in Ur's royal tombs. Indus seals in Sumerian cities. A translator's seal. A 'Meluhha village' near Girsu." }
+        },
+        {
+          "title": { "en": "Migration: no" },
+          "body": { "en": "Ancient DNA (Narasimhan, Shinde, 2019) rules out Sumerian gene flow into South Asia. The lineages diverged before farming." }
+        }
+      ]
+    }
+  ]
+}

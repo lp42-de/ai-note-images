@@ -1,0 +1,256 @@
+{
+  "slug": "lock-down-digital-life",
+  "title": {
+    "en": "Lock Down Your Digital Life"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Lock Down Your Digital Life"
+      },
+      "subheading": {
+        "en": "Your password is probably terrible. Let's fix that -- and everything else."
+      },
+      "bridge": {
+        "en": "Let's start with the uncomfortable truth..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='50' fill='#dc2626' opacity='0.04'/><circle cx='0' cy='0' r='35' fill='#dc2626' opacity='0.06'/><g transform='translate(-20,-22)'><rect x='0' y='0' width='40' height='34' rx='5' fill='none' stroke='#dc2626' stroke-width='2.5'/><path d='M8,0 L8,-10 C8,-17 14,-22 20,-22 C26,-22 32,-17 32,-10 L32,0' fill='none' stroke='#dc2626' stroke-width='2.5' stroke-linecap='round'/><circle cx='20' cy='14' r='4' fill='#dc2626'/><line x1='20' y1='18' x2='20' y2='24' stroke='#dc2626' stroke-width='2.5' stroke-linecap='round'/></g></g><text x='170' y='165' fill='#374151' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>Your password is probably terrible.</text><text x='170' y='185' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>Let's fix that.</text><g fill='#dc2626' opacity='0.15'><circle cx='55' cy='50' r='3'/><circle cx='285' cy='55' r='4'/><circle cx='50' cy='190' r='3'/><circle cx='290' cy='185' r='3'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The Password Problem"
+      },
+      "quote": {
+        "en": "The most common passwords in 2025: 123456, password, qwerty, iloveyou. A hacker cracks these in under one second."
+      },
+      "attribution": {
+        "en": "NordPass annual password report"
+      },
+      "body": {
+        "en": "Here's a game: guess how long it takes a computer to crack these passwords.\n\n\"password123\" -- less than 1 second. \"yourname2008\" -- about 3 minutes. \"iloveyou\" -- instant. Your pet's name + your birthday? Maybe an hour. A random 8-character password with numbers and symbols? About 7 hours.\n\nNow guess what most teens use: some variation of their name, birthday, pet, or favorite thing, reused across every account. That means if ONE account gets breached -- and breaches happen constantly -- every account with that password is compromised.\n\nThe fix isn't about making your password more complicated with weird symbols. It's about making it longer. A 16-character passphrase is exponentially harder to crack than a 10-character password with symbols. Length beats complexity. Every time."
+      },
+      "bridge": {
+        "en": "So what does a good password actually look like?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>HOW FAST THEY CRACK</text><g transform='translate(40,48)'><g><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.15'/><text x='10' y='17' fill='#374151' font-size='8' font-family='sans-serif'>password123</text><text x='250' y='17' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700' text-anchor='end'>instant</text></g><g transform='translate(0,32)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.12'/><text x='10' y='17' fill='#374151' font-size='8' font-family='sans-serif'>yourname2008</text><text x='250' y='17' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700' text-anchor='end'>3 minutes</text></g><g transform='translate(0,64)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.08'/><text x='10' y='17' fill='#374151' font-size='8' font-family='sans-serif'>R@ndom8ch!</text><text x='250' y='17' fill='#eab308' font-size='8' font-family='sans-serif' font-weight='700' text-anchor='end'>7 hours</text></g><g transform='translate(0,96)'><rect width='260' height='26' rx='5' fill='#16a34a' opacity='0.08'/><text x='10' y='17' fill='#374151' font-size='8' font-family='sans-serif'>correct-horse-battery-staple</text><text x='250' y='17' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700' text-anchor='end'>550 years</text></g></g><g transform='translate(40,180)'><rect width='260' height='28' rx='4' fill='#16a34a' opacity='0.06'/><text x='130' y='12' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>Length beats complexity.</text><text x='130' y='24' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>16 characters > 10 characters with symbols.</text></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Build a Passphrase, Not a Password"
+      },
+      "quote": {
+        "en": "A passphrase you can remember is stronger than a password you can't. Four random words beats P@55w0rd! every time."
+      },
+      "attribution": {
+        "en": "NIST password guidelines"
+      },
+      "body": {
+        "en": "The best password is one that's long, random, and easy for YOU to remember but impossible for a computer to guess.\n\nThe trick: pick four random, unrelated words and string them together. \"purple-giraffe-telescope-pancake\" is 34 characters long and would take a supercomputer centuries to crack. You can picture it in your head: a purple giraffe looking through a telescope at a pancake. Done.\n\nRules for passphrases:\n- At least 4 words, ideally 5+\n- Truly random -- not a song lyric, book quote, or common phrase\n- Add a number or symbol somewhere if the site requires it\n- NEVER reuse the same passphrase on two accounts\n\nFor your most important accounts (email, banking, school), make each passphrase unique. For everything else, use a password manager -- which brings us to the real solution."
+      },
+      "bridge": {
+        "en": "Because remembering 50 unique passphrases is impossible. That's where this comes in..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>PASSPHRASE vs PASSWORD</text><g transform='translate(40,50)'><rect width='260' height='50' rx='8' fill='#dc2626' opacity='0.06' stroke='#dc2626' stroke-width='1.5'/><text x='15' y='20' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Old way:</text><text x='15' y='38' fill='#374151' font-size='10' font-family='monospace'>P@55w0rd!</text><text x='200' y='38' fill='#dc2626' font-size='8' font-family='sans-serif' text-anchor='end'>9 chars, hours to crack</text></g><g transform='translate(40,115)'><rect width='260' height='50' rx='8' fill='#16a34a' opacity='0.06' stroke='#16a34a' stroke-width='1.5'/><text x='15' y='20' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='600'>Better way:</text><text x='15' y='38' fill='#374151' font-size='9' font-family='monospace'>purple-giraffe-telescope-pancake</text></g><g transform='translate(40,178)'><rect width='260' height='28' rx='4' fill='#16a34a' opacity='0.06'/><text x='130' y='12' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>34 chars. Centuries to crack.</text><text x='130' y='24' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>And you can picture it in your head.</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Password Managers: Your Digital Vault"
+      },
+      "quote": {
+        "en": "You only need to remember one password. The manager remembers the other 200."
+      },
+      "attribution": {
+        "en": "Cybersecurity best practice"
+      },
+      "body": {
+        "en": "A password manager generates, stores, and auto-fills unique, ultra-strong passwords for every account you have. You unlock the vault with one master passphrase. That's the only password you need to remember.\n\nFree options that work great:\n- Apple Keychain: Built into every iPhone and Mac. Syncs automatically. If you're in the Apple ecosystem, this is the easiest option.\n- Bitwarden: Free, open-source, works on every device and browser. The go-to recommendation from security experts.\n\nPaid options if you want more:\n- 1Password: Clean interface, family sharing, travel mode (hides sensitive vaults at borders). About $3/month.\n\nTo start: Pick one. Download it. Let it generate a new, unique password every time you create or update an account. Within a month, every password you have will be unique and uncrackable. You'll never type a password again."
+      },
+      "bridge": {
+        "en": "Strong passwords aren't enough by themselves, though..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR PASSWORD MANAGER</text><g transform='translate(40,50)'><g><rect width='80' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='40' y='25' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Apple</text><text x='40' y='38' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Keychain</text><text x='40' y='55' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Free</text></g><g transform='translate(90,0)'><rect width='80' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='40' y='25' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Bitwarden</text><text x='40' y='42' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Free</text><text x='40' y='55' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>All devices</text></g><g transform='translate(180,0)'><rect width='80' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='40' y='25' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>1Password</text><text x='40' y='42' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>$3/mo</text><text x='40' y='55' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Family sharing</text></g></g><g transform='translate(40,138)'><rect width='260' height='55' rx='8' fill='#16a34a' opacity='0.05'/><text x='130' y='16' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>How it works:</text><text x='130' y='32' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>1. Remember ONE master passphrase</text><text x='130' y='46' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>2. The manager handles the other 200</text></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Two-Factor Authentication: Your Second Lock"
+      },
+      "quote": {
+        "en": "A password is the lock on your door. 2FA is the deadbolt. Use both."
+      },
+      "attribution": {
+        "en": "Cybersecurity principle"
+      },
+      "body": {
+        "en": "Two-factor authentication (2FA) means that even if someone steals your password, they still can't get in without a second piece of proof -- usually a code from your phone.\n\nThree types, ranked by security:\n\n1. Authenticator app (best): Google Authenticator, Authy, or your password manager's built-in 2FA. Generates a new 6-digit code every 30 seconds. Can't be intercepted.\n\n2. SMS text code (okay): A code texted to your phone. Better than nothing, but hackable -- attackers can hijack your phone number through SIM-swapping.\n\n3. Email code (weakest): If someone has your email password, this is useless.\n\nTurn on 2FA right now for: your email (this is the master key to everything), Instagram, TikTok, Snapchat, and any account with financial info. Use an authenticator app wherever possible. SMS as a backup."
+      },
+      "bridge": {
+        "en": "Now let's lock down the apps you use every day..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>2FA: RANKED BY SECURITY</text><g transform='translate(40,50)'><g><rect width='260' height='40' rx='6' fill='#16a34a' opacity='0.08' stroke='#16a34a' stroke-width='1.5'/><circle cx='18' cy='20' r='11' fill='#16a34a' opacity='0.15'/><text x='18' y='24' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>1</text><text x='38' y='16' fill='#374151' font-size='9' font-family='sans-serif' font-weight='700'>Authenticator app</text><text x='38' y='30' fill='#16a34a' font-size='8' font-family='sans-serif'>Best. New code every 30s. Can't be intercepted.</text></g><g transform='translate(0,48)'><rect width='260' height='40' rx='6' fill='#eab308' opacity='0.06' stroke='#eab308' stroke-width='1.5'/><circle cx='18' cy='20' r='11' fill='#eab308' opacity='0.15'/><text x='18' y='24' fill='#a16207' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>2</text><text x='38' y='16' fill='#374151' font-size='9' font-family='sans-serif' font-weight='700'>SMS text code</text><text x='38' y='30' fill='#a16207' font-size='8' font-family='sans-serif'>Okay. Better than nothing. Hackable via SIM-swap.</text></g><g transform='translate(0,96)'><rect width='260' height='40' rx='6' fill='#dc2626' opacity='0.06' stroke='#dc2626' stroke-width='1.5'/><circle cx='18' cy='20' r='11' fill='#dc2626' opacity='0.15'/><text x='18' y='24' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>3</text><text x='38' y='16' fill='#374151' font-size='9' font-family='sans-serif' font-weight='700'>Email code</text><text x='38' y='30' fill='#dc2626' font-size='8' font-family='sans-serif'>Weakest. Useless if email is compromised.</text></g></g><g transform='translate(40,198)'><text x='130' y='0' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Turn on 2FA NOW for: email, Instagram, TikTok, Snapchat</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Privacy Settings: Platform by Platform"
+      },
+      "quote": {
+        "en": "Every platform defaults to maximum exposure. You have to opt INTO privacy, not out."
+      },
+      "attribution": {
+        "en": "Digital privacy reality"
+      },
+      "body": {
+        "en": "Every social media platform ships with settings optimized for THEIR benefit, not yours. Here's your fix:\n\nInstagram: Settings > Privacy > Private Account ON. Turn off Activity Status. Under Interactions > Comments, limit to people you follow. Under Interactions > Tags, set to manual approval.\n\nTikTok: Settings > Privacy > Private Account ON. Disable downloads, duets, and stitches from strangers. Turn off \"Suggest your account to others.\" Set comments to friends only.\n\nSnapchat: Settings > Privacy > Contact Me > Friends Only. See My Location > Ghost Mode ON. See Me in Quick Add > OFF.\n\nAll platforms: Go through your followers list right now. Remove anyone you don't actually know. A big follower count isn't worth a stranger having access to your life."
+      },
+      "bridge": {
+        "en": "Your apps are watching too -- even when you're not using them..."
+      },
+      "cards": [
+        {
+          "title": { "en": "Instagram" },
+          "body": { "en": "Private account ON. Activity Status OFF. Comments limited to followers. Tags set to manual approval." }
+        },
+        {
+          "title": { "en": "TikTok" },
+          "body": { "en": "Private ON. Disable downloads/duets/stitches from strangers. Turn off account suggestions. Friends-only comments." }
+        },
+        {
+          "title": { "en": "Snapchat" },
+          "body": { "en": "Contact Me: Friends Only. Ghost Mode ON. Quick Add OFF." }
+        },
+        {
+          "title": { "en": "All platforms" },
+          "body": { "en": "Audit your followers. Remove anyone you don't actually know. A big count isn't worth a stranger watching your life." }
+        }
+      ],
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>LOCK EACH PLATFORM</text><g transform='translate(40,45)'><g><rect width='260' height='50' rx='6' fill='#dc2626' opacity='0.05'/><text x='10' y='16' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>Instagram</text><text x='10' y='32' fill='#374151' font-size='7' font-family='sans-serif'>Private ON, Activity Status OFF, Tags manual</text><text x='10' y='44' fill='#6b7280' font-size='7' font-family='sans-serif'>Settings > Privacy</text></g><g transform='translate(0,56)'><rect width='260' height='50' rx='6' fill='#dc2626' opacity='0.05'/><text x='10' y='16' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>TikTok</text><text x='10' y='32' fill='#374151' font-size='7' font-family='sans-serif'>Private ON, downloads OFF, suggest OFF</text><text x='10' y='44' fill='#6b7280' font-size='7' font-family='sans-serif'>Settings > Privacy</text></g><g transform='translate(0,112)'><rect width='260' height='50' rx='6' fill='#dc2626' opacity='0.05'/><text x='10' y='16' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>Snapchat</text><text x='10' y='32' fill='#374151' font-size='7' font-family='sans-serif'>Friends Only, Ghost Mode ON, Quick Add OFF</text><text x='10' y='44' fill='#6b7280' font-size='7' font-family='sans-serif'>Settings > Privacy</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Which Apps Are Spying on You?"
+      },
+      "quote": {
+        "en": "That flashlight app doesn't need access to your contacts, camera, and microphone. So why does it have it?"
+      },
+      "attribution": {
+        "en": "App permission audit"
+      },
+      "body": {
+        "en": "Apps request permissions they don't need, and most people tap \"Allow\" without thinking. Time to review.\n\niPhone: Settings > Privacy & Security. Tap through each category: Camera, Microphone, Contacts, Photos, Location. For each app, ask: does this app NEED this to work? A photo editing app needs camera access. A calculator does not.\n\nAndroid: Settings > Apps > [App Name] > Permissions. Same drill.\n\nKey rules:\n- Camera + Microphone: Only apps that actively use them (video calling, camera apps). Revoke from everything else.\n- Contacts: Almost no app genuinely needs your contacts. This is how they harvest your friends' data.\n- Photos: Grant \"Selected Photos\" access instead of \"All Photos\" when available.\n- Location: We covered this in depth already -- default to \"While Using\" or \"Never.\"\n\nDo this once. Then revisit every time you install something new."
+      },
+      "bridge": {
+        "en": "There's one more hidden risk most people ignore..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>APP PERMISSIONS CHECK</text><g transform='translate(40,48)'><g><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><text x='10' y='16' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Camera</text><text x='10' y='30' fill='#6b7280' font-size='7' font-family='sans-serif'>Only video/photo apps</text></g><g transform='translate(135,0)'><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><text x='10' y='16' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Microphone</text><text x='10' y='30' fill='#6b7280' font-size='7' font-family='sans-serif'>Only calling/recording</text></g><g transform='translate(0,46)'><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><text x='10' y='16' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Contacts</text><text x='10' y='30' fill='#dc2626' font-size='7' font-family='sans-serif'>Almost nothing needs this</text></g><g transform='translate(135,46)'><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><text x='10' y='16' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Photos</text><text x='10' y='30' fill='#6b7280' font-size='7' font-family='sans-serif'>Use \"Selected\" not \"All\"</text></g><g transform='translate(0,92)'><rect width='260' height='38' rx='6' fill='#dc2626' opacity='0.06'/><text x='10' y='16' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Location</text><text x='10' y='30' fill='#6b7280' font-size='7' font-family='sans-serif'>Default to \"While Using\" or \"Never\" (see deck #1)</text></g></g><g transform='translate(40,192)'><rect width='260' height='20' rx='4' fill='#dc2626' opacity='0.04'/><text x='130' y='14' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Settings > Privacy > review each category</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Public Wi-Fi and Phishing"
+      },
+      "quote": {
+        "en": "Free Wi-Fi is not free. You're paying with your data."
+      },
+      "attribution": {
+        "en": "Network security principle"
+      },
+      "body": {
+        "en": "Two more threats to know about:\n\nPublic Wi-Fi: When you connect to \"Starbucks_WiFi\" or \"Airport_Free,\" anyone on that network can potentially see your unencrypted traffic. Don't log into banking, email, or anything with a password on public Wi-Fi unless you're using a VPN. If you must, use your phone's cellular data instead -- it's encrypted by default.\n\nPhishing: Fake emails and texts that look like they're from Instagram, your bank, or Apple. \"Your account has been compromised -- click here to secure it.\" The link goes to a fake login page that steals your real password.\n\nHow to spot phishing:\n- Check the sender's actual email address (not just the display name)\n- Hover over links before clicking -- does the URL match the real site?\n- Urgent language (\"ACT NOW or lose access\") is almost always a scam\n- Real companies never ask for your password via email\n- When in doubt, go directly to the app or website -- never click the link"
+      },
+      "bridge": {
+        "en": "Let's put all of this into a routine you can actually maintain..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>TWO HIDDEN THREATS</text><g transform='translate(40,50)'><rect width='260' height='70' rx='8' fill='#dc2626' opacity='0.05'/><text x='15' y='18' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>Public Wi-Fi</text><text x='15' y='35' fill='#374151' font-size='8' font-family='sans-serif'>Anyone on the network can see your traffic</text><text x='15' y='50' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='600'>Fix: Use cellular data or a VPN for sensitive logins</text><text x='15' y='63' fill='#6b7280' font-size='7' font-family='sans-serif'>Never log into banking or email on public Wi-Fi</text></g><g transform='translate(40,135)'><rect width='260' height='70' rx='8' fill='#dc2626' opacity='0.05'/><text x='15' y='18' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>Phishing</text><text x='15' y='35' fill='#374151' font-size='8' font-family='sans-serif'>Fake emails/texts mimicking real companies</text><text x='15' y='50' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='600'>Fix: Check sender address, hover links, never click</text><text x='15' y='63' fill='#6b7280' font-size='7' font-family='sans-serif'>\"ACT NOW\" = almost always a scam</text></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Your Quarterly Digital Hygiene Routine"
+      },
+      "quote": {
+        "en": "Digital hygiene is like dental hygiene. It's not exciting, but skipping it has consequences."
+      },
+      "attribution": {
+        "en": "Cybersecurity practice"
+      },
+      "body": {
+        "en": "Set a calendar reminder for the first of every quarter (January, April, July, October). Spend 15 minutes:\n\n1. Password check: Open your password manager. Look for reused or weak passwords. Update the worst ones.\n2. 2FA check: Make sure authenticator app is still active on email, social media, and financial accounts.\n3. Privacy settings: Open Instagram, TikTok, Snapchat. Confirm private account is still on. Review any new settings.\n4. App permissions: Scroll through camera, microphone, contacts, location access. Revoke anything that's drifted.\n5. Followers audit: Remove accounts you don't recognize. Unfollow accounts that make you feel worse about yourself.\n6. Software updates: Update your phone's OS and all apps. Security patches close known vulnerabilities.\n\nFifteen minutes, four times a year. That's one hour total to keep your digital life locked down."
+      },
+      "bridge": {
+        "en": "You built something important today..."
+      },
+      "cards": [
+        {
+          "title": { "en": "Password check" },
+          "body": { "en": "Open your manager. Find reused or weak passwords. Update the worst 3-5. Takes 5 minutes." }
+        },
+        {
+          "title": { "en": "2FA + privacy settings" },
+          "body": { "en": "Confirm 2FA is active. Check private account settings. Review new platform options." }
+        },
+        {
+          "title": { "en": "App permissions" },
+          "body": { "en": "Camera, mic, contacts, location. Revoke anything that drifted. 3 minutes." }
+        },
+        {
+          "title": { "en": "Followers + updates" },
+          "body": { "en": "Remove unknown followers. Update phone OS and apps. Security patches close known holes." }
+        }
+      ],
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>QUARTERLY CHECK: 15 MINUTES</text><g transform='translate(40,48)'><g><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.06'/><rect x='8' y='4' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Password check (reused/weak?)</text></g><g transform='translate(0,30)'><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.06'/><rect x='8' y='4' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='17' fill='#374151' font-size='9' font-family='sans-serif'>2FA still active on key accounts?</text></g><g transform='translate(0,60)'><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.06'/><rect x='8' y='4' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Privacy settings still locked?</text></g><g transform='translate(0,90)'><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.06'/><rect x='8' y='4' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='17' fill='#374151' font-size='9' font-family='sans-serif'>App permissions audit</text></g><g transform='translate(0,120)'><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.06'/><rect x='8' y='4' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Followers clean + software updates</text></g></g><g transform='translate(40,195)'><rect width='260' height='18' rx='4' fill='#16a34a' opacity='0.06'/><text x='130' y='13' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>1 hour per year. Your entire digital life stays locked.</text></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Your Digital Life Is Locked -- You Hold the Key"
+      },
+      "quote": {
+        "en": "Security isn't about paranoia. It's about making one smart decision at a time until it becomes automatic."
+      },
+      "attribution": {
+        "en": "A habit worth building"
+      },
+      "body": {
+        "en": "Look at what you just learned. You know why your old passwords were terrible and how to build uncrackable passphrases. You have a password manager that remembers everything for you. You've turned on two-factor authentication on the accounts that matter. Your social media is locked to private with manual tag approval. Your app permissions are cleaned up. You know how to spot phishing. And you have a 15-minute quarterly routine to keep it all current.\n\nMost adults haven't done half of this. You just did all of it.\n\nYour digital life is not a fortress someone else builds for you. It's a series of small, smart choices you make yourself. Every strong password, every revoked permission, every privacy setting you flip -- that's you taking control.\n\nYour digital life is locked. And you're the one holding the key."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,80)'><circle cx='0' cy='0' r='50' fill='#dc2626' opacity='0.04'/><circle cx='0' cy='0' r='35' fill='#dc2626' opacity='0.06'/><g transform='translate(-20,-22)'><rect x='0' y='0' width='40' height='34' rx='5' fill='#dc2626' opacity='0.12' stroke='#dc2626' stroke-width='2.5'/><path d='M8,0 L8,-10 C8,-17 14,-22 20,-22 C26,-22 32,-17 32,-10 L32,0' fill='none' stroke='#dc2626' stroke-width='2.5' stroke-linecap='round'/><circle cx='20' cy='14' r='4' fill='#dc2626'/><line x1='20' y1='18' x2='20' y2='24' stroke='#dc2626' stroke-width='2.5' stroke-linecap='round'/></g><g transform='translate(0,28)'><path d='M-20,0 C-12,-10 -5,-14 0,-14 C5,-14 12,-10 20,0' fill='none' stroke='#dc2626' stroke-width='2' stroke-linecap='round'/><path d='M-25,4 C-14,-10 -6,-16 0,-16 C6,-16 14,-10 25,4' fill='none' stroke='#dc2626' stroke-width='1.5' stroke-linecap='round' opacity='0.3'/></g></g><text x='170' y='158' fill='#374151' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>Your digital life is locked.</text><text x='170' y='178' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>And you hold the key.</text><text x='170' y='202' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Every smart choice you make is you taking control.</text></svg>"
+      }
+    }
+  ]
+}

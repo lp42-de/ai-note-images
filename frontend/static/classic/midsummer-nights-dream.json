@@ -1,0 +1,66 @@
+{
+  "slug": "midsummer-nights-dream",
+  "title": {
+    "en": "A Midsummer Night’s Dream",
+    "zh": "仲夏夜之梦",
+    "es": "Sueño de una noche de verano"
+  },
+  "author": "William Shakespeare",
+  "coverImage": "/classic/midsummer-nights-dream/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Forest of Chaos",
+        "zh": "混乱森林",
+        "es": "El bosque del caos"
+      },
+      "coverImage": "/classic/midsummer-nights-dream/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/midsummer-nights-dream/art/ch1-s1.webp",
+          "text": {
+            "en": "Four young lovers run into a magical forest where fairy king Oberon and queen Titania are having a MASSIVE fight. Oberon sends his servant Puck to use a love flower on Titania as revenge. Puck also uses it on the wrong humans. CHAOS ensues.",
+            "zh": "四个年轻人跑进了一座魔法森林，仙王奥布朗和仙后提塔妮娅正在大吵。奥布朗派仆人跑克用爱情花对付提塔妮娅。跑克还用错了人。大混乱。",
+            "es": "Cuatro jóvenes enamorados corren a un bosque mágico donde el rey de las hadas Oberón y la reina Titania están teniendo una PELEA ENORME. Oberón envía a su sirviente Puck a usar una flor de amor en Titania como venganza. Puck también la usa en los humanos equivocados. CAOS total."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/midsummer-nights-dream/art/ch1-s2.webp",
+          "text": {
+            "en": "Titania wakes up and falls in love with Bottom — a guy whose head has been turned into a DONKEY. She’s the queen of fairies cradling a man with a donkey head singing him lullabies. It is the funniest thing Shakespeare ever wrote.",
+            "zh": "提塔妮娅醒来就爱上了波特姆——一个头变成驴头的家伙。仙后抱着一个驴头人唱摇篮曲。这是莎士比亚写过的最搞笑的东西。",
+            "es": "Titania despierta y se enamora de Bottom — un tipo cuya cabeza se ha convertido en BURRO. Es la reina de las hadas acunando a un hombre con cabeza de burro cantándole canciones de cuna. Es lo más gracioso que Shakespeare jamás escribió."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "All’s Well That Ends Well",
+        "zh": "终成眈属",
+        "es": "Bien está lo que bien acaba"
+      },
+      "coverImage": "/classic/midsummer-nights-dream/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/midsummer-nights-dream/art/ch2-s1.webp",
+          "text": {
+            "en": "Everything gets sorted out, the right people love the right people, Titania is horrified at what she did, and Puck addresses the audience: ‘If we shadows have offended, think but this and all is mended: that you have but slumbered here.’ The whole play was a dream. Or was it?",
+            "zh": "一切都解决了，该爱的人爱对了，提塔妮娅对自己做过的事惊恐万分，跑克对观众说：如果我们这些影子冒犯了你们，只要这样想就好：你们只是在这里打了个盹。整出戏是一场梦。还是不是？",
+            "es": "Todo se resuelve, las personas correctas aman a las personas correctas, Titania está horrorizada por lo que hizo, y Puck se dirige al público: ‘Si nosotros, sombras, os hemos ofendido, pensad esto y todo queda enmendado: que aquí solo habéis dormido.’ Toda la obra fue un sueño. ¿O no?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "decks": [
+    {
+      "slug": "macbook-pricing-analysis",
+      "title": {
+        "en": "MacBook Pricing Analysis"
+      },
+      "description": {
+        "en": "Why the M5 is discounted weeks after launch, Apple's pricing logic decoded, and a full time series of launch and resale prices across Air and Pro — 13, 14, 15, and 16 inch — from 2018 through 2026."
+      },
+      "publishedAt": "2026-04-13T12:00:00Z",
+      "slideCount": 14,
+      "languages": ["en"],
+      "artComplete": true
+    }
+  ]
+}

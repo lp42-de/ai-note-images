@@ -1,0 +1,542 @@
+{
+  "slug": "tom-sawyer",
+  "title": {
+    "en": "The Adventures of Tom Sawyer",
+    "zh": "汤姆·索亚历险记",
+    "es": "Las aventuras de Tom Sawyer"
+  },
+  "author": "Mark Twain",
+  "coverImage": "/classic/tom-sawyer/cover.webp",
+  "languages": ["en", "zh", "es"],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Fence",
+        "zh": "那道栅栏",
+        "es": "La cerca"
+      },
+      "coverImage": "/classic/tom-sawyer/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/tom-sawyer/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so picture this — it's a gorgeous Saturday morning and every kid in town is out playing. Every kid except Tom Sawyer. Because Tom got caught sneaking out the night before, and now his Aunt Polly has sentenced him to whitewash an entire fence. Like, the WHOLE thing. Thirty yards of wooden boards staring him down in the blazing sun.",
+            "zh": "好吧你听这个——一个超美的周六早上，镇上每个小孩都在外面疯玩。每个小孩，除了汤姆·索亚。因为汤姆前天晚上偷溜出去被抓了，现在他波莉姨妈罚他把整面栅栏刷白。整面！三十码的木板在太阳底下瞪着他，那画面太窒息了。",
+            "es": "A ver, imagínate esto: es un sábado precioso por la mañana y todos los niños del pueblo están jugando afuera. Todos menos Tom Sawyer. Porque a Tom lo pillaron escapándose la noche anterior, y ahora su tía Polly lo condenó a pintar una cerca entera de blanco. O sea, TODA la cosa. Treinta metros de tablas de madera mirándolo fijo bajo un sol que quema."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/tom-sawyer/art/ch1-s2.webp",
+          "text": {
+            "en": "So Tom's standing there with a bucket of whitewash, just absolutely devastated. Then his friend Ben Rogers comes strolling by, eating an apple, pretending to be a steamboat. And Ben starts laughing — \"Ha, you gotta WORK!\" And right in that moment? Something clicks in Tom's brain. You can practically see the lightbulb.",
+            "zh": "汤姆就站在那儿，拎着一桶白漆，整个人心态崩了。然后他朋友本·罗杰斯晃悠过来了，啃着苹果，假装自己是一艘蒸汽船。本开始嘲笑他——“哈哈你得干活！”就在那一瞬间？汤姆脑子里咔嚓一下，你几乎能看到他头顶亮起了灯泡。",
+            "es": "Entonces Tom está ahí parado con un balde de pintura blanca, completamente destruido. Entonces pasa su amigo Ben Rogers comiéndose una manzana, haciéndose el barco de vapor. Y Ben empieza a reírse: \"¡Ja, te toca TRABAJAR!\" Y justo en ese momento, algo hace clic en la cabeza de Tom. Casi puedes ver el foquito prendiéndose."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/tom-sawyer/art/ch1-s3.webp",
+          "text": {
+            "en": "Tom puts on this whole performance. He steps back from the fence like he's admiring a painting. Dips the brush slow and careful like a real artist. Acts like whitewashing is the most FASCINATING thing he's ever done. And Ben's just standing there watching, getting more and more curious. \"Hey Tom... can I try?\" Tom says no. Says Aunt Polly is super particular about this fence.",
+            "zh": "汤姆开始他的表演了。他后退一步看着栅栏，像在欣赏一幅画。慢慢地、仔细地蘸白漆，活像个真正的艺术家。装得好像刷栅栏是他这辈子干过最有意思的事。本就站在旁边看着，越来越好奇。“嘿汤姆……我能试试吗？”汤姆说不行。说波莉姨妈对这栅栏要求特别高。",
+            "es": "Tom monta todo un espectáculo. Se para frente a la cerca como si estuviera admirando una obra de arte. Moja la brocha lento y cuidadoso como un verdadero artista. Actúa como si pintar fuera lo MÁS fascinante que ha hecho en su vida. Y Ben está ahí parado mirando, cada vez más curioso. \"Oye Tom... ¿puedo intentar?\" Tom dice que no. Dice que su tía Polly es súper exigente con esa cerca."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/tom-sawyer/art/ch1-s4.webp",
+          "text": {
+            "en": "Here's where it gets genius — Ben actually TRADES his apple just for the privilege of doing Tom's chore. And then more boys show up. One by one, they each hand over their treasures — a kite, a dead rat on a string, a brass doorknob, twelve marbles — all for a turn at the fence. Tom just sits in the shade watching them work.",
+            "zh": "精彩的来了——本居然主动用他的苹果来换刷栅栏的“特权”。然后更多男孩过来了。一个接一个，他们交出自己的宝贝——风筝、用绳子拴着的死老鼠、黄铜门把手、十二颗弹珠——全都是为了能刷一会儿。汤姆就坐在阴凉处看他们干活。",
+            "es": "Aquí es donde se pone genial: Ben literalmente CAMBIA su manzana solo por el privilegio de hacer la tarea de Tom. Y después llegan más chicos. Uno por uno, van entregando sus tesoros: una cometa, una rata muerta en un hilo, una perilla de bronce, doce canicas... todo por un turno en la cerca. Tom simplemente se sienta a la sombra viéndolos trabajar."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/tom-sawyer/art/ch1-s5.webp",
+          "text": {
+            "en": "By afternoon the fence has THREE coats of whitewash and Tom is basically the richest kid in town. He figured out something huge — that if you make something seem scarce and desirable, people will literally pay you to do your job FOR you. He's like twelve years old and he's already cracked the code of human psychology. Aunt Polly can't even believe it when she sees that fence.",
+            "zh": "到下午栅栏已经刷了三层白漆，汤姆基本上成了镇上最富的小孩。他悟出了一个超厉害的道理——只要你让某件事看起来稀缺又令人向往，别人会花钱求着帮你干活。他才十二岁就已经破解了人类心理学的密码。波莉姨妈看到那栅栏的时候都不敢相信自己的眼睛。",
+            "es": "Para la tarde la cerca tiene TRES capas de pintura y Tom es básicamente el chico más rico del pueblo. Descubrió algo enorme: que si haces que algo parezca escaso y deseable, la gente literalmente te paga por hacer tu trabajo POR ti. Tiene como doce años y ya descifró el código de la psicología humana. La tía Polly no puede creerlo cuando ve esa cerca."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/tom-sawyer/art/ch1-s6.webp",
+          "text": {
+            "en": "And honestly? This scene tells you everything you need to know about Tom Sawyer. He's not the strongest or the smartest kid in town. But he understands PEOPLE. He knows how to turn a disaster into a win. He's a born showman, a hustler, a kid who refuses to just accept his punishment. That's what makes him impossible not to root for.",
+            "zh": "说真的？这个场景就把汤姆·索亚这个人说透了。他不是镇上最强壮也不是最聪明的孩子。但他懂人心。他知道怎么把灾难变成胜利。他天生就是个表演家、一个小骗子、一个绝不甘心认罚的小孩。这就是为什么你没法不喜欢他。",
+            "es": "Y la verdad, esta escena te dice todo lo que necesitas saber sobre Tom Sawyer. No es el chico más fuerte ni el más inteligente del pueblo. Pero entiende a la GENTE. Sabe cómo convertir un desastre en una victoria. Es un showman nato, un pícaro, un niño que se rehúsa a simplemente aceptar su castigo. Por eso es imposible no quererlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Tom and Becky",
+        "zh": "汤姆和贝琪",
+        "es": "Tom y Becky"
+      },
+      "coverImage": "/classic/tom-sawyer/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/tom-sawyer/art/ch2-s1.webp",
+          "text": {
+            "en": "So there's this new girl at school. Becky Thatcher. Blonde curls, blue eyes, the whole deal. And the SECOND Tom sees her, he literally forgets that a girl named Amy Lawrence exists — you know, the girl he spent weeks trying to impress? Gone. Erased. Because Tom Sawyer does not do anything halfway, especially falling in love.",
+            "zh": "学校来了个新女孩。贝琪·撒切尔。金色卷发，蓝眼睛，就那种。汤姆看到她的那一秒，他直接忘了世界上有个叫艾米·劳伦斯的女孩——就是他花了好几周拼命想讨好的那个？没了。清零。因为汤姆·索亚做什么事都不会半途而废，尤其是恋爱。",
+            "es": "Hay una chica nueva en la escuela. Becky Thatcher. Rizos rubios, ojos azules, todo el paquete. Y en el SEGUNDO en que Tom la ve, literalmente se olvida de que existe una chica llamada Amy Lawrence — ya sabes, ¿la chica que pasó semanas intentando impresionar? Se fue. Borrada. Porque Tom Sawyer no hace nada a medias, especialmente enamorarse."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/tom-sawyer/art/ch2-s2.webp",
+          "text": {
+            "en": "Tom immediately goes into full show-off mode. He's doing handstands in the schoolyard. He's yelling. He's snatching other kids' hats. He's basically a puppy who just discovered someone might throw him a ball. And Becky? She pretends not to notice. But she TOTALLY notices. You know how that goes.",
+            "zh": "汤姆立刻开启全力炫耀模式。他在校园里倒立。大喊大叫。抢别的小孩的帽子。基本上就是一只发现有人可能会丢球给自己的小狗。贝琪呢？假装没看到。但她完全看到了。你懂这种感觉的。",
+            "es": "Tom entra inmediatamente en modo presumido total. Está haciendo paradas de manos en el patio. Gritando. Arrebatando gorras de otros niños. Es básicamente un cachorro que acaba de descubrir que alguien podría lanzarle una pelota. ¿Y Becky? Finge que no se da cuenta. Pero TOTALMENTE se da cuenta. Ya sabes cómo es eso."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/tom-sawyer/art/ch2-s3.webp",
+          "text": {
+            "en": "He eventually gets her attention by offering to teach her how to draw. They sit together on the school bench and Tom draws a house — like, a terrible house, just a box with a chimney — and Becky says it's wonderful. Then he writes \"I love you\" on his slate and she says \"Oh you bad thing\" and tries to see it and honestly? Cutest thing ever. They are TWELVE.",
+            "zh": "他最终通过教她画画引起了她的注意。他们一起坐在学校长凳上，汤姆画了一座房子——就那种超丑的房子，一个方块加个烟囱——贝琪说画得好棒。然后他在石板上写“我爱你”，她说“你真坏”然后想看他写了什么，说真的？太可爱了。他们才十二岁啊。",
+            "es": "Al final le llama la atención ofreciéndole enseñarle a dibujar. Se sientan juntos en la banca de la escuela y Tom dibuja una casa — o sea, una casa horrible, solo un cuadrado con chimenea — y Becky dice que es maravillosa. Luego escribe \"Te amo\" en su pizarra y ella dice \"Ay, qué malo eres\" e intenta verlo y ¿la verdad? Lo más tierno del mundo. Tienen DOCE años."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/tom-sawyer/art/ch2-s4.webp",
+          "text": {
+            "en": "They get \"engaged\" — that's how it works when you're twelve, right? You say you'll never love anyone else and it's basically a wedding. But then Tom makes the FATAL mistake. He accidentally mentions that he was engaged to Amy Lawrence before. Oops. Becky bursts into tears. Tom tries to give her his most prized possession — a brass knob — and she literally throws it on the floor.",
+            "zh": "他们“订婚”了——十二岁的时候不就这样嘛？你说你永远不会爱别人，基本上等于结婚了。但然后汤姆犯了一个致命错误。他不小心提到之前跟艾米·劳伦斯也“订过婚”。完蛋。贝琪哇地哭了。汤姆试着把他最珍贵的宝贝——一个铜门把手——送给她，她直接扔地上了。",
+            "es": "Se \"comprometen\" — así funciona cuando tienes doce años, ¿no? Dices que nunca amarás a nadie más y básicamente ya es una boda. Pero Tom comete el error FATAL. Accidentalmente menciona que estuvo comprometido con Amy Lawrence antes. Ups. Becky se pone a llorar. Tom intenta darle su posesión más preciada — una perilla de bronce — y ella literalmente la tira al piso."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/tom-sawyer/art/ch2-s5.webp",
+          "text": {
+            "en": "Tom storms out of school feeling like the world has ended. He runs off into the woods and fantasizes about becoming a pirate, a soldier, anything dramatic enough to match his broken heart. Because that's Tom — every emotion is dialed up to eleven. A playground breakup hits him like actual tragedy.",
+            "zh": "汤姆冲出学校，感觉世界末日了。他跑进树林幻想自己当海盗、当兵，什么够戏剧化就想什么，好配得上他那颗破碎的心。因为这就是汤姆——每种情绪都拉满到十一档。操场上的分手对他来说就像真正的悲剧一样。",
+            "es": "Tom sale furioso de la escuela sintiéndose como si el mundo se hubiera acabado. Se escapa al bosque y fantasea con ser pirata, soldado, cualquier cosa lo suficientemente dramática para igualar su corazón roto. Porque así es Tom: cada emoción está al máximo. Una ruptura de recreo lo golpea como una tragedia real."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/tom-sawyer/art/ch2-s6.webp",
+          "text": {
+            "en": "Here's what I love about this whole chapter though — it's SO real. Like, we've all been there. That first crush where everything feels enormous and you say the wrong thing and it's the end of the universe. Mark Twain gets it. He wrote this in the 1870s and it still hits because twelve-year-old heartbreak is timeless. Tom and Becky are everyone's first love story.",
+            "zh": "但我最喜欢这章的地方是——太真实了。我们都经历过。那种初恋，什么都感觉天大，你说错一句话就是世界末日。马克·吐温太懂了。他1870年代写的这个，到现在还能击中你，因为十二岁的心碎是永恒的。汤姆和贝琪就是每个人的初恋故事。",
+            "es": "Pero lo que me encanta de todo este capítulo es que es TAN real. O sea, todos hemos estado ahí. Ese primer amor donde todo se siente enorme y dices algo mal y es el fin del universo. Mark Twain lo entiende. Escribió esto en los 1870s y todavía pega porque el desamor a los doce años es atemporal. Tom y Becky son la primera historia de amor de todos."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Murder in the Graveyard",
+        "zh": "墓地里的谋杀",
+        "es": "El asesinato en el cementerio"
+      },
+      "coverImage": "/classic/tom-sawyer/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/tom-sawyer/art/ch3-s1.webp",
+          "text": {
+            "en": "Okay this is where the book gets DARK. Tom and Huck Finn sneak out at midnight to go to the graveyard. Why? Because Huck has a dead cat and they believe if you take a dead cat to a graveyard where someone was just buried, it'll cure warts. Yes. This is the level of kid logic we're dealing with here.",
+            "zh": "好了这里开始书就变暗黑了。汤姆和哈克·芬半夜偷溜去墓地。为什么？因为哈克有一只死猫，他们相信如果你把死猫带到刚埋了人的墓地，就能治疣子。对。这就是我们在讨论的小孩逻辑水平。",
+            "es": "Bueno, aquí es donde el libro se pone OSCURO. Tom y Huck Finn se escapan a medianoche al cementerio. ¿Por qué? Porque Huck tiene un gato muerto y creen que si llevas un gato muerto a un cementerio donde acaban de enterrar a alguien, te cura las verrugas. Sí. Este es el nivel de lógica infantil con el que estamos lidiando."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/tom-sawyer/art/ch3-s2.webp",
+          "text": {
+            "en": "So they're hiding behind some tombstones in the pitch dark, dead cat and all, when three men show up with a lantern and a wheelbarrow. It's Dr. Robinson, Muff Potter — the town drunk — and Injun Joe. They're digging up a body. These two kids just accidentally stumbled into a grave-robbing operation. Tom and Huck are FROZEN.",
+            "zh": "他们就躲在墓碑后面，漆黑一片，怀里抱着死猫，突然三个男人带着灯笼和独轮车出现了。是罗宾逊医生、莫夫·波特——镇上的酒鬼——还有印第安·乔。他们在挖尸体。这两个小孩就这么一不小心撞进了一场盗墓行动。汤姆和哈克直接僵住了。",
+            "es": "Están escondidos detrás de unas lápidas en la oscuridad total, gato muerto y todo, cuando tres hombres aparecen con una linterna y una carretilla. Son el Dr. Robinson, Muff Potter — el borrachín del pueblo — e Injun Joe. Están desenterrando un cadáver. Estos dos niños acaban de tropezar accidentalmente con una operación de robo de tumbas. Tom y Huck están CONGELADOS."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/tom-sawyer/art/ch3-s3.webp",
+          "text": {
+            "en": "Then everything goes wrong. The men start arguing about money. Injun Joe has an old grudge against Dr. Robinson, and it boils over. There's a fight. Muff Potter gets knocked out. And then — and the boys SEE this — Injun Joe grabs Muff Potter's knife and stabs Dr. Robinson dead. Right there in the graveyard. Under the moonlight.",
+            "zh": "然后一切都失控了。那几个人开始为了钱吵架。印第安·乔对罗宾逊医生有旧怨，矛盾一下子爆发了。打起来了。莫夫·波特被打晕了。然后——两个男孩亲眼看着——印第安·乔拿起莫夫的刀，把罗宾逊医生捅死了。就在墓地里。月光下。",
+            "es": "Entonces todo sale mal. Los hombres empiezan a pelear por dinero. Injun Joe tiene un viejo rencor contra el Dr. Robinson, y estalla. Hay una pelea. Muff Potter queda noqueado. Y entonces — y los chicos VEN esto — Injun Joe agarra el cuchillo de Muff Potter y apuñala al Dr. Robinson hasta matarlo. Ahí mismo en el cementerio. Bajo la luz de la luna."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/tom-sawyer/art/ch3-s4.webp",
+          "text": {
+            "en": "Here's the truly terrifying part — when Muff Potter wakes up, Injun Joe convinces him that HE did it. Muff was so drunk he doesn't remember. So now this innocent man thinks he's a murderer, and the actual killer just walks away. Tom and Huck saw the whole thing. They KNOW the truth. And they are absolutely terrified.",
+            "zh": "最恐怖的来了——莫夫·波特醒过来的时候，印第安·乔说服他是他杀的人。莫夫喝得太醉了根本不记得。所以现在一个无辜的人以为自己是凶手，而真正的杀人犯就这么走了。汤姆和哈克看到了全过程。他们知道真相。他们吓得要死。",
+            "es": "Aquí viene la parte verdaderamente aterradora: cuando Muff Potter despierta, Injun Joe lo convence de que ÉL lo hizo. Muff estaba tan borracho que no recuerda nada. Así que ahora un hombre inocente cree que es un asesino, y el verdadero criminal simplemente se va. Tom y Huck vieron todo. SABEN la verdad. Y están absolutamente aterrados."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/tom-sawyer/art/ch3-s5.webp",
+          "text": {
+            "en": "The boys run. They run so fast. And when they finally stop, shaking and gasping, they make a blood oath — they prick their fingers and sign their names on a piece of bark — swearing they will NEVER tell anyone what they saw. Because Injun Joe? He would kill them without blinking. They're kids. They just watched a murder. And they have to carry this secret alone.",
+            "zh": "男孩们拼命跑。跑得飞快。等他们终于停下来，浑身发抖喘不上气，他们立了血誓——刺破手指在一块树皮上签了名——发誓绝不告诉任何人他们看到的。因为印第安·乔？他杀他们眼都不眨一下。他们是小孩。他们刚目睹了一场谋杀。然后他们得独自扛着这个秘密。",
+            "es": "Los chicos corren. Corren rapidísimo. Y cuando finalmente se detienen, temblando y jadeando, hacen un juramento de sangre — se pinchan los dedos y firman sus nombres en un pedazo de corteza — jurando que NUNCA le dirán a nadie lo que vieron. Porque Injun Joe los mataría sin pestañear. Son niños. Acaban de presenciar un asesinato. Y tienen que cargar este secreto solos."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/tom-sawyer/art/ch3-s6.webp",
+          "text": {
+            "en": "And just like that, the fun adventure story becomes something else entirely. These aren't kids playing pirates anymore. They've seen something real and horrible, and it changes everything. Tom can't sleep. He has nightmares. He talks in his sleep and almost gives it away. The weight of knowing the truth when you're too scared to tell it — that's the real story now.",
+            "zh": "就这样，欢乐的冒险故事突然变成了完全不同的东西。他们不再是玩海盗游戏的小孩了。他们见证了真实而恐怖的事情，一切都变了。汤姆睡不着。他做噩梦。他说梦话差点说漏嘴。当你知道真相却害怕到不敢说——这才是现在真正的故事。",
+            "es": "Y así, la historia de aventuras divertida se convierte en algo completamente diferente. Ya no son niños jugando a los piratas. Han visto algo real y horrible, y eso lo cambia todo. Tom no puede dormir. Tiene pesadillas. Habla dormido y casi lo revela. El peso de saber la verdad cuando tienes demasiado miedo para contarla — esa es la verdadera historia ahora."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Pirates on Jackson's Island",
+        "zh": "杰克逊岛上的海盗",
+        "es": "Piratas en la Isla Jackson"
+      },
+      "coverImage": "/classic/tom-sawyer/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/tom-sawyer/art/ch4-s1.webp",
+          "text": {
+            "en": "So after the murder, after the Becky heartbreak, after getting in trouble AGAIN — Tom decides he's done with civilization. He recruits Huck Finn and Joe Harper and they steal a raft in the middle of the night and float down the Mississippi to Jackson's Island. Their plan? Become pirates. Obviously. Because when you're twelve and the world is unfair, you become a pirate.",
+            "zh": "在目睹谋杀之后，在贝琪伤透他的心之后，在又惹麻烦之后——汤姆决定他受够文明社会了。他拉上哈克·芬和乔·哈珀，半夜偷了一条木筏，顺着密西西比河漂到杰克逊岛。他们的计划？当海盗。显然。因为当你十二岁觉得世界不公平的时候，你就去当海盗。",
+            "es": "Después del asesinato, después del desamor con Becky, después de meterse en problemas OTRA VEZ — Tom decide que ya no quiere saber nada de la civilización. Recluta a Huck Finn y Joe Harper, roban una balsa en medio de la noche y flotan por el Mississippi hasta la Isla Jackson. ¿Su plan? Ser piratas. Obviamente. Porque cuando tienes doce años y el mundo es injusto, te haces pirata."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/tom-sawyer/art/ch4-s2.webp",
+          "text": {
+            "en": "The first day on the island is pure magic. They fish, they swim, they explore. They cook bacon over a campfire and eat it with their fingers and it's the best meal any of them have ever had. No school, no chores, no adults telling them what to do. They're barefoot and free and it's everything Tom ever dreamed about.",
+            "zh": "在岛上的第一天简直是纯粹的魔法。他们钓鱼、游泳、探险。他们在篝火上烤培根，用手抓着吃，那是他们吃过最好吃的饭。没有学校、没有家务、没有大人指挥他们。他们光着脚自由自在，这就是汤姆梦想的一切。",
+            "es": "El primer día en la isla es pura magia. Pescan, nadan, exploran. Cocinan tocino sobre una fogata y lo comen con los dedos y es la mejor comida que cualquiera de ellos ha probado. Sin escuela, sin tareas, sin adultos diciéndoles qué hacer. Están descalzos y libres y es todo lo que Tom siempre soñó."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/tom-sawyer/art/ch4-s3.webp",
+          "text": {
+            "en": "But here's the thing about running away — it sounds amazing until the sun goes down. That first night, lying on the ground with the wind howling and strange sounds in the trees, all three of them start feeling it. Homesick. Guilty. Joe misses his mom. Huck doesn't really have anyone to miss, which is somehow sadder. Even Tom, the ringleader, feels a lump in his throat.",
+            "zh": "但离家出走这事吧——听起来很棒，直到太阳落山。第一个晚上，躺在地上，风在呼啸，树林里有奇怪的声音，三个人都开始有感觉了。想家。内疚。乔想妈妈。哈克倒是没什么可想的，这反而更让人心酸。就连汤姆这个带头的，喉咙里也堵了一块。",
+            "es": "Pero la cosa de escaparte es que suena increíble hasta que se pone el sol. Esa primera noche, acostados en el suelo con el viento aullando y sonidos extraños entre los árboles, los tres empiezan a sentirlo. Nostalgia. Culpa. Joe extraña a su mamá. Huck no tiene a nadie a quien extrañar, lo cual de alguna manera es más triste. Hasta Tom, el cabecilla, siente un nudo en la garganta."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/tom-sawyer/art/ch4-s4.webp",
+          "text": {
+            "en": "Then they hear it — a BOOM echoing across the river. Then another. The town is firing a cannon over the water. You know what that means? They think the boys drowned. The whole town thinks they're DEAD. Search parties are out. Their families are crying. And Tom? He feels horrible... but also? A tiny, terrible part of him thinks it's kind of awesome that everyone is so upset about him.",
+            "zh": "然后他们听到了——一声轰隆从河对面传来。又一声。镇上在对着河面放炮。你知道这意味着什么？他们以为男孩们淹死了。整个镇子都以为他们死了。搜索队出动了。他们的家人在哭。汤姆呢？他觉得很糟糕……但同时？内心有一个小小的、可怕的部分觉得所有人都在为他伤心，还蛮爽的。",
+            "es": "Entonces lo escuchan: un BOOM resonando por el río. Luego otro. El pueblo está disparando un cañón sobre el agua. ¿Sabes qué significa eso? Creen que los chicos se ahogaron. Todo el pueblo piensa que están MUERTOS. Hay grupos de búsqueda. Sus familias están llorando. ¿Y Tom? Se siente terrible... pero también, una parte pequeña y terrible de él piensa que es genial que todos estén tan preocupados por él."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/tom-sawyer/art/ch4-s5.webp",
+          "text": {
+            "en": "Tom sneaks back to town one night — swims across the river, creeps into his aunt's house — and hides under a bed while Aunt Polly and the other mothers sit around WEEPING over their lost boys. He almost reveals himself right there. He almost reaches out to touch Aunt Polly's hand. But instead, he gets the most Tom Sawyer idea of all time.",
+            "zh": "汤姆有天晚上偷偷溜回了镇上——游过河，潜进姨妈家——藏在床底下，波莉姨妈和其他妈妈们坐在那里为失去的孩子们痛哭。他差点就暴露了。他差点伸手去碰波莉姨妈的手。但他想到了一个史上最汤姆·索亚式的主意。",
+            "es": "Tom se escabulle de vuelta al pueblo una noche — nada cruzando el río, se mete sigilosamente en la casa de su tía — y se esconde debajo de una cama mientras la tía Polly y las otras madres están sentadas LLORANDO por sus chicos perdidos. Casi se descubre ahí mismo. Casi extiende la mano para tocar la de tía Polly. Pero en su lugar, se le ocurre la idea más Tom Sawyer de todos los tiempos."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/tom-sawyer/art/ch4-s6.webp",
+          "text": {
+            "en": "He leaves a message — a clue — then races back to the island to tell the others. The plan is set. They're going to wait. They're going to let the whole town mourn. And then they're going to show up at the most dramatic possible moment. Because if there's one thing Tom Sawyer understands, it's that timing is everything. And the stage is being set for his greatest performance yet.",
+            "zh": "他留下一条信息——一个线索——然后飞奔回岛上告诉其他人。计划定了。他们要等。让整个镇子继续哀悼。然后在最戏剧化的时刻出现。因为如果汤姆·索亚懂一件事，那就是时机就是一切。舞台正在为他有史以来最伟大的表演搭建。",
+            "es": "Deja un mensaje — una pista — y luego corre de vuelta a la isla para contarles a los demás. El plan está listo. Van a esperar. Van a dejar que todo el pueblo esté de luto. Y entonces van a aparecer en el momento más dramático posible. Porque si hay algo que Tom Sawyer entiende, es que el momento oportuno lo es todo. Y el escenario se está preparando para su mayor actuación hasta ahora."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Their Own Funeral",
+        "zh": "自己的葬礼",
+        "es": "Su propio funeral"
+      },
+      "coverImage": "/classic/tom-sawyer/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/tom-sawyer/art/ch5-s1.webp",
+          "text": {
+            "en": "This is it. The most iconic scene in the whole book. The whole town has gathered in the church for the boys' funeral. Three small coffins at the front — well, no coffins actually, because there are no bodies. Just a congregation dressed in black, sobbing into their handkerchiefs, convinced these children are at the bottom of the Mississippi River.",
+            "zh": "来了。整本书最经典的场景。全镇的人聚集在教堂里参加男孩们的葬礼。前面摆着三口小棺材——其实没有棺材，因为没有尸体。只有一群穿黑衣服的人对着手帕哭，确信这些孩子沉在密西西比河底。",
+            "es": "Este es EL momento. La escena más icónica de todo el libro. Todo el pueblo se ha reunido en la iglesia para el funeral de los chicos. Tres pequeños ataúdes al frente — bueno, en realidad no hay ataúdes porque no hay cuerpos. Solo una congregación vestida de negro, sollozando en sus pañuelos, convencida de que estos niños están en el fondo del río Mississippi."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/tom-sawyer/art/ch5-s2.webp",
+          "text": {
+            "en": "The preacher talks about what good boys they were. Which — let's be honest — is hilarious because Tom Sawyer was literally the biggest troublemaker in town. But death has a way of turning everyone into an angel, right? People are remembering things they did that were sweet and kind and completely ignoring all the chaos. Aunt Polly is absolutely wrecked.",
+            "zh": "牧师在讲他们是多么好的孩子。说实话——这太搞笑了因为汤姆·索亚可是镇上头号捣蛋鬼。但人死了之后大家就都变天使了对吧？人们在回忆他们做过的温暖善良的事，完全无视了所有的混乱。波莉姨妈哭得不行了。",
+            "es": "El predicador habla de lo buenos chicos que eran. Lo cual — seamos honestos — es graciosísimo porque Tom Sawyer era literalmente el mayor alborotador del pueblo. Pero la muerte tiene una forma de convertir a todos en ángeles, ¿no? La gente recuerda las cosas dulces y amables que hicieron e ignora completamente todo el caos. La tía Polly está destrozada."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/tom-sawyer/art/ch5-s3.webp",
+          "text": {
+            "en": "And then — THEN — the church door creaks open. Every head turns. And there, standing in the doorway, dirty and sunburned and very much ALIVE, are Tom Sawyer, Huck Finn, and Joe Harper. They've been hiding in the gallery the whole time, waiting for the perfect moment. And this is it. The entire church erupts.",
+            "zh": "然后——然后——教堂的门嘎吱一声推开了。所有人都转过头。站在门口的，脏兮兮的、晒得黝黑的、活蹦乱跳的，是汤姆·索亚、哈克·芬和乔·哈珀。他们一直藏在楼上的走廊里，等着最完美的时刻。就是现在。整个教堂炸了。",
+            "es": "Y entonces — ENTONCES — la puerta de la iglesia se abre chirriando. Todas las cabezas se voltean. Y ahí, parados en la entrada, sucios y quemados por el sol y muy VIVOS, están Tom Sawyer, Huck Finn y Joe Harper. Estuvieron escondidos en la galería todo el tiempo, esperando el momento perfecto. Y este es. La iglesia entera estalla."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/tom-sawyer/art/ch5-s4.webp",
+          "text": {
+            "en": "People are screaming. Crying. Laughing. Aunt Polly grabs Tom and just COVERS him in kisses, tears streaming down her face. She's so happy she can barely speak, and then she's so angry she wants to smack him, and then she's happy again. Every emotion at once. The whole church is singing \"Praise God\" at the top of their lungs.",
+            "zh": "人们在尖叫。在哭。在笑。波莉姨妈一把抓住汤姆疯狂亲他，眼泪哗哗流。她高兴得说不出话，然后又气得想揍他，然后又高兴了。所有情绪同时涌上来。整个教堂的人在扯着嗓子唱“赞美上帝”。",
+            "es": "La gente está gritando. Llorando. Riendo. La tía Polly agarra a Tom y lo CUBRE de besos, con lágrimas cayéndole por la cara. Está tan feliz que apenas puede hablar, y luego está tan furiosa que quiere darle un golpe, y luego está feliz otra vez. Todas las emociones a la vez. Toda la iglesia está cantando \"Alaben a Dios\" a todo pulmón."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/tom-sawyer/art/ch5-s5.webp",
+          "text": {
+            "en": "And Tom — Tom is LIVING for this. This is his masterpiece. He literally attended his own funeral and got a standing ovation. Every kid in town would kill for this kind of attention. He's the hero. He's the boy who came back from the dead. He has never been happier in his entire life. Even Huck, who nobody usually cares about, gets hugged by somebody.",
+            "zh": "汤姆呢——汤姆这一刻活出了巅峰。这是他的杰作。他真的参加了自己的葬礼而且全场起立鼓掌。镇上每个小孩都会为了这种关注拼命。他是英雄。他是死而复生的男孩。他这辈子从没这么开心过。就连平时没人在乎的哈克，也被人抱了。",
+            "es": "Y Tom — Tom VIVE para esto. Esta es su obra maestra. Literalmente asistió a su propio funeral y recibió una ovación de pie. Cualquier chico del pueblo mataría por este tipo de atención. Es el héroe. Es el chico que regresó de entre los muertos. Nunca ha sido más feliz en toda su vida. Hasta Huck, de quien nadie suele preocuparse, recibe un abrazo de alguien."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/tom-sawyer/art/ch5-s6.webp",
+          "text": {
+            "en": "But you know what gets me? Underneath all the showmanship, Tom really DID miss his aunt. He really was homesick on that island. The triumph is real, but so was the pain. That's what makes this scene so perfect — it's funny and moving and outrageous all at the same time. Only Tom Sawyer could pull off coming back from the dead and make it look like the best party anyone's ever been to.",
+            "zh": "但你知道最打动我的是什么？在所有表演之下，汤姆是真的想他姨妈了。他在岛上是真的想家。胜利是真的，但痛苦也是真的。这就是为什么这个场景如此完美——它同时搞笑、感人、又荒唐。只有汤姆·索亚能做到死而复生然后把它变成全场最嗨的派对。",
+            "es": "Pero ¿sabes qué me conmueve? Debajo de todo el espectáculo, Tom DE VERDAD extrañaba a su tía. De verdad estaba nostálgico en esa isla. El triunfo es real, pero el dolor también. Eso es lo que hace esta escena tan perfecta — es graciosa, conmovedora y escandalosa al mismo tiempo. Solo Tom Sawyer podría lograr regresar de entre los muertos y hacerlo parecer la mejor fiesta a la que alguien ha ido."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Trial",
+        "zh": "审判",
+        "es": "El juicio"
+      },
+      "coverImage": "/classic/tom-sawyer/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/tom-sawyer/art/ch6-s1.webp",
+          "text": {
+            "en": "Remember that murder? The one Tom and Huck saw in the graveyard? Well, poor Muff Potter has been arrested. The whole town thinks HE killed Dr. Robinson. And Injun Joe is walking around free, acting like nothing happened. Tom is sick about it. Every time he sees Muff Potter sitting in that jail cell, something eats at him a little more.",
+            "zh": "还记得那场谋杀吗？汤姆和哈克在墓地看到的？可怜的莫夫·波特被抓了。全镇的人都以为是他杀了罗宾逊医生。而印第安·乔在外面自由走来走去，装得像什么都没发生。汤姆为此心里难受极了。每次看到莫夫·波特坐在牢房里，他心里就多一分煎熬。",
+            "es": "¿Recuerdas ese asesinato? ¿El que Tom y Huck vieron en el cementerio? Bueno, el pobre Muff Potter ha sido arrestado. Todo el pueblo cree que ÉL mató al Dr. Robinson. E Injun Joe anda suelto por ahí, actuando como si nada hubiera pasado. Tom está enfermo por esto. Cada vez que ve a Muff Potter sentado en esa celda, algo lo carcome un poco más."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/tom-sawyer/art/ch6-s2.webp",
+          "text": {
+            "en": "Tom and Huck sneak tobacco and matches to Muff through the jail window. Muff is so grateful — he calls them angels. And that makes it worse, because they KNOW he's innocent and they're too scared to say it. The guilt is crushing Tom. He's not sleeping. He's not eating right. He and Huck keep looking at each other like — we have to do something. But Injun Joe...",
+            "zh": "汤姆和哈克偷偷通过牢房窗户给莫夫送烟草和火柴。莫夫感动坏了——他叫他们小天使。但这让一切更糟，因为他们知道他是无辜的却不敢说。内疚快把汤姆压垮了。他吃不好睡不着。他和哈克一直互相对视——我们得做点什么。但印第安·乔……",
+            "es": "Tom y Huck le pasan tabaco y fósforos a Muff por la ventana de la celda. Muff está tan agradecido — los llama ángeles. Y eso lo hace peor, porque SABEN que es inocente y tienen demasiado miedo para decirlo. La culpa está aplastando a Tom. No duerme. No come bien. Él y Huck se miran como diciendo: tenemos que hacer algo. Pero Injun Joe..."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/tom-sawyer/art/ch6-s3.webp",
+          "text": {
+            "en": "The trial starts. The whole town packs the courtroom. Witness after witness gets up and says they saw Muff Potter near the graveyard that night. The evidence piles up. Muff's own lawyer barely puts up a fight — it looks like he's going to hang. The crowd murmurs. Muff Potter sits there looking broken. And Tom is in the back, clenching his fists so hard his nails dig into his palms.",
+            "zh": "审判开始了。全镇的人挤满了法庭。一个又一个证人站起来说那天晚上看到莫夫·波特在墓地附近。证据越堆越多。莫夫自己的律师几乎没怎么辩护——看起来他要被绞死了。人群在窃窃私语。莫夫·波特坐在那里一脸崩溃。汤姆在后面，拳头攥得指甲都掐进肉里了。",
+            "es": "El juicio comienza. Todo el pueblo llena la sala del tribunal. Testigo tras testigo se levanta y dice que vio a Muff Potter cerca del cementerio esa noche. La evidencia se acumula. El propio abogado de Muff apenas pone resistencia — parece que lo van a colgar. La multitud murmura. Muff Potter está sentado ahí viéndose destrozado. Y Tom está al fondo, apretando los puños tan fuerte que las uñas se le clavan en las palmas."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/tom-sawyer/art/ch6-s4.webp",
+          "text": {
+            "en": "Then — the defense lawyer calls an unexpected witness. Thomas Sawyer. The whole courtroom goes silent. Tom walks up to the stand. His legs are shaking. His mouth is dry. He looks out at the packed room and somewhere in the crowd, Injun Joe is staring right at him. This is the bravest thing Tom has ever done in his life.",
+            "zh": "然后——辩护律师叫了一个出乎意料的证人。托马斯·索亚。整个法庭安静了。汤姆走上证人席。他的腿在抖。嘴巴发干。他看着挤满人的房间，人群中某处，印第安·乔正死死盯着他。这是汤姆一生中做过最勇敢的事。",
+            "es": "Entonces — el abogado defensor llama a un testigo inesperado. Thomas Sawyer. Toda la sala queda en silencio. Tom camina hacia el estrado. Le tiemblan las piernas. Tiene la boca seca. Mira hacia la sala repleta y en algún lugar entre la multitud, Injun Joe lo está mirando fijamente. Esto es lo más valiente que Tom ha hecho en toda su vida."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/tom-sawyer/art/ch6-s5.webp",
+          "text": {
+            "en": "Tom tells everything. His voice starts off shaky but gets stronger. He tells them about sneaking to the graveyard. About the dead cat. About seeing the three men. About the fight, and the knife, and who REALLY killed Dr. Robinson. The crowd gasps. Muff Potter weeps. And the moment Tom says the name — Injun Joe — the man CRASHES through a window and vanishes.",
+            "zh": "汤姆把一切都说了。他的声音一开始在抖但越来越坚定。他告诉他们偷溜去墓地的事。死猫的事。看到三个人的事。打架、刀子、还有谁才是真正杀了罗宾逊医生的人。人群倒吸一口气。莫夫·波特哭了。就在汤姆说出那个名字的瞬间——印第安·乔——那个人砸碎窗户消失了。",
+            "es": "Tom cuenta todo. Su voz empieza temblorosa pero se hace más fuerte. Les cuenta sobre escaparse al cementerio. Sobre el gato muerto. Sobre ver a los tres hombres. Sobre la pelea, el cuchillo, y quién REALMENTE mató al Dr. Robinson. La multitud jadea. Muff Potter llora. Y en el momento en que Tom dice el nombre — Injun Joe — el hombre ATRAVIESA una ventana y desaparece."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/tom-sawyer/art/ch6-s6.webp",
+          "text": {
+            "en": "Muff Potter is free. Tom is the hero of the town — AGAIN. But this time it's different. This time he earned it for real. He overcame genuine terror to do the right thing. He chose a man's life over his own safety. And yeah, he's terrified now because Injun Joe is out there somewhere. But he can sleep at night. His conscience is finally, finally clear.",
+            "zh": "莫夫·波特自由了。汤姆又成了镇上的英雄——又一次。但这次不一样。这次他是真的靠实力赢得的。他克服了真正的恐惧去做了正确的事。他选择了一个人的命而不是自己的安全。是的，他现在很害怕因为印第安·乔还在外面某处。但他晚上能睡着了。他的良心终于、终于清净了。",
+            "es": "Muff Potter queda libre. Tom es el héroe del pueblo — OTRA VEZ. Pero esta vez es diferente. Esta vez se lo ganó de verdad. Superó un terror genuino para hacer lo correcto. Eligió la vida de un hombre por encima de su propia seguridad. Y sí, ahora está aterrorizado porque Injun Joe anda suelto por ahí. Pero puede dormir por las noches. Su conciencia está, por fin, por fin limpia."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Lost in the Cave",
+        "zh": "迷失在洞穴里",
+        "es": "Perdidos en la cueva"
+      },
+      "coverImage": "/classic/tom-sawyer/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/tom-sawyer/art/ch7-s1.webp",
+          "text": {
+            "en": "So the whole town goes on this big picnic to McDougal's Cave — this massive, twisting cave system that goes on for MILES underground. All the kids are exploring, laughing, getting lost on purpose because it's fun. Tom and Becky wander off together, deeper and deeper, following passages nobody else takes. They're holding candles and everything feels exciting. Until it doesn't.",
+            "zh": "全镇的人去麦克杜格尔洞穴野餐——一个巨大的、蜿蜒的洞穴系统，地下延伸好几英里。所有小孩在里面探险、大笑、故意迷路因为好玩。汤姆和贝琪两个人走到更深处，越走越深，走了别人都不走的通道。他们举着蜡烛，一切都感觉很刺激。直到不再刺激了。",
+            "es": "Todo el pueblo va a un gran picnic a la Cueva McDougal — un sistema de cuevas enorme y retorcido que se extiende por KILÓMETROS bajo tierra. Todos los niños están explorando, riendo, perdiéndose a propósito porque es divertido. Tom y Becky se alejan juntos, más y más profundo, siguiendo pasajes que nadie más toma. Llevan velas y todo se siente emocionante. Hasta que deja de serlo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/tom-sawyer/art/ch7-s2.webp",
+          "text": {
+            "en": "They realize they're lost. Like actually lost. The candle is burning low and every tunnel looks the same. Becky starts to cry. Tom tries to be brave but you can tell he's scared too. They shout for help but only echoes come back, bouncing off the stone walls in the darkness. No one is coming. No one even knows which direction they went.",
+            "zh": "他们意识到自己迷路了。是真的迷路了。蜡烛快烧完了，每条隧道看起来都一样。贝琪开始哭。汤姆试着表现勇敢但你看得出他也怕了。他们大声呼救但只有回声传回来，在黑暗中从石壁上弹回来。没有人来。没有人知道他们往哪个方向走了。",
+            "es": "Se dan cuenta de que están perdidos. Perdidos de verdad. La vela se está consumiendo y cada túnel se ve igual. Becky empieza a llorar. Tom intenta ser valiente pero se nota que también tiene miedo. Gritan pidiendo ayuda pero solo regresan ecos, rebotando en las paredes de piedra en la oscuridad. Nadie viene. Nadie sabe siquiera en qué dirección fueron."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/tom-sawyer/art/ch7-s3.webp",
+          "text": {
+            "en": "Hours pass. Their last candle goes out. Now they're in complete, total, absolute darkness — the kind of dark where you hold your hand in front of your face and see NOTHING. Becky is exhausted. She falls asleep on the cold stone floor with her head on Tom's shoulder. Tom sits there in the dark, listening to water dripping somewhere far away, trying not to panic.",
+            "zh": "几个小时过去了。最后一根蜡烛灭了。现在他们处于完全的、彻底的、绝对的黑暗中——那种你把手放到脸前面什么都看不到的黑。贝琪累坏了。她靠在汤姆肩上在冰冷的石头地板上睡着了。汤姆坐在黑暗里，听着远处什么地方有水滴声，努力不让自己恐慌。",
+            "es": "Pasan horas. Su última vela se apaga. Ahora están en una oscuridad completa, total, absoluta — esa oscuridad donde pones la mano frente a tu cara y no ves NADA. Becky está agotada. Se queda dormida en el frío piso de piedra con la cabeza en el hombro de Tom. Tom se sienta ahí en la oscuridad, escuchando gotas de agua cayendo en algún lugar lejano, tratando de no entrar en pánico."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/tom-sawyer/art/ch7-s4.webp",
+          "text": {
+            "en": "Then it gets WORSE. Tom is feeling along the walls with a kite string — his last idea for finding a way out — when he turns a corner and sees a light in the distance. He creeps closer. And there, in the flickering shadows, holding a candle — is Injun Joe. IN THE CAVE. Tom nearly screams. He runs back to Becky without making a sound. They're not just lost anymore. They're trapped with a murderer.",
+            "zh": "然后情况更糟了。汤姆拿着风筝线沿着墙壁摸索——这是他找出路的最后一个办法——转过一个弯，他看到远处有光。他悄悄靠近。在摇曳的影子中，举着蜡烛的——是印第安·乔。在洞穴里。汤姆差点尖叫出声。他无声地跑回贝琪身边。他们不只是迷路了。他们跟一个杀人犯困在一起了。",
+            "es": "Y entonces se pone PEOR. Tom está palpando las paredes con un hilo de cometa — su última idea para encontrar la salida — cuando da vuelta en una esquina y ve una luz a lo lejos. Se acerca sigilosamente. Y ahí, entre las sombras parpadeantes, sosteniendo una vela — está Injun Joe. EN LA CUEVA. Tom casi grita. Corre de vuelta con Becky sin hacer ruido. Ya no solo están perdidos. Están atrapados con un asesino."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/tom-sawyer/art/ch7-s5.webp",
+          "text": {
+            "en": "But Tom doesn't give up. He can't — Becky is counting on him. He tries tunnel after tunnel, feeling his way through the dark with the kite string so he can always find his way back to her. And finally, FINALLY, he sees something. A tiny speck of daylight. He pushes through a hole barely big enough to crawl through and there it is — the sky. Trees. The river. He's out.",
+            "zh": "但汤姆没有放弃。他不能——贝琪在指望他。他一条隧道接一条隧道地试，用风筝线在黑暗中摸索这样他永远能找回到她身边。终于，终于，他看到了什么。一个微小的日光光点。他挤过一个勉强够爬过去的洞，然后就是——天空。树。河流。他出来了。",
+            "es": "Pero Tom no se rinde. No puede — Becky cuenta con él. Prueba túnel tras túnel, palpando su camino en la oscuridad con el hilo de cometa para siempre poder encontrar el camino de regreso a ella. Y finalmente, FINALMENTE, ve algo. Un puntito diminuto de luz del día. Se mete por un agujero apenas lo suficientemente grande para arrastrarse y ahí está — el cielo. Árboles. El río. Salió."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/tom-sawyer/art/ch7-s6.webp",
+          "text": {
+            "en": "They're rescued. They've been missing for THREE DAYS and the whole town had given them up for dead — again. But this time there's no showmanship. Tom is genuinely shattered. He and Becky were hours from dying in that cave. And when Judge Thatcher has the cave sealed shut with an iron door to keep other kids safe, Tom turns pale. Because he knows who's still inside. Injun Joe. Sealed in forever.",
+            "zh": "他们被救了。他们失踪了三天，全镇已经再次以为他们死了。但这次没有表演。汤姆是真的崩溃了。他和贝琪在洞里离死亡只差几个小时。当撒切尔法官用铁门把洞穴封死以保证其他孩子安全时，汤姆脸色苍白了。因为他知道里面还有谁。印第安·乔。永远封在里面了。",
+            "es": "Son rescatados. Han estado desaparecidos por TRES DÍAS y todo el pueblo ya los había dado por muertos — otra vez. Pero esta vez no hay espectáculo. Tom está genuinamente destrozado. Él y Becky estuvieron a horas de morir en esa cueva. Y cuando el Juez Thatcher sella la cueva con una puerta de hierro para proteger a otros niños, Tom palidece. Porque sabe quién sigue adentro. Injun Joe. Sellado para siempre."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "The Treasure",
+        "zh": "宝藏",
+        "es": "El tesoro"
+      },
+      "coverImage": "/classic/tom-sawyer/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/tom-sawyer/art/ch8-s1.webp",
+          "text": {
+            "en": "Okay so throughout this whole story, Tom and Huck have been obsessed with one thing besides adventure — treasure. They've been digging under dead trees, checking haunted houses, following every superstition about where robbers bury gold. And earlier, they actually SAW Injun Joe with a box of gold coins in an abandoned house. But he moved it before they could find it again.",
+            "zh": "好在整个故事中，汤姆和哈克除了冒险还痴迷一件事——宝藏。他们一直在枯树底下挖，检查闹鬼的房子，遵循每一个关于强盗埋金子的迷信。之前他们真的在一间废弃房子里看到印第安·乔拿着一箱金币。但他在他们找回来之前转移了。",
+            "es": "Bueno, a lo largo de toda esta historia, Tom y Huck han estado obsesionados con una cosa además de la aventura: el tesoro. Han estado cavando debajo de árboles muertos, revisando casas embrujadas, siguiendo cada superstición sobre dónde los ladrones entierran oro. Y antes, de hecho VIERON a Injun Joe con una caja de monedas de oro en una casa abandonada. Pero la movió antes de que pudieran encontrarla de nuevo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/tom-sawyer/art/ch8-s2.webp",
+          "text": {
+            "en": "Now, after the cave is sealed and Injun Joe is found dead just inside the iron door — scratching at it with his knife until the end, which is genuinely haunting — Tom realizes something. Injun Joe had been living in that cave. Which means... the treasure is probably in there too. He grabs Huck and a boat and they find a secret entrance he discovered when he was lost.",
+            "zh": "现在，洞穴被封死、印第安·乔被发现死在铁门内侧——用刀子刮门直到最后，这真的很令人心悸——汤姆意识到一件事。印第安·乔一直住在那个洞穴里。这意味着……宝藏可能也在里面。他拉上哈克坐船去了他迷路时发现的秘密入口。",
+            "es": "Ahora, después de que la cueva es sellada e Injun Joe es encontrado muerto justo detrás de la puerta de hierro — rascándola con su cuchillo hasta el final, lo cual es genuinamente perturbador — Tom se da cuenta de algo. Injun Joe había estado viviendo en esa cueva. Lo que significa... que el tesoro probablemente también está ahí. Agarra a Huck y un bote y encuentran una entrada secreta que descubrió cuando estaba perdido."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/tom-sawyer/art/ch8-s3.webp",
+          "text": {
+            "en": "They crawl back into that dark, terrifying cave — the one that almost killed Tom — with lanterns and a ball of kite string. Tom leads the way, retracing the paths he memorized in the dark. Past the place where he saw Injun Joe's shadow. Past dripping stalactites and underground pools. Deeper and deeper until they find a small natural chamber hidden behind a rock.",
+            "zh": "他们带着灯笼和一团风筝线爬回了那个黑暗恐怖的洞穴——差点要了汤姆命的那个。汤姆带路，沿着他在黑暗中记住的路线走。经过他看到印第安·乔影子的地方。经过滴水的钟乳石和地下水潭。越来越深，直到他们找到一个藏在岩石后面的小天然洞室。",
+            "es": "Se arrastran de vuelta a esa cueva oscura y aterradora — la que casi mata a Tom — con linternas y una bola de hilo de cometa. Tom guía el camino, recorriendo los senderos que memorizó en la oscuridad. Pasando el lugar donde vio la sombra de Injun Joe. Pasando estalactitas goteantes y piscinas subterráneas. Más y más profundo hasta que encuentran una pequeña cámara natural escondida detrás de una roca."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/tom-sawyer/art/ch8-s4.webp",
+          "text": {
+            "en": "And there it is. Under a cross scratched into the cave wall — the treasure. A wooden box packed with gold coins. Over twelve THOUSAND dollars. In the 1840s that's like being a millionaire. Tom and Huck just stand there staring at it, their lantern light bouncing off all that gold. Two barefoot kids from a tiny river town, and they just found an actual fortune.",
+            "zh": "就在那里。在洞壁上刻的十字下面——宝藏。一个装满金币的木箱。一万两千多美元。在1840年代这基本上等于百万富翁了。汤姆和哈克就站在那里盯着，灯笼的光在金子上跳动。两个小河镇上的赤脚孩子，找到了一笔真正的财富。",
+            "es": "Y ahí está. Debajo de una cruz rasguñada en la pared de la cueva — el tesoro. Una caja de madera llena de monedas de oro. Más de doce MIL dólares. En los 1840s eso es como ser millonario. Tom y Huck se quedan ahí parados mirándolo, la luz de sus linternas rebotando en todo ese oro. Dos niños descalzos de un pueblito junto al río, y acaban de encontrar una fortuna real."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/tom-sawyer/art/ch8-s5.webp",
+          "text": {
+            "en": "They haul the gold out of the cave in sacks, load it into their boat, and row back to town. The Widow Douglas takes Huck in and promises to raise him properly. Judge Thatcher invests the money for both boys. Tom Sawyer and Huckleberry Finn — the troublemaker and the outcast — are now the richest people under eighteen in the entire county.",
+            "zh": "他们把金子装在袋子里从洞穴里搬出来，装上船，划回镇上。道格拉斯寡妇收留了哈克并承诺好好养育他。撒切尔法官帮两个男孩把钱做了投资。汤姆·索亚和哈克贝利·芬——捣蛋鬼和被排斥的孩子——现在是全县十八岁以下最有钱的人了。",
+            "es": "Sacan el oro de la cueva en sacos, lo cargan en su bote y reman de vuelta al pueblo. La Viuda Douglas acoge a Huck y promete criarlo como se debe. El Juez Thatcher invierte el dinero para ambos chicos. Tom Sawyer y Huckleberry Finn — el alborotador y el marginado — ahora son las personas más ricas menores de dieciocho en todo el condado."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/tom-sawyer/art/ch8-s6.webp",
+          "text": {
+            "en": "But here's the beautiful thing — the treasure isn't really the point. The point is what these boys went through to get here. Tom faced a murderer. He told the truth when it could have killed him. He saved Becky in the cave. He grew up. And Huck? Huck got something worth more than gold — a home. Someone who cares about him. For a kid who slept in barrels and ate scraps, that's the real treasure.",
+            "zh": "但最美好的是——宝藏并不是重点。重点是这些男孩经历了什么才走到这里。汤姆面对了杀人犯。在可能送命的情况下说出了真相。在洞穴里救了贝琪。他长大了。哈克呢？哈克得到了比金子更珍贵的东西——一个家。有人关心他。对一个睡在桶里捡东西吃的孩子来说，这才是真正的宝藏。",
+            "es": "Pero lo hermoso es que el tesoro no es realmente el punto. El punto es todo lo que estos chicos atravesaron para llegar aquí. Tom enfrentó a un asesino. Dijo la verdad cuando podría haberle costado la vida. Salvó a Becky en la cueva. Creció. ¿Y Huck? Huck consiguió algo que vale más que el oro — un hogar. Alguien que se preocupa por él. Para un chico que dormía en barriles y comía sobras, ese es el verdadero tesoro."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/tom-sawyer/art/ch8-s7.webp",
+          "text": {
+            "en": "And that's The Adventures of Tom Sawyer. A book about a kid who tricks people into painting fences, falls in love at recess, witnesses a murder, crashes his own funeral, survives a cave, and finds buried treasure — all in one summer in a tiny town on the Mississippi. Mark Twain wrote the ultimate childhood adventure. And honestly? It still slaps over a hundred and fifty years later. Every single page.",
+            "zh": "这就是《汤姆·索亚历险记》。一本关于一个小孩的书——他骗人帮他刷栅栏，课间恋爱，目睹谋杀，闯入自己的葬礼，从洞穴中生还，找到埋藏的宝藏——全部发生在密西西比河畔一个小镇的一个夏天。马克·吐温写出了终极童年冒险。说真的？一百五十多年后依然绝了。每一页都是。",
+            "es": "Y eso son Las aventuras de Tom Sawyer. Un libro sobre un chico que engaña a la gente para que le pinten la cerca, se enamora en el recreo, presencia un asesinato, se cuela en su propio funeral, sobrevive una cueva y encuentra un tesoro enterrado — todo en un verano en un pueblito junto al Mississippi. Mark Twain escribió la aventura infantil definitiva. Y la verdad, sigue pegando más de ciento cincuenta años después. Cada página."
+          }
+        }
+      ]
+    }
+  ]
+}

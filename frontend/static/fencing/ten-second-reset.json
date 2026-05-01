@@ -1,0 +1,229 @@
+{
+  "slug": "ten-second-reset",
+  "title": {
+    "en": "The 10-Second Reset"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "The 10-Second Reset"
+      },
+      "subheading": {
+        "en": "How to recover after a bad touch and come back sharper than before."
+      },
+      "bridge": {
+        "en": "Picture this: you just got hit clean..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#0f172a'/><defs><linearGradient id='tsr-g1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.3'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#tsr-g1)'/><g transform='translate(170,115)'><circle cx='0' cy='0' r='55' fill='none' stroke='#2563eb' stroke-width='3' stroke-dasharray='8 4' opacity='0.6'/><circle cx='0' cy='0' r='40' fill='none' stroke='#f59e0b' stroke-width='2' opacity='0.4'/><line x1='0' y1='-55' x2='0' y2='-40' stroke='#f59e0b' stroke-width='2'/><text x='0' y='5' fill='#f59e0b' font-size='28' text-anchor='middle' font-weight='700' font-family='sans-serif'>10s</text><text x='0' y='22' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>RESET</text></g><g transform='translate(60,115)' opacity='0.5'><line x1='0' y1='-30' x2='0' y2='30' stroke='#2563eb' stroke-width='2'/><circle cx='0' cy='-35' r='5' fill='none' stroke='#2563eb' stroke-width='1.5'/><line x1='-5' y1='10' x2='-12' y2='25' stroke='#2563eb' stroke-width='1.5'/><line x1='5' y1='10' x2='12' y2='25' stroke='#2563eb' stroke-width='1.5'/><line x1='-4' y1='-15' x2='-20' y2='-5' stroke='#2563eb' stroke-width='1.5'/><line x1='4' y1='-15' x2='25' y2='-25' stroke='#2563eb' stroke-width='1.5'/></g><g transform='translate(280,115)' opacity='0.5'><line x1='0' y1='-30' x2='0' y2='30' stroke='#2563eb' stroke-width='2'/><circle cx='0' cy='-35' r='5' fill='none' stroke='#2563eb' stroke-width='1.5'/><line x1='-5' y1='10' x2='-12' y2='25' stroke='#2563eb' stroke-width='1.5'/><line x1='5' y1='10' x2='12' y2='25' stroke='#2563eb' stroke-width='1.5'/><line x1='4' y1='-15' x2='20' y2='-5' stroke='#2563eb' stroke-width='1.5'/><line x1='-4' y1='-15' x2='-25' y2='-25' stroke='#2563eb' stroke-width='1.5'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "You Just Got Hit"
+      },
+      "quote": {
+        "en": "The touch is over. The next one hasn't started. This gap is yours."
+      },
+      "attribution": {
+        "en": "Coaching principle"
+      },
+      "body": {
+        "en": "Score goes up. Mask comes off. Your stomach drops.\n\nEvery fencer knows the feeling: a clean hit you didn't see coming. Now your brain wants to replay it on loop. \"How did I miss that? Why didn't I parry?\"\n\nThat replay is a trap. The touch that just happened cannot be changed. But the next ten seconds? Those belong to you."
+      },
+      "bridge": {
+        "en": "So what actually happens in your brain..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><g transform='translate(170,60)'><rect x='-120' y='-20' width='240' height='40' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='-100' y='5' fill='#ef4444' font-size='22' font-weight='700' font-family='sans-serif'>3</text><text x='-70' y='5' fill='#64748b' font-size='16' font-family='sans-serif'>-</text><text x='-45' y='5' fill='#2563eb' font-size='22' font-weight='700' font-family='sans-serif'>5</text><text x='20' y='2' fill='#94a3b8' font-size='11' font-family='sans-serif'>Score just changed</text></g><g transform='translate(170,125)'><path d='M-60,0 C-60,-30 -20,-30 0,-10 C20,-30 60,-30 60,0 C60,25 20,50 0,60 C-20,50 -60,25 -60,0Z' fill='none' stroke='#ef4444' stroke-width='2' opacity='0.4'/><animateTransform attributeName='transform' type='translate' values='170,125;170,128;170,125' dur='1.5s' repeatCount='indefinite'/><text x='0' y='5' fill='#f59e0b' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='600'>RACING</text><text x='0' y='20' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>heart rate spike</text></g><g transform='translate(170,185)'><path d='M0,0 L30,-8 L60,0' fill='none' stroke='#ef4444' stroke-width='2' stroke-dasharray='4 3' opacity='0.5'/><path d='M60,0 L90,12 L120,-5 L150,8' fill='none' stroke='#ef4444' stroke-width='2' stroke-dasharray='4 3' opacity='0.3'/><circle cx='0' cy='0' r='3' fill='#ef4444'/><text x='160' y='4' fill='#64748b' font-size='9' font-family='sans-serif'>spiral</text></g></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Your Brain on a Bad Touch"
+      },
+      "quote": {
+        "en": "Frustration is not a feeling. It's a signal you haven't let go yet."
+      },
+      "attribution": {
+        "en": "Sport psychology"
+      },
+      "body": {
+        "en": "When you get hit, your amygdala fires a threat response. Cortisol floods in. Your thinking brain dims and your reaction brain takes over.\n\nThis is why the next touch often goes badly too. You're fencing from frustration, not from your game plan. Two bad touches become three. Three become a run.\n\nThe reset breaks the chain."
+      },
+      "bridge": {
+        "en": "Here's the technique that stops the spiral..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><g transform='translate(170,65)'><ellipse cx='0' cy='0' rx='50' ry='35' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='0' y='-8' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>THINKING</text><text x='0' y='5' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>BRAIN</text><rect x='-35' y='-20' width='70' height='30' rx='4' fill='#ef4444' opacity='0.25'/><text x='0' y='-2' fill='#ef4444' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>DIMMED</text></g><g transform='translate(170,150)'><ellipse cx='0' cy='0' rx='40' ry='28' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>THREAT</text><text x='0' y='8' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>RESPONSE</text><circle cx='-55' cy='0' r='4' fill='#ef4444' opacity='0.6'/><circle cx='55' cy='0' r='4' fill='#ef4444' opacity='0.6'/><circle cx='-65' cy='-12' r='3' fill='#ef4444' opacity='0.4'/><circle cx='65' cy='12' r='3' fill='#ef4444' opacity='0.4'/><text x='-55' y='18' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>cortisol</text><text x='55' y='-12' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>cortisol</text></g><path d='M170,100 L170,120' stroke='#ef4444' stroke-width='2' marker-end='url(#arr-r)'/><defs><marker id='arr-r' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#ef4444'/></marker></defs></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Three-Step Reset"
+      },
+      "quote": {
+        "en": "Breathe. Walk. Choose."
+      },
+      "attribution": {
+        "en": "Reset protocol"
+      },
+      "body": {
+        "en": "Step 1: BREATHE. One sharp exhale through your mouth. Push the air out hard. This tells your nervous system the threat is over.\n\nStep 2: WALK. Turn, walk to the end of the strip. Feel your feet on the piste. This physical movement breaks the mental replay.\n\nStep 3: CHOOSE. Pick one word for the next touch. \"Distance.\" \"Patience.\" \"Attack.\" One word, one focus."
+      },
+      "bridge": {
+        "en": "Let's break down each step..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><g transform='translate(55,110)'><circle cx='0' cy='0' r='30' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-5' fill='#2563eb' font-size='24' text-anchor='middle' font-weight='700' font-family='sans-serif'>1</text><text x='0' y='12' fill='#94a3b8' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>BREATHE</text></g><g transform='translate(170,110)'><circle cx='0' cy='0' r='30' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-5' fill='#2563eb' font-size='24' text-anchor='middle' font-weight='700' font-family='sans-serif'>2</text><text x='0' y='12' fill='#94a3b8' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>WALK</text></g><g transform='translate(285,110)'><circle cx='0' cy='0' r='30' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-5' fill='#f59e0b' font-size='24' text-anchor='middle' font-weight='700' font-family='sans-serif'>3</text><text x='0' y='12' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>CHOOSE</text></g><line x1='88' y1='110' x2='137' y2='110' stroke='#334155' stroke-width='2' marker-end='url(#arr-b)'/><line x1='203' y1='110' x2='252' y2='110' stroke='#334155' stroke-width='2' marker-end='url(#arr-b)'/><defs><marker id='arr-b' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs><text x='170' y='30' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif' opacity='0.7'>10 seconds. Three moves. Back in control.</text></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Step 1: The Power Exhale"
+      },
+      "quote": {
+        "en": "You cannot think your way calm. You have to breathe your way there."
+      },
+      "attribution": {
+        "en": "Breathing science"
+      },
+      "body": {
+        "en": "Not a deep breath in. A sharp breath OUT. Blow the air out through your mouth like you're fogging a mirror.\n\nWhy out first? A hard exhale activates your vagus nerve. It drops your heart rate within seconds. Your hands stop shaking. Your vision widens.\n\nTry it right now. One sharp exhale. Feel your shoulders drop? That's the reset starting."
+      },
+      "bridge": {
+        "en": "Now your body is calmer. Move it..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><g transform='translate(170,100)'><circle cx='0' cy='0' r='45' fill='none' stroke='#2563eb' stroke-width='2' opacity='0.3'/><circle cx='0' cy='0' r='35' fill='none' stroke='#2563eb' stroke-width='2' opacity='0.5'/><circle cx='0' cy='0' r='25' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><path d='M0,-10 L0,10' stroke='#f59e0b' stroke-width='2.5' stroke-linecap='round'/><path d='M-7,-3 L0,10 L7,-3' fill='none' stroke='#f59e0b' stroke-width='2.5' stroke-linecap='round'/></g><g transform='translate(170,100)'><path d='M0,50 Q-25,60 -35,75' fill='none' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='3 3' opacity='0.5'/><path d='M0,50 Q25,60 35,75' fill='none' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='3 3' opacity='0.5'/><path d='M0,50 Q0,65 0,80' fill='none' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='3 3' opacity='0.5'/></g><text x='170' y='30' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>EXHALE HARD</text><text x='170' y='200' fill='#64748b' font-size='9' text-anchor='middle' font-family='sans-serif'>vagus nerve activation = instant calm</text></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Step 2: Walk the Strip"
+      },
+      "quote": {
+        "en": "Move your body, move your mind."
+      },
+      "attribution": {
+        "en": "Movement resets"
+      },
+      "body": {
+        "en": "After the exhale, turn and walk back to your en garde line. Not fast. Not slow. Deliberate.\n\nFeel your feet on the piste. Notice the surface under each step. This isn't wasted time -- it's a pattern interrupt. Your brain cannot replay the last touch AND pay attention to your feet at the same time.\n\nBy the time you reach your line, the replay loop is broken."
+      },
+      "bridge": {
+        "en": "Body calm. Replay broken. One step left..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><rect x='30' y='140' width='280' height='12' rx='2' fill='#1e293b' stroke='#334155' stroke-width='1'/><line x1='170' y1='140' x2='170' y2='152' stroke='#f59e0b' stroke-width='1.5' stroke-dasharray='2 2'/><g transform='translate(80,115)' opacity='0.3'><circle cx='0' cy='-25' r='6' fill='none' stroke='#64748b' stroke-width='1.5'/><line x1='0' y1='-19' x2='0' y2='0' stroke='#64748b' stroke-width='1.5'/><line x1='-6' y1='-8' x2='6' y2='-14' stroke='#64748b' stroke-width='1.5'/><line x1='6' y1='-8' x2='-6' y2='-14' stroke='#64748b' stroke-width='1.5'/><line x1='-5' y1='10' x2='0' y2='0' stroke='#64748b' stroke-width='1.5'/><line x1='5' y1='10' x2='0' y2='0' stroke='#64748b' stroke-width='1.5'/></g><g transform='translate(140,110)'><circle cx='0' cy='-25' r='6' fill='none' stroke='#2563eb' stroke-width='2'/><line x1='0' y1='-19' x2='0' y2='0' stroke='#2563eb' stroke-width='2'/><line x1='-8' y1='-12' x2='0' y2='-8' stroke='#2563eb' stroke-width='2'/><line x1='8' y1='-12' x2='0' y2='-8' stroke='#2563eb' stroke-width='2'/><line x1='-5' y1='12' x2='0' y2='0' stroke='#2563eb' stroke-width='2'/><line x1='5' y1='12' x2='0' y2='0' stroke='#2563eb' stroke-width='2'/></g><g transform='translate(200,108)' opacity='0.5'><circle cx='0' cy='-25' r='6' fill='none' stroke='#2563eb' stroke-width='1.5'/><line x1='0' y1='-19' x2='0' y2='0' stroke='#2563eb' stroke-width='1.5'/><line x1='-8' y1='-10' x2='0' y2='-8' stroke='#2563eb' stroke-width='1.5'/><line x1='8' y1='-10' x2='0' y2='-8' stroke='#2563eb' stroke-width='1.5'/><line x1='-5' y1='12' x2='0' y2='0' stroke='#2563eb' stroke-width='1.5'/><line x1='5' y1='12' x2='0' y2='0' stroke='#2563eb' stroke-width='1.5'/></g><path d='M95,120 L130,117 M155,113 L190,111' stroke='#f59e0b' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arr-w)'/><defs><marker id='arr-w' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#f59e0b'/></marker></defs><text x='170' y='40' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>walk back: feel every step on the piste</text><circle cx='100' cy='155' r='4' fill='#f59e0b' opacity='0.3'/><circle cx='130' cy='155' r='4' fill='#f59e0b' opacity='0.4'/><circle cx='160' cy='155' r='4' fill='#f59e0b' opacity='0.5'/><circle cx='190' cy='155' r='4' fill='#f59e0b' opacity='0.6'/><text x='170' y='180' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>each footstep = pattern interrupt</text></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Step 3: Choose One Word"
+      },
+      "quote": {
+        "en": "One word. One focus. That's all you need for one touch."
+      },
+      "attribution": {
+        "en": "Focus protocol"
+      },
+      "body": {
+        "en": "As you reach your line, pick ONE word for the next touch. Not a plan. Not a combo. One word.\n\n\"Distance\" -- if you got hit because you were too close. \"Patience\" -- if you attacked too early. \"Blade\" -- if you need to find their steel first.\n\nThis word replaces the noise. It gives your brain a single job. One word is all you can hold under pressure anyway."
+      },
+      "bridge": {
+        "en": "Now put all three together on the strip..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><g transform='translate(170,55)'><rect x='-70' y='-20' width='140' height='36' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='4' fill='#f59e0b' font-size='16' text-anchor='middle' font-weight='700' font-family='sans-serif'>DISTANCE</text></g><g transform='translate(170,110)'><rect x='-70' y='-20' width='140' height='36' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='4' fill='#2563eb' font-size='16' text-anchor='middle' font-weight='700' font-family='sans-serif'>PATIENCE</text></g><g transform='translate(170,165)'><rect x='-70' y='-20' width='140' height='36' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='4' fill='#2563eb' font-size='16' text-anchor='middle' font-weight='700' font-family='sans-serif'>BLADE</text></g><circle cx='60' cy='55' r='3' fill='#f59e0b' opacity='0.6'/><circle cx='280' cy='110' r='3' fill='#2563eb' opacity='0.6'/><circle cx='60' cy='165' r='3' fill='#2563eb' opacity='0.6'/><text x='170' y='210' fill='#64748b' font-size='9' text-anchor='middle' font-family='sans-serif'>pick one. hold it. fence from it.</text></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "What Elite Fencers Do"
+      },
+      "quote": {
+        "en": "Watch any World Cup final. The reset is invisible -- but it's always there."
+      },
+      "attribution": {
+        "en": "Competition observation"
+      },
+      "body": {
+        "en": "Watch elite fencers between touches. They don't slam their mask down. They don't stare at the ceiling. They run a reset.\n\nSome tap their thigh. Some adjust their glove. Some take two deliberate steps back. The specific trigger doesn't matter. What matters is the pattern: release, move, refocus.\n\nYou can build your own version. The key is making it automatic through practice."
+      },
+      "bridge": {
+        "en": "But how do you practice a mental skill..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><g transform='translate(85,110)'><circle cx='0' cy='-30' r='8' fill='none' stroke='#f59e0b' stroke-width='2'/><line x1='0' y1='-22' x2='0' y2='5' stroke='#f59e0b' stroke-width='2'/><line x1='-10' y1='-10' x2='0' y2='-5' stroke='#f59e0b' stroke-width='2'/><line x1='10' y1='-18' x2='30' y2='-30' stroke='#f59e0b' stroke-width='2'/><line x1='-6' y1='18' x2='0' y2='5' stroke='#f59e0b' stroke-width='2'/><line x1='6' y1='18' x2='0' y2='5' stroke='#f59e0b' stroke-width='2'/><circle cx='-10' cy='2' r='3' fill='#f59e0b' opacity='0.4'/><text x='0' y='35' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>tap</text></g><g transform='translate(170,110)'><circle cx='0' cy='-30' r='8' fill='none' stroke='#2563eb' stroke-width='2'/><line x1='0' y1='-22' x2='0' y2='5' stroke='#2563eb' stroke-width='2'/><line x1='-10' y1='-15' x2='-5' y2='-8' stroke='#2563eb' stroke-width='2'/><line x1='10' y1='-15' x2='15' y2='-8' stroke='#2563eb' stroke-width='2'/><line x1='-6' y1='18' x2='0' y2='5' stroke='#2563eb' stroke-width='2'/><line x1='6' y1='18' x2='0' y2='5' stroke='#2563eb' stroke-width='2'/><circle cx='18' cy='-5' r='3' fill='#2563eb' opacity='0.4'/><text x='0' y='35' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>adjust</text></g><g transform='translate(255,110)'><circle cx='0' cy='-30' r='8' fill='none' stroke='#2563eb' stroke-width='2'/><line x1='0' y1='-22' x2='0' y2='5' stroke='#2563eb' stroke-width='2'/><line x1='-8' y1='-12' x2='0' y2='-8' stroke='#2563eb' stroke-width='2'/><line x1='8' y1='-12' x2='0' y2='-8' stroke='#2563eb' stroke-width='2'/><line x1='-6' y1='18' x2='0' y2='5' stroke='#2563eb' stroke-width='2'/><line x1='6' y1='18' x2='0' y2='5' stroke='#2563eb' stroke-width='2'/><path d='M10,5 L20,0' stroke='#2563eb' stroke-width='1.5' stroke-dasharray='3 2' marker-end='url(#arr-e)'/><text x='0' y='35' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>step back</text></g><defs><marker id='arr-e' markerWidth='5' markerHeight='5' refX='4' refY='2.5' orient='auto'><path d='M0,0 L5,2.5 L0,5' fill='#2563eb'/></marker></defs><text x='170' y='30' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>PERSONAL TRIGGERS</text><text x='170' y='200' fill='#64748b' font-size='9' text-anchor='middle' font-family='sans-serif'>same pattern: release, move, refocus</text></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Practice the Reset in Training"
+      },
+      "quote": {
+        "en": "You don't rise to the level of your goals. You fall to the level of your training."
+      },
+      "attribution": {
+        "en": "Archilochus"
+      },
+      "body": {
+        "en": "Don't wait for a tournament to try this. Practice it in every lesson.\n\nDrill: Have your partner score on you deliberately. Then run the reset before the next touch. Exhale. Walk. Word. Repeat twenty times until it's muscle memory.\n\nThe goal isn't to never get frustrated. It's to make the recovery automatic. Like a parry -- you train it until you don't think, you just do."
+      },
+      "bridge": {
+        "en": "One last thing about what the reset really means..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "In Lessons"
+          },
+          "body": {
+            "en": "Ask your coach to score on you, then pause. Run the full reset before continuing. Make it part of the drill."
+          }
+        },
+        {
+          "title": {
+            "en": "In Practice Bouts"
+          },
+          "body": {
+            "en": "After every touch against you, run the three steps. Your partner can wait. This is training, not rushing."
+          }
+        },
+        {
+          "title": {
+            "en": "Before Tournaments"
+          },
+          "body": {
+            "en": "Write your three go-to cue words on a card. Keep it in your bag. Glance at it between bouts."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><g transform='translate(170,45)'><rect x='-100' y='-18' width='200' height='36' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='0' y='5' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>PRACTICE PROTOCOL</text></g><g transform='translate(170,100)'><rect x='-130' y='-22' width='260' height='18' rx='3' fill='#1e293b'/><rect x='-130' y='-22' width='52' height='18' rx='3' fill='#2563eb' opacity='0.3'/><text x='-104' y='-10' fill='#e2e8f0' font-size='8' text-anchor='middle' font-family='sans-serif'>1</text><rect x='-130' y='0' width='260' height='18' rx='3' fill='#1e293b'/><rect x='-130' y='0' width='104' height='18' rx='3' fill='#2563eb' opacity='0.4'/><text x='-78' y='12' fill='#e2e8f0' font-size='8' text-anchor='middle' font-family='sans-serif'>5</text><rect x='-130' y='22' width='260' height='18' rx='3' fill='#1e293b'/><rect x='-130' y='22' width='182' height='18' rx='3' fill='#2563eb' opacity='0.5'/><text x='-39' y='34' fill='#e2e8f0' font-size='8' text-anchor='middle' font-family='sans-serif'>10</text><rect x='-130' y='44' width='260' height='18' rx='3' fill='#1e293b'/><rect x='-130' y='44' width='260' height='18' rx='3' fill='#f59e0b' opacity='0.4'/><text x='0' y='56' fill='#0f172a' font-size='8' text-anchor='middle' font-weight='700' font-family='sans-serif'>20 reps = automatic</text></g><text x='170' y='195' fill='#64748b' font-size='9' text-anchor='middle' font-family='sans-serif'>reps until it becomes reflex</text></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Are a Fencer Who Resets"
+      },
+      "quote": {
+        "en": "Your hands are shaking. Good. That means you care. Now breathe."
+      },
+      "attribution": {
+        "en": "Coach wisdom"
+      },
+      "body": {
+        "en": "The best fencers in the world get rattled. They get hit by touches they should have seen. They lose leads. The difference is what happens in the next ten seconds.\n\nYou don't need to be fearless. You need to be someone who resets. Exhale. Walk. Word. Back on the line. Eyes up. Ready.\n\nThat's not a skill you're born with. That's a skill you build. Starting now."
+      },
+      "bridge": {
+        "en": "Exhale. Walk. Word. You've got this."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><defs><linearGradient id='tsr-fin' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.15'/><stop offset='100%' stop-color='#f59e0b' stop-opacity='0.1'/></linearGradient></defs><rect width='340' height='220' rx='18' fill='url(#tsr-fin)'/><g transform='translate(170,95)'><circle cx='0' cy='-35' r='10' fill='none' stroke='#f59e0b' stroke-width='2.5'/><line x1='0' y1='-25' x2='0' y2='10' stroke='#f59e0b' stroke-width='2.5'/><line x1='-12' y1='-8' x2='0' y2='0' stroke='#f59e0b' stroke-width='2.5'/><line x1='12' y1='-15' x2='35' y2='-30' stroke='#f59e0b' stroke-width='2.5'/><line x1='-8' y1='28' x2='0' y2='10' stroke='#f59e0b' stroke-width='2.5'/><line x1='8' y1='28' x2='0' y2='10' stroke='#f59e0b' stroke-width='2.5'/></g><rect x='50' y='150' width='240' height='8' rx='2' fill='#1e293b' stroke='#334155' stroke-width='0.5'/><line x1='170' y1='150' x2='170' y2='158' stroke='#f59e0b' stroke-width='1' stroke-dasharray='2 2'/><text x='170' y='35' fill='#f59e0b' font-size='13' text-anchor='middle' font-weight='700' font-family='sans-serif'>READY</text><text x='100' y='185' fill='#2563eb' font-size='10' text-anchor='middle' font-family='sans-serif'>exhale</text><text x='170' y='185' fill='#2563eb' font-size='10' text-anchor='middle' font-family='sans-serif'>walk</text><text x='240' y='185' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>word</text><circle cx='100' cy='192' r='2' fill='#2563eb' opacity='0.5'/><circle cx='170' cy='192' r='2' fill='#2563eb' opacity='0.5'/><circle cx='240' cy='192' r='2.5' fill='#f59e0b' opacity='0.7'/></svg>"
+    }
+  ]
+}

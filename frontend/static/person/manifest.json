@@ -1,0 +1,18 @@
+{
+  "decks": [
+    {
+      "slug": "frida-kahlo",
+      "title": {
+        "en": "Frida Kahlo"
+      },
+      "description": {
+        "en": "Magdalena Carmen Frida Kahlo y Calderón (1907–1954). The painter who turned a broken body into a mirror for an entire nation's identity — from the Blue House in Coyoacán to the most expensive work by a woman artist at auction."
+      },
+      "publishedAt": "2026-04-13T12:00:00Z",
+      "slideCount": 10,
+      "languages": ["en"],
+      "coverImage": "/person/img/01-title.webp",
+      "artComplete": true
+    }
+  ]
+}

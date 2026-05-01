@@ -1,0 +1,393 @@
+{
+  "slug": "iron-walk",
+  "title": {
+    "en": "Iron Walk",
+    "es": "Hierro y Niebla",
+    "pt": "Caminhada de Ferro",
+    "fr": "Marche de fer",
+    "de": "Eisengang",
+    "zh": "铁色夜行",
+    "ko": "철의 밤길",
+    "ja": "鉄の夜路",
+    "hi": "लोहे की रात",
+    "ru": "Железная прогулка",
+    "sw": "Njia ya Chuma",
+    "am": "የብረት ጉዞ",
+    "yo": "Irin-ajo Irin"
+  },
+  "subtitle": {
+    "en": "A solitary passage through the machine district",
+    "es": "Un paso solitario por el distrito de las máquinas",
+    "pt": "Uma passagem solitária pelo distrito das máquinas",
+    "fr": "Une traversée solitaire du quartier des machines",
+    "de": "Ein einsamer Gang durch das Maschinenviertel",
+    "zh": "独自穿过机器城的深夜",
+    "ko": "기계 지구를 홀로 지나는 밤",
+    "ja": "機械街をひとり歩く夜",
+    "hi": "मशीनों के मोहल्ले से अकेली रात की गुज़र",
+    "ru": "Одинокий путь через машинный квартал",
+    "sw": "Kutembea peke yangu katika mtaa wa mashine",
+    "am": "በማሽን ሰፈር ውስጥ ብቸኛ ጉዞ",
+    "yo": "Irin-ajo adani nipase agbegbe ero"
+  },
+  "coverImage": "/walk/iron-walk-cover.webp",
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "zh",
+    "ko",
+    "ja",
+    "hi",
+    "ru",
+    "sw",
+    "am",
+    "yo"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "image": "/walk/iron-walk-1.jpg",
+      "caption": {
+        "en": "The old wall remembers what the new light can't erase",
+        "es": "El viejo muro recuerda lo que la luz nueva no puede borrar",
+        "pt": "O velho muro lembra o que a luz nova não consegue apagar",
+        "fr": "Le vieux mur se souvient de ce que la lumière neuve n'efface pas",
+        "de": "Die alte Mauer erinnert sich an das, was das neue Licht nicht löschen kann",
+        "zh": "老墙记得的东西，新光抹不掉",
+        "ko": "오래된 벽은 새 빛이 지우지 못하는 걸 기억한다",
+        "ja": "古い壁は、新しい光が消せないものを覚えている",
+        "hi": "पुरानी दीवार को वो याद है जो नई रोशनी मिटा नहीं पाती",
+        "ru": "Старая стена помнит то, что новый свет не сотрёт",
+        "sw": "Ukuta wa zamani unakumbuka mambo ambayo mwanga mpya hauwezi kufuta",
+        "am": "የድሮው ግድግዳ አዲሱ ብርሃን ሊደመስሰው የማይችለውን ያስታውሳል",
+        "yo": "Ogiri atijo ranti ohun ti imole titun ko le pa re"
+      },
+      "story": {
+        "en": "I turn down a lane I don't recognize anymore. The stone wall on my left is older than anything in this city — but now its mortar glows. Cyan threads pulse through the cracks like veins carrying current.\n\nA brass lamppost ahead vents steam into the dark. Someone was here before me. The wet gravel crunches under my boots and I keep walking, because the fog at the end of the path looks like it's waiting.",
+        "es": "Doblo por un callejón que ya no reconozco. El muro de piedra a mi izquierda es más viejo que todo en esta ciudad — pero ahora su argamasa brilla. Hilos de cian laten entre las grietas como venas que transportan corriente.\n\nUn farol de bronce adelante expulsa vapor hacia la oscuridad. Alguien estuvo aquí antes que yo. La grava mojada cruje bajo mis botas y sigo caminando, porque la niebla al final del sendero parece estar esperándome.",
+        "pt": "Entro por uma viela que já não reconheço. O muro de pedra à minha esquerda é mais antigo que qualquer coisa nesta cidade — mas agora a argamassa brilha. Fios de ciano pulsam pelas fendas como veias carregando corrente.\n\nUm lampião de latão ali adiante solta vapor na escuridão. Alguém passou aqui antes de mim. O cascalho molhado range sob minhas botas e eu continuo andando, porque a neblina no fim do caminho parece estar me esperando.",
+        "fr": "Je m'engage dans une ruelle que je ne reconnais plus. Le mur de pierre à ma gauche est plus ancien que tout dans cette ville — mais son mortier brille maintenant. Des fils cyan pulsent dans les fissures comme des veines charriant du courant.\n\nUn lampadaire en laiton crache de la vapeur dans le noir, un peu plus loin. Quelqu'un est passé avant moi. Le gravier mouillé crisse sous mes bottes et je continue, parce que le brouillard au bout du chemin a l'air de m'attendre.",
+        "de": "Ich biege in eine Gasse, die ich nicht mehr erkenne. Die Steinmauer zu meiner Linken ist älter als alles in dieser Stadt — aber jetzt leuchtet der Mörtel. Cyanfarbene Fäden pulsieren durch die Risse wie Adern, die Strom führen.\n\nEine Messinglaterne weiter vorn stößt Dampf in die Dunkelheit. Jemand war vor mir hier. Der nasse Kies knirscht unter meinen Stiefeln und ich gehe weiter, weil der Nebel am Ende des Wegs so aussieht, als würde er warten.",
+        "zh": "我拐进一条已经认不出的巷子。左手边的石墙比这座城里所有东西都老——但现在灰缝在发光。青色的丝线顺着裂缝搏动，像血管里流着的是电。\n\n前面一根铜灯柱往黑暗里喷着蒸汽。有人先我一步来过。湿砾石在靴底嘎吱响，我没停，因为路尽头的雾看起来像是在等。",
+        "ko": "더 이상 알아볼 수 없는 골목으로 꺾어든다. 왼쪽 돌담은 이 도시의 어떤 것보다 오래됐는데——이제 그 줄눈이 빛난다. 청록빛 실이 갈라진 틈을 따라 맥박치듯 흐른다. 혈관에 전류가 도는 것 같다.\n\n앞쪽 구리 가로등 기둥이 어둠 속으로 증기를 내뿜는다. 나보다 먼저 누군가 여길 지나갔다. 젖은 자갈이 부츠 밑에서 서걱거리고, 나는 계속 걷는다. 길 끝의 안개가 기다리고 있는 것처럼 보이니까.",
+        "ja": "もう見覚えのない路地に入る。左手の石壁はこの街の何より古い——なのに今、目地が光っている。シアンの糸が亀裂を伝って脈打つ。血管に電流が通っているみたいだ。\n\n先に真鍮の街灯が闇へ蒸気を噴いている。誰かが先にここを通った。濡れた砂利がブーツの下で軋み、僕は歩き続ける。道の先の霧が、待っているように見えるから。",
+        "hi": "एक ऐसी गली में मुड़ता हूँ जो अब पहचान में नहीं आती। बाईं तरफ़ की पत्थर की दीवार इस शहर की हर चीज़ से पुरानी है — लेकिन अब उसके जोड़ चमक रहे हैं। नीली-हरी धागे-सी लकीरें दरारों में नब्ज़ की तरह धड़कती हैं, जैसे नसों में बिजली बह रही हो।\n\nआगे एक पीतल का लैम्पपोस्ट अँधेरे में भाप उगल रहा है। कोई मुझसे पहले यहाँ आया था। गीली बजरी बूटों के नीचे चरमराती है और मैं चलता रहता हूँ, क्योंकि रास्ते के आख़िर में धुंध ऐसे लगती है जैसे इंतज़ार कर रही हो।",
+        "ru": "Сворачиваю в переулок, который больше не узнаю. Каменная стена слева старше всего в этом городе — но теперь её швы светятся. Бирюзовые нити пульсируют в трещинах, как вены, несущие ток.\n\nВпереди латунный фонарь выпускает пар в темноту. Кто-то был здесь до меня. Мокрый гравий хрустит под ботинками, и я иду дальше — потому что туман в конце дороги будто ждёт.",
+        "sw": "Napiga kona kwenye njia ambayo siitambui tena. Ukuta wa mawe kushoto kwangu ni wa zamani kuliko kitu chochote katika jiji hili — lakini sasa chokaa yake inang'aa. Nyuzi za rangi ya samawati zinapiga mapigo kwenye nyufa kama mishipa inayobeba umeme.\n\nMbele, taa ya shaba inatoa mvuke gizani. Mtu alikuwa hapa kabla yangu. Changarawe cha mvua kinanong'ona chini ya viatu vyangu, na naendelea kutembea — kwa sababu ukungu mwishoni mwa njia unaonekana kama unanisubiri.",
+        "am": "ከአሁን በኋላ የማላውቀው ጎዳና ውስጥ እገባለሁ። በግራ ያለው የድንጋይ ግድግዳ ከዚህ ከተማ ሁሉ ይበልጣል — ግን አሁን ጭቃው ያበራል። ሰማያዊ ክሮች በስንጥቁ ውስጥ ይምታሉ፣ ኤሌክትሪክ እንደሚሸከሙ ደም ስሮች።\n\nፊት ለፊት የነሐስ መብራት ወደ ጨለማው ትነት ይለቃል። ከእኔ በፊት አንድ ሰው እዚህ ነበር። እርጥብ ጠጠር ከጫማዬ ስር ይንቀረቀራል፣ መራመዴን እቀጥላለሁ — ምክንያቱም በመንገዱ ጫፍ ያለው ጭጋግ እየጠበቀኝ ያለ ይመስላል።",
+        "yo": "Mo yipada si opopona ti nko mo mo. Ogiri okuta ni apa osi mi ti dagba ju gbogbo ohun ti o wa ni ilu yi lo — sugbon ni bayi amola re n tan imole. Awon okun alawo sanma n lu ninu awon ila bi isan ti n gbe ina monamona.\n\nNiwaju, atupa ide kan n tu oru sinu okunkun. Enikan ti wa nibi saju mi. Okuta wewe tutu n se ariwo labe bata mi, mo si n tesiwaju nitori pe ikuku ni opin ona naa dabi eni pe o n duro de mi."
+      },
+      "sentiment": "melancholy",
+      "bridge": {
+        "en": "The fog thickens where the path dips underground.",
+        "es": "La niebla se espesa donde el camino baja bajo tierra.",
+        "pt": "A neblina engrossa onde o caminho desce para o subsolo.",
+        "fr": "Le brouillard s'épaissit là où le chemin s'enfonce sous terre.",
+        "de": "Der Nebel wird dichter, wo der Weg unterirdisch abfällt.",
+        "zh": "雾在路面沉入地下的地方变浓了。",
+        "ko": "안개가 길이 지하로 내려가는 곳에서 짙어진다.",
+        "ja": "霧は道が地下へ沈むあたりで濃くなる。",
+        "hi": "जहाँ रास्ता ज़मीन के नीचे उतरता है, वहाँ धुंध और गाढ़ी हो जाती है।",
+        "ru": "Туман густеет там, где тропа уходит под землю.",
+        "sw": "Ukungu unazidi kuziba mahali njia inaposhuka chini ya ardhi.",
+        "am": "መንገዱ ወደ መሬት ስር በሚወርድበት ቦታ ጭጋጉ ይጸናል።",
+        "yo": "Ikuku n nipo si ibi ti ona naa ti n lo si abe ile."
+      },
+      "cutouts": {
+        "character": "s1-mahito-fogpath.webp"
+      }
+    },
+    {
+      "id": 2,
+      "image": "/walk/iron-walk-2.jpg",
+      "caption": {
+        "en": "Some doors are too large to have been built for us",
+        "es": "Algunas puertas son demasiado grandes para haber sido hechas para nosotros",
+        "pt": "Algumas portas são grandes demais para terem sido feitas pra gente",
+        "fr": "Certaines portes sont trop grandes pour avoir été construites pour nous",
+        "de": "Manche Tore sind zu groß, als wären sie nicht für uns gebaut",
+        "zh": "有些门太大了，不可能是为我们造的",
+        "ko": "어떤 문은 우리를 위해 만들어진 것치고 너무 크다",
+        "ja": "あまりに大きな門は、人間のために造られたものじゃない",
+        "hi": "कुछ दरवाज़े इतने बड़े हैं कि हमारे लिए बने ही नहीं हो सकते",
+        "ru": "Некоторые двери слишком велики, чтобы быть для нас",
+        "sw": "Milango mingine ni mikubwa mno kuwa ilijengwa kwa ajili yetu",
+        "am": "አንዳንድ በሮች ለኛ ተብለው ለመሰራት በጣም ትልቅ ናቸው",
+        "yo": "Awon ilekun kan tobi ju fun awa eniyan"
+      },
+      "story": {
+        "en": "The arch swallows me. I didn't expect the scale of it — riveted brass curving overhead like the ribcage of something ancient, circuit traces etched into the metal like a language I almost understand.\n\nBelow, a footbridge crosses dark water. Steam pours through from somewhere I can't see. The sound changes here. Everything echoes differently when you're inside the machine.",
+        "es": "El arco me traga. No esperaba esta escala — bronce remachado curvándose sobre mi cabeza como la caja torácica de algo antiguo, trazos de circuitos grabados en el metal como un idioma que casi entiendo.\n\nAbajo, una pasarela cruza agua oscura. El vapor entra a raudales desde algún lugar que no alcanzo a ver. El sonido cambia aquí. Todo resuena distinto cuando estás dentro de la máquina.",
+        "pt": "O arco me engole. Eu não esperava essa escala — latão rebitado se curvando lá em cima como a caixa torácica de algo ancestral, traços de circuitos gravados no metal como uma língua que eu quase entendo.\n\nEmbaixo, uma passarela cruza água escura. Vapor jorra de algum lugar que eu não consigo ver. O som muda aqui. Tudo ecoa diferente quando você está dentro da máquina.",
+        "fr": "L'arche m'avale. Je ne m'attendais pas à cette échelle — du laiton riveté qui s'incurve au-dessus de moi comme la cage thoracique de quelque chose d'ancien, des tracés de circuits gravés dans le métal comme une langue que je comprends presque.\n\nEn dessous, une passerelle enjambe une eau noire. La vapeur s'engouffre depuis un endroit que je ne vois pas. Le son change ici. Tout résonne autrement quand on est à l'intérieur de la machine.",
+        "de": "Der Bogen verschluckt mich. Ich hatte nicht mit diesem Ausmaß gerechnet — genietetes Messing, das sich über mir wölbt wie der Brustkorb von etwas Uraltem, Schaltkreisspuren ins Metall geätzt wie eine Sprache, die ich fast verstehe.\n\nDarunter überquert ein Steg dunkles Wasser. Dampf dringt von irgendwo herein, das ich nicht sehen kann. Der Klang verändert sich hier. Alles hallt anders, wenn man im Innern der Maschine ist.",
+        "zh": "拱门把我吞了进去。没料到会这么大——头顶铆钉密布的黄铜弯成弧线，像某种远古巨物的肋骨，金属上蚀刻着电路纹路，像一种我差一点就能读懂的语言。\n\n下面，一座步行桥横跨暗水。蒸汽从看不见的地方涌来。声音在这里变了。当你走进机器的内部，一切的回声都不一样。",
+        "ko": "아치가 나를 삼킨다. 이 규모는 예상 못 했다——리벳이 박힌 황동이 머리 위에서 고대 생물의 갈비뼈처럼 휘어지고, 금속 위에 새겨진 회로 무늬는 거의 읽힐 듯한 언어 같다.\n\n아래로 보행교가 어두운 물을 건넌다. 보이지 않는 곳에서 증기가 밀려온다. 여기선 소리가 달라진다. 기계 안에 들어서면 모든 울림이 다르다.",
+        "ja": "アーチが僕を飲み込む。この規模は想像していなかった——鋲だらけの真鍮が頭上で弧を描き、太古の何かの肋骨みたいだ。金属には回路のような紋様が刻まれている。もう少しで読めそうな言語。\n\n眼下を歩道橋が暗い水の上を渡る。見えない場所から蒸気が噴き出してくる。ここでは音が変わる。機械の内側に入ると、すべての反響が別物になる。",
+        "hi": "मेहराब मुझे निगल लेता है। इतना विशाल होगा, सोचा नहीं था — सिर के ऊपर रिवेट जड़ा पीतल किसी पुरातन जीव की पसली-सा मुड़ता है, धातु पर उकेरे गए सर्किट के निशान किसी ऐसी भाषा जैसे हैं जो लगभग समझ आती है।\n\nनीचे एक पैदल पुल काले पानी को पार करता है। कहीं अदृश्य जगह से भाप उमड़ती है। यहाँ आवाज़ बदल जाती है। जब तुम मशीन के अंदर होते हो, हर गूँज अलग सुनाई देती है।",
+        "ru": "Арка поглощает меня. Я не ожидал такого масштаба — клёпаный латунный свод изгибается надо мной, как рёбра чего-то древнего, на металле вытравлены схемы, похожие на язык, который я почти понимаю.\n\nВнизу пешеходный мост пересекает тёмную воду. Откуда-то невидимого валит пар. Здесь звук меняется. Внутри машины всё отдаётся иначе.",
+        "sw": "Tao inanizamisha. Sikutarajia ukubwa huu — shaba iliyopigiliwa misumari inapinda juu yangu kama mbavu za kiumbe cha kale, michoro ya saketi imechongwa kwenye chuma kama lugha ambayo karibu naielewa.\n\nChini, daraja la miguu linavuka maji meusi. Mvuke unatoka mahali nisipopaweza kuona. Sauti inabadilika hapa. Kila kitu kinarudia tofauti ukiwa ndani ya mashine.",
+        "am": "ቅስቱ ይውጠኛል። ይህን ያህል ስፋት አልጠበቅኩም — በላዬ ላይ የታጠቀ ነሐስ ይጠመዘዛል፣ የጥንታዊ ፍጡር የጎድን አጥንት ይመስላል፣ በብረቱ ላይ የተቀረጹ ዑደቶች ማለት ምን እንደሆነ ጥቂት ቀረኝ።\n\nከታች የእግረኛ ድልድይ ጨለማ ውሃ ያቋርጣል። ከማላየው ቦታ ትነት ይፈልቃል። እዚህ ድምጹ ይለወጣል። በማሽኑ ውስጥ ስትሆን ሁሉም ነገር በተለየ መንገድ ያስተጋባል።",
+        "yo": "Oju-ona naa gbe mi mole. Mi o reti iwon yii — ide ti a fi eekanna de n te lori mi bi egungun igba atijo, awon ila sakiiti ti a gbe sori irin bi ede ti mo fere loye.\n\nNi isale, afara ese kan n koja omi dudu. Oru n jade lati ibi ti nko le ri. Ohun yipada nibi. Gbogbo nkan n dun yato nigba ti o wa ninu ero naa."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "The sound of water grows louder ahead.",
+        "es": "El sonido del agua se hace más fuerte adelante.",
+        "pt": "O som da água fica mais alto ali adiante.",
+        "fr": "Le bruit de l'eau s'amplifie devant moi.",
+        "de": "Das Rauschen des Wassers wird lauter voraus.",
+        "zh": "前方，水声越来越大。",
+        "ko": "앞에서 물소리가 점점 커진다.",
+        "ja": "前方で水の音が大きくなっていく。",
+        "hi": "आगे पानी की आवाज़ और तेज़ होती जाती है।",
+        "ru": "Впереди шум воды становится громче.",
+        "sw": "Sauti ya maji inazidi kusikika mbele.",
+        "am": "ከፊት የውሃ ድምጽ ይጨምራል።",
+        "yo": "Ariwo omi n po si niwaju."
+      },
+      "cutouts": {
+        "badge": "s2-heron-perch.webp"
+      }
+    },
+    {
+      "id": 3,
+      "image": "/walk/iron-walk-3.jpg",
+      "caption": {
+        "en": "They work in the water like the cold doesn't reach them",
+        "es": "Trabajan en el agua como si el frío no les tocara",
+        "pt": "Trabalham na água como se o frio não os alcançasse",
+        "fr": "Ils travaillent dans l'eau comme si le froid ne les atteignait pas",
+        "de": "Sie arbeiten im Wasser, als könnte die Kälte sie nicht erreichen",
+        "zh": "他们在水里干活，好像冷根本碰不到他们",
+        "ko": "그들은 추위가 닿지 않는 것처럼 물속에서 일한다",
+        "ja": "彼らは冷たさが届かないかのように水の中で働く",
+        "hi": "वो पानी में ऐसे काम करते हैं जैसे ठंड उन तक पहुँचती ही नहीं",
+        "ru": "Они работают в воде так, будто холод до них не достаёт",
+        "sw": "Wanafanya kazi ndani ya maji kana kwamba baridi haiwagusi",
+        "am": "ቅዝቃዜው እንደማይደርስባቸው ሆነው በውሃ ውስጥ ይሰራሉ",
+        "yo": "Won n sise ninu omi bi eni pe otutu ko kan won"
+      },
+      "story": {
+        "en": "I stop on the embankment. Below, three figures wade through the canal in heavy gear, pulling cables through the murk. Holographic signs flash warnings — CANAL STREET, NO PASS — but the workers don't look up.\n\nThe bridge above them is iron laced with amber conduit, and the bare trees on either bank glow teal from root to branch. I watch for a while. Nobody watches back.",
+        "es": "Me detengo en el terraplén. Abajo, tres figuras vadean el canal con equipo pesado, arrastrando cables por el agua turbia. Letreros holográficos parpadean advertencias — CANAL STREET, NO PASS — pero los trabajadores no levantan la vista.\n\nEl puente sobre ellos es hierro entrelazado con conductos ámbar, y los árboles pelados en ambas orillas brillan de un verde azulado desde la raíz hasta las ramas. Me quedo observando un rato. Nadie me devuelve la mirada.",
+        "pt": "Paro no barranco. Lá embaixo, três figuras atravessam o canal com equipamento pesado, puxando cabos pela água turva. Placas holográficas piscam avisos — CANAL STREET, NO PASS — mas os trabalhadores nem olham pra cima.\n\nA ponte acima deles é ferro entrelaçado com conduítes âmbar, e as árvores nuas em cada margem brilham num verde-azulado da raiz até os galhos. Fico olhando por um tempo. Ninguém olha de volta.",
+        "fr": "Je m'arrête sur le talus. En contrebas, trois silhouettes pataugent dans le canal en tenue lourde, tirant des câbles à travers l'eau trouble. Des panneaux holographiques clignotent — CANAL STREET, NO PASS — mais les ouvriers ne lèvent pas les yeux.\n\nLe pont au-dessus d'eux est en fer nervuré de conduits ambrés, et les arbres nus sur chaque rive luisent d'un vert turquoise de la racine à la cime. Je reste à regarder un moment. Personne ne me regarde en retour.",
+        "de": "Ich bleibe am Uferwall stehen. Unten waten drei Gestalten in schwerer Ausrüstung durch den Kanal und ziehen Kabel durchs trübe Wasser. Holografische Schilder blinken Warnungen — CANAL STREET, NO PASS — aber die Arbeiter schauen nicht hoch.\n\nDie Brücke über ihnen ist Eisen, durchzogen von bernsteinfarbenen Leitungen, und die kahlen Bäume auf beiden Ufern leuchten blaugrün von der Wurzel bis zur Krone. Ich schaue eine Weile zu. Niemand schaut zurück.",
+        "zh": "我在堤岸上停下来。下面，三个人穿着厚重的装备在运河里蹚水，从浑水中拽出电缆。全息标牌闪着警告——运河街，禁止通行——但工人们头都没抬。\n\n他们头顶的桥是铁骨缠着琥珀色管线，两岸的光秃秃的树从根到梢都透着青光。我看了一会儿。没有人回望。",
+        "ko": "제방 위에서 멈춘다. 아래쪽에서 세 사람이 두꺼운 장비를 입고 운하 속을 헤치며 탁한 물에서 케이블을 끌어올리고 있다. 홀로그램 표지판이 경고를 깜빡인다 — CANAL STREET, 통행 금지 — 하지만 작업자들은 고개도 들지 않는다.\n\n그들 위의 다리는 호박색 도관이 감긴 철골이고, 양쪽 둑의 앙상한 나무들은 뿌리부터 가지 끝까지 청록빛을 띤다. 한동안 지켜본다. 아무도 되돌아보지 않는다.",
+        "ja": "堤防の上で足を止める。下では三人が重装備で運河を歩き、濁った水からケーブルを引き上げている。ホログラムの標識が警告を点滅させる——CANAL STREET、通行禁止——だが作業員たちは顔を上げない。\n\n彼らの頭上の橋は琥珀色の導管が絡んだ鉄骨で、両岸の裸の木々は根から梢までティールに染まっている。しばらく見ていた。誰も振り返らない。",
+        "hi": "तटबंध पर रुक जाता हूँ। नीचे तीन लोग भारी गियर पहने नहर में घुसे हुए हैं, गंदले पानी से केबल खींच रहे हैं। होलोग्राफ़िक साइनबोर्ड चमकते हैं — कैनाल स्ट्रीट, आगे रास्ता नहीं — लेकिन मज़दूर ऊपर देखते तक नहीं।\n\nउनके ऊपर का पुल लोहे का है, शहद-रंगी नलियों से लिपटा हुआ। दोनों किनारों के ठूँठ पेड़ जड़ से चोटी तक नीली-हरी रोशनी में नहाए हैं। कुछ देर देखता रहता हूँ। कोई पलटकर नहीं देखता।",
+        "ru": "Останавливаюсь на набережной. Внизу трое в тяжёлом снаряжении бредут по каналу, протаскивая кабели сквозь муть. Голографические знаки мигают предупреждениями — КАНАЛ СТРИТ, ПРОХОД ЗАКРЫТ — но рабочие не поднимают глаз.\n\nМост над ними — железо, оплетённое янтарным кабелем, а голые деревья на обоих берегах светятся бирюзой от корней до ветвей. Стою и смотрю. Никто не смотрит в ответ.",
+        "sw": "Nasimama kwenye ukingo wa mto. Chini, watu watatu wanavuka mfereji wakiwa na vifaa vizito, wakivuta nyaya kupitia maji machafu. Ishara za hologramu zinang'aa onyo — CANAL STREET, KUPITA HAKUNA — lakini wafanyakazi hawaangalii juu.\n\nDaraja juu yao ni la chuma lililopambwa na bomba za rangi ya kaharabu, na miti mitupu kwenye kingo zote mbili inang'aa kijani-bluu kutoka mizizi hadi matawi. Natazama kwa muda. Hakuna anayenitazama.",
+        "am": "በወንዝ ዳር እቆማለሁ። ከታች ሦስት ሰዎች ከባድ ልብስ ለብሰው በቦይ ውስጥ ይራመዳሉ፣ ገመዶችን በጭቃማ ውሃ ውስጥ ይጎትታሉ። የሆሎግራም ምልክቶች ማስጠንቀቂያ ያብለጨልጫሉ — ካናል ስትሪት፣ ማለፍ የለም — ግን ሰራተኞቹ አይመለከቱም።\n\nከላያቸው ያለው ድልድይ በቢጫ ቱቦ የተጠቀለለ ብረት ነው፣ በሁለቱም ዳርቻ ያሉ ባዶ ዛፎች ከስራቸው እስከ ቅርንጫፋቸው በአረንጓዴ-ሰማያዊ ያበራሉ። ለጥቂት ጊዜ እመለከታለሁ። ማንም ወደ እኔ አይመለከትም።",
+        "yo": "Mo duro ni eti odo. Ni isale, eniyan meta n rin ninu odo pelu ohun elo wuwo, won n fa okun waya nipase omi ere. Awon ami hologram n tan ikilo — CANAL STREET, KO SI ONA ABAYO — sugbon awon osise ko wo oke.\n\nAfara lori won je irin ti a fi okun alawo osan we, igi gbigbe ni eti odo mejeeji si n tan imole alawo aro lati gbongbo de eka. Mo wo fun igba die. Ko si enikan ti o wo mi pada."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "The furnace glow pulls me around the next bend.",
+        "es": "El resplandor del horno me atrae al siguiente recodo.",
+        "pt": "O brilho da fornalha me puxa pra curva seguinte.",
+        "fr": "La lueur du four m'attire au-delà du virage.",
+        "de": "Das Glühen des Hochofens zieht mich um die nächste Biegung.",
+        "zh": "熔炉的光晕把我拽过下一个弯道。",
+        "ko": "용광로 불빛이 나를 다음 모퉁이로 끌어당긴다.",
+        "ja": "溶鉱炉の灯りに引かれて、次の曲がり角へ進む。",
+        "hi": "भट्टी की लाली मुझे अगले मोड़ की तरफ़ खींचती है।",
+        "ru": "Свет литейной тянет меня за следующий поворот.",
+        "sw": "Mwanga wa tanuru ananivuta kupita kona inayofuata.",
+        "am": "የእቶኑ ብርሃን ወደ ቀጣዩ ማዕዘን ይስበኛል።",
+        "yo": "Imole ileru n fa mi yika igun ti n bo."
+      },
+      "cutouts": {
+        "character": "s3-ashitaka-wade.webp"
+      }
+    },
+    {
+      "id": 4,
+      "image": "/walk/iron-walk-4.jpg",
+      "caption": {
+        "en": "I came here to stand still",
+        "es": "Vine aquí a quedarme quieto",
+        "pt": "Vim aqui pra ficar parado",
+        "fr": "Je suis venu ici pour ne plus bouger",
+        "de": "Ich bin hergekommen, um still zu stehen",
+        "zh": "我来这儿，是为了站着不动",
+        "ko": "나는 가만히 서 있으려고 여기 왔다",
+        "ja": "僕はここに、立ち止まりに来た",
+        "hi": "मैं यहाँ ठहरने आया था",
+        "ru": "Я пришёл сюда, чтобы замереть",
+        "sw": "Nilikuja hapa kusimama tu",
+        "am": "ቆሜ ለመቆየት ነው የመጣሁት",
+        "yo": "Mo wa ibi lati duro je"
+      },
+      "story": {
+        "en": "There it is. The cathedral.\n\nNot stone and glass — iron and fire. Blast furnaces rise like organ pipes against the rain, their stacks threading holographic readouts into the clouds. Cyan conduits weave through rust-orange steel, and the whole impossible thing doubles itself in the canal below, shimmering.\n\nI don't move. The rain hits my shoulders and I don't move. I don't know what I expected to feel. But I feel it.",
+        "es": "Ahí está. La catedral.\n\nNo de piedra y vidrio — de hierro y fuego. Los altos hornos se elevan como tubos de órgano contra la lluvia, sus chimeneas tejiendo lecturas holográficas entre las nubes. Conductos de cian serpentean por el acero color óxido, y toda esa cosa imposible se duplica en el canal, temblando.\n\nNo me muevo. La lluvia golpea mis hombros y no me muevo. No sé qué esperaba sentir. Pero lo siento.",
+        "pt": "Ali está. A catedral.\n\nNão de pedra e vidro — de ferro e fogo. Os altos-fornos se erguem como tubos de órgão contra a chuva, suas chaminés tecendo leituras holográficas nas nuvens. Conduítes ciano serpenteiam pelo aço cor de ferrugem, e toda essa coisa impossível se duplica no canal, trêmula.\n\nNão me mexo. A chuva bate nos meus ombros e eu não me mexo. Não sei o que eu esperava sentir. Mas eu sinto.",
+        "fr": "La voilà. La cathédrale.\n\nPas de pierre et de verre — de fer et de feu. Les hauts fourneaux se dressent comme des tuyaux d'orgue sous la pluie, leurs cheminées tissant des lectures holographiques dans les nuages. Des conduits cyan serpentent à travers l'acier rouille, et toute cette chose impossible se dédouble dans le canal en dessous, frémissante.\n\nJe ne bouge pas. La pluie frappe mes épaules et je ne bouge pas. Je ne sais pas ce que j'espérais ressentir. Mais je le ressens.",
+        "de": "Da ist sie. Die Kathedrale.\n\nNicht aus Stein und Glas — aus Eisen und Feuer. Hochöfen ragen wie Orgelpfeifen in den Regen, ihre Schlote weben holografische Anzeigen in die Wolken. Cyanfarbene Leitungen schlängeln sich durch rostbraunen Stahl, und das ganze unmögliche Ding verdoppelt sich im Kanal darunter, schimmernd.\n\nIch bewege mich nicht. Der Regen trifft meine Schultern und ich bewege mich nicht. Ich weiß nicht, was ich erwartet habe zu fühlen. Aber ich fühle es.",
+        "zh": "就是这里。大教堂。\n\n不是石头和玻璃——是铁和火。高炉像管风琴的管子一样在雨中矗立，烟囱把全息数据送入云层。青色管线缠绕着锈橙色的钢铁，整座不可能的建筑在脚下的运河里又映出一个自己，微微颤动。\n\n我没动。雨打在肩上，我没动。我不知道自己期待感受到什么。但我感受到了。",
+        "ko": "저기 있다. 성당이.\n\n돌과 유리가 아니라 — 철과 불이다. 용광로가 빗속에서 파이프오르간의 관처럼 솟아 있고, 굴뚝이 홀로그램 수치를 구름 속으로 풀어놓는다. 청록 도관이 녹슨 오렌지빛 강철을 휘감고, 이 불가능한 것 전체가 운하 수면 위에 다시 한 번 떠오른다. 일렁이면서.\n\n움직이지 않는다. 비가 어깨에 떨어지는데 움직이지 않는다. 뭘 느끼려고 왔는지 모르겠다. 그런데 느낀다.",
+        "ja": "あった。大聖堂。\n\n石とガラスじゃない——鉄と炎だ。溶鉱炉がパイプオルガンの管のように雨の中にそびえ、煙突がホログラムのデータを雲へ送り出す。シアンの導管が錆びたオレンジの鋼を這い回り、この不可能な建造物が足元の運河にもうひとつ揺れながら映っている。\n\n動けない。雨が肩に当たっても動けない。何を感じるつもりだったのか分からない。でも、感じている。",
+        "hi": "वो रहा। गिरजाघर।\n\nपत्थर और शीशे का नहीं — लोहे और आग का। धमन भट्टियाँ बारिश में ऑर्गन के पाइपों की तरह खड़ी हैं, उनकी चिमनियाँ होलोग्राफ़िक आँकड़े बादलों में घोल रही हैं। नीली नलियाँ ज़ंग-भरे नारंगी स्टील से लिपटी हैं, और ये पूरी असंभव चीज़ नीचे नहर में अपनी ही परछाईं बनाकर काँपती है।\n\nमैं हिलता नहीं। बारिश कंधों पर गिरती है और मैं हिलता नहीं। पता नहीं क्या महसूस करने आया था। लेकिन महसूस हो रहा है।",
+        "ru": "Вот она. Собор.\n\nНе из камня и стекла — из железа и огня. Доменные печи возвышаются как органные трубы под дождём, их дымоходы вплетают голографические показания в облака. Бирюзовые трубы вьются сквозь ржаво-рыжую сталь, и вся эта невозможная громада удваивается в канале внизу, мерцая.\n\nНе двигаюсь. Дождь бьёт по плечам, а я не двигаюсь. Не знаю, что ожидал почувствовать. Но чувствую.",
+        "sw": "Iko hapa. Kanisa kuu.\n\nSio la mawe na vioo — bali chuma na moto. Matanuru yanapanda kama mirija ya ogani dhidi ya mvua, mabomba yake yakisuka data za hologramu kwenye mawingu. Njia za rangi ya samawati zinajipinda kupitia chuma cha kutu ya machungwa, na kitu hiki chote kisichowezekana kinajitoa mara mbili kwenye mfereji chini, kikimetameta.\n\nSisogei. Mvua inanigonga mabegani na sisogei. Sijui nilitarajia kuhisi nini. Lakini naihisi.",
+        "am": "ይኸውና። ካቴድራሉ።\n\nከድንጋይና ከመስታወት አይደለም — ከብረትና ከእሳት። የእቶን ምድጃዎች በዝናብ ስር እንደ ኦርጋን ቧንቧ ይቆማሉ፣ ጭሳቸው የሆሎግራም ንባቦችን ከደመናት ጋር ይሸምናሉ። ሰማያዊ ቱቦዎች በዝገት-ብርቱካንማ ብረት ውስጥ ይጠመዘዛሉ፣ እና ይህ ሁሉ የማይቻል ነገር ከታች ባለው ቦይ ውስጥ ራሱን እየፈነጠዘ ይደግማል።\n\nአልንቀሳቀስም። ዝናብ ትከሻዬን ይመታል እና አልንቀሳቀስም። ምን ሊሰማኝ እንደሚገባ አላውቅም ነበር። ግን ይሰማኛል።",
+        "yo": "O wa nibi. Ile-ijosin naa.\n\nKii se ti okuta ati gilasi — irin ati ina. Awon ileru dide bi paipu oogan labe ojo, awon imu won n hun alaye hologram sinu awosanma. Awon okun alawo sanma n yi nipase irin pupa ti ipata, ati gbogbo nkan aiyede yi n se ere ara re ni odo ni isale, o n dan.\n\nMi o yi. Ojo n lu ejika mi ati mi o yi. Nko mo ohun ti mo n reti lati ni imolara. Sugbon mo ni imolara re."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "My feet know where to go when my head doesn't.",
+        "es": "Mis pies saben adónde ir cuando mi cabeza no.",
+        "pt": "Meus pés sabem pra onde ir quando minha cabeça não sabe.",
+        "fr": "Mes pieds savent où aller quand ma tête ne sait plus.",
+        "de": "Meine Füße wissen, wohin, wenn mein Kopf es nicht weiß.",
+        "zh": "脑子不知道该往哪走的时候，脚知道。",
+        "ko": "머리가 모를 때, 발이 길을 안다.",
+        "ja": "頭が迷うとき、足が道を知っている。",
+        "hi": "जब दिमाग़ को रास्ता नहीं सूझता, पाँव ख़ुद जानते हैं।",
+        "ru": "Ноги знают дорогу, когда голова — нет.",
+        "sw": "Miguu yangu inajua pa kwenda wakati kichwa changu hakijui.",
+        "am": "ጭንቅላቴ ሳያውቅ እግሮቼ መንገዱን ያውቃሉ።",
+        "yo": "Ese mi mo ibi ti n lo nigba ti ori mi ko mo."
+      },
+      "cutouts": {
+        "character": "s4-howl-alone.webp",
+        "badge": "s4-calcifer-glow.webp"
+      }
+    },
+    {
+      "id": 5,
+      "image": "/walk/iron-walk-5.jpg",
+      "caption": {
+        "en": "The warmest place in the machine is where they cook",
+        "es": "El lugar más cálido de la máquina es donde cocinan",
+        "pt": "O lugar mais quente da máquina é onde cozinham",
+        "fr": "L'endroit le plus chaud de la machine, c'est là où on cuisine",
+        "de": "Der wärmste Ort in der Maschine ist dort, wo gekocht wird",
+        "zh": "机器里最暖的地方，是有人做饭的地方",
+        "ko": "기계 속에서 가장 따뜻한 곳은 음식을 만드는 곳이다",
+        "ja": "機械の中でいちばん温かい場所は、誰かが料理をしているところ",
+        "hi": "मशीन में सबसे गरम जगह वहाँ है जहाँ खाना पकता है",
+        "ru": "Самое тёплое место в машине — там, где готовят",
+        "sw": "Mahali pa joto zaidi ndani ya mashine ni pale wanapopika",
+        "am": "በማሽኑ ውስጥ ሞቃታማው ቦታ ምግብ የሚበስልበት ነው",
+        "yo": "Ibi ti o gbona julo ninu ero ni ibi ti won ti n se ounje"
+      },
+      "story": {
+        "en": "The market finds me before I find it. Brass food stalls steaming with something that smells like home — if home had copper pipes and neon price boards. A paper lantern floats overhead, glowing with circuit patterns that shift like a heartbeat.\n\nI order something I can't name. I eat it standing up, rain dripping off the canopy, surrounded by people who don't see me. That's fine. I didn't come here to be seen.",
+        "es": "El mercado me encuentra antes de que yo lo encuentre. Puestos de latón humeando con algo que huele a hogar — si el hogar tuviera tuberías de cobre y tableros de precios de neón. Un farolillo de papel flota sobre mi cabeza, brillando con patrones de circuitos que laten como un corazón.\n\nPido algo que no sé nombrar. Me lo como de pie, la lluvia goteando del toldo, rodeado de gente que no me ve. Está bien. No vine aquí para que me vieran.",
+        "pt": "O mercado me encontra antes de eu encontrá-lo. Barracas de latão soltando vapor com algo que cheira a lar — se o lar tivesse canos de cobre e painéis de preço em neon. Uma lanterna de papel flutua sobre minha cabeça, brilhando com padrões de circuito que pulsam como um coração.\n\nPeço algo que não sei nomear. Como em pé, a chuva pingando da lona, cercado de gente que não me enxerga. Tudo bem. Não vim aqui pra ser visto.",
+        "fr": "Le marché me trouve avant que je ne le trouve. Des étals en laiton fumant de quelque chose qui sent comme chez moi — si chez moi avait des tuyaux en cuivre et des panneaux de prix au néon. Une lanterne en papier flotte au-dessus de ma tête, luisant de motifs de circuits qui battent comme un cœur.\n\nJe commande un truc que je ne saurais pas nommer. Je le mange debout, la pluie dégoulinant de l'auvent, entouré de gens qui ne me voient pas. C'est très bien. Je ne suis pas venu ici pour être vu.",
+        "de": "Der Markt findet mich, bevor ich ihn finde. Messingbuden dampfen mit etwas, das nach Zuhause riecht — wenn Zuhause Kupferrohre und Neon-Preistafeln hätte. Eine Papierlaterne schwebt über meinem Kopf und leuchtet mit Schaltkreismustern, die wie ein Herzschlag pulsieren.\n\nIch bestelle etwas, das ich nicht benennen kann. Ich esse es im Stehen, der Regen tropft von der Markise, umgeben von Leuten, die mich nicht sehen. Ist schon gut. Ich bin nicht hergekommen, um gesehen zu werden.",
+        "zh": "不是我找到了市场，是市场找到了我。铜皮食摊冒着热气，飘出一股像家的味道——如果家里有铜管和霓虹价目牌的话。一盏纸灯笼飘在头顶，上面的电路纹路像心跳一样变幻。\n\n我点了一样叫不上名字的东西。站着吃完，雨从雨棚边缘滴下来，周围都是看不见我的人。没关系。我不是来被看见的。",
+        "ko": "내가 시장을 찾은 게 아니라, 시장이 나를 찾았다. 구리 포장마차에서 김이 오르고, 집 냄새가 난다 — 집에 구리 파이프와 네온 가격표가 있다면 그런 집. 종이 등 하나가 머리 위에 떠 있고, 회로 무늬가 심장박동처럼 바뀐다.\n\n이름 모를 걸 하나 시킨다. 서서 먹는다. 차양에서 빗물이 뚝뚝 떨어지고, 주위에는 나를 보지 않는 사람들. 괜찮다. 보이려고 온 게 아니니까.",
+        "ja": "市場を見つけたんじゃない。市場が僕を見つけた。真鍮の屋台から湯気が立ちのぼり、家みたいな匂いがする——銅のパイプとネオンの値札がある家なら、だけど。紙のランタンが頭上に浮かんでいて、回路の模様が鼓動みたいに明滅する。\n\n名前のわからないものをひとつ頼む。立ったまま食べる。雨が庇から滴り落ちて、周りには僕を見ていない人たち。それでいい。見られに来たわけじゃない。",
+        "hi": "बाज़ार मुझे मिला नहीं, बाज़ार ने मुझे ढूँढ़ लिया। पीतल के ठेलों से भाप उठ रही है, कुछ ऐसी महक आती है जो घर जैसी है — अगर घर में ताँबे के पाइप और नियॉन रेट-बोर्ड हों तो। एक काग़ज़ी लालटेन सिर के ऊपर तैरता है, उस पर सर्किट के निशान धड़कन की तरह बदलते हैं।\n\nकुछ मँगाता हूँ जिसका नाम नहीं जानता। खड़े-खड़े खाता हूँ, बारिश छतरी के किनारे से टपकती है, चारों तरफ़ लोग हैं जो मुझे देखते नहीं। ठीक है। मैं दिखने नहीं आया था।",
+        "ru": "Рынок находит меня раньше, чем я его. Латунные лотки парят чем-то, что пахнет как дом — если бы у дома были медные трубы и неоновые ценники. Бумажный фонарь плывёт над головой, светясь узорами из схем, которые мерцают в ритме сердцебиения.\n\nЗаказываю что-то, чему не знаю названия. Ем стоя, дождь стекает с навеса, вокруг — люди, которые меня не замечают. Ничего. Я не за этим сюда пришёл.",
+        "sw": "Soko linanipata kabla sijalipata. Vibanda vya chakula vya shaba vinafuka kitu kinachonukia kama nyumbani — kama nyumbani kungekuwa na mabomba ya shaba na bodi za bei za neon. Taa ya karatasi inaelea juu, ikimetameta na michoro ya saketi inayobadilika kama mapigo ya moyo.\n\nNaagiza kitu ambacho siwezi kutaja jina lake. Ninakula nimesimama, mvua ikidondoka kutoka kwenye paa la duka, nikizungukwa na watu ambao hawanioni. Sawa tu. Sikuja hapa kuonekana.",
+        "am": "ገበያው ከማገኘው በፊት ያገኘኛል። የነሐስ ምግብ ቤቶች የቤት ሽታ የሚመስል ነገር ይፈላሉ — ቤት የመዳብ ቱቦዎችና የኒዮን ዋጋ ሰሌዳዎች ቢኖሩት። የወረቀት ፋኖስ ከላይ ይንሳፈፋል፣ እንደ ልብ ምት የሚቀያየሩ የዑደት ንድፎች ያበራሉ።\n\nስም የማላውቀውን ነገር አዝዣለሁ። ቆሜ እበላለሁ፣ ዝናብ ከጣሪያው ሲንጠባጠብ፣ በዙሪያዬ የማያዩኝ ሰዎች ተከበው። ምንም አይደል። ለመታየት አይደለም የመጣሁት።",
+        "yo": "Oja naa ri mi ki n to ri i. Awon ile itaja ide n mu orunju nkan ti o n run bi ile — ti ile ba ni paipu baba ati awon tabili iye owo neon. Fitila iwe kan n le lori afefe, o n tan pelu awon apere sakiiti ti n yipada bi lilu okan.\n\nMo pase fun nkan ti nko le pe ni oruko. Mo jeun lori ese mi, ojo n kan lati ori ibori, awon eniyan ti ko ri mi yi mi ka. O dara bee. Mi o wa ibi lati je ki won ri mi."
+      },
+      "sentiment": "warm",
+      "cutouts": {
+        "character": "s5-noface-market.webp"
+      }
+    },
+    {
+      "id": 6,
+      "image": "/walk/iron-walk-6.jpg",
+      "caption": {
+        "en": "The rails remember every departure",
+        "ru": "Рельсы помнят каждый отъезд",
+        "es": "Los raíles recuerdan cada partida",
+        "pt": "Os trilhos lembram cada partida",
+        "fr": "Les rails se souviennent de chaque départ",
+        "de": "Die Schienen erinnern sich an jede Abfahrt",
+        "zh": "铁轨记得每一次离去",
+        "ko": "철로는 모든 출발을 기억한다",
+        "ja": "線路はすべての出発を覚えている",
+        "hi": "पटरियाँ हर विदाई को याद रखती हैं",
+        "sw": "Reli zinakumbuka kila kuondoka",
+        "am": "ባቡሮቹ እያንዳንዱን መነሳት ያስታውሳሉ",
+        "yo": "Àwọn ojú irin rántí gbogbo ìkúrò"
+      },
+      "story": {
+        "en": "From the bridge, the tracks run parallel to the river — steel beside water, both heading somewhere I can't see. The blast furnaces rise at the end like a destination no one chose.\n\nEverything here moves in one direction. I'm the only thing standing still.",
+        "ru": "С моста рельсы идут параллельно реке — сталь рядом с водой, обе направляются туда, куда мне не видно. Доменные печи встают в конце, как пункт назначения, который никто не выбирал.\n\nВсё здесь движется в одном направлении. Только я стою на месте.",
+        "es": "Desde el puente, las vías corren paralelas al río — acero junto al agua, ambos dirigiéndose a algún lugar que no alcanzo a ver. Los altos hornos se alzan al final como un destino que nadie eligió.\n\nTodo aquí se mueve en una dirección. Soy lo único que permanece quieto.",
+        "pt": "Da ponte, os trilhos correm paralelos ao rio — aço ao lado da água, ambos seguindo para algum lugar que não consigo ver. Os altos-fornos se erguem ao final como um destino que ninguém escolheu.\n\nTudo aqui se move numa direção. Eu sou a única coisa parada.",
+        "fr": "Depuis le pont, les rails longent la rivière — l'acier à côté de l'eau, tous deux se dirigeant quelque part que je ne peux pas voir. Les hauts fourneaux se dressent au bout comme une destination que personne n'a choisie.\n\nTout ici avance dans une seule direction. Je suis le seul à rester immobile.",
+        "de": "Von der Brücke aus verlaufen die Gleise parallel zum Fluss — Stahl neben Wasser, beide auf dem Weg irgendwohin, wo ich nicht hinsehen kann. Die Hochöfen ragen am Ende empor wie ein Ziel, das niemand gewählt hat.\n\nAlles hier bewegt sich in eine Richtung. Ich bin das Einzige, das stillsteht.",
+        "zh": "从桥上望去，铁轨与河流并行——钢铁与水，都奔向我看不见的远方。高炉矗立在尽头，像一个无人选择的终点。\n\n这里的一切都朝一个方向移动。只有我静静站着。",
+        "ko": "다리 위에서 보면 선로가 강과 나란히 달린다 — 강철 옆에 물, 둘 다 내가 볼 수 없는 어딘가로 향하고 있다. 용광로가 끝에 솟아 있다, 아무도 선택하지 않은 목적지처럼.\n\n여기 모든 것은 한 방향으로 움직인다. 멈춰 서 있는 건 나뿐이다.",
+        "ja": "橋の上から、線路は川と並行に走っている——鉄と水が並んで、どちらも見えない場所へ向かっている。溶鉱炉が終点のようにそびえ立つ、誰も選ばなかった目的地のように。\n\nここではすべてが一方向に動いている。立ち止まっているのは私だけだ。",
+        "hi": "पुल से देखो तो पटरियाँ नदी के समानांतर चलती हैं — पानी के बगल में इस्पात, दोनों कहीं ऐसी जगह जा रहे हैं जो मुझे दिखाई नहीं देती। भट्टियाँ अंत में ऐसे खड़ी हैं जैसे कोई ऐसी मंज़िल हो जो किसी ने नहीं चुनी।\n\nयहाँ सब कुछ एक दिशा में चलता है। रुका हुआ सिर्फ़ मैं हूँ।",
+        "sw": "Kutoka darini, reli zinaendesha sambamba na mto — chuma kando ya maji, vyote vikienda mahali nisipoweza kuona. Tanuru za mlipuko zinainuka mwishoni kama mwisho ambao hakuna aliyechagua.\n\nKila kitu hapa kinasonga upande mmoja. Mimi ndiye kitu pekee kilichosimama.",
+        "am": "ከድልድዩ ላይ ባቡሮቹ ከወንዙ ጎን ለጎን ይሮጣሉ — ብረት ከውሃ ጎን፣ ሁለቱም ማየት ወደማልችለው ቦታ እየሄዱ። የብረት ማቅለጫዎቹ በመጨረሻ ይነሳሉ ማንም ያልመረጠው መድረሻ እንደሆነ።\n\nእዚህ ሁሉም ነገር ወደ አንድ አቅጣጫ ይንቀሳቀሳል። ቆሞ ያለው እኔ ብቻ ነኝ።",
+        "yo": "Láti orí afárá, àwọn ojú irin ń sáré ní ìbámu pẹ̀lú odò — irin lẹ́gbẹ̀ẹ́ omi, àwọn méjèèjì ń lọ sí ibì kan tí mi ò lè rí. Àwọn ilé ìdáná ń dìde ní òpin bíi ibi àfojúsùn tí ẹnikẹ́ni kò yàn.\n\nGbogbo nǹkan níbí ń rìn sí ọ̀nà kan. Èmi nìkan ni mo dúró jẹ́."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "The river holds the last light.",
+        "ru": "Река хранит последний свет.",
+        "es": "El río guarda la última luz.",
+        "pt": "O rio guarda a última luz.",
+        "fr": "La rivière retient la dernière lumière.",
+        "de": "Der Fluss hält das letzte Licht.",
+        "zh": "河流留住了最后的光。",
+        "ko": "강이 마지막 빛을 품고 있다.",
+        "ja": "川が最後の光を抱いている。",
+        "hi": "नदी आख़िरी रोशनी को थामे हुए है।",
+        "sw": "Mto unashikilia mwanga wa mwisho.",
+        "am": "ወንዙ የመጨረሻውን ብርሃን ይዞ ነው።",
+        "yo": "Odò mú ìmọ́lẹ̀ tí ó kẹ́yìn."
+      },
+      "cutouts": {
+        "character": "s6-ashitaka-tracks.webp"
+      }
+    },
+    {
+      "id": 7,
+      "image": "/walk/iron-walk-7.jpg",
+      "caption": {
+        "en": "The furnace glows where the river bends",
+        "ru": "Печь светится там, где река изгибается",
+        "es": "El horno brilla donde el río se curva",
+        "pt": "A fornalha brilha onde o rio se curva",
+        "fr": "Le fourneau rougeoie là où la rivière se courbe",
+        "de": "Der Ofen glüht, wo der Fluss sich biegt",
+        "zh": "熔炉在河流转弯处发光",
+        "ko": "강이 굽이치는 곳에서 용광로가 빛난다",
+        "ja": "川が曲がるところで炉が輝いている",
+        "hi": "भट्टी वहाँ चमकती है जहाँ नदी मुड़ती है",
+        "sw": "Tanuru inang'aa mahali mto unapopinda",
+        "am": "ወንዙ በሚታጠፍበት ቦታ እቶኑ ያበራል",
+        "yo": "Ilé ìdáná ń tàn níbi tí odò ti yí"
+      },
+      "story": {
+        "en": "Golden hour. The steelworks catch the last sun and throw it back across the water. Bare branches frame it like someone arranged this on purpose.\n\nThe machines are quiet now. But the light treats them like they're still working, still warm, still worth watching.",
+        "ru": "Золотой час. Сталелитейный завод ловит последнее солнце и отбрасывает его через воду. Голые ветви обрамляют картину, будто кто-то нарочно всё расставил.\n\nМашины сейчас молчат. Но свет обращается с ними так, словно они ещё работают, ещё тёплые, ещё достойные взгляда.",
+        "es": "La hora dorada. La acería atrapa el último sol y lo devuelve sobre el agua. Las ramas desnudas lo enmarcan como si alguien lo hubiera dispuesto a propósito.\n\nLas máquinas están calladas ahora. Pero la luz las trata como si aún trabajaran, aún estuvieran calientes, aún merecieran ser contempladas.",
+        "pt": "Hora dourada. A siderúrgica captura o último sol e o devolve sobre a água. Os galhos nus emolduram tudo como se alguém tivesse arranjado de propósito.\n\nAs máquinas estão quietas agora. Mas a luz as trata como se ainda estivessem trabalhando, ainda quentes, ainda dignas de serem observadas.",
+        "fr": "L'heure dorée. L'aciérie capte le dernier soleil et le renvoie à travers l'eau. Les branches nues encadrent la scène comme si quelqu'un l'avait arrangée exprès.\n\nLes machines sont silencieuses maintenant. Mais la lumière les traite comme si elles travaillaient encore, encore chaudes, encore dignes d'être regardées.",
+        "de": "Goldene Stunde. Das Stahlwerk fängt die letzte Sonne ein und wirft sie über das Wasser zurück. Kahle Äste rahmen es ein, als hätte jemand das absichtlich so angeordnet.\n\nDie Maschinen sind jetzt still. Aber das Licht behandelt sie, als würden sie noch arbeiten, noch warm sein, noch des Betrachtens wert.",
+        "zh": "黄金时刻。钢铁厂捕捉到最后的阳光，将它抛回水面。光秃秃的树枝像是有人刻意安排好的画框。\n\n机器现在安静了。但阳光依然待它们如同还在运转，还是温热的，还值得注视。",
+        "ko": "골든아워. 제철소가 마지막 햇빛을 받아 물 위로 되던진다. 앙상한 가지들이 누군가 일부러 배치한 것처럼 액자를 이룬다.\n\n기계들은 이제 조용하다. 하지만 빛은 아직 일하고 있는 것처럼, 아직 따뜻한 것처럼, 아직 바라볼 가치가 있는 것처럼 그것들을 대한다.",
+        "ja": "ゴールデンアワー。製鉄所が最後の太陽を受け止め、水面に投げ返す。裸の枝がまるで誰かがわざと配置したかのように額縁を作っている。\n\n機械たちは今は静かだ。でも光は、まだ動いているかのように、まだ温かいかのように、まだ見つめる価値があるかのように、彼らを照らしている。",
+        "hi": "सुनहरी बेला। इस्पात कारख़ाना आख़िरी धूप को पकड़कर पानी पर वापस फेंकता है। नंगी शाखाएँ इसे ऐसे घेरती हैं जैसे किसी ने जानबूझकर सजाया हो।\n\nमशीनें अब ख़ामोश हैं। लेकिन रोशनी उनसे ऐसे पेश आती है जैसे वे अभी भी चल रही हों, अभी भी गर्म हों, अभी भी देखने लायक हों।",
+        "sw": "Saa ya dhahabu. Kiwanda cha chuma kinakamata jua la mwisho na kukitupa tena juu ya maji. Matawi tupu yanaifremu kama mtu aliipanga kwa makusudi.\n\nMashine zimetulia sasa. Lakini mwanga unazitendea kana kwamba bado zinafanya kazi, bado zina joto, bado zinastahili kutazamwa.",
+        "am": "የወርቅ ሰዓት። የብረት ፋብሪካው የመጨረሻውን ፀሐይ ይይዛል ከውሃው ላይ መልሶ ይጥለዋል። ባዶ ቅርንጫፎች ማንም ሆን ብሎ ያዘጋጀው ይመስል ያስጌጡታል።\n\nማሽኖቹ አሁን ጸጥ ብለዋል። ነገር ግን ብርሃኑ ገና እየሰሩ ያሉ ይመስል፣ ገና ሞቃት ይመስል፣ ገና መመልከት የሚገባቸው ይመስል ይይዛቸዋል።",
+        "yo": "Àkókò wúrà. Ilé iṣẹ́ irin mú oòrùn tó kẹ́yìn, ó sì da á padà sórí omi. Àwọn ẹ̀ka igi igboro ń yí i ká bí ẹni pé ẹnìkan tò ó mọ́ọ́mọ̀.\n\nÀwọn ẹ̀rọ dakẹ́ báyìí. Ṣùgbọ́n ìmọ́lẹ̀ ń ṣe wọ́n bí ẹni pé wọ́n ṣì ń ṣiṣẹ́, wọ́n ṣì gbóná, wọ́n ṣì tọ́ sí wíwo."
+      },
+      "sentiment": "warm",
+      "cutouts": {
+        "character": "s7-calcifer-furnace.webp"
+      }
+    }
+  ]
+}

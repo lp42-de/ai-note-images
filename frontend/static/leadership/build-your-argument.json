@@ -1,0 +1,315 @@
+{
+  "slug": "build-your-argument",
+  "title": {
+    "en": "Build Your Argument"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Build Your Argument"
+      },
+      "subheading": {
+        "en": "A strong argument isn't loud. It's structured."
+      },
+      "bridge": {
+        "en": "I once lost a debate I should have won. Here's what I learned..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><defs><linearGradient id='ba-bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#fdf8f0'/><stop offset='100%' stop-color='#f5efe3'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#ba-bg)'/><g transform='translate(170,100)'><rect x='-60' y='20' width='120' height='18' rx='4' fill='#1e3a5f' opacity='0.7'/><rect x='-45' y='0' width='90' height='18' rx='4' fill='#1e3a5f' opacity='0.55'/><rect x='-30' y='-20' width='60' height='18' rx='4' fill='#b45309' opacity='0.7'/><rect x='-15' y='-40' width='30' height='18' rx='4' fill='#b45309' opacity='0.9'/><circle cx='0' cy='-52' r='5' fill='#b45309' opacity='0.5'/><circle cx='-6' cy='-58' r='2.5' fill='#b45309' opacity='0.3'/><circle cx='6' cy='-58' r='2.5' fill='#b45309' opacity='0.3'/></g><g opacity='0.15'><circle cx='60' cy='180' r='4' fill='#1e3a5f'/><circle cx='280' cy='180' r='4' fill='#1e3a5f'/></g><text x='170' y='195' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>build from the ground up</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Being Right Isn't Enough"
+      },
+      "quote": {
+        "en": "The best argument is one your opponent repeats back to you."
+      },
+      "attribution": {
+        "en": "debate wisdom"
+      },
+      "body": {
+        "en": "You've had the experience: you know you're right, you can feel it in your bones, but somehow the other person walks away unconvinced. Or worse -- they convince everyone else.\n\nThat's because being right and being persuasive are two different skills. Knowing the answer is step one. Building the argument so that others can see what you see -- that's the whole game. The greatest thinkers in history weren't just smart. They were structured. They didn't just have ideas. They built cases. And that's what you're about to learn."
+      },
+      "bridge": {
+        "en": "Let me show you the framework that makes any argument airtight..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='-40' cy='0' r='30' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.4'/><text x='-40' y='4' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.7'>right</text><circle cx='40' cy='0' r='30' fill='none' stroke='#b45309' stroke-width='2' opacity='0.6'/><text x='40' y='4' text-anchor='middle' font-size='9' fill='#b45309' font-family='Georgia'>persuasive</text><rect x='-12' y='-10' width='24' height='20' rx='10' fill='#b45309' opacity='0.12'/><text x='0' y='4' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' font-weight='bold'>goal</text></g><text x='170' y='175' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>knowing is not the same as showing</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Claim, Reason, Evidence, Impact"
+      },
+      "quote": {
+        "en": "Structure is the skeleton of persuasion."
+      },
+      "attribution": {
+        "en": "rhetoric principle"
+      },
+      "body": {
+        "en": "Every strong argument has four layers, and you stack them like building blocks.\n\nClaim: what you believe. 'Schools should keep the art program.' Reason: why you believe it. 'Art develops creativity that transfers to every subject.' Evidence: proof it's true. 'A 2019 study from Rice University found students in arts programs scored 13% higher in critical thinking.' Impact: why it matters to your audience. 'That means your students are better prepared for college and careers.'\n\nClaim without evidence is just an opinion. Evidence without impact is just trivia. You need all four layers working together."
+      },
+      "bridge": {
+        "en": "The framework only works if your evidence holds up. Let's talk about that..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,40)'><rect x='-65' y='100' width='130' height='30' rx='6' fill='#1e3a5f' opacity='0.7'/><text x='0' y='120' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>EVIDENCE</text><rect x='-55' y='68' width='110' height='28' rx='6' fill='#1e3a5f' opacity='0.55'/><text x='0' y='86' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>REASON</text><rect x='-45' y='38' width='90' height='26' rx='6' fill='#b45309' opacity='0.75'/><text x='0' y='55' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>CLAIM</text><rect x='-35' y='10' width='70' height='24' rx='6' fill='#b45309' opacity='0.95'/><text x='0' y='26' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>IMPACT</text></g><text x='170' y='200' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>stack all four layers</text></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Evidence That Holds Up"
+      },
+      "quote": {
+        "en": "Facts do not cease to exist because they are ignored."
+      },
+      "attribution": {
+        "en": "Aldous Huxley"
+      },
+      "body": {
+        "en": "Not all evidence is created equal. 'My friend said so' is not the same as 'a peer-reviewed study found.' Here's the hierarchy:\n\nTier 1: Published research, government statistics, expert testimony. This is your heavy artillery. Tier 2: Real-world examples, case studies, historical parallels. These make abstract data feel concrete. Tier 3: Personal experience. Use it to connect, but never as your only proof.\n\nThe strongest arguments blend all three tiers. Lead with data, illustrate with a story, then land with a personal moment. And always -- always -- know where your evidence comes from. The fastest way to lose credibility is to cite something you can't source."
+      },
+      "bridge": {
+        "en": "Now you have your argument built. But what about the other side?"
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Tier 1: Research"
+          },
+          "body": {
+            "en": "Published studies, statistics, expert quotes. Ask: who conducted it? When? Was it peer-reviewed? This is your foundation."
+          }
+        },
+        {
+          "title": {
+            "en": "Tier 2: Examples"
+          },
+          "body": {
+            "en": "Real-world cases, historical parallels, news stories. These make data human. 'In Finland, they did X and the result was Y.'"
+          }
+        },
+        {
+          "title": {
+            "en": "Tier 3: Personal"
+          },
+          "body": {
+            "en": "Your own experience. Powerful for connection but weak as standalone proof. Use it to open or close, not as your main evidence."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><rect x='-80' y='20' width='160' height='25' rx='5' fill='#1e3a5f' opacity='0.6'/><text x='0' y='37' text-anchor='middle' font-size='8' fill='#fdf8f0' font-family='Georgia'>research + statistics + experts</text><rect x='-60' y='-8' width='120' height='25' rx='5' fill='#b45309' opacity='0.5'/><text x='0' y='9' text-anchor='middle' font-size='8' fill='#fdf8f0' font-family='Georgia'>examples + case studies</text><rect x='-40' y='-35' width='80' height='24' rx='5' fill='#b45309' opacity='0.3'/><text x='0' y='-19' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia'>personal experience</text><text x='-90' y='37' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>T1</text><text x='-70' y='9' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>T2</text><text x='-50' y='-19' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>T3</text></g></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Power of Concession"
+      },
+      "quote": {
+        "en": "The sign of a first-rate intelligence is the ability to hold two opposing ideas in mind at the same time."
+      },
+      "attribution": {
+        "en": "F. Scott Fitzgerald"
+      },
+      "body": {
+        "en": "The strongest move in any argument is one most people never make: agreeing with your opponent.\n\nNot surrendering -- conceding a point before redirecting. 'I hear you -- the budget is tight. AND that's exactly why we should invest in programs that have proven returns.' That 'and' is doing all the work. It says: I'm not ignoring your concern. I've absorbed it, and my argument is strong enough to hold it.\n\nPeople who never concede anything sound defensive. People who concede a point sound confident. The audience thinks: 'If she's willing to admit that, her argument must be really strong.' Concession isn't weakness. It's strategy."
+      },
+      "bridge": {
+        "en": "But what happens when someone pushes back hard? You need a rebuttal method..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><rect x='-90' y='-25' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.15'/><text x='-50' y='-2' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia'>\"I hear you...\"</text><text x='-10' y='3' font-size='16' fill='#b45309' font-family='Georgia' font-weight='bold'>+</text><rect x='10' y='-25' width='80' height='50' rx='8' fill='#b45309' opacity='0.2'/><text x='50' y='-2' text-anchor='middle' font-size='9' fill='#b45309' font-family='Georgia' font-weight='bold'>\"AND...\"</text></g><text x='170' y='170' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>concession = confidence, not weakness</text></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The DR.MO Rebuttal"
+      },
+      "quote": {
+        "en": "In argument, truth always prevails -- if you know how to present it."
+      },
+      "attribution": {
+        "en": "Cicero"
+      },
+      "body": {
+        "en": "When someone pushes back, you have four options. Pick the one that fits.\n\nDeny: the claim is factually wrong. 'Actually, the data shows the opposite.' Use this when you have hard evidence.\n\nReverse: the argument actually supports your side. 'The budget pressure is exactly why cutting proven programs is risky.' Turns their point into your point.\n\nMinimize: the issue is real but small. 'You're right that there's a cost, but it's less than 2% of the total budget.' Shrinks the objection.\n\nOutweigh: even if it's true, your side matters more. 'Even granting that point, the benefits to student outcomes far exceed the savings from cutting it.'\n\nYou don't need all four. You need the right one."
+      },
+      "bridge": {
+        "en": "Now here's an important distinction many people miss..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Deny"
+          },
+          "body": {
+            "en": "\"That's not accurate.\" Use when you have clear evidence the claim is factually wrong. Don't deny without proof."
+          }
+        },
+        {
+          "title": {
+            "en": "Reverse"
+          },
+          "body": {
+            "en": "\"Actually, that supports my point.\" Flip their argument. The strongest rebuttal because it costs them a point AND earns you one."
+          }
+        },
+        {
+          "title": {
+            "en": "Minimize"
+          },
+          "body": {
+            "en": "\"True, but it's small.\" Acknowledge the point while shrinking its significance. Works when the objection is real but minor."
+          }
+        },
+        {
+          "title": {
+            "en": "Outweigh"
+          },
+          "body": {
+            "en": "\"Even so, my side matters more.\" The safest option. You don't deny or minimize -- you just prove your benefits are bigger."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,50)'><rect x='-120' y='0' width='55' height='40' rx='6' fill='#1e3a5f' opacity='0.8'/><text x='-92' y='17' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>D</text><text x='-92' y='30' text-anchor='middle' font-size='6' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>deny</text><rect x='-58' y='0' width='55' height='40' rx='6' fill='#b45309' opacity='0.8'/><text x='-30' y='17' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>R</text><text x='-30' y='30' text-anchor='middle' font-size='6' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>reverse</text><rect x='4' y='0' width='55' height='40' rx='6' fill='#1e3a5f' opacity='0.8'/><text x='32' y='17' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>M</text><text x='32' y='30' text-anchor='middle' font-size='6' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>minimize</text><rect x='66' y='0' width='55' height='40' rx='6' fill='#b45309' opacity='0.8'/><text x='94' y='17' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>O</text><text x='94' y='30' text-anchor='middle' font-size='6' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>outweigh</text></g><g transform='translate(170,130)'><rect x='-100' y='0' width='200' height='30' rx='6' fill='#1e3a5f' opacity='0.06'/><text x='0' y='20' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>pick the right tool for the pushback</text></g></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Argument vs. Fighting"
+      },
+      "quote": {
+        "en": "Raise your words, not your voice. It is rain that grows flowers, not thunder."
+      },
+      "attribution": {
+        "en": "Rumi"
+      },
+      "body": {
+        "en": "An argument and a fight look nothing alike, but people confuse them constantly.\n\nA fight is personal. It's about winning. It escalates. Voices get louder. Someone says something they regret. Everyone leaves angry.\n\nAn argument is structural. It's about truth. It de-escalates. When you feel the temperature rising, you slow down. 'Let me make sure I understand your point before I respond.' That sentence alone can transform a fight back into an argument.\n\nThe moment you attack the person instead of the idea, you've lost. Not the argument -- the audience. Keep your voice steady, your language precise, and your focus on the issue. That's how you win without anyone losing."
+      },
+      "bridge": {
+        "en": "Let's put all of this together with a real scenario..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,80)'><rect x='-110' y='-20' width='100' height='70' rx='10' fill='#1e3a5f' opacity='0.08'/><text x='-60' y='0' text-anchor='middle' font-size='10' fill='#1e3a5f' font-family='Georgia' font-weight='bold'>Argument</text><text x='-60' y='16' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>structural</text><text x='-60' y='28' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>about ideas</text><text x='-60' y='40' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>de-escalates</text><rect x='10' y='-20' width='100' height='70' rx='10' fill='#b45309' opacity='0.1'/><text x='60' y='0' text-anchor='middle' font-size='10' fill='#b45309' font-family='Georgia' font-weight='bold'>Fight</text><text x='60' y='16' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>personal</text><text x='60' y='28' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>about winning</text><text x='60' y='40' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>escalates</text><line x1='-5' y1='15' x2='5' y2='15' stroke='#1e3a5f' stroke-width='1.5' opacity='0.3'/></g><text x='170' y='190' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>attack the idea, never the person</text></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Practice: Save the Art Program"
+      },
+      "quote": {
+        "en": "The best way to predict the future is to create it."
+      },
+      "attribution": {
+        "en": "Peter Drucker"
+      },
+      "body": {
+        "en": "Your school board is voting to cut the art program. You have three minutes. Let's build your argument together.\n\nClaim: 'Cutting the art program would harm student outcomes across every subject.' Reason: 'Art develops critical thinking and creativity that transfer to STEM, writing, and problem-solving.' Evidence: 'Rice University's 2019 study found arts-engaged students scored 13% higher in critical thinking and 8% higher in compassion.' Impact: 'Every dollar we spend on art produces better thinkers in every classroom.'\n\nConcession: 'I understand the budget is tight.' Redirect: 'And that's why we should protect the investments with proven returns.'\n\nNow say it out loud. Time yourself. Feel how the structure carries you."
+      },
+      "bridge": {
+        "en": "Before your next argument, check it against this cheat sheet..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><rect x='40' y='20' width='260' height='165' rx='10' fill='#1e3a5f' opacity='0.06'/><rect x='45' y='25' width='250' height='155' rx='8' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='6,4' opacity='0.5'/><text x='170' y='48' text-anchor='middle' font-size='10' fill='#1e3a5f' font-family='Georgia' font-weight='bold'>SCENARIO CARD</text><line x1='80' y1='55' x2='260' y2='55' stroke='#1e3a5f' stroke-width='0.5' opacity='0.3'/><text x='170' y='75' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.7'>Save the Art Program</text><text x='170' y='90' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>3 minutes to the school board</text><g transform='translate(170,125)'><rect x='-80' y='-15' width='38' height='25' rx='4' fill='#b45309' opacity='0.2'/><text x='-61' y='2' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>claim</text><rect x='-38' y='-15' width='38' height='25' rx='4' fill='#1e3a5f' opacity='0.15'/><text x='-19' y='2' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia'>reason</text><rect x='4' y='-15' width='38' height='25' rx='4' fill='#b45309' opacity='0.2'/><text x='23' y='2' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>evidence</text><rect x='46' y='-15' width='38' height='25' rx='4' fill='#1e3a5f' opacity='0.15'/><text x='65' y='2' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia'>impact</text></g><text x='170' y='195' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>say it out loud -- time yourself</text></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Fallacies to Avoid"
+      },
+      "quote": {
+        "en": "The first principle is that you must not fool yourself -- and you are the easiest person to fool."
+      },
+      "attribution": {
+        "en": "Richard Feynman"
+      },
+      "body": {
+        "en": "Logical fallacies are shortcuts that feel persuasive but collapse under scrutiny. Learn to spot them -- in others and in yourself.\n\nAd hominem: attacking the person instead of the argument. 'You wouldn't understand because you've never been in band.' Strawman: distorting someone's argument to make it easier to attack. 'So you're saying art doesn't matter at all?' False dilemma: pretending there are only two options. 'Either we keep every program or we cut everything.' Appeal to popularity: 'Everyone agrees with me.' That's not evidence.\n\nThe goal isn't to win by tricks. It's to win with truth. When your argument is clean, your credibility is untouchable."
+      },
+      "bridge": {
+        "en": "You've built the case. Now let's talk about how to close it..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Ad Hominem"
+          },
+          "body": {
+            "en": "Attacking the person, not the idea. If you catch yourself going personal, stop. Redirect to the argument."
+          }
+        },
+        {
+          "title": {
+            "en": "Strawman"
+          },
+          "body": {
+            "en": "Misrepresenting the other side to make it easier to attack. Always restate their point fairly before responding."
+          }
+        },
+        {
+          "title": {
+            "en": "False Dilemma"
+          },
+          "body": {
+            "en": "\"It's either this or that.\" Most situations have more than two options. Look for the middle ground."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,80)'><g opacity='0.4'><rect x='-100' y='-25' width='60' height='50' rx='6' fill='#b45309' opacity='0.3'/><line x1='-90' y1='-15' x2='-50' y2='15' stroke='#b45309' stroke-width='2'/><line x1='-50' y1='-15' x2='-90' y2='15' stroke='#b45309' stroke-width='2'/><text x='-70' y='40' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>ad hominem</text></g><g opacity='0.4'><rect x='-30' y='-25' width='60' height='50' rx='6' fill='#b45309' opacity='0.3'/><line x1='-20' y1='-15' x2='20' y2='15' stroke='#b45309' stroke-width='2'/><line x1='20' y1='-15' x2='-20' y2='15' stroke='#b45309' stroke-width='2'/><text x='0' y='40' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>strawman</text></g><g opacity='0.4'><rect x='40' y='-25' width='60' height='50' rx='6' fill='#b45309' opacity='0.3'/><line x1='50' y1='-15' x2='90' y2='15' stroke='#b45309' stroke-width='2'/><line x1='90' y1='-15' x2='50' y2='15' stroke='#b45309' stroke-width='2'/><text x='70' y='40' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>false dilemma</text></g></g><text x='170' y='170' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>win with truth, not tricks</text></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Build Arguments Now"
+      },
+      "quote": {
+        "en": "Well-behaved women seldom make history."
+      },
+      "attribution": {
+        "en": "Laurel Thatcher Ulrich"
+      },
+      "body": {
+        "en": "There's a difference between having an opinion and building an argument. An opinion is a feeling. An argument is a structure. You now have the tools to build one every time.\n\nClaim, reason, evidence, impact. Concede before you redirect. Choose the right rebuttal. Avoid the fallacies. Close strong.\n\nThis isn't just about debate class. Every college essay, every job interview, every time you advocate for yourself or someone else -- you're building an argument. And every time you do it well, something shifts. People listen differently. They take you seriously. Not because you were loud. Because you were structured.\n\nThis week's challenge: pick one issue you care about. Write out your argument using the C-R-E-I framework. Then say it out loud to someone. You are someone who builds arguments now. Act like it."
+      },
+      "bridge": {
+        "en": "Your argument is ready. Now go make your case."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "This Week's Challenge"
+          },
+          "body": {
+            "en": "Pick one issue you care about. Write your C-R-E-I argument on paper. Practice it out loud. Then share it with someone who disagrees."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Closing Checklist"
+          },
+          "body": {
+            "en": "Restate your claim. Echo your strongest evidence. End with the impact. Leave them with the image of what happens if they agree with you."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Identity"
+          },
+          "body": {
+            "en": "I don't just have opinions. I build arguments. I use evidence, not volume. I concede when I should and stand firm when it matters."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='55' fill='none' stroke='#b45309' stroke-width='2' opacity='0.25'/><circle cx='0' cy='0' r='40' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='0' cy='0' r='22' fill='#b45309' opacity='0.12'/><rect x='-12' y='-15' width='24' height='30' rx='4' fill='none' stroke='#1e3a5f' stroke-width='2'/><line x1='-6' y1='-5' x2='6' y2='-5' stroke='#1e3a5f' stroke-width='1.2'/><line x1='-6' y1='1' x2='6' y2='1' stroke='#1e3a5f' stroke-width='1.2'/><line x1='-6' y1='7' x2='4' y2='7' stroke='#1e3a5f' stroke-width='1.2'/><g fill='#b45309' opacity='0.35'><circle cx='0' cy='-58' r='2.5'/><circle cx='40' cy='-40' r='2'/><circle cx='-40' cy='-40' r='2'/><circle cx='55' cy='5' r='2'/><circle cx='-55' cy='5' r='2'/><circle cx='40' cy='40' r='2'/><circle cx='-40' cy='40' r='2'/><circle cx='0' cy='58' r='2.5'/></g></g><text x='170' y='195' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>build your case, make your mark</text></svg>"
+    }
+  ]
+}

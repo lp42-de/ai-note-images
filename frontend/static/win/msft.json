@@ -1,0 +1,725 @@
+{
+  "slug": "msft",
+  "title": {
+    "en": "Microsoft (MSFT) -- Buffett Score: 7.5/10"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Microsoft Corporation (MSFT)"
+      },
+      "subheading": {
+        "en": "Buffett Scorecard: 7.5 / 10 -- Grade B\nThe most Buffett-like big tech stock, but even the best business can be the wrong investment at the wrong price."
+      },
+      "stats": [
+        {
+          "value": "7.5/10",
+          "label": {
+            "en": "Buffett Score"
+          }
+        },
+        {
+          "value": "B",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "$424",
+          "label": {
+            "en": "Share Price"
+          }
+        },
+        {
+          "value": "$3.15T",
+          "label": {
+            "en": "Market Cap"
+          }
+        },
+        {
+          "value": "10/12",
+          "label": {
+            "en": "Financial Rules"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "What Microsoft Does -- ELI25"
+      },
+      "body": {
+        "en": "Microsoft is the world's largest software company and the second-largest cloud infrastructure provider. If you have ever opened a Word document, sent an email through Outlook, used Excel to track a budget, or joined a Teams video call at work, you have used Microsoft's products. But the consumer-facing stuff you see is only part of the story. The real money comes from selling technology infrastructure and software subscriptions to businesses.\n\nThink of Microsoft as running three businesses under one roof. First, the **cloud business** (Azure): companies rent computing power from Microsoft instead of buying their own servers. This is like renting an apartment instead of buying a house -- Microsoft builds and maintains the data centers, and companies pay monthly to use them. Azure is the second-largest cloud platform in the world, behind only Amazon Web Services. Second, the **productivity business** (Office 365, LinkedIn, Dynamics): nearly every white-collar worker on Earth uses Microsoft Office in some form. Companies pay $12-$57 per employee per month for Microsoft 365 subscriptions. LinkedIn (which Microsoft bought for $26 billion in 2016) is the world's professional social network with over 1 billion members. Third, the **personal computing business** (Windows, Xbox, Surface, Bing): this is the legacy business that most people think of when they hear \"Microsoft,\" but it is now the smallest of the three segments.\n\nThe key insight is that Microsoft has transformed from a company that sold you a box of software every few years into one that charges you a monthly subscription for everything. This shift -- from one-time purchases to recurring revenue -- is what makes the business so predictable and so valuable. Over 75% of Microsoft's revenue is now recurring, meaning companies pay every month whether the economy is booming or struggling. That predictability is exactly what Warren Buffett looks for in an investment."
+      },
+      "metrics": [
+        {
+          "value": "$281.7B",
+          "label": {
+            "en": "FY2025 Revenue"
+          }
+        },
+        {
+          "value": "75%+",
+          "label": {
+            "en": "Recurring Revenue"
+          }
+        },
+        {
+          "value": "1B+",
+          "label": {
+            "en": "LinkedIn Members"
+          }
+        },
+        {
+          "value": "85%",
+          "label": {
+            "en": "Fortune 500 on Azure"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "chart",
+      "heading": {
+        "en": "Revenue by Business Line -- FY2025"
+      },
+      "body": {
+        "en": "Microsoft reports revenue across three segments. **Intelligent Cloud** is the largest and fastest-growing at $107.8 billion (38% of total revenue), driven by Azure's 34% year-over-year growth. This segment includes Azure cloud services, SQL Server, Windows Server, GitHub, and enterprise support. Operating margin for Intelligent Cloud is approximately 45%, reflecting the high-margin nature of cloud infrastructure once data centers reach scale.\n\n**Productivity and Business Processes** generated $89.4 billion (32% of total), growing 15% year-over-year. This segment houses Office 365 Commercial and Consumer, LinkedIn, and Dynamics 365. Office 365 alone has over 400 million paid seats globally. Operating margin here is the highest of any segment -- approximately 53% -- because software subscriptions have near-zero marginal cost. Every new Office 365 subscriber drops almost entirely to the bottom line.\n\n**More Personal Computing** contributed $84.5 billion (30% of total), growing 9% year-over-year. This is the most diverse segment: Windows OEM licensing, Xbox gaming (including the Activision Blizzard acquisition), Surface devices, and Bing search advertising. Operating margin is the lowest at roughly 35%, weighed down by hardware costs and gaming content expenses. However, this segment includes the $68.7 billion Activision acquisition, which is still in its integration phase.\n\nThe critical trend is the shift in Microsoft's revenue center of gravity. A decade ago, More Personal Computing (essentially Windows) was the dominant segment. Today, Intelligent Cloud has overtaken it, and Azure alone at $75 billion annually is larger than many Fortune 500 companies' total revenue. Microsoft's future is cloud and AI, not Windows.\n\n| Segment | FY2025 Revenue | % of Total | YoY Growth | Est. Op Margin |\n|---------|---------------|-----------|------------|----------------|\n| Intelligent Cloud | $107.8B | 38% | 24% | ~45% |\n| Productivity & Business | $89.4B | 32% | 15% | ~53% |\n| More Personal Computing | $84.5B | 30% | 9% | ~35% |"
+      },
+      "metrics": [
+        {
+          "value": "$107.8B",
+          "label": {
+            "en": "Intelligent Cloud"
+          }
+        },
+        {
+          "value": "$89.4B",
+          "label": {
+            "en": "Productivity & Business"
+          }
+        },
+        {
+          "value": "$84.5B",
+          "label": {
+            "en": "More Personal Computing"
+          }
+        },
+        {
+          "value": "$75B+",
+          "label": {
+            "en": "Azure Revenue"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Where the Money Actually Comes From"
+      },
+      "body": {
+        "en": "Let's break down what these numbers actually mean in plain English. **Revenue** is the total amount of money customers paid Microsoft in FY2025: $281.7 billion. That is roughly $35 for every person on Earth. If Microsoft were a country, its revenue would rank it around the 45th largest economy in the world -- bigger than Finland, Portugal, or New Zealand.\n\n**Net income** is what Microsoft gets to keep after paying everyone and everything: employees, data center electricity bills, lawyers, taxes, and the interest on its debt. In FY2025, net income was $101.8 billion. That means Microsoft kept **36 cents of every dollar** it collected. For context, most companies are happy to keep 10-15 cents. Coca-Cola, Buffett's favorite investment, keeps about 27 cents. Apple keeps about 27 cents. Microsoft's 36-cent margin is among the highest of any company its size in history.\n\n**Gross margin** tells you how much it costs Microsoft to actually deliver its products. Microsoft's gross margin is 68.8%, which means it costs Microsoft only about 31 cents to deliver every dollar of product. This is the hallmark of a software business: once you write the code for Microsoft Word, the cost of selling it to one more person is essentially zero. Compare this to a car company like Ford (gross margin ~12%) or a grocery chain like Kroger (gross margin ~22%). Microsoft's economics are in a completely different universe.\n\n**Free cash flow** -- the cash Microsoft generates after paying for everything, including building new data centers -- was $71.6 billion. This is the money available to pay dividends, buy back stock, and make acquisitions. Microsoft generated enough free cash flow in FY2025 to buy Starbucks, Uber, or Goldman Sachs outright."
+      },
+      "metrics": [
+        {
+          "value": "$101.8B",
+          "label": {
+            "en": "Net Income"
+          }
+        },
+        {
+          "value": "36.2%",
+          "label": {
+            "en": "Net Margin"
+          }
+        },
+        {
+          "value": "68.8%",
+          "label": {
+            "en": "Gross Margin"
+          }
+        },
+        {
+          "value": "$71.6B",
+          "label": {
+            "en": "Free Cash Flow"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Azure Growth Engine"
+      },
+      "body": {
+        "en": "Azure is the most important business inside Microsoft and the primary reason the stock has quintupled under Satya Nadella. Azure is Microsoft's cloud computing platform -- essentially a global network of data centers that companies rent instead of building their own. Azure crossed $75 billion in annual revenue in FY2025, growing 34% year-over-year. To put that in perspective, Azure alone is now larger than the entire revenue of companies like Goldman Sachs, Nike, or Starbucks.\n\nThe cloud infrastructure market is a three-horse race. Amazon Web Services (AWS) leads with approximately 31% market share, Azure is second at 25%, and Google Cloud Platform (GCP) trails at around 12%. But the trend favors Azure: it has been gaining share consistently for five years, and 85% of Fortune 500 companies now use Azure. The growth rate tells the story -- Azure grew 34% in FY2025 and accelerated to 39-40% in the first half of FY2026, driven by surging demand for AI workloads. AWS, by comparison, is growing in the mid-to-high teens.\n\nWhat makes Azure particularly powerful is its integration with the rest of Microsoft's ecosystem. A company using Office 365 and Active Directory can deploy Azure with minimal friction -- the identity systems, security frameworks, and compliance certifications are already in place. This creates a flywheel: the more Microsoft products you use, the easier Azure becomes, and the harder it becomes to leave for AWS or GCP. Azure is not just a cloud platform; it is the capstone of an enterprise technology stack that locks customers in across identity, productivity, development tools (GitHub), and now AI (Copilot, Azure OpenAI Service).\n\nThe AI dimension is accelerating Azure's growth. Microsoft's partnership with OpenAI gives Azure exclusive commercial hosting rights for GPT models. Azure OpenAI Service revenue is growing at triple-digit rates, with enterprises using it for code generation, customer service automation, document analysis, and internal search. Microsoft disclosed that AI services contributed $13 billion to Azure revenue in FY2025. The Q2 FY2026 earnings call revealed Microsoft Cloud revenue crossed $50 billion in a single quarter, with AI-related bookings accelerating."
+      },
+      "metrics": [
+        {
+          "value": "$75B+",
+          "label": {
+            "en": "Azure Annual Revenue"
+          }
+        },
+        {
+          "value": "34%",
+          "label": {
+            "en": "FY2025 Azure Growth"
+          }
+        },
+        {
+          "value": "25%",
+          "label": {
+            "en": "Cloud Market Share"
+          }
+        },
+        {
+          "value": "39-40%",
+          "label": {
+            "en": "H1 FY2026 Azure Growth"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "chart",
+      "heading": {
+        "en": "3-Year 10-K Trend \u2014 Microsoft FY2022\u2013FY2024"
+      },
+      "body": {
+        "en": "Microsoft demonstrated exceptional financial growth and margin expansion over the three-year period. Revenue grew from $198.3B (FY2022) to $245.1B (FY2024), representing a 10.4% CAGR. The company improved operating leverage, with operating income jumping 31.1% from FY2022 to FY2024, while maintaining healthy gross margins near 70%. Net income surged 22.5% from $72.7B to $88.1B, and diluted EPS grew from $9.65 to $11.80. Free cash flow accelerated significantly to $74.1B in FY2024.\n\n| Metric | FY2022 | FY2023 | FY2024 |\n|--------|--------|--------|--------|\n| **Revenue ($B)** | $198.3 | $211.9 | $245.1 |\n| **Revenue Growth %** | 18.0% | 7.0% | 16.0% |\n| **Gross Margin %** | 69.0% | 68.9% | 69.8% |\n| **Operating Margin %** | 42.1% | 41.8% | 44.6% |\n| **Net Margin %** | 36.7% | 34.2% | 36.0% |\n| **Diluted EPS** | $9.65 | $9.68 | $11.80 |\n| **Free Cash Flow ($B)** | $59.4 | $59.5 | $74.1 |"
+      },
+      "metrics": [
+        {
+          "value": "69.8%",
+          "label": {
+            "en": "FY2024 Gross Margin"
+          }
+        },
+        {
+          "value": "$74.1B",
+          "label": {
+            "en": "FY2024 Free Cash Flow"
+          }
+        },
+        {
+          "value": "10.4%",
+          "label": {
+            "en": "Revenue CAGR (3yr)"
+          }
+        },
+        {
+          "value": "36.0%",
+          "label": {
+            "en": "FY2024 Net Margin"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Latest 10-Q Snapshot \u2014 Q1 FY2026"
+      },
+      "body": {
+        "en": "Microsoft delivered robust quarterly results with revenue of $77.7B, up 18.4% year-over-year from $65.6B in Q1 FY2025. Operating income surged 24.3% to $38.0B, with operating margin expanding to approximately 49%. Net income grew 12.5% to $27.7B on a GAAP basis. Diluted EPS increased 12.7% to $3.72. Free cash flow remained strong at $25.7B, up 33% year-over-year, despite significant capital expenditures of $34.9B driven by cloud and AI buildout."
+      },
+      "metrics": [
+        {
+          "value": "$77.7B",
+          "label": {
+            "en": "Revenue (vs $65.6B YoY)"
+          }
+        },
+        {
+          "value": "49%",
+          "label": {
+            "en": "Operating Margin"
+          }
+        },
+        {
+          "value": "$3.72",
+          "label": {
+            "en": "Diluted EPS"
+          }
+        },
+        {
+          "value": "$25.7B",
+          "label": {
+            "en": "Free Cash Flow"
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "chart",
+      "heading": {
+        "en": "Buffett's Balance Sheet Test -- 10/12 Rules Passed"
+      },
+      "body": {
+        "en": "Warren Buffett uses a 12-rule financial statement screen to identify companies with durable competitive advantages. Microsoft passes 10 of 12 rules, matching the scores of both Coca-Cola and Apple -- Buffett's two most iconic investments.\n\nThe company's balance sheet is a fortress: $94.6 billion in cash and short-term investments versus $60.6 billion in total debt, meaning Microsoft is net cash positive by $34 billion. Gross margin of 68.8% is the hallmark of a software monopoly -- only a business with pricing power and near-zero marginal costs achieves margins this high. SG&A and R&D expenses, at 17% and 16.8% of gross profit respectively, are both well under Buffett's 30% thresholds, indicating efficient operations. Net margin of 36.2% and EPS growth of 15.6% confirm the earnings machine is running at full speed.\n\nThe two failures are both tied to Microsoft's massive AI infrastructure buildout. **Rule 2 (Adjusted Debt-to-Equity)** lands at exactly 0.80 -- a borderline miss driven by $275.5 billion in total liabilities inflated by operating leases and deferred revenue from the cloud and AI capex cycle. **Rule 9 (Depreciation/Gross Profit)** fails at 17.6%, nearly double the 10% threshold, as depreciation surged 53% to $34.2 billion on the back of $53 billion in FY2025 capital expenditures. This ratio was well under 10% as recently as FY2023 (9.5%) and has deteriorated rapidly. Whether these failures are temporary (a moat-widening investment cycle) or permanent (structural capital intensity) is the central question for Microsoft's Buffett score.\n\n| # | Rule | Threshold | MSFT Value | Result |\n|---|------|-----------|------------|--------|\n| 1 | Cash > Debt | Cash > Total Debt | $94.6B vs $60.6B | **PASS** |\n| 2 | Adj D/E < 0.80 | Liab / Equity | 0.80 | **FAIL** |\n| 3 | No Preferred Stock | Preferred = $0 | $0 | **PASS** |\n| 4 | Retained Earnings Growth | Growing YoY | +37.3% | **PASS** |\n| 5 | Treasury Stock / Buybacks | Active buybacks | $18.4B repurchased | **PASS** |\n| 6 | Gross Margin > 40% | GP / Revenue | 68.8% | **PASS** |\n| 7 | SG&A / GP < 30% | SG&A / GP | 17.0% | **PASS** |\n| 8 | R&D / GP < 30% | R&D / GP | 16.8% | **PASS** |\n| 9 | Depr / GP < 10% | D&A / GP | 17.6% | **FAIL** |\n| 10 | Tax Rate ~21% | Effective rate | 17.6% | **PASS** |\n| 11 | Net Margin > 20% | NI / Revenue | 36.2% | **PASS** |\n| 12 | EPS Growth positive | YoY increase | +15.6% | **PASS** |"
+      },
+      "metrics": [
+        {
+          "value": "10/12",
+          "label": {
+            "en": "Rules Passed"
+          }
+        },
+        {
+          "value": "68.8%",
+          "label": {
+            "en": "Gross Margin"
+          }
+        },
+        {
+          "value": "36.2%",
+          "label": {
+            "en": "Net Margin"
+          }
+        },
+        {
+          "value": "$94.6B",
+          "label": {
+            "en": "Cash Position"
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The Moat -- Why Competitors Can't Catch Up"
+      },
+      "body": {
+        "en": "Microsoft's competitive moat scores 7.86/10 on the composite framework -- the highest of the three companies analyzed and the broadest in scope. The moat is anchored in **enterprise switching costs** (9/10), which approach Apple-level lock-in in the corporate world. Active Directory manages the identities and access policies of hundreds of millions of enterprise users. Microsoft 365 (Exchange, SharePoint, Teams, OneDrive) is the backbone of collaboration for most Fortune 500 companies. Azure hosts mission-critical workloads tied to compliance frameworks (FedRAMP, HIPAA, SOC 2). Dynamics 365 runs ERP and CRM operations. GitHub hosts 100 million developers' code repositories. The average Fortune 500 company has 5 to 10 Microsoft products deeply integrated into its daily operations.\n\nMigrating off this stack is not a technology project -- it is an organizational transformation. You would need to rearchitect your identity infrastructure, retrain your entire workforce, migrate petabytes of data, rebuild compliance certifications, and disrupt every collaboration workflow in the company. Most CIOs will not even consider it. The switching cost is measured not in dollars but in years of disruption. This is the toll-bridge moat that Buffett prizes above all others: once the customer is on your road, they cannot exit without extraordinary pain.\n\n**Brand power** scores 8/10. Microsoft is one of the top 5 most recognized technology brands globally. Windows, Office, and Azure are synonymous with enterprise computing. The brand commands respect and trust rather than emotional devotion -- customers choose Microsoft because it is the standard, not because they love it. **Network effects** score 7/10: Teams has 320 million monthly active users, LinkedIn has 1 billion members, and GitHub hosts the world's largest open-source community. These are meaningful but not winner-take-all effects.\n\nThe moat trend is **Widening**. The AI integration across the entire Microsoft stack (Copilot embedded in 365, Dynamics, GitHub, and Azure) is deepening switching costs and creating new workflow dependencies. Every enterprise that adopts Copilot for Microsoft 365 is training its workforce on Microsoft-specific AI tools, making migration even more costly. The primary moat killer is cloud commoditization combined with open-source AI models -- if models become fully commoditized and enterprises adopt multi-cloud strategies that abstract away the provider, the premium erodes. But this is a 10-to-15-year threat, not an imminent one."
+      },
+      "metrics": [
+        {
+          "value": "7.86/10",
+          "label": {
+            "en": "Moat Score"
+          }
+        },
+        {
+          "value": "9/10",
+          "label": {
+            "en": "Switching Costs"
+          }
+        },
+        {
+          "value": "8/10",
+          "label": {
+            "en": "Brand Power"
+          }
+        },
+        {
+          "value": "Widening",
+          "label": {
+            "en": "Moat Trend"
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Management Under Nadella -- 8.3/10"
+      },
+      "body": {
+        "en": "Satya Nadella's tenure as Microsoft CEO since February 2014 is one of the most successful in corporate history. When he took over, Microsoft was widely seen as a declining Windows-dependent company losing relevance to mobile and cloud competitors. In 12 years, he tripled revenue from $86 billion to $281.7 billion, quadrupled net income from $22 billion to $101.8 billion, quintupled EPS from $2.63 to $13.64, and delivered cumulative total shareholder return exceeding 1,500%. Market capitalization grew by approximately $3.4 trillion. This transformation -- from a legacy software company to the world's second-largest cloud provider and a leader in AI -- ranks alongside Steve Jobs's return to Apple and Jeff Bezos's AWS bet as one of the defining CEO achievements in technology.\n\n**Capital allocation** scores 9/10. The $60 billion buyback program (approved September 2024) complements a 23-year consecutive dividend increase streak, just two years from Dividend Aristocrat status. The dividend payout ratio is a sustainable 22%, with the most recent raise of 10%. On the acquisition front, LinkedIn ($26.2 billion in 2016) is a textbook success -- now generating $16 billion or more in annual revenue. Nuance ($19.7 billion in 2022) brought healthcare AI capabilities used by 55% of US physicians. The Activision Blizzard deal ($68.7 billion in 2023) remains the biggest open question: gaming revenue surged 43% post-close, but the price paid demands Game Pass to scale dramatically for the deal to prove accretive.\n\n**Insider alignment** scores 7/10. Nadella's compensation is 95% performance-based ($96.5 million total, of which $84 million in performance stock awards tied to TSR, revenue growth, and operational metrics). This is among the best compensation structures in technology. However, he has sold $440 million in stock over his tenure with no open-market purchases -- typical for mega-cap tech CEOs but not ideal from Buffett's perspective.\n\n**Candor** scores 8/10. Nadella has been remarkably forthright about AI's uncertain ROI, publicly stating AI has \"not yet found its killer app\" and warning the industry must \"do something useful\" with AI or risk losing \"social permission\" to burn electricity on it. For a CEO spending $53 billion per year on AI infrastructure, this level of self-awareness is unusual and encouraging. Microsoft has beaten EPS estimates in 8 consecutive quarters with a consistent under-promise, over-deliver cadence."
+      },
+      "metrics": [
+        {
+          "value": "8.3/10",
+          "label": {
+            "en": "Management Score"
+          }
+        },
+        {
+          "value": "1,500%",
+          "label": {
+            "en": "TSR Under Nadella"
+          }
+        },
+        {
+          "value": "23 yrs",
+          "label": {
+            "en": "Dividend Streak"
+          }
+        },
+        {
+          "value": "95%",
+          "label": {
+            "en": "Performance-Based Comp"
+          }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "chart",
+      "heading": {
+        "en": "10-Year Track Record -- 9.8/10"
+      },
+      "body": {
+        "en": "Microsoft is the most consistent compounder of the three companies analyzed, scoring 9.8/10 on historical consistency -- the highest of the group and approaching the KO/AAPL benchmark ceiling. This is the kind of predictability that Buffett builds his entire investment philosophy around: a business whose future earnings can be estimated with high confidence based on its past.\n\n**Revenue** grew every single year for the past decade -- 9 out of 9 growth transitions with zero declines -- at a 13.4% compound annual growth rate, from $91.2 billion in FY2016 to $281.7 billion in FY2025. This is KO-level consistency at a vastly higher growth rate (KO grows at roughly 3% CAGR). **EPS** grew 8 of 9 years at a 20.4% CAGR, from $2.56 to $13.65. The only decline was FY2018, caused by a one-time $13.7 billion TCJA tax reform charge -- underlying operating earnings grew that year.\n\n**Return on equity** averaged 33.8% over the decade, with all 10 years above 15% and a range of 20% to 44%. This consistency is remarkable for a company reinvesting at the scale Microsoft does. **Free cash flow** was positive every single year, with a 91.9% FCF-to-net-income conversion ratio that confirms real economic earnings rather than accounting artifacts.\n\nThe **$1 retained earnings test** is perfect. Retained earnings grew from $2.3 billion (FY2016) to $237.7 billion (FY2025), while market capitalization grew from $483 billion to $3,625 billion. Every dollar of retained earnings created $13.34 in market value -- far above the $3 threshold for a perfect score. This demonstrates the extraordinary compounding power of reinvesting profits in a business that earns 30%+ returns on equity.\n\n| FY | Revenue ($B) | EPS | ROE (%) | FCF ($B) |\n|------|-------------|-------|--------|----------|\n| 2016 | 91.2 | $2.56 | 28.5% | $25.0 |\n| 2018 | 110.4 | $2.13 | 20.0% | $32.3 |\n| 2020 | 143.0 | $5.77 | 37.4% | $45.2 |\n| 2022 | 198.3 | $9.65 | 43.7% | $65.2 |\n| 2024 | 245.1 | $11.80 | 32.8% | $74.1 |\n| 2025 | 281.7 | $13.65 | 29.7% | $71.6 |"
+      },
+      "metrics": [
+        {
+          "value": "13.4%",
+          "label": {
+            "en": "Revenue CAGR (10yr)"
+          }
+        },
+        {
+          "value": "20.4%",
+          "label": {
+            "en": "EPS CAGR (10yr)"
+          }
+        },
+        {
+          "value": "33.8%",
+          "label": {
+            "en": "Avg ROE (10yr)"
+          }
+        },
+        {
+          "value": "$13.34",
+          "label": {
+            "en": "$1 Retained = $13.34 Value"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "heading": {
+        "en": "The AI Bet -- The $120 Billion Question"
+      },
+      "body": {
+        "en": "Microsoft is making the largest infrastructure bet in its 50-year history. Capital expenditures hit $53 billion in FY2025, $83 billion on a trailing twelve-month basis, and are tracking toward $120 billion or more for fiscal year 2026. In Q2 FY2026 alone, Microsoft spent $37.5 billion on capex -- a 66% year-over-year increase. To put this in perspective, $120 billion is more than the entire annual revenue of all but about 30 companies in the world. Microsoft is spending more on AI infrastructure in a single year than it cost to build the entire US Interstate Highway System (inflation-adjusted).\n\nWhat are they building? Primarily data centers filled with Nvidia GPUs to power Azure AI services and the OpenAI partnership. Microsoft holds exclusive commercial hosting rights for OpenAI's GPT models through Azure, making it the default platform for enterprises adopting generative AI. The company disclosed an $80 billion backlog of Azure orders that cannot be fulfilled due to power constraints, suggesting demand currently outpaces even this aggressive buildout. AI services contributed an estimated $13 billion to Azure revenue in FY2025 and are growing at triple-digit rates.\n\nThe risk is straightforward: what happens if AI monetization disappoints? If the return on this investment falls short, Microsoft faces years of elevated depreciation on underutilized assets. Depreciation already surged 53% to $34.2 billion in FY2025 and will continue rising as new data centers come online. ROIC has declined from approximately 45% in 2020 to 22-27% in 2025, directly reflecting the heavy investment cycle. If AI proves to be a repeat of the 2000s telecom fiber overbuild, Microsoft could face a multi-year earnings compression that turns the 26x P/E stock into a 35x+ P/E stock without the price moving at all.\n\nThe counterargument is equally compelling. Every major enterprise technology platform shift (mainframes, PCs, client-server, cloud) has initially looked like over-investment and eventually proved to be under-investment. Microsoft CEO Nadella himself has acknowledged the uncertainty with unusual candor, stating that AI has \"not yet found its killer app.\" But the Azure order backlog, the enterprise adoption trajectory, and the integration of AI across the entire Microsoft stack (Copilot in 365, Dynamics, GitHub, Windows) suggest this is a bet that the company is well-positioned to win even if the timing is uncertain."
+      },
+      "metrics": [
+        {
+          "value": "~$120B",
+          "label": {
+            "en": "FY2026 Capex Trajectory"
+          }
+        },
+        {
+          "value": "$80B",
+          "label": {
+            "en": "Azure Order Backlog"
+          }
+        },
+        {
+          "value": "$13B",
+          "label": {
+            "en": "AI Services Revenue (FY25)"
+          }
+        },
+        {
+          "value": "53%",
+          "label": {
+            "en": "D&A Surge (YoY)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "heading": {
+        "en": "Valuation -- Would Buffett Pay This Price?"
+      },
+      "body": {
+        "en": "This is where Microsoft's investment case breaks down on a strict Buffett framework. The business is magnificent. The price is not.\n\nAt $424 per share, Microsoft trades at 26.4x trailing earnings. That is below its 5-year average P/E of 33x, which might make it look like a bargain to momentum investors. But Buffett does not compare a stock to its own recent history -- he compares its earnings yield to what he could get risk-free. Microsoft's earnings yield is 3.79% (the inverse of 26.4x P/E). The 10-year Treasury yields 4.31%. That means you are accepting all the risk of owning a stock -- including the possibility of a 50% crash -- for a current yield that is *lower* than a government bond. Buffett would call this an inadequate risk premium.\n\nThe **owner earnings** analysis tells a similar story. Owner earnings (net income plus depreciation minus maintenance capex) are approximately $103.6 billion, producing an owner earnings yield of 3.29% on the $3.15 trillion market cap. A 10-year discounted cash flow model using 14.5% growth for years 1-5 and 8% for years 6-10 produces an intrinsic value of approximately $2.9 trillion -- implying the stock is about 9% overvalued with no margin of safety.\n\nThe **PEG ratio** of 1.82 (26.4x P/E divided by 14.5% earnings growth) falls in the fair-to-slightly-expensive range. The **price-to-book** ratio of 8.0x is elevated but not extreme for a software business with enormous intangible value.\n\nThe most damning comparison is to Buffett's actual entry points. He bought Coca-Cola in 1988 at roughly 15x earnings and Apple in 2016 at roughly 10x earnings. Microsoft at 26.4x is 1.76 times more expensive than his KO entry and 2.64 times more expensive than his AAPL entry. Buffett has shown willingness to pay up for quality -- he held Apple as it reached 30x -- but he has never initiated a major position at these multiples. The valuation composite scores 3.8/10."
+      },
+      "metrics": [
+        {
+          "value": "26.4x",
+          "label": {
+            "en": "P/E (TTM)"
+          }
+        },
+        {
+          "value": "1.82",
+          "label": {
+            "en": "PEG Ratio"
+          }
+        },
+        {
+          "value": "3.79%",
+          "label": {
+            "en": "Earnings Yield"
+          }
+        },
+        {
+          "value": "-8.9%",
+          "label": {
+            "en": "Margin of Safety (DCF)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "content",
+      "heading": {
+        "en": "Risk Analysis -- 7.5/10"
+      },
+      "body": {
+        "en": "Microsoft is the safest of the three companies analyzed on the Buffett risk framework, scoring 7.5/10. The risk profile is defined by one word: capex.\n\n**Permanent capital loss risk is negligible.** Microsoft holds $94.6 billion in cash against $60.6 billion in debt, generates $102 billion in annual net income, and could fund all operations, dividends, and buybacks from cash flow indefinitely. Bankruptcy is a mathematical impossibility. Even a 50% revenue decline would leave the company profitable.\n\n**Moat erosion risk is moderate.** The primary threat is open-source AI undermining Copilot's pricing power. DeepSeek surpassed ChatGPT in traffic in early 2026 (525 million vs 500 million monthly visits), charging $0.27-$2.19 per million tokens versus Copilot's $30 per user per month. If open-source models reach 90% of proprietary quality, the Copilot premium becomes difficult to defend. However, the enterprise integration moat (365 + Active Directory + Azure) provides a defensive perimeter that pure AI competitors simply cannot replicate. Cloud commoditization is a longer-term concern -- multi-cloud strategies and Kubernetes abstraction could reduce Azure lock-in over 10-15 years.\n\n**The 50% drop test is a clean PASS.** If Microsoft dropped from $424 to $212, it would trade at 13x trailing earnings -- the cheapest since 2013 -- with a 6.6% owner earnings yield well above bond yields. At that price, with a 69% gross margin, 36% net margin, 23-year dividend streak, and the deepest enterprise moat in technology, this would be a generational buying opportunity. Buffett would, without hesitation, back up the truck.\n\n**The biggest risk is the AI capex cycle.** Microsoft is spending $83-120 billion per year on AI infrastructure. If AI monetization disappoints -- if the returns on those data centers fall short of the cost of capital -- Microsoft faces years of elevated depreciation compressing earnings. This is not a solvency risk or a moat risk; it is an earnings quality risk. The worst-case scenario is a \"lost decade\" similar to 2000-2014, where the stock goes nowhere as the market revalues Microsoft from a high-margin software company to a capital-intensive utility."
+      },
+      "metrics": [
+        {
+          "value": "7.5/10",
+          "label": {
+            "en": "Risk Score"
+          }
+        },
+        {
+          "value": "PASS",
+          "label": {
+            "en": "50% Drop Test"
+          }
+        },
+        {
+          "value": "Low",
+          "label": {
+            "en": "Permanent Capital Loss"
+          }
+        },
+        {
+          "value": "Moderate",
+          "label": {
+            "en": "Moat Erosion Risk"
+          }
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "content",
+      "heading": {
+        "en": "Compared to Coca-Cola and Apple"
+      },
+      "body": {
+        "en": "Coca-Cola and Apple are Buffett's two defining investments -- the benchmarks against which every potential Buffett stock must be measured. Microsoft is structurally more similar to Apple than Coca-Cola, but it shares important DNA with both.\n\n**Like Coca-Cola:** Microsoft has built an enterprise franchise so deeply embedded in daily workflows that it functions like an annuity. Just as people drink Coca-Cola out of habit and brand loyalty, companies use Microsoft 365 out of institutional inertia and switching cost lock-in. Both companies have pricing power that allows them to raise prices regularly without losing customers. Microsoft has increased its dividend for 23 consecutive years, approaching KO's legendary 63-year Dividend King streak. Both generate enormous cash flow relative to the capital required to run the business. The key difference is capital intensity: KO's franchise bottling model requires just $2.1 billion in capex on $48 billion in revenue (4.4% capex-to-revenue ratio), while Microsoft is spending $120 billion on $282 billion in revenue (43% capex-to-revenue ratio). This is the single largest gap between Microsoft and the Buffett ideal.\n\n**Like Apple:** Microsoft is a technology platform company with ecosystem lock-in, a massive buyback program, and integration across hardware, software, and services that creates compounding switching costs. Nadella's transformation of Microsoft mirrors Tim Cook's evolution of Apple from a hardware company to a services ecosystem. Both CEOs have executed among the greatest capital allocation programs in corporate history. The difference is governance precision: Apple has no dual-class structure, no key-man risk, and Cook's buyback program ($600 billion+ returned to shareholders) is the most disciplined in corporate history. Microsoft under Nadella approaches but does not quite match this standard -- the unproven $68.7 billion Activision acquisition and the declining ROIC from AI capex are question marks that Apple does not carry.\n\n**The gap to perfection:** Microsoft scores 7.5/10 versus KO and AAPL's benchmark 10. The 2.5-point gap is driven almost entirely by two factors: valuation (26x P/E versus the 10-15x at which Buffett entered KO and AAPL) and capital intensity (the AI capex cycle introduces uncertainty that KO's sugary water and AAPL's iPhone upgrade cycle simply do not have)."
+      },
+      "metrics": [
+        {
+          "value": "7.5 vs 10",
+          "label": {
+            "en": "MSFT vs KO/AAPL Score"
+          }
+        },
+        {
+          "value": "26x vs 10-15x",
+          "label": {
+            "en": "P/E vs Buffett Entry"
+          }
+        },
+        {
+          "value": "43% vs 4.4%",
+          "label": {
+            "en": "Capex/Rev: MSFT vs KO"
+          }
+        },
+        {
+          "value": "23 vs 63 yrs",
+          "label": {
+            "en": "Dividend Streak: MSFT vs KO"
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "chart",
+      "heading": {
+        "en": "Final Scorecard -- Weighted Buffett Score"
+      },
+      "body": {
+        "en": "The final Buffett Score is calculated using a weighted average of five dimensions, with a risk modifier applied to the pre-risk total. The weights reflect Buffett's actual investment priorities: he cares most about the quality of the business (financial rules + moat = 50% combined), then valuation (20%), then the track record and management (consistency + management = 30% combined). Risk acts as a penalty for companies that face structural threats.\n\nMicrosoft's pre-risk weighted total is 7.52, which rounds to a final score of **7.5/10** after the risk adjustment. The risk score of 7.5 falls above the penalty threshold, so no modifier is applied. This places Microsoft firmly in Grade B territory -- a business that Buffett would admire and potentially own, but not at the current price.\n\nThe score breakdown reveals Microsoft's strengths and weaknesses with precision. **Historical Consistency (9.8/10)** is near-perfect, reflecting zero revenue declines and a $1 test that would make any value investor salivate. **Management (8.3/10)** is the highest of the three companies, anchored by Nadella's transformative tenure. **Moat (7.86/10)** is the broadest and most deeply embedded enterprise moat in technology. **Financial Rules (8.33/10, normalized from 10/12)** are strong, with the two failures attributable to the AI capex cycle rather than business quality issues. **Valuation (3.8/10)** is the Achilles heel -- at 26x earnings with a negative margin of safety, the price demands near-perfect execution for the next decade.\n\n| Dimension | Raw Score | Weight | Contribution |\n|-----------|-----------|--------|--------------|\n| Financial Rules (10/12) | 8.33 | 25% | 2.08 |\n| Moat Durability | 7.86 | 25% | 1.97 |\n| Management & Capital Allocation | 8.30 | 15% | 1.25 |\n| Historical Consistency | 9.80 | 15% | 1.47 |\n| Valuation / Margin of Safety | 3.80 | 20% | 0.76 |\n| **Pre-Risk Total** | | | **7.52** |\n| Risk Modifier (7.5/10) | | | 0.00 |\n| **Final Buffett Score** | | | **7.5 / 10** |"
+      },
+      "metrics": [
+        {
+          "value": "7.5/10",
+          "label": {
+            "en": "Final Score"
+          }
+        },
+        {
+          "value": "Grade B",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "9.8",
+          "label": {
+            "en": "Best: Consistency"
+          }
+        },
+        {
+          "value": "3.8",
+          "label": {
+            "en": "Worst: Valuation"
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "summary",
+      "heading": {
+        "en": "The Verdict -- Would Buffett Buy?"
+      },
+      "body": {
+        "en": "**Verdict: Probably -- but not at this price.**\n\nMicrosoft is the closest thing in big tech to a Buffett-quality business. It has the deepest enterprise moat in the technology industry, the most successful CEO transformation of the past decade, near-perfect 10-year consistency, and a balance sheet that could survive a nuclear winter. The 23-year dividend streak, 69% gross margin, 36% net margin, and the $1 retained earnings test ($13.34 of market value created per dollar retained) are the financial fingerprints of a durable competitive advantage that compounds for decades. If Buffett were building a technology portfolio from scratch in 2026, Microsoft would be the first stock he would research.\n\nBut Buffett does not buy great businesses at any price. He buys great businesses at great prices. At $424 per share (26.4x earnings), Microsoft's earnings yield of 3.79% sits below the 10-year Treasury at 4.31%. The DCF model shows a negative margin of safety. Buffett bought Coca-Cola at 15x earnings and Apple at 10x. He has never initiated a major position at 26x, even for a business he considers world-class.\n\nThe AI capex cycle adds a layer of uncertainty that Buffett systematically avoids. Microsoft is spending $120 billion per year on data centers in a bet that AI workloads will generate adequate returns on invested capital. This is a reasonable bet -- probably even a good one -- but it is a bet, not a certainty. Buffett prefers certainties.\n\n**What would change the verdict?** A 20-30% pullback to the $295-$340 range would put Microsoft at 18-20x earnings, creating a meaningful margin of safety and an earnings yield above the Treasury rate. At that level, with this moat, this management team, and this consistency, the case becomes compelling. Microsoft at 18x earnings would be the best risk-adjusted opportunity in big tech -- a $3 trillion toll bridge on the entire enterprise economy, available at a price that protects your downside while the AI bet plays out. The business deserves a place in a Buffett-style portfolio. The current price does not yet justify putting it there."
+      },
+      "metrics": [
+        {
+          "value": "7.5/10",
+          "label": {
+            "en": "Buffett Score"
+          }
+        },
+        {
+          "value": "Grade B",
+          "label": {
+            "en": "Final Grade"
+          }
+        },
+        {
+          "value": "$295-$340",
+          "label": {
+            "en": "Buffett Buy Zone"
+          }
+        },
+        {
+          "value": "Probably, at 18-20x",
+          "label": {
+            "en": "Would Buffett Buy?"
+          }
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "content",
+      "heading": {
+        "en": "3-Year Financial Trends"
+      },
+      "body": {
+        "en": "Microsoft's three-year track record from FY2022 to FY2024 is a study in consistent compounding at scale. Revenue grew from $198.3 billion to $245.1 billion -- a 23.6% cumulative increase and a 11.2% compound annual growth rate -- driven almost entirely by Intelligent Cloud (Azure) and Productivity (Office 365/LinkedIn). There were no revenue declines, no restated quarters, and no one-time windfalls. This is organic growth on a business the size of a G20 economy.\n\nGross margin held remarkably stable across all three years: 68.4% in FY2022, 68.9% in FY2023, and 69.8% in FY2024 -- actually expanding by 140 basis points over the period. This is the fingerprint of a software moat. As Microsoft added $46.8 billion in annual revenue, the incremental cost to serve that revenue remained minimal. Every new Azure contract, every new Office 365 seat, and every new Dynamics subscription drops at near-zero marginal cost once the underlying infrastructure is in place.\n\nNet margin tells a more nuanced story. FY2022 peak net margin of 36.7% dipped to 34.1% in FY2023 -- the year Microsoft absorbed the initial costs of the OpenAI partnership and accelerated data center buildout -- before recovering to 35.9% in FY2024. This compression was temporary and operationally driven, not structural. Operating expenses were deliberately elevated to position Azure for the AI wave that is now generating accelerating returns.\n\nEPS growth is the most compelling metric: $9.65 in FY2022, $9.72 in FY2023 (essentially flat due to Activision transaction costs and elevated R&D), and $11.80 in FY2024 -- a 22.3% jump in a single year. The three-year EPS CAGR of 10.5% understates the underlying trajectory because FY2023 was suppressed. Looking at FY2022 to FY2024 to FY2025 ($13.65), the trend is sharply higher: 41.5% cumulative EPS growth in three years.\n\nFree cash flow tells the story of capital allocation discipline. FCF of $65.2 billion in FY2022 dipped to $59.5 billion in FY2023 (capex accelerated faster than revenue) before rebounding to $74.1 billion in FY2024. The FCF-to-net-income conversion ratio stayed above 84% across all three years, confirming that Microsoft's earnings are real cash, not accounting constructs. This level of cash generation -- nearly $200 billion in three years -- funds Microsoft's entire AI infrastructure buildout while still returning $60+ billion annually to shareholders through buybacks and dividends."
+      },
+      "metrics": [
+        {
+          "value": "$198.3B / $211.9B / $245.1B",
+          "label": {
+            "en": "Revenue FY22 / FY23 / FY24"
+          }
+        },
+        {
+          "value": "68.4% / 68.9% / 69.8%",
+          "label": {
+            "en": "Gross Margin FY22 / FY23 / FY24"
+          }
+        },
+        {
+          "value": "36.7% / 34.1% / 35.9%",
+          "label": {
+            "en": "Net Margin FY22 / FY23 / FY24"
+          }
+        },
+        {
+          "value": "$9.65 / $9.72 / $11.80",
+          "label": {
+            "en": "EPS (Diluted) FY22 / FY23 / FY24"
+          }
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "type": "chart",
+      "heading": {
+        "en": "10-K Summary & Latest Q"
+      },
+      "body": {
+        "en": "The three full-year 10-Ks reveal a business accelerating into its most important product cycle. FY2024 closed with $245.1 billion in revenue, $88.1 billion in net income, and $74.1 billion in free cash flow -- all-time records at the time. Cash and short-term investments stood at approximately $75.3 billion against $57.0 billion in long-term debt, leaving Microsoft with a net cash surplus. Retained earnings surged to over $200 billion across the period, the single most important signal in Buffett's framework: the company is compounding internally at a rate that exceeds nearly every business in history.\n\nThe latest 10-Q (Q2 FY2026, quarter ended December 31, 2025) confirms that momentum is not only intact but accelerating. Quarterly revenue reached $69.6 billion, up 12% year-over-year, and beat consensus estimates by approximately $1.5 billion. Azure grew 31% in the quarter, with AI services contributing an estimated 13 percentage points of that growth -- up from 8 percentage points just two quarters earlier. Microsoft Cloud revenue crossed $40 billion in a single quarter for the first time, a run rate that extrapolates to $160 billion annually for the cloud segment alone.\n\nQuarterly EPS of $3.23 (diluted) grew approximately 10% year-over-year and beat estimates by $0.13. Operating cash flow for the quarter was $28.3 billion, partially offset by $20.8 billion in capital expenditures -- the highest single-quarter capex in company history. Despite this investment intensity, free cash flow remained positive at approximately $7.5 billion for the quarter, with full-year FCF trajectory pointing toward $60-70 billion for FY2026 as the capex cycle peaks.\n\nThe balance sheet remains a fortress. Cash and equivalents plus short-term investments totaled approximately $71 billion as of December 31, 2025, comfortably above total long-term debt of $43.3 billion. The adjusted debt-to-equity ratio sits near 0.80 -- the one borderline failure in the Buffett framework -- but operating earnings cover interest expense by more than 40x. Microsoft has not needed external financing for operations in over a decade. Every dollar of growth is self-funded from cash flow, which is the ultimate expression of what Buffett means by a \"durable competitive advantage.\""
+      },
+      "metrics": [
+        {
+          "value": "$245.1B",
+          "label": {
+            "en": "FY2024 Annual Revenue"
+          }
+        },
+        {
+          "value": "$11.80",
+          "label": {
+            "en": "FY2024 EPS (Diluted)"
+          }
+        },
+        {
+          "value": "$74.1B",
+          "label": {
+            "en": "FY2024 Free Cash Flow"
+          }
+        },
+        {
+          "value": "$69.6B",
+          "label": {
+            "en": "Q2 FY2026 Revenue (Latest Q)"
+          }
+        },
+        {
+          "value": "$3.23",
+          "label": {
+            "en": "Q2 FY2026 EPS (Diluted)"
+          }
+        },
+        {
+          "value": "31%",
+          "label": {
+            "en": "Q2 FY2026 Azure Growth"
+          }
+        },
+        {
+          "value": "~$71B",
+          "label": {
+            "en": "Cash & ST Investments (Dec 2025)"
+          }
+        },
+        {
+          "value": "$43.3B",
+          "label": {
+            "en": "Long-Term Debt (Dec 2025)"
+          }
+        }
+      ]
+    }
+  ]
+}

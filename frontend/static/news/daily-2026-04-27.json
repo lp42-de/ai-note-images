@@ -1,0 +1,551 @@
+{
+  "slug": "daily-2026-04-27",
+  "title": {
+    "en": "2026-04-27"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "DOJ Charges Cole Tomas Allen in Trump Assassination Attempt"
+      },
+      "body": {
+        "en": "The Department of Justice has officially charged 31-year-old Cole Tomas Allen with the attempted assassination of President Donald Trump following the shooting at the White House Correspondents' Dinner. Prosecutors revealed that Allen, a Caltech graduate, traveled from Los Angeles with a 12-gauge shotgun and a manifesto outlining a plan to target administration officials."
+      },
+      "leftFraming": {
+        "en": "Critics focused on the security failures that allowed an armed individual to reach a high-profile event, renewing calls for stricter firearm regulations and background checks. They emphasized the suspect's radicalization as a symptom of a broader crisis of political violence and the proliferation of high-capacity weapons."
+      },
+      "rightFraming": {
+        "en": "Supporters praised the Secret Service for their bravery and used the incident to highlight the ongoing threats faced by the President. They focused on the suspect's anti-Trump manifesto and called for a thorough investigation into his motives and any potential extremist connections that may have influenced his actions."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/doj-charges-allen-trump-assassination-attempt-2026-04-27/",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/27/trump-assassination-attempt-charges-manifesto-analysis/",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/cole-tomas-allen-charged-attempted-assassination-trump-whcd/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "King Charles III Arrives in Washington for Historic State Visit"
+      },
+      "body": {
+        "en": "King Charles III and Queen Camilla arrived at Joint Base Andrews today to begin a four-day state visit to the United States. President Trump and First Lady Melania Trump welcomed the royal couple at the White House, marking the first visit by a British monarch in nearly two decades as the nations prepare to celebrate the U.S. Semiquincentennial."
+      },
+      "leftFraming": {
+        "en": "Commentators highlighted the timing of the visit amidst diplomatic tensions over the Iran conflict and NATO's future. They viewed the King's presence as a subtle effort to reinforce traditional alliances and democratic values in the face of the administration's more isolationist foreign policy."
+      },
+      "rightFraming": {
+        "en": "Supporters of the visit celebrated the 'Special Relationship' and the shared heritage of the two nations. They viewed the state visit as a powerful affirmation of Western unity and a recognition of the United States' leadership role on the global stage during a period of significant geopolitical challenge."
+      },
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/king-charles-us-visit-trump-welcome-2026-04-27/",
+          "bias": "central"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/apr/27/king-charles-washington-dc-visit-trump-analysis/",
+          "bias": "left"
+        },
+        {
+          "name": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/royal-family/2026/04/27/king-charles-state-visit-washington-special-relationship/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Musk vs. OpenAI Trial Opens with Scathing Testimony"
+      },
+      "body": {
+        "en": "Opening arguments began today in the high-stakes legal battle between Elon Musk and OpenAI in San Francisco. Musk's legal team alleged that the company abandoned its non-profit mission to develop safe AGI for the benefit of humanity, instead becoming a 'de facto subsidiary' of Microsoft focused on profit maximization."
+      },
+      "leftFraming": {
+        "en": "Privacy and safety advocates argued that the trial exposes the dangers of allowing a few powerful corporations to control the future of AI. They called for greater public oversight and a return to the open-source principles that were originally intended to guide OpenAI's development."
+      },
+      "rightFraming": {
+        "en": "Business analysts focused on the contractual and fiduciary aspects of the case, suggesting that the dispute centers on control over valuable intellectual property. They noted that OpenAI's commercial success has been essential for its continued innovation and competitiveness in the global tech landscape."
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-04-27/musk-openai-trial-opening-arguments-san-francisco/",
+          "bias": "central"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/musk-openai-legal-battle-mission-drift-analysis/",
+          "bias": "left"
+        },
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/musk-openai-trial-begins-future-of-ai-at-stake-2026-04-27/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "U.S. Markets Tumble Following Weekend of Instability"
+      },
+      "body": {
+        "en": "Wall Street indices opened sharply lower this morning as investors reacted to the attempted assassination of President Trump and the continued escalation of tensions in the Middle East. The Dow Jones Industrial Average dropped over 600 points as energy prices surged and uncertainty gripped global markets."
+      },
+      "leftFraming": {
+        "en": "Economic critics pointed to the market volatility as a sign of the fragility of an economy heavily dependent on geopolitical stability and fossil fuels. They argued that the administration's aggressive foreign policy and lack of investment in domestic resilience are contributing to the current financial turmoil."
+      },
+      "rightFraming": {
+        "en": "Financial analysts attributed the sell-off to a natural reaction to unforeseen geopolitical shocks, urging investors to remain calm. They emphasized that the underlying fundamentals of the U.S. economy remain strong and that the current dip may present a buying opportunity for long-term investors."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/markets/us-stocks-open-lower-middle-east-trump-attack-2026-04-27/",
+          "bias": "central"
+        },
+        {
+          "name": "MSNBC",
+          "url": "https://www.msnbc.com/business/stock-market-plunge-geopolitical-tensions-analysis-2026-04-27/",
+          "bias": "left"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/wall-street-lower-oil-prices-spike-amid-global-uncertainty/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Shreveport Mourns Victims of Horrific Mass Shooting"
+      },
+      "body": {
+        "en": "The community of Shreveport, Louisiana, gathered today for a candlelight vigil to honor the eight children killed in a domestic violence tragedy over the weekend. Authorities continue to investigate the motives of the suspect, Shamar Elkins, as the nation grapples with yet another senseless act of violence against children."
+      },
+      "leftFraming": {
+        "en": "Gun control advocates used the tragedy to demand immediate action on red flag laws and closing loopholes that allow domestic abusers to access firearms. They argued that the frequency of such mass shootings is a national shame that requires systemic change rather than just thoughts and prayers."
+      },
+      "rightFraming": {
+        "en": "Local leaders and community supporters focused on the need for increased mental health resources and support for families experiencing domestic crisis. They praised the resilience of the Shreveport community and emphasized the importance of coming together to support the victims' families during this devastating time."
+      },
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/shreveport-shooting-vigil-children-victims-2026-04-27/",
+          "bias": "central"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/04/27/us/shreveport-shooting-community-mourning-update/",
+          "bias": "left"
+        },
+        {
+          "name": "USA Today",
+          "url": "https://www.usatoday.com/story/news/nation/2026/04/27/shreveport-louisiana-shooting-vigil-children-mourned/20260427001/",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU Debates Article 42.7 Activation Amid Mediterranean Attacks"
+      },
+      "body": {
+        "en": "European Union defense ministers are pre-briefing a critical meeting to discuss the potential activation of Article 42.7, the EU's mutual defense clause. The move follows a series of drone attacks on European infrastructure and assets in the Mediterranean, raising the prospect of a unified EU military response."
+      },
+      "leftFraming": {
+        "en": "Proponents of European strategic autonomy argued that the EU must be able to defend its own interests independently of NATO. They viewed the potential activation of the clause as a necessary step toward a more integrated and capable European defense union that can respond effectively to regional threats."
+      },
+      "rightFraming": {
+        "en": "Skeptics warned that operationalizing the EU defense clause could create dangerous friction with the U.S. and duplicate existing NATO structures. They argued that national sovereignty must be maintained and that the focus should be on strengthening existing alliances rather than creating new, unproven military frameworks."
+      },
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/04/27/eu-defense-ministers-article-42-7-activation-debate/",
+          "bias": "central"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/04/27/europe-defense-clause-article-42-7-mediterranean-attacks/",
+          "bias": "left"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/eu-verteidigung-beistandsklausel-artikel-42-7-im-gespraech/20260427.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "French Prosecutors Expose Massive Crypto Kidnapping Ring"
+      },
+      "body": {
+        "en": "Authorities in France have revealed the full scale of a criminal network that targeted wealthy cryptocurrency investors through violent kidnappings and extortion. 88 individuals have been charged in a multi-agency crackdown, highlighting the growing trend of physical crimes targeting digital asset holders across the continent."
+      },
+      "leftFraming": {
+        "en": "Cyber-privacy advocates argued that the case demonstrates the urgent need for better tools to protect the anonymity of crypto users. They warned that the transparency of blockchain technology, while beneficial for some purposes, can also be exploited by sophisticated criminal organizations to target individuals."
+      },
+      "rightFraming": {
+        "en": "Law enforcement officials hailed the operation as a major victory against organized crime in the digital age. They argued that the success of the investigation proves that no one is beyond the reach of the law and that increased regulation of the crypto sector is necessary to protect investors from such violent threats."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/world-europe-20260427-france-crypto-kidnapping-ring-charges/",
+          "bias": "central"
+        },
+        {
+          "name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/france-crypto-kidnapping-extortion-ring-crackdown-2026-04-27/",
+          "bias": "left"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/88-personnes-mises-en-examen-dans-une-vaste-affaire-d-extorsion-de-crypto-monnaies-20260427/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Record April Heatwave Grips Spain and Portugal"
+      },
+      "body": {
+        "en": "An unprecedented early-season heatwave is sweeping across the Iberian Peninsula, with temperatures in Seville and Lisbon reaching record highs for the month of April. The extreme weather has prompted emergency warnings for the elderly and vulnerable, as well as concerns over the stability of the regional power grid."
+      },
+      "leftFraming": {
+        "en": "Climate activists pointed to the heatwave as clear evidence of the accelerating climate crisis and the failure of current mitigation efforts. They demanded that the EU take more aggressive action to phase out fossil fuels and invest in heat-resilient infrastructure to protect citizens from the effects of global warming."
+      },
+      "rightFraming": {
+        "en": "Infrastructure experts focused on the practical challenges of managing peak energy demand during extreme weather events. They called for increased investment in traditional and nuclear power sources to ensure grid stability and prevent the kind of widespread blackouts that have threatened the region in the past."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/spain-portugal-heatwave-april-records-2026-04-27/",
+          "bias": "central"
+        },
+        {
+          "name": "El Pa\u00eds",
+          "url": "https://elpais.com/sociedad/2026-04-27/espana-sufre-una-ola-de-calor-historica-en-abril-con-riesgo-para-el-suministro-electrico.html",
+          "bias": "left"
+        },
+        {
+          "name": "ABC Espa\u00f1a",
+          "url": "https://www.abc.es/sociedad/abci-ola-calor-abril-espana-portugal-20260427.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU Nations Seek Review of Israel Trade Ties"
+      },
+      "body": {
+        "en": "A growing coalition of EU member states, led by Spain and Ireland, is calling for a formal review of the EU-Israel Association Agreement. The push for a review is driven by concerns over the humanitarian impact of the ongoing conflict in Gaza and Lebanon and the potential for a wider regional war."
+      },
+      "leftFraming": {
+        "en": "Supporters of the review argued that the EU has a moral and legal obligation to ensure that its trade partners adhere to international human rights standards. They viewed the call for a review as a necessary tool of diplomatic pressure to force a ceasefire and protect civilian lives in the region."
+      },
+      "rightFraming": {
+        "en": "Foreign policy analysts warned that reviewing or suspending the agreement would damage a vital strategic partnership and undermine the EU's influence in the Middle East. They argued that maintaining economic ties is essential for facilitating dialogue and promoting long-term stability in a volatile region."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/27/eu-nations-push-for-review-of-israel-trade-agreement/",
+          "bias": "central"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/apr/27/eu-israel-trade-agreement-review-spain-ireland-push/",
+          "bias": "left"
+        },
+        {
+          "name": "The Spectator",
+          "url": "https://www.spectator.co.uk/article/why-the-eu-shouldnt-scrap-its-trade-deal-with-israel/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "U.S. Pressure on NATO Allies Strains Transatlantic Unity"
+      },
+      "body": {
+        "en": "Reports of internal Pentagon communications suggesting penalties for NATO allies that have not fully supported U.S. actions in Iran continue to cause friction in Brussels. Nations such as Spain have pushed back against the reported proposals, asserting their sovereignty over defense decisions and airspace."
+      },
+      "leftFraming": {
+        "en": "Critics of the U.S. administration's approach argued that it is undermining the very alliances it claims to lead by using coercive tactics against democratic partners. They called for a more collaborative and respectful transatlantic relationship that recognizes the diverse interests of European nations."
+      },
+      "rightFraming": {
+        "en": "Defense analysts argued that the U.S. is rightly demanding more significant contributions and alignment from its allies during a period of global threat. They maintained that a unified front is essential for countering Iranian aggression and that those who benefit from the U.S. security umbrella must be willing to share the burden."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/world-europe-20260427-nato-unity-strained-us-iran-war-pressure/",
+          "bias": "central"
+        },
+        {
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/nato-transatlantic-friction-us-allies-iran-conflict/a-20260427/",
+          "bias": "central"
+        },
+        {
+          "name": "The Times",
+          "url": "https://www.thetimes.co.uk/article/nato-split-us-pressure-allies-iran-2026-analysis/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Oil Markets Volatile Amid Speculation Over UAE's OPEC Future"
+      },
+      "body": {
+        "en": "Global oil prices experienced significant volatility today following rumors that the United Arab Emirates may be reconsidering its membership in OPEC. The speculation comes as the UAE seeks more flexibility to increase production and navigate the economic fallout from the regional conflict in the Middle East."
+      },
+      "leftFraming": {
+        "en": "Economic analysts noted that any move by a major producer to exit the cartel could signal a shift toward more competitive energy markets, potentially leading to lower prices for consumers in the long run. They emphasized the need for a faster transition to renewables to end dependence on volatile oil markets."
+      },
+      "rightFraming": {
+        "en": "Market strategists warned that a UAE exit would weaken OPEC's ability to stabilize prices and could lead to increased market instability. They viewed the rumors as a sign of growing divisions within the oil cartel and a potential power struggle that could have far-reaching consequences for global energy security."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-prices-volatile-uae-opec-speculation-2026-04-27/",
+          "bias": "central"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/Business/Energy/UAE-OPEC-rumors-send-oil-prices-on-roller-coaster-ride/",
+          "bias": "right"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-04-27/uae-opec-exit-rumors-market-impact-analysis/",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Strait of Hormuz Disruption Strains Asian Energy Supplies"
+      },
+      "body": {
+        "en": "The ongoing disruption of shipping in the Strait of Hormuz is causing significant strain on energy supplies across Asia, particularly for major importers like Japan and South Korea. Reports indicate that more vessels are being diverted to longer, more costly routes to avoid the high-risk zone."
+      },
+      "leftFraming": {
+        "en": "Environmental and economic critics argued that the crisis highlights the extreme vulnerability of Asian economies to disruptions in the fossil fuel supply chain. They called for an urgent acceleration of investments in regional renewable energy networks to ensure long-term energy independence and security."
+      },
+      "rightFraming": {
+        "en": "Energy security experts focused on the need for increased military protection for vital trade routes and the strengthening of strategic oil reserves. They argued that Asian nations must work more closely with the U.S. and other partners to ensure the freedom of navigation and the stability of global energy markets."
+      },
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/business/economy/strait-of-hormuz-disruption-asia-energy-security-strain/",
+          "bias": "left"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/20260427/japan-south-korea-energy-squeeze-strait-hormuz-blockade/",
+          "bias": "left"
+        },
+        {
+          "name": "Kyodo News",
+          "url": "https://english.kyodonews.net/news/2026/04/27-asia-energy-supply-crisis-strait-of-hormuz.html",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "South Korea's PPP Shortlists Presidential Primary Candidates"
+      },
+      "body": {
+        "en": "The People Power Party in South Korea has announced a shortlist of candidates for the upcoming presidential primary following the impeachment and removal of former President Yoon Suk-yeol. The race is expected to focus on national security, economic recovery, and restoring public trust in government institutions."
+      },
+      "leftFraming": {
+        "en": "Opposition leaders argued that the shortlist represents an attempt by the political establishment to avoid genuine reform and maintain their grip on power. They called for a more transparent and inclusive process that addresses the underlying issues of corruption and inequality that led to the previous president's downfall."
+      },
+      "rightFraming": {
+        "en": "Political commentators viewed the shortlist as a stable path forward for the country during a period of significant uncertainty. They emphasized the experience and leadership qualities of the candidates and argued that South Korea needs a firm hand to navigate the current regional security challenges."
+      },
+      "sources": [
+        {
+          "name": "Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260427000100315/",
+          "bias": "central"
+        },
+        {
+          "name": "The Hankyoreh",
+          "url": "https://english.hani.co.kr/arti/english_edition/e_national/20260427.html",
+          "bias": "left"
+        },
+        {
+          "name": "The Chosun Ilbo",
+          "url": "https://english.chosun.com/site/data/html_dir/2026/04/27/2026042700001.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "India Implements Heatwave Emergency Measures"
+      },
+      "body": {
+        "en": "As temperatures in New Delhi hit 45\u00b0C (113\u00b0F), the Indian government has implemented emergency cooling measures and opened thousands of public shelters to protect vulnerable citizens. The pre-monsoon heatwave is expected to intensify in the coming days, straining the nation's water and power infrastructure."
+      },
+      "leftFraming": {
+        "en": "Climate scientists pointed to the extreme temperatures as a stark reminder of how global warming is disproportionately affecting the Global South. They called for urgent international aid and technology transfers to help India and other developing nations adapt to the increasingly hostile climate conditions."
+      },
+      "rightFraming": {
+        "en": "Infrastructure and development experts focused on the need for more resilient urban planning and the modernization of the energy grid to handle extreme weather. They emphasized the importance of continuing to develop a diverse mix of energy sources to ensure reliable power for cooling and essential services."
+      },
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-heatwave-emergency-cooling-centers-2026-04-27/",
+          "bias": "central"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://www.ndtv.com/india-news/heatwave-delhi-45-degrees-emergency-measures-update-2026-04-27/",
+          "bias": "left"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/heatwave-grips-north-india-emergency-cooling-plans-activated-2026-04-27/articleshow/20260427.cms",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Sanya Asian Beach Games Highlights Regional Athletic Success"
+      },
+      "body": {
+        "en": "The 2026 Asian Beach Games in Sanya, China, continued today with major successes for host nation athletes in beach volleyball and swimming. The games have been praised for promoting regional unity and showcasing the diverse athletic talents of Asian nations amidst ongoing geopolitical tensions."
+      },
+      "leftFraming": {
+        "en": "Cultural commentators celebrated the games as a powerful platform for sports diplomacy and regional cooperation. They emphasized the role of international sporting events in building bridges between nations and fostering mutual understanding and respect among diverse cultures."
+      },
+      "rightFraming": {
+        "en": "Sports analysts focused on the competitive nature of the events and the professionalization of beach sports across Asia. They noted that the games serve as an important showcase for the region's rising athletic talent and its ability to host world-class international competitions."
+      },
+      "sources": [
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20260427/sanya-asian-beach-games-highlights-china-wins/index.html",
+          "bias": "right"
+        },
+        {
+          "name": "Qatar News Agency",
+          "url": "https://www.qna.org.qa/en/news-area/news/2026-04-27/sanya-2026-beach-games-updates/",
+          "bias": "central"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/sport/china/article/20260427/asian-beach-games-sanya-highlights-regional-successes/",
+          "bias": "left"
+        }
+      ]
+    }
+  ]
+}

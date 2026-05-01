@@ -1,0 +1,260 @@
+{
+  "slug": "trust-your-gut",
+  "title": {
+    "en": "Trust Your Gut -- It's Science"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Trust Your Gut -- It's Science"
+      },
+      "subheading": {
+        "en": "That weird feeling? Your brain is trying to protect you. Here's why you should listen."
+      },
+      "bridge": {
+        "en": "You already know this feeling..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='50' fill='#dc2626' opacity='0.04'/><circle cx='0' cy='0' r='35' fill='#dc2626' opacity='0.06'/><g transform='translate(-16,-20)'><ellipse cx='16' cy='12' rx='14' ry='16' fill='none' stroke='#dc2626' stroke-width='2'/><path d='M8,0 Q16,-8 24,0' fill='none' stroke='#dc2626' stroke-width='2' stroke-linecap='round'/><circle cx='16' cy='10' r='5' fill='#dc2626' opacity='0.15'/><g stroke='#dc2626' stroke-width='1.5' opacity='0.5'><line x1='-5' y1='5' x2='-12' y2='0'/><line x1='-5' y1='12' x2='-14' y2='14'/><line x1='37' y1='5' x2='44' y2='0'/><line x1='37' y1='12' x2='46' y2='14'/><line x1='10' y1='30' x2='6' y2='38'/><line x1='22' y1='30' x2='26' y2='38'/></g></g></g><text x='170' y='165' fill='#374151' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>That weird feeling?</text><text x='170' y='185' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>Your brain is protecting you.</text><g fill='#dc2626' opacity='0.15'><circle cx='55' cy='50' r='3'/><circle cx='285' cy='55' r='4'/><circle cx='50' cy='190' r='3'/><circle cx='290' cy='185' r='3'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The \"Something Feels Off\" Moment"
+      },
+      "quote": {
+        "en": "You've felt it before. The hair on your neck. The tightness in your stomach. The voice that says 'leave now' before you know why."
+      },
+      "attribution": {
+        "en": "Universal human experience"
+      },
+      "body": {
+        "en": "You're walking to your car and something feels wrong. You can't explain it. Nothing visible has changed. But your body tenses. Your breathing shifts. Your eyes start scanning without you telling them to.\n\nOr you're at a party and a conversation turns. The person talking to you hasn't said anything threatening. But something in their tone, their positioning, the way they're watching you -- your stomach drops.\n\nOr a new friend says all the right things, but after every hangout you feel drained and vaguely uneasy.\n\nThat feeling is not anxiety. It's not paranoia. It's not \"being dramatic.\" It is your brain's threat detection system doing exactly what it was designed to do -- and it's faster and smarter than you think."
+      },
+      "bridge": {
+        "en": "Here's the science behind what just happened..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOU'VE FELT THIS</text><g transform='translate(40,50)'><g><rect width='80' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='40' y='20' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Walking</text><text x='40' y='35' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Hair on neck</text><text x='40' y='48' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Eyes scanning</text><text x='40' y='61' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>\"Leave now\"</text></g><g transform='translate(90,0)'><rect width='80' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='40' y='20' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>At a party</text><text x='40' y='35' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Stomach drops</text><text x='40' y='48' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Tone shifts</text><text x='40' y='61' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>\"Something's off\"</text></g><g transform='translate(180,0)'><rect width='80' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='40' y='20' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>New friend</text><text x='40' y='35' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Drained after</text><text x='40' y='48' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Vaguely uneasy</text><text x='40' y='61' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>\"Can't explain it\"</text></g></g><g transform='translate(40,140)'><rect width='260' height='55' rx='8' fill='#dc2626' opacity='0.05'/><text x='130' y='18' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>That feeling is not anxiety.</text><text x='130' y='33' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>It's not paranoia.</text><text x='130' y='48' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>It's your threat detection system working.</text></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Your Brain Is Faster Than You Think"
+      },
+      "quote": {
+        "en": "Your amygdala processes danger in 12 milliseconds -- before your conscious mind even knows something happened."
+      },
+      "attribution": {
+        "en": "Neuroscience of fear response"
+      },
+      "body": {
+        "en": "Here's what's happening in your body during that \"gut feeling\" moment:\n\nYour amygdala -- the brain's threat detection center -- processes danger signals in about 12 milliseconds. For comparison, it takes about 500 milliseconds for you to consciously recognize a face. Your fear response is 40 times faster than your thinking.\n\nYour brain is constantly scanning for micro-patterns: a change in someone's breathing, a shift in body language, a mismatch between words and tone, footsteps that sync with yours. It processes thousands of these signals simultaneously, below your awareness.\n\nWhen enough signals add up, your amygdala triggers the alarm. Heart rate increases. Muscles tense. Adrenaline surges. You feel it in your gut -- literally, because your enteric nervous system (your \"gut brain\") has 500 million neurons connected directly to your brain.\n\nThat feeling isn't irrational. It's your brain's fastest, most reliable warning system."
+      },
+      "bridge": {
+        "en": "So how do you actually use this system on purpose?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE SPEED OF YOUR GUT</text><g transform='translate(40,50)'><rect width='260' height='40' rx='6' fill='#dc2626' opacity='0.08'/><rect width='13' height='40' rx='3' fill='#dc2626' opacity='0.6'/><text x='22' y='18' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>12ms</text><text x='22' y='32' fill='#374151' font-size='8' font-family='sans-serif'>Amygdala detects threat</text></g><g transform='translate(40,100)'><rect width='260' height='40' rx='6' fill='#6b7280' opacity='0.08'/><rect width='260' height='40' rx='3' fill='#6b7280' opacity='0.15'/><text x='10' y='18' fill='#374151' font-size='9' font-family='sans-serif' font-weight='700'>500ms</text><text x='10' y='32' fill='#374151' font-size='8' font-family='sans-serif'>Conscious mind recognizes a face</text></g><g transform='translate(40,155)'><rect width='260' height='45' rx='8' fill='#dc2626' opacity='0.05'/><text x='130' y='16' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>40x faster</text><text x='130' y='33' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Your gut reacts before your thinking brain catches up.</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The 4 A's: Your Awareness Framework"
+      },
+      "quote": {
+        "en": "Self-defense starts long before a physical confrontation. It starts with how you carry yourself through the world."
+      },
+      "attribution": {
+        "en": "RAD self-defense curriculum"
+      },
+      "body": {
+        "en": "Personal safety programs teach the 4 A's. This is your framework:\n\nAttitude: How you carry yourself matters. Predators look for distraction, not strength. Walk with purpose. Head up, eyes forward, phone down. You don't have to be intimidating -- you just have to look like someone who's paying attention.\n\nAwareness: Know your environment. Where are the exits? Who's around you? What's the energy of the room? This isn't hypervigilance -- it's baseline awareness. Like checking your mirrors while driving.\n\nAssessment: When something feels off, evaluate it. Is someone following me? Is this person's behavior consistent with what they're saying? Does this situation match what I was told it would be?\n\nAction: Trust your assessment and act on it. Leave the party. Cross the street. Call someone. Say no. Don't wait for proof. Act on the feeling."
+      },
+      "bridge": {
+        "en": "But there's a reason so many girls hesitate to act..."
+      },
+      "cards": [
+        {
+          "title": { "en": "Attitude" },
+          "body": { "en": "Walk with purpose. Head up, eyes forward, phone down. Look like someone who's paying attention." }
+        },
+        {
+          "title": { "en": "Awareness" },
+          "body": { "en": "Exits, crowd energy, who's around you. Not hypervigilance -- baseline awareness. Like checking your mirrors." }
+        },
+        {
+          "title": { "en": "Assessment" },
+          "body": { "en": "Something feels off? Evaluate. Is someone following? Does behavior match words? Does this match expectations?" }
+        },
+        {
+          "title": { "en": "Action" },
+          "body": { "en": "Trust your assessment. Leave. Cross the street. Call someone. Say no. Don't wait for proof." }
+        }
+      ],
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE 4 A'S</text><g transform='translate(40,48)'><g><rect width='125' height='65' rx='8' fill='#dc2626' opacity='0.06'/><circle cx='20' cy='20' r='12' fill='#dc2626' opacity='0.12'/><text x='20' y='24' fill='#dc2626' font-size='12' text-anchor='middle' font-family='sans-serif' font-weight='700'>A</text><text x='42' y='18' fill='#374151' font-size='9' font-family='sans-serif' font-weight='700'>Attitude</text><text x='20' y='45' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Head up, eyes</text><text x='20' y='56' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>forward</text></g><g transform='translate(135,0)'><rect width='125' height='65' rx='8' fill='#dc2626' opacity='0.06'/><circle cx='20' cy='20' r='12' fill='#dc2626' opacity='0.12'/><text x='20' y='24' fill='#dc2626' font-size='12' text-anchor='middle' font-family='sans-serif' font-weight='700'>A</text><text x='42' y='18' fill='#374151' font-size='9' font-family='sans-serif' font-weight='700'>Awareness</text><text x='20' y='45' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Exits, energy,</text><text x='20' y='56' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>who's around</text></g><g transform='translate(0,75)'><rect width='125' height='65' rx='8' fill='#dc2626' opacity='0.06'/><circle cx='20' cy='20' r='12' fill='#dc2626' opacity='0.12'/><text x='20' y='24' fill='#dc2626' font-size='12' text-anchor='middle' font-family='sans-serif' font-weight='700'>A</text><text x='42' y='18' fill='#374151' font-size='9' font-family='sans-serif' font-weight='700'>Assessment</text><text x='20' y='45' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Evaluate what</text><text x='20' y='56' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>feels off</text></g><g transform='translate(135,75)'><rect width='125' height='65' rx='8' fill='#dc2626' opacity='0.08'/><circle cx='20' cy='20' r='12' fill='#dc2626' opacity='0.15'/><text x='20' y='24' fill='#dc2626' font-size='12' text-anchor='middle' font-family='sans-serif' font-weight='700'>A</text><text x='42' y='18' fill='#374151' font-size='9' font-family='sans-serif' font-weight='700'>Action</text><text x='20' y='45' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Act on the</text><text x='20' y='56' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>feeling. Go.</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Training That Works Against You"
+      },
+      "quote": {
+        "en": "Girls are taught to be polite. Predators know this. They count on it."
+      },
+      "attribution": {
+        "en": "Gavin de Becker, The Gift of Fear"
+      },
+      "body": {
+        "en": "From the time you were small, you were probably taught: be nice. Be polite. Don't make a scene. Don't hurt anyone's feelings. Give them a chance. You're overreacting.\n\nThis training is dangerous.\n\nIt teaches you to override your instincts in order to be \"polite.\" A stranger asks for help and your gut screams no, but you help anyway because you don't want to be rude. Someone at a party makes you uncomfortable, but you stay because leaving would be \"dramatic.\" A person you barely know insists on walking you home and you let them because saying no feels mean.\n\nEvery person who has ever been harmed by someone they were warned about by their own instincts faced this same conflict: the gut said go, the social training said stay.\n\nYour safety is more important than anyone's feelings. This is not up for debate."
+      },
+      "bridge": {
+        "en": "De Becker identified specific tactics that should always trigger your alarm..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE CONFLICT</text><g transform='translate(170,105)'><g transform='translate(-80,0)'><rect x='-50' y='-40' width='100' height='80' rx='8' fill='#dc2626' opacity='0.06' stroke='#dc2626' stroke-width='1.5'/><text x='0' y='-18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR GUT</text><text x='0' y='0' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Something's wrong.\"</text><text x='0' y='15' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Leave now.\"</text><text x='0' y='30' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Say no.\"</text></g><text x='0' y='5' fill='#dc2626' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>vs</text><g transform='translate(80,0)'><rect x='-50' y='-40' width='100' height='80' rx='8' fill='#6b7280' opacity='0.06' stroke='#6b7280' stroke-width='1.5'/><text x='0' y='-18' fill='#6b7280' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR TRAINING</text><text x='0' y='0' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Don't be rude.\"</text><text x='0' y='15' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"You're overreacting.\"</text><text x='0' y='30' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Give them a chance.\"</text></g></g><g transform='translate(40,185)'><rect width='260' height='22' rx='4' fill='#dc2626' opacity='0.08'/><text x='130' y='15' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Your safety > anyone's feelings. Not up for debate.</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Pre-Incident Indicators"
+      },
+      "quote": {
+        "en": "Charm is a verb, not a trait. When someone is charming you, they want something."
+      },
+      "attribution": {
+        "en": "Gavin de Becker, The Gift of Fear"
+      },
+      "body": {
+        "en": "Security experts have identified specific behaviors that precede most predatory acts. Learn them:\n\nForced teaming: \"We're in this together\" -- using \"we\" to create false intimacy with a stranger. You didn't agree to be a \"we.\"\n\nCharm and niceness: Unsolicited friendliness that feels performative. Real kindness doesn't need a stage. If someone's niceness feels like a tool, it probably is.\n\nToo many details: Over-explaining to seem credible. \"I'm only asking because my sister has the same car and she had trouble with hers last week and...\" Honest people don't need to sell you on their honesty.\n\nUnsolicited help: \"Let me carry that for you\" or \"Let me walk you there\" when you didn't ask. Especially if they dismiss your \"no\" with a smile.\n\nLoan-sharking: Small favors designed to create a sense of debt. \"I helped you, so now you owe me.\"\n\nIgnoring \"no\": The single most important signal. When someone doesn't accept your no -- any no, about anything -- that is the clearest red flag that exists."
+      },
+      "bridge": {
+        "en": "So what does acting on your gut actually look like?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>TACTICS TO RECOGNIZE</text><g transform='translate(40,45)'><g><rect width='125' height='32' rx='5' fill='#dc2626' opacity='0.06'/><text x='10' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Forced teaming</text><text x='10' y='26' fill='#6b7280' font-size='7' font-family='sans-serif'>False \"we\" with a stranger</text></g><g transform='translate(135,0)'><rect width='125' height='32' rx='5' fill='#dc2626' opacity='0.06'/><text x='10' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Charm as a tool</text><text x='10' y='26' fill='#6b7280' font-size='7' font-family='sans-serif'>Niceness that performs</text></g><g transform='translate(0,38)'><rect width='125' height='32' rx='5' fill='#dc2626' opacity='0.06'/><text x='10' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Too many details</text><text x='10' y='26' fill='#6b7280' font-size='7' font-family='sans-serif'>Over-explaining to seem honest</text></g><g transform='translate(135,38)'><rect width='125' height='32' rx='5' fill='#dc2626' opacity='0.06'/><text x='10' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Unsolicited help</text><text x='10' y='26' fill='#6b7280' font-size='7' font-family='sans-serif'>Help you didn't ask for</text></g><g transform='translate(0,76)'><rect width='125' height='32' rx='5' fill='#dc2626' opacity='0.06'/><text x='10' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Loan-sharking</text><text x='10' y='26' fill='#6b7280' font-size='7' font-family='sans-serif'>Small favors = you owe me</text></g><g transform='translate(135,76)'><rect width='125' height='32' rx='5' fill='#dc2626' opacity='0.1'/><text x='10' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>Ignoring \"no\"</text><text x='10' y='26' fill='#dc2626' font-size='7' font-family='sans-serif'>THE clearest red flag</text></g></g><g transform='translate(40,165)'><rect width='260' height='40' rx='6' fill='#dc2626' opacity='0.05'/><text x='130' y='15' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Charm is a verb, not a trait.\"</text><text x='130' y='30' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>When someone is charming you, they want something.</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "What Listening Looks Like in Practice"
+      },
+      "quote": {
+        "en": "Listening to your gut doesn't mean living in fear. It means giving yourself permission to act without waiting for proof."
+      },
+      "attribution": {
+        "en": "Personal safety practice"
+      },
+      "body": {
+        "en": "Here's what trusting your instincts actually looks like in real life:\n\nAt a party: \"I don't feel right here.\" You text your friend, you leave, you don't explain. You can always come back to a party. You can't always undo staying at the wrong one.\n\nWalking alone: Someone is behind you and your neck prickles. You cross the street. You walk into a store. You call someone and talk loudly. You don't need to confirm they're a threat first.\n\nOnline: A conversation feels off. They're asking for too much, too fast. You stop responding. You don't owe a stranger an explanation for your silence.\n\nWith someone you know: \"Something about this doesn't feel right, even though I can't explain it.\" That sentence IS the explanation. Say it to a friend, a parent, a counselor. The inability to name it doesn't make it less real.\n\nIn every case, the pattern is the same: notice the feeling, take it seriously, act."
+      },
+      "bridge": {
+        "en": "But what about the guilt that comes after?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>WHAT IT LOOKS LIKE</text><g transform='translate(40,48)'><g><rect width='260' height='35' rx='6' fill='#dc2626' opacity='0.05'/><text x='12' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>At a party:</text><text x='12' y='28' fill='#374151' font-size='8' font-family='sans-serif'>\"I don't feel right.\" Text friend. Leave. No explanation.</text></g><g transform='translate(0,42)'><rect width='260' height='35' rx='6' fill='#dc2626' opacity='0.05'/><text x='12' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Walking alone:</text><text x='12' y='28' fill='#374151' font-size='8' font-family='sans-serif'>Cross the street. Walk into a store. Call someone.</text></g><g transform='translate(0,84)'><rect width='260' height='35' rx='6' fill='#dc2626' opacity='0.05'/><text x='12' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Online:</text><text x='12' y='28' fill='#374151' font-size='8' font-family='sans-serif'>Conversation feels off? Stop responding. Owe nothing.</text></g><g transform='translate(0,126)'><rect width='260' height='35' rx='6' fill='#dc2626' opacity='0.05'/><text x='12' y='14' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>With someone you know:</text><text x='12' y='28' fill='#374151' font-size='8' font-family='sans-serif'>\"Something feels wrong.\" Say it. The feeling IS the reason.</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "It's Okay to Be \"Rude\""
+      },
+      "quote": {
+        "en": "No one ever died from being called rude. People have died from being too polite to leave."
+      },
+      "attribution": {
+        "en": "Self-defense instructors"
+      },
+      "body": {
+        "en": "Let's kill this idea right now: being \"rude\" to protect yourself is not actually rude. It's smart.\n\nYou don't have to explain why you're leaving a conversation. You don't have to accept a drink to be polite. You don't have to get in someone's car because they offered. You don't have to hug someone because they opened their arms. You don't have to keep talking to someone who makes you uncomfortable because they \"seem nice.\"\n\nIf you leave and nothing bad was going to happen? Great. You lost nothing. You can apologize later if you want (you don't have to).\n\nIf you stay and something bad happens? That cost is permanent.\n\nThe math is simple: the worst-case cost of trusting your gut is temporary awkwardness. The worst-case cost of ignoring it is everything else. Choose awkwardness every single time."
+      },
+      "bridge": {
+        "en": "Let's put this all together..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE MATH</text><g transform='translate(40,55)'><g><rect width='260' height='55' rx='8' fill='#16a34a' opacity='0.06' stroke='#16a34a' stroke-width='1.5'/><text x='130' y='18' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Trust your gut + nothing was wrong</text><text x='130' y='35' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>Cost: temporary awkwardness</text><text x='130' y='48' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>You lost nothing.</text></g></g><g transform='translate(40,125)'><g><rect width='260' height='55' rx='8' fill='#dc2626' opacity='0.06' stroke='#dc2626' stroke-width='1.5'/><text x='130' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Ignore your gut + something was wrong</text><text x='130' y='35' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>Cost: everything else</text><text x='130' y='48' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>That cost is permanent.</text></g></g><g transform='translate(40,195)'><rect width='260' height='18' rx='4' fill='#dc2626' opacity='0.06'/><text x='130' y='13' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Choose awkwardness. Every single time.</text></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Your Situational Awareness Checklist"
+      },
+      "quote": {
+        "en": "Awareness is not paranoia. It's the difference between being surprised and being prepared."
+      },
+      "attribution": {
+        "en": "Personal safety framework"
+      },
+      "body": {
+        "en": "Make these habits automatic:\n\nWhen you enter a room: Spot two exits. Know where they are. This takes three seconds and could matter one day.\n\nWhen you're out at night: Tell someone where you're going and when you expect to be back. Share your live location with one trusted person for the duration.\n\nWhen you take a rideshare: Verify the car, the plate, the driver's photo. Ask them to say YOUR name. Sit in the back. Share trip details with a friend.\n\nWhen something feels off: You don't need a reason. You don't need evidence. You don't need permission. You need to move.\n\nWhen someone ignores your \"no\": That person has told you everything you need to know about them. Escalate immediately -- louder voice, more distance, involve others. \"No\" is not the start of a negotiation."
+      },
+      "bridge": {
+        "en": "Carry this with you..."
+      },
+      "cards": [
+        {
+          "title": { "en": "Enter a room: spot two exits" },
+          "body": { "en": "Three seconds. Glance around. Know where you'd go. This becomes automatic with practice." }
+        },
+        {
+          "title": { "en": "Out at night: tell someone" },
+          "body": { "en": "Where you're going, when you'll be back. Share live location with one trusted person." }
+        },
+        {
+          "title": { "en": "Rideshare: verify everything" },
+          "body": { "en": "Car, plate, driver photo. Ask THEM your name. Back seat. Share trip with a friend." }
+        },
+        {
+          "title": { "en": "Something feels off: move" },
+          "body": { "en": "No reason needed. No evidence needed. No permission needed. Trust the feeling and go." }
+        },
+        {
+          "title": { "en": "\"No\" is ignored: escalate" },
+          "body": { "en": "Louder voice. More distance. Involve others. \"No\" is not the start of a negotiation." }
+        }
+      ],
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MAKE THESE AUTOMATIC</text><g transform='translate(40,45)'><g><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.06'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.12'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>1</text><text x='32' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Enter a room: spot two exits</text></g><g transform='translate(0,32)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.06'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.12'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>2</text><text x='32' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Out at night: tell someone where + when</text></g><g transform='translate(0,64)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.06'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.12'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>3</text><text x='32' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Rideshare: verify car, plate, driver</text></g><g transform='translate(0,96)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.06'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.12'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>4</text><text x='32' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Something feels off: move. No reason needed.</text></g><g transform='translate(0,128)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.08'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.15'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>5</text><text x='32' y='17' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='600'>\"No\" ignored? Escalate immediately.</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Your Instincts Are Your First Line of Defense"
+      },
+      "quote": {
+        "en": "Fear is a gift. It's the one signal that's never trying to sell you something."
+      },
+      "attribution": {
+        "en": "Gavin de Becker, The Gift of Fear"
+      },
+      "body": {
+        "en": "You now know something powerful: that \"gut feeling\" is not irrational. It's your amygdala processing danger 40 times faster than your conscious mind. It's 500 million neurons in your gut wired directly to your brain. It's millions of years of evolution that kept your ancestors alive.\n\nYou know the 4 A's. You know the pre-incident indicators. You know that the socialization that told you to be polite is the exact thing predators exploit. And you know the math: temporary awkwardness will always be worth more than the alternative.\n\nYou are not \"paranoid\" for scanning a room. You are not \"dramatic\" for leaving a party. You are not \"rude\" for refusing to engage. You are someone who trusts the most sophisticated threat detection system ever built -- the one you were born with.\n\nYour instincts kept humans alive for 300,000 years. Trust them."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,80)'><circle cx='0' cy='0' r='50' fill='#dc2626' opacity='0.04'/><circle cx='0' cy='0' r='35' fill='#dc2626' opacity='0.06'/><g transform='translate(-14,-18)'><ellipse cx='14' cy='12' rx='12' ry='14' fill='none' stroke='#dc2626' stroke-width='2.5'/><path d='M6,0 Q14,-7 22,0' fill='none' stroke='#dc2626' stroke-width='2.5' stroke-linecap='round'/><circle cx='14' cy='10' r='4' fill='#dc2626' opacity='0.2'/></g><g transform='translate(0,25)'><path d='M-22,0 C-14,-10 -5,-15 0,-15 C5,-15 14,-10 22,0' fill='none' stroke='#dc2626' stroke-width='2' stroke-linecap='round'/><path d='M-27,4 C-16,-12 -6,-18 0,-18 C6,-18 16,-12 27,4' fill='none' stroke='#dc2626' stroke-width='1.5' stroke-linecap='round' opacity='0.3'/></g></g><text x='170' y='158' fill='#374151' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>Your instincts are your</text><text x='170' y='176' fill='#374151' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>first line of defense.</text><text x='170' y='200' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>300,000 years of evolution.</text><text x='170' y='218' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Trust them.</text></svg>"
+      }
+    }
+  ]
+}

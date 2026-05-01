@@ -1,0 +1,196 @@
+{
+  "decks": [
+    {
+      "slug": "your-money-your-rules",
+      "coverImage": "/finance/your-money-your-rules-cover.webp",
+      "title": {
+        "en": "Your Money, Your Rules"
+      },
+      "description": {
+        "en": "A simple system to make your money actually do what YOU want."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "dont-fall-for-it",
+      "coverImage": "/finance/dont-fall-for-it-cover.webp",
+      "title": {
+        "en": "Don't Fall For It"
+      },
+      "description": {
+        "en": "The sneaky tricks stores use to make you spend more than you planned."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "credit-scores-decoded",
+      "coverImage": "/finance/credit-scores-decoded-cover.webp",
+      "title": {
+        "en": "Credit Scores Decoded"
+      },
+      "description": {
+        "en": "The 3-digit number that controls your adult life — and how to win at it early."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "side-hustle-starter-kit",
+      "coverImage": "/finance/side-hustle-starter-kit-cover.webp",
+      "title": {
+        "en": "Side Hustle Starter Kit"
+      },
+      "description": {
+        "en": "Turn what you're already good at into real money — starting this week."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "paycheck-reality-check",
+      "coverImage": "/finance/paycheck-reality-check-cover.webp",
+      "title": {
+        "en": "Paycheck Reality Check"
+      },
+      "description": {
+        "en": "Why your first paycheck is smaller than you expected — and what to do about it."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-subscription-trap",
+      "coverImage": "/finance/the-subscription-trap-cover.webp",
+      "title": {
+        "en": "The Subscription Trap"
+      },
+      "description": {
+        "en": "That $4.99/month is quietly eating $60/year — here's how to audit your spending."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "scam-proof-your-money",
+      "coverImage": "/finance/scam-proof-your-money-cover.webp",
+      "title": {
+        "en": "Scam-Proof Your Money"
+      },
+      "description": {
+        "en": "Teens lose money to scams more than any other age group — don't be next."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "bank-account-boss",
+      "coverImage": "/finance/bank-account-boss-cover.webp",
+      "title": {
+        "en": "Bank Account Boss"
+      },
+      "description": {
+        "en": "Checking, savings, debit cards — what you actually need and what's a rip-off."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "price-your-worth",
+      "coverImage": "/finance/price-your-worth-cover.webp",
+      "title": {
+        "en": "Price Your Worth"
+      },
+      "description": {
+        "en": "How to figure out what to charge — and actually ask for it."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "good-debt-vs-bad-debt",
+      "coverImage": "/finance/good-debt-vs-bad-debt-cover.webp",
+      "title": {
+        "en": "Good Debt vs. Bad Debt"
+      },
+      "description": {
+        "en": "Not all debt is evil — but some will wreck your life. Know the difference."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "first-job-money-moves",
+      "coverImage": "/finance/first-job-money-moves-cover.webp",
+      "title": {
+        "en": "First Job Money Moves"
+      },
+      "description": {
+        "en": "The 5 things to do with your very first paycheck that Future You will thank you for."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "needs-vs-wants-showdown",
+      "coverImage": "/finance/needs-vs-wants-showdown-cover.webp",
+      "title": {
+        "en": "Needs vs. Wants Showdown"
+      },
+      "description": {
+        "en": "That thing you \"need\"? Let's run it through the 48-hour test."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    }
+  ]
+}

@@ -1,0 +1,959 @@
+{
+  "slug": "hunger-games",
+  "title": {
+    "en": "The Hunger Games",
+    "zh": "饥饿游戏",
+    "es": "Los Juegos del Hambre"
+  },
+  "author": "Suzanne Collins",
+  "coverImage": "/classic/hunger-games/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Reaping",
+        "zh": "收割日",
+        "es": "La Cosecha"
+      },
+      "coverImage": "/classic/hunger-games/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hunger-games/art/ch1-s1.webp",
+          "text": {
+            "en": "Picture this: a country called Panem, built on the ruins of North America. There's the Capitol — glittering, obscene, rich beyond imagining — and twelve districts surrounding it, each one poorer and more desperate than the last. District 12 is coal mining country. Gray skies, empty stomachs, kids with hollow cheeks. That's where we start.",
+            "zh": "想象一下：一个叫施惠国的地方，建在北美的废墟上。有一个都城——闪闪发光的、奢靡的、富得离谱——周围十二个区，一个比一个穷、一个比一个绝望。第十二区是煤矿区。灰蒙蒙的天，空荡荡的胃，孩子们的脸颊都是凹的。故事从这里开始。",
+            "es": "Imagina esto: un país llamado Panem, construido sobre las ruinas de Norteamérica. Está el Capitolio — brillante, obsceno, rico más allá de lo imaginable — y doce distritos a su alrededor, cada uno más pobre y desesperado que el anterior. El Distrito 12 es tierra de minas de carbón. Cielos grises, estómagos vacíos, niños con mejillas hundidas. Ahí es donde empezamos."
+          },
+          "caption": {
+            "en": "District 12 under gray skies",
+            "zh": "灰色天空下的第十二区",
+            "es": "El Distrito 12 bajo cielos grises"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hunger-games/art/ch1-s2.webp",
+          "text": {
+            "en": "Katniss Everdeen is sixteen. She hunts illegally in the woods with her best friend Gale to keep her family alive — her little sister Prim and their mother, who basically shut down after their dad died in a mine explosion. Katniss doesn't do feelings. She does survival. She's been the adult in her family since she was eleven.",
+            "zh": "凯特尼斯·伊夫狄恩，十六岁。她和最好的朋友盖尔在树林里非法打猎来养家——她的小妹妹小樱和她们的妈妈，爸爸在矿难中去世后妈妈基本上就崩溃了。凯特尼斯不谈感情。她只谈活下去。从十一岁起她就是这个家的大人了。",
+            "es": "Katniss Everdeen tiene dieciséis años. Caza ilegalmente en el bosque con su mejor amigo Gale para mantener viva a su familia — su hermanita Prim y su madre, que básicamente se apagó después de que su papá murió en una explosión en la mina. Katniss no hace sentimientos. Hace supervivencia. Ha sido la adulta de su familia desde los once."
+          },
+          "caption": {
+            "en": "Katniss hunting in the woods with her bow",
+            "zh": "凯特尼斯在树林里拿着弓狩猎",
+            "es": "Katniss cazando en el bosque con su arco"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/hunger-games/art/ch1-s3.webp",
+          "text": {
+            "en": "Here's the thing about Panem: every year, the Capitol forces each district to send two kids — one boy, one girl, ages twelve to eighteen — to fight to the death on live television. Twenty-four go in. One comes out. They call it the Hunger Games. It's punishment for a rebellion that happened seventy-five years ago. The Capitol never lets them forget.",
+            "zh": "施惠国有个规矩：每年，都城强迫每个区送两个孩子——一男一女，十二到十八岁——在电视直播里互相杀到只剩一个。二十四个进去，一个出来。他们叫它饥饿游戏。是对七十五年前一场叛乱的惩罚。都城从不让他们忘记。",
+            "es": "Esto es lo que pasa en Panem: cada año, el Capitolio obliga a cada distrito a enviar dos chicos — un niño y una niña, de doce a dieciocho años — a luchar a muerte en televisión en vivo. Veinticuatro entran. Uno sale. Lo llaman los Juegos del Hambre. Es castigo por una rebelión que ocurrió hace setenta y cinco años. El Capitolio nunca los deja olvidar."
+          },
+          "caption": {
+            "en": "The Capitol's seal projected over a crowd",
+            "zh": "都城的印章投射在人群上方",
+            "es": "El sello del Capitolio proyectado sobre la multitud"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/hunger-games/art/ch1-s4.webp",
+          "text": {
+            "en": "Reaping Day. Everyone gathers in the square. Effie Trinket — this Capitol woman in a pink wig and heels — reaches into the glass bowl and pulls out a name. Primrose Everdeen. Prim. Twelve years old. Tiny. Gentle. The kind of girl who cries when a cat gets hurt. Katniss's entire world stops.",
+            "zh": "收割日。所有人聚集在广场上。艾菲·纯克特——一个戴着粉色假发踩着高跟鞋的都城女人——把手伸进玻璃球里抽出一个名字。小樱·伊夫狄恩。小樱。十二岁。小小的。温柔的。那种猫受伤了都会哭的女孩。凯特尼斯的整个世界停止了。",
+            "es": "Día de la Cosecha. Todos se reúnen en la plaza. Effie Trinket — esta mujer del Capitolio con peluca rosa y tacones — mete la mano en la urna de cristal y saca un nombre. Primrose Everdeen. Prim. Doce años. Pequeñita. Dulce. El tipo de chica que llora cuando un gato se lastima. El mundo entero de Katniss se detiene."
+          },
+          "caption": {
+            "en": "Effie draws Prim's name at the reaping",
+            "zh": "艾菲在收割仪式上抽出小樱的名字",
+            "es": "Effie saca el nombre de Prim en la cosecha"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/hunger-games/art/ch1-s5.webp",
+          "text": {
+            "en": "Katniss doesn't think. She doesn't plan. She just screams: 'I VOLUNTEER! I volunteer as tribute!' She pushes through the crowd. She shoves Prim behind her. Every single person in that square knows what she just did. She traded her life for her sister's. The most famous volunteer in fiction, and she didn't hesitate for one second.",
+            "zh": "凯特尼斯没有思考。没有计划。她只是尖叫：'我自愿！我自愿当贡品！'她挤过人群。把小樱推到身后。广场上每个人都知道她刚做了什么。她用自己的命换了妹妹的命。文学史上最著名的志愿者，她一秒都没有犹豫。",
+            "es": "Katniss no piensa. No planea. Solo grita: '¡ME OFREZCO! ¡Me ofrezco como tributo!' Se abre paso entre la multitud. Empuja a Prim detrás de ella. Cada persona en esa plaza sabe lo que acaba de hacer. Cambió su vida por la de su hermana. La voluntaria más famosa de la ficción, y no dudó ni un segundo."
+          },
+          "caption": {
+            "en": "Katniss volunteers, pushing Prim behind her",
+            "zh": "凯特尼斯自愿参加，把小樱推到身后",
+            "es": "Katniss se ofrece, empujando a Prim detrás de ella"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/hunger-games/art/ch1-s6.webp",
+          "text": {
+            "en": "The boy tribute is Peeta Mellark — the baker's son. Katniss knows him. Years ago, when her family was starving, Peeta deliberately burned bread so he could toss the ruined loaves to her. He got beaten by his mother for it. He never said a word. Katniss has owed him ever since, and she hates owing anyone.",
+            "zh": "男贡品是皮塔·梅拉克——面包师的儿子。凯特尼斯认识他。几年前，她全家快饿死的时候，皮塔故意把面包烤焦了，这样他就能把'废掉的'面包扔给她。他因此被妈妈打了一顿。他一句话都没说。凯特尼斯从此欠了他的，而她最恨欠任何人的。",
+            "es": "El tributo masculino es Peeta Mellark — el hijo del panadero. Katniss lo conoce. Hace años, cuando su familia se moría de hambre, Peeta quemó pan a propósito para poder tirarle las hogazas arruinadas. Su madre lo golpeó por eso. Él nunca dijo una palabra. Katniss le ha debido desde entonces, y odia deberle a alguien."
+          },
+          "caption": {
+            "en": "Peeta and Katniss stand on stage together",
+            "zh": "皮塔和凯特尼斯一起站在台上",
+            "es": "Peeta y Katniss de pie juntos en el escenario"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/hunger-games/art/ch1-s7.webp",
+          "text": {
+            "en": "The goodbyes are three minutes each. Prim makes Katniss promise to try to win. Her mother just stares. Gale tells her to get a bow — 'it's your best chance.' Three minutes to say everything that matters. Three minutes, and then the Peacekeepers drag them away. Katniss doesn't cry. She never cries.",
+            "zh": "告别每人只有三分钟。小樱让凯特尼斯答应她要努力赢。她妈妈只是呆呆地看着。盖尔告诉她去拿把弓——'这是你最好的机会。'三分钟说完所有重要的话。三分钟，然后和平卫士把他们拖走了。凯特尼斯没有哭。她从不哭。",
+            "es": "Las despedidas son de tres minutos cada una. Prim le hace prometer a Katniss que intentará ganar. Su madre solo mira fijamente. Gale le dice que consiga un arco — 'es tu mejor oportunidad.' Tres minutos para decir todo lo que importa. Tres minutos, y luego los Agentes de la Paz se los llevan. Katniss no llora. Ella nunca llora."
+          },
+          "caption": {
+            "en": "Katniss says goodbye to Prim through the door",
+            "zh": "凯特尼斯隔着门和小樱告别",
+            "es": "Katniss se despide de Prim a través de la puerta"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/hunger-games/art/ch1-s8.webp",
+          "text": {
+            "en": "And then she's on the train. Heading to the Capitol. Heading to the Games. She's not a hero yet — she's just a girl who loves her sister so much she'd die for her without thinking twice. And honestly? That's the most heroic thing in this entire story. Everything that comes after starts right here, in that one scream across the square.",
+            "zh": "然后她就上了火车。驶向都城。驶向游戏。她还不是英雄——她只是一个爱妹妹爱到想都不想就愿意替她去死的女孩。说真的？这是整个故事里最英雄的事。后面发生的一切，都始于广场上那一声尖叫。",
+            "es": "Y entonces está en el tren. Rumbo al Capitolio. Rumbo a los Juegos. Todavía no es una heroína — solo es una chica que ama tanto a su hermana que moriría por ella sin pensarlo dos veces. ¿Y sabes qué? Eso es lo más heroico de toda esta historia. Todo lo que viene después empieza aquí, en ese grito atravesando la plaza."
+          },
+          "caption": {
+            "en": "The tribute train speeds toward the Capitol",
+            "zh": "贡品列车飞速驶向都城",
+            "es": "El tren de tributos se dirige al Capitolio"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Capitol",
+        "zh": "都城",
+        "es": "El Capitolio"
+      },
+      "coverImage": "/classic/hunger-games/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hunger-games/art/ch2-s1.webp",
+          "text": {
+            "en": "The train is insane. Crystal chandeliers, velvet furniture, food everywhere — lamb stew, chocolate cake, things Katniss has never even seen before. She's been hungry her whole life and suddenly there's more food than she could eat in a month. The Capitol wastes more in a day than District 12 sees in a year. Let that sink in.",
+            "zh": "火车上简直疯了。水晶吊灯、天鹅绒家具、到处都是食物——炖羊肉、巧克力蛋糕，凯特尼斯见都没见过的东西。她饿了一辈子，突然面前的食物比她一个月能吃的还多。都城一天浪费的比第十二区一年见到的都多。好好想想这件事。",
+            "es": "El tren es una locura. Candelabros de cristal, muebles de terciopelo, comida por todas partes — estofado de cordero, pastel de chocolate, cosas que Katniss nunca ha visto. Ha tenido hambre toda su vida y de repente hay más comida de la que podría comer en un mes. El Capitolio desperdicia en un día más de lo que el Distrito 12 ve en un año. Piensa en eso."
+          },
+          "caption": {
+            "en": "Lavish feast aboard the tribute train",
+            "zh": "贡品列车上的奢华盛宴",
+            "es": "Banquete lujoso a bordo del tren de tributos"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hunger-games/art/ch2-s2.webp",
+          "text": {
+            "en": "Their mentor is Haymitch Abernathy — District 12's only living victor. He's a drunk. A sloppy, sarcastic, falling-off-his-chair drunk. Katniss wants to murder him. But here's the thing: Haymitch won the Games twenty-four years ago and he's been drowning in alcohol ever since. Winning didn't save him. It destroyed him. Nobody talks about what happens to the winners.",
+            "zh": "他们的导师是黑密契·乙博纳西——第十二区唯一活着的胜利者。他是个酒鬼。邋遢的、刻薄的、从椅子上摔下来的酒鬼。凯特尼斯想杀了他。但是呢：黑密契二十四年前赢了游戏，从那以后就一直泡在酒里。赢了没有拯救他。反而毁了他。没人说起获胜者后来怎样了。",
+            "es": "Su mentor es Haymitch Abernathy — el único vencedor vivo del Distrito 12. Es un borracho. Un borracho descuidado, sarcástico, que se cae de la silla. Katniss quiere matarlo. Pero aquí está la cosa: Haymitch ganó los Juegos hace veinticuatro años y ha estado ahogándose en alcohol desde entonces. Ganar no lo salvó. Lo destruyó. Nadie habla de lo que les pasa a los ganadores."
+          },
+          "caption": {
+            "en": "Haymitch slumped at the dining table",
+            "zh": "黑密契瘫倒在餐桌旁",
+            "es": "Haymitch desplomado en la mesa del comedor"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/hunger-games/art/ch2-s3.webp",
+          "text": {
+            "en": "Haymitch sobers up just enough to give them one piece of advice: make the Capitol love you. Get sponsors. In the arena, sponsors send you gifts — medicine, food, weapons. The difference between life and death is whether some rich Capitol citizen thinks you're entertaining enough to save. It's sick. But it's the game.",
+            "zh": "黑密契清醒到足以给他们一条建议：让都城爱上你。争取赞助商。在竞技场里，赞助商会送你礼物——药品、食物、武器。生死之差就在于某个有钱的都城市民觉得你够不够有趣值不值得救。这太恶心了。但这就是游戏规则。",
+            "es": "Haymitch se pone lo suficientemente sobrio para darles un consejo: hagan que el Capitolio los ame. Consigan patrocinadores. En la arena, los patrocinadores te envían regalos — medicina, comida, armas. La diferencia entre la vida y la muerte es si algún ciudadano rico del Capitolio piensa que eres lo suficientemente entretenido para salvarte. Es enfermizo. Pero así es el juego."
+          },
+          "caption": {
+            "en": "Haymitch coaching Katniss and Peeta",
+            "zh": "黑密契指导凯特尼斯和皮塔",
+            "es": "Haymitch entrenando a Katniss y Peeta"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/hunger-games/art/ch2-s4.webp",
+          "text": {
+            "en": "They arrive in the Capitol and it's like another planet. People with dyed skin — green, purple, gold. Surgically altered faces. Tiger stripes tattooed on their bodies. Everyone is squealing with excitement because the tributes are here! The kids who are about to die! It's their favorite TV show! Katniss wants to throw up. Same, girl. Same.",
+            "zh": "他们到了都城，就像到了另一个星球。人们染了皮肤——绿的、紫的、金的。整过容的脸。身上纹着虎纹。每个人都兴奋地尖叫因为贡品来了！那些即将去死的孩子们！这是他们最爱的电视节目！凯特尼斯想吐。我也是，姐妹。我也是。",
+            "es": "Llegan al Capitolio y es como otro planeta. Personas con piel teñida — verde, púrpura, dorada. Caras alteradas quirúrgicamente. Rayas de tigre tatuadas en sus cuerpos. Todos chillan de emoción porque ¡los tributos están aquí! ¡Los chicos que van a morir! ¡Es su programa de televisión favorito! Katniss quiere vomitar. Igual yo, amiga. Igual."
+          },
+          "caption": {
+            "en": "Katniss stares at the bizarre Capitol citizens",
+            "zh": "凯特尼斯盯着奇异的都城居民",
+            "es": "Katniss mira fijamente a los extraños ciudadanos del Capitolio"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/hunger-games/art/ch2-s5.webp",
+          "text": {
+            "en": "Katniss's stylist is Cinna. And he's different. No crazy Capitol modifications, no absurd fashion — just gold eyeliner and a quiet intensity. He looks at Katniss like she's a person, not a piece in a game. He tells her: 'I asked for District 12.' Nobody asks for 12. Nobody. He chose her. That means something.",
+            "zh": "凯特尼斯的造型师是秦纳。他不一样。没有疯狂的都城改造，没有荒谬的时尚——只有金色眼线和安静的专注。他看凯特尼斯的眼神像在看一个人，不是游戏里的棋子。他告诉她：'我主动申请了第十二区。'没人申请12区。没有人。他选择了她。这意味着什么。",
+            "es": "El estilista de Katniss es Cinna. Y es diferente. Sin modificaciones locas del Capitolio, sin moda absurda — solo delineador dorado y una intensidad tranquila. Mira a Katniss como si fuera una persona, no una pieza en un juego. Le dice: 'Yo pedí el Distrito 12.' Nadie pide el 12. Nadie. Él la eligió. Eso significa algo."
+          },
+          "caption": {
+            "en": "Cinna meets Katniss with quiet warmth",
+            "zh": "秦纳以安静的温暖迎接凯特尼斯",
+            "es": "Cinna conoce a Katniss con calidez serena"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/hunger-games/art/ch2-s6.webp",
+          "text": {
+            "en": "The tribute parade. Every district rides chariots through the Capitol in costumes representing their industry. District 12 is coal, so normally it's some embarrassing miner outfit. But Cinna has other plans. He sets Katniss and Peeta's capes on FIRE. Real synthetic flames licking up their backs. The crowd goes absolutely insane.",
+            "zh": "贡品游行。每个区的选手坐着战车穿过都城，穿着代表各区产业的服装。第十二区是煤矿，所以通常就是某种尴尬的矿工装。但秦纳有别的计划。他把凯特尼斯和皮塔的斗篷点着了。真实的合成火焰沿着他们的背往上窜。人群彻底疯了。",
+            "es": "El desfile de tributos. Cada distrito recorre el Capitolio en carrozas con trajes que representan su industria. El Distrito 12 es carbón, así que normalmente es un vergonzoso traje de minero. Pero Cinna tiene otros planes. Les prende fuego a las capas de Katniss y Peeta. Llamas sintéticas reales lamiéndoles la espalda. La multitud enloquece por completo."
+          },
+          "caption": {
+            "en": "Katniss and Peeta ablaze on their chariot",
+            "zh": "凯特尼斯和皮塔身披烈火站在战车上",
+            "es": "Katniss y Peeta en llamas sobre su carroza"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/hunger-games/art/ch2-s7.webp",
+          "text": {
+            "en": "Katniss — the girl on fire. That's what they call her now. She's no longer the forgettable tribute from the poorest district. She's a spectacle. She's dangerous. She's MEMORABLE. Peeta grabs her hand and raises it high, and the crowd roars. For the first time, District 12 isn't invisible. And the Capitol can't look away.",
+            "zh": "凯特尼斯——燃烧的女孩。他们现在这么叫她。她不再是最穷的区里被人遗忘的贡品。她是一个奇观。她是危险的。她令人难忘。皮塔抓住她的手高高举起，人群沸腾了。第一次，第十二区不再是隐形的。都城移不开眼。",
+            "es": "Katniss — la chica en llamas. Así la llaman ahora. Ya no es la tributo olvidable del distrito más pobre. Es un espectáculo. Es peligrosa. Es MEMORABLE. Peeta le toma la mano y la levanta en alto, y la multitud ruge. Por primera vez, el Distrito 12 no es invisible. Y el Capitolio no puede dejar de mirar."
+          },
+          "caption": {
+            "en": "The girl on fire, hands raised, crowd roaring",
+            "zh": "燃烧的女孩高举双手，人群沸腾",
+            "es": "La chica en llamas, manos en alto, la multitud rugiendo"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/hunger-games/art/ch2-s8.webp",
+          "text": {
+            "en": "But here's the twist nobody saw coming. In his pre-Games interview with Caesar Flickerman, Peeta drops a bomb: he confesses he's been in love with Katniss his whole life. The audience MELTS. Star-crossed lovers from District 12! Katniss is furious — she thinks it's a strategy to make her look weak. Is it real? Is it a game? She has no idea. And neither do we.",
+            "zh": "但接下来发生了一件谁都没想到的事。在和凯撒·弗里克曼的赛前采访中，皮塔扔了一颗炸弹：他承认自己一辈子都爱着凯特尼斯。观众融化了。来自第十二区的苦命鸳鸯！凯特尼斯气炸了——她觉得这是让她显得软弱的策略。是真的吗？是演戏吗？她完全不知道。我们也不知道。",
+            "es": "Pero aquí viene el giro que nadie vio venir. En su entrevista pre-Juegos con Caesar Flickerman, Peeta suelta una bomba: confiesa que ha estado enamorado de Katniss toda su vida. La audiencia se DERRITE. ¡Amantes trágicos del Distrito 12! Katniss está furiosa — piensa que es una estrategia para hacerla ver débil. ¿Es real? ¿Es un juego? No tiene idea. Y nosotros tampoco."
+          },
+          "caption": {
+            "en": "Peeta confesses his love on live television",
+            "zh": "皮塔在直播中告白",
+            "es": "Peeta confiesa su amor en televisión en vivo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Training",
+        "zh": "训练",
+        "es": "El Entrenamiento"
+      },
+      "coverImage": "/classic/hunger-games/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hunger-games/art/ch3-s1.webp",
+          "text": {
+            "en": "Training center. Three days to learn skills before the arena. The Careers — tributes from Districts 1, 2, and 4 — are TERRIFYING. They've trained their whole lives for this. They're big, they're lethal, and they volunteer for fun. For FUN. They see the Games as glory. Katniss sees a pack of predators sizing up their prey.",
+            "zh": "训练中心。进竞技场前有三天学技能。职业选手——来自第一区、第二区和第四区的贡品——太可怕了。他们一辈子都在为此训练。又大又致命，而且是自愿来的。自愿来玩命的！他们觉得游戏是荣耀。凯特尼斯看到的是一群掠食者在打量猎物。",
+            "es": "Centro de entrenamiento. Tres días para aprender habilidades antes de la arena. Los Profesionales — tributos de los Distritos 1, 2 y 4 — son ATERRADORAS. Han entrenado toda su vida para esto. Son grandes, son letales, y se ofrecen de voluntarios por diversión. ¡Por DIVERSIÓN! Ven los Juegos como gloria. Katniss ve una manada de depredadores midiendo a su presa."
+          },
+          "caption": {
+            "en": "Career tributes training with deadly weapons",
+            "zh": "职业选手用致命武器训练",
+            "es": "Tributos profesionales entrenando con armas mortales"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hunger-games/art/ch3-s2.webp",
+          "text": {
+            "en": "Haymitch tells Katniss to hide her archery skills. Don't show them what you can do. Learn survival stuff instead — knots, camouflage, edible plants. Save your best weapon for the private session with the Gamemakers. Smart. Katniss is good at being underestimated. She's been invisible her whole life.",
+            "zh": "黑密契让凯特尼斯隐藏她的射箭技能。别让他们知道你会什么。去学生存技能——打结、伪装、认识可食用植物。把你最厉害的武器留到和游戏设计师的私人考核。聪明。凯特尼斯很擅长被低估。她一辈子都是隐形的。",
+            "es": "Haymitch le dice a Katniss que esconda sus habilidades con el arco. No les muestres lo que puedes hacer. Aprende cosas de supervivencia — nudos, camuflaje, plantas comestibles. Guarda tu mejor arma para la sesión privada con los Vigilantes. Inteligente. Katniss es buena siendo subestimada. Ha sido invisible toda su vida."
+          },
+          "caption": {
+            "en": "Katniss practices knot-tying at a station",
+            "zh": "凯特尼斯在训练站练习打结",
+            "es": "Katniss practica nudos en una estación"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/hunger-games/art/ch3-s3.webp",
+          "text": {
+            "en": "She notices a tiny girl from District 11 — Rue. Twelve years old, dark skin, huge brown eyes, quick as a shadow. Rue reminds Katniss so much of Prim it physically hurts. Rue is watching everything from the edges, learning, staying invisible. She's smart. She's a survivor. And Katniss can't stop watching her.",
+            "zh": "她注意到一个来自第十一区的小女孩——小芸。十二岁，深色皮肤，大大的棕色眼睛，像影子一样快。小芸让凯特尼斯想起小樱，想得身体都疼。小芸在边缘观察一切，学习，保持隐形。她很聪明。她是个生存者。凯特尼斯忍不住一直看她。",
+            "es": "Nota a una chica pequeñita del Distrito 11 — Rue. Doce años, piel oscura, enormes ojos marrones, rápida como una sombra. Rue le recuerda tanto a Prim que le duele físicamente. Rue observa todo desde los bordes, aprendiendo, manteniéndose invisible. Es lista. Es una sobreviviente. Y Katniss no puede dejar de mirarla."
+          },
+          "caption": {
+            "en": "Little Rue watching from the shadows",
+            "zh": "小芸从阴影中观察",
+            "es": "La pequeña Rue observando desde las sombras"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/hunger-games/art/ch3-s4.webp",
+          "text": {
+            "en": "Peeta, meanwhile, is playing his own game. He's charming in training, friendly with everyone, and secretly strong — the boy can throw a hundred-pound weight across a room. But he tells Katniss something that guts her: 'I just don't want them to change me. I want to die as myself.' Katniss doesn't understand. She's thinking about survival. He's thinking about his soul.",
+            "zh": "皮塔这边在玩他自己的游戏。他在训练中很有魅力，对所有人都友好，而且暗藏实力——这男孩能把一百磅的重物扔过整个房间。但他告诉凯特尼斯一句话，直接把她击中了：'我只是不想让他们改变我。我想做自己死去。'凯特尼斯不理解。她在想怎么活。他在想怎么保住灵魂。",
+            "es": "Peeta, mientras tanto, juega su propio juego. Es encantador en el entrenamiento, amigable con todos, y secretamente fuerte — el chico puede lanzar un peso de cien libras al otro lado de la sala. Pero le dice algo a Katniss que la destroza: 'Solo no quiero que me cambien. Quiero morir siendo yo mismo.' Katniss no entiende. Ella piensa en sobrevivir. Él piensa en su alma."
+          },
+          "caption": {
+            "en": "Peeta lifting heavy weights in training",
+            "zh": "皮塔在训练中举重物",
+            "es": "Peeta levantando pesas en el entrenamiento"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/hunger-games/art/ch3-s5.webp",
+          "text": {
+            "en": "Private session with the Gamemakers. This is it — the moment that determines her score, her sponsors, her survival. Katniss picks up a bow and she's PERFECT. Arrow after arrow hitting dead center. But the Gamemakers aren't watching. They're laughing, eating, ignoring her. A roast pig on their table is more interesting than a girl fighting for her life.",
+            "zh": "和游戏设计师的私人考核。就是这个时刻了——决定她分数、赞助商、生死的时刻。凯特尼斯拿起弓，她完美无瑕。一箭又一箭正中靶心。但游戏设计师们没在看。他们在笑、在吃东西、在无视她。桌上的烤猪比一个为命拼搏的女孩更有趣。",
+            "es": "Sesión privada con los Vigilantes. Este es el momento — el que determina su puntuación, sus patrocinadores, su supervivencia. Katniss toma un arco y es PERFECTA. Flecha tras flecha dando en el centro. Pero los Vigilantes no están mirando. Se ríen, comen, la ignoran. Un cerdo asado en su mesa es más interesante que una chica luchando por su vida."
+          },
+          "caption": {
+            "en": "Katniss draws her bow before the Gamemakers",
+            "zh": "凯特尼斯在游戏设计师面前拉弓",
+            "es": "Katniss tensa su arco ante los Vigilantes"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/hunger-games/art/ch3-s6.webp",
+          "text": {
+            "en": "So Katniss does something INSANE. She aims at the Gamemakers' table and shoots the apple right out of the roast pig's mouth. Pins it to the wall. Dead silence. Then she bows — 'Thank you for your consideration' — and walks out. She's terrified she'll get a zero. Or worse. But she couldn't stand being invisible one more second.",
+            "zh": "所以凯特尼斯做了一件疯狂的事。她瞄准游戏设计师的桌子，一箭射中烤猪嘴里的苹果。钉在墙上。死一般的寂静。然后她鞠了一躬——'感谢你们的考虑'——走了出去。她吓死了觉得自己会得零分。或更糟。但她受不了再被无视一秒。",
+            "es": "Así que Katniss hace algo DEMENTE. Apunta a la mesa de los Vigilantes y le dispara a la manzana directo de la boca del cerdo asado. La clava en la pared. Silencio total. Luego hace una reverencia — 'Gracias por su consideración' — y se va. Está aterrada de que le pongan cero. O peor. Pero no podía soportar ser invisible un segundo más."
+          },
+          "caption": {
+            "en": "Arrow pinning the apple to the wall",
+            "zh": "箭把苹果钉在墙上",
+            "es": "La flecha clavando la manzana en la pared"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/hunger-games/art/ch3-s7.webp",
+          "text": {
+            "en": "She gets an eleven. Out of twelve. The highest score. ELEVEN. Everyone is stunned — Haymitch actually laughs for the first time. An eleven means every sponsor in the Capitol wants her. It also means every Career in the arena wants her dead. She just painted the biggest target imaginable on her back. But at least they're watching now.",
+            "zh": "她得了十一分。满分十二。最高分。十一！所有人都惊了——黑密契居然第一次笑了。十一分意味着都城每个赞助商都想要她。也意味着竞技场里每个职业选手都想杀她。她刚在自己背上画了最大的靶子。但至少他们在看了。",
+            "es": "Obtiene un once. De doce. La puntuación más alta. ¡ONCE! Todos están atónitos — Haymitch se ríe por primera vez. Un once significa que cada patrocinador del Capitolio la quiere. También significa que cada Profesional en la arena la quiere muerta. Acaba de pintarse la diana más grande imaginable en la espalda. Pero al menos ahora están mirando."
+          },
+          "caption": {
+            "en": "The score '11' displayed on screen",
+            "zh": "屏幕上显示的'11'分",
+            "es": "La puntuación '11' mostrada en pantalla"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/hunger-games/art/ch3-s8.webp",
+          "text": {
+            "en": "Night before the Games. Katniss can't sleep. Tomorrow, twenty-four kids enter an arena and start killing each other while the whole country watches. She's not ready. Nobody is ever ready. But she thinks about Prim. About the promise she made. And she decides: she's coming home. Whatever it takes. Whatever it costs.",
+            "zh": "比赛前夜。凯特尼斯睡不着。明天，二十四个孩子进入竞技场互相残杀，全国观看。她没准备好。没人能准备好。但她想着小樱。想着她许下的承诺。她决定了：她要回家。不管付出什么代价。不管牺牲什么。",
+            "es": "La noche antes de los Juegos. Katniss no puede dormir. Mañana, veinticuatro chicos entran a una arena y empiezan a matarse mientras todo el país mira. No está lista. Nadie está nunca listo. Pero piensa en Prim. En la promesa que hizo. Y decide: va a volver a casa. Cueste lo que cueste. Pase lo que pase."
+          },
+          "caption": {
+            "en": "Katniss alone in the dark, unable to sleep",
+            "zh": "凯特尼斯独自在黑暗中，无法入睡",
+            "es": "Katniss sola en la oscuridad, sin poder dormir"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Arena",
+        "zh": "竞技场",
+        "es": "La Arena"
+      },
+      "coverImage": "/classic/hunger-games/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hunger-games/art/ch4-s1.webp",
+          "text": {
+            "en": "The launch. Katniss rises on a metal plate into blinding sunlight. A lake, forest, open field — and in the center, the Cornucopia, a giant golden horn overflowing with weapons, food, supplies. Twenty-four tributes stand in a circle around it. Sixty seconds. You have sixty seconds before the gong sounds and the killing starts. The countdown begins.",
+            "zh": "升空。凯特尼斯站在金属板上升入刺目的阳光中。一个湖、森林、开阔的田野——中间是聚宝角，一个巨大的金色号角，里面溢满了武器、食物、补给。二十四个贡品围成一圈站着。六十秒。鸣锣前你有六十秒，然后屠杀开始。倒计时启动。",
+            "es": "El lanzamiento. Katniss sube en una plataforma metálica hacia la luz cegadora del sol. Un lago, bosque, campo abierto — y en el centro, la Cornucopia, un cuerno dorado gigante rebosando armas, comida, suministros. Veinticuatro tributos de pie en círculo a su alrededor. Sesenta segundos. Tienes sesenta segundos antes de que suene el gong y comience la matanza. La cuenta regresiva empieza."
+          },
+          "caption": {
+            "en": "Tributes on platforms circling the Cornucopia",
+            "zh": "贡品们站在围绕聚宝角的平台上",
+            "es": "Tributos en plataformas rodeando la Cornucopia"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hunger-games/art/ch4-s2.webp",
+          "text": {
+            "en": "The bloodbath. Haymitch told her to run — get away from the Cornucopia, find water, survive. Half the tributes die in the first few minutes fighting over supplies. Katniss grabs one backpack and RUNS. She hears screams behind her. She doesn't look back. Eleven kids die on day one. Eleven. She can hear the cannons counting them.",
+            "zh": "血战。黑密契让她跑——远离聚宝角，找水，活下去。一半的贡品在最初几分钟里因为争抢物资而死。凯特尼斯抓了一个背包就跑。她听到身后的尖叫。她没回头。第一天十一个孩子死了。十一个。她能听到大炮一个个地数。",
+            "es": "El baño de sangre. Haymitch le dijo que corriera — aléjate de la Cornucopia, encuentra agua, sobrevive. La mitad de los tributos mueren en los primeros minutos peleando por suministros. Katniss agarra una mochila y CORRE. Escucha gritos detrás de ella. No mira atrás. Once chicos mueren el primer día. Once. Puede escuchar los cañones contándolos."
+          },
+          "caption": {
+            "en": "Katniss sprinting away from the Cornucopia",
+            "zh": "凯特尼斯从聚宝角飞奔逃离",
+            "es": "Katniss corriendo lejos de la Cornucopia"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/hunger-games/art/ch4-s3.webp",
+          "text": {
+            "en": "Alone in the forest. This is where Katniss thrives — hunting, tracking, reading the woods. She's been doing this since she was a kid. She finds water, sets snares, sleeps in trees. The arena is a manufactured wilderness, but the skills are real. District 12 gave her nothing except the one thing that might save her life: she knows how to survive when nobody is coming to help.",
+            "zh": "独自在森林里。这才是凯特尼斯的主场——打猎、追踪、解读树林。她从小就在做这些。她找到水，设陷阱，睡在树上。竞技场是人造的荒野，但技能是真的。第十二区什么都没给她，除了一样可能救她命的东西：当没人会来帮忙的时候，她知道怎么活下去。",
+            "es": "Sola en el bosque. Aquí es donde Katniss brilla — cazando, rastreando, leyendo el bosque. Ha estado haciendo esto desde niña. Encuentra agua, pone trampas, duerme en los árboles. La arena es una naturaleza fabricada, pero las habilidades son reales. El Distrito 12 no le dio nada excepto la única cosa que podría salvarle la vida: sabe cómo sobrevivir cuando nadie viene a ayudar."
+          },
+          "caption": {
+            "en": "Katniss sleeping tied to a high tree branch",
+            "zh": "凯特尼斯绑在高高的树枝上睡觉",
+            "es": "Katniss durmiendo atada a una rama alta"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/hunger-games/art/ch4-s4.webp",
+          "text": {
+            "en": "But the Gamemakers don't want her hiding. They want entertainment. So they launch a wall of fire at her — actual fireballs rocketing through the trees. Katniss runs, dodges, gets burned on her calf. The pain is blinding. And she realizes the horrible truth: the Gamemakers can kill you anytime they want. If the Games get boring, they just... add fire.",
+            "zh": "但游戏设计师不想让她躲着。他们要娱乐。所以他们向她发射了一道火墙——真正的火球在树间飞射。凯特尼斯跑、躲，小腿被烧伤了。疼得眼前发黑。她意识到一个可怕的真相：游戏设计师随时可以杀你。如果游戏变无聊了，他们就……加火。",
+            "es": "Pero los Vigilantes no quieren que se esconda. Quieren entretenimiento. Así que lanzan un muro de fuego hacia ella — bolas de fuego reales disparadas entre los árboles. Katniss corre, esquiva, se quema la pantorrilla. El dolor es cegador. Y se da cuenta de la horrible verdad: los Vigilantes pueden matarte cuando quieran. Si los Juegos se ponen aburridos, simplemente... agregan fuego."
+          },
+          "caption": {
+            "en": "Fireballs exploding through the forest around Katniss",
+            "zh": "火球在凯特尼斯周围的森林中爆炸",
+            "es": "Bolas de fuego explotando en el bosque alrededor de Katniss"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/hunger-games/art/ch4-s5.webp",
+          "text": {
+            "en": "The fire drives her straight to the Careers. They chase her up a tree. She's trapped — burned, exhausted, surrounded. They camp below, waiting for morning to kill her. But then she spots something in a nearby tree: Rue. The little girl from 11 is hiding up there, and she points silently at a branch above Katniss. A tracker jacker nest. Genetically engineered killer wasps.",
+            "zh": "火把她直接赶到了职业选手面前。他们追她上了树。她被困住了——烧伤、筋疲力尽、被包围。他们在下面扎营，等天亮来杀她。但她发现旁边树上有人：小芸。十一区的小女孩藏在那里，无声地指着凯特尼斯头顶的一根树枝。一个追踪蜂窝。基因改造的杀人黄蜂。",
+            "es": "El fuego la lleva directamente hacia los Profesionales. La persiguen hasta un árbol. Está atrapada — quemada, agotada, rodeada. Acampan abajo, esperando la mañana para matarla. Pero entonces nota algo en un árbol cercano: Rue. La niña del 11 se esconde ahí arriba, y señala en silencio una rama sobre Katniss. Un nido de rastrevíspulas. Avispas asesinas genéticamente modificadas."
+          },
+          "caption": {
+            "en": "Katniss trapped in a tree, Careers below",
+            "zh": "凯特尼斯被困在树上，职业选手在下面",
+            "es": "Katniss atrapada en un árbol, Profesionales abajo"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/hunger-games/art/ch4-s6.webp",
+          "text": {
+            "en": "Katniss saws through the branch in the dark. The nest crashes down on the sleeping Careers. Chaos. Two die from the stings. The rest scatter. Katniss gets stung too and the venom sends her into hallucinations — the world melting, colors screaming, the ground swallowing her. She barely manages to grab a bow and arrows from a dead Career before the venom drags her under. She's got her weapon now. Everything changes.",
+            "zh": "凯特尼斯在黑暗中锯断了树枝。蜂巢砸向睡着的职业选手们。混乱。两个被蜇死了。其他人四散逃跑。凯特尼斯也被蜇了，蜂毒让她产生幻觉——世界在融化，颜色在尖叫，地面在吞噬她。她勉强从一个死去的职业选手那里抢到弓和箭，然后毒液把她拖入黑暗。她有武器了。一切都变了。",
+            "es": "Katniss sierra la rama en la oscuridad. El nido cae sobre los Profesionales dormidos. Caos. Dos mueren por las picaduras. El resto se dispersa. Katniss también es picada y el veneno la lleva a alucinaciones — el mundo derritiéndose, colores gritando, el suelo tragándosela. Apenas logra agarrar un arco y flechas de un Profesional muerto antes de que el veneno la arrastre. Ya tiene su arma. Todo cambia."
+          },
+          "caption": {
+            "en": "Tracker jacker nest crashing down on the Careers",
+            "zh": "追踪蜂窝砸向职业选手们",
+            "es": "El nido de rastrevíspulas cayendo sobre los Profesionales"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Rue",
+        "zh": "小芸",
+        "es": "Rue"
+      },
+      "coverImage": "/classic/hunger-games/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hunger-games/art/ch5-s1.webp",
+          "text": {
+            "en": "Katniss wakes up days later. The tracker jacker stings have healed, but she's disoriented and starving. And then Rue appears. Just — appears. Like a bird landing on a branch. She's been following Katniss, treating her stings with leaves while she was unconscious. This twelve-year-old has been keeping her alive. Katniss makes a decision: they're allies now.",
+            "zh": "凯特尼斯几天后醒来。追踪蜂的蜇伤愈合了，但她还是头晕目眩、饿极了。然后小芸出现了。就那么——出现了。像一只鸟落在树枝上。她一直在跟着凯特尼斯，在她昏迷时用叶子治她的蜇伤。这个十二岁的女孩一直在让她活着。凯特尼斯做了个决定：她们现在是盟友了。",
+            "es": "Katniss despierta días después. Las picaduras de rastrevíspula han sanado, pero está desorientada y muerta de hambre. Y entonces aparece Rue. Simplemente — aparece. Como un pájaro posándose en una rama. Ha estado siguiendo a Katniss, tratando sus picaduras con hojas mientras estaba inconsciente. Esta niña de doce años la ha mantenido viva. Katniss toma una decisión: ahora son aliadas."
+          },
+          "caption": {
+            "en": "Rue tending to Katniss in the forest",
+            "zh": "小芸在森林里照顾凯特尼斯",
+            "es": "Rue cuidando a Katniss en el bosque"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hunger-games/art/ch5-s2.webp",
+          "text": {
+            "en": "Rue is everything Prim is — gentle, smart, good. She comes from the agricultural district where kids work the fields from dawn to dusk. She knows every plant, every bird call. She can fly through the treetops like it's nothing. At night, she teaches Katniss a four-note mockingjay song — the birds repeat it, spreading it through the forest. Their secret signal.",
+            "zh": "小芸就像小樱——温柔、聪明、善良。她来自农业区，那里的孩子从天亮干到天黑。她认识每种植物、每种鸟叫。她能在树顶间穿梭像走路一样轻松。晚上，她教凯特尼斯一首四个音符的嘲笑鸟曲——鸟儿会重复它，在整个森林里传播。她们的暗号。",
+            "es": "Rue es todo lo que es Prim — dulce, inteligente, buena. Viene del distrito agrícola donde los niños trabajan los campos de sol a sol. Conoce cada planta, cada canto de pájaro. Puede volar por las copas de los árboles como si nada. Por la noche, le enseña a Katniss una canción de cuatro notas del sinsajo — los pájaros la repiten, esparciéndola por el bosque. Su señal secreta."
+          },
+          "caption": {
+            "en": "Rue and Katniss by a campfire, mockingjays singing",
+            "zh": "小芸和凯特尼斯在篝火旁，嘲笑鸟在唱歌",
+            "es": "Rue y Katniss junto a una fogata, sinsajos cantando"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/hunger-games/art/ch5-s3.webp",
+          "text": {
+            "en": "They come up with a plan to destroy the Careers' food supply. The Careers have piled everything at the Cornucopia, guarded by mines. Rue will light signal fires to draw them away. Katniss will blow up the supplies. It's brilliant. It's dangerous. And it means they have to split up. Katniss doesn't want to let her go. Something feels wrong.",
+            "zh": "她们想出一个计划来摧毁职业选手的食物供给。职业选手把所有东西堆在聚宝角，用地雷守着。小芸去点信号火把他们引开。凯特尼斯去炸掉物资。这计划很聪明。也很危险。而且意味着她们必须分开。凯特尼斯不想让她走。有什么东西感觉不对。",
+            "es": "Idean un plan para destruir los suministros de los Profesionales. Los Profesionales han apilado todo en la Cornucopia, custodiado con minas. Rue encenderá fogatas de señal para alejarlos. Katniss volará los suministros. Es brillante. Es peligroso. Y significa que tienen que separarse. Katniss no quiere dejarla ir. Algo se siente mal."
+          },
+          "caption": {
+            "en": "Katniss and Rue planning over a crude map",
+            "zh": "凯特尼斯和小芸对着简陋的地图制定计划",
+            "es": "Katniss y Rue planificando sobre un mapa improvisado"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/hunger-games/art/ch5-s4.webp",
+          "text": {
+            "en": "Katniss shoots the bag holding the supplies and the mines detonate in a massive explosion. BOOM. The Careers' entire stockpile — gone. Food, weapons, medicine, everything. She's nearly deafened by the blast. One ear goes completely silent. But the plan worked. Without supplies, the Careers are just scared kids with weapons. The playing field just got a lot more level.",
+            "zh": "凯特尼斯射中装物资的袋子，地雷在一次巨大的爆炸中引爆。轰！职业选手的全部储备——没了。食物、武器、药品，全没了。爆炸几乎震聋了她。一只耳朵完全听不见了。但计划成功了。没有物资，职业选手们只不过是拿着武器的受惊小孩。比赛突然变得公平多了。",
+            "es": "Katniss dispara a la bolsa que sostiene los suministros y las minas detonan en una explosión masiva. ¡BOOM! Todo el arsenal de los Profesionales — desaparecido. Comida, armas, medicina, todo. Casi queda sorda por la explosión. Un oído se queda en completo silencio. Pero el plan funcionó. Sin suministros, los Profesionales son solo chicos asustados con armas. El campo de juego se acaba de nivelar."
+          },
+          "caption": {
+            "en": "Massive explosion at the Cornucopia",
+            "zh": "聚宝角的巨大爆炸",
+            "es": "Explosión masiva en la Cornucopia"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/hunger-games/art/ch5-s5.webp",
+          "text": {
+            "en": "Katniss hears the mockingjay signal — Rue's four notes. She runs toward the sound, calling back. But something's wrong. The song repeats but Rue doesn't appear. Then Katniss hears a scream. She crashes through the bushes and finds Rue tangled in a net, terrified, calling Katniss's name. A spear comes out of nowhere.",
+            "zh": "凯特尼斯听到嘲笑鸟的信号——小芸的四个音符。她朝声音跑去，回应着。但有什么不对。歌声在重复，但小芸没有出现。然后凯特尼斯听到一声尖叫。她冲过灌木丛，发现小芸被网缠住了，惊恐地叫着凯特尼斯的名字。一根长矛不知从哪里飞来。",
+            "es": "Katniss escucha la señal del sinsajo — las cuatro notas de Rue. Corre hacia el sonido, respondiendo. Pero algo está mal. La canción se repite pero Rue no aparece. Entonces Katniss escucha un grito. Se abre paso entre los arbustos y encuentra a Rue atrapada en una red, aterrada, llamando el nombre de Katniss. Una lanza aparece de la nada."
+          },
+          "caption": {
+            "en": "Rue trapped in a net, reaching for Katniss",
+            "zh": "小芸被网困住，向凯特尼斯伸手",
+            "es": "Rue atrapada en una red, alcanzando a Katniss"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/hunger-games/art/ch5-s6.webp",
+          "text": {
+            "en": "Katniss kills the boy who threw it. Her first kill. She barely registers it because Rue is on the ground with a spear in her stomach and there is nothing — NOTHING — Katniss can do. Rue is dying. She's twelve years old and she's dying in a televised murder game and all she asks is: 'Did you blow up the food?' Yes. 'You have to win.' Okay. 'Sing to me?'",
+            "zh": "凯特尼斯杀了扔矛的男孩。她的第一次杀戮。她几乎没意识到因为小芸躺在地上，肚子里插着一根长矛，而凯特尼斯什么都做不了——什么都做不了。小芸要死了。她才十二岁，她在一个电视直播的杀人游戏里死去，她只问了一句：'你把食物炸了吗？'是的。'你一定要赢。'好。'给我唱歌好吗？'",
+            "es": "Katniss mata al chico que la lanzó. Su primera muerte. Apenas lo registra porque Rue está en el suelo con una lanza en el estómago y no hay NADA — NADA — que Katniss pueda hacer. Rue se está muriendo. Tiene doce años y se muere en un juego de asesinato televisado y todo lo que pide es: '¿Volaste la comida?' Sí. 'Tienes que ganar.' Está bien. '¿Me cantas?'"
+          },
+          "caption": {
+            "en": "Katniss holding Rue as she fades",
+            "zh": "凯特尼斯抱着小芸，看着她慢慢消逝",
+            "es": "Katniss sosteniendo a Rue mientras se desvanece"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/hunger-games/art/ch5-s7.webp",
+          "text": {
+            "en": "Katniss sings. A lullaby from home, about a meadow and moonlight. She holds Rue and sings until the light leaves those big brown eyes. And then she does something no tribute has ever done: she gathers wildflowers — white and yellow and violet — and covers Rue's body with them. Every petal is a message to the Capitol: this was a CHILD. You killed a CHILD. And I will not let you pretend otherwise.",
+            "zh": "凯特尼斯唱歌了。一首家乡的摇篮曲，关于草地和月光。她抱着小芸唱，直到光从那双大大的棕色眼睛里消失。然后她做了一件从来没有贡品做过的事：她采集了野花——白色、黄色、紫色——把小芸的身体盖满。每一片花瓣都是给都城的信息：这是一个孩子。你们杀了一个孩子。而我不会让你们假装不是。",
+            "es": "Katniss canta. Una canción de cuna de casa, sobre un prado y la luz de la luna. Sostiene a Rue y canta hasta que la luz se va de esos grandes ojos marrones. Y entonces hace algo que ningún tributo ha hecho jamás: recoge flores silvestres — blancas, amarillas y violetas — y cubre el cuerpo de Rue con ellas. Cada pétalo es un mensaje para el Capitolio: era una NIÑA. Mataron a una NIÑA. Y no voy a dejar que pretendan lo contrario."
+          },
+          "caption": {
+            "en": "Rue covered in wildflowers, peaceful at last",
+            "zh": "小芸被野花覆盖，终于安详了",
+            "es": "Rue cubierta de flores silvestres, en paz al fin"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/hunger-games/art/ch5-s8.webp",
+          "text": {
+            "en": "In District 11 — Rue's district — people watch their little girl die on a screen. And something snaps. For the first time in seventy-five years, a district revolts. Riots in the streets. It's small, it's crushed immediately, but it happened. And it happened because a girl from 12 sang a lullaby and covered a dead child in flowers. That's not a game move. That's a revolution, even if Katniss doesn't know it yet.",
+            "zh": "在第十一区——小芸的区——人们在屏幕上看着他们的小女孩死去。有什么东西断了。七十五年来第一次，一个区反抗了。街上暴动。虽然很小，马上就被镇压了，但它发生了。而这一切发生是因为一个十二区的女孩唱了一首摇篮曲，用花覆盖了一个死去的孩子。这不是游戏策略。这是革命，即使凯特尼斯自己还不知道。",
+            "es": "En el Distrito 11 — el distrito de Rue — la gente ve morir a su niña en una pantalla. Y algo se quiebra. Por primera vez en setenta y cinco años, un distrito se subleva. Disturbios en las calles. Es pequeño, lo aplastan inmediatamente, pero sucedió. Y sucedió porque una chica del 12 cantó una canción de cuna y cubrió a una niña muerta con flores. Eso no es una jugada del juego. Es una revolución, aunque Katniss aún no lo sepa."
+          },
+          "caption": {
+            "en": "District 11 erupts in protest",
+            "zh": "第十一区爆发抗议",
+            "es": "El Distrito 11 estalla en protesta"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Cave",
+        "zh": "山洞",
+        "es": "La Cueva"
+      },
+      "coverImage": "/classic/hunger-games/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hunger-games/art/ch6-s1.webp",
+          "text": {
+            "en": "Then the Gamemakers change the rules. An announcement echoes across the arena: this year, TWO tributes from the same district can win. Both can go home. Both can survive. Katniss's first thought isn't strategy — it's Peeta. If she finds Peeta, they can both live. For the first time since the Games started, surviving doesn't mean someone she knows has to die.",
+            "zh": "然后游戏设计师改了规则。一条通告回荡在整个竞技场：今年，同一个区的两个贡品可以一起赢。两个人都能回家。两个人都能活。凯特尼斯的第一个想法不是策略——是皮塔。如果她找到皮塔，他们俩都能活。游戏开始以来第一次，活下去不意味着她认识的人必须死。",
+            "es": "Entonces los Vigilantes cambian las reglas. Un anuncio resuena por toda la arena: este año, DOS tributos del mismo distrito pueden ganar. Ambos pueden volver a casa. Ambos pueden sobrevivir. El primer pensamiento de Katniss no es estrategia — es Peeta. Si encuentra a Peeta, ambos pueden vivir. Por primera vez desde que empezaron los Juegos, sobrevivir no significa que alguien que conoce tiene que morir."
+          },
+          "caption": {
+            "en": "Katniss hearing the rule change announcement",
+            "zh": "凯特尼斯听到规则变更的公告",
+            "es": "Katniss escuchando el anuncio del cambio de reglas"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hunger-games/art/ch6-s2.webp",
+          "text": {
+            "en": "She finds him by the river, and he's in BAD shape. Cato — the biggest, deadliest Career — slashed his leg with a sword. The wound is infected, green and swollen. Peeta camouflaged himself into the riverbank with mud and plants so perfectly that Katniss almost steps on him. The boy who decorates cakes at his dad's bakery turned out to be a camouflage genius. Of course he did.",
+            "zh": "她在河边找到了他，他的状况非常糟糕。卡托——最大最致命的职业选手——用剑砍了他的腿。伤口感染了，又绿又肿。皮塔用泥土和植物把自己伪装成河岸，伪装得太完美了，凯特尼斯差点踩到他。那个在他爸面包店装饰蛋糕的男孩，原来是个伪装天才。果然如此。",
+            "es": "Lo encuentra junto al río, y está MAL. Cato — el más grande y letal de los Profesionales — le cortó la pierna con una espada. La herida está infectada, verde e hinchada. Peeta se camufló en la orilla del río con barro y plantas tan perfectamente que Katniss casi lo pisa. El chico que decora pasteles en la panadería de su papá resultó ser un genio del camuflaje. Por supuesto."
+          },
+          "caption": {
+            "en": "Katniss discovering Peeta camouflaged by the river",
+            "zh": "凯特尼斯发现伪装在河边的皮塔",
+            "es": "Katniss descubriendo a Peeta camuflado junto al río"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/hunger-games/art/ch6-s3.webp",
+          "text": {
+            "en": "She drags him to a cave and tries to nurse him back to health. But she's not a healer — she's a hunter. She cleans the wound, feeds him, keeps him warm. He's delirious with fever, talking nonsense, and sometimes he says things that are so sincere it makes her uncomfortable. He tells her when he first fell in love with her: the day she sang in music class, and every bird outside stopped to listen.",
+            "zh": "她把他拖到一个山洞里试着护理他恢复健康。但她不是医生——她是猎人。她清理伤口，喂他吃东西，给他保暖。他发烧说胡话，有时说的话真诚到让她不自在。他告诉她他什么时候爱上她的：那天她在音乐课上唱歌，窗外所有的鸟都停下来听。",
+            "es": "Lo arrastra a una cueva e intenta cuidarlo hasta que sane. Pero ella no es curandera — es cazadora. Limpia la herida, lo alimenta, lo mantiene caliente. Él delira por la fiebre, dice incoherencias, y a veces dice cosas tan sinceras que la incomodan. Le cuenta cuándo se enamoró de ella: el día que cantó en clase de música, y todos los pájaros afuera se detuvieron a escuchar."
+          },
+          "caption": {
+            "en": "Katniss tending to Peeta's wound in the cave",
+            "zh": "凯特尼斯在山洞里处理皮塔的伤口",
+            "es": "Katniss curando la herida de Peeta en la cueva"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/hunger-games/art/ch6-s4.webp",
+          "text": {
+            "en": "Here's the thing about Katniss and romance: she's terrible at it. She doesn't know if she likes Peeta or if she's performing for the cameras. Every kiss, every tender moment — is it real? Is it for sponsors? She genuinely cannot tell, and that confusion is one of the most honest things about her. She's never had the luxury of thinking about love. Survival came first. Always.",
+            "zh": "凯特尼斯和浪漫这件事吧：她太不擅长了。她不知道自己是不是喜欢皮塔，还是在给镜头演戏。每一个吻、每一个温柔的时刻——是真的吗？是为了赞助商吗？她真的分不清，而这种困惑是她身上最真实的东西之一。她从来没有想过爱情这种奢侈品。活下去永远排在第一位。永远。",
+            "es": "Esto es lo que pasa con Katniss y el romance: es terrible en eso. No sabe si le gusta Peeta o si está actuando para las cámaras. Cada beso, cada momento tierno — ¿es real? ¿Es para los patrocinadores? Genuinamente no puede distinguir, y esa confusión es una de las cosas más honestas sobre ella. Nunca ha tenido el lujo de pensar en el amor. La supervivencia siempre fue primero. Siempre."
+          },
+          "caption": {
+            "en": "Katniss and Peeta sharing a quiet moment",
+            "zh": "凯特尼斯和皮塔共享一个安静的时刻",
+            "es": "Katniss y Peeta compartiendo un momento tranquilo"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/hunger-games/art/ch6-s5.webp",
+          "text": {
+            "en": "Haymitch sends sponsor gifts when Katniss plays up the romance. Broth after a kiss. Medicine after a declaration. She catches on: the more she acts like she's in love, the more the audience sends help. So she performs. She cuddles Peeta, tells him stories, lets him hold her. And part of her wonders — what if it's not entirely an act? What if she's starting to feel something real?",
+            "zh": "凯特尼斯越是表演爱情，黑密契就越送赞助商的礼物。接吻后送汤。告白后送药。她明白了：她越演得像在恋爱，观众就越送帮助来。所以她表演。她依偎皮塔，给他讲故事，让他抱着她。但她心里有一部分在想——如果这不完全是演戏呢？如果她开始有了真正的感觉呢？",
+            "es": "Haymitch envía regalos de patrocinadores cuando Katniss exagera el romance. Caldo después de un beso. Medicina después de una declaración. Ella lo capta: cuanto más actúa como si estuviera enamorada, más ayuda envía la audiencia. Así que actúa. Se acurruca con Peeta, le cuenta historias, deja que la abrace. Y parte de ella se pregunta — ¿y si no es totalmente una actuación? ¿Y si está empezando a sentir algo real?"
+          },
+          "caption": {
+            "en": "A silver parachute with sponsor gifts descends",
+            "zh": "一个银色降落伞带着赞助商的礼物降下",
+            "es": "Un paracaídas plateado con regalos de patrocinadores desciende"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/hunger-games/art/ch6-s6.webp",
+          "text": {
+            "en": "But Peeta's leg is getting worse. The infection is spreading. Without real medicine — antibiotics, Capitol-grade stuff — he's going to die. Katniss watches his fever climb and feels something she hasn't let herself feel in years: helplessness. She can hunt, she can fight, she can survive anything. But she can't fix this. She can't save him with arrows and willpower.",
+            "zh": "但皮塔的腿越来越糟。感染在扩散。没有真正的药物——抗生素，都城级别的东西——他会死。凯特尼斯看着他的体温攀升，感受到一种她多年来不允许自己感受的东西：无助。她能打猎，能战斗，什么都能活下来。但她救不了这个。她不能用箭和意志力救他。",
+            "es": "Pero la pierna de Peeta está empeorando. La infección se extiende. Sin medicina real — antibióticos, cosas de grado Capitolio — va a morir. Katniss ve su fiebre subir y siente algo que no se ha permitido sentir en años: impotencia. Puede cazar, puede pelear, puede sobrevivir a cualquier cosa. Pero no puede arreglar esto. No puede salvarlo con flechas y fuerza de voluntad."
+          },
+          "caption": {
+            "en": "Peeta burning with fever in the cave",
+            "zh": "皮塔在山洞里高烧不退",
+            "es": "Peeta ardiendo de fiebre en la cueva"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Feast",
+        "zh": "盛宴",
+        "es": "El Festín"
+      },
+      "coverImage": "/classic/hunger-games/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hunger-games/art/ch7-s1.webp",
+          "text": {
+            "en": "The Gamemakers announce a feast — supplies at the Cornucopia, something each tribute desperately needs. For Katniss and Peeta: medicine. The catch? Every remaining tribute will be there, all trying to grab their bag at the same time. It's a trap designed to create violence. Because of course it is. The audience was getting bored watching Katniss play nurse.",
+            "zh": "游戏设计师宣布举行盛宴——聚宝角有物资，每个贡品都急需的东西。凯特尼斯和皮塔的是：药品。但问题是？所有剩下的贡品都会在那里，同时抢夺自己的包。这是一个为了制造暴力而设计的陷阱。因为当然是。观众看凯特尼斯当护士已经看腻了。",
+            "es": "Los Vigilantes anuncian un festín — suministros en la Cornucopia, algo que cada tributo necesita desesperadamente. Para Katniss y Peeta: medicina. ¿La trampa? Cada tributo restante estará ahí, todos tratando de agarrar su bolsa al mismo tiempo. Es una trampa diseñada para crear violencia. Porque por supuesto que sí. La audiencia se estaba aburriendo de ver a Katniss jugar a la enfermera."
+          },
+          "caption": {
+            "en": "Announcement of the feast at the Cornucopia",
+            "zh": "聚宝角盛宴的公告",
+            "es": "Anuncio del festín en la Cornucopia"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hunger-games/art/ch7-s2.webp",
+          "text": {
+            "en": "Peeta begs her not to go. He'd rather die than let her risk herself. But Katniss drugs him with sleep syrup from a sponsor — she literally knocks him out so he can't stop her. She's going to that feast. She's getting that medicine. And nothing — not Peeta's pleas, not the danger, not the other tributes — is going to stop her. This girl does not know how to quit.",
+            "zh": "皮塔求她不要去。他宁愿死也不想让她冒险。但凯特尼斯用赞助商送的安眠糖浆把他药倒了——她直接把他迷晕了这样他就拦不住她。她要去那个盛宴。她要拿到那个药。什么都——不是皮塔的恳求、不是危险、不是其他贡品——能阻止她。这个女孩不知道什么叫放弃。",
+            "es": "Peeta le ruega que no vaya. Prefiere morir antes que dejarla arriesgarse. Pero Katniss lo droga con jarabe para dormir de un patrocinador — literalmente lo noquea para que no pueda detenerla. Va a ir a ese festín. Va a conseguir esa medicina. Y nada — ni las súplicas de Peeta, ni el peligro, ni los otros tributos — va a detenerla. Esta chica no sabe rendirse."
+          },
+          "caption": {
+            "en": "Katniss sneaking away while Peeta sleeps",
+            "zh": "凯特尼斯趁皮塔睡着偷偷溜走",
+            "es": "Katniss escabulléndose mientras Peeta duerme"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/hunger-games/art/ch7-s3.webp",
+          "text": {
+            "en": "She sprints for the backpack. Grabs it. Almost makes it out clean. Then Clove — the knife-throwing girl from District 2 — tackles her. Pins her down. Presses a blade to her face. Clove is grinning. She LOVES this. She starts talking about Rue, about how they killed her, taunting Katniss while she can't move. This is the worst moment in the arena.",
+            "zh": "她冲向背包。抓到了。差点全身而退。然后克洛夫——第二区那个擅长扔刀的女孩——扑倒了她。把她按在地上。用刀抵着她的脸。克洛夫在笑。她享受这一切。她开始谈论小芸，谈论他们怎么杀了她，在凯特尼斯动不了的时候嘲讽她。这是竞技场里最糟糕的时刻。",
+            "es": "Corre hacia la mochila. La agarra. Casi sale limpia. Entonces Clove — la chica lanzadora de cuchillos del Distrito 2 — la derriba. La inmoviliza. Le presiona una cuchilla en la cara. Clove está sonriendo. Le ENCANTA esto. Empieza a hablar de Rue, de cómo la mataron, burlándose de Katniss mientras no puede moverse. Este es el peor momento en la arena."
+          },
+          "caption": {
+            "en": "Clove pinning Katniss to the ground with a blade",
+            "zh": "克洛夫用刀把凯特尼斯按在地上",
+            "es": "Clove inmovilizando a Katniss en el suelo con una cuchilla"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/hunger-games/art/ch7-s4.webp",
+          "text": {
+            "en": "Then Thresh appears. The massive boy from District 11 — Rue's district. He heard Clove talk about Rue. He grabs Clove and slams her against the Cornucopia. 'You kill her?' he demands. He's not saving Katniss because they're friends. He's avenging Rue. He turns to Katniss: 'Just this once, Twelve. For Rue.' And he lets her go.",
+            "zh": "然后塔雷西出现了。第十一区的那个大块头男孩——小芸的区。他听到克洛夫提到小芸了。他一把抓住克洛夫，把她摔向聚宝角。'你杀了她？'他质问。他不是因为和凯特尼斯是朋友才救她的。他是在为小芸复仇。他转向凯特尼斯：'就这一次，十二区。看在小芸的份上。'然后他放了她。",
+            "es": "Entonces aparece Thresh. El chico enorme del Distrito 11 — el distrito de Rue. Escuchó a Clove hablar de Rue. Agarra a Clove y la estrella contra la Cornucopia. '¿Tú la mataste?' exige. No está salvando a Katniss porque sean amigos. Está vengando a Rue. Se vuelve hacia Katniss: 'Solo esta vez, Doce. Por Rue.' Y la deja ir."
+          },
+          "caption": {
+            "en": "Thresh standing over Katniss — 'For Rue'",
+            "zh": "塔雷西站在凯特尼斯面前——'看在小芸的份上'",
+            "es": "Thresh de pie frente a Katniss — 'Por Rue'"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/hunger-games/art/ch7-s5.webp",
+          "text": {
+            "en": "Katniss makes it back to the cave with the medicine. She injects Peeta's leg and collapses. When she wakes up, the infection is gone. He's walking. He's ALIVE. The medicine worked. And Peeta is furious that she risked her life — but also looking at her like she's the entire sun. Katniss doesn't know what to do with that look. She never has.",
+            "zh": "凯特尼斯带着药回到了山洞。她给皮塔的腿注射了药然后倒下了。等她醒来，感染消了。他能走了。他活了。药起作用了。皮塔气坏了因为她拿自己的命冒险——但同时看着她的眼神像她是整个太阳。凯特尼斯不知道怎么回应那种眼神。她从来都不知道。",
+            "es": "Katniss vuelve a la cueva con la medicina. Le inyecta la pierna a Peeta y se desploma. Cuando despierta, la infección se fue. Él camina. Está VIVO. La medicina funcionó. Y Peeta está furioso de que arriesgara su vida — pero también la mira como si ella fuera el sol entero. Katniss no sabe qué hacer con esa mirada. Nunca ha sabido."
+          },
+          "caption": {
+            "en": "Katniss injecting medicine into Peeta's leg",
+            "zh": "凯特尼斯给皮塔的腿注射药物",
+            "es": "Katniss inyectando medicina en la pierna de Peeta"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/hunger-games/art/ch7-s6.webp",
+          "text": {
+            "en": "They hunt together now. Forage. Tell each other stories. For a few days in that arena, between the cannons and the fear, they almost feel like normal teenagers. Peeta makes her laugh — actually LAUGH — for the first time since the Games began. And the cameras eat it up. Star-crossed lovers, surviving together. The Capitol is obsessed. But Katniss knows the truth: this can't last. The Games always end in death.",
+            "zh": "他们现在一起打猎。采集食物。互相讲故事。在竞技场的几天里，在大炮和恐惧之间，他们几乎觉得自己像正常的青少年。皮塔让她笑了——真的笑了——游戏开始以来第一次。镜头疯狂捕捉。苦命鸳鸯，一起生存。都城为之疯狂。但凯特尼斯知道真相：这不会持续。游戏总是以死亡结束。",
+            "es": "Ahora cazan juntos. Recolectan. Se cuentan historias. Por unos días en esa arena, entre los cañones y el miedo, casi se sienten como adolescentes normales. Peeta la hace reír — realmente REÍR — por primera vez desde que empezaron los Juegos. Y las cámaras se lo devoran. Amantes trágicos, sobreviviendo juntos. El Capitolio está obsesionado. Pero Katniss sabe la verdad: esto no puede durar. Los Juegos siempre terminan en muerte."
+          },
+          "caption": {
+            "en": "Katniss and Peeta foraging together in the woods",
+            "zh": "凯特尼斯和皮塔在树林里一起采集食物",
+            "es": "Katniss y Peeta recolectando juntos en el bosque"
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "The Berries",
+        "zh": "浆果",
+        "es": "Las Bayas"
+      },
+      "coverImage": "/classic/hunger-games/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hunger-games/art/ch8-s1.webp",
+          "text": {
+            "en": "The other tributes fall one by one. Thresh. Foxface — the clever redhead who accidentally eats poisonous nightlock berries from Peeta's stash. Each cannon is a countdown. And then it's just three left: Katniss, Peeta, and Cato. The biggest, strongest Career. The one who's been hunting them since day one. The finale is here.",
+            "zh": "其他贡品一个接一个倒下。塔雷西。狐狸脸——那个聪明的红发女孩不小心吃了皮塔收集的有毒夜锁浆果。每一声炮响都是倒计时。然后只剩三个了：凯特尼斯、皮塔和卡托。最大最强的职业选手。从第一天就在猎杀他们的人。决战到了。",
+            "es": "Los otros tributos caen uno por uno. Thresh. Foxface — la pelirroja astuta que accidentalmente come bayas venenosas de jazmín nocturno del botín de Peeta. Cada cañonazo es una cuenta regresiva. Y entonces quedan solo tres: Katniss, Peeta y Cato. El más grande y fuerte de los Profesionales. El que los ha estado cazando desde el primer día. El final está aquí."
+          },
+          "caption": {
+            "en": "Three faces remain in the sky",
+            "zh": "天空中只剩三张面孔",
+            "es": "Tres caras quedan en el cielo"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hunger-games/art/ch8-s2.webp",
+          "text": {
+            "en": "The Gamemakers drive them together with muttations — horrifying wolf-like creatures engineered from the dead tributes' DNA. They have the eyes of the fallen children. Rue's eyes. Thresh's eyes. It's the most disturbing thing in the entire book and I will never un-read it. The mutts chase them all to the Cornucopia for one final showdown.",
+            "zh": "游戏设计师用变异兽把他们赶到一起——可怕的狼形生物，用死去贡品的DNA制造。它们有死去孩子们的眼睛。小芸的眼睛。塔雷西的眼睛。这是整本书里最令人不安的东西，我永远无法从记忆里删除。变异兽追着他们全跑到聚宝角，进行最后的决战。",
+            "es": "Los Vigilantes los empujan con mutos — criaturas horribles parecidas a lobos creadas con el ADN de los tributos muertos. Tienen los ojos de los niños caídos. Los ojos de Rue. Los ojos de Thresh. Es lo más perturbador de todo el libro y nunca podré desleerlo. Los mutos los persiguen a todos hasta la Cornucopia para un enfrentamiento final."
+          },
+          "caption": {
+            "en": "Muttations chasing tributes toward the Cornucopia",
+            "zh": "变异兽追赶贡品们冲向聚宝角",
+            "es": "Mutos persiguiendo tributos hacia la Cornucopia"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/hunger-games/art/ch8-s3.webp",
+          "text": {
+            "en": "Cato grabs Peeta in a headlock on top of the Cornucopia. He's using him as a human shield — if Katniss shoots, she might hit Peeta. The mutts circle below, snapping. It's chaos. Peeta traces an X on Cato's hand with his finger, showing Katniss where to shoot. She doesn't miss. Cato falls to the mutts. It takes hours for him to die. HOURS. Even the enemy deserved better than that.",
+            "zh": "卡托在聚宝角顶上用手臂勒住皮塔的脖子。他把皮塔当人盾——如果凯特尼斯射箭，可能会射中皮塔。变异兽在下面转圈，撕咬。一片混乱。皮塔用手指在卡托的手上画了一个X，告诉凯特尼斯射哪里。她没有失手。卡托掉进变异兽群里。他花了几个小时才死。几个小时。即使是敌人也不该遭受那种痛苦。",
+            "es": "Cato agarra a Peeta en una llave de cabeza encima de la Cornucopia. Lo usa como escudo humano — si Katniss dispara, podría darle a Peeta. Los mutos circulan abajo, mordiendo. Es un caos. Peeta traza una X en la mano de Cato con su dedo, mostrándole a Katniss dónde disparar. Ella no falla. Cato cae hacia los mutos. Tarda horas en morir. HORAS. Incluso el enemigo merecía algo mejor que eso."
+          },
+          "caption": {
+            "en": "Final fight atop the Cornucopia in the dark",
+            "zh": "黑暗中聚宝角顶上的最后决战",
+            "es": "Pelea final en la cima de la Cornucopia en la oscuridad"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/hunger-games/art/ch8-s4.webp",
+          "text": {
+            "en": "They won. It's over. Katniss and Peeta, standing on the Cornucopia, bleeding, broken, alive. They wait for the announcement: the two victors from District 12. But it doesn't come. Instead, the Gamemakers REVERSE the rule change. Only one winner after all. They lied. Of course they lied. And now Katniss and Peeta have to kill each other.",
+            "zh": "他们赢了。结束了。凯特尼斯和皮塔站在聚宝角上，流着血，伤痕累累，活着。他们等待宣布：来自第十二区的两位胜利者。但没有等来。相反，游戏设计师撤回了规则修改。到头来只能有一个赢家。他们撒了谎。当然他们撒了谎。现在凯特尼斯和皮塔必须互相残杀。",
+            "es": "Ganaron. Se acabó. Katniss y Peeta, de pie sobre la Cornucopia, sangrando, rotos, vivos. Esperan el anuncio: los dos vencedores del Distrito 12. Pero no llega. En su lugar, los Vigilantes REVIERTEN el cambio de reglas. Solo un ganador después de todo. Mintieron. Por supuesto que mintieron. Y ahora Katniss y Peeta tienen que matarse entre sí."
+          },
+          "caption": {
+            "en": "Katniss and Peeta hear the rule reversal",
+            "zh": "凯特尼斯和皮塔听到规则被撤回",
+            "es": "Katniss y Peeta escuchan la reversión de la regla"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/hunger-games/art/ch8-s5.webp",
+          "text": {
+            "en": "Peeta drops his weapon. He won't do it. He tells Katniss to shoot him — 'Do it. I don't want to go back to being me without you.' And Katniss looks at him, and at the cameras, and at the whole rotten system that puts children in arenas, and she has an idea. A dangerous, brilliant, impossible idea.",
+            "zh": "皮塔扔掉了武器。他不干。他让凯特尼斯射他——'动手。我不想回到没有你的自己。'凯特尼斯看着他，看着摄像机，看着整个把孩子扔进竞技场的腐烂体制，她有了一个主意。一个危险的、天才的、不可能的主意。",
+            "es": "Peeta suelta su arma. No lo hará. Le dice a Katniss que le dispare — 'Hazlo. No quiero volver a ser yo sin ti.' Y Katniss lo mira, y mira a las cámaras, y a todo el sistema podrido que mete niños en arenas, y tiene una idea. Una idea peligrosa, brillante, imposible."
+          },
+          "caption": {
+            "en": "Peeta dropping his weapon before Katniss",
+            "zh": "皮塔在凯特尼斯面前扔掉武器",
+            "es": "Peeta soltando su arma frente a Katniss"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/hunger-games/art/ch8-s6.webp",
+          "text": {
+            "en": "She pulls out the nightlock berries. The poisonous ones that killed Foxface. She pours half into Peeta's hand, keeps half in hers. If they both eat them, they both die. No victor. No winner for the Capitol to parade around. The Games would have no ending. On live television, in front of the entire country, Katniss Everdeen calls the Capitol's bluff.",
+            "zh": "她掏出夜锁浆果。杀死狐狸脸的那种有毒浆果。她倒了一半在皮塔手里，自己留一半。如果两个人都吃了，两个人都死。没有胜利者。没有赢家给都城去游行炫耀。游戏就没有结局了。在直播中，在全国面前，凯特尼斯·伊夫狄恩戳穿了都城的把戏。",
+            "es": "Saca las bayas de jazmín nocturno. Las venenosas que mataron a Foxface. Vierte la mitad en la mano de Peeta, se queda la mitad. Si ambos las comen, ambos mueren. Sin vencedor. Sin ganador para que el Capitolio presuma. Los Juegos no tendrían final. En televisión en vivo, frente a todo el país, Katniss Everdeen llama el farol del Capitolio."
+          },
+          "caption": {
+            "en": "Two hands holding poisonous nightlock berries",
+            "zh": "两只手捧着有毒的夜锁浆果",
+            "es": "Dos manos sosteniendo bayas venenosas de jazmín nocturno"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/hunger-games/art/ch8-s7.webp",
+          "text": {
+            "en": "'Together?' she says. 'Together,' he says. They raise the berries to their lips. And in that moment, the Gamemakers PANIC. 'STOP! Ladies and gentlemen, the victors of the 74th Hunger Games — Katniss Everdeen and Peeta Mellark!' Both winners. They blinked first. Because a game with no winner means the Capitol loses, and the Capitol can NEVER lose.",
+            "zh": "'一起？'她说。'一起。'他说。他们把浆果举到嘴边。就在那一刻，游戏设计师慌了。'停！女士们先生们，第七十四届饥饿游戏的胜利者——凯特尼斯·伊夫狄恩和皮塔·梅拉克！'两个赢家。他们先眨眼了。因为没有赢家的游戏意味着都城输了，而都城永远不能输。",
+            "es": "'¿Juntos?' dice ella. 'Juntos,' dice él. Levantan las bayas a sus labios. Y en ese momento, los Vigilantes ENTRAN EN PÁNICO. '¡Deténganse! ¡Damas y caballeros, los vencedores de los 74° Juegos del Hambre — Katniss Everdeen y Peeta Mellark!' Ambos ganadores. Ellos parpadearon primero. Porque un juego sin ganador significa que el Capitolio pierde, y el Capitolio NUNCA puede perder."
+          },
+          "caption": {
+            "en": "Katniss and Peeta raising berries to their lips",
+            "zh": "凯特尼斯和皮塔将浆果举到嘴边",
+            "es": "Katniss y Peeta levantando las bayas a sus labios"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/hunger-games/art/ch8-s8.webp",
+          "text": {
+            "en": "They're taken out of the arena. Healed, cleaned up, put in pretty clothes. But Haymitch pulls Katniss aside with a warning: what she did with the berries? The Capitol didn't see a desperate girl trying to save her partner. They saw defiance. They saw a girl who made the most powerful government in the world flinch on live TV. President Snow is furious. She's in danger. This isn't over.",
+            "zh": "他们被带出竞技场。治愈、打扮整齐、穿上漂亮衣服。但黑密契把凯特尼斯拉到一边警告她：她用浆果做的那件事？都城看到的不是一个绝望的女孩试图救她的搭档。他们看到的是反抗。他们看到一个女孩让世界上最强大的政府在直播中退缩了。斯诺总统暴怒。她有危险。这还没有结束。",
+            "es": "Los sacan de la arena. Curados, arreglados, vestidos con ropa bonita. Pero Haymitch lleva a Katniss aparte con una advertencia: ¿lo que hizo con las bayas? El Capitolio no vio a una chica desesperada tratando de salvar a su compañero. Vieron desafío. Vieron a una chica que hizo temblar al gobierno más poderoso del mundo en TV en vivo. El Presidente Snow está furioso. Ella está en peligro. Esto no ha terminado."
+          },
+          "caption": {
+            "en": "Haymitch warning Katniss after the Games",
+            "zh": "黑密契在游戏结束后警告凯特尼斯",
+            "es": "Haymitch advirtiendo a Katniss después de los Juegos"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/hunger-games/art/ch8-s9.webp",
+          "text": {
+            "en": "On the train home, Peeta realizes the truth: the romance was partly an act. Not all of it — Katniss genuinely cares about him — but some of it was performance. He's devastated. She doesn't know what to say. She doesn't know what's real anymore. The Games took that from her too.",
+            "zh": "在回家的火车上，皮塔意识到了真相：那段恋情部分是演出来的。不是全部——凯特尼斯确实在乎他——但有一部分是表演。他崩溃了。她不知道该说什么。她不知道什么是真的了。游戏连这个也从她身上夺走了。",
+            "es": "En el tren a casa, Peeta se da cuenta de la verdad: el romance fue en parte una actuación. No todo — Katniss genuinamente se preocupa por él — pero algo fue performance. Está devastado. Ella no sabe qué decir. Ya no sabe qué es real. Los Juegos también le quitaron eso."
+          },
+          "caption": {
+            "en": "Katniss and Peeta sitting apart on the train home",
+            "zh": "凯特尼斯和皮塔在回家的火车上分开坐着",
+            "es": "Katniss y Peeta sentados separados en el tren a casa"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/hunger-games/art/ch8-s10.webp",
+          "text": {
+            "en": "Here's why this book matters. It's not really about a love triangle or a cool action plot. It's about what happens when a government treats children as entertainment, when poverty is a weapon, when survival means losing pieces of yourself you can never get back. Katniss didn't want to be a symbol. She just wanted to save her sister. But sometimes the most revolutionary thing you can do is refuse to play by their rules.",
+            "zh": "这本书为什么重要。它真正讲的不是三角恋或炫酷的动作情节。它讲的是当政府把孩子当娱乐、当贫穷成为武器、当活下去意味着失去永远找不回来的自己的一部分时会发生什么。凯特尼斯不想成为象征。她只想救她妹妹。但有时候你能做的最具革命性的事，就是拒绝按他们的规则玩。",
+            "es": "Por eso importa este libro. No se trata realmente de un triángulo amoroso o una trama de acción genial. Se trata de lo que pasa cuando un gobierno trata a los niños como entretenimiento, cuando la pobreza es un arma, cuando sobrevivir significa perder pedazos de ti que nunca recuperarás. Katniss no quería ser un símbolo. Solo quería salvar a su hermana. Pero a veces lo más revolucionario que puedes hacer es negarte a jugar con sus reglas."
+          },
+          "caption": {
+            "en": "Katniss, the girl on fire, changed everything",
+            "zh": "凯特尼斯，燃烧的女孩，改变了一切",
+            "es": "Katniss, la chica en llamas, lo cambió todo"
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/hunger-games/art/ch8-s11.webp",
+          "text": {
+            "en": "And that ending. District 12 appears through the train windows. Home. Prim is waiting. Katniss survived. But she's not the same girl who left. She's killed people. She watched Rue die. She performed a love story while fighting for her life. And somewhere in the Capitol, President Snow is watching, and he's already planning his next move. The girl on fire started something she can't take back. And honestly? Good.",
+            "zh": "然后是那个结尾。第十二区出现在火车窗外。家。小樱在等着。凯特尼斯活下来了。但她已经不是离开时的那个女孩了。她杀过人。她看着小芸死去。她在为生命而战的同时演了一出爱情故事。而在都城的某个地方，斯诺总统在看着，他已经在计划下一步了。燃烧的女孩点燃了一些她收不回去的东西。说真的？这样很好。",
+            "es": "Y ese final. El Distrito 12 aparece por las ventanas del tren. Casa. Prim está esperando. Katniss sobrevivió. Pero ya no es la misma chica que se fue. Ha matado personas. Vio morir a Rue. Actuó una historia de amor mientras luchaba por su vida. Y en algún lugar del Capitolio, el Presidente Snow está mirando, y ya está planeando su próximo movimiento. La chica en llamas empezó algo que no puede retirar. ¿Y sabes qué? Bien."
+          },
+          "caption": {
+            "en": "District 12 through the train window — home at last",
+            "zh": "火车窗外的第十二区——终于到家了",
+            "es": "El Distrito 12 a través de la ventana del tren — al fin en casa"
+          }
+        }
+      ]
+    }
+  ]
+}

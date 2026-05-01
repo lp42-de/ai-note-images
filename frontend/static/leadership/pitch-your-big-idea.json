@@ -1,0 +1,281 @@
+{
+  "slug": "pitch-your-big-idea",
+  "title": {
+    "en": "Pitch Your Big Idea"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Pitch Your Big Idea"
+      },
+      "subheading": {
+        "en": "Every change that ever happened started with someone saying \"what if.\""
+      },
+      "bridge": {
+        "en": "I had an idea once that I almost never said out loud. Here's what happened when I finally did..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><defs><linearGradient id='pi-bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#fdf8f0'/><stop offset='100%' stop-color='#f5efe3'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#pi-bg)'/><g transform='translate(170,95)'><circle cx='0' cy='-10' r='25' fill='none' stroke='#b45309' stroke-width='2' opacity='0.5'/><line x1='0' y1='-35' x2='0' y2='-45' stroke='#b45309' stroke-width='2' stroke-linecap='round'/><line x1='-12' y1='-32' x2='-18' y2='-40' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' opacity='0.6'/><line x1='12' y1='-32' x2='18' y2='-40' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' opacity='0.6'/><line x1='-20' y1='-22' x2='-28' y2='-26' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' opacity='0.4'/><line x1='20' y1='-22' x2='28' y2='-26' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' opacity='0.4'/><rect x='-8' y='18' width='16' height='20' rx='3' fill='#1e3a5f' opacity='0.2'/><line x1='-3' y1='25' x2='3' y2='25' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/><line x1='-3' y1='30' x2='3' y2='30' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/></g><text x='170' y='195' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>your idea deserves a voice</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why Ideas Die in Your Head"
+      },
+      "quote": {
+        "en": "The graveyard is the richest place on earth, because it is here that you will find all the hopes and dreams that were never fulfilled."
+      },
+      "attribution": {
+        "en": "Les Brown"
+      },
+      "body": {
+        "en": "You've had the idea. It's a good one. You can see it clearly -- the club, the project, the change you want to make. But then the voice starts: 'Nobody will care.' 'It's probably stupid.' 'Someone else would do it better.'\n\nThat gap between thinking and saying is where most ideas die. Not because they weren't good enough -- but because the person who had them didn't believe they had permission to speak.\n\nHere's the truth: nobody is going to tap you on the shoulder and say 'please share your idea now.' You have to decide it's worth saying. And the fact that you're nervous about it? That's usually a sign it matters. The ideas that don't scare you a little probably aren't big enough."
+      },
+      "bridge": {
+        "en": "So how do you take a big idea and turn it into sixty seconds of clarity?"
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='-15' r='20' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.4'/><circle cx='0' cy='-15' r='8' fill='#b45309' opacity='0.15'/><text x='0' y='-12' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>idea</text><path d='M0,5 L0,35' stroke='#1e3a5f' stroke-width='1.5' stroke-dasharray='4,4' opacity='0.3'/><rect x='-25' y='35' width='50' height='20' rx='4' fill='#1e3a5f' opacity='0.06'/><text x='0' y='49' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>never said</text><text x='-30' y='-5' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.4'>\"nobody will care\"</text><text x='25' y='-25' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.4'>\"it's stupid\"</text></g><text x='170' y='175' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>the gap between thinking and saying</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The 60-Second Elevator Pitch"
+      },
+      "quote": {
+        "en": "If you can't explain it in 60 seconds, you don't understand it well enough."
+      },
+      "attribution": {
+        "en": "pitch wisdom"
+      },
+      "body": {
+        "en": "An elevator pitch is your idea compressed into sixty seconds. Not because people don't care -- but because attention is earned in the first minute. If you earn it, you'll get more time.\n\nHere's the structure: Who you are (5 seconds). What the problem is (15 seconds). What your solution is (20 seconds). What you're asking for (15 seconds). A closing hook (5 seconds).\n\n'I'm Maya, president of the environmental club. Our school produces 200 pounds of food waste every week. We want to start a composting program with three bins in the cafeteria. We need $300 for bins and a faculty advisor. This could make us the first green-certified school in the district.'\n\nThat's it. Sixty seconds. Clear, specific, compelling."
+      },
+      "bridge": {
+        "en": "That structure works for quick pitches. But for bigger asks, you need a deeper framework..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,50)'><rect x='-120' y='0' width='240' height='120' rx='10' fill='#1e3a5f' opacity='0.05'/><rect x='-110' y='10' width='50' height='22' rx='4' fill='#1e3a5f' opacity='0.15'/><text x='-85' y='25' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia'>who</text><text x='-55' y='25' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>5s</text><rect x='-110' y='37' width='100' height='22' rx='4' fill='#b45309' opacity='0.15'/><text x='-60' y='52' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>problem</text><text x='-5' y='52' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.4'>15s</text><rect x='-110' y='64' width='120' height='22' rx='4' fill='#b45309' opacity='0.2'/><text x='-50' y='79' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' font-weight='bold'>solution</text><text x='15' y='79' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.5'>20s</text><rect x='-110' y='91' width='90' height='22' rx='4' fill='#1e3a5f' opacity='0.15'/><text x='-65' y='106' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia'>ask + hook</text><text x='-15' y='106' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>20s</text></g><text x='170' y='195' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>sixty seconds of clarity</text></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Problem, Solution, Ask"
+      },
+      "quote": {
+        "en": "People don't buy what you do. They buy why you do it."
+      },
+      "attribution": {
+        "en": "Simon Sinek"
+      },
+      "body": {
+        "en": "For bigger pitches -- to a principal, a parent, an application committee -- you need the Problem-Solution-Ask framework.\n\nProblem: describe the pain point. Make them feel it. 'Forty percent of students say they have no creative outlet at school. Last year, three students transferred specifically because we lacked an arts program.'\n\nSolution: present your idea as the answer. Be specific. 'A student-run arts collective that meets twice a week, uses existing classroom space, and costs less than $500 to launch.'\n\nAsk: state exactly what you need from them. 'I'm requesting permission to use Room 204 on Tuesdays and Thursdays, and a one-time budget of $450 for supplies.'\n\nNotice what you're not doing: you're not saying 'it would be really cool if maybe...' You're presenting a problem, offering a solution, and making a clear ask. That's a pitch."
+      },
+      "bridge": {
+        "en": "But even the best pitch fails if you don't know your audience..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,45)'><rect x='-130' y='10' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.9'/><text x='-90' y='30' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>PROBLEM</text><text x='-90' y='45' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>make them feel it</text><rect x='-40' y='10' width='80' height='50' rx='8' fill='#b45309' opacity='0.9'/><text x='0' y='30' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>SOLUTION</text><text x='0' y='45' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>be specific</text><rect x='50' y='10' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.9'/><text x='90' y='30' text-anchor='middle' font-size='10' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>ASK</text><text x='90' y='45' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>state what you need</text><line x1='-50' y1='35' x2='-40' y2='35' stroke='#b45309' stroke-width='2' stroke-linecap='round'/><line x1='40' y1='35' x2='50' y2='35' stroke='#b45309' stroke-width='2' stroke-linecap='round'/></g><text x='170' y='155' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>not \"it would be cool if...\" -- a real pitch</text></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Read Your Audience"
+      },
+      "quote": {
+        "en": "Know your audience. It will change everything about how you speak."
+      },
+      "attribution": {
+        "en": "communication principle"
+      },
+      "body": {
+        "en": "The same idea needs different pitches for different people. What they care about determines how you frame it.\n\nPitching to a principal? They care about student outcomes, reputation, and budget. Frame your idea around those. 'This program improves student engagement and costs less than one textbook order.'\n\nPitching to parents? They care about safety, time, and your growth. 'This program meets during school hours, is supervised by a teacher, and builds skills colleges look for.'\n\nPitching to peers? They care about what's fun, fair, and worth their time. 'We meet twice a week, everyone gets a voice, and we're building something nobody else has.'\n\nSame idea, three different frames. The pitch isn't about what you think is important. It's about what they think is important."
+      },
+      "bridge": {
+        "en": "Now let's zoom in on the most critical moment of any pitch..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,70)'><circle cx='-55' cy='0' r='28' fill='#1e3a5f' opacity='0.08'/><text x='-55' y='-5' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia'>principal</text><text x='-55' y='7' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>outcomes</text><text x='-55' y='17' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>budget</text><circle cx='0' cy='0' r='28' fill='#b45309' opacity='0.12'/><text x='0' y='-5' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>parents</text><text x='0' y='7' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.5'>safety</text><text x='0' y='17' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.4'>growth</text><circle cx='55' cy='0' r='28' fill='#1e3a5f' opacity='0.08'/><text x='55' y='-5' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia'>peers</text><text x='55' y='7' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>fun</text><text x='55' y='17' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>fairness</text></g><text x='170' y='170' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>same idea, different frame</text></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The First 10 Seconds"
+      },
+      "quote": {
+        "en": "You had me at hello."
+      },
+      "attribution": {
+        "en": "Jerry Maguire"
+      },
+      "body": {
+        "en": "Your audience decides whether to keep listening in the first ten seconds. Not ten minutes. Ten seconds. So your opening has to earn those next fifty.\n\nStart with a surprising fact: 'Our school throws away 200 pounds of food every single week.' Start with a question: 'What if I told you we could become the first green-certified school in the district?' Start with a story: 'Last month, a student told me she had nowhere to go after school where she felt creative.'\n\nDo NOT start with: 'So, um, I had this idea...' or 'Hi, my name is... and I was thinking maybe...' Those openings signal uncertainty. Your hook should signal: I have something important. Listen."
+      },
+      "bridge": {
+        "en": "You delivered the pitch. But what if they say no?"
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Surprising Fact"
+          },
+          "body": {
+            "en": "Lead with a number or statistic that makes them stop. '200 pounds of food waste.' '40% of students have no outlet.' Data gets attention."
+          }
+        },
+        {
+          "title": {
+            "en": "A Question"
+          },
+          "body": {
+            "en": "'What if we could...?' opens a door in the listener's mind. They start imagining the possibility before you even explain it."
+          }
+        },
+        {
+          "title": {
+            "en": "A Story"
+          },
+          "body": {
+            "en": "One person's experience makes abstract problems real. 'Last month, a student told me...' Now it's not a statistic -- it's a person."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,80)'><rect x='-80' y='-30' width='160' height='18' rx='4' fill='#b45309' opacity='0.3'/><text x='0' y='-17' text-anchor='middle' font-size='8' fill='#b45309' font-family='Georgia' font-weight='bold'>FIRST 10 SECONDS</text><rect x='-80' y='-5' width='160' height='55' rx='8' fill='#1e3a5f' opacity='0.05'/><text x='-70' y='14' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>remaining 50 seconds</text><path d='M0,-12 L0,-5' stroke='#b45309' stroke-width='2' stroke-linecap='round'/><text x='0' y='40' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>earn the rest</text></g></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Handling \"No\" and \"Not Yet\""
+      },
+      "quote": {
+        "en": "Every great idea was once a rejected idea."
+      },
+      "attribution": {
+        "en": "innovation wisdom"
+      },
+      "body": {
+        "en": "Not every pitch gets a yes. And that's okay -- because 'no' and 'not yet' are two very different things.\n\n'No' means: the idea doesn't work right now, or for this person. Don't argue. Say: 'Thank you for hearing me out. Can I ask what would need to change for this to work?' That question turns rejection into research.\n\n'Not yet' means: the idea has potential, but it needs more. 'I like the direction. Come back with a budget.' That's not rejection -- that's an invitation. Go build the budget. Come back stronger.\n\nThe worst thing you can do is take a 'no' personally and never pitch again. The second worst thing is hearing a 'not yet' and giving up. Most great ideas took multiple pitches. J.K. Rowling was rejected twelve times. Twelve. Pitch thirteen was Harry Potter."
+      },
+      "bridge": {
+        "en": "Let's practice with scenarios you'll actually face..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,80)'><rect x='-90' y='-20' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.12'/><text x='-50' y='0' text-anchor='middle' font-size='12' fill='#1e3a5f' font-family='Georgia'>no</text><text x='-50' y='16' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>\"what would need</text><text x='-50' y='24' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>to change?\"</text><rect x='10' y='-20' width='80' height='50' rx='8' fill='#b45309' opacity='0.2'/><text x='50' y='0' text-anchor='middle' font-size='10' fill='#b45309' font-family='Georgia' font-weight='bold'>not yet</text><text x='50' y='16' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.6'>\"come back</text><text x='50' y='24' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.6'>stronger\"</text></g><text x='170' y='170' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>rejection is research, not a verdict</text></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Real Teen Pitch Scenarios"
+      },
+      "quote": {
+        "en": "The best way to predict the future is to create it."
+      },
+      "attribution": {
+        "en": "Peter Drucker"
+      },
+      "body": {
+        "en": "Let's make this concrete with three scenarios you might actually face.\n\nPitching a club to your principal: 'Ms. Johnson, 35 students have signed a petition for an environmental club. We have a faculty sponsor, a meeting schedule, and a plan to reduce cafeteria waste by 40%. We need approval and access to Room 204 on Wednesdays.'\n\nAsking parents for something big: 'I've been researching a summer coding program at Stanford. It's three weeks, costs $2,800, and alumni have a 90% college acceptance rate in CS. I can cover $500 from savings. Can we talk about how to make the rest work?'\n\nApplying to a program: 'I'm applying because I've spent two years building exactly the skills this program develops. Here's what I'll bring, and here's what I hope to learn.'\n\nEach pitch follows the same bones: problem, solution, ask."
+      },
+      "bridge": {
+        "en": "Now let me give you a tool that makes any pitch easier to prepare..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><rect x='40' y='20' width='260' height='165' rx='10' fill='#1e3a5f' opacity='0.06'/><rect x='45' y='25' width='250' height='155' rx='8' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='6,4' opacity='0.5'/><text x='170' y='48' text-anchor='middle' font-size='10' fill='#1e3a5f' font-family='Georgia' font-weight='bold'>SCENARIO CARDS</text><line x1='80' y1='55' x2='260' y2='55' stroke='#1e3a5f' stroke-width='0.5' opacity='0.3'/><g transform='translate(170,100)'><rect x='-80' y='-25' width='50' height='40' rx='5' fill='#b45309' opacity='0.15'/><text x='-55' y='-8' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>new club</text><text x='-55' y='4' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.6'>to principal</text><rect x='-22' y='-25' width='50' height='40' rx='5' fill='#1e3a5f' opacity='0.1'/><text x='3' y='-8' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia'>big ask</text><text x='3' y='4' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>to parents</text><rect x='35' y='-25' width='50' height='40' rx='5' fill='#b45309' opacity='0.15'/><text x='60' y='-8' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>program</text><text x='60' y='4' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.6'>application</text></g></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The One-Page Pitch Template"
+      },
+      "quote": {
+        "en": "Simplicity is the ultimate sophistication."
+      },
+      "attribution": {
+        "en": "Leonardo da Vinci"
+      },
+      "body": {
+        "en": "Before you pitch out loud, write it down. One page. Five sections.\n\nThe Problem: 2-3 sentences on why this matters. Use data if you have it.\n\nThe Solution: your idea in concrete terms. What, when, where, how.\n\nThe Cost: what resources you need. Be specific -- money, time, space, people.\n\nThe Benefit: what the audience gains. Tie it to what they care about.\n\nThe Ask: one clear sentence. 'I'm requesting...' or 'I need your approval for...'\n\nThis one-page document does double duty: it's your preparation tool AND your leave-behind. When you hand someone a one-page pitch after speaking, you look more prepared than 99% of people they talk to. That's the advantage."
+      },
+      "bridge": {
+        "en": "You have the template. Now let's practice..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "The Problem"
+          },
+          "body": {
+            "en": "2-3 sentences. Why does this matter? Use a fact or a story. Make the reader feel the gap between what is and what could be."
+          }
+        },
+        {
+          "title": {
+            "en": "The Solution"
+          },
+          "body": {
+            "en": "Your idea in concrete terms. What will happen, when, where, and how. No vague 'it would be cool if...' language."
+          }
+        },
+        {
+          "title": {
+            "en": "The Ask"
+          },
+          "body": {
+            "en": "One sentence. 'I'm requesting approval for...' or 'I need $X and access to Y.' Clear, specific, actionable."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,40)'><rect x='-60' y='0' width='120' height='145' rx='8' fill='#1e3a5f' opacity='0.05'/><rect x='-55' y='5' width='110' height='135' rx='6' fill='none' stroke='#b45309' stroke-width='1' opacity='0.3'/><rect x='-45' y='12' width='90' height='18' rx='3' fill='#b45309' opacity='0.12'/><text x='0' y='25' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>THE PROBLEM</text><rect x='-45' y='35' width='90' height='18' rx='3' fill='#1e3a5f' opacity='0.06'/><text x='0' y='48' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>THE SOLUTION</text><rect x='-45' y='58' width='90' height='18' rx='3' fill='#1e3a5f' opacity='0.06'/><text x='0' y='71' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>THE COST</text><rect x='-45' y='81' width='90' height='18' rx='3' fill='#1e3a5f' opacity='0.06'/><text x='0' y='94' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>THE BENEFIT</text><rect x='-45' y='104' width='90' height='22' rx='3' fill='#b45309' opacity='0.15'/><text x='0' y='119' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' font-weight='bold'>THE ASK</text></g></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Your Ideas Deserve to Be Heard"
+      },
+      "quote": {
+        "en": "The people who are crazy enough to think they can change the world are the ones who do."
+      },
+      "attribution": {
+        "en": "Steve Jobs"
+      },
+      "body": {
+        "en": "You have ideas. Good ones. The kind that could change your school, your community, your trajectory. The only question is whether you'll say them out loud.\n\nYou now have the tools: the elevator pitch for quick moments, Problem-Solution-Ask for bigger ones, audience reading to frame it right, hooks to earn attention, and grace to handle rejection. You have the one-page template. You have practice scenarios.\n\nAll that's left is you. Standing up, opening your mouth, and saying the thing you've been thinking. It doesn't have to be perfect. It has to be said.\n\nThis week's challenge: pick one idea you've been sitting on. Write a one-page pitch. Practice it in the mirror. Then pitch it to one real person -- a friend, a sibling, a teacher. Get the idea out of your head and into the world. That's where ideas come alive."
+      },
+      "bridge": {
+        "en": "What if? Those two words change everything. Go say them."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "This Week's Challenge"
+          },
+          "body": {
+            "en": "Pick one idea. Write the one-page pitch. Practice in the mirror for 60 seconds. Then pitch it to one real person. Get it out of your head."
+          }
+        },
+        {
+          "title": {
+            "en": "Practice Ladder"
+          },
+          "body": {
+            "en": "Mirror first. Then a friend. Then a family member. Then the real audience. Each rung builds your confidence and refines your pitch."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Identity"
+          },
+          "body": {
+            "en": "I am someone whose ideas get heard. Not because I'm the loudest, but because I prepare, I pitch with clarity, and I don't let 'no' stop me."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='55' fill='none' stroke='#b45309' stroke-width='2' opacity='0.25'/><circle cx='0' cy='0' r='40' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='0' cy='0' r='22' fill='#b45309' opacity='0.12'/><circle cx='0' cy='-8' r='12' fill='none' stroke='#b45309' stroke-width='2' opacity='0.6'/><line x1='0' y1='-20' x2='0' y2='-28' stroke='#b45309' stroke-width='2' stroke-linecap='round' opacity='0.5'/><line x1='-6' y1='-25' x2='0' y2='-32' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' opacity='0.4'/><line x1='6' y1='-25' x2='0' y2='-32' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' opacity='0.4'/><g fill='#b45309' opacity='0.35'><circle cx='0' cy='-58' r='2.5'/><circle cx='40' cy='-40' r='2'/><circle cx='-40' cy='-40' r='2'/><circle cx='55' cy='5' r='2'/><circle cx='-55' cy='5' r='2'/><circle cx='40' cy='40' r='2'/><circle cx='-40' cy='40' r='2'/><circle cx='0' cy='58' r='2.5'/></g></g><text x='170' y='195' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>your ideas deserve to be heard</text></svg>"
+    }
+  ]
+}

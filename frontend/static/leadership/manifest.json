@@ -1,0 +1,212 @@
+{
+  "decks": [
+    {
+      "slug": "own-the-room",
+      "coverImage": "/leadership/own-the-room-cover.webp",
+      "title": {
+        "en": "Own the Room"
+      },
+      "description": {
+        "en": "First presentation skills — from shaky hands to standing ovations."
+      },
+      "publishedAt": "2026-03-08T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "ask-for-what-you-want",
+      "coverImage": "/leadership/ask-for-what-you-want-cover.webp",
+      "title": {
+        "en": "Ask for What You Want"
+      },
+      "description": {
+        "en": "The assertiveness playbook — from silence to confident asks."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "lead-the-room-youre-in",
+      "coverImage": "/leadership/lead-the-room-youre-in-cover.webp",
+      "title": {
+        "en": "Lead the Room You're In"
+      },
+      "description": {
+        "en": "Run meetings that matter — no title required."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "build-your-argument",
+      "coverImage": "/leadership/build-your-argument-cover.webp",
+      "title": {
+        "en": "Build Your Argument"
+      },
+      "description": {
+        "en": "Structured persuasion — from opinions to airtight cases."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-confidence-ladder",
+      "coverImage": "/leadership/the-confidence-ladder-cover.webp",
+      "title": {
+        "en": "The Confidence Ladder"
+      },
+      "description": {
+        "en": "Build confidence one rung at a time — from comfort zone to growth zone."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "write-like-you-mean-it",
+      "coverImage": "/leadership/write-like-you-mean-it-cover.webp",
+      "title": {
+        "en": "Write Like You Mean It"
+      },
+      "description": {
+        "en": "Professional email skills — from subject line to sign-off."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "your-quiet-superpower",
+      "coverImage": "/leadership/your-quiet-superpower-cover.webp",
+      "title": {
+        "en": "Your Quiet Superpower"
+      },
+      "description": {
+        "en": "Introvert leadership — why the quiet ones change the world."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "keep-your-cool",
+      "coverImage": "/leadership/keep-your-cool-cover.webp",
+      "title": {
+        "en": "Keep Your Cool"
+      },
+      "description": {
+        "en": "Composure under pressure — the skill that wins every room."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "pitch-your-big-idea",
+      "coverImage": "/leadership/pitch-your-big-idea-cover.webp",
+      "title": {
+        "en": "Pitch Your Big Idea"
+      },
+      "description": {
+        "en": "Turn ideas into action — the pitch framework for any audience."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "feedback-is-a-gift",
+      "coverImage": "/leadership/feedback-is-a-gift-cover.webp",
+      "title": {
+        "en": "Feedback Is a Gift"
+      },
+      "description": {
+        "en": "Give and receive feedback that actually helps — no sugar-coating needed."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "run-the-project",
+      "coverImage": "/leadership/run-the-project-cover.webp",
+      "title": {
+        "en": "Run the Project"
+      },
+      "description": {
+        "en": "From group project chaos to shipped results — the execution playbook."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "win-the-room-not-the-fight",
+      "coverImage": "/leadership/win-the-room-not-the-fight-cover.webp",
+      "title": {
+        "en": "Win the Room, Not the Fight"
+      },
+      "description": {
+        "en": "Persuasion that works — move people by understanding them, not overpowering them."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "navigate-the-hard-conversation",
+      "coverImage": "/leadership/navigate-the-hard-conversation-cover.webp",
+      "title": {
+        "en": "Navigate the Hard Conversation"
+      },
+      "description": {
+        "en": "Say the hard thing without breaking the relationship — the DEAR framework for tough talks."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    }
+  ]
+}

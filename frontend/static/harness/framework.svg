@@ -1,0 +1,87 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="600" fill="#f8f9fa"/>
+
+  <!-- Title -->
+  <text x="600" y="40" font-size="32" font-weight="600" text-anchor="middle" fill="#1a3a52">
+    Decision Framework
+  </text>
+
+  <!-- Defs for arrows -->
+  <defs>
+    <marker id="decisionArrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#1a3a52" opacity="0.6"/>
+    </marker>
+  </defs>
+
+  <!-- Root decision node -->
+  <rect x="520" y="80" width="160" height="80" fill="#0d9488" opacity="0.15" stroke="#0d9488" stroke-width="2" rx="4"/>
+  <text x="600" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="#1a3a52">Task Independent?</text>
+  <text x="600" y="135" font-size="12" text-anchor="middle" fill="#666">(No dependencies)</text>
+
+  <!-- Line from root to level 2 -->
+  <!-- Left path (NO) -->
+  <path d="M 520 160 L 350 220" stroke="#1a3a52" stroke-width="2" opacity="0.6" marker-end="url(#decisionArrow)"/>
+  <text x="420" y="185" font-size="11" font-weight="600" fill="#d97706">NO</text>
+
+  <!-- Right path (YES) -->
+  <path d="M 680 160 L 850 220" stroke="#1a3a52" stroke-width="2" opacity="0.6" marker-end="url(#decisionArrow)"/>
+  <text x="800" y="185" font-size="11" font-weight="600" fill="#0d9488">YES</text>
+
+  <!-- Left decision: Communication Needs -->
+  <rect x="270" y="220" width="160" height="80" fill="#d97706" opacity="0.15" stroke="#d97706" stroke-width="2" rx="4"/>
+  <text x="350" y="255" font-size="13" font-weight="600" text-anchor="middle" fill="#1a3a52">Rich Communication?</text>
+  <text x="350" y="275" font-size="12" text-anchor="middle" fill="#666">(Shared state)</text>
+
+  <!-- Right decision: Iteration -->
+  <rect x="770" y="220" width="160" height="80" fill="#0d9488" opacity="0.15" stroke="#0d9488" stroke-width="2" rx="4"/>
+  <text x="850" y="255" font-size="13" font-weight="600" text-anchor="middle" fill="#1a3a52">Many Iterations?</text>
+  <text x="850" y="275" font-size="12" text-anchor="middle" fill="#666">(Feedback loops)</text>
+
+  <!-- Paths from left decision -->
+  <!-- Left-Left (NO) -->
+  <path d="M 270 300 L 180 360" stroke="#1a3a52" stroke-width="2" opacity="0.6" marker-end="url(#decisionArrow)"/>
+  <text x="215" y="330" font-size="11" font-weight="600" fill="#d97706">NO</text>
+
+  <!-- Left-Right (YES) -->
+  <path d="M 430 300 L 520 360" stroke="#1a3a52" stroke-width="2" opacity="0.6" marker-end="url(#decisionArrow)"/>
+  <text x="480" y="330" font-size="11" font-weight="600" fill="#0d9488">YES</text>
+
+  <!-- Paths from right decision -->
+  <!-- Right-Left (NO) -->
+  <path d="M 770 300 L 680 360" stroke="#1a3a52" stroke-width="2" opacity="0.6" marker-end="url(#decisionArrow)"/>
+  <text x="715" y="330" font-size="11" font-weight="600" fill="#d97706">NO</text>
+
+  <!-- Right-Right (YES) -->
+  <path d="M 930 300 L 1020 360" stroke="#1a3a52" stroke-width="2" opacity="0.6" marker-end="url(#decisionArrow)"/>
+  <text x="985" y="330" font-size="11" font-weight="600" fill="#0d9488">YES</text>
+
+  <!-- Outcome boxes -->
+  <!-- Bottom-left outcome -->
+  <rect x="100" y="360" width="160" height="100" fill="#0d9488" opacity="0.9" stroke="#0d9488" stroke-width="2" rx="4"/>
+  <text x="180" y="390" font-size="16" font-weight="700" text-anchor="middle" fill="white">AGENTS</text>
+  <text x="180" y="415" font-size="11" text-anchor="middle" fill="white">Independent parallel</text>
+  <text x="180" y="430" font-size="11" text-anchor="middle" fill="white">execution with</text>
+  <text x="180" y="445" font-size="11" text-anchor="middle" fill="white">minimal coordination</text>
+
+  <!-- Center-left outcome -->
+  <rect x="440" y="360" width="160" height="100" fill="#d97706" opacity="0.9" stroke="#d97706" stroke-width="2" rx="4"/>
+  <text x="520" y="390" font-size="16" font-weight="700" text-anchor="middle" fill="white">TEAMS</text>
+  <text x="520" y="415" font-size="11" text-anchor="middle" fill="white">Coordinated specialists</text>
+  <text x="520" y="430" font-size="11" text-anchor="middle" fill="white">with task queue &amp;</text>
+  <text x="520" y="445" font-size="11" text-anchor="middle" fill="white">message passing</text>
+
+  <!-- Center-right outcome -->
+  <rect x="600" y="360" width="160" height="100" fill="#0d9488" opacity="0.9" stroke="#0d9488" stroke-width="2" rx="4"/>
+  <text x="680" y="390" font-size="16" font-weight="700" text-anchor="middle" fill="white">AGENTS</text>
+  <text x="680" y="415" font-size="11" text-anchor="middle" fill="white">Map-reduce pattern</text>
+  <text x="680" y="430" font-size="11" text-anchor="middle" fill="white">with simple result</text>
+  <text x="680" y="445" font-size="11" text-anchor="middle" fill="white">aggregation</text>
+
+  <!-- Bottom-right outcome -->
+  <rect x="940" y="360" width="160" height="100" fill="#d97706" opacity="0.9" stroke="#d97706" stroke-width="2" rx="4"/>
+  <text x="1020" y="390" font-size="16" font-weight="700" text-anchor="middle" fill="white">TEAMS</text>
+  <text x="1020" y="415" font-size="11" text-anchor="middle" fill="white">Full team with</text>
+  <text x="1020" y="430" font-size="11" text-anchor="middle" fill="white">iterative feedback,</text>
+  <text x="1020" y="445" font-size="11" text-anchor="middle" fill="white">refinement cycles</text>
+</svg>

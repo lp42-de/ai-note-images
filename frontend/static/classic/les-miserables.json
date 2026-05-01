@@ -1,0 +1,75 @@
+{
+  "slug": "les-miserables",
+  "title": {
+    "en": "Les Misérables",
+    "zh": "悲惨世界",
+    "es": "Los Miserables"
+  },
+  "author": "Victor Hugo",
+  "coverImage": "/classic/les-miserables/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Jean Valjean",
+        "zh": "冀阿让",
+        "es": "Jean Valjean"
+      },
+      "coverImage": "/classic/les-miserables/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/les-miserables/art/ch1-s1.webp",
+          "text": {
+            "en": "Jean Valjean spent 19 years in prison for stealing a LOAF OF BREAD. When he gets out, nobody will help him. He’s an outcast. Then a bishop takes him in, feeds him, gives him a bed. Valjean steals the bishop’s silver and runs. When police catch him, the bishop says: ‘I GAVE those to him. And here, take these candlesticks too.’",
+            "zh": "冀阿让因为偷了一条面包在监狱待了19年。出来后没人愿意帮他。他是一个被社会抛弃的人。然后一个主教收留了他，给他吃的住的。冀阿让偷了主教的银器跑了。警察抓住他时，主教说：‘是我送给他的。这对烛台也拿去吧。’",
+            "es": "Jean Valjean pasó 19 años en prisión por robar un PAN. Cuando sale, nadie lo ayuda. Es un paria. Entonces un obispo lo acoge, le da comida y cama. Valjean roba la plata del obispo y huye. Cuando la policía lo atrapa, el obispo dice: ‘Yo se los DI. Y aquí, llévate estos candelabros también.’"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/les-miserables/art/ch1-s2.webp",
+          "text": {
+            "en": "That act of grace transforms Valjean. He reinvents himself, becomes a factory owner, a mayor, a man who helps everyone around him. But Inspector Javert pursues him relentlessly — because the law says once a criminal, always a criminal. The central question: can people change? Valjean’s entire life is the answer: YES.",
+            "zh": "这个恩典改变了冀阿让。他重新做人，成为工厂主、市长、一个帮助身边所有人的人。但沙威探长死追不放——因为法律说一日为贼终身为贼。核心问题：人能改变吗？冀阿让的一生就是答案：能。",
+            "es": "Ese acto de gracia transforma a Valjean. Se reinventa, se convierte en dueño de fábrica, alcalde, un hombre que ayuda a todos. Pero el Inspector Javert lo persigue sin descanso — porque la ley dice una vez criminal, siempre criminal. La pregunta central: ¿puede la gente cambiar? La vida entera de Valjean es la respuesta: SÍ."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Barricade",
+        "zh": "街垒",
+        "es": "La barricada"
+      },
+      "coverImage": "/classic/les-miserables/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/les-miserables/art/ch2-s1.webp",
+          "text": {
+            "en": "Paris, 1832. Students build barricades to fight for freedom. Among them is Marius, who’s in love with Cosette — Valjean’s adopted daughter. The barricade falls. People die. But Valjean carries the wounded Marius through the SEWERS of Paris to save him. Through literal filth, for love.",
+            "zh": "巴黎，1832年。学生们筑起街垒为自由而战。其中有马吕斯，他爱上了珂赛特——冀阿让的养女。街垒倒了。有人死了。但冀阿让背着受伤的马吕斯穿过巴黎的下水道救了他。穿过实实在在的污秽，为了爱。",
+            "es": "París, 1832. Estudiantes construyen barricadas para luchar por la libertad. Entre ellos está Marius, enamorado de Cosette — la hija adoptiva de Valjean. La barricada cae. Gente muere. Pero Valjean carga al herido Marius a través de las ALCANTARILLAS de París para salvarlo. A través de inmundicia literal, por amor."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/les-miserables/art/ch2-s2.webp",
+          "text": {
+            "en": "Valjean dies in peace, holding the bishop’s candlesticks. The candles are still burning. His whole life was a journey from darkness to light. Hugo wrote this to say: mercy is stronger than law. Love is stronger than justice. And one act of grace can change the entire world.",
+            "zh": "冀阿让平静地死去，手里握着主教的烛台。蜡烛还在燃烧。他的一生是从黑暗到光明的旅程。雨果写这本书是为了说：慈悲比法律强大。爱比正义强大。一个恩典能改变整个世界。",
+            "es": "Valjean muere en paz, sosteniendo los candelabros del obispo. Las velas aún arden. Toda su vida fue un viaje de la oscuridad a la luz. Hugo escribió esto para decir: la misericordia es más fuerte que la ley. El amor es más fuerte que la justicia. Y un acto de gracia puede cambiar el mundo entero."
+          }
+        }
+      ]
+    }
+  ]
+}

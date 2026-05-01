@@ -1,0 +1,104 @@
+{
+  "slug": "jane-eyre",
+  "title": {
+    "en": "Jane Eyre",
+    "zh": "简·爱",
+    "es": "Jane Eyre"
+  },
+  "author": "Charlotte Brontë",
+  "coverImage": "/classic/jane-eyre/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Orphan",
+        "zh": "孤儿",
+        "es": "La huérfana"
+      },
+      "coverImage": "/classic/jane-eyre/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/jane-eyre/art/ch1-s1.webp",
+          "text": {
+            "en": "Jane Eyre is an orphan raised by an aunt who HATES her. She’s locked in the Red Room as punishment, sent to a charity school where girls freeze and starve, and told she’s worthless at every turn. But Jane has fire inside her that nobody can extinguish.",
+            "zh": "简·爱是一个孤儿，被一个恨她的姑妈抚养。她被关在红房子里受罚，被送到慈善学校受冻挖饿，被告知自己一文不值。但简内心有一团火，谁也浇不灭。",
+            "es": "Jane Eyre es huérfana criada por una tía que la ODIA. La encierran en el Cuarto Rojo como castigo, la envían a una escuela de caridad donde las niñas pasan frío y hambre, y le dicen que no vale nada. Pero Jane tiene un fuego interior que nadie puede extinguir."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/jane-eyre/art/ch1-s2.webp",
+          "text": {
+            "en": "She grows up and becomes a governess at Thornfield Hall, where she meets Mr. Rochester — dark, brooding, sharp-tongued. They are intellectual equals. He’s the first person who treats her like a person, not a servant. And their conversations are ELECTRIC.",
+            "zh": "她长大后成为桑菲尔庄园的家庭教师，遇到了罗切斯特先生——深沉、忧郁、言辞犬利。他们智力上旗鼓相当。他是第一个把她当人而不是仆人的人。他们的对话电力十足。",
+            "es": "Crece y se convierte en institutriz en Thornfield Hall, donde conoce al señor Rochester — oscuro, taciturno, lengua afilada. Son iguales intelectuales. Es la primera persona que la trata como persona, no como sirvienta. Y sus conversaciones son ELÉCTRICAS."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Secret in the Attic",
+        "zh": "阁楼的秘密",
+        "es": "El secreto del ático"
+      },
+      "coverImage": "/classic/jane-eyre/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/jane-eyre/art/ch2-s1.webp",
+          "text": {
+            "en": "Rochester proposes and Jane says yes. But at the wedding — AT THE ACTUAL ALTAR — someone reveals Rochester’s secret: he already has a wife. Bertha Mason, locked in the attic of Thornfield Hall. Alive. Mad. And Rochester kept her hidden.",
+            "zh": "罗切斯特求婚了，简答应了。但在婚礼上——就在圣坛前——有人揭露了罗切斯特的秘密：他已经有妻子了。伯萨·梅森，被锁在桑菲尔庄园的阁楼里。活着的。疑了的。罗切斯特一直藏着她。",
+            "es": "Rochester se propone y Jane dice que sí. Pero en la boda — EN EL ALTAR — alguien revela el secreto de Rochester: ya tiene esposa. Bertha Mason, encerrada en el ático de Thornfield. Viva. Loca. Y Rochester la mantuvo escondida."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/jane-eyre/art/ch2-s2.webp",
+          "text": {
+            "en": "Jane’s heart shatters. Rochester begs her to stay — he loves her, truly. But Jane refuses. Not because she doesn’t love him. Because she loves HERSELF more. She will not be someone’s secret. She will not compromise her integrity for any man, no matter how much it hurts.",
+            "zh": "简的心碎了。罗切斯特求她留下——他真的爱她。但简拒绝了。不是因为她不爱他。而是因为她更爱自己。她不会做任何人的秘密。她不会为任何男人牺牲自己的尊严，无论多痛。",
+            "es": "El corazón de Jane se rompe. Rochester le suplica que se quede — la ama de verdad. Pero Jane se niega. No porque no lo ame. Porque se ama a SÍ MISMA más. No será el secreto de nadie. No comprometerá su integridad por ningún hombre, sin importar cuánto duela."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Equals at Last",
+        "zh": "终于平等",
+        "es": "Iguales al fin"
+      },
+      "coverImage": "/classic/jane-eyre/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/jane-eyre/art/ch3-s1.webp",
+          "text": {
+            "en": "Jane leaves and nearly dies on the moors. She’s taken in by strangers, inherits money from a relative, becomes independent. She goes back to Thornfield and finds it burned down. Bertha set fire to it and died. Rochester survived but lost his sight and a hand.",
+            "zh": "简离开了，差点死在荒野上。被陌生人收留，继承了亲戚的财产，变得独立。她回到桑菲尔庄园发现它烧毁了。伯萨放火烧的，她死了。罗切斯特活了下来，但失明了，还失去了一只手。",
+            "es": "Jane se va y casi muere en los páramos. La recogen extraños, hereda dinero de un pariente, se vuelve independiente. Vuelve a Thornfield y lo encuentra quemado. Bertha le prendió fuego y murió. Rochester sobrevivió pero perdió la vista y una mano."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/jane-eyre/art/ch3-s2.webp",
+          "text": {
+            "en": "Now JANE has the money and Rochester has nothing. She returns to him not as a dependent but as an EQUAL. ‘Reader, I married him.’ Four words. The most satisfying line in all of English literature. Because Jane didn’t just find love. She found herself first. And THAT is why this book is immortal.",
+            "zh": "现在简有钱了，罗切斯特什么都没有。她回到他身边不是作为依附而是作为平等的人。‘读者，我嫁给了他。’四个字。整个英国文学史上最爽的一句话。因为简不只是找到了爱。她先找到了自己。这就是这本书不朽的原因。",
+            "es": "Ahora JANE tiene el dinero y Rochester no tiene nada. Regresa a él no como dependiente sino como IGUAL. ‘Lector, me casé con él.’ Cuatro palabras. La línea más satisfactoria de toda la literatura inglesa. Porque Jane no solo encontró amor. Se encontró a sí misma primero. Y POR ESO este libro es inmortal."
+          }
+        }
+      ]
+    }
+  ]
+}

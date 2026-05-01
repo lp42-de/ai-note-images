@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#1a1a2e" rx="16"/>
+  <!-- 4x4 colored group grid -->
+  <g transform="translate(145,35)">
+    <rect x="0" y="0" width="80" height="50" rx="8" fill="#f9df6d"/><rect x="90" y="0" width="80" height="50" rx="8" fill="#f9df6d"/><rect x="180" y="0" width="80" height="50" rx="8" fill="#f9df6d"/><rect x="270" y="0" width="80" height="50" rx="8" fill="#f9df6d"/>
+    <rect x="0" y="60" width="80" height="50" rx="8" fill="#a0c35a"/><rect x="90" y="60" width="80" height="50" rx="8" fill="#a0c35a"/><rect x="180" y="60" width="80" height="50" rx="8" fill="#a0c35a"/><rect x="270" y="60" width="80" height="50" rx="8" fill="#a0c35a"/>
+    <rect x="0" y="120" width="80" height="50" rx="8" fill="#b0c4ef"/><rect x="90" y="120" width="80" height="50" rx="8" fill="#b0c4ef"/><rect x="180" y="120" width="80" height="50" rx="8" fill="#b0c4ef"/><rect x="270" y="120" width="80" height="50" rx="8" fill="#b0c4ef"/>
+    <rect x="0" y="180" width="80" height="50" rx="8" fill="#ba81c5"/><rect x="90" y="180" width="80" height="50" rx="8" fill="#ba81c5"/><rect x="180" y="180" width="80" height="50" rx="8" fill="#ba81c5"/><rect x="270" y="180" width="80" height="50" rx="8" fill="#ba81c5"/>
+  </g>
+  <text x="320" y="310" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="800" fill="white">CONNECTIONS</text>
+  <text x="320" y="338" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#888">Find what they have in common</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#0a0a2e"/>
+      <stop offset="100%" stop-color="#1a0a3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)" rx="16"/>
+  <!-- Grid lines -->
+  <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+    <line x1="0" y1="60" x2="640" y2="60"/><line x1="0" y1="120" x2="640" y2="120"/>
+    <line x1="0" y1="180" x2="640" y2="180"/><line x1="0" y1="240" x2="640" y2="240"/>
+    <line x1="120" y1="0" x2="120" y2="300"/><line x1="240" y1="0" x2="240" y2="300"/>
+    <line x1="360" y1="0" x2="360" y2="300"/><line x1="480" y1="0" x2="480" y2="300"/>
+  </g>
+  <!-- Ground -->
+  <rect y="280" width="640" height="80" fill="#1a1a4a"/>
+  <line x1="0" y1="280" x2="640" y2="280" stroke="#00ffcc" stroke-width="2"/>
+  <!-- Spikes -->
+  <polygon points="300,280 320,240 340,280" fill="white"/>
+  <polygon points="340,280 360,240 380,280" fill="white"/>
+  <polygon points="460,280 480,240 500,280" fill="white"/>
+  <!-- Block -->
+  <rect x="400" y="240" width="40" height="40" fill="#1a1a5a" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <!-- Player cube with glow -->
+  <g>
+    <rect x="183" y="246" width="34" height="34" fill="#40e0d0" stroke="white" stroke-width="2" rx="2">
+      <animate attributeName="y" values="246;220;246" dur="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="193" y="256" width="14" height="14" fill="rgba(255,255,255,0.3)" rx="1">
+      <animate attributeName="y" values="256;230;256" dur="0.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- Trail particles -->
+  <rect x="170" y="270" width="4" height="4" fill="#00ffcc" opacity="0.6">
+    <animate attributeName="opacity" values="0.6;0;0.6" dur="0.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="160" y="265" width="3" height="3" fill="#00ffcc" opacity="0.4">
+    <animate attributeName="opacity" values="0.4;0;0.4" dur="0.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="155" y="272" width="3" height="3" fill="#40e0d0" opacity="0.3">
+    <animate attributeName="opacity" values="0.3;0;0.3" dur="0.6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="320" y="320" text-anchor="middle" font-family="system-ui,sans-serif" font-size="30" font-weight="800" fill="white" letter-spacing="2">GEOMETRY DASH</text>
+  <text x="320" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#00ffcc">Jump. Die. Retry.</text>
+</svg>

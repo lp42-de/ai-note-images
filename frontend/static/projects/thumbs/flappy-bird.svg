@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ec0ca"/>
+      <stop offset="100%" stop-color="#e8fcf0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)" rx="16"/>
+  <!-- Ground -->
+  <rect y="300" width="640" height="60" fill="#ded895" rx="0"/>
+  <rect y="300" width="640" height="4" fill="#c4a63c"/>
+  <!-- Pipes -->
+  <rect x="140" y="0" width="52" height="120" fill="#74bf2e" rx="4"/>
+  <rect x="134" y="110" width="64" height="24" fill="#5a9e28" rx="4"/>
+  <rect x="140" y="220" width="52" height="80" fill="#74bf2e" rx="4"/>
+  <rect x="134" y="220" width="64" height="24" fill="#5a9e28" rx="4"/>
+  <rect x="340" y="0" width="52" height="80" fill="#74bf2e" rx="4"/>
+  <rect x="334" y="70" width="64" height="24" fill="#5a9e28" rx="4"/>
+  <rect x="340" y="180" width="52" height="120" fill="#74bf2e" rx="4"/>
+  <rect x="334" y="180" width="64" height="24" fill="#5a9e28" rx="4"/>
+  <rect x="500" y="0" width="52" height="150" fill="#74bf2e" rx="4"/>
+  <rect x="494" y="140" width="64" height="24" fill="#5a9e28" rx="4"/>
+  <rect x="500" y="250" width="52" height="50" fill="#74bf2e" rx="4"/>
+  <rect x="494" y="250" width="64" height="24" fill="#5a9e28" rx="4"/>
+  <!-- Bird -->
+  <g>
+    <ellipse cx="260" cy="160" rx="20" ry="15" fill="#f8c630" stroke="#d4a017" stroke-width="1.5">
+      <animate attributeName="cy" values="160;145;160" dur="0.6s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="268" cy="155" r="5" fill="white">
+      <animate attributeName="cy" values="155;140;155" dur="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="270" cy="154" r="2.5" fill="#222">
+      <animate attributeName="cy" values="154;139;154" dur="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <polygon points="278,160 292,162 278,166" fill="#e8491d">
+      <animate attributeName="points" values="278,160 292,162 278,166;278,145 292,147 278,151;278,160 292,162 278,166" dur="0.6s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  <text x="320" y="310" text-anchor="middle" font-family="system-ui,sans-serif" font-size="32" font-weight="800" fill="white" stroke="#222" stroke-width="2" paint-order="stroke">FLAPPY BIRD</text>
+  <text x="320" y="338" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#555">Tap to flap!</text>
+</svg>

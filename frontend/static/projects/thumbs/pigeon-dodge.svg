@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde8cf"/>
+      <stop offset="60%" stop-color="#ffc7a8"/>
+      <stop offset="100%" stop-color="#8a6a9e"/>
+    </linearGradient>
+    <linearGradient id="street" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b5a4a"/>
+      <stop offset="100%" stop-color="#3a2f26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)" rx="16"/>
+
+  <!-- Distant buildings silhouette -->
+  <g opacity="0.55">
+    <rect x="0" y="140" width="80" height="120" fill="#3a3550"/>
+    <rect x="80" y="110" width="60" height="150" fill="#4a3f5e"/>
+    <rect x="140" y="130" width="70" height="130" fill="#3a3550"/>
+    <rect x="210" y="100" width="55" height="160" fill="#4a3f5e"/>
+    <rect x="265" y="125" width="80" height="135" fill="#3a3550"/>
+    <rect x="345" y="115" width="60" height="145" fill="#4a3f5e"/>
+    <rect x="405" y="135" width="70" height="125" fill="#3a3550"/>
+    <rect x="475" y="105" width="75" height="155" fill="#4a3f5e"/>
+    <rect x="550" y="130" width="90" height="130" fill="#3a3550"/>
+    <!-- Windows -->
+    <g fill="#ffd97a" opacity="0.7">
+      <rect x="20" y="170" width="6" height="8"/><rect x="35" y="170" width="6" height="8"/>
+      <rect x="95" y="140" width="6" height="8"/><rect x="110" y="140" width="6" height="8"/>
+      <rect x="225" y="135" width="6" height="8"/><rect x="240" y="135" width="6" height="8"/>
+      <rect x="285" y="160" width="6" height="8"/><rect x="300" y="160" width="6" height="8"/>
+      <rect x="420" y="165" width="6" height="8"/><rect x="435" y="165" width="6" height="8"/>
+      <rect x="495" y="140" width="6" height="8"/><rect x="510" y="140" width="6" height="8"/>
+      <rect x="565" y="155" width="6" height="8"/><rect x="585" y="155" width="6" height="8"/>
+    </g>
+  </g>
+
+  <!-- Cobblestone street -->
+  <polygon points="180,260 460,260 540,360 100,360" fill="url(#street)"/>
+  <!-- Street cobbles (simple dots pattern) -->
+  <g fill="rgba(255,255,255,0.08)">
+    <circle cx="230" cy="280" r="4"/><circle cx="280" cy="285" r="4"/><circle cx="330" cy="283" r="4"/>
+    <circle cx="380" cy="287" r="4"/><circle cx="430" cy="285" r="4"/>
+    <circle cx="210" cy="310" r="5"/><circle cx="270" cy="315" r="5"/><circle cx="340" cy="313" r="5"/>
+    <circle cx="410" cy="317" r="5"/><circle cx="470" cy="315" r="5"/>
+    <circle cx="180" cy="345" r="6"/><circle cx="260" cy="350" r="6"/><circle cx="360" cy="348" r="6"/>
+    <circle cx="450" cy="352" r="6"/><circle cx="530" cy="350" r="6"/>
+  </g>
+
+  <!-- Girl in pink dress (player) -->
+  <g transform="translate(300,238)">
+    <!-- legs -->
+    <rect x="-6" y="38" width="5" height="20" fill="#2b2118"/>
+    <rect x="1" y="38" width="5" height="20" fill="#2b2118">
+      <animate attributeName="height" values="20;14;20" dur="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- dress -->
+    <polygon points="-14,10 14,10 20,42 -20,42" fill="#ff69b4" stroke="#c93f8a" stroke-width="1.5"/>
+    <!-- body/torso top -->
+    <rect x="-9" y="0" width="18" height="14" fill="#ff8fc0"/>
+    <!-- head -->
+    <circle cx="0" cy="-8" r="10" fill="#f6d3b3" stroke="#b98a63" stroke-width="1"/>
+    <!-- hair -->
+    <path d="M -10,-10 Q -10,-20 0,-20 Q 10,-20 10,-10 L 10,-4 Q 8,-10 0,-10 Q -8,-10 -10,-4 Z" fill="#4a2c1a"/>
+    <!-- arms swinging -->
+    <rect x="-18" y="2" width="5" height="14" fill="#ff8fc0" transform="rotate(-15)">
+      <animate attributeName="transform" values="rotate(-15);rotate(15);rotate(-15)" dur="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="13" y="2" width="5" height="14" fill="#ff8fc0"/>
+  </g>
+
+  <!-- Pigeon 1 (foreground left, charging) -->
+  <g transform="translate(180,295)">
+    <ellipse cx="0" cy="0" rx="18" ry="11" fill="#6f7987"/>
+    <ellipse cx="8" cy="-4" rx="9" ry="8" fill="#8a96a4"/>
+    <circle cx="15" cy="-6" r="2" fill="#111"/>
+    <polygon points="20,-5 27,-4 20,-2" fill="#f5a623"/>
+    <!-- wing flap -->
+    <ellipse cx="-4" cy="-3" rx="10" ry="5" fill="#5a6472">
+      <animate attributeName="ry" values="5;2;5" dur="0.3s" repeatCount="indefinite"/>
+    </ellipse>
+    <!-- feet -->
+    <line x1="-3" y1="10" x2="-3" y2="15" stroke="#f5a623" stroke-width="2"/>
+    <line x1="4" y1="10" x2="4" y2="15" stroke="#f5a623" stroke-width="2"/>
+  </g>
+
+  <!-- Pigeon 2 (right, flying toward girl) -->
+  <g transform="translate(430,280)">
+    <ellipse cx="0" cy="0" rx="16" ry="10" fill="#7a8493"/>
+    <ellipse cx="-8" cy="-3" rx="8" ry="7" fill="#8a96a4"/>
+    <circle cx="-14" cy="-5" r="2" fill="#111"/>
+    <polygon points="-19,-4 -25,-3 -19,-1" fill="#f5a623"/>
+    <!-- wings flapping up -->
+    <ellipse cx="2" cy="-8" rx="11" ry="4" fill="#5a6472">
+      <animate attributeName="ry" values="4;8;4" dur="0.3s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- Pigeon 3 (small, far left) -->
+  <g transform="translate(120,320)">
+    <ellipse cx="0" cy="0" rx="12" ry="7" fill="#6f7987"/>
+    <ellipse cx="6" cy="-3" rx="6" ry="5" fill="#8a96a4"/>
+    <circle cx="10" cy="-4" r="1.5" fill="#111"/>
+    <polygon points="13,-3 18,-2 13,-1" fill="#f5a623"/>
+  </g>
+
+  <!-- Title text -->
+  <text x="320" y="80" text-anchor="middle" font-family="system-ui,sans-serif" font-size="42" font-weight="900" fill="white" stroke="#2b1a3b" stroke-width="3" paint-order="stroke" letter-spacing="1">PIGEON DODGE</text>
+  <text x="320" y="108" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#fff" opacity="0.9">Dodge the flock. Feed the performers.</text>
+</svg>

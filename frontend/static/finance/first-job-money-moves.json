@@ -1,0 +1,220 @@
+{
+  "slug": "first-job-money-moves",
+  "title": {
+    "en": "First Job Money Moves"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "First Job Money Moves"
+      },
+      "subheading": {
+        "en": "The 5 things to do with your very first paycheck that Future You will thank you for."
+      },
+      "bridge": {
+        "en": "You just got paid. Now what?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#f0fdf4'/><g transform='translate(170,95)'><rect x='-60' y='-40' width='120' height='70' rx='12' fill='#16a34a' opacity='0.12' stroke='#16a34a' stroke-width='2'/><text x='0' y='-15' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>FIRST PAYCHECK</text><text x='0' y='8' fill='#16a34a' font-size='18' text-anchor='middle' font-family='sans-serif' font-weight='700'>$$$</text><g transform='translate(-50,45)'><rect width='30' height='25' rx='5' fill='#bbf7d0' stroke='#16a34a' stroke-width='1'/><text x='15' y='16' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>1</text></g><g transform='translate(-15,45)'><rect width='30' height='25' rx='5' fill='#dcfce7' stroke='#16a34a' stroke-width='1'/><text x='15' y='16' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>2</text></g><g transform='translate(20,45)'><rect width='30' height='25' rx='5' fill='#bbf7d0' stroke='#16a34a' stroke-width='1'/><text x='15' y='16' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>3</text></g><g transform='translate(-50,78)'><rect width='30' height='25' rx='5' fill='#dcfce7' stroke='#16a34a' stroke-width='1'/><text x='15' y='16' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>4</text></g><g transform='translate(-15,78)'><rect width='30' height='25' rx='5' fill='#f0fdf4' stroke='#16a34a' stroke-width='1'/><text x='15' y='16' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>5</text></g></g><g fill='#16a34a' opacity='0.15'><circle cx='50' cy='40' r='4'/><circle cx='290' cy='45' r='3'/><circle cx='55' cy='195' r='5'/><circle cx='285' cy='190' r='4'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "You Earned This"
+      },
+      "quote": {
+        "en": "Your first paycheck isn't just money. It's proof that your time and effort have real value."
+      },
+      "attribution": {
+        "en": "Financial independence principle"
+      },
+      "body": {
+        "en": "There's nothing quite like the first time money hits your account because YOU earned it. Not birthday money. Not allowance. Money you worked for.\n\nAnd here's the thing nobody tells you: what you do with this paycheck sets the pattern for every paycheck after it. The habits you build right now -- in your first week of earning -- will follow you for years.\n\nMost people get their first paycheck, feel rich for about 48 hours, and then wonder where it all went. That's normal. But you're not going to be most people.\n\nYou're going to make five simple moves that will put you ahead of 90% of adults who wish someone had told them this when they were your age.\n\nFive moves. That's it. Let's go."
+      },
+      "bridge": {
+        "en": "Move number one is the foundation for everything else..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR FIRST PAYCHECK SETS THE PATTERN</text><g transform='translate(40,45)'><rect width='260' height='50' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1' stroke-dasharray='4,3'/><text x='130' y='20' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif'>Most people:</text><text x='130' y='38' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>Feel rich 48 hours... then broke</text></g><g transform='translate(40,110)'><rect width='260' height='50' rx='8' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/><text x='130' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif'>You:</text><text x='130' y='38' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>5 moves that change everything</text></g><line x1='170' y1='97' x2='170' y2='108' stroke='#16a34a' stroke-width='2' marker-end='url(#fjm1)'/><defs><marker id='fjm1' viewBox='0 0 6 6' refX='6' refY='3' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#16a34a'/></marker></defs><text x='170' y='190' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Ahead of 90% of adults who wish they knew this.</text></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Move #1: Open a Savings Account"
+      },
+      "quote": {
+        "en": "You can't save money if you don't have a place to put it that's separate from your spending."
+      },
+      "attribution": {
+        "en": "Banking fundamental"
+      },
+      "body": {
+        "en": "If you don't already have a savings account, this is job one. Before you spend a single dollar of your paycheck, you need a separate place where money goes and stays.\n\nWhy separate? Because money in your checking account feels spendable. You see a balance of $300, your brain thinks \"I have $300 to spend.\" But if $200 is in checking and $100 is tucked away in savings, your brain only sees the $200. Out of sight, harder to spend.\n\nMost banks and credit unions offer free student or teen savings accounts. You can often open one online in 15 minutes with a parent.\n\nIf you already have one -- great, you're ahead. If not, do this before your next paycheck lands. Seriously. This is the container that everything else in this deck depends on.\n\nNo savings account = no system. A system is what separates people who accidentally spend everything from people who build wealth."
+      },
+      "bridge": {
+        "en": "Now that you have a place for savings, here's the rule that makes it work..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MOVE #1: SEPARATE YOUR MONEY</text><g transform='translate(45,42)'><rect width='110' height='70' rx='10' fill='#16a34a' opacity='0.08'/><text x='55' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>CHECKING</text><text x='55' y='40' fill='#16a34a' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$200</text><text x='55' y='58' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Brain sees: spendable</text></g><g transform='translate(185,42)'><rect width='110' height='70' rx='10' fill='#16a34a' opacity='0.15' stroke='#16a34a' stroke-width='1.5'/><text x='55' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>SAVINGS</text><text x='55' y='40' fill='#16a34a' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$100</text><text x='55' y='58' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Out of sight = safe</text></g><g transform='translate(45,130)'><rect width='250' height='55' rx='8' fill='#f0fdf4' stroke='#16a34a' stroke-width='1'/><text x='125' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>NO SAVINGS ACCOUNT = NO SYSTEM</text><text x='125' y='38' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Free student accounts: 15 min to open online</text><text x='125' y='50' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Do this before your next paycheck.</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Move #2: Pay Yourself First"
+      },
+      "quote": {
+        "en": "Don't save what's left after spending. Spend what's left after saving."
+      },
+      "attribution": {
+        "en": "Warren Buffett"
+      },
+      "body": {
+        "en": "This is the single most important money rule you will ever learn. Pay yourself first.\n\nHere's what most people do: they get paid, they spend on stuff throughout the week, and then they try to save whatever's left at the end. Spoiler: there's never anything left.\n\nHere's what smart-money people do: the MOMENT their paycheck hits, they move a set amount into savings. Before they buy anything. Before they even look at what's on sale. Savings comes first, not last.\n\nStart with whatever amount doesn't terrify you. That might be $25. It might be $50. It might be 10% of your check. The exact number matters less than the order of operations: save, THEN spend.\n\nThis works because you adjust to spending less. If you move $25 to savings immediately, you live on what's left -- and your brain adjusts within a week. You won't even miss it. But if you try to save $25 at the end? Your brain already spent it three times over."
+      },
+      "bridge": {
+        "en": "That savings has a specific first job to do..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MOVE #2: PAY YOURSELF FIRST</text><g transform='translate(30,40)'><rect width='280' height='45' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1' stroke-dasharray='4,3'/><text x='140' y='17' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Most people: Get paid &#x2192; Spend &#x2192; Try to save leftovers</text><text x='140' y='34' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Result: $0 saved</text></g><g transform='translate(30,100)'><rect width='280' height='45' rx='8' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/><text x='140' y='17' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Smart move: Get paid &#x2192; Save first &#x2192; Spend the rest</text><text x='140' y='34' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Result: savings grow every paycheck</text></g><line x1='170' y1='87' x2='170' y2='98' stroke='#16a34a' stroke-width='2' marker-end='url(#fjm2)'/><defs><marker id='fjm2' viewBox='0 0 6 6' refX='6' refY='3' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#16a34a'/></marker></defs><g transform='translate(30,160)'><rect width='280' height='35' rx='6' fill='#16a34a' opacity='0.08'/><text x='140' y='15' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif'>Start with $25. Your brain adjusts in a week.</text><text x='140' y='28' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>The order matters more than the amount.</text></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Move #3: Start an Emergency Fund"
+      },
+      "quote": {
+        "en": "An emergency fund isn't about expecting the worst. It's about being ready for real life."
+      },
+      "attribution": {
+        "en": "Financial planning principle"
+      },
+      "body": {
+        "en": "Emergencies aren't just for adults. Here are three things that actually happen to teens:\n\nYour phone screen cracks. Repair cost: $80-$200. Without savings, you're phoneless for weeks or begging someone to cover it.\n\nYour car needs a repair (or your ride falls through and you need an Uber to work for a week). Cost: $50-$300. Without savings, you might miss shifts and lose income.\n\nYou lose a textbook, need last-minute school supplies, or have an unexpected fee. Cost: $30-$100. Small, but stressful when you're broke.\n\nYour emergency fund goal: $200-$500. That's it. Not $10,000. Not six months of expenses. Just enough to handle one real-life curveball without panicking.\n\nBuild it slowly -- $20-$25 per paycheck until you hit your target. Once it's full, leave it alone. This money is not for concert tickets. It's for the moments when life throws something at you and you handle it like a boss."
+      },
+      "bridge": {
+        "en": "Now let's put your whole paycheck into a system..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MOVE #3: EMERGENCY FUND</text><g transform='translate(25,38)'><rect width='90' height='70' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1'/><text x='45' y='16' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>CRACKED SCREEN</text><text x='45' y='35' fill='#dc2626' font-size='14' text-anchor='middle' font-family='sans-serif' font-weight='700'>$150</text><text x='45' y='52' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>Phoneless for weeks</text><text x='45' y='63' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>without savings</text></g><g transform='translate(125,38)'><rect width='90' height='70' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1'/><text x='45' y='16' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>CAR TROUBLE</text><text x='45' y='35' fill='#dc2626' font-size='14' text-anchor='middle' font-family='sans-serif' font-weight='700'>$200</text><text x='45' y='52' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>Miss shifts = less</text><text x='45' y='63' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>income</text></g><g transform='translate(225,38)'><rect width='90' height='70' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1'/><text x='45' y='16' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>SCHOOL STUFF</text><text x='45' y='35' fill='#dc2626' font-size='14' text-anchor='middle' font-family='sans-serif' font-weight='700'>$75</text><text x='45' y='52' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>Lost textbook,</text><text x='45' y='63' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>surprise fees</text></g><g transform='translate(45,125)'><rect width='250' height='65' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/><text x='125' y='18' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR GOAL: $200 - $500</text><text x='125' y='35' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Build it: $20-25 per paycheck</text><text x='125' y='50' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Not for concerts. For curveballs.</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Move #4: The 50/30/20 Split"
+      },
+      "quote": {
+        "en": "If you can split a pizza three ways, you can split a paycheck three ways."
+      },
+      "attribution": {
+        "en": "Adapted from Your Money, Your Rules"
+      },
+      "body": {
+        "en": "You might have already seen this framework in our Your Money, Your Rules deck. Here's how it works with an actual paycheck.\n\nLet's say you bring home $200 from a two-week pay period.\n\n50% ($100) goes to needs. Transportation to work, phone bill contribution, lunch money, school supplies. The non-negotiable stuff.\n\n30% ($60) goes to wants. This is your guilt-free fun money. Going out with friends, that top you've been eyeing, streaming subscriptions. You EARNED this -- enjoy it.\n\n20% ($40) goes to Future You. Savings, emergency fund, or just parking it where you can't easily touch it.\n\nHere's the key: the percentages are guidelines, not laws. If your needs are low because your parents cover most expenses, maybe your split looks more like 20/50/30. The principle stays the same: decide WHERE every dollar goes BEFORE you spend it.\n\nWhen money has a job, it stops disappearing."
+      },
+      "bridge": {
+        "en": "But willpower alone won't make this work. Here's the trick..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MOVE #4: SPLIT YOUR $200 PAYCHECK</text><g transform='translate(30,40)'><rect width='280' height='40' rx='8' fill='#16a34a' opacity='0.15'/><rect width='140' height='40' rx='8' fill='#16a34a' opacity='0.25'/><text x='70' y='16' fill='#16a34a' font-size='13' text-anchor='middle' font-family='sans-serif' font-weight='700'>50%</text><text x='70' y='32' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>NEEDS = $100</text><text x='210' y='24' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>transport, phone, lunch</text></g><g transform='translate(30,90)'><rect width='280' height='40' rx='8' fill='#16a34a' opacity='0.08'/><rect width='84' height='40' rx='8' fill='#16a34a' opacity='0.18'/><text x='42' y='16' fill='#16a34a' font-size='13' text-anchor='middle' font-family='sans-serif' font-weight='700'>30%</text><text x='42' y='32' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>WANTS = $60</text><text x='182' y='24' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>guilt-free fun money</text></g><g transform='translate(30,140)'><rect width='280' height='40' rx='8' fill='#16a34a' opacity='0.05'/><rect width='56' height='40' rx='8' fill='#16a34a' opacity='0.12'/><text x='28' y='16' fill='#16a34a' font-size='13' text-anchor='middle' font-family='sans-serif' font-weight='700'>20%</text><text x='28' y='32' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>SAVE = $40</text><text x='168' y='24' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>Future You says thanks</text></g><text x='170' y='200' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>When money has a job, it stops disappearing.</text></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Move #5: Set Up Auto-Transfer"
+      },
+      "quote": {
+        "en": "The best financial plan is the one that doesn't require you to remember anything."
+      },
+      "attribution": {
+        "en": "Behavioral economics"
+      },
+      "body": {
+        "en": "Here's the truth about willpower: it runs out. Every single day, your brain makes thousands of decisions. By the time you're staring at your paycheck thinking \"should I save some of this?\", your brain is tired and the answer is usually \"eh, next time.\"\n\nThe fix: remove willpower from the equation entirely.\n\nSet up an automatic transfer from your checking to your savings. Most banking apps let you do this in about two minutes. Schedule it for the day after your paycheck hits. Set the amount (even $20). And then forget about it.\n\nNow your savings happen whether you feel motivated or not. Whether you had a great day or a terrible one. Whether that limited-edition drop just came out or not. The money moves before you can talk yourself out of it.\n\nThis is the secret that every financially successful person uses. Not more discipline. Not more motivation. Automation. Your system does the work so you don't have to."
+      },
+      "bridge": {
+        "en": "And here's why starting NOW gives you a superpower..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MOVE #5: AUTOMATE IT</text><g transform='translate(35,40)'><rect width='270' height='45' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1' stroke-dasharray='4,3'/><text x='135' y='17' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Willpower method:</text><text x='135' y='34' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>\"I'll save some... eh, next time\"</text></g><g transform='translate(35,100)'><rect width='270' height='45' rx='8' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/><text x='135' y='17' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Auto-transfer method:</text><text x='135' y='34' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Money moves before you can spend it</text></g><line x1='170' y1='87' x2='170' y2='98' stroke='#16a34a' stroke-width='2' marker-end='url(#fjm3)'/><defs><marker id='fjm3' viewBox='0 0 6 6' refX='6' refY='3' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#16a34a'/></marker></defs><g transform='translate(35,160)'><rect width='270' height='40' rx='8' fill='#16a34a' opacity='0.1'/><text x='135' y='15' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>SET IT UP: 2 MINUTES</text><text x='135' y='30' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Banking app &#x2192; Transfers &#x2192; Recurring &#x2192; Done</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Power of Starting Young"
+      },
+      "quote": {
+        "en": "A 16-year-old who saves $25/week will have more at 65 than a 25-year-old who saves $50/week."
+      },
+      "attribution": {
+        "en": "Compound interest math"
+      },
+      "body": {
+        "en": "This is the most unfair advantage you will ever have: time.\n\nCompound interest means your money earns interest, and then that interest earns interest, and THAT interest earns more interest. It's like a snowball rolling downhill -- it starts small but gets enormous if you give it enough distance.\n\nHere's the wild part: someone who starts saving at 16 and stops at 25 (just 9 years of saving) will often end up with MORE money at retirement than someone who starts at 25 and saves for 40 years straight. Because the early saver's money had more time to compound.\n\nYou don't need to save a lot. You need to start. Even $25 per paycheck at age 16, invested consistently, can grow to over $100,000 by the time you're 40. That's the math doing the heavy lifting, not you.\n\nThe biggest financial regret of most adults? \"I wish I had started earlier.\" You're starting now. That's your superpower."
+      },
+      "bridge": {
+        "en": "Now let's talk about what NOT to do with your paycheck..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>TIME IS YOUR SUPERPOWER</text><g transform='translate(30,40)'><rect width='130' height='120' rx='10' fill='#16a34a' opacity='0.12' stroke='#16a34a' stroke-width='1.5'/><text x='65' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>START AT 16</text><text x='65' y='38' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>Save 9 years, then stop</text><rect x='15' y='48' width='100' height='15' rx='4' fill='#16a34a' opacity='0.2'/><rect x='15' y='48' width='30' height='15' rx='4' fill='#16a34a' opacity='0.3'/><text x='65' y='80' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Compound interest</text><text x='65' y='93' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>does the rest</text><text x='65' y='112' fill='#15803d' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>MORE $$$</text></g><g transform='translate(180,40)'><rect width='130' height='120' rx='10' fill='#fef2f2' stroke='#dc2626' stroke-width='1' stroke-dasharray='4,3'/><text x='65' y='20' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>START AT 25</text><text x='65' y='38' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>Save 40 years straight</text><rect x='15' y='48' width='100' height='15' rx='4' fill='#dc2626' opacity='0.1'/><rect x='15' y='48' width='70' height='15' rx='4' fill='#dc2626' opacity='0.15'/><text x='65' y='80' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Less time to</text><text x='65' y='93' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>compound</text><text x='65' y='112' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>LESS $$$</text></g><text x='170' y='185' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>$25/week starting at 16 = $100K+ by 40</text><text x='170' y='200' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>You're starting now. That's your superpower.</text></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "What NOT to Do (and What to Do Instead)"
+      },
+      "quote": {
+        "en": "Celebrating your paycheck is important. Blowing your paycheck is not the same thing."
+      },
+      "attribution": {
+        "en": "Real talk"
+      },
+      "body": {
+        "en": "Let's keep it real about the mistakes everyone makes with their first paychecks -- so you can skip them.\n\nDon't blow it all on one thing. That $180 pair of shoes feels amazing for a day. Then you're broke for two weeks. The regret hits different when it was YOUR money you earned.\n\nDon't lend it all to friends. You're allowed to say no. \"I already put my money away\" is a perfectly valid answer. You're not a bank. And most \"I'll pay you back\" situations? They don't get paid back.\n\nDon't skip saving because \"it's just a small paycheck.\" Every paycheck counts. $25 saved is $25 you didn't have before.\n\nInstead: celebrate responsibly. Treat yourself AND save. Both matter. Take $10-20 and do something fun with it -- you earned that. Just make sure you saved first. That's the order. Save, then celebrate. Not the other way around.\n\nYou deserve to enjoy your money. You also deserve a financial future. You can have both."
+      },
+      "bridge": {
+        "en": "Here's who you are now..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>COMMON MISTAKES vs. SMART MOVES</text><g transform='translate(25,38)'><rect width='140' height='35' rx='6' fill='#fef2f2' stroke='#dc2626' stroke-width='1'/><text x='12' y='14' fill='#dc2626' font-size='10' font-family='sans-serif'>&#x274C;</text><text x='28' y='14' fill='#dc2626' font-size='7' font-family='sans-serif'>Blow it all on one thing</text><text x='28' y='27' fill='#dc2626' font-size='6' font-family='sans-serif'>Broke for 2 weeks</text></g><g transform='translate(175,38)'><rect width='140' height='35' rx='6' fill='#f0fdf4' stroke='#16a34a' stroke-width='1'/><text x='12' y='14' fill='#16a34a' font-size='10' font-family='sans-serif'>&#x2705;</text><text x='28' y='14' fill='#16a34a' font-size='7' font-family='sans-serif'>Save first, then treat yourself</text><text x='28' y='27' fill='#15803d' font-size='6' font-family='sans-serif'>Enjoy AND build wealth</text></g><g transform='translate(25,82)'><rect width='140' height='35' rx='6' fill='#fef2f2' stroke='#dc2626' stroke-width='1'/><text x='12' y='14' fill='#dc2626' font-size='10' font-family='sans-serif'>&#x274C;</text><text x='28' y='14' fill='#dc2626' font-size='7' font-family='sans-serif'>Lend it all to friends</text><text x='28' y='27' fill='#dc2626' font-size='6' font-family='sans-serif'>\"I'll pay you back\" = nope</text></g><g transform='translate(175,82)'><rect width='140' height='35' rx='6' fill='#f0fdf4' stroke='#16a34a' stroke-width='1'/><text x='12' y='14' fill='#16a34a' font-size='10' font-family='sans-serif'>&#x2705;</text><text x='28' y='14' fill='#16a34a' font-size='7' font-family='sans-serif'>\"I already put my money away\"</text><text x='28' y='27' fill='#15803d' font-size='6' font-family='sans-serif'>You're not a bank</text></g><g transform='translate(25,126)'><rect width='140' height='35' rx='6' fill='#fef2f2' stroke='#dc2626' stroke-width='1'/><text x='12' y='14' fill='#dc2626' font-size='10' font-family='sans-serif'>&#x274C;</text><text x='28' y='14' fill='#dc2626' font-size='7' font-family='sans-serif'>Skip saving (small paycheck)</text><text x='28' y='27' fill='#dc2626' font-size='6' font-family='sans-serif'>\"It's not worth it\"</text></g><g transform='translate(175,126)'><rect width='140' height='35' rx='6' fill='#f0fdf4' stroke='#16a34a' stroke-width='1'/><text x='12' y='14' fill='#16a34a' font-size='10' font-family='sans-serif'>&#x2705;</text><text x='28' y='14' fill='#16a34a' font-size='7' font-family='sans-serif'>Every paycheck counts</text><text x='28' y='27' fill='#15803d' font-size='6' font-family='sans-serif'>$25 saved &gt; $0 saved</text></g><g transform='translate(50,175)'><rect width='240' height='30' rx='6' fill='#16a34a' opacity='0.1'/><text x='120' y='19' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Save first. Celebrate second. Have both.</text></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Future You Is Grateful"
+      },
+      "quote": {
+        "en": "You are someone who makes her first dollar work as hard as she did to earn it."
+      },
+      "attribution": {
+        "en": "Your new identity"
+      },
+      "body": {
+        "en": "Let's count what you just learned.\n\nYou opened a savings account -- the container for your financial future. You learned to pay yourself first, not last. You started an emergency fund for real-life curveballs. You split your paycheck into needs, wants, and savings. And you automated it all so it happens without willpower.\n\nThat's not five random tips. That's a complete money system. Most adults don't have one.\n\nYou're not just someone with a job. You're someone who knows exactly what to do with the money that job creates. You treat your earnings with respect. You protect your future self. And you still enjoy the present -- because you've already taken care of tomorrow.\n\nEvery paycheck from here on is a chance to practice this system. It gets easier every single time. And one day, you'll look back at this moment -- the moment you decided your first dollar would work as hard as you did -- and you'll know: that's when everything changed."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><g transform='translate(170,100)'><circle r='70' fill='none' stroke='#16a34a' stroke-width='2' opacity='0.1'/><circle r='55' fill='none' stroke='#16a34a' stroke-width='2' opacity='0.15'/><circle r='40' fill='none' stroke='#16a34a' stroke-width='2' opacity='0.2'/><circle r='25' fill='#16a34a' opacity='0.12'/><text y='5' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOU</text></g><text x='170' y='195' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Your first dollar works as hard as you did.</text></svg>"
+      }
+    }
+  ]
+}

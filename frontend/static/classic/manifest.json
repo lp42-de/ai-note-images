@@ -1,0 +1,1060 @@
+{
+  "books": [
+    {
+      "slug": "twenty-thousand-leagues",
+      "title": {
+        "en": "Twenty Thousand Leagues Under the Sea",
+        "zh": "海底两万里",
+        "es": "Veinte mil leguas de viaje submarino"
+      },
+      "author": "Jules Verne",
+      "description": {
+        "en": "A genius builds a submarine and declares war on the surface world. Freedom or madness? The birth of science fiction.",
+        "zh": "一个天才建了一艘潜水艇向地面世界宣战。自由还是疑狂？科幻小说的诞生。",
+        "es": "Un genio construye un submarino y declara la guerra al mundo de la superficie. ¿Libertad o locura? El nacimiento de la ciencia ficción."
+      },
+      "coverImage": "/classic/twenty-thousand-leagues/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 4,
+      "slideCount": 8,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "siddhartha",
+      "title": {
+        "en": "Siddhartha",
+        "zh": "惉达多",
+        "es": "Siddhartha"
+      },
+      "author": "Hermann Hesse",
+      "description": {
+        "en": "A young man rejects everything — wealth, religion, pleasure — to find enlightenment. The book that asks: who are you, really?",
+        "zh": "一个年轻人拒绝了一切——财富、宗教、享乐——去寻找开悟。这本书问：你到底是谁？",
+        "es": "Un joven rechaza todo — riqueza, religión, placer — para encontrar la iluminación. El libro que pregunta: ¿quién eres realmente?"
+      },
+      "coverImage": "/classic/siddhartha/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 1,
+      "slideCount": 2,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-ramayana",
+      "title": {
+        "en": "The Ramayana",
+        "zh": "罗摩衍那",
+        "es": "El Ramayana"
+      },
+      "author": "Valmiki",
+      "description": {
+        "en": "A prince, his stolen wife, and a monkey god who builds a bridge across the ocean. India’s greatest epic.",
+        "zh": "一个王子、他被拐走的妻子，和一个在海上建桥的猴神。印度最伟大的史诗。",
+        "es": "Un príncipe, su esposa robada, y un dios mono que construye un puente sobre el océano. La mayor épica de India."
+      },
+      "coverImage": "/classic/the-ramayana/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 1,
+      "slideCount": 2,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "sherlock-holmes",
+      "title": {
+        "en": "The Adventures of Sherlock Holmes",
+        "zh": "福尔摩斯探案集",
+        "es": "Las aventuras de Sherlock Holmes"
+      },
+      "author": "Arthur Conan Doyle",
+      "description": {
+        "en": "The world’s greatest detective sees what everyone else misses. 12 cases. Zero unsolved. One magnificent ego.",
+        "zh": "世界上最伟大的侦探看到了所有人忽略的。十二个案件。零未解。一个巨大的自我。",
+        "es": "El detective más grande del mundo ve lo que todos los demás pasan por alto. 12 casos. Cero sin resolver. Un ego magnífico."
+      },
+      "coverImage": "/classic/sherlock-holmes/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 1,
+      "slideCount": 2,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "frankenstein",
+      "title": {
+        "en": "Frankenstein",
+        "zh": "弗兰肯斯坦",
+        "es": "Frankenstein"
+      },
+      "author": "Mary Shelley",
+      "description": {
+        "en": "A teenager wrote the first sci-fi novel. A scientist creates life and then abandons it. Who’s the real monster?",
+        "zh": "一个十几岁的女孩写了第一部科幻小说。一个科学家创造了生命然后抛弃了它。谁才是真正的怪物？",
+        "es": "Una adolescente escribió la primera novela de ciencia ficción. Un científico crea vida y luego la abandona. ¿Quién es el verdadero monstruo?"
+      },
+      "coverImage": "/classic/frankenstein/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 2,
+      "slideCount": 4,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "one-thousand-and-one-nights",
+      "title": {
+        "en": "One Thousand and One Nights",
+        "zh": "一千零一夜",
+        "es": "Las mil y una noches"
+      },
+      "author": "Anonymous",
+      "description": {
+        "en": "A woman tells stories every night to survive. Aladdin, Sinbad, Ali Baba — she invented the cliffhanger.",
+        "zh": "一个女人每晚讲故事求生。阿拉丁、辛巴达、阿里巴巴——她发明了悬念。",
+        "es": "Una mujer cuenta historias cada noche para sobrevivir. Aladín, Simbad, Alí Babá — ella inventó el suspenso."
+      },
+      "coverImage": "/classic/one-thousand-and-one-nights/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 1,
+      "slideCount": 2,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-tempest",
+      "title": {
+        "en": "The Tempest",
+        "zh": "暴风雨",
+        "es": "La tempestad"
+      },
+      "author": "William Shakespeare",
+      "description": {
+        "en": "A wizard on an island creates a storm to confront the people who betrayed him. Then chooses forgiveness over revenge. Shakespeare’s farewell.",
+        "zh": "一个岛上的巫师制造风暴来对付背叛他的人。然后选择了宽恕而不是复仇。莎士比亚的告别。",
+        "es": "Un mago en una isla crea una tormenta para confrontar a quienes lo traicionaron. Luego elige el perdón sobre la venganza. La despedida de Shakespeare."
+      },
+      "coverImage": "/classic/the-tempest/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 1,
+      "slideCount": 2,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "macbeth",
+      "title": {
+        "en": "Macbeth",
+        "zh": "麦克白",
+        "es": "Macbeth"
+      },
+      "author": "William Shakespeare",
+      "description": {
+        "en": "Three witches tell a man he’ll be king. His wife pushes him to murder. Guilt destroys them both. The original ambition horror story.",
+        "zh": "三个女巫告诉一个人他会成为国王。他妻子逼他去杀人。内疚摧毁了他们俩。最原始的野心恐怖故事。",
+        "es": "Tres brujas le dicen a un hombre que será rey. Su esposa lo empuja al asesinato. La culpa los destruye a ambos. La historia de terror de ambición original."
+      },
+      "coverImage": "/classic/macbeth/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 2,
+      "slideCount": 4,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "midsummer-nights-dream",
+      "title": {
+        "en": "A Midsummer Night’s Dream",
+        "zh": "仲夏夜之梦",
+        "es": "Sueño de una noche de verano"
+      },
+      "author": "William Shakespeare",
+      "description": {
+        "en": "Fairies drug people with love potions in a forest. A man falls in love with a donkey. Shakespeare’s funniest play.",
+        "zh": "仙女在森林里给人下爱情迷药。一个男人爱上了一头驴。莎士比亚最搞笑的剧。",
+        "es": "Hadas drogan a personas con pociones de amor en un bosque. Un hombre se enamora de un burro. La comedia más graciosa de Shakespeare."
+      },
+      "coverImage": "/classic/midsummer-nights-dream/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 2,
+      "slideCount": 3,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "hamlet",
+      "title": {
+        "en": "Hamlet",
+        "zh": "哈姆雷特",
+        "es": "Hamlet"
+      },
+      "author": "William Shakespeare",
+      "description": {
+        "en": "A prince’s father is murdered by his uncle. He pretends to be mad. Everyone dies. The original existential crisis.",
+        "zh": "王子的父亲被叔叔谋杀。他装疯。所有人都死了。最原始的存在主义危机。",
+        "es": "El padre de un príncipe es asesinado por su tío. Finge estar loco. Todos mueren. La crisis existencial original."
+      },
+      "coverImage": "/classic/hamlet/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 3,
+      "slideCount": 5,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "romeo-and-juliet",
+      "title": {
+        "en": "Romeo and Juliet",
+        "zh": "罗密欧与朱丽叶",
+        "es": "Romeo y Julieta"
+      },
+      "author": "William Shakespeare",
+      "description": {
+        "en": "Two teenagers fall in love. Their families are at war. It ends exactly how you think — and it still destroys you.",
+        "zh": "两个少年相爱了。他们的家族在战争。结局如你所想——但依然会彻底击溃你。",
+        "es": "Dos adolescentes se enamoran. Sus familias están en guerra. Termina exactamente como piensas — y aún así te destruye."
+      },
+      "coverImage": "/classic/romeo-and-juliet/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 3,
+      "slideCount": 8,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "pride-and-prejudice",
+      "title": {
+        "en": "Pride and Prejudice",
+        "zh": "傲慢与偏见",
+        "es": "Orgullo y Prejuicio"
+      },
+      "author": "Jane Austen",
+      "description": {
+        "en": "The original enemies-to-lovers. A witty woman and a proud man clash, grow, and fall in love.",
+        "zh": "最初的死对头变真爱。一个智慧的女人和一个傲慢的男人冲突、成长、相爱。",
+        "es": "El enemies-to-lovers original. Una mujer ingeniosa y un hombre orgulloso chocan, crecen y se enamoran."
+      },
+      "coverImage": "/classic/pride-and-prejudice/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 5,
+      "slideCount": 22,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "count-of-monte-cristo",
+      "title": {
+        "en": "The Count of Monte Cristo",
+        "zh": "基督山伯爵",
+        "es": "El Conde de Montecristo"
+      },
+      "author": "Alexandre Dumas",
+      "description": {
+        "en": "Betrayed, imprisoned, reborn. A sailor becomes the most powerful man in France — and learns revenge has a price.",
+        "zh": "被背叛、被囚禁、重生。一个水手成为法国最有权势的人——并学到复仇是有代价的。",
+        "es": "Traicionado, encarcelado, renacido. Un marinero se convierte en el hombre más poderoso de Francia — y aprende que la venganza tiene un precio."
+      },
+      "coverImage": "/classic/count-of-monte-cristo/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 3,
+      "slideCount": 9,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "to-kill-a-mockingbird",
+      "title": {
+        "en": "To Kill a Mockingbird",
+        "zh": "杀死一只知更鸟",
+        "es": "Matar a un ruiseñor"
+      },
+      "author": "Harper Lee",
+      "description": {
+        "en": "A girl, her father, and the courage to stand up for what’s right in a world that isn’t.",
+        "zh": "一个女孩、她的父亲，以及在一个不公的世界里坚持正义的勇气。",
+        "es": "Una niña, su padre, y el coraje de defender lo correcto en un mundo que no lo es."
+      },
+      "coverImage": "/classic/to-kill-a-mockingbird/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 3,
+      "slideCount": 9,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "jane-eyre",
+      "title": {
+        "en": "Jane Eyre",
+        "zh": "简·爱",
+        "es": "Jane Eyre"
+      },
+      "author": "Charlotte Brontë",
+      "description": {
+        "en": "An orphan who refuses to be small. Gothic romance, dark secrets, and a woman who chooses herself first.",
+        "zh": "一个拒绝渺小的孤儿。哥特式爱情、黑暗秘密，以及一个先选择自己的女人。",
+        "es": "Una huérfana que se niega a ser pequeña. Romance gótico, secretos oscuros, y una mujer que se elige a sí misma primero."
+      },
+      "coverImage": "/classic/jane-eyre/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 3,
+      "slideCount": 6,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-odyssey",
+      "title": {
+        "en": "The Odyssey",
+        "zh": "奥德赛",
+        "es": "La Odisea"
+      },
+      "author": "Homer",
+      "description": {
+        "en": "The OG adventure: a hero fights monsters, gods, and a 10-year commute home. Every quest since started here.",
+        "zh": "最原始的冒险故事：一个英雄与怪物、神明战斗，花十年回家。所有冒险从这里开始。",
+        "es": "La aventura original: un héroe lucha contra monstruos, dioses, y un viaje a casa de 10 años. Toda misión empieza aquí."
+      },
+      "coverImage": "/classic/the-odyssey/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 2,
+      "slideCount": 4,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "les-miserables",
+      "title": {
+        "en": "Les Misérables",
+        "zh": "悲惨世界",
+        "es": "Los Miserables"
+      },
+      "author": "Victor Hugo",
+      "description": {
+        "en": "A convict finds redemption through mercy. Revolution, sacrifice, and the belief that people can change.",
+        "zh": "一个囚犯通过慈悲找到救赎。革命、牺牲，以及人能改变的信念。",
+        "es": "Un convicto encuentra redención a través de la misericordia. Revolución, sacrificio, y la creencia de que la gente puede cambiar."
+      },
+      "coverImage": "/classic/les-miserables/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 2,
+      "slideCount": 4,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "romance-of-three-kingdoms",
+      "title": {
+        "en": "Romance of the Three Kingdoms",
+        "zh": "三国演义",
+        "es": "Romance de los Tres Reinos"
+      },
+      "author": "Luo Guanzhong",
+      "description": {
+        "en": "Brotherhood, strategy, and betrayal. Three kingdoms fight for China in the greatest war epic ever written.",
+        "zh": "兄弟情、谋略与背叛。三个国家争夺天下，有史以来最伟大的战争史诗。",
+        "es": "Hermandad, estrategia y traición. Tres reinos luchan por China en la épica de guerra más grande jamás escrita."
+      },
+      "coverImage": "/classic/romance-of-three-kingdoms/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 2,
+      "slideCount": 4,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-secret-garden",
+      "title": {
+        "en": "The Secret Garden",
+        "zh": "秘密花园",
+        "es": "El jardín secreto"
+      },
+      "author": "Frances Hodgson Burnett",
+      "description": {
+        "en": "A spoiled girl, a hidden garden, and the quiet magic of learning to care about something.",
+        "zh": "一个任性的女孩、一座隐藏的花园，以及学会关心某样东西的平静魔力。",
+        "es": "Una niña malcriada, un jardín escondido, y la magia silenciosa de aprender a cuidar algo."
+      },
+      "coverImage": "/classic/the-secret-garden/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 2,
+      "slideCount": 4,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "treasure-island",
+      "title": {
+        "en": "Treasure Island",
+        "zh": "金银岛",
+        "es": "La Isla del Tesoro"
+      },
+      "author": "Robert Louis Stevenson",
+      "description": {
+        "en": "Pirates, treasure maps, and a villain you can’t help but love. The adventure that started them all.",
+        "zh": "海盗、藏宝图，以及一个你忍不住喜欢的反派。开创一切的冒险故事。",
+        "es": "Piratas, mapas del tesoro, y un villano que no puedes evitar amar. La aventura que las empezó todas."
+      },
+      "coverImage": "/classic/treasure-island/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 2,
+      "slideCount": 4,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "don-quixote",
+      "title": {
+        "en": "Don Quixote",
+        "zh": "堂吉诃德",
+        "es": "Don Quijote"
+      },
+      "author": "Miguel de Cervantes",
+      "description": {
+        "en": "A madman chases impossible dreams. The first modern novel asks: is the dreamer crazy, or is it the world?",
+        "zh": "一个疯子追逐不可能的梦。第一部现代小说问：是梦想家疯了，还是世界疯了？",
+        "es": "Un loco persigue sueños imposibles. La primera novela moderna pregunta: ¿el soñador está loco, o lo está el mundo?"
+      },
+      "coverImage": "/classic/don-quixote/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 2,
+      "slideCount": 4,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "lord-of-the-rings",
+      "title": {
+        "en": "The Lord of the Rings",
+        "zh": "魔戒",
+        "es": "El Señor de los Anillos"
+      },
+      "author": "J.R.R. Tolkien",
+      "description": {
+        "en": "A hobbit carries the most dangerous object in the world across a continent to destroy it — and a gardener carries him.",
+        "zh": "一个霍比特人带着世上最危险的东西穿越大陆去摧毁它——而一个园丁一路背着他。",
+        "es": "Un hobbit lleva el objeto más peligroso del mundo a través de un continente para destruirlo — y un jardinero lo carga a él."
+      },
+      "coverImage": "/classic/lord-of-the-rings/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 8,
+      "slideCount": 42,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "journey-to-the-west",
+      "title": {
+        "en": "Journey to the West",
+        "zh": "西游记",
+        "es": "Viaje al Oeste"
+      },
+      "author": "Wu Cheng’en",
+      "description": {
+        "en": "A stone monkey wrecks heaven, gets trapped for 500 years, then escorts a monk across a continent to find redemption.",
+        "zh": "一只石猴大闹天宫，被压五百年，然后护送一个和尚穿越大陆寻找救赎。",
+        "es": "Un mono de piedra destroza el cielo, queda atrapado 500 años, y luego escolta a un monje por un continente para encontrar la redención."
+      },
+      "coverImage": "/classic/journey-to-the-west/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 8,
+      "slideCount": 48,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "anne-of-green-gables",
+      "title": {
+        "en": "Anne of Green Gables",
+        "zh": "绿山墙的安妮",
+        "es": "Ana de las Tejas Verdes"
+      },
+      "author": "L.M. Montgomery",
+      "description": {
+        "en": "A red-haired orphan with a wild imagination finds home, friendship, and herself on Prince Edward Island.",
+        "zh": "一个红头发的孤儿带着天马行空的想象力，在爱德华王子岛找到了家、友情和自己。",
+        "es": "Una huérfana pelirroja con una imaginación desbordante encuentra hogar, amistad y a sí misma en la Isla del Príncipe Eduardo."
+      },
+      "coverImage": "/classic/anne-of-green-gables/cover.webp",
+      "publishedAt": "2026-03-09",
+      "chapterCount": 8,
+      "slideCount": 49,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "little-women",
+      "title": {
+        "en": "Little Women",
+        "zh": "小妇人",
+        "es": "Mujercitas"
+      },
+      "author": "Louisa May Alcott",
+      "description": {
+        "en": "Four sisters navigate growing up during the Civil War — love, loss, ambition, and finding yourself.",
+        "zh": "四姐妹在内战时期成长的故事——关于爱、失去、野心和找到自我。",
+        "es": "Cuatro hermanas crecen durante la Guerra Civil: amor, pérdida, ambición y encontrarse a sí mismas."
+      },
+      "coverImage": "/classic/little-women/cover.webp",
+      "publishedAt": "2026-03-08",
+      "chapterCount": 8,
+      "slideCount": 96,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-little-prince",
+      "title": {
+        "en": "The Little Prince",
+        "zh": "小王子",
+        "es": "El Principito"
+      },
+      "author": "Antoine de Saint-Exupéry",
+      "description": {
+        "en": "A pilot crashes in the Sahara and meets a tiny prince from a tiny planet. The most beautiful book about love, loss, and what really matters.",
+        "zh": "一个飞行员在撒哈拉坠机，遇到了一个来自小星球的小王子。关于爱、失去和什么才真正重要的最美丽的书。",
+        "es": "Un piloto se estrella en el Sahara y conoce a un pequeño príncipe de un diminuto planeta. El libro más hermoso sobre el amor, la pérdida y lo que realmente importa."
+      },
+      "coverImage": "/classic/the-little-prince/cover.webp",
+      "publishedAt": "2026-03-10",
+      "chapterCount": 8,
+      "slideCount": 80,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "alice-in-wonderland",
+      "title": {
+        "en": "Alice's Adventures in Wonderland",
+        "zh": "爱丽丝漫游奇境",
+        "es": "Alicia en el País de las Maravillas"
+      },
+      "author": "Lewis Carroll",
+      "description": {
+        "en": "A girl falls down a rabbit hole into a world where nothing makes sense — and somehow that's the whole point.",
+        "zh": "一个女孩掉进兔子洞，来到一个什么都说不通的世界——而这正是重点。",
+        "es": "Una chica cae por una madriguera a un mundo donde nada tiene sentido — y de alguna manera ese es todo el punto."
+      },
+      "coverImage": "/classic/alice-in-wonderland/cover.webp",
+      "publishedAt": "2026-03-10",
+      "chapterCount": 8,
+      "slideCount": 83,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "dream-of-the-red-chamber",
+      "title": {
+        "en": "Dream of the Red Chamber",
+        "zh": "红楼梦",
+        "es": "Sueño en el Pabellón Rojo"
+      },
+      "author": "Cao Xueqin",
+      "description": {
+        "en": "A jade boy, a flower girl, and a debt of tears. China's greatest novel about love, family, and how everything beautiful falls apart.",
+        "zh": "一块顽石、一株绛珠草，以及一段眼泪的债。中国最伟大的小说，关于爱、家族和一切美好如何消逝。",
+        "es": "Un chico de jade, una chica flor, y una deuda de lágrimas. La novela más grande de China sobre el amor, la familia y cómo todo lo hermoso se desmorona."
+      },
+      "coverImage": "/classic/dream-of-the-red-chamber/cover.webp",
+      "publishedAt": "2026-03-10",
+      "chapterCount": 8,
+      "slideCount": 82,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "peter-pan",
+      "title": {
+        "en": "Peter Pan",
+        "zh": "彼得·潘",
+        "es": "Peter Pan"
+      },
+      "author": "J.M. Barrie",
+      "description": {
+        "en": "A boy who never grows up steals three children to a magical island. It's fun until you realize what he's really running from.",
+        "zh": "一个永远不长大的男孩把三个孩子带到一座魔法岛。很好玩，直到你意识到他真正在逃避什么。",
+        "es": "Un chico que nunca crece se lleva a tres niños a una isla mágica. Es divertido hasta que te das cuenta de qué está huyendo realmente."
+      },
+      "coverImage": "/classic/peter-pan/cover.webp",
+      "publishedAt": "2026-03-10",
+      "chapterCount": 8,
+      "slideCount": 82,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "a-christmas-carol",
+      "title": {
+        "en": "A Christmas Carol",
+        "zh": "圣诞颂歌",
+        "es": "Un Cuento de Navidad"
+      },
+      "author": "Charles Dickens",
+      "description": {
+        "en": "The meanest man in London gets visited by three ghosts in one night. By morning, he's a completely different person. The original redemption arc.",
+        "zh": "伦敦最刻薄的人一夜之间被三个鬼魂拜访。到了早上，他变成了一个完全不同的人。最原始的救赎故事。",
+        "es": "El hombre más mezquino de Londres recibe la visita de tres fantasmas en una noche. Para la mañana, es una persona completamente diferente. El arco de redención original."
+      },
+      "coverImage": "/classic/a-christmas-carol/cover.webp",
+      "publishedAt": "2026-03-10",
+      "chapterCount": 6,
+      "slideCount": 60,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "dracula",
+      "title": {
+        "en": "Dracula",
+        "zh": "德古拉",
+        "es": "Drácula"
+      },
+      "author": "Bram Stoker",
+      "description": {
+        "en": "A lawyer visits a client in Transylvania and discovers his host is an ancient vampire. The book that invented modern horror.",
+        "zh": "一个律师去特兰西瓦尼亚拜访客户，发现他的主人是一个远古吸血鬼。发明现代恐怖的那本书。",
+        "es": "Un abogado visita a un cliente en Transilvania y descubre que su anfitrión es un vampiro ancestral. El libro que inventó el horror moderno."
+      },
+      "coverImage": "/classic/dracula/cover.webp",
+      "publishedAt": "2026-03-10",
+      "chapterCount": 8,
+      "slideCount": 80,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "wizard-of-oz",
+      "title": {
+        "en": "The Wonderful Wizard of Oz",
+        "zh": "绿野仙踪",
+        "es": "El Maravilloso Mago de Oz"
+      },
+      "author": "L. Frank Baum",
+      "description": {
+        "en": "A tornado drops a girl in a magical land. She and her friends walk to a wizard for help — and discover they had the answers all along.",
+        "zh": "一场龙卷风把一个女孩吹到了魔法国度。她和朋友们去找巫师求助——却发现答案一直在自己身上。",
+        "es": "Un tornado deja a una chica en una tierra mágica. Ella y sus amigos van a buscar a un mago — y descubren que tenían las respuestas todo el tiempo."
+      },
+      "coverImage": "/classic/wizard-of-oz/cover.webp",
+      "publishedAt": "2026-03-10",
+      "chapterCount": 8,
+      "slideCount": 83,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "wuthering-heights",
+      "title": {
+        "en": "Wuthering Heights",
+        "zh": "呼啸山庄",
+        "es": "Cumbres Borrascosas"
+      },
+      "author": "Emily Brontë",
+      "description": {
+        "en": "Two people love each other so much it destroys everyone around them. Not a romance — a force of nature.",
+        "zh": "两个人彼此相爱到摧毁了所有人。不是浪漫故事——是一种自然之力。",
+        "es": "Dos personas se aman tanto que destruyen a todos a su alrededor. No es un romance — es una fuerza de la naturaleza."
+      },
+      "coverImage": "/classic/wuthering-heights/cover.webp",
+      "publishedAt": "2026-03-10",
+      "chapterCount": 8,
+      "slideCount": 83,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "tom-sawyer",
+      "title": {
+        "en": "The Adventures of Tom Sawyer",
+        "zh": "汤姆·索亚历险记",
+        "es": "Las aventuras de Tom Sawyer"
+      },
+      "author": "Mark Twain",
+      "description": {
+        "en": "A boy who fakes his own funeral, tricks the whole town into painting a fence, and hunts for buried treasure. The original troublemaker.",
+        "zh": "一个假装自己死了的男孩，骗全镇人帮他刷围栏，还去挖宝藏。最初的捣蛋鬼。",
+        "es": "Un chico que finge su propio funeral, engaña a todo el pueblo para que pinten una cerca, y busca un tesoro enterrado. El alborotador original."
+      },
+      "coverImage": "/classic/tom-sawyer/cover.webp",
+      "publishedAt": "2026-03-11",
+      "chapterCount": 8,
+      "slideCount": 49,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "oliver-twist",
+      "title": {
+        "en": "Oliver Twist",
+        "zh": "雾都孤儿",
+        "es": "Oliver Twist"
+      },
+      "author": "Charles Dickens",
+      "description": {
+        "en": "An orphan asks for more food and ends up in a criminal underworld. Pickpockets, murder, and the question: can one good kid survive a rotten world?",
+        "zh": "一个孤儿多要了一碗粥，结果卷入了犯罪世界。扒手、谋杀，和一个问题：一个好孩子能在糟糕的世界里活下来吗？",
+        "es": "Un huérfano pide más comida y termina en el mundo criminal. Carteristas, asesinatos, y la pregunta: ¿puede un buen chico sobrevivir en un mundo podrido?"
+      },
+      "coverImage": "/classic/oliver-twist/cover.webp",
+      "publishedAt": "2026-03-11",
+      "chapterCount": 8,
+      "slideCount": 49,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "heidi",
+      "title": {
+        "en": "Heidi",
+        "zh": "海蒂",
+        "es": "Heidi"
+      },
+      "author": "Johanna Spyri",
+      "description": {
+        "en": "A little girl melts her grandfather's frozen heart in the Swiss Alps. Then they take her away. The mountains are calling and she must go.",
+        "zh": "一个小女孩在阿尔卑斯山融化了爷爷冰封的心。然后他们把她带走了。山在召唤她，她必须回去。",
+        "es": "Una niña derrite el corazón congelado de su abuelo en los Alpes suizos. Luego se la llevan. Las montañas la llaman y ella debe ir."
+      },
+      "coverImage": "/classic/heidi/cover.webp",
+      "publishedAt": "2026-03-11",
+      "chapterCount": 8,
+      "slideCount": 50,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-jungle-book",
+      "title": {
+        "en": "The Jungle Book",
+        "zh": "丛林之书",
+        "es": "El libro de la selva"
+      },
+      "author": "Rudyard Kipling",
+      "description": {
+        "en": "A human baby raised by wolves, taught by a bear, protected by a panther. He belongs to the jungle — until the jungle says he doesn't.",
+        "zh": "一个被狼群养大的人类婴儿，熊教他本领，黑豹保护他。他属于丛林——直到丛林说他不属于。",
+        "es": "Un bebé humano criado por lobos, enseñado por un oso, protegido por una pantera. Pertenece a la selva — hasta que la selva dice que no."
+      },
+      "coverImage": "/classic/the-jungle-book/cover.webp",
+      "publishedAt": "2026-03-11",
+      "chapterCount": 8,
+      "slideCount": 52,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "black-beauty",
+      "title": {
+        "en": "Black Beauty",
+        "zh": "黑骏马",
+        "es": "Belleza Negra"
+      },
+      "author": "Anna Sewell",
+      "description": {
+        "en": "A horse tells his own story — from paradise to hell and back. The book that changed how the world treats animals.",
+        "zh": "一匹马讲述自己的故事——从天堂到地狱再回来。改变了世界对待动物方式的那本书。",
+        "es": "Un caballo cuenta su propia historia — del paraíso al infierno y de vuelta. El libro que cambió cómo el mundo trata a los animales."
+      },
+      "coverImage": "/classic/black-beauty/cover.webp",
+      "publishedAt": "2026-03-11",
+      "chapterCount": 8,
+      "slideCount": 52,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "pollyanna",
+      "title": {
+        "en": "Pollyanna",
+        "zh": "波丽安娜",
+        "es": "Pollyanna"
+      },
+      "author": "Eleanor H. Porter",
+      "description": {
+        "en": "An orphan plays a game of finding something to be glad about. It changes an entire town. Then the game breaks — and the town saves her back.",
+        "zh": "一个孤儿玩一个寻找快乐的游戏。它改变了整个小镇。然后游戏崩塌了——小镇反过来拯救了她。",
+        "es": "Una huérfana juega a encontrar algo por lo cual estar contenta. Cambia a todo un pueblo. Luego el juego se rompe — y el pueblo la salva de vuelta."
+      },
+      "coverImage": "/classic/pollyanna/cover.webp",
+      "publishedAt": "2026-03-11",
+      "chapterCount": 8,
+      "slideCount": 50,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "hunger-games",
+      "title": {
+        "en": "The Hunger Games",
+        "zh": "饥饿游戏",
+        "es": "Los Juegos del Hambre"
+      },
+      "author": "Suzanne Collins",
+      "description": {
+        "en": "A girl volunteers to fight to the death in place of her sister — and sparks a revolution.",
+        "zh": "一个女孩自愿替妹妹参加死亡竞技——并点燃了一场革命。",
+        "es": "Una chica se ofrece como voluntaria para luchar a muerte en lugar de su hermana — y enciende una revolución."
+      },
+      "coverImage": "/classic/hunger-games/cover.webp",
+      "publishedAt": "2026-03-20",
+      "chapterCount": 8,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true,
+      "slideCount": 61
+    },
+    {
+      "slug": "matilda",
+      "title": {
+        "en": "Matilda",
+        "zh": "玛蒂尔达",
+        "es": "Matilda"
+      },
+      "author": "Roald Dahl",
+      "description": {
+        "en": "A brilliant little girl discovers she has powers — and uses them to fight a tyrant and find a real family.",
+        "zh": "一个天才小女孩发现自己拥有超能力——用它对抗暴君，找到真正的家。",
+        "es": "Una niña brillante descubre que tiene poderes — y los usa para enfrentar a una tirana y encontrar una verdadera familia."
+      },
+      "coverImage": "/classic/matilda/cover.webp",
+      "publishedAt": "2026-03-20",
+      "chapterCount": 7,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true,
+      "slideCount": 63
+    },
+    {
+      "slug": "wrinkle-in-time",
+      "title": {
+        "en": "A Wrinkle in Time",
+        "zh": "时间的皱折",
+        "es": "Una arruga en el tiempo"
+      },
+      "author": "Madeleine L'Engle",
+      "description": {
+        "en": "A girl who thinks she's ordinary travels through space to rescue her father — and learns that love is the only weapon against darkness.",
+        "zh": "一个以为自己很普通的女孩穿越太空去救爸爸——发现爱是对抗黑暗的唯一武器。",
+        "es": "Una chica que se cree ordinaria viaja por el espacio para rescatar a su padre — y descubre que el amor es la única arma contra la oscuridad."
+      },
+      "coverImage": "/classic/wrinkle-in-time/cover.webp",
+      "publishedAt": "2026-03-20",
+      "chapterCount": 7,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true,
+      "slideCount": 58
+    },
+    {
+      "slug": "anne-frank",
+      "title": {
+        "en": "The Diary of a Young Girl",
+        "zh": "安妮日记",
+        "es": "El diario de Ana Frank"
+      },
+      "author": "Anne Frank",
+      "description": {
+        "en": "A thirteen-year-old girl hides from the Nazis for two years — and writes a diary that becomes the voice of a generation.",
+        "zh": "一个十三岁的女孩躲避纳粹两年——写下了一本成为一代人声音的日记。",
+        "es": "Una niña de trece años se esconde de los nazis durante dos años — y escribe un diario que se convierte en la voz de una generación."
+      },
+      "coverImage": "/classic/anne-frank/cover.webp",
+      "publishedAt": "2026-03-20",
+      "chapterCount": 7,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true,
+      "slideCount": 65
+    },
+    {
+      "slug": "moby-dick",
+      "title": {
+        "en": "Moby Dick",
+        "zh": "白鲸记",
+        "es": "Moby Dick"
+      },
+      "author": "Herman Melville",
+      "description": {
+        "en": "A one-legged captain drags his crew across the ocean to hunt the white whale that maimed him. Obsession, grief, and the most epic revenge quest in literature.",
+        "zh": "一个独腿船长拖着全船人穿越大洋去猎杀咬掉他腿的白鲸。执念、悲伤、以及文学史上最史诗级的复仇之旅。",
+        "es": "Un capitán con una sola pierna arrastra a su tripulación por el océano para cazar a la ballena blanca que lo mutilió. Obsesión, dolor y la búsqueda de venganza más épica de la literatura."
+      },
+      "coverImage": "/classic/moby-dick/cover.webp",
+      "publishedAt": "2026-04-11",
+      "chapterCount": 8,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true,
+      "slideCount": 83
+    }
+  ]
+}

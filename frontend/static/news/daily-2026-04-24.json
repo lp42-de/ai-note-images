@@ -1,0 +1,664 @@
+{
+  "slug": "daily-2026-04-24",
+  "title": {
+    "en": "2026-04-24"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "U.S. Blockade of Strait of Hormuz Continues as Israel-Lebanon Ceasefire Is Extended Three Weeks"
+      },
+      "body": {
+        "en": "Defense Secretary Pete Hegseth and Joint Chiefs Chair Gen. Dan Caine briefed reporters Friday on the ongoing conflict with Iran as a U.S. blockade of the Strait of Hormuz remains in place, stranding thousands of seafarers and contributing to higher gas and jet fuel prices. President Trump announced a three-week extension of the Israel-Lebanon ceasefire, though Hezbollah and Israeli forces exchanged fire shortly after the announcement. A Reuters/Ipsos poll found that 77 percent of registered U.S. voters assign Trump at least some responsibility for rising gas prices. Airlines have begun canceling flights as jet fuel supplies tighten, and analysts note that the underlying dispute with Iran centers on its nuclear program, with some coverage revisiting the 2015 JCPOA that the Trump administration rejected."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets such as NPR emphasize the humanitarian and economic costs of the blockade, highlighting the thousands of seafarers stranded aboard ships and the global economic shockwaves. Coverage stresses the fragility of the Israel-Lebanon ceasefire, noting that Hezbollah and Israel traded fire within hours of its extension, and frames the conflict as one generating widespread civilian disruption."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets frame the U.S. posture as a position of strength, with Fox News describing the economic pressure on Iran as reaching 'peak leverage.' National Review focuses on enforcement gaps, arguing that Turkey's regulatory and commercial environment is a weak link undermining Trump's economic campaign against Tehran, suggesting the strategy is sound but its execution needs tightening."
+      },
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/5846977-watch-live-pete-hegseth-dan-caine-iran-briefing-strait-of-hormuz/",
+          "bias": "central"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/energy-environment/5846991-americans-blame-donald-trump-iran-rising-gas-prices-survey/",
+          "bias": "central"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/administration/5845928-live-updates-trump-iran/",
+          "bias": "central"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/business/personal-finance/5846935-what-to-know-if-your-flight-is-canceled-over-rising-jet-fuel-costs/",
+          "bias": "central"
+        },
+        {
+          "name": "Christian Science Monitor",
+          "url": "https://www.csmonitor.com/USA/Foreign-Policy/2026/0423/iran-war-trump-obama-jcpoa-nuclear-deal?icid=rss",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/24/g-s1-118595/middle-east-war-updates",
+          "bias": "left"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/24/g-s1-118594/up-first-newsletter-strait-of-hormuz-lebanon-israel-marijuana-reclassification-georgia-wildfires-polymarket",
+          "bias": "left"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/24/nx-s1-5797793/thousands-of-seafarers-stranded-by-ongoing-us-blockade-on-strait-of-hormuz",
+          "bias": "left"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/24/nx-s1-5791323/morning-news-brief",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/us/us-economic-chokehold-iran-reaches-peak-leverage-more-top-headlines",
+          "bias": "right"
+        },
+        {
+          "name": "National Review",
+          "url": "https://www.nationalreview.com/2026/04/turkey-is-the-weak-link-in-trumps-economic-war-on-iran/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Trump administration reclassifies medical marijuana as a less-dangerous drug"
+      },
+      "body": {
+        "en": "Acting Attorney General Todd Blanche signed an order reclassifying state-licensed medical marijuana as a less-dangerous drug. The action follows President Donald Trump's call for a more 'common sense' policy on the substance. Public polling indicates Americans hold mixed views on marijuana's effects on users and on U.S. society, with some surveys showing growing skepticism."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlet NPR covered the development as part of broader morning news roundups, framing the action as the Trump administration 'easing' rules on medical marijuana. The story was grouped alongside other national and international items rather than treated as a standalone policy focus."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "Christian Science Monitor",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/0424/marijuana-trump-reclassification-cannabis?icid=rss",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/24/g-s1-118594/up-first-newsletter-strait-of-hormuz-lebanon-israel-marijuana-reclassification-georgia-wildfires-polymarket",
+          "bias": "left"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/24/nx-s1-5791323/morning-news-brief",
+          "bias": "left"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "DeSantis and Democratic-led states pursue new congressional maps ahead of midterms"
+      },
+      "body": {
+        "en": "Florida Gov. Ron DeSantis has called a special session to consider a new U.S. House district map, despite a state provision barring lawmakers from drawing congressional seats with the intent of favoring a political party. At the same time, Democratic-led states including California, Illinois, New Jersey and New York are pursuing their own redistricting efforts. Reporting indicates that partisan control of the U.S. House could depend on how these competing map changes are resolved. Florida legislators are scheduled to take up the governor's proposed map next Tuesday."
+      },
+      "leftFraming": {
+        "en": "No left-leaning coverage in today's feeds."
+      },
+      "rightFraming": {
+        "en": "Right-leaning commentary frames the redistricting push as a fight Democrats initiated, arguing that Democratic-run states like California, Illinois, New Jersey and New York will lose House seats and Electoral College influence as a consequence of their own policies. National Review's coverage situates the dispute within a broader state-level gerrymandering conflict, including developments in Virginia."
+      },
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/opinion/campaign/5846155-democrats-responsible-gerrymandering/",
+          "bias": "central"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/04/24/desantis-florida-redistricting-gop-house",
+          "bias": "central"
+        },
+        {
+          "name": "National Review",
+          "url": "https://www.nationalreview.com/2026/04/the-week-virginias-gerrymandering-war/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Reported Pentagon email outlines options to penalize NATO allies, including possible suspension of Spain, over Iran war"
+      },
+      "body": {
+        "en": "A leaked internal Pentagon email reportedly outlines options for penalizing NATO allies that declined to support the United States in the Iran war. Spain is singled out in the reporting after refusing US access to its bases and airspace, with suspension from the alliance listed among the considered measures. NATO responded that there is 'no provision' in its founding treaty to expel members. Madrid pushed back on the reported proposals."
+      },
+      "leftFraming": {
+        "en": "No left-leaning coverage in today's feeds."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cz78x703lrvo?at_medium=RSS&at_campaign=rss",
+          "bias": "central"
+        },
+        {
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/spain-responds-to-reported-us-plans-to-punish-nato-allies/a-76923103?maca=en-rss-en-all-1573-rdf",
+          "bias": "central"
+        },
+        {
+          "name": "Euronews",
+          "url": "http://www.euronews.com/2026/04/24/pentagon-email-floats-punishing-nato-allies-over-iran-war-suspending-spain",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU leaders approve \u20ac90bn loan for Ukraine at Cyprus summit, first gathering without Orb\u00e1n"
+      },
+      "body": {
+        "en": "EU leaders met for an informal summit in Ayia Napa, Cyprus, where they approved a \u20ac90 billion loan for Ukraine after Hungary lifted its veto. It was the first such meeting held without Hungarian Prime Minister Viktor Orb\u00e1n in attendance. Ukrainian President Volodymyr Zelenskyy used the occasion to push for full EU accession and rejected what he described as a symbolic membership path, while EU leaders remained cautious about opening accession negotiations or granting fast-track procedures. The agenda also included high energy prices and Iran policy, with EU top diplomat Kaja Kallas arguing that nuclear experts should be included in talks with Tehran."
+      },
+      "leftFraming": {
+        "en": "Le Monde centres Zelenskyy's appeal for EU membership and frames the loan approval as a backdrop to the accession debate, emphasising that European leaders remain cautious and unwilling to grant Ukraine shortcuts. The focus is on the tension between Kyiv's ambitions and the bloc's measured response on enlargement."
+      },
+      "rightFraming": {
+        "en": "Die Welt highlights the absence of Orb\u00e1n with mixed assessments \u2014 some welcoming it, others warning he was never an impossible partner \u2014 and underscores German Chancellor Merz's call for budgetary restraint, noting Germany's outsized contribution to the EU budget. A second Die Welt piece frames the summit as showcasing Brussels' powerlessness on high energy prices, portraying the agenda as scattered and the German initiative as insufficient."
+      },
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/iran-talks-should-include-nuclear-experts-eu-top-diplomat/a-76921103?maca=en-rss-en-all-1573-rdf",
+          "bias": "central"
+        },
+        {
+          "name": "Euronews",
+          "url": "http://www.euronews.com/my-europe/2026/04/24/at-first-summit-without-orban-zelenskyy-rejects-symbolic-eu-membership",
+          "bias": "central"
+        },
+        {
+          "name": "Le Monde (English)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/04/24/zelensky-urges-eu-membership-for-ukraine-at-cyprus-summit_6752770_4.html",
+          "bias": "left"
+        },
+        {
+          "name": "Die Welt",
+          "url": "https://www.welt.de/politik/deutschland/article69eb374c8cfdf39fd4bbbed6/eu-gipfel-ohne-orban-erstmals-keine-russen-im-raum-wenn-sie-wissen-was-ich-meine.html",
+          "bias": "right"
+        },
+        {
+          "name": "Die Welt",
+          "url": "https://www.welt.de/politik/ausland/article69eb496e583fce5c812fc0a4/eu-gipfel-dann-zeigt-sich-bruessels-machtlosigkeit-gegen-hohe-energiepreise.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Germany halves growth forecast as energy prices weigh on economy; lawmakers cut fuel tax"
+      },
+      "body": {
+        "en": "Germany's government has halved its economic growth forecast as the ifo business climate index fell to its lowest level since 2020, which officials and analysts attribute to elevated energy prices following the Iran war. Industry representatives have criticised the Merz government over stalled reforms. Lawmakers approved a \u20ac0.17 per litre reduction in the fuel tax in response to higher gas prices. The opposition Greens presented a twelve-page crisis package, including a scrappage bonus for heating systems."
+      },
+      "leftFraming": {
+        "en": "No left-leaning coverage in today's feeds."
+      },
+      "rightFraming": {
+        "en": "Right-leaning coverage in Die Welt emphasises business elites' anger at Chancellor Merz, portraying the coalition as self-blocking and failing to deliver key reforms, and frames the ifo index drop as a rising recession risk driven by energy prices. It also presents the Greens' crisis package skeptically, describing it as 'Blindflug' rhetoric aimed partly at positioning for the 2029 election rather than as a straightforward policy response."
+      },
+      "sources": [
+        {
+          "name": "Deutsche Welle: Germany news: Lawmakers vote to lower fuel tax amid high gas prices",
+          "url": "https://www.dw.com/en/germany-news-lawmakers-vote-to-lower-fuel-tax-amid-high-gas-prices/live-76921522?maca=en-rss-en-all-1573-rdf",
+          "bias": "central"
+        },
+        {
+          "name": "Deutsche Welle: German economy growth forecasts halved",
+          "url": "https://www.dw.com/en/german-economy-growth-forecasts-halved/a-76921673?maca=en-rss-en-all-1573-rdf",
+          "bias": "central"
+        },
+        {
+          "name": "Die Welt: Die Wut der Wirtschaft auf den Kanzler",
+          "url": "https://www.welt.de/debatte/plus69ea190aaf304ad3eb229e80/wirtschaftskompetenz-die-wut-der-wirtschaft-auf-den-kanzler.html",
+          "bias": "right"
+        },
+        {
+          "name": "Die Welt: \u201eDas Risiko steigt, dass wir wieder in eine Rezession geraten\"",
+          "url": "https://www.welt.de/wirtschaft/video69eb4e5e26442256f6b58b2a/ifo-geschaeftsklimaindex-auf-tiefstand-das-risiko-steigt-dass-wir-wieder-in-eine-rezession-geraten.html",
+          "bias": "right"
+        },
+        {
+          "name": "Die Welt: Gr\u00fcne werfen Bundesregierung \u201eBlindflug\" vor \u2013 und fordern Abwrackpr\u00e4mie f\u00fcr Heizungen",
+          "url": "https://www.welt.de/politik/deutschland/article69eb4bdc583fce5c812fc0db/energiekrise-gruene-werfen-bundesregierung-blindflug-vor-und-fordern-abwrackpraemie-fuer-heizungen.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Japan's megabanks and JBIC to extend \u00a5250 billion in loans for US projects under bilateral tariff deal"
+      },
+      "body": {
+        "en": "Japan's three megabanks, together with the Japan Bank for International Cooperation (JBIC), will provide \u00a5250 billion in loans to finance projects in the United States under a tariff agreement between the two countries. Additional investments from these entities are expected to be rolled out in stages. Speaking in New York, Finance Minister Satsuki Katayama characterized the Japan-US alliance as being in a 'golden age' and pointed to closer cooperation on supply chains. Katayama also expressed confidence in Japan's economy, describing it as being 'now in transition.'"
+      },
+      "leftFraming": {
+        "en": "No left-leaning coverage in today's feeds."
+      },
+      "rightFraming": {
+        "en": "Right-leaning coverage, represented by Japan Forward, foregrounds Katayama's 'golden age' characterization of the Japan-US alliance and emphasizes deepening bilateral cooperation on supply chains. The framing highlights ministerial confidence in Japan's economic trajectory and presents the financing and alliance rhetoric as a positive signal of strengthening ties with the United States."
+      },
+      "sources": [
+        {
+          "name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/04/24/japan-banks-us-projects/",
+          "bias": "central"
+        },
+        {
+          "name": "Japan Forward",
+          "url": "https://japan-forward.com/us-alliance-finance-golden-age-minister-satsuki-katayama/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "DeepSeek Releases V4 AI Model, Intensifying Competition With U.S. Firms"
+      },
+      "body": {
+        "en": "Chinese artificial intelligence company DeepSeek has unveiled its V4 model, its latest entry in the global AI market. The release positions the firm more directly against leading U.S. AI developers. Coverage frames the launch as a further step in the ongoing technology competition between China and the United States. No additional technical specifications or benchmark comparisons were detailed in the available reporting."
+      },
+      "leftFraming": {
+        "en": "No left-leaning coverage in today's feeds."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-unveils-v4-ai-model-in-fresh-challenge-to-us-rivals",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "South Korean special counsel seeks 30-year prison term for former President Yoon in Pyongyang drone case"
+      },
+      "body": {
+        "en": "A special counsel has requested a 30-year prison sentence for former President Yoon Suk-yeol at his first-instance trial in connection with the alleged Pyongyang drone incursion case. The sentencing demand was made during proceedings tied to the investigation that followed his impeachment. The case is one of several legal matters Yoon faces after leaving office. A ruling from the court has not yet been issued."
+      },
+      "leftFraming": {
+        "en": "No left-leaning coverage in today's feeds."
+      },
+      "rightFraming": {
+        "en": "The Chosun Ilbo reports the development straightforwardly, noting the special counsel's 30-year sentencing demand at Yoon's first-instance trial over the Pyongyang drone case. The framing centers on the procedural milestone of the prosecution's request rather than offering broader political interpretation."
+      },
+      "sources": [
+        {
+          "name": "The Chosun Ilbo",
+          "url": "https://www.chosun.com/national/court_law/2026/04/24/DGUWG4FQX5GCHNHNG7M7NFIMHU/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "news",
+      "region": {
+        "en": "South America"
+      },
+      "heading": {
+        "en": "Peter Thiel meets Milei at Casa Rosada after week of private contacts with Argentine government"
+      },
+      "body": {
+        "en": "Peter Thiel, co-founder of Palantir and PayPal, met with President Javier Milei at the Casa Rosada on Thursday, according to official sources. The meeting, scheduled for 2:00 p.m., followed a week of private, high-level contacts with members of the Argentine government in Buenos Aires. Reports indicate Thiel is spending approximately two months in Argentina, though the reasons for the extended stay have not been publicly disclosed. Milei described the meeting as positive, and discussions reportedly covered liberalism, taxes, wealth and cultural and political topics."
+      },
+      "leftFraming": {
+        "en": "Left-leaning coverage emphasises the ideological affinity between Milei and Thiel, grouping both as anarcho-capitalist libertarians who view socialism and perceived Western decadence as major threats. Commentary frames Thiel's worldview in dystopian terms against Milei's self-described utopian project, and highlights the substantive policy content of the meeting, including wealth taxes and culture-war politics."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "MercoPress",
+          "url": "https://en.mercopress.com/2026/04/23/tech-magnate-peter-thiel-meets-milei-after-a-week-of-private-contacts-with-the-argentine-government?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "bias": "central"
+        },
+        {
+          "name": "Buenos Aires Herald",
+          "url": "https://buenosairesherald.com/politics/peter-thiel-meets-with-javier-milei-in-buenos-aires",
+          "bias": "central"
+        },
+        {
+          "name": "Buenos Aires Times",
+          "url": "https://www.batimes.com.ar/news/opinion-and-analysis/peter-thiels-dystopia-mileis-utopia.phtml",
+          "bias": "left"
+        },
+        {
+          "name": "Buenos Aires Times",
+          "url": "https://www.batimes.com.ar/news/argentina/argentinas-president-javier-milei-hails-wonderful-meeting-with-peter-thiel-at-casa-rosada.phtml",
+          "bias": "left"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "news",
+      "region": {
+        "en": "South America"
+      },
+      "heading": {
+        "en": "Brazil commissions first Tamandar\u00e9-class frigate and signs letter of intent to double order to eight ships"
+      },
+      "body": {
+        "en": "The Brazilian Navy formally commissioned the F200 Tamandar\u00e9, the lead ship of its Tamandar\u00e9-class frigate program, in Rio de Janeiro on April 24, 2026. It is the first frigate built in Brazil since 1980 and the first vessel delivered under contracts signed in 2020. On April 20 in Hannover, President Luiz In\u00e1cio Lula da Silva signed a Letter of Intent to add a second batch of four frigates, bringing the total planned order to eight. The program, developed with German industrial partners, is intended to modernize a fleet that currently consists of six main frigates described as aging."
+      },
+      "leftFraming": {
+        "en": "Folha de S.Paulo frames the commissioning through the lens of an international security environment, linking the expansion of the Tamandar\u00e9 program to the Iran war and presenting the move as a timely modernization of an obsolete fleet. The emphasis is on the scale of the milestone \u2014 the first domestically built frigate in 46 years \u2014 and on the government's decision to double the order as a response to shifting global conditions."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "The Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-navy-tamandare-frigate-germany-four-more-april-2026/",
+          "bias": "central"
+        },
+        {
+          "name": "Folha de S.Paulo (Intl)",
+          "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/brazil/2026/04/war-boosts-brazils-navy-as-it-receives-its-first-frigate-in-46-years.shtml",
+          "bias": "left"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "news",
+      "region": {
+        "en": "South America"
+      },
+      "heading": {
+        "en": "Argentina revokes Casa Rosada press credentials hours before Milei-Thiel meeting"
+      },
+      "body": {
+        "en": "Argentina's government on Thursday revoked the press credentials of all accredited reporters to the Casa Rosada, describing the step as a preventative measure linked to an espionage complaint. Officials did not provide further public detail on the complaint at the time of the announcement. The revocation took effect the same day President Javier Milei was scheduled to host US technology investor Peter Thiel at the presidential palace. Coverage noted that a blanket withdrawal of palace press accreditations is without recent precedent in Argentina."
+      },
+      "leftFraming": {
+        "en": "Left-leaning coverage frames the move as part of a broader pattern of confrontation between the Milei government and the press, highlighting that Milei publicly celebrated the decision on social media. It emphasizes the timing alongside Thiel's visit and characterizes Thiel as a controversial figure, suggesting the credential revocation shielded a politically sensitive meeting from scrutiny."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "Buenos Aires Herald",
+          "url": "https://buenosairesherald.com/politics/argentina-government-bars-all-accredited-reporters-from-presidential-palace",
+          "bias": "central"
+        },
+        {
+          "name": "Buenos Aires Times",
+          "url": "https://www.batimes.com.ar/news/argentina/hours-before-thiel-visit-milei-bans-press-from-casa-rosada-over-espionage-complaint.phtml",
+          "bias": "left"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "news",
+      "region": {
+        "en": "Africa"
+      },
+      "heading": {
+        "en": "Nigeria to arraign 36 military officers over alleged 2025 coup plot against President Tinubu"
+      },
+      "body": {
+        "en": "Nigerian authorities are preparing to arraign 36 serving military officers in connection with an alleged plot to overthrow President Bola Tinubu. The officers are drawn from a larger group that has been in detention since 2025 as part of an ongoing investigation into the alleged conspiracy. The planned arraignment represents a notable step forward in a politically sensitive case that has been reported on over an extended period. Authorities have not publicly released full details of the charges at this stage."
+      },
+      "leftFraming": {
+        "en": "No left-leaning coverage in today's feeds."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "AllAfrica (Premium Times)",
+          "url": "https://allafrica.com/stories/202604240147.html",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "news",
+      "region": {
+        "en": "Africa"
+      },
+      "heading": {
+        "en": "Tanzanian commission of inquiry reports 518 deaths in post-election violence"
+      },
+      "body": {
+        "en": "A Tanzanian commission of inquiry has concluded that 518 people died during post-election violence, according to a report by The East African. The figure is substantially higher than earlier estimates of the death toll. The commission's findings have prompted renewed questions about accountability for the state's response during the unrest. Further details on the inquiry's methodology and recommendations were not provided in the available coverage."
+      },
+      "leftFraming": {
+        "en": "No left-leaning coverage in today's feeds."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "The East African",
+          "url": "https://www.theeastafrican.co.ke/tea/news/east-africa/report-518-people-died-in-tanzania-s-post-election-violence-5433632",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "news",
+      "region": {
+        "en": "Africa"
+      },
+      "heading": {
+        "en": "Madlanga Commission hears testimony on alleged cartel links within South African police and municipalities"
+      },
+      "body": {
+        "en": "Testimony before South Africa's Madlanga Commission has outlined allegations that senior police officials and municipal departments have ties to organised criminal networks. The evidence presented has drawn attention to procurement practices, criminal accountability mechanisms and broader governance in the country's law enforcement system. The commission's proceedings are ongoing, and the allegations have not been adjudicated. Scrutiny of the institutions named in the testimony has increased as a result of the hearings."
+      },
+      "leftFraming": {
+        "en": "Left-leaning coverage from the Mail & Guardian frames the testimony as a stark illustration of institutional decay, emphasising the gap between South Africa's post-apartheid ideals and current allegations of looting. The outlet foregrounds systemic failures in procurement and accountability, treating the hearings as evidence of a broader governance crisis."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "Mail & Guardian",
+          "url": "https://mg.co.za/news/2026-04-24-from-freedom-to-looting/",
+          "bias": "left"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "news",
+      "region": {
+        "en": "Australia / Oceania"
+      },
+      "heading": {
+        "en": "Albanese government signals it will reject proposed 25% windfall tax on gas exports"
+      },
+      "body": {
+        "en": "Independent MP Allegra Spender has proposed a 25% windfall tax on Australia's gas exports, arguing the current arrangements return limited benefit to the country from a profitable industry. The federal resources minister has indicated the Albanese government will not adopt the measure, which was raised in the context of a Greens-led parliamentary probe. Supporters say the tax would address gaps in how gas exports are taxed, while the government's position has prompted criticism from advocates of the change. The debate is unfolding alongside other contested policy matters, including NDIS reforms."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets foreground Spender's argument that the existing tax system is 'faulty' and emphasise the scale of revenue at stake, framing the government's expected rejection as 'caving to gas companies.' Crikey links the decision to a broader narrative of an Albanese government under strain and accused of protecting fossil fuel interests over ordinary voters."
+      },
+      "rightFraming": {
+        "en": "Right-leaning coverage from news.com.au focuses on the resources minister's signal that the government will reject the windfall tax, highlighting the 'billions of dollars' framing and situating the decision as the conclusion of a Greens-led probe rather than as a concession to industry."
+      },
+      "sources": [
+        {
+          "name": "The Guardian Australia",
+          "url": "https://www.theguardian.com/australia-news/live/2026/apr/24/andrew-hastie-us-defence-ndis-reform-cuts-budget-gas-export-fuel-crisis-jim-chalmers-anthony-albanese-ntwnfb",
+          "bias": "left"
+        },
+        {
+          "name": "The Guardian Australia",
+          "url": "https://www.theguardian.com/australia-news/2026/apr/24/afternoon-update-friday-ntwnfb",
+          "bias": "left"
+        },
+        {
+          "name": "Crikey",
+          "url": "https://www.crikey.com.au/2026/04/24/ndis-cuts-gas-tax-albanese-government-trust/",
+          "bias": "left"
+        },
+        {
+          "name": "news.com.au",
+          "url": "https://www.news.com.au/finance/money/tax/minister-hints-no-windfall-tax-as-greensled-probe-wraps-up/news-story/60a94dd940cd35bc923cfb79c1650c13?from=rss-basic",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "news",
+      "region": {
+        "en": "Australia / Oceania"
+      },
+      "heading": {
+        "en": "Ben Roberts-Smith to attend Queensland Anzac Day service as war crime charges proceed"
+      },
+      "body": {
+        "en": "Former Victoria Cross recipient Ben Roberts-Smith, 47, plans to attend an Anzac Day service in Queensland, marking his first commemoration since being criminally charged with war crimes. Court documents released from his bail hearing indicate he had been planning to open a business overseas before the charges were laid. Roberts-Smith has been living in Queensland since his release on bail and faces five charges. Separately, Prime Minister Anthony Albanese issued an Anzac Day tribute to the more than 100,000 Australians who have died in service."
+      },
+      "leftFraming": {
+        "en": "Left-leaning coverage from The Guardian Australia foregrounds the tension between Roberts-Smith's public participation in a 'sacred' national commemoration and his pending war crime charges, noting his past status as one of Australia's most lionised soldiers. A companion podcast extends the scrutiny to institutional questions, including the continued display of his uniform and medals at the Australian War Memorial and broader policy issues such as the veterans' suicide royal commission and defence spending."
+      },
+      "rightFraming": {
+        "en": "Right-leaning coverage in news.com.au centres on the Prime Minister's tribute to Australia's war dead and the broader Anzac legacy, framing the day around national remembrance rather than the Roberts-Smith case. The outlet in the provided coverage does not directly engage with his planned attendance or the charges against him."
+      },
+      "sources": [
+        {
+          "name": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/ben-roberts-smith-was-planning-to-leave-australia-court-documents-show/9vghfpo0d",
+          "bias": "central"
+        },
+        {
+          "name": "The Guardian Australia",
+          "url": "https://www.theguardian.com/australia-news/2026/apr/24/ben-roberts-smith-anzac-day-service-queensland-ntwnfb",
+          "bias": "left"
+        },
+        {
+          "name": "The Guardian Australia",
+          "url": "https://www.theguardian.com/australia-news/audio/2026/apr/24/the-minister-for-veterans-affairs-on-anzac-day-ben-roberts-smith-and-increased-defence-spending-australian-politics-podcast",
+          "bias": "left"
+        },
+        {
+          "name": "news.com.au",
+          "url": "https://www.news.com.au/national/anthony-albanese-remembers-those-who-did-not-grow-old-in-anzac-day-tribute/news-story/17e3278fc53d577c2d0fa5cfa7dde2c5?from=rss-basic",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "news",
+      "region": {
+        "en": "Australia / Oceania"
+      },
+      "heading": {
+        "en": "NDIS to reassess all participants under new method amid planned funding reduction"
+      },
+      "body": {
+        "en": "The Australian government is implementing a reset of the National Disability Insurance Scheme (NDIS) under which all current participants will be reassessed using a new method. The change has prompted concern among participants about potential changes to their funding levels. The reset is associated with a planned $15 billion reduction in NDIS spending, while defence spending is set to increase by $53 billion. Details of how the new assessment process will work and how it will affect individual funding packages remain a central question for participants and advocates."
+      },
+      "leftFraming": {
+        "en": "Left-leaning coverage in Crikey frames the NDIS reset as a values-based contrast, juxtaposing the $15 billion cut to disability support against the $53 billion increase to defence spending and questioning the justification for the reforms. The piece is sceptical of the case for change, suggesting the scheme is being portrayed as broken to build support for cuts, and centres the perspective of disabled people affected by the reset."
+      },
+      "rightFraming": {
+        "en": "No right-leaning coverage in today's feeds."
+      },
+      "sources": [
+        {
+          "name": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/the-burning-questions-at-the-centre-of-the-ndis-reset-and-how-it-could-affect-your-funding/jx15ronen",
+          "bias": "central"
+        },
+        {
+          "name": "Crikey",
+          "url": "https://www.crikey.com.au/2026/04/24/ndis-cuts-reforms-affected-people-disability-defence-funding-grace-tame/",
+          "bias": "left"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "twenty-thousand-leagues",
+  "title": {
+    "en": "Twenty Thousand Leagues Under the Sea",
+    "zh": "海底两万里",
+    "es": "Veinte mil leguas de viaje submarino"
+  },
+  "author": "Jules Verne",
+  "coverImage": "/classic/twenty-thousand-leagues/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Sea Monster",
+        "zh": "海怪",
+        "es": "El monstruo marino"
+      },
+      "coverImage": "/classic/twenty-thousand-leagues/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/twenty-thousand-leagues/art/ch1-s1.webp",
+          "text": {
+            "en": "In the year 1866, ships across every ocean reported a terrifying encounter — a luminous creature of enormous length, far larger than any whale. It moved with impossible speed, spouting columns of water high into the air. The thing rammed ironclad hulls and vanished before any gun could be trained on it. Newspapers screamed. Governments debated. The sea lanes of the world were gripped by fear.",
+            "zh": "1866年，各大洋的船只纷纷报告了一次可怕的遭遇——一个巨大的发光生物，体长远超任何鲸鱼。它以不可思议的速度移动，将水柱喷射到高空。它撞击铁甲船壳，在任何火炮瞄准之前就消失无踪。报纸大肆报道，各国政府争论不休，全世界的航线都笼罩在恐惧之中。",
+            "es": "En el año 1866, barcos de todos los océanos reportaron un encuentro aterrador — una criatura luminosa de enorme longitud, mucho más grande que cualquier ballena. Se movía a una velocidad imposible, lanzando columnas de agua al aire. Embestía cascos blindados y desaparecía antes de que cualquier cañón pudiera apuntar. Los periódicos gritaban. Los gobiernos debatían. Las rutas marítimas del mundo estaban dominadas por el miedo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/twenty-thousand-leagues/art/ch1-s2.webp",
+          "text": {
+            "en": "Professor Pierre Aronnax, a French naturalist of some renown, was invited aboard the frigate Abraham Lincoln to join the hunt. With him came his faithful servant Conseil and the Canadian harpooner Ned Land — a man who had never missed his mark. They sailed for months. Then one night, the creature appeared: two jets of phosphorescent light cutting through black water. Ned Land hurled his harpoon. It struck metal. The thing was no animal. The collision flung all three men into the sea, and they found themselves clinging to the iron hull of a submarine.",
+            "zh": "法国著名博物学家皮埃尔·阿龙纳斯教授应邀登上林肯号护卫舰参与追捕。随行的有他忠实的仆人龚赛伊和加拿大捕鲸手尼德·兰——一个从未失手的人。他们航行了数月。一天夜里，那生物出现了：两道磷光划破黑色海面。尼德·兰掷出鱼叉，击中的是金属。那东西根本不是动物。碰撞将三人抛入大海，他们发现自己紧紧趴在一艘潜水艇的铁壳上。",
+            "es": "El profesor Pierre Aronnax, un naturalista francés de cierto renombre, fue invitado a bordo de la fragata Abraham Lincoln para unirse a la cacería. Con él venían su fiel sirviente Conseil y el arponero canadiense Ned Land — un hombre que nunca había fallado su tiro. Navegaron durante meses. Entonces una noche, la criatura apareció: dos chorros de luz fosforescente cortando el agua negra. Ned Land lanzó su arpón. Golpeó metal. Aquello no era un animal. La colisión arrojó a los tres hombres al mar, y se encontraron aferrándose al casco de hierro de un submarino."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Captain Nemo",
+        "zh": "尼摩船长",
+        "es": "El Capitán Nemo"
+      },
+      "coverImage": "/classic/twenty-thousand-leagues/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/twenty-thousand-leagues/art/ch2-s1.webp",
+          "text": {
+            "en": "A hatch opened. Men in dark clothing hauled the three survivors inside. They were led through narrow corridors lit by electricity — a marvel in itself — into a salon of unimaginable luxury: twelve thousand volumes lining the walls, paintings by the great masters, a pipe organ, and windows looking out into the open sea. Then the captain appeared. He called himself Nemo — Latin for 'no one.' He spoke every language. His eyes burned with intelligence and sorrow. 'The sea is everything,' he told them. 'I am not what you call a civilized man. I have done with society entirely.'",
+            "zh": "一扇舱门打开了。穿深色衣服的人将三个幸存者拉了进去。他们被带过用电力照明的狭窄走廊——这本身就是一个奇迹——进入一间奢华得难以想象的客厅：一万两千册书排列在墙上，大师们的画作，一架管风琴，还有望向大海的窗户。然后船长出现了。他自称尼摩——拉丁语意为“无名氏”。他会说每一种语言。他的眼中燃烧着智慧和悲伤。“大海就是一切，”他对他们说。“我不是你们所说的文明人。我已经与人类社会彻底决裂了。”",
+            "es": "Una escotilla se abrió. Hombres con ropa oscura arrastraron a los tres sobrevivientes adentro. Fueron conducidos por pasillos estrechos iluminados con electricidad — una maravilla en sí misma — hasta un salón de lujo inimaginable: doce mil volúmenes alineando las paredes, pinturas de los grandes maestros, un órgano de tubos, y ventanas que daban al mar abierto. Entonces apareció el capitán. Se llamaba a sí mismo Nemo — en latín, 'nadie'. Hablaba todos los idiomas. Sus ojos ardían con inteligencia y tristeza. 'El mar lo es todo,' les dijo. 'No soy lo que ustedes llaman un hombre civilizado. He terminado con la sociedad por completo.'"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/twenty-thousand-leagues/art/ch2-s2.webp",
+          "text": {
+            "en": "The Nautilus was a masterpiece. Powered entirely by electricity drawn from the sea, it could dive to any depth, outrun any warship, and sustain its crew indefinitely. Nemo had designed every instrument, forged every plate. He showed them how the ship breathed, how it fed its crew from the ocean's bounty — fish, seaweed, oyster flour. 'Everything I need,' Nemo said, 'the sea provides.' But the three men were not guests. They were prisoners. Nemo could never let them leave, for they had seen his secret — and the world must never know the Nautilus existed.",
+            "zh": "鹦鹉螺号是一件杰作。完全依靠从海洋中提取的电力驱动，它可以潜到任何深度，跑过任何军舰，并无限期地维持船员的生存。尼摩亲自设计了每一件仪器，锻造了每一块钢板。他向他们展示了这艘船如何呼吸，如何用海洋的馈赠养活船员——鱼、海藻、牡蛎面粉。“我需要的一切，”尼摩说，“海洋都能提供。”但三个人不是客人，而是囚徒。尼摩永远不能让他们离开，因为他们已经看到了他的秘密——而世界绝不能知道鹦鹉螺号的存在。",
+            "es": "El Nautilus era una obra maestra. Impulsado enteramente por electricidad extraída del mar, podía sumergirse a cualquier profundidad, superar a cualquier buque de guerra y mantener a su tripulación indefinidamente. Nemo había diseñado cada instrumento, forjado cada placa. Les mostró cómo respiraba el barco, cómo alimentaba a su tripulación con los tesoros del océano — peces, algas, harina de ostras. 'Todo lo que necesito,' dijo Nemo, 'el mar lo provee.' Pero los tres hombres no eran invitados. Eran prisioneros. Nemo nunca podría dejarlos ir, porque habían visto su secreto — y el mundo nunca debía saber que el Nautilus existía."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Wonders of the Deep",
+        "zh": "深海奇观",
+        "es": "Maravillas de las profundidades"
+      },
+      "coverImage": "/classic/twenty-thousand-leagues/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/twenty-thousand-leagues/art/ch3-s1.webp",
+          "text": {
+            "en": "Nemo took them on an underwater hunt through submarine forests near the island of Crespo, walking along the ocean floor in diving suits of his own invention, breathing compressed air from copper tanks upon their backs. The trees were enormous — petrified corals standing rigid as iron, sheltering clouds of fish in every color. Aronnax walked in stunned silence. Sunlight filtered through the canopy above, green and gold, and the sea floor stretched out before them like an endless twilit garden. For the first time, he understood why Nemo had chosen this world over the one above.",
+            "zh": "尼摩带他们穿上他自己发明的潜水服，背着铜制压缩空气罐，在克雷斯波岛附近的海底森林中进行了一次水下狩猎。那些树木巨大无比——石化的珊瑚像铁一样直立着，庇护着五颜六色的鱼群。阿龙纳斯惊呆了，默默地走着。阳光透过头顶的“树冠”洒下来，碧绿金黄，海底在他们面前伸展开去，像一座无尽的暮光花园。他第一次理解了尼摩为什么选择了这个世界，而不是上面的世界。",
+            "es": "Nemo los llevó a una cacería submarina por bosques submarinos cerca de la isla de Crespo, caminando por el fondo del océano con trajes de buceo de su propia invención, respirando aire comprimido de tanques de cobre en sus espaldas. Los árboles eran enormes — corales petrificados tan rígidos como el hierro, albergando nubes de peces de todos los colores. Aronnax caminó en silencio atónito. La luz del sol se filtraba a través del dosel, verde y dorada, y el fondo marino se extendía ante ellos como un jardín crepuscular infinito. Por primera vez, entendió por qué Nemo había elegido este mundo sobre el de arriba."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/twenty-thousand-leagues/art/ch3-s2.webp",
+          "text": {
+            "en": "The wonders never ceased. In the Bay of Vigo, Nemo dived to recover gold from a fleet of Spanish galleons sunk in 1702 — millions in bullion, his private treasury, funding his war against the surface world. Near the island of Santorin, the Nautilus passed through an underwater tunnel connecting the Red Sea to the Mediterranean — a passage known only to Nemo. And one midnight, Aronnax pressed his face to the salon window and saw, rising from the ocean floor, the ruins of Atlantis: fallen columns, crumbled aqueducts, the bones of a civilization ten thousand years dead, lit by the glow of an undersea volcano.",
+            "zh": "奇迹从未停止。在维戈湾，尼摩潜入水中打捞1702年沉没的西班牙舰队的黄金——数百万金银，是他的私人金库，资助着他对地面世界的战争。在圣托里尼岛附近，鹦鹉螺号穿过一条连接红海和地中海的水下隧道——一条只有尼摩知道的通道。一天午夜，阿龙纳斯把脸贴在客厅窗户上，看到从海底升起的亚特兰蒂斯废墟：倒塌的柱子、崩裂的渡槽、一个消亡了一万年的文明的遗骸，被海底火山的光芒照亮。",
+            "es": "Las maravillas nunca cesaban. En la Bahía de Vigo, Nemo buceó para recuperar oro de una flota de galeones españoles hundidos en 1702 — millones en lingotes, su tesoro privado, financiando su guerra contra el mundo de la superficie. Cerca de la isla de Santorín, el Nautilus pasó por un túnel submarino que conectaba el Mar Rojo con el Mediterráneo — un pasaje conocido solo por Nemo. Y una medianoche, Aronnax presionó su rostro contra la ventana del salón y vio, elevándose desde el fondo del océano, las ruinas de la Atlántida: columnas caídas, acueductos desmoronados, los huesos de una civilización muerta hace diez mil años, iluminados por el resplandor de un volcán submarino."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Maelstrom",
+        "zh": "大漩涡",
+        "es": "El Maelstrom"
+      },
+      "coverImage": "/classic/twenty-thousand-leagues/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/twenty-thousand-leagues/art/ch4-s1.webp",
+          "text": {
+            "en": "But Captain Nemo was not merely an explorer — he was a destroyer. When a warship flying a flag Nemo despised appeared on the horizon, he rammed it without mercy. Aronnax watched in horror through the salon window as the vessel split apart and sank, hundreds of sailors thrashing in the water. That night he found Nemo weeping before a portrait of a woman and children — his family, taken from him by the nation whose flag that warship flew. 'I am the law, I am the judge,' Nemo whispered. 'I am the oppressed, and there is the oppressor.' Aronnax finally understood: Nemo's genius and Nemo's madness were the same thing.",
+            "zh": "但尼摩船长不仅仅是探险家——他还是毁灭者。当一艘悬挂着尼摩痛恨的旗帜的军舰出现在地平线上时，他毫不留情地撞击了它。阿龙纳斯透过客厅窗户惊恐地看着那艘船裂成两半沉没，数百名水手在水中挣扎。那天夜里，他发现尼摩在一幅女人和孩子的画像前哭泣——那是他的家人，被那面旗帜所代表的国家夺走了。“我就是法律，我就是审判者，”尼摩低声说。“我是被压迫者，而那就是压迫者。”阿龙纳斯终于明白了：尼摩的天才和尼摩的疯狂是同一件事。",
+            "es": "Pero el Capitán Nemo no era meramente un explorador — era un destructor. Cuando un buque de guerra con una bandera que Nemo despreciaba apareció en el horizonte, lo embistió sin piedad. Aronnax observó con horror a través de la ventana del salón cómo el barco se partía y hundía, cientos de marineros luchando en el agua. Esa noche encontró a Nemo llorando ante un retrato de una mujer y unos niños — su familia, arrebatada por la nación cuya bandera ondeaba en ese buque. 'Yo soy la ley, yo soy el juez,' susurró Nemo. 'Yo soy el oprimido, y ahí está el opresor.' Aronnax finalmente entendió: el genio de Nemo y la locura de Nemo eran la misma cosa."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/twenty-thousand-leagues/art/ch4-s2.webp",
+          "text": {
+            "en": "Ned Land had waited long enough. On the coast of Norway, as the Nautilus was drawn toward the monstrous whirlpool of the Maelstrom, the three men seized their chance. They climbed into the dinghy and cut loose just as the submarine plunged into the vortex. The sea roared. The boat spun. Aronnax lost consciousness. He woke in a fisherman's hut on the Lofoten Islands, alive, with Conseil and Ned Land beside him. Of the Nautilus, nothing was ever seen again. Did it survive the Maelstrom? Is Captain Nemo still down there, wandering the deep in his iron ship, carrying his grief and his genius through the silent oceans of the world? No one knows. Perhaps no one ever will.",
+            "zh": "尼德·兰已经等够了。在挪威海岸，当鹦鹉螺号被吸向大漩涡时，三个人抓住了机会。他们爬上小艇，在潜水艇跳入漩涡的瞬间割断了缆绳。大海怒吼。小船旋转。阿龙纳斯失去了知觉。他在罗弗敦群岛一间渔民小屋里醒来，活着，龚赛伊和尼德·兰就在身边。鹦鹉螺号，从此再也没有人见过。它在大漩涡中幸存了吗？尼摩船长是否仍在那里，驾着他的铁船在深海中漫游，带着他的悲伤和天才穿越世界上寂静的海洋？没有人知道。也许永远不会有人知道。",
+            "es": "Ned Land había esperado suficiente. En la costa de Noruega, mientras el Nautilus era arrastrado hacia el monstruoso remolino del Maelstrom, los tres hombres aprovecharon su oportunidad. Subieron al bote y se soltaron justo cuando el submarino se sumergía en el vórtice. El mar rugió. El bote giró. Aronnax perdió el conocimiento. Despertó en la cabaña de un pescador en las Islas Lofoten, vivo, con Conseil y Ned Land a su lado. Del Nautilus, nunca se volvió a ver nada. ¿Sobrevivió al Maelstrom? ¿Sigue el Capitán Nemo ahí abajo, vagando por las profundidades en su barco de hierro, llevando su dolor y su genio por los océanos silenciosos del mundo? Nadie lo sabe. Quizás nadie lo sabrá jamás."
+          }
+        }
+      ]
+    }
+  ]
+}

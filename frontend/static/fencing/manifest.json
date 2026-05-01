@@ -1,0 +1,228 @@
+{
+  "decks": [
+    {
+      "slug": "epee-comeback-tactics",
+      "coverImage": "/fencing/epee-comeback-tactics-cover.webp",
+      "title": {
+        "en": "Epee Comeback Tactics"
+      },
+      "subtitle": {
+        "en": "How to be more aggressive when trailing"
+      },
+      "languages": [
+        "en"
+      ],
+      "slideCount": 12,
+      "publishedAt": "2026-03-10",
+      "artComplete": true
+    },
+    {
+      "slug": "ten-second-reset",
+      "coverImage": "/fencing/ten-second-reset-cover.webp",
+      "title": {
+        "en": "The 10-Second Reset"
+      },
+      "description": {
+        "en": "How to recover after a bad touch and come back sharper than before."
+      },
+      "publishedAt": "2026-03-08T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "own-the-distance",
+      "coverImage": "/fencing/own-the-distance-cover.webp",
+      "title": {
+        "en": "Own the Distance"
+      },
+      "description": {
+        "en": "Your feet win more touches than your blade."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "pre-bout-ignition",
+      "coverImage": "/fencing/pre-bout-ignition-cover.webp",
+      "title": {
+        "en": "Your Pre-Bout Ignition"
+      },
+      "description": {
+        "en": "The bout starts five minutes before 'Fence.'"
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "read-the-opponent",
+      "coverImage": "/fencing/read-the-opponent-cover.webp",
+      "title": {
+        "en": "Read the Opponent"
+      },
+      "description": {
+        "en": "Stop watching the blade. Start watching the pattern."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "explosive-lunge",
+      "coverImage": "/fencing/explosive-lunge-cover.webp",
+      "title": {
+        "en": "The Explosive Lunge"
+      },
+      "description": {
+        "en": "Speed comes from the back leg. Always."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "parry-like-you-mean-it",
+      "coverImage": "/fencing/parry-like-you-mean-it-cover.webp",
+      "title": {
+        "en": "Parry Like You Mean It"
+      },
+      "description": {
+        "en": "Smaller parry. Faster riposte. That's the whole secret."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "competition-brain-on",
+      "coverImage": "/fencing/competition-brain-on-cover.webp",
+      "title": {
+        "en": "Competition Brain ON"
+      },
+      "description": {
+        "en": "You fence great in practice. Let's fix that."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "set-the-trap",
+      "coverImage": "/fencing/set-the-trap-cover.webp",
+      "title": {
+        "en": "Set the Trap"
+      },
+      "description": {
+        "en": "Make them think they're attacking. They're not."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "find-your-fight-zone",
+      "coverImage": "/fencing/find-your-fight-zone-cover.webp",
+      "title": {
+        "en": "Find Your Fight Zone"
+      },
+      "description": {
+        "en": "Too calm and you're flat. Too amped and you're wild. The sweet spot wins."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "right-of-way-demystified",
+      "coverImage": "/fencing/right-of-way-demystified-cover.webp",
+      "title": {
+        "en": "Right of Way, Demystified"
+      },
+      "description": {
+        "en": "The ref isn't wrong. You just don't see it yet."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "losing-bout-debrief",
+      "coverImage": "/fencing/losing-bout-debrief-cover.webp",
+      "title": {
+        "en": "The Losing Bout Debrief"
+      },
+      "description": {
+        "en": "You lost. Now make it useful."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "tempo-and-timing",
+      "coverImage": "/fencing/tempo-and-timing-cover.webp",
+      "title": {
+        "en": "Tempo and Timing"
+      },
+      "description": {
+        "en": "You're fast enough. You're just predictable."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "solo-drills-that-work",
+      "coverImage": "/fencing/solo-drills-that-work-cover.webp",
+      "title": {
+        "en": "Solo Drills That Actually Work"
+      },
+      "description": {
+        "en": "No partner? No excuse. Twenty minutes. Go."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "YouTube",
+  "short_name": "YouTube",
+  "start_url": "/tube",
+  "display": "standalone",
+  "background_color": "#0f1012",
+  "theme_color": "#FF0000",
+  "icons": [
+    {
+      "src": "/icons/tube-touch-icon.webp",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

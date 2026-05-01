@@ -1,0 +1,369 @@
+{
+  "slug": "osaka-journey",
+  "title": {
+    "en": "Green Light, Red Bridge"
+  },
+  "subtitle": {
+    "en": "Awaji Island, Kibune, and the spaces between"
+  },
+  "coverImage": "/journey/osaka-journey-cover.webp",
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "image": "/journey/osaka-journey-1.jpg",
+      "caption": {
+        "en": "She insisted on the Hello Kitty stop"
+      },
+      "story": {
+        "en": "Awaji Island. A giant red apple, a Hello Kitty on a bench, the ocean behind it all. She ran ahead before I could park the car.\n\nSome detours become the whole trip. This was one of those."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "The sun starts its descent."
+      },
+      "cutouts": {
+        "character": "oj1-totoro-kitty.webp"
+      }
+    },
+    {
+      "id": 2,
+      "image": "/journey/osaka-journey-2.jpg",
+      "caption": {
+        "en": "She stopped for the flowers while the sun was leaving"
+      },
+      "story": {
+        "en": "The garden at golden hour. Pink shoes on a stone path, flowers along the railing, the ocean going amber behind her. She bent down to touch every bloom.\n\nI stood back. Some moments don't need a parent in the frame."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "The light drops lower."
+      },
+      "cutouts": {
+        "character": "oj2-ponyo-flowers.webp"
+      }
+    },
+    {
+      "id": 3,
+      "image": "/journey/osaka-journey-3.jpg",
+      "caption": {
+        "en": "When the sun drops low enough, everything turns to gold"
+      },
+      "story": {
+        "en": "The beachfront cafe. Orange umbrellas. The ocean going flat and golden. She turned to look at me with that expression — the one where she's deciding whether to smile or not.\n\nShe decided yes. The whole sky agreed."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "The sky puts on its final show."
+      },
+      "cutouts": {
+        "character": "oj3-calcifer-sunset.webp"
+      }
+    },
+    {
+      "id": 4,
+      "image": "/journey/osaka-journey-4.jpg",
+      "caption": {
+        "en": "We stood where someone put a heart and the sky agreed"
+      },
+      "story": {
+        "en": "They put a heart-shaped frame at the edge of the cliff. We stood inside it because you have to. The sunset behind us was doing things no filter could improve.\n\nSome clichés earn their keep."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "A quieter kind of sacred."
+      },
+      "cutouts": {
+        "character": "oj4-howl-heart.webp"
+      }
+    },
+    {
+      "id": 5,
+      "image": "/journey/osaka-journey-5.jpg",
+      "caption": {
+        "en": "The small shrines between the buildings"
+      },
+      "story": {
+        "en": "A red torii gate on a side street. She walked through it like she understood. Stone lanterns, swept ground, the city just a wall away.\n\nI didn't teach her to bow. She just did it."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "The menu we couldn't read."
+      },
+      "cutouts": {
+        "character": "oj5-kodama-shrine.webp"
+      }
+    },
+    {
+      "id": 6,
+      "image": "/journey/osaka-journey-6.jpg",
+      "caption": {
+        "en": "Pointing at pictures on a menu we can't fully read"
+      },
+      "story": {
+        "en": "A traditional restaurant. Shoji screens, chopsticks, the menu in kanji. We pointed at pictures and hoped for the best.\n\nThe food arrived. We couldn't name any of it. We ate all of it."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "A red bridge calls us forward."
+      },
+      "cutouts": {
+        "character": "oj6-noface-menu.webp"
+      }
+    },
+    {
+      "id": 7,
+      "image": "/journey/osaka-journey-7.jpg",
+      "caption": {
+        "en": "The bridge was so red it felt like a declaration"
+      },
+      "story": {
+        "en": "She crossed without looking back. The red bridge arcing over the river, the town behind her, clouds piling up above. She walked like she'd been crossing bridges her whole life.\n\nShe's four. She's been alive for a thousand days. Every bridge is her first."
+      },
+      "sentiment": "joyful",
+      "bridge": {
+        "en": "The hills are steep but the flowers help."
+      },
+      "cutouts": {
+        "character": "oj7-ashitaka-bridge.webp"
+      }
+    },
+    {
+      "id": 8,
+      "image": "/journey/osaka-journey-8.jpg",
+      "caption": {
+        "en": "The hills were steep but the flowers made you forget"
+      },
+      "story": {
+        "en": "A flower-lined path climbing through a village. Pink blooms against old stone. She held my hand on the steep parts and let go on the flat.\n\nWe walked uphill for twenty minutes. She didn't complain once. I did, silently."
+      },
+      "sentiment": "peaceful",
+      "bridge": {
+        "en": "Some doors lead backward in time."
+      },
+      "cutouts": {
+        "character": "oj8-mei-flowers.webp"
+      }
+    },
+    {
+      "id": 9,
+      "image": "/journey/osaka-journey-9.jpg",
+      "caption": {
+        "en": "Some doors lead you backward in time"
+      },
+      "story": {
+        "en": "A mountain gate, green mountains rising behind it, moss on every surface. She walked toward it without hesitation.\n\nI keep waiting for her to be afraid of old things. She never is."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "She looked through the gate like she already knew."
+      },
+      "cutouts": {
+        "character": "oj9-heron-gate.webp"
+      }
+    },
+    {
+      "id": 10,
+      "image": "/journey/osaka-journey-10.jpg",
+      "caption": {
+        "en": "She stood at the gate and looked in"
+      },
+      "story": {
+        "en": "An old wooden gate framing a traditional house. She peered through it with her hands on the frame, looking at something I couldn't see from where I stood.\n\nI watched her looking. That's most of fatherhood, I think. Watching someone else discover the world."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "They built a restaurant over a river."
+      },
+      "cutouts": {
+        "character": "oj10-mahito-gate.webp"
+      }
+    },
+    {
+      "id": 11,
+      "image": "/journey/osaka-journey-11.jpg",
+      "caption": {
+        "en": "They built a restaurant over a river under a forest"
+      },
+      "story": {
+        "en": "Kawadoko. Red cushions on wooden platforms suspended over rushing water. A bamboo canopy. Maple leaves filtering the light into something green and alive.\n\nI've eaten in a lot of places. I've never eaten inside a painting before."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "The water doesn't stop for lunch."
+      },
+      "cutouts": {
+        "character": "oj11-haku-river.webp"
+      }
+    },
+    {
+      "id": 12,
+      "image": "/journey/osaka-journey-12.jpg",
+      "caption": {
+        "en": "The water has been falling here longer than any of us"
+      },
+      "story": {
+        "en": "The waterfall. Moss-covered rocks, red lanterns strung overhead, bamboo leaning in. The water pounds the stones below like it has a point to make.\n\nWe sat above it all and ordered noodles. She didn't even look up."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "But she looked up for this."
+      },
+      "cutouts": {
+        "character": "oj12-soot-water.webp"
+      }
+    },
+    {
+      "id": 13,
+      "image": "/journey/osaka-journey-13.jpg",
+      "caption": {
+        "en": "Lunch with a waterfall and she didn't look up from her noodles"
+      },
+      "story": {
+        "en": "The kawadoko close-up. Her mother passing her something across the red-draped table. The waterfall cascading behind them like a movie set.\n\nThe noodles were more interesting than the waterfall. I respect that."
+      },
+      "sentiment": "joyful",
+      "bridge": {
+        "en": "Until she did."
+      },
+      "cutouts": {
+        "character": "oj13-ponyo-noodles.webp"
+      }
+    },
+    {
+      "id": 14,
+      "image": "/journey/osaka-journey-14.jpg",
+      "caption": {
+        "en": "She smiled like the waterfall was just for her"
+      },
+      "story": {
+        "en": "Peace sign. Waterfall behind her. Green tea on the table. Moss on the rocks. The biggest smile of the trip.\n\nMaybe the waterfall was just for her. I'm not qualified to say otherwise."
+      },
+      "sentiment": "joyful",
+      "bridge": {
+        "en": "Some moments ask nothing of you."
+      },
+      "cutouts": {
+        "character": "oj14-mei-peace.webp"
+      }
+    },
+    {
+      "id": 15,
+      "image": "/journey/osaka-journey-15.jpg",
+      "caption": {
+        "en": "Some moments ask nothing of you except to sit still"
+      },
+      "story": {
+        "en": "A foot bath by a stream. Her feet dangling, not quite reaching the water. Dappled sunlight through leaves. The whole world narrowed to warm water and green shade.\n\nWe sat for thirty minutes. Nobody spoke. It was the longest conversation we'd ever had."
+      },
+      "sentiment": "peaceful",
+      "bridge": {
+        "en": "The old rooms hold us differently."
+      },
+      "cutouts": {
+        "character": "oj15-totoro-rest.webp"
+      }
+    },
+    {
+      "id": 16,
+      "image": "/journey/osaka-journey-16.jpg",
+      "caption": {
+        "en": "The room was older than anyone we'd ever meet"
+      },
+      "story": {
+        "en": "A tatami room. Wooden beams, shoji screens, blue-bordered mats. She stood in the middle of it, small against all that careful emptiness.\n\nThe room was made for stillness. She provided it, for once."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "The day finds its ending."
+      },
+      "cutouts": {
+        "character": "oj16-chihiro-room.webp"
+      }
+    },
+    {
+      "id": 17,
+      "image": "/journey/osaka-journey-17.jpg",
+      "caption": {
+        "en": "The room held all of us differently"
+      },
+      "story": {
+        "en": "The ryokan at night. Golden light, someone on a laptop, someone on the floor, the low table holding everything together. The kind of room where the day finally stops.\n\nOne worked. One played. One just breathed. I was the one who breathed."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "They sat at the window."
+      },
+      "cutouts": {
+        "character": "oj17-calcifer-night.webp"
+      }
+    },
+    {
+      "id": 18,
+      "image": "/journey/osaka-journey-18.jpg",
+      "caption": {
+        "en": "I stood behind them and tried to remember everything"
+      },
+      "story": {
+        "en": "Mother and daughter. Backs to me. Looking out through the wooden frame at green immensity — forest and mountain and light that doesn't belong to any of us.\n\nI stood behind them. I didn't take the photo right away. I just looked."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "The path goes on."
+      },
+      "cutouts": {
+        "character": "oj18-nausicaa-window.webp"
+      }
+    },
+    {
+      "id": 19,
+      "image": "/journey/osaka-journey-19.jpg",
+      "caption": {
+        "en": "I watched them walk ahead and the light tried to keep them"
+      },
+      "story": {
+        "en": "A green tunnel of maple leaves. Two figures walking away from me, into the light. Moss on every stone. The path curving out of sight.\n\nI let them walk ahead. Not because I was slow. Because the view from behind was better."
+      },
+      "sentiment": "melancholy",
+      "bridge": {
+        "en": "The path empties out."
+      },
+      "cutouts": {
+        "character": "oj19-ashitaka-path.webp"
+      }
+    },
+    {
+      "id": 20,
+      "image": "/journey/osaka-journey-20.jpg",
+      "caption": {
+        "en": "I wanted to hear only my own footsteps"
+      },
+      "story": {
+        "en": "The empty path. No one ahead, no one behind. Bamboo fences, fallen leaves, light filtering through the canopy in columns.\n\nFor one minute I was alone. Just my footsteps and the forest breathing. It was enough. It's always enough."
+      },
+      "sentiment": "melancholy",
+      "bridge": {
+        "en": "The path leads home."
+      },
+      "cutouts": {
+        "character": "oj20-kodama-forest.webp"
+      }
+    },
+    {
+      "id": 21,
+      "image": "/journey/osaka-journey-21.jpg",
+      "caption": {
+        "en": "The path led home eventually. I wasn't ready."
+      },
+      "story": {
+        "en": "Walking away. The green tunnel closing behind them. The light softer now, the shadows longer, the day doing what days do.\n\nShe'll forget this path. I won't. That's the deal."
+      },
+      "sentiment": "melancholy",
+      "cutouts": {
+        "character": "oj21-heron-farewell.webp"
+      }
+    }
+  ]
+}

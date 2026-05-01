@@ -1,0 +1,852 @@
+{
+  "slug": "wizard-of-oz",
+  "title": {
+    "en": "The Wonderful Wizard of Oz",
+    "zh": "绿野仙踪",
+    "es": "El Maravilloso Mago de Oz"
+  },
+  "author": "L. Frank Baum",
+  "coverImage": "/classic/wizard-of-oz/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Cyclone",
+        "zh": "龙卷风来了",
+        "es": "El Ciclón"
+      },
+      "coverImage": "/classic/wizard-of-oz/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so Dorothy lives in Kansas, right? And Kansas is described as literally the GRAYEST place ever. Gray prairie, gray sky, gray house. Even her Aunt Em and Uncle Henry have been drained of all color and joy by the endless flatness. The only thing that makes Dorothy laugh is her little dog Toto. That's it. That's her whole world.",
+            "zh": "好，多萝西住在堪萨斯州，对吧？堪萨斯被描写成世界上最灰的地方。灰色的草原，灰色的天空，灰色的房子。连她的艾姆婶婶和亨利叔叔都被无尽的平原抽干了所有色彩和快乐。唯一能让多萝西笑的就是她的小狗托托。就这样。这就是她的全部世界。",
+            "es": "Bueno, Dorothy vive en Kansas, ¿verdad? Y Kansas se describe como literalmente el lugar MÁS GRIS que existe. Pradera gris, cielo gris, casa gris. Hasta su Tía Em y su Tío Henry han perdido todo color y alegría por la llanura interminable. Lo único que hace reír a Dorothy es su perrito Toto. Eso es todo. Ese es todo su mundo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s2.webp",
+          "text": {
+            "en": "Then a cyclone hits. Like, a MASSIVE tornado. Uncle Henry runs for the storm cellar, but Toto freaks out and hides under the bed, and Dorothy chases after him because obviously she's not leaving her dog. She doesn't make it to the cellar in time. The whole house gets picked up by the wind — with Dorothy and Toto still inside.",
+            "zh": "然后龙卷风来了。超级大的那种。亨利叔叔跑去地窖躲避，但托托吓坏了躲到床底下，多萝西当然要去追她的狗啊。她没来得及跑进地窖。整栋房子被风卷了起来——多萝西和托托还在里面。",
+            "es": "Entonces llega un ciclón. O sea, un tornado ENORME. El Tío Henry corre al sótano, pero Toto se asusta y se esconde bajo la cama, y Dorothy lo persigue porque obvio no va a dejar a su perro. No llega al sótano a tiempo. Toda la casa es levantada por el viento — con Dorothy y Toto todavía adentro."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s3.webp",
+          "text": {
+            "en": "The house just... floats. For hours. Dorothy is weirdly calm about it — she literally falls asleep while being carried through the sky in a tornado. When she wakes up, the house crashes down with a HUGE jolt. She opens the door and steps outside and everything is just... COLOR. Flowers, fruit trees, a sparkling brook. It's the most beautiful place she's ever seen.",
+            "zh": "房子就……飘着。飘了好几个小时。多萝西居然出奇地淡定——她真的在被龙卷风带着飞的时候睡着了。等她醒来，房子猛地一震砸了下来。她打开门走出去，然后一切都是……颜色。鲜花、果树、一条闪闪发光的小溪。这是她见过的最美的地方。",
+            "es": "La casa simplemente... flota. Por horas. Dorothy está extrañamente tranquila — literalmente se queda dormida mientras es llevada por el cielo en un tornado. Cuando despierta, la casa se estrella con un golpe ENORME. Abre la puerta, sale, y todo es... COLOR. Flores, árboles frutales, un arroyo brillante. Es el lugar más hermoso que ha visto en su vida."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s4.webp",
+          "text": {
+            "en": "These tiny people come up to her — the Munchkins. And they're THANKING her. Because apparently? Her house landed on the Wicked Witch of the East and killed her. Dorothy literally squashed a witch with her house by accident. All that's sticking out from under the house are two feet in silver shoes. Dorothy is like... um, what just happened?",
+            "zh": "一群矮小的人走过来——芒奇金人。他们在感谢她！因为她的房子砸在了东方恶女巫身上，把她压死了。多萝西真的不小心用房子压扁了一个女巫。从房子下面伸出来的只有两只穿着银鞋的脚。多萝西整个人：呃……刚才发生了什么？",
+            "es": "Unas personas diminutas se le acercan — los Munchkins. Y le están AGRADECIENDO. Porque aparentemente su casa cayó sobre la Bruja Mala del Este y la mató. Dorothy literalmente aplastó a una bruja con su casa por accidente. Todo lo que sobresale de debajo de la casa son dos pies con zapatos de plata. Dorothy está como... eh, ¿qué acaba de pasar?"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s5.webp",
+          "text": {
+            "en": "The Good Witch of the North shows up — tiny, wrinkled, dressed in white. She explains that Dorothy has freed the Munchkins from years of slavery under the Wicked Witch. These little people have been oppressed for SO long, and now they're throwing a celebration for this random girl from Kansas who fell out of the sky. Dorothy feels guilty because she didn't do anything on purpose.",
+            "zh": "北方好女巫出现了——矮小的、满脸皱纹、穿着白衣服。她解释说多萝西把芒奇金人从恶女巫多年的奴役中解放了出来。这些小人已经被压迫了好久好久，现在他们正在为这个从天上掉下来的堪萨斯女孩举办庆祝活动。多萝西觉得很内疚，因为她什么都不是故意做的。",
+            "es": "La Bruja Buena del Norte aparece — pequeña, arrugada, vestida de blanco. Explica que Dorothy ha liberado a los Munchkins de años de esclavitud bajo la Bruja Mala. Estas personas han sido oprimidas por TANTO tiempo, y ahora están celebrando a esta chica aleatoria de Kansas que cayó del cielo. Dorothy se siente culpable porque no hizo nada a propósito."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s6.webp",
+          "text": {
+            "en": "The Good Witch gives Dorothy the dead witch's silver shoes and tells her the only person who can help her get home is the great and powerful Wizard of Oz, who lives in the Emerald City. How do you get there? Follow the yellow brick road. Obviously. It starts right at the center of Munchkinland, spiraling outward like a golden promise.",
+            "zh": "好女巫把死去女巫的银鞋送给多萝西，告诉她唯一能帮她回家的人是伟大而强大的奥兹巫师，住在翡翠城。怎么去呢？沿着黄砖路走。这还用说。黄砖路从芒奇金国的中心开始，像一个金色的承诺一样螺旋向外延伸。",
+            "es": "La Bruja Buena le da a Dorothy los zapatos de plata de la bruja muerta y le dice que la única persona que puede ayudarla a volver a casa es el gran y poderoso Mago de Oz, que vive en la Ciudad Esmeralda. ¿Cómo llegas? Sigue el camino de baldosas amarillas. Obvio. Empieza justo en el centro de Munchkinlandia, espiraleando hacia afuera como una promesa dorada."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s7.webp",
+          "text": {
+            "en": "And here's the thing that gets me — the Good Witch kisses Dorothy on the forehead for protection, and Dorothy doesn't even know the kiss is there. She can't see it. But it's going to save her life multiple times. It's like having someone believe in you so hard that it actually protects you, even when you have no idea.",
+            "zh": "还有一个特别打动我的细节——好女巫在多萝西的额头上亲了一下作为保护，多萝西自己根本不知道那个吻在那里。她看不到它。但这个吻会多次救她的命。就像有人如此相信你，以至于真的在保护着你，即使你完全不知道。",
+            "es": "Y esto es lo que me conmueve: la Bruja Buena besa a Dorothy en la frente para protegerla, y Dorothy ni siquiera sabe que el beso está ahí. No puede verlo. Pero le va a salvar la vida varias veces. Es como tener a alguien que cree en ti tan fuerte que realmente te protege, incluso cuando no tienes idea."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s8.webp",
+          "text": {
+            "en": "So Dorothy sets off down the yellow brick road with Toto, wearing these magic silver shoes she doesn't understand, carrying a kiss she can't see, heading toward a wizard she's never met. She's a farm girl from Kansas who just accidentally killed a witch. And she's not scared. She just wants to go home. That's the whole motivation. She just wants to go home.",
+            "zh": "于是多萝西带着托托踏上了黄砖路，穿着她不了解的魔法银鞋，带着一个她看不见的吻，朝一个素未谋面的巫师走去。她只是堪萨斯来的一个农场女孩，刚刚不小心压死了一个女巫。而她并不害怕。她只想回家。这就是全部的动力。她只想回家。",
+            "es": "Así que Dorothy sale por el camino de baldosas amarillas con Toto, usando estos zapatos mágicos de plata que no entiende, llevando un beso que no puede ver, dirigiéndose hacia un mago que nunca ha conocido. Es una chica de granja de Kansas que acaba de matar accidentalmente a una bruja. Y no tiene miedo. Solo quiere volver a casa. Esa es toda la motivación. Solo quiere volver a casa."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s9.webp",
+          "text": {
+            "en": "The Munchkins wave goodbye. The yellow brick road stretches ahead, winding through fields and forests. Dorothy has no map, no plan, just a direction. And can we talk about how this is basically every coming-of-age story ever? Girl leaves the gray world she knows, lands in a world of color, and has to find her own way.",
+            "zh": "芒奇金人挥手告别。黄砖路向前延伸，穿过田野和森林。多萝西没有地图，没有计划，只有一个方向。而且你有没有想过，这基本上就是所有成长故事的原型？女孩离开她熟悉的灰色世界，降落在一个色彩斑斓的世界里，必须找到属于自己的路。",
+            "es": "Los Munchkins se despiden. El camino de baldosas amarillas se extiende adelante, serpenteando por campos y bosques. Dorothy no tiene mapa, no tiene plan, solo una dirección. ¿Y podemos hablar de cómo esto es básicamente toda historia de crecimiento personal? Chica deja el mundo gris que conoce, aterriza en un mundo de color y tiene que encontrar su propio camino."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wizard-of-oz/art/ch1-s10.webp",
+          "text": {
+            "en": "She spends her first night in Oz at a Munchkin farmhouse. They feed her and treat her like royalty. Before she sleeps, she looks at the silver shoes gleaming in the moonlight. They're beautiful and strange and she has no idea what they can do. She doesn't know that the answer to her deepest wish is literally on her feet. We carry what we need and don't even know it. Not yet.",
+            "zh": "她在奥兹的第一个晚上住在一个芒奇金人的农舍里。他们请她吃饭，把她当女王一样对待。入睡前，她看着银鞋在月光下闪闪发光。它们美丽而奇异，她完全不知道它们能做什么。她不知道她最深切愿望的答案就在她的脚上。我们随身携带着自己需要的东西，却浑然不知。还不知道。",
+            "es": "Pasa su primera noche en Oz en una granja Munchkin. La alimentan y la tratan como realeza. Antes de dormir, mira los zapatos de plata brillando bajo la luz de la luna. Son hermosos y extraños y no tiene idea de lo que pueden hacer. No sabe que la respuesta a su deseo más profundo está literalmente en sus pies. Cargamos lo que necesitamos y ni siquiera lo sabemos. Todavía no."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Scarecrow",
+        "zh": "稻草人",
+        "es": "El Espantapájaros"
+      },
+      "coverImage": "/classic/wizard-of-oz/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s1.webp",
+          "text": {
+            "en": "Dorothy is walking along the yellow brick road through cornfields when she spots a scarecrow on a pole. And then? He WINKS at her. She's like excuse me??? He asks her to lift him down and she does, and he just stretches and goes, “Thank you, I've been up there for ages.” As if getting rescued from a pole is totally normal.",
+            "zh": "多萝西正沿着黄砖路穿过玉米地，突然看到杆子上有个稻草人。然后呢？他朝她眨了眨眼！她整个人：不好意思？？？他请她把他放下来，她照做了，他伸了个懒腰说：“谢谢啊，我在上面待好久了。”仿佛从杆子上被救下来是再正常不过的事。",
+            "es": "Dorothy va caminando por el camino de baldosas amarillas entre maizales cuando ve un espantapájaros en un poste. ¿Y entonces? ¡Le GUIÑA el ojo! Ella está como ¿perdón??? Él le pide que lo baje y ella lo hace, y él simplemente se estira y dice: “Gracias, llevo ahí siglos.” Como si ser rescatado de un poste fuera totalmente normal."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s2.webp",
+          "text": {
+            "en": "The Scarecrow's whole deal is that he thinks he's stupid. He's stuffed with straw, he has no brain, and he's convinced this is the worst thing ever. He tells Dorothy his life story — he was made two days ago, stuck on a pole, and a crow literally told him he was an idiot. A CROW. And he believed it. My heart.",
+            "zh": "稻草人的问题就是他觉得自己很笨。他身体里塞满了稻草，没有脑子，他坚信这是世界上最糟糕的事。他跟多萝西讲了自己的生平——他两天前被做出来的，被挂在杆子上，然后一只乌鸦当面说他是白痴。一只乌鸦啊！而他居然信了。我的心。",
+            "es": "El tema del Espantapájaros es que cree que es tonto. Está relleno de paja, no tiene cerebro, y está convencido de que esto es lo peor del mundo. Le cuenta a Dorothy su historia — lo hicieron hace dos días, lo clavaron en un poste, y un cuervo literalmente le dijo que era idiota. ¡Un CUERVO! Y se lo creyó. Mi corazón."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s3.webp",
+          "text": {
+            "en": "When Dorothy tells him she's going to ask the Wizard for a way home, Scarecrow goes, “Do you think the Wizard could give me brains?” And just like that, they're travel buddies. He decides to come along and ask for a brain. Here's what kills me though — from the MOMENT he joins her, he's the one solving problems. Every. Single. Time.",
+            "zh": "当多萝西告诉他她要去请巫师帮她回家时，稻草人说：“你觉得巫师能给我一个脑子吗？”就这样，他们成了旅伴。他决定一起去，向巫师要一个脑子。但最让我受不了的是——从他加入的那一刻起，解决问题的人就是他。每一次。每一次都是。",
+            "es": "Cuando Dorothy le dice que va a pedirle al Mago que la ayude a volver a casa, el Espantapájaros dice: “¿Crees que el Mago podría darme un cerebro?” Y así, sin más, son compañeros de viaje. Decide ir con ella a pedir un cerebro. Pero lo que me mata es esto: desde el MOMENTO en que se une a ella, él es quien resuelve los problemas. Todas. Las. Veces."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s4.webp",
+          "text": {
+            "en": "They hit a gap in the yellow brick road — a big ditch they can't cross. Scarecrow figures out how to get across. They encounter a river — Scarecrow comes up with the plan. A dark forest — Scarecrow navigates. The dude who thinks he has no brain is literally the SMARTEST person in the group. But he can't see it. He genuinely cannot see it.",
+            "zh": "黄砖路上出现了一个大沟——他们过不去。稻草人想出了过去的办法。遇到一条河——稻草人出的主意。黑暗的森林——稻草人带路。这个觉得自己没脑子的家伙，实际上是队伍里最聪明的人。但他看不到。他真的看不到。",
+            "es": "Se topan con un hueco en el camino — una gran zanja que no pueden cruzar. El Espantapájaros descubre cómo pasar. Encuentran un río — el Espantapájaros idea el plan. Un bosque oscuro — el Espantapájaros los guía. El tipo que cree que no tiene cerebro es literalmente la persona MÁS INTELIGENTE del grupo. Pero no lo ve. Genuinamente no puede verlo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s5.webp",
+          "text": {
+            "en": "What I love about Scarecrow is he's not afraid of ANYTHING. Fire, yes — straw is flammable, fair point. But danger? Pain? Failure? None of it scares him. Because he figures if he has no brain, he has nothing to lose. But that fearlessness? That IS intelligence. He just doesn't have a fancy diploma to prove it.",
+            "zh": "我特别喜欢稻草人的一点是他什么都不怕。火当然怕——稻草易燃嘛，合理。但危险？疼痛？失败？都不怕。因为他觉得反正自己没脑子，没什么可失去的。但那种无畏？那本身就是智慧。他只是没有一张花里胡哨的文凭来证明而已。",
+            "es": "Lo que me encanta del Espantapájaros es que no le tiene miedo a NADA. Al fuego sí — la paja es inflamable, buen punto. ¿Pero al peligro? ¿Al dolor? ¿Al fracaso? Nada de eso lo asusta. Porque piensa que si no tiene cerebro, no tiene nada que perder. ¿Pero esa valentía? ESO ES inteligencia. Solo que no tiene un diploma elegante para demostrarlo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s6.webp",
+          "text": {
+            "en": "He stumbles a lot because, well, straw legs. Every time he falls, he just picks himself up, laughs, and keeps going. Dorothy asks if it hurts and he's like, “Nope! Can't feel a thing!” He says it cheerfully but there's something underneath that — the fear of being nothing, of being empty inside. Sound familiar? Yeah.",
+            "zh": "他老是摔跤——毕竟是稻草做的腿嘛。每次摔倒，他都自己爬起来，笑一笑，继续走。多萝西问他疼不疼，他说：“不疼！什么都感觉不到！”他说得很开心，但底下藏着一种东西——害怕自己什么都不是，害怕内心是空的。听起来熟悉吗？是吧。",
+            "es": "Se tropieza mucho porque, bueno, piernas de paja. Cada vez que se cae, simplemente se levanta, se ríe y sigue adelante. Dorothy le pregunta si le duele y él dice: “¡No! ¡No siento nada!” Lo dice alegremente pero hay algo debajo — el miedo de no ser nada, de estar vacío por dentro. ¿Suena familiar? Sí."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s7.webp",
+          "text": {
+            "en": "The Scarecrow tells Dorothy he'd rather have brains than anything else in the world. “A fool wouldn't know what to do with a heart,” he says. And you want to shake him and go — dude, you've been thinking clearly and making brilliant plans since the second you got off that pole! You HAVE a brain! You just need someone to tell you so!",
+            "zh": "稻草人跟多萝西说他宁愿要脑子也不要世界上其他任何东西。“傻瓜拿到心也不知道怎么用，”他说。你真想摇着他的肩膀说——老兄，你从杆子上下来的那一秒起就一直在清醒地思考、制定出色的计划！你有脑子啊！你只是需要有人这样告诉你而已！",
+            "es": "El Espantapájaros le dice a Dorothy que preferiría tener cerebro que cualquier otra cosa en el mundo. “Un tonto no sabría qué hacer con un corazón,” dice. Y quieres sacudirlo y decirle — ¡viejo, has estado pensando claramente y haciendo planes brillantes desde el segundo en que bajaste de ese poste! ¡TIENES cerebro! ¡Solo necesitas que alguien te lo diga!"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s8.webp",
+          "text": {
+            "en": "Dorothy and Scarecrow walk on together, and there's this beautiful moment where she tells him about Kansas — the gray flatness, the hard life — and Scarecrow genuinely doesn't understand why she'd want to go back. “Why would you want to leave this beautiful place?” And Dorothy says the realest thing: “There's no place like home. No matter how gray it is.”",
+            "zh": "多萝西和稻草人一起走着，有一个特别美的瞬间——她跟他讲了堪萨斯的事，灰蒙蒙的平原，辛苦的生活。稻草人真心不明白她为什么还想回去。“你为什么想离开这么美的地方？”多萝西说了全书最真实的话：“没有任何地方比得上家。不管它有多灰。”",
+            "es": "Dorothy y el Espantapájaros caminan juntos, y hay un momento hermoso donde ella le cuenta sobre Kansas — la planicie gris, la vida dura — y el Espantapájaros genuinamente no entiende por qué querría volver. “¿Por qué querrías dejar este lugar tan hermoso?” Y Dorothy dice lo más real del mundo: “No hay ningún lugar como el hogar. No importa lo gris que sea.”"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s9.webp",
+          "text": {
+            "en": "They pass through dark woods where the road gets rough and broken. Scarecrow falls into holes, gets tangled in branches, but he never complains. He just brushes himself off and keeps walking. He's the most resilient person Dorothy has ever met, and she doesn't even realize it's because he's not afraid to fall. You can't break someone who already thinks they're nothing.",
+            "zh": "他们穿过黑暗的树林，路变得崎岖破碎。稻草人掉进坑里，被树枝缠住，但他从不抱怨。他只是拍拍身上的灰继续走。他是多萝西见过的最有韧性的人，而她甚至没意识到那是因为他不怕摔倒。你没法打垮一个已经觉得自己什么都不是的人。",
+            "es": "Pasan por bosques oscuros donde el camino se pone áspero y roto. El Espantapájaros cae en hoyos, se enreda en ramas, pero nunca se queja. Simplemente se sacude y sigue caminando. Es la persona más resiliente que Dorothy ha conocido, y ni siquiera se da cuenta de que es porque no tiene miedo de caer. No puedes romper a alguien que ya cree que no es nada."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wizard-of-oz/art/ch2-s10.webp",
+          "text": {
+            "en": "As they keep walking, the road gets rougher and the forest gets darker. But neither of them is alone anymore, and that matters. Dorothy has a friend. Scarecrow has a purpose. Two lost people who found each other on a road to somewhere. And up ahead? A rustling sound in the trees. Something metallic. Something that sounds like a groan.",
+            "zh": "他们继续走着，路越来越颠簸，森林越来越暗。但他们都不再孤单了，这很重要。多萝西有了朋友。稻草人有了目标。两个迷失的人在通往某处的路上找到了彼此。而前方呢？树林里传来沙沙声。金属的声音。听起来像是呻吟声。",
+            "es": "Mientras siguen caminando, el camino se pone más difícil y el bosque más oscuro. Pero ninguno de los dos está solo ya, y eso importa. Dorothy tiene un amigo. El Espantapájaros tiene un propósito. Dos personas perdidas que se encontraron en un camino hacia algún lugar. ¿Y más adelante? Un sonido entre los árboles. Algo metálico. Algo que suena como un gemido."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Tin Woodman",
+        "zh": "铁皮人",
+        "es": "El Leñador de Hojalata"
+      },
+      "coverImage": "/classic/wizard-of-oz/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s1.webp",
+          "text": {
+            "en": "They find a man made entirely of tin, standing frozen in the forest with his axe raised. He's been stuck like that for over a YEAR because he got caught in the rain and rusted solid. He can barely move his jaw enough to whisper one word: “Oil.” Dorothy finds an oil can nearby and starts oiling his joints one by one. Imagine being frozen for a year and someone finally helps you move.",
+            "zh": "他们在森林里发现了一个全身是锡做的人，举着斧头一动不动。他被困在那个姿势已经超过一年了，因为淋了雨，全身生锈僵住了。他连嘴巴都几乎动不了，只能勉强挤出一个字：“油。”多萝西在旁边找到了一个油壶，开始一个关节一个关节地给他上油。想象一下被冻住一年后终于有人帮你动起来。",
+            "es": "Encuentran a un hombre hecho completamente de hojalata, parado congelado en el bosque con su hacha levantada. Lleva así más de UN AÑO porque lo atrapó la lluvia y se oxidó por completo. Apenas puede mover la mandíbula lo suficiente para susurrar una palabra: “Aceite.” Dorothy encuentra una aceitera cerca y empieza a aceitar sus articulaciones una por una. Imagina estar congelado por un año y que alguien finalmente te ayude a moverte."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s2.webp",
+          "text": {
+            "en": "Once he can talk, the Tin Woodman tells them his backstory, and oh my god it's DARK. He used to be a real man — a woodcutter who fell in love with a Munchkin girl. But the Wicked Witch of the East didn't want them together, so she enchanted his axe. It kept slipping and chopping off parts of his body. Each time, a tinsmith replaced the lost part with tin.",
+            "zh": "等他能说话了，铁皮人讲了他的身世，天哪这也太黑暗了。他以前是个真正的人——一个爱上了芒奇金姑娘的伐木工。但东方恶女巫不想让他们在一起，就给他的斧头施了魔法。斧头不停地失手砍掉他身体的部分。每次，一个锡匠就用锡来替换被砍掉的部分。",
+            "es": "Una vez que puede hablar, el Leñador de Hojalata les cuenta su historia, y dios mío es OSCURA. Solía ser un hombre real — un leñador que se enamoró de una chica Munchkin. Pero la Bruja Mala del Este no quería que estuvieran juntos, así que encantó su hacha. Seguía resbalando y cortando partes de su cuerpo. Cada vez, un hojalatero reemplazaba la parte perdida con hojalata."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s3.webp",
+          "text": {
+            "en": "Eventually, every single part of him was replaced with tin — including his chest. And when the tinsmith replaced his chest, he lost his heart. Without a heart, he couldn't love the girl anymore. He just... stopped feeling. He went through the motions of life but everything was hollow. He says this is the greatest loss he's ever known. Not his body. His heart.",
+            "zh": "最终，他身体的每个部分都被换成了锡——包括胸膛。当锡匠换掉他的胸膛时，他失去了心。没有心，他就不能再爱那个女孩了。他只是……不再有感觉了。他照常过日子，但一切都是空洞的。他说这是他经历过的最大的失去。不是身体。是心。",
+            "es": "Eventualmente, cada parte de él fue reemplazada con hojalata — incluyendo su pecho. Y cuando el hojalatero reemplazó su pecho, perdió su corazón. Sin corazón, ya no podía amar a la chica. Simplemente... dejó de sentir. Seguía con los movimientos de la vida pero todo era hueco. Dice que esta es la mayor pérdida que ha conocido. No su cuerpo. Su corazón."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s4.webp",
+          "text": {
+            "en": "But HERE'S THE THING — and this is what makes this book genius. The Tin Woodman cries when he tells his story. Actual tears. He has to ask Dorothy to wipe them away quickly before they rust his jaw shut again. A man who says he has no heart... is CRYING about not having a heart. Do you see it? He feels MORE than anyone.",
+            "zh": "但重点来了——这就是这本书天才的地方。铁皮人讲他的故事时哭了。真的流泪了。他还得赶紧让多萝西帮他擦掉眼泪，不然下巴又要锈住了。一个说自己没有心的人……因为没有心而在哭。你看到了吗？他比任何人都更能感受。",
+            "es": "Pero ACÁ ESTÁ LA COSA — y esto es lo que hace este libro genial. El Leñador de Hojalata llora cuando cuenta su historia. Lágrimas reales. Tiene que pedirle a Dorothy que las limpie rápido antes de que le oxiden la mandíbula otra vez. Un hombre que dice que no tiene corazón... está LLORANDO por no tener corazón. ¿Lo ves? Él siente MÁS que nadie."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s5.webp",
+          "text": {
+            "en": "He joins their quest immediately — he'll ask the Wizard for a heart. And from that moment on, he's the most tender, careful person in the group. He accidentally steps on a beetle and is DEVASTATED. He cries so hard Dorothy has to oil him again. This man with “no heart” can't handle hurting a bug. Let that sink in.",
+            "zh": "他立刻加入了他们的队伍——他要去问巫师要一颗心。从那一刻起，他成了队伍里最温柔、最小心的人。他不小心踩到一只甲虫，整个人都崩溃了。他哭得太厉害，多萝西不得不再给他上一次油。这个“没有心”的人连伤害一只虫子都受不了。好好想想吧。",
+            "es": "Se une a la misión inmediatamente — le pedirá al Mago un corazón. Y desde ese momento, es la persona más tierna y cuidadosa del grupo. Accidentalmente pisa un escarabajo y queda DEVASTADO. Llora tanto que Dorothy tiene que aceitarlo de nuevo. Este hombre “sin corazón” no soporta lastimar a un insecto. Que eso cale hondo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s6.webp",
+          "text": {
+            "en": "The Tin Woodman keeps his axe razor-sharp and uses it to protect his friends. When trees block the path, he chops through. When animals threaten them, he stands guard. He's basically the group's protector — all while insisting he doesn't care about anyone because he literally can't. No heart, remember? Sure, buddy. Sure.",
+            "zh": "铁皮人把斧头磨得锋利无比，用它来保护朋友。树挡了路，他砍开。动物威胁他们，他站出来守卫。他基本上是团队的守护者——同时还一直坚持说他不在乎任何人，因为他根本做不到。没有心，记得吧？是是是，老兄。你说得对。",
+            "es": "El Leñador de Hojalata mantiene su hacha afiladísima y la usa para proteger a sus amigos. Cuando los árboles bloquean el camino, los corta. Cuando los animales los amenazan, él hace guardia. Es básicamente el protector del grupo — todo mientras insiste en que no le importa nadie porque literalmente no puede. Sin corazón, ¿recuerdas? Claro, amigo. Claro."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s7.webp",
+          "text": {
+            "en": "He carries an oil can everywhere now, terrified of rusting again. Being frozen and alone for a year left scars. He checks the sky constantly for rain clouds. He's paranoid about standing still too long. That year of silence and stillness broke something in him, and you can see it in every anxious glance upward. Trauma shows up in the strangest ways.",
+            "zh": "他现在走到哪都带着油壶，害怕再次生锈。被冻住、独自一人一整年留下了创伤。他不停地看天上有没有雨云。他害怕站太久不动。那一年的沉默和静止打碎了他内心的什么东西，从他每一次焦虑地抬头看天就能看出来。创伤会以最奇怪的方式表现出来。",
+            "es": "Ahora lleva una aceitera a todas partes, aterrorizado de oxidarse otra vez. Estar congelado y solo por un año dejó cicatrices. Revisa el cielo constantemente buscando nubes de lluvia. Le da paranoia quedarse quieto demasiado tiempo. Ese año de silencio y quietud rompió algo en él, y puedes verlo en cada mirada ansiosa hacia arriba. El trauma aparece de las formas más extrañas."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s8.webp",
+          "text": {
+            "en": "He and the Scarecrow have this amazing debate about whether brains or hearts are more important. Scarecrow says brains because without them you can't think. Tin Woodman says hearts because without feeling, what's the point of thinking? Neither of them realizes they're both already proving their point — the Scarecrow WITH his brain, the Tin Woodman WITH his heart.",
+            "zh": "他和稻草人有一段超精彩的辩论，争论脑子和心哪个更重要。稻草人说脑子更重要，因为没有脑子就不能思考。铁皮人说心更重要，因为没有感觉，思考有什么意义？他们都没意识到，他们正在用自己的表现证明对方的观点——稻草人用他的脑子，铁皮人用他的心。",
+            "es": "Él y el Espantapájaros tienen este debate increíble sobre si el cerebro o el corazón es más importante. El Espantapájaros dice cerebro porque sin él no puedes pensar. El Leñador dice corazón porque sin sentir, ¿cuál es el punto de pensar? Ninguno se da cuenta de que ambos ya están demostrando su punto — el Espantapájaros CON su cerebro, el Leñador CON su corazón."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s9.webp",
+          "text": {
+            "en": "Dorothy watches them argue and just smiles. She doesn't take sides because she knows something they don't — they're both already whole. She can see the Scarecrow's cleverness and the Tin Woodman's kindness as clear as day. But they have to figure it out for themselves. That's always how it works, isn't it? Everyone can see your gifts except you.",
+            "zh": "多萝西看着他们争论，只是微微笑。她不站任何一边，因为她知道他们不知道的事——他们其实都已经是完整的了。她能清清楚楚地看到稻草人的聪明和铁皮人的善良。但他们必须自己想明白。这不就是事情一直以来的样子吗？每个人都能看到你的天赋，除了你自己。",
+            "es": "Dorothy los observa discutir y solo sonríe. No toma partido porque sabe algo que ellos no — ambos ya están completos. Puede ver la inteligencia del Espantapájaros y la bondad del Leñador tan claro como el día. Pero tienen que descubrirlo por sí mismos. Así es como siempre funciona, ¿no? Todos pueden ver tus dones excepto tú."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wizard-of-oz/art/ch3-s10.webp",
+          "text": {
+            "en": "There's now three of them on the yellow brick road — a girl who wants to go home, a scarecrow who wants a brain, and a tin man who wants a heart. Each one already has what they're looking for but none of them believe it yet. And the road is about to get darker. Because deep in the next forest, something is roaring. Something big, and — wait for it — surprisingly cowardly.",
+            "zh": "现在黄砖路上有三个人了——一个想回家的女孩，一个想要脑子的稻草人，和一个想要心的铁皮人。每个人其实都已经拥有了他们在寻找的东西，但他们谁都还不相信。而前方的路将会更暗。因为在前面的森林深处，有什么在咆哮。很大的什么东西，而且——等着看吧——出人意料地胆小。",
+            "es": "Ahora son tres en el camino de baldosas amarillas — una chica que quiere volver a casa, un espantapájaros que quiere cerebro, y un hombre de hojalata que quiere corazón. Cada uno ya tiene lo que busca pero ninguno lo cree todavía. Y el camino está a punto de oscurecerse. Porque en lo profundo del siguiente bosque, algo está rugiendo. Algo grande, y — esperen — sorprendentemente cobarde."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Cowardly Lion",
+        "zh": "胆小的狮子",
+        "es": "El León Cobarde"
+      },
+      "coverImage": "/classic/wizard-of-oz/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s1.webp",
+          "text": {
+            "en": "A HUGE lion leaps out of the forest, roaring at Dorothy and her friends. He swipes at the Scarecrow and knocks him over. He snaps his jaws at the Tin Woodman. And then he goes for Toto — tiny, helpless Toto — and Dorothy just LOSES it. She slaps the Lion right on the nose. A little girl slaps a lion. And the Lion? He starts CRYING.",
+            "zh": "一只巨大的狮子从森林里跳出来，朝多萝西和她的朋友们咆哮。他一掌把稻草人拍倒了。他朝铁皮人龇牙咧嘴。然后他冲向托托——小小的、毫无防备的托托——多萝西彻底爆发了。她一巴掌打在狮子鼻子上。一个小女孩打了一只狮子。然后狮子呢？他开始哭了。",
+            "es": "Un león ENORME salta del bosque, rugiendo a Dorothy y sus amigos. Le da un zarpazo al Espantapájaros y lo tumba. Le chasquea las mandíbulas al Leñador de Hojalata. Y entonces va por Toto — pequeño e indefenso Toto — y Dorothy simplemente EXPLOTA. Le da una bofetada al León justo en la nariz. Una niña le pega a un león. ¿Y el León? Empieza a LLORAR."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s2.webp",
+          "text": {
+            "en": "“I know I'm a coward,” he sobs. He's the King of the Forest but he's terrified of basically everything. He roars because that's what lions do, but inside he's shaking every single time. He's been performing bravery his whole life while feeling like a complete fraud. Wow. If that doesn't hit different, I don't know what does.",
+            "zh": "“我知道我是个胆小鬼，”他哭着说。他是森林之王但他几乎什么都怕。他吼叫是因为狮子就该这样，但每一次他心里都在发抖。他一辈子都在假装勇敢，却觉得自己完全是个骗子。哇。如果这都不戳你的话，我不知道什么能了。",
+            "es": "“Sé que soy un cobarde,” solloza. Es el Rey del Bosque pero le tiene miedo a básicamente todo. Ruge porque eso es lo que hacen los leones, pero por dentro está temblando cada vez. Ha estado actuando valentía toda su vida mientras se siente como un completo fraude. Wow. Si eso no te pega fuerte, no sé qué lo hará."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s3.webp",
+          "text": {
+            "en": "Dorothy invites him to come to the Emerald City to ask the Wizard for courage. The Lion is like, “Would he really give me some?” And it's so SAD because he wants it so badly. He wants to feel brave, just once, without the terror underneath. He joins the group and now they're four — each convinced they're missing something essential.",
+            "zh": "多萝西邀请他一起去翡翠城找巫师要勇气。狮子说：“他真的会给我吗？”太让人心疼了，因为他太想要了。他就想勇敢一次，不用忍受内心的恐惧。他加入了队伍，现在他们是四个人了——每个人都坚信自己缺少某样至关重要的东西。",
+            "es": "Dorothy lo invita a ir a la Ciudad Esmeralda a pedirle al Mago coraje. El León dice: “¿De verdad me daría?” Y es tan TRISTE porque lo desea desesperadamente. Quiere sentirse valiente, solo una vez, sin el terror por debajo. Se une al grupo y ahora son cuatro — cada uno convencido de que le falta algo esencial."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s4.webp",
+          "text": {
+            "en": "The group dynamic is instantly perfect. Dorothy is the heart of the team — she's the reason everyone keeps going. Scarecrow plans. Tin Woodman protects. And the Lion? He walks at the back, jumping at every sound, but he NEVER runs away. Not once. Let me say that again — the self-proclaimed coward never once abandons his friends.",
+            "zh": "团队的默契立刻就有了。多萝西是队伍的核心——她是所有人继续前行的理由。稻草人负责规划。铁皮人负责保护。而狮子呢？他走在最后面，每个声音都让他一惊，但他从来没有逃跑过。一次都没有。我再说一遍——这个自称胆小鬼的家伙从来没有抛弃过朋友。",
+            "es": "La dinámica del grupo es instantáneamente perfecta. Dorothy es el corazón del equipo — ella es la razón por la que todos siguen adelante. El Espantapájaros planea. El Leñador protege. ¿Y el León? Camina atrás, saltando con cada sonido, pero NUNCA huye. Ni una vez. Déjame repetirlo — el autoproclamado cobarde nunca abandona a sus amigos."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s5.webp",
+          "text": {
+            "en": "They come to a massive chasm — way too wide to cross normally. The Lion, shaking with fear, offers to jump across with each of them on his back. ONE BY ONE. He's terrified the whole time but he does it. Dorothy first, then Toto, then Scarecrow, then Tin Woodman. Four jumps across a deadly gap. While scared out of his mind. THAT is courage.",
+            "zh": "他们来到一道巨大的深渊——太宽了根本过不去。狮子浑身发抖，主动提出背着每个人跳过去。一个一个来。他全程都吓得要命但他做到了。先是多萝西，然后托托，然后稻草人，然后铁皮人。四次跳过致命的深渊。在吓得魂飞魄散的时候。这才是勇气。",
+            "es": "Llegan a un abismo enorme — demasiado ancho para cruzar normalmente. El León, temblando de miedo, ofrece saltar al otro lado con cada uno en su espalda. UNO POR UNO. Está aterrorizado todo el tiempo pero lo hace. Dorothy primero, luego Toto, luego el Espantapájaros, luego el Leñador. Cuatro saltos sobre un vacío mortal. Muerto de miedo. ESO es valentía."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s6.webp",
+          "text": {
+            "en": "Here's what Baum is doing, and it's so clever: he's showing us that the things we think we lack are the things we demonstrate most. The brainless one thinks. The heartless one feels. The cowardly one acts brave. It's like we're all so busy looking at the label someone stuck on us that we can't see who we actually are.",
+            "zh": "鲍姆在做的事情太聪明了：他在告诉我们，我们觉得自己最缺的东西恰恰是我们展现得最多的。没脑子的那个在思考。没有心的那个在感受。胆小的那个表现得最勇敢。就好像我们都太忙着看别人贴在我们身上的标签，以至于看不到自己到底是谁。",
+            "es": "Esto es lo que Baum está haciendo, y es tan ingenioso: nos muestra que las cosas que creemos que nos faltan son las que más demostramos. El que no tiene cerebro piensa. El que no tiene corazón siente. El cobarde actúa con valentía. Es como si estuviéramos tan ocupados mirando la etiqueta que alguien nos puso que no podemos ver quiénes realmente somos."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s7.webp",
+          "text": {
+            "en": "They encounter the Kalidahs — horrible beasts with bodies like bears and heads like tigers. The Lion is PETRIFIED. His teeth are chattering. But when the Kalidahs charge, he turns and roars — the biggest, most terrifying roar he's ever produced. Even HE is surprised by it. The Scarecrow figures out a plan, and the Lion holds the monsters off until the last second.",
+            "zh": "他们遇到了卡利达怪兽——可怕的生物，身体像熊，脑袋像老虎。狮子吓得要死。牙齿都在打颤。但当卡利达冲过来时，他转身怒吼——他发出过的最大、最可怕的吼声。连他自己都惊了。稻草人想出了计划，而狮子撑到了最后一秒。",
+            "es": "Se encuentran con los Kalidahs — bestias horribles con cuerpos de oso y cabezas de tigre. El León está PETRIFICADO. Le castañetean los dientes. Pero cuando los Kalidahs cargan, se voltea y ruge — el rugido más grande y aterrador que ha producido jamás. Hasta ÉL se sorprende. El Espantapájaros idea un plan, y el León los contiene hasta el último segundo."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s8.webp",
+          "text": {
+            "en": "After the Kalidahs fall into the chasm, the Lion collapses and says, “I was so scared I thought my heart would stop.” And the Tin Woodman quietly replies, “If you had a heart, you mean.” The Lion looks at him and says, “I know I don't have courage. But I seem to have everything that goes with it.” YES. EXACTLY. You beautiful, oblivious lion.",
+            "zh": "卡利达掉进深渊后，狮子瘫倒在地说：“我太害怕了，感觉心脏都要停了。”铁皮人轻声说：“你是说如果你有心脏的话。”狮子看着他，说：“我知道我没有勇气。但我好像拥有伴随勇气而来的一切。”对！就是这样！你这只美丽的、浑然不觉的狮子。",
+            "es": "Después de que los Kalidahs caen al abismo, el León se desploma y dice: “Estaba tan asustado que pensé que mi corazón se detendría.” Y el Leñador responde: “Si tuvieras corazón, querrás decir.” El León lo mira y dice: “Sé que no tengo coraje. Pero parece que tengo todo lo que lo acompaña.” SÍ. EXACTO. Hermoso león despistado."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s9.webp",
+          "text": {
+            "en": "They cross a wide river on a raft, and nearly lose the Scarecrow — he gets stuck on a pole in the middle of the water. A pole! Again! The irony is almost too much. A stork rescues him eventually, and when he's reunited with the group, he declares he never wants to see another pole as long as he lives. Fair enough, honestly.",
+            "zh": "他们乘木筏过河，差点丢了稻草人——他又被卡在水中间的一根杆子上了。杆子！又是杆子！这个讽刺也太强了。最后一只鹳鸟救了他，当他和大家重聚时，他宣布这辈子再也不想看到任何杆子了。说得也对，说实话。",
+            "es": "Cruzan un río ancho en una balsa, y casi pierden al Espantapájaros — se queda atrapado en un poste en el medio del agua. ¡Un poste! ¡Otra vez! La ironía es demasiada. Una cigüeña lo rescata eventualmente, y cuando se reúne con el grupo, declara que no quiere ver otro poste en su vida. Justo, honestamente."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wizard-of-oz/art/ch4-s10.webp",
+          "text": {
+            "en": "They finally reach a beautiful field of bright red poppies stretching as far as they can see. It's stunning — like a red carpet rolled out just for them. The Lion yawns and says the flowers smell wonderful. Dorothy's eyelids get heavy. Even Toto starts to stumble. The beauty of the field is intoxicating. Literally. But they don't know that yet. They just keep walking into it, sleepier with every step.",
+            "zh": "他们终于到了一片美丽的鲜红色罂粟花田，一眼望不到头。太惊艳了——就像为他们铺开的红毯。狮子打了个哈欠，说这些花闻起来太好了。多萝西的眼皮变沉了。连托托都开始踉跄。花田的美丽令人陶醉。真的字面意义上的陶醉。但他们还不知道。他们只是继续往前走，每一步都更困。",
+            "es": "Finalmente llegan a un hermoso campo de amapolas rojas brillantes que se extiende hasta donde pueden ver. Es impresionante — como una alfombra roja desplegada solo para ellos. El León bosteza y dice que las flores huelen maravilloso. Los párpados de Dorothy se vuelven pesados. Hasta Toto empieza a tambalearse. La belleza del campo es embriagadora. Literalmente. Pero no lo saben todavía. Solo siguen caminando, más somnolientos con cada paso."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Deadly Journey",
+        "zh": "致命的旅途",
+        "es": "El Viaje Mortal"
+      },
+      "coverImage": "/classic/wizard-of-oz/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s1.webp",
+          "text": {
+            "en": "The poppy field. This part is SO creepy. They walk deeper into this gorgeous field of bright red poppies, and the smell gets stronger, and Dorothy can barely keep her eyes open. Then Toto drops. Then the Lion — massive, powerful Lion — just collapses in the flowers. The poppies are poisonous. The beautiful things are literally killing them in their sleep.",
+            "zh": "罂粟花田。这段太诡异了。他们越走越深，气味越来越浓，多萝西几乎睁不开眼睛了。然后托托倒下了。然后狮子——巨大的、强壮的狮子——直接倒在了花丛里。罂粟花有毒。美丽的东西正在把他们在睡梦中杀死。",
+            "es": "El campo de amapolas. Esta parte es TAN escalofriante. Caminan más adentro de este campo hermoso de amapolas rojas brillantes, y el aroma se intensifica, y Dorothy apenas puede mantener los ojos abiertos. Luego Toto cae. Luego el León — el enorme y poderoso León — simplemente se desploma entre las flores. Las amapolas son venenosas. Las cosas hermosas literalmente los están matando mientras duermen."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s2.webp",
+          "text": {
+            "en": "Scarecrow and Tin Woodman don't sleep and can't smell, so the poppies don't affect them. They carry Dorothy and Toto out of the field, but the Lion is way too heavy. They have to leave him behind in the flowers, possibly dying. It's agonizing — the Tin Woodman literally cries about abandoning his friend, and they have to oil him so he can keep moving.",
+            "zh": "稻草人和铁皮人不需要睡觉也闻不到气味，所以罂粟花对他们没影响。他们把多萝西和托托抬出了花田，但狮子太重了。他们不得不把他留在花丛中，可能会死去。太痛苦了——铁皮人为了要丢下朋友真的哭了，他们不得不给他上油好让他继续走。",
+            "es": "El Espantapájaros y el Leñador no duermen y no pueden oler, así que las amapolas no les afectan. Cargan a Dorothy y Toto fuera del campo, pero el León es demasiado pesado. Tienen que dejarlo atrás en las flores, posiblemente muriendo. Es agonizante — el Leñador literalmente llora por abandonar a su amigo, y tienen que aceitarlo para que pueda seguir."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s3.webp",
+          "text": {
+            "en": "The Scarecrow — the “brainless” one — comes up with a rescue plan. The Queen of the Field Mice owes the Tin Woodman a favor because he saved her from a wildcat. Thousands of tiny mice pull the sleeping Lion out of the poppy field on a makeshift cart. It's ridiculous. It's wonderful. A lion saved by mice. The tiniest creatures saving the biggest one.",
+            "zh": "稻草人——那个“没脑子的”——想出了一个救援计划。田鼠女王欠铁皮人一个人情，因为他之前杀了一只追她的野猫救了她。数千只小老鼠用临时搭的小推车把沉睡的狮子从罂粟花田里拖了出来。太荒谬了。太美好了。一只狮子被老鼠救了。最小的生物救了最大的那个。",
+            "es": "El Espantapájaros — el “sin cerebro” — idea un plan de rescate. La Reina de los Ratones de Campo le debe un favor al Leñador porque él la salvó de un gato montés. Miles de ratones diminutos sacan al León dormido del campo de amapolas en un carrito improvisado. Es ridículo. Es maravilloso. Un león salvado por ratones. Las criaturas más pequeñas salvando a la más grande."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s4.webp",
+          "text": {
+            "en": "Everyone wakes up, the Lion included, and they can finally see it on the horizon — a green glow. The Emerald City. It's real. After all the forests and rivers and deadly flowers and monsters, it's RIGHT THERE. They practically run toward it. Hope does that to you. Even when you're exhausted, hope makes you run.",
+            "zh": "所有人都醒了，包括狮子，他们终于能看到地平线上的绿色光芒了——翡翠城。它是真的。经过所有的森林、河流、致命的花和怪物之后，它就在那里。他们几乎是跑着去的。希望就是这样的。即使你已经精疲力竭，希望也会让你奔跑。",
+            "es": "Todos despiertan, incluyendo al León, y finalmente pueden verlo en el horizonte — un brillo verde. La Ciudad Esmeralda. Es real. Después de todos los bosques y ríos y flores mortales y monstruos, está JUSTO AHÍ. Prácticamente corren hacia ella. La esperanza te hace eso. Incluso cuando estás agotado, la esperanza te hace correr."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s5.webp",
+          "text": {
+            "en": "But the road isn't done testing them. They face fighting trees that grab and throw them. The Tin Woodman chops the branches. They cross a ditch filled with sharp rocks — the Lion carries everyone across on his back AGAIN. A river with no bridge — the Tin Woodman builds a raft. Every obstacle, a different hero steps up.",
+            "zh": "但这条路还没考验完他们。他们遇到了会打人的树，抓住他们往外扔。铁皮人砍断了树枝。他们穿过一条布满尖石的沟壑——狮子又一次背着所有人过去了。一条没有桥的河——铁皮人造了一只木筏。每个障碍，都有不同的英雄站出来。",
+            "es": "Pero el camino no ha terminado de probarlos. Enfrentan árboles peleadores que los agarran y los lanzan. El Leñador corta las ramas. Cruzan una zanja llena de rocas filosas — el León los carga a todos en su espalda OTRA VEZ. Un río sin puente — el Leñador construye una balsa. Cada obstáculo, un héroe diferente da un paso al frente."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s6.webp",
+          "text": {
+            "en": "Notice the pattern? Scarecrow solves problems with thinking. Tin Woodman protects with compassion and strength. Lion faces his fear every single time. And Dorothy? Dorothy holds them all together. She's the one who believes in the mission. She's the one who says “let's keep going” when everyone else wants to quit. She's the leader and she doesn't even know it.",
+            "zh": "注意到规律了吗？稻草人用思考解决问题。铁皮人用同情心和力量保护大家。狮子每一次都面对恐惧。而多萝西呢？多萝西把他们凝聚在一起。她是那个相信使命的人。她是当所有人都想放弃的时候说“我们继续走”的人。她是领袖，而她自己完全不知道。",
+            "es": "¿Notan el patrón? El Espantapájaros resuelve problemas pensando. El Leñador protege con compasión y fuerza. El León enfrenta su miedo cada vez. ¿Y Dorothy? Dorothy los mantiene unidos a todos. Ella es quien cree en la misión. Es quien dice “sigamos adelante” cuando todos quieren rendirse. Es la líder y ni siquiera lo sabe."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s7.webp",
+          "text": {
+            "en": "They pass through a land of delicate china people — literally made of porcelain. Everything there is fragile and beautiful and easily broken. The Lion walks on tiptoe. The Tin Woodman barely breathes. It's this strange, quiet moment in the middle of all the chaos — a reminder that beauty exists in the most unexpected places, and sometimes the strongest thing you can do is be gentle.",
+            "zh": "他们路过一个精致的瓷器人国度——真的是瓷做的。那里的一切都脆弱、美丽、容易碎。狮子踮着脚走路。铁皮人几乎不敢呼吸。这是所有混乱中间一个奇怪的、安静的时刻——提醒我们美丽存在于最意想不到的地方，有时候你能做的最强大的事情就是温柔。",
+            "es": "Pasan por un país de personas de porcelana delicada — literalmente hechas de porcelana. Todo ahí es frágil, hermoso y fácil de romper. El León camina de puntitas. El Leñador apenas respira. Es un momento extraño y tranquilo en medio de todo el caos — un recordatorio de que la belleza existe en los lugares más inesperados, y a veces lo más fuerte que puedes hacer es ser gentil."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s8.webp",
+          "text": {
+            "en": "By the time they approach the gates of the Emerald City, they've survived everything Oz can throw at them — together. Not one of them could have made it alone. The Scarecrow would still be on his pole. The Tin Woodman would still be rusting. The Lion would still be hiding. And Dorothy? Dorothy would be lost. They saved each other. That's the real magic.",
+            "zh": "当他们走到翡翠城的大门前时，他们已经一起挺过了奥兹抛给他们的一切。没有一个人能独自走到这里。稻草人还会挂在杆子上。铁皮人还会生着锈。狮子还会躲起来。而多萝西？多萝西会迷路。他们拯救了彼此。这才是真正的魔法。",
+            "es": "Para cuando se acercan a las puertas de la Ciudad Esmeralda, han sobrevivido todo lo que Oz les pudo lanzar — juntos. Ninguno podría haberlo logrado solo. El Espantapájaros seguiría en su poste. El Leñador seguiría oxidándose. El León seguiría escondido. ¿Y Dorothy? Dorothy estaría perdida. Se salvaron mutuamente. Esa es la verdadera magia."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s9.webp",
+          "text": {
+            "en": "The green glow gets brighter. The road smooths out. The walls of the city shimmer like enormous emeralds. A gatekeeper greets them and — this is weird — makes everyone put on green-tinted glasses. “To protect your eyes from the brilliance,” he says. Hm. Or maybe to make sure everything LOOKS green? Just a thought. Keep that in the back of your mind.",
+            "zh": "绿色的光芒越来越亮。路变得平坦了。城墙像巨大的翡翠一样闪闪发光。一个守门人迎接他们，然后——这个很奇怪——让每个人都戴上绿色的眼镜。“保护你们的眼睛不被光辉刺伤，”他说。嗯。还是为了确保一切看起来都是绿色的？只是一个想法。先记在脑子里。",
+            "es": "El brillo verde se intensifica. El camino se suaviza. Las murallas de la ciudad brillan como esmeraldas enormes. Un portero los recibe y — esto es raro — les hace ponerse anteojos con cristales verdes a todos. “Para proteger sus ojos del brillo,” dice. Hmm. ¿O tal vez para asegurarse de que todo SE VEA verde? Solo un pensamiento. Guárdenlo en la mente."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wizard-of-oz/art/ch5-s10.webp",
+          "text": {
+            "en": "The gates open, and the four friends step inside together. Whatever happens next — whatever the Wizard is or isn't — they made it. A farm girl, a scarecrow, a tin man, and a lion walked through an impossible land and arrived at the place that was supposed to have all the answers. But here's what I've learned about places that promise all the answers: they rarely deliver. The answers were on the road the whole time.",
+            "zh": "大门打开了，四个朋友一起走了进去。不管接下来会发生什么——不管巫师是什么或者不是什么——他们到了。一个农场女孩、一个稻草人、一个铁皮人和一只狮子穿过了一片不可能的土地，来到了据说能给出所有答案的地方。但我学到的关于承诺给出所有答案的地方是：它们很少真的能做到。答案一直都在路上。",
+            "es": "Las puertas se abren, y los cuatro amigos entran juntos. Pase lo que pase — sea lo que sea el Mago o no — lo lograron. Una chica de granja, un espantapájaros, un hombre de hojalata y un león caminaron por una tierra imposible y llegaron al lugar que supuestamente tenía todas las respuestas. Pero esto es lo que he aprendido sobre los lugares que prometen todas las respuestas: rara vez cumplen. Las respuestas estuvieron en el camino todo el tiempo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Emerald City",
+        "zh": "翡翠城",
+        "es": "La Ciudad Esmeralda"
+      },
+      "coverImage": "/classic/wizard-of-oz/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s1.webp",
+          "text": {
+            "en": "The Emerald City is STUNNING. Everything is green — green buildings, green streets, green people wearing green clothes selling green lemonade. Dorothy and her friends are treated like celebrities because everyone's heard about the girl who killed the Wicked Witch. They get rooms, baths, food, the works. After sleeping in forests for days, this feels like heaven.",
+            "zh": "翡翠城太惊艳了。一切都是绿色的——绿色的建筑、绿色的街道、穿绿色衣服的绿色人们在卖绿色柠檬水。多萝西和她的朋友们被当成名人对待，因为每个人都听说了那个杀死恶女巫的女孩。他们有了房间、洗了澡、吃了饭，应有尽有。在森林里睡了好几天后，这简直像天堂。",
+            "es": "La Ciudad Esmeralda es IMPRESIONANTE. Todo es verde — edificios verdes, calles verdes, personas verdes usando ropa verde vendiendo limonada verde. Dorothy y sus amigos son tratados como celebridades porque todos han oído de la chica que mató a la Bruja Mala. Les dan habitaciones, baños, comida, todo. Después de dormir en bosques por días, esto se siente como el cielo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s2.webp",
+          "text": {
+            "en": "But the Wizard won't see them together. He insists on meeting each one separately, one per day. And here's where it gets WILD — he appears differently to each of them. Dorothy sees a giant floating head. Scarecrow sees a beautiful woman. Tin Woodman sees a terrible beast. Lion sees a ball of fire. What IS this guy?",
+            "zh": "但巫师不肯一起见他们。他坚持每天只见一个人，分开见。精彩的来了——他在每个人面前的形象都不一样。多萝西看到一个巨大的漂浮的头颅。稻草人看到一个美丽的女人。铁皮人看到一只可怕的野兽。狮子看到一个火球。这家伙到底是什么？",
+            "es": "Pero el Mago no los ve juntos. Insiste en reunirse con cada uno por separado, uno por día. Y acá es donde se pone LOCO — se aparece de forma diferente a cada uno. Dorothy ve una cabeza flotante gigante. El Espantapájaros ve una mujer hermosa. El Leñador ve una bestia terrible. El León ve una bola de fuego. ¿Qué ES este tipo?"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s3.webp",
+          "text": {
+            "en": "To each of them, the Wizard says the same thing: I'll grant your wish, BUT FIRST you must kill the Wicked Witch of the West. Kill a witch. That's his price. Dorothy is just a kid from Kansas and this powerful wizard is telling her to go assassinate a witch. She cries. Of course she cries. But she also says yes, because what choice does she have?",
+            "zh": "对每个人，巫师都说了同样的话：我会满足你的愿望，但你们必须先杀死西方恶女巫。杀一个女巫。这就是他的条件。多萝西只是堪萨斯来的一个小孩，这个强大的巫师却让她去暗杀一个女巫。她哭了。当然会哭。但她也答应了，因为她还有什么选择呢？",
+            "es": "A cada uno, el Mago les dice lo mismo: les concederé su deseo, PERO PRIMERO deben matar a la Bruja Mala del Oeste. Matar a una bruja. Ese es su precio. Dorothy es solo una niña de Kansas y este poderoso mago le está diciendo que vaya a asesinar a una bruja. Llora. Por supuesto que llora. Pero también dice que sí, porque ¿qué otra opción tiene?"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s4.webp",
+          "text": {
+            "en": "Think about how messed up this is. The “great and powerful” Wizard of Oz — the most powerful being in the land — can't handle one witch himself? He needs a child and her three misfit friends to do it for him? Something doesn't add up. But they don't question it because they're desperate. Desperate people don't ask enough questions.",
+            "zh": "想想这有多离谱。“伟大而强大的”奥兹巫师——这片土地上最强大的存在——自己搞不定一个女巫？他需要一个小孩和她三个不靠谱的朋友替他干？有什么不对劲。但他们没有质疑，因为他们太绝望了。绝望的人不会问足够多的问题。",
+            "es": "Piensa en lo retorcido que es esto. El “gran y poderoso” Mago de Oz — el ser más poderoso de la tierra — ¿no puede lidiar con una bruja él mismo? ¿Necesita a una niña y sus tres amigos inadaptados para hacerlo por él? Algo no cuadra. Pero no lo cuestionan porque están desesperados. La gente desesperada no hace suficientes preguntas."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s5.webp",
+          "text": {
+            "en": "The Scarecrow, being the group's thinker (STILL doesn't see the irony), is suspicious. But he keeps it to himself. The Tin Woodman doesn't want to kill anyone — his heart, the one he supposedly doesn't have, recoils at the idea of violence. The Lion would rather face anything than a witch. And Dorothy just wants to go HOME.",
+            "zh": "稻草人是团队里的思考者（还是看不到这有多讽刺），他有些怀疑。但他没说出来。铁皮人不想杀任何人——他那颗据说不存在的心，对暴力的想法本能地抗拒。狮子宁愿面对任何东西也不想面对女巫。而多萝西只想回家。",
+            "es": "El Espantapájaros, siendo el pensador del grupo (TODAVÍA no ve la ironía), sospecha algo. Pero se lo guarda. El Leñador no quiere matar a nadie — su corazón, el que supuestamente no tiene, rechaza la idea de la violencia. El León preferiría enfrentar cualquier cosa antes que una bruja. Y Dorothy solo quiere VOLVER A CASA."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s6.webp",
+          "text": {
+            "en": "They leave the beautiful Emerald City and head west. The green fades behind them. The land gets harsh and dry. There's no yellow brick road out here — just wilderness. And somewhere ahead, the Wicked Witch of the West is waiting. She already knows they're coming. She has ONE eye, but it's telescopic — she can see everything for miles. And she is furious.",
+            "zh": "他们离开美丽的翡翠城，向西出发。绿色在身后渐渐消退。土地变得荒凉干燥。这里没有黄砖路——只有荒野。而在前方的某个地方，西方恶女巫在等着他们。她已经知道他们来了。她只有一只眼睛，但那是望远镜一样的眼睛——她能看到方圆数英里的一切。而她怒不可遏。",
+            "es": "Dejan la hermosa Ciudad Esmeralda y se dirigen al oeste. El verde se desvanece detrás de ellos. La tierra se vuelve áspera y seca. No hay camino de baldosas amarillas aquí — solo territorio salvaje. Y en algún lugar adelante, la Bruja Mala del Oeste los espera. Ya sabe que vienen. Tiene UN solo ojo, pero es telescópico — puede ver todo a kilómetros de distancia. Y está furiosa."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s7.webp",
+          "text": {
+            "en": "Each of them is quiet on the march west. Dorothy clutches Toto. The Tin Woodman grips his axe. The Lion walks close to the group, closer than usual. The Scarecrow keeps looking back toward the fading green glow behind them. They know this might be the last thing they ever do together. And somehow that makes every step matter more.",
+            "zh": "向西行进途中，每个人都很安静。多萝西紧紧抱着托托。铁皮人握紧斧头。狮子靠团队更近了，比平时更近。稻草人不停地回头看身后渐渐消失的绿色光芒。他们知道这可能是他们在一起做的最后一件事。而不知怎的，这让每一步都更加重要。",
+            "es": "Cada uno está callado en la marcha hacia el oeste. Dorothy abraza a Toto. El Leñador agarra su hacha. El León camina cerca del grupo, más cerca de lo usual. El Espantapájaros sigue mirando hacia atrás, al brillo verde que se desvanece. Saben que esto podría ser lo último que hagan juntos. Y de alguna manera eso hace que cada paso importe más."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s8.webp",
+          "text": {
+            "en": "But let me say one more thing about the Emerald City before we leave it behind. Those green glasses everyone has to wear? The city isn't actually green. It's white. The glasses make everything LOOK green. The whole thing is an illusion — a trick. The “great and powerful” Wizard built his reputation on a literal lie you wear on your face. Remember this. It matters SO much later.",
+            "zh": "但在彻底离开翡翠城之前让我再说一件事。那些每个人都要戴的绿色眼镜？这座城实际上不是绿色的。它是白色的。眼镜让一切看起来是绿色的。整个事情都是一个幻觉——一个把戏。“伟大而强大的”巫师用一个你戴在脸上的谎言建立了他的名声。记住这个。后面超重要。",
+            "es": "Pero déjame decir algo más sobre la Ciudad Esmeralda antes de dejarla atrás. ¿Los anteojos verdes que todos tienen que usar? La ciudad no es realmente verde. Es blanca. Los anteojos hacen que todo SE VEA verde. Todo es una ilusión — un truco. El “gran y poderoso” Mago construyó su reputación sobre una mentira literal que te pones en la cara. Recuerden esto. Importa MUCHO después."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s9.webp",
+          "text": {
+            "en": "The western sky darkens ahead of them. Storm clouds or something worse. The yellow brick road is long gone — they're walking on bare earth now, toward danger, toward a witch who controls wolves and crows and bees and winged monkeys. Four friends marching into the unknown because a fraud in a fake green city told them to. If that's not the most relatable thing you've ever heard, you haven't been paying attention.",
+            "zh": "他们前方的西边天空变暗了。暴风云，或者更糟的东西。黄砖路早就没了——他们现在走在光秃秃的土地上，走向危险，走向一个能控制狼、乌鸦、蜜蜂和飞猴的女巫。四个朋友向未知进发，只因为一个在假绿城里的骗子让他们这么做。如果这不是你听过的最有共鸣的事，你就是没在认真听。",
+            "es": "El cielo occidental se oscurece delante de ellos. Nubes de tormenta o algo peor. El camino de baldosas amarillas quedó atrás hace mucho — caminan sobre tierra pelada ahora, hacia el peligro, hacia una bruja que controla lobos, cuervos, abejas y monos alados. Cuatro amigos marchando hacia lo desconocido porque un fraude en una ciudad falsa de verde les dijo que lo hicieran. Si eso no es lo más identificable que has escuchado, no has estado prestando atención."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wizard-of-oz/art/ch6-s10.webp",
+          "text": {
+            "en": "Dorothy looks down at her silver shoes, still shining even in the fading light. She doesn't know they're the most powerful objects in Oz. She doesn't know they could end all of this right now. She just thinks they're pretty. And that — THAT — is the whole tragedy and the whole beauty of this story. The power was always hers. She just has to learn to believe it.",
+            "zh": "多萝西低头看她的银鞋，即使在渐暗的光线中仍然闪亮。她不知道它们是奥兹最强大的东西。她不知道它们现在就能结束这一切。她只是觉得它们好看。而那——那才是这个故事全部的悲剧和全部的美。力量一直是她的。她只需要学会相信它。",
+            "es": "Dorothy mira sus zapatos de plata, todavía brillando incluso con la luz que se desvanece. No sabe que son los objetos más poderosos de Oz. No sabe que podrían terminar con todo esto ahora mismo. Solo piensa que son bonitos. Y eso — ESO — es toda la tragedia y toda la belleza de esta historia. El poder siempre fue suyo. Solo tiene que aprender a creerlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Wicked Witch",
+        "zh": "恶女巫",
+        "es": "La Bruja Mala"
+      },
+      "coverImage": "/classic/wizard-of-oz/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s1.webp",
+          "text": {
+            "en": "The Wicked Witch of the West doesn't mess around. She spots them with her one telescopic eye and sends forty wolves to tear them apart. The Tin Woodman stands alone and fights them off with his axe — every single wolf. Because of COURSE the man with “no heart” would risk his life for his friends without a second thought.",
+            "zh": "西方恶女巫可不是开玩笑的。她用那只望远镜般的眼睛看到了他们，派了四十只狼去撕碎他们。铁皮人独自站出来，用斧头一只一只地打退了所有的狼。因为当然了，那个“没有心”的人会毫不犹豫地为朋友拼命。",
+            "es": "La Bruja Mala del Oeste no se anda con juegos. Los detecta con su ojo telescópico y envía cuarenta lobos a despedazarlos. El Leñador de Hojalata se para solo y los combate a todos con su hacha — cada lobo. Porque POR SUPUESTO el hombre “sin corazón” arriesgaría su vida por sus amigos sin pensarlo dos veces."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s2.webp",
+          "text": {
+            "en": "Wolves don't work? She sends forty crows. The Scarecrow handles them — he IS a scarecrow, after all. That's literally what he was MADE for. Crows don't work? She sends a swarm of bees. The Tin Woodman lets the bees sting him while the others hide under the Scarecrow's straw. Every attack fails because this group covers each other's weaknesses perfectly.",
+            "zh": "狼不行？她派了四十只乌鸦。稻草人搞定了——他本来就是稻草人嘛，这本来就是他被做出来要干的事。乌鸦不行？她派了一群蜜蜂。铁皮人让蜜蜂蛰他，其他人躲在稻草人的稻草底下。每次攻击都失败了，因为这个团队完美地互补了彼此的弱点。",
+            "es": "¿Los lobos no funcionan? Envía cuarenta cuervos. El Espantapájaros se encarga — ES un espantapájaros, después de todo. Literalmente para eso fue HECHO. ¿Los cuervos no funcionan? Envía un enjambre de abejas. El Leñador deja que las abejas lo piquen mientras los demás se esconden bajo la paja del Espantapájaros. Cada ataque falla porque este grupo cubre las debilidades del otro perfectamente."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s3.webp",
+          "text": {
+            "en": "Finally, the Witch uses her ultimate weapon — the Golden Cap, which summons the Winged Monkeys. These are TERRIFYING. They grab the Scarecrow and rip all his straw out, leaving him flat and empty. They pick up the Tin Woodman and drop him onto rocks from high above, denting and bending him. They tie up the Lion with ropes. Three friends destroyed or captured in minutes.",
+            "zh": "最终，女巫用了她的终极武器——金冠，可以召唤飞猴。这些猴子太可怕了。它们抓住稻草人，把他的稻草全部扯了出来，只剩下扁扁的空壳。它们提起铁皮人，从高空把他摔到岩石上，砸得又瘪又弯。它们用绳子把狮子绑了起来。三个朋友在几分钟内就被毁掉或俘虏了。",
+            "es": "Finalmente, la Bruja usa su arma definitiva — el Gorro Dorado, que invoca a los Monos Alados. Son ATERRADORES. Agarran al Espantapájaros y le arrancan toda la paja, dejándolo plano y vacío. Levantan al Leñador y lo dejan caer sobre rocas desde lo alto, abollándolo y doblándolo. Atan al León con cuerdas. Tres amigos destruidos o capturados en minutos."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s4.webp",
+          "text": {
+            "en": "But the Winged Monkeys won't touch Dorothy. They can't. The Good Witch's kiss on her forehead — the one she forgot about — protects her. The leader of the monkeys says, “We dare not harm this child. She is protected by the Power of Good.” So they bring her to the Witch alive. That invisible kiss literally saved her life.",
+            "zh": "但飞猴不碰多萝西。它们做不到。好女巫在她额头上的那个吻——她早就忘了的那个——保护着她。猴子头目说：“我们不敢伤害这个孩子。她受到善的力量保护。”于是它们把她活着带到了女巫面前。那个看不见的吻真的救了她的命。",
+            "es": "Pero los Monos Alados no tocan a Dorothy. No pueden. El beso de la Bruja Buena en su frente — el que ella olvidó — la protege. El líder de los monos dice: “No nos atrevemos a dañar a esta niña. Está protegida por el Poder del Bien.” Así que la llevan ante la Bruja viva. Ese beso invisible literalmente le salvó la vida."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s5.webp",
+          "text": {
+            "en": "The Witch makes Dorothy her slave. She forces her to clean the kitchen, scrub floors, carry firewood. Dorothy — this brave, determined girl — is reduced to a servant. But she doesn't break. She refuses to give up the silver shoes, because somehow she knows they're important. The Witch is OBSESSED with those shoes. She's afraid of Dorothy and she's afraid of those shoes.",
+            "zh": "女巫把多萝西变成了她的奴隶。她逼她刷厨房、擦地板、搬柴火。多萝西——这个勇敢、坚定的女孩——被沦为仆人。但她没有崩溃。她拒绝交出银鞋，因为她隐约知道那双鞋很重要。女巫对那双鞋着了魔。她怕多萝西，她也怕那双鞋。",
+            "es": "La Bruja convierte a Dorothy en su esclava. La obliga a limpiar la cocina, fregar pisos, cargar leña. Dorothy — esta chica valiente y decidida — es reducida a sirvienta. Pero no se quiebra. Se niega a entregar los zapatos de plata, porque de alguna manera sabe que son importantes. La Bruja está OBSESIONADA con esos zapatos. Le tiene miedo a Dorothy y le tiene miedo a esos zapatos."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s6.webp",
+          "text": {
+            "en": "Days pass. Dorothy scrubs and cleans and cries when nobody's looking. She misses her friends. She doesn't know if they're alive or dead. She talks to Toto at night and tells him they'll get home somehow. This is the lowest point of the whole story — a child, alone, enslaved, with no hope of rescue. And she STILL doesn't give up. That's the real courage in this book.",
+            "zh": "日子一天天过去。多萝西擦洗、打扫，在没人看的时候偷偷哭。她想念她的朋友们。她不知道他们是死是活。晚上她跟托托说话，告诉他他们总会回家的。这是整个故事的最低谷——一个孩子，孤独地，被奴役地，没有任何获救的希望。而她仍然没有放弃。这才是这本书里真正的勇气。",
+            "es": "Pasan los días. Dorothy friega, limpia y llora cuando nadie mira. Extraña a sus amigos. No sabe si están vivos o muertos. Le habla a Toto por las noches y le dice que volverán a casa de alguna manera. Este es el punto más bajo de toda la historia — una niña, sola, esclavizada, sin esperanza de rescate. Y TODAVÍA no se rinde. Ese es el verdadero coraje en este libro."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s7.webp",
+          "text": {
+            "en": "The Witch tricks Dorothy — she puts an invisible iron bar on the floor and Dorothy trips, and one silver shoe flies off. The Witch GRABS it. Dorothy is SO angry she picks up a bucket of water and throws it at the Witch. And the Witch just... melts. Screaming, shrinking, dissolving into a puddle on the floor. Water. That's all it took. WATER.",
+            "zh": "女巫耍了多萝西——她在地上放了一根看不见的铁条，多萝西绊倒了，一只银鞋飞了出去。女巫一把抓住了！多萝西气坏了，端起一桶水泼向女巫。然后女巫就……融化了。尖叫着、缩小着、溶解成地板上的一滩水。水。只需要水就够了。水啊。",
+            "es": "La Bruja engaña a Dorothy — pone una barra de hierro invisible en el piso y Dorothy tropieza, y un zapato de plata sale volando. ¡La Bruja lo AGARRA! Dorothy está TAN enojada que agarra un balde de agua y se lo tira a la Bruja. Y la Bruja simplemente... se derrite. Gritando, encogiéndose, disolviéndose en un charco en el piso. Agua. Eso fue todo. AGUA."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s8.webp",
+          "text": {
+            "en": "Dorothy stands there staring at the brown puddle, shocked. She didn't PLAN to kill the Witch. She was just angry about her shoe. An accidental hero again — just like when her house crushed the first witch. She mops up the puddle (literally mops up a dead witch), gets her shoe back, and finds the Golden Cap the Witch had been using.",
+            "zh": "多萝西站在那里盯着地上的棕色水洼，震惊了。她并没有计划杀死女巫。她只是为了鞋子生气。又一次意外成了英雄——就像她的房子压死第一个女巫时一样。她把水洼拖干了（真的拖掉了一个死女巫），拿回了鞋子，还找到了女巫一直在用的金冠。",
+            "es": "Dorothy se queda mirando el charco marrón, en shock. No PLANEÓ matar a la Bruja. Solo estaba enojada por su zapato. Una heroína accidental de nuevo — igual que cuando su casa aplastó a la primera bruja. Trapea el charco (literalmente trapea a una bruja muerta), recupera su zapato y encuentra el Gorro Dorado que la Bruja había estado usando."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s9.webp",
+          "text": {
+            "en": "Now Dorothy frees everyone. The Lion comes out of his cage. They find the Scarecrow and restuff him with fresh straw — he declares he feels much smarter. They find the Tin Woodman, dented and bent, and hammer him back into shape. The Winkies, who were the Witch's slaves, help fix everyone up, SO grateful to finally be free.",
+            "zh": "现在多萝西放出了所有人。狮子从笼子里出来了。他们找到了稻草人，给他重新塞了新鲜稻草——他宣布自己觉得聪明多了。他们找到了铁皮人，又瘪又弯，把他锤回了原来的形状。温基人——原来是女巫的奴隶——帮忙把大家都修好了，终于获得自由他们太感激了。",
+            "es": "Ahora Dorothy libera a todos. El León sale de su jaula. Encuentran al Espantapájaros y lo rellenan con paja fresca — declara que se siente mucho más inteligente. Encuentran al Leñador, abollado y doblado, y lo martillan hasta darle forma. Los Winkies, que eran esclavos de la Bruja, ayudan a arreglar a todos, TAN agradecidos de finalmente ser libres."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wizard-of-oz/art/ch7-s10.webp",
+          "text": {
+            "en": "The four friends head back to the Emerald City, victorious. They did the impossible. They killed a witch that the “great and powerful” Wizard couldn't handle. Four nobodies — a lost girl, a stuffed man, a hollow man, and a frightened animal — did what the most powerful person in Oz wouldn't do. Let that sit with you. Because the truth about the Wizard? It's about to blow everything wide open.",
+            "zh": "四个朋友凯旋回到翡翠城。他们完成了不可能的事。他们杀死了那个“伟大而强大的”巫师搞不定的女巫。四个无名之辈——一个迷路的女孩、一个塞满稻草的人、一个空心的人和一只害怕的动物——做了奥兹最强大的人不愿做的事。好好想想。因为关于巫师的真相？即将把一切炸开。",
+            "es": "Los cuatro amigos regresan a la Ciudad Esmeralda, victoriosos. Hicieron lo imposible. Mataron a una bruja que el “gran y poderoso” Mago no podía manejar. Cuatro don nadie — una niña perdida, un hombre relleno, un hombre hueco y un animal asustado — hicieron lo que la persona más poderosa de Oz no quiso hacer. Que eso cale. Porque la verdad sobre el Mago está a punto de volarlo todo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "There's No Place Like Home",
+        "zh": "没有任何地方比得上家",
+        "es": "No Hay Lugar Como el Hogar"
+      },
+      "coverImage": "/classic/wizard-of-oz/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s1.webp",
+          "text": {
+            "en": "They march into the Wizard's throne room to collect their rewards. He stalls. He makes excuses. “Come back tomorrow,” he says. They come back the next day. “Come back tomorrow,” AGAIN. But the Lion lets out a massive roar of frustration, and Toto bumps into a screen in the corner of the room, and it falls over, and behind it is... a little old man. Just a regular little old man working levers and buttons.",
+            "zh": "他们闯进巫师的王座大厅来领奖赏。巫师拖延。他找借口。“明天再来，”他说。他们第二天来了。又是“明天再来”。但狮子挫败地大吼一声，托托撞到了房间角落的一块屏风，屏风倒了，后面是……一个矮小的老头。只是一个普通的矮小老头，在操作着拉杆和按钮。",
+            "es": "Marchan al salón del trono del Mago a cobrar sus recompensas. Él les da largas. Pone excusas. “Vuelvan mañana,” dice. Vuelven al día siguiente. “Vuelvan mañana,” OTRA VEZ. Pero el León lanza un rugido enorme de frustración, y Toto choca con un biombo en la esquina de la habitación, que se cae, y detrás hay... un viejito. Solo un viejito normal operando palancas y botones."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s2.webp",
+          "text": {
+            "en": "“I am Oz, the Great and Terrible,” he says weakly. The giant head was papier-mâché. The beautiful woman was a costume. The beast was a puppet. The ball of fire was tricks with kerosene. He's not a wizard at ALL. He's a circus performer from Omaha, Nebraska, who accidentally floated to Oz in a hot air balloon and everyone just ASSUMED he was magical.",
+            "zh": "“我就是奥兹，伟大而可怕的，”他虚弱地说。巨大的头是纸糊的。美女是化妆的。野兽是木偶。火球是煤油玩的把戏。他根本不是巫师。他是内布拉斯加州奥马哈的一个马戏团表演者，坐热气球意外飘到了奥兹，然后所有人就以为他有魔法了。",
+            "es": "“Soy Oz, el Grande y Terrible,” dice débilmente. La cabeza gigante era de papel maché. La mujer hermosa era un disfraz. La bestia era un títere. La bola de fuego eran trucos con queroseno. No es un mago EN ABSOLUTO. Es un artista de circo de Omaha, Nebraska, que accidentalmente flotó hasta Oz en un globo aerostático y todos simplemente ASUMIERON que era mágico."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s3.webp",
+          "text": {
+            "en": "Dorothy is devastated. “You're a HUMBUG,” she says. And he goes, “Exactly so. I'm a humbug.” He's been faking it for YEARS. The green city, the scary disguises, the mysterious reputation — all smoke and mirrors. Literally. He's the original impostor. And everyone is so angry. They risked their LIVES based on his promises.",
+            "zh": "多萝西崩溃了。“你就是个骗子，”她说。他说：“没错。我就是个骗子。”他装了好多年了。绿色的城市、吓人的伪装、神秘的名声——全部都是障眼法。真的。他才是真正的冒牌货。每个人都气炸了。他们拿自己的命去冒险，全是基于他的承诺。",
+            "es": "Dorothy está devastada. “Eres un FARSANTE,” dice. Y él responde: “Exactamente. Soy un farsante.” Ha estado fingiendo por AÑOS. La ciudad verde, los disfraces aterradores, la reputación misteriosa — todo humo y espejos. Literalmente. Es el impostor original. Y todos están furiosos. Arriesgaron sus VIDAS basándose en sus promesas."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s4.webp",
+          "text": {
+            "en": "But here's the genius twist. The Wizard can't actually give them magic — but he gives them something almost better. He gives the Scarecrow a diploma and fills his head with bran mixed with pins and needles, which he calls “brains.” And the Scarecrow IMMEDIATELY feels smarter. Because he always WAS smart. He just needed someone to acknowledge it. He needed the certificate, not the capability.",
+            "zh": "但天才的反转来了。巫师没法真正给他们魔法——但他给了他们几乎更好的东西。他给了稻草人一个文凭，把麸皮和大头针、缝衣针混合塞进他的头，管这叫“脑子”。然后稻草人立刻觉得自己聪明了。因为他一直就是聪明的。他只是需要有人承认这一点。他需要的是证书，不是能力。",
+            "es": "Pero acá está el giro genial. El Mago no puede darles magia de verdad — pero les da algo casi mejor. Le da al Espantapájaros un diploma y le llena la cabeza con salvado mezclado con alfileres y agujas, que él llama “cerebro.” Y el Espantapájaros INMEDIATAMENTE se siente más inteligente. Porque siempre FUE inteligente. Solo necesitaba que alguien lo reconociera. Necesitaba el certificado, no la capacidad."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s5.webp",
+          "text": {
+            "en": "The Tin Woodman gets a silk heart stuffed with sawdust, hung inside his chest. He presses his ear to it and hears it “beating.” He cries with joy — and immediately has to be oiled. The Lion drinks a dish of “liquid courage” — it's just green-colored water — and declares he feels brave at last. These are PLACEBOS. None of it is real. But it works because THEY were real all along.",
+            "zh": "铁皮人得到了一颗塞满锯末的丝绸心，挂在他的胸腔里。他把耳朵贴上去，听到它在“跳”。他喜极而泣——然后又得赶紧上油。狮子喝了一碟“液体勇气”——其实就是绿色的水——然后宣布自己终于感到勇敢了。这些都是安慰剂。没有一样是真的。但有效，因为他们本身一直都是真的。",
+            "es": "El Leñador recibe un corazón de seda relleno de aserrín, colgado dentro de su pecho. Acerca el oído y lo escucha “latir.” Llora de alegría — e inmediatamente tienen que aceitarlo. El León bebe un plato de “coraje líquido” — es solo agua coloreada de verde — y declara que por fin se siente valiente. Son PLACEBOS. Nada es real. Pero funciona porque ELLOS eran reales todo el tiempo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s6.webp",
+          "text": {
+            "en": "But what about Dorothy? The Wizard can't fake a trip home. So he comes up with a plan — he'll take her back in his hot air balloon, the same one he arrived in. They build it together, the whole city comes out to watch, and just as Dorothy climbs into the basket... Toto chases a cat and Dorothy runs after him and the ropes break and the balloon floats away WITHOUT HER.",
+            "zh": "但多萝西呢？巫师没法假装送她回家。于是他想了个办法——他用他当初来时坐的热气球带她回去。他们一起做了热气球，全城的人都出来围观。就在多萝西爬进篮子的时候……托托去追一只猫，多萝西跑去追他，绳子断了，热气球没带上她就飞走了。",
+            "es": "¿Pero qué pasa con Dorothy? El Mago no puede fingir un viaje a casa. Así que idea un plan — la llevará en su globo aerostático, el mismo en el que llegó. Lo construyen juntos, toda la ciudad sale a mirar, y justo cuando Dorothy sube a la canasta... Toto persigue a un gato y Dorothy corre tras él y las cuerdas se rompen y el globo se va SIN ELLA."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s7.webp",
+          "text": {
+            "en": "The Wizard drifts off into the sky alone, waving goodbye helplessly. Dorothy is stranded. She's crushed. Everyone got what they wanted except her. But the Scarecrow — now officially ruler of the Emerald City — uses his “new brain” to suggest she visit Glinda, the Good Witch of the South. If anyone can help Dorothy get home, it's Glinda.",
+            "zh": "巫师独自飘进天空，无助地挥手告别。多萝西被困住了。她心碎了。每个人都得到了想要的东西，除了她。但稻草人——现在正式成为翡翠城的统治者了——用他的“新脑子”建议她去找南方好女巫格琳达。如果有人能帮多萝西回家，那就是格琳达。",
+            "es": "El Mago se aleja flotando en el cielo solo, diciéndole adiós. Dorothy queda varada. Está destrozada. Todos consiguieron lo que querían excepto ella. Pero el Espantapájaros — ahora oficialmente gobernante de la Ciudad Esmeralda — usa su “nuevo cerebro” para sugerir que visite a Glinda, la Bruja Buena del Sur. Si alguien puede ayudar a Dorothy, es Glinda."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s8.webp",
+          "text": {
+            "en": "So they go on one more journey. Together, obviously, because that's who they are. And when they finally reach Glinda — genuinely powerful, genuinely kind, no tricks — she tells Dorothy the truth. The silver shoes have ALWAYS had the power to take her home. Three clicks of the heels. That's it. Dorothy has been wearing the answer on her FEET this entire time.",
+            "zh": "于是他们又踏上了一段旅程。一起，这还用说，因为这就是他们。当他们终于见到格琳达——真正强大、真正善良、没有把戏——她告诉多萝西真相。银鞋一直就有把她送回家的力量。脚后跟碰三下。就这样。多萝西这一路上一直把答案穿在脚上。",
+            "es": "Así que hacen un viaje más. Juntos, obviamente, porque así son ellos. Y cuando finalmente llegan a Glinda — genuinamente poderosa, genuinamente amable, sin trucos — ella le dice a Dorothy la verdad. Los zapatos de plata SIEMPRE tuvieron el poder de llevarla a casa. Tres golpes de talón. Eso es todo. Dorothy ha estado usando la respuesta en sus PIES todo este tiempo."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s9.webp",
+          "text": {
+            "en": "She had to discover her own power by living through everything first. She couldn't just click her heels on day one. She needed the journey. She needed to find the Scarecrow and the Tin Woodman and the Lion. She needed to face the Witch. She needed to see through the Wizard's lies. The shoes would have been meaningless without the road.",
+            "zh": "她必须先经历一切，才能发现自己的力量。她不能在第一天就碰碰脚后跟了事。她需要这段旅程。她需要找到稻草人、铁皮人和狮子。她需要面对女巫。她需要看穿巫师的谎言。没有那条路，银鞋毫无意义。",
+            "es": "Tenía que descubrir su propio poder viviendo todo primero. No podía simplemente golpear sus talones el primer día. Necesitaba el viaje. Necesitaba encontrar al Espantapájaros, al Leñador y al León. Necesitaba enfrentar a la Bruja. Necesitaba ver a través de las mentiras del Mago. Los zapatos no habrían significado nada sin el camino."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s10.webp",
+          "text": {
+            "en": "Dorothy says goodbye and it's HEARTBREAKING. She hugs the Tin Woodman, who cries so hard they have to oil him immediately. She hugs the Scarecrow, whose straw gets all bent. She hugs the Lion, who tries not to cry and completely fails. These four strangers who found each other on a road became a family. And now she has to leave them.",
+            "zh": "多萝西告别了，让人心碎。她拥抱铁皮人，他哭得太厉害，他们不得不立刻给他上油。她拥抱稻草人，他的稻草都被挤歪了。她拥抱狮子，他努力忍住不哭，完全失败了。这四个在路上相遇的陌生人变成了家人。而现在她必须离开他们。",
+            "es": "Dorothy se despide y es DESGARRADOR. Abraza al Leñador, que llora tanto que tienen que aceitarlo inmediatamente. Abraza al Espantapájaros, cuya paja se aplasta toda. Abraza al León, que intenta no llorar y fracasa completamente. Estos cuatro extraños que se encontraron en un camino se convirtieron en familia. Y ahora tiene que dejarlos."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s11.webp",
+          "text": {
+            "en": "The Scarecrow will rule the Emerald City with wisdom he always had. The Tin Woodman will lead the Winkies with compassion he never lost. The Lion will be King of the Forest with courage he showed a hundred times over. None of them needed a wizard. They needed each other. They needed the journey. The journey was the whole point.",
+            "zh": "稻草人将用他一直拥有的智慧统治翡翠城。铁皮人将用他从未失去的善良领导温基人。狮子将带着他已经展现过上百次的勇气成为森林之王。他们谁都不需要巫师。他们需要的是彼此。他们需要的是这段旅程。旅程本身就是意义所在。",
+            "es": "El Espantapájaros gobernará la Ciudad Esmeralda con la sabiduría que siempre tuvo. El Leñador liderará a los Winkies con la compasión que nunca perdió. El León será Rey del Bosque con el coraje que demostró cien veces. Ninguno necesitaba un mago. Se necesitaban mutuamente. Necesitaban el viaje. El viaje era todo el sentido."
+          }
+        },
+        {
+          "id": 12,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s12.webp",
+          "text": {
+            "en": "Dorothy clicks her heels three times. “Take me home to Aunt Em.” She spins through the air, tumbles onto the Kansas prairie, and the silver shoes fall off and are lost forever. She doesn't care. Because there's Aunt Em running toward her with open arms, and Uncle Henry is waving from the farm, and everything is gray and flat and dry and it's PERFECT. It's home.",
+            "zh": "多萝西把脚后跟碰了三下。“带我回家，回到艾姆婶婶身边。”她在空中旋转，跌落在堪萨斯的草原上，银鞋掉了下来，永远消失了。她不在乎。因为艾姆婶婶张开双臂朝她跑来，亨利叔叔在农场那边挥手，一切都是灰蒙蒙的、平坦的、干燥的，而且完美极了。这是家。",
+            "es": "Dorothy golpea sus talones tres veces. “Llévame a casa con Tía Em.” Gira por el aire, cae en la pradera de Kansas, y los zapatos de plata se caen y se pierden para siempre. No le importa. Porque ahí está Tía Em corriendo hacia ella con los brazos abiertos, y el Tío Henry saluda desde la granja, y todo es gris, plano y seco y es PERFECTO. Es hogar."
+          }
+        },
+        {
+          "id": 13,
+          "illustration": "/classic/wizard-of-oz/art/ch8-s13.webp",
+          "text": {
+            "en": "And THAT'S the message of this whole book, and it's been staring us in the face the whole time. You already have what you need. The brain, the heart, the courage, the home — it was always yours. You don't need a wizard to give it to you. You don't need permission or a diploma or a medal. You just need to believe it. There's no place like home. There never was.",
+            "zh": "这就是这整本书的主题，而它一直就在我们眼前。你已经拥有了你需要的一切。脑子、心、勇气、家——一直都是你的。你不需要一个巫师来给你。你不需要许可、不需要文凭、不需要勋章。你只需要相信它。没有任何地方比得上家。从来就没有过。",
+            "es": "Y ESE es el mensaje de todo este libro, y nos ha estado mirando a la cara todo el tiempo. Ya tienes lo que necesitas. El cerebro, el corazón, el coraje, el hogar — siempre fue tuyo. No necesitas un mago que te lo dé. No necesitas permiso ni un diploma ni una medalla. Solo necesitas creerlo. No hay lugar como el hogar. Nunca lo hubo."
+          }
+        }
+      ]
+    }
+  ]
+}

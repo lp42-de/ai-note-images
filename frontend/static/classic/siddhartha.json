@@ -1,0 +1,46 @@
+{
+  "slug": "siddhartha",
+  "title": {
+    "en": "Siddhartha",
+    "zh": "惉达多",
+    "es": "Siddhartha"
+  },
+  "author": "Hermann Hesse",
+  "coverImage": "/classic/siddhartha/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Seeker",
+        "zh": "求道者",
+        "es": "El buscador"
+      },
+      "coverImage": "/classic/siddhartha/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/siddhartha/art/ch1-s1.webp",
+          "text": {
+            "en": "Siddhartha has everything a young Brahmin could want. But he’s empty inside. He leaves home, becomes an ascetic, meets the Buddha himself — and STILL isn’t satisfied. Because wisdom can’t be taught. It has to be lived. So he goes to live.",
+            "zh": "惉达多拥有一个年轻婆罗门想要的一切。但内心是空的。他离开家，成为苦行僧，见到了佛陀本人——但他依然不满足。因为智慧不能被教会。必须去活。于是他去生活了。",
+            "es": "Siddhartha tiene todo lo que un joven brahmán podría querer. Pero está vacío por dentro. Deja su hogar, se convierte en asceta, conoce al mismísimo Buda — y TODAVÍA no está satisfecho. Porque la sabiduría no se puede enseñar. Hay que vivirla. Así que va a vivir."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/siddhartha/art/ch1-s2.webp",
+          "text": {
+            "en": "He tries wealth, pleasure, love — and finds them all hollow. Years later, broke and suicidal by a river, he finally hears it: the river’s voice. Everything is connected. Everything is now. Wisdom was never in a temple or a teacher. It was in the LIVING. This book is 100 pages and it will change your life.",
+            "zh": "他尝试了财富、享乐、爱情——发现都是空的。多年后，破产且想自杀的他在河边终于听到了：河水的声音。一切都是相连的。一切都是当下。智慧从来不在寺庙或老师那里。它在生活本身。这本书100页，能改变你的一生。",
+            "es": "Prueba la riqueza, el placer, el amor — y los encuentra todos vacíos. Años después, arruinado y suicida junto a un río, finalmente lo escucha: la voz del río. Todo está conectado. Todo es ahora. La sabiduría nunca estuvo en un templo o un maestro. Estaba en el VIVIR. Este libro tiene 100 páginas y cambiará tu vida."
+          }
+        }
+      ]
+    }
+  ]
+}

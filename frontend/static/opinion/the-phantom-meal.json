@@ -1,0 +1,434 @@
+{
+  "slug": "the-phantom-meal",
+  "title": {
+    "en": "The Phantom Meal",
+    "zh": "幽灵餐"
+  },
+  "languages": ["en", "zh"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "The Phantom Meal",
+        "zh": "幽灵餐"
+      },
+      "subheading": {
+        "en": "Eating without attention is the cephalic-phase tax — the body metabolizes a meal the brain never registered, and the bill comes due as overeating, undereating, or a phantom meal you cannot remember having finished.",
+        "zh": "心不在焉的进食，是一笔「头期消化税」——身体代谢了一顿饭，大脑却不曾登记；账单迟早到来，形态有三：吃得过多、吃得过少，或一顿连自己都记不起吃完了的幽灵餐。"
+      },
+      "image": "/opinion/img/the-phantom-meal-01-title.webp",
+      "bridge": {
+        "en": "A meal is a two-party transaction between stomach and mind. Distraction breaks the handshake.",
+        "zh": "一餐是胃与心智之间的对账。心智缺席，账就对不上。"
+      },
+      "stats": [
+        {
+          "value": "73%",
+          "label": {
+            "en": "Drop in preabsorptive insulin when the cephalic phase is blocked (Ahrén & Holst, 2001)",
+            "zh": "头期反应被阻断后吸收前胰岛素分泌的跌幅（Ahrén与Holst，2001）"
+          },
+          "color": "#dc2626"
+        },
+        {
+          "value": "2×",
+          "label": {
+            "en": "Biscuits eaten 30 minutes after a distracted lunch (Oldham-Cooper, 2011)",
+            "zh": "心不在焉午餐后三十分钟饼干摄入量倍数（Oldham-Cooper，2011）"
+          },
+          "color": "#1e3a8a"
+        },
+        {
+          "value": "3",
+          "label": {
+            "en": "Full lunches consumed by amnesic patients in sequence (Rozin et al., 1998)",
+            "zh": "失忆症患者连续吃下的完整午餐份数（Rozin等，1998）"
+          },
+          "color": "#b45309"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The Amnesic Lunch",
+        "zh": "失忆者的午餐"
+      },
+      "image": "/opinion/img/the-phantom-meal-02-amnesic.webp",
+      "quote": {
+        "en": "A principal determinant of meal onset and cessation in humans is the memory of when a last meal was eaten and how much was consumed.",
+        "zh": "决定人类一餐何时开始、何时结束的一个主要因素，是对上一餐何时吃、吃了多少的记忆。"
+      },
+      "attribution": "Paul Rozin, Sara Dow, Morris Moscovitch, Suparna Rajaram, Psychological Science, 1998",
+      "body": {
+        "en": "Paul Rozin at the University of Pennsylvania and Morris Moscovitch at the University of Toronto studied two densely amnesic patients — men with hippocampal damage who could not form new episodic memories. In 1998 they ran a simple experiment. The patients were served a full lunch. The tray was cleared. Ten to thirty minutes later, a second identical lunch was brought in. Both men ate it. A third lunch was then offered. One patient began it before the experimenters stopped.\n\nNeurologically intact controls declined the second lunch. Their stomachs and the patients' stomachs had received the same food. The difference was memory. Without a retrievable record that eating had occurred, the appetite returned as if the previous meal had never happened.\n\nThe mechanism is straightforward. Hunger is not a pure readout of stomach stretch or blood glucose. It is a construction — built from gastric signals, humoral signals, and the brain's own record of recent eating. Remove the record and the construction fails. The body is full. The ledger is empty. The ledger wins.\n\nThe finding travels. Suzanne Higgs at the University of Birmingham showed in 2002 that healthy adults asked to recall their lunch before an afternoon snack ate roughly 30% less than controls asked to recall a neutral event. Jeff Brunstrom at Bristol showed in 2012 that a self-refilling bowl — which inflated the perceived portion without changing the real one — altered hunger three hours later as much as a real caloric manipulation. Memory of eating is not epiphenomenal. It is part of the signal.\n\nThe amnesic patients are the extreme case. Phones, televisions, laptops produce attenuated versions of the same failure. Willpower had nothing to do with it. The memory system was simply not allowed to write.",
+        "zh": "宾夕法尼亚大学的Rozin与多伦多大学的Moscovitch研究过两位深度失忆症患者——海马体受损、无法形成新情景记忆的中年男性。1998年他们做了一次简单实验。两人被端上一份完整午餐。餐盘撤走。十至三十分钟后，一份相同的午餐再度送入。两人照吃。紧接着第三份午餐被端上来，其中一人开始吃下，实验者才出手制止。\n\n神经功能正常的对照组拒绝了第二份。两边的胃得到的食物等量，差别只在记忆。没有可调取的进食记录，食欲就像上一餐从未发生过一样重来。\n\n机制不难理解。饥饿并非胃壁牵张或血糖的纯粹读数，而是一次构造——由胃肠信号、体液信号与大脑自身对近期进食的记录共同拼装。记录被抽走，构造即失败。身体是饱的，账本是空的。账本胜出。\n\n这一发现可以外推到普通人。伯明翰大学Higgs在2002年证明：下午点心前被要求回忆午餐的健康成年人，比回忆中性事件的对照组少吃约三成。布里斯托大学Brunstrom在2012年的「自动续碗」实验更进一步——把感知到的份量人为放大、实际摄入量不变，三小时后的饥饿感受其影响，与真实热量操纵的幅度相当。进食记忆不是副产物，而是信号的一部分。\n\n失忆症患者是极端样本。手机、电视、笔记本电脑，则是同一机制的弱化版。与意志力无关。只是记忆系统没被允许动笔。"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Cephalic Phase",
+        "zh": "头期反应"
+      },
+      "image": "/opinion/img/the-phantom-meal-03-cephalic.webp",
+      "quote": {
+        "en": "At the mere sight of food nervous and excitable animals secrete several hundred, sedate and quiet animals only a few cubic centimetres of gastric juice.",
+        "zh": "「仅仅看见食物，神经紧张兴奋的动物能分泌数百立方厘米胃液，而沉静的动物只分泌几立方厘米。」"
+      },
+      "attribution": "Ivan Pavlov, The Work of the Digestive Glands, 1902",
+      "body": {
+        "en": "Ivan Pavlov won the 1904 Nobel Prize for a discovery most readers associate with bells and dogs but which was actually about the stomach. Pavlov surgically exteriorized the esophagi of dogs so that chewed and swallowed food never reached the stomach. He still recorded copious gastric juice, secreted in response to sight, smell, and the act of chewing alone. He called it psychic secretion. Severing the vagus nerves abolished the response. Digestion, he proved, begins in the head.\n\nA century of work filled in the system. Karen Teff at Monell standardized the modern human paradigm — modified sham feeding, taste-and-spit — and mapped the responses: salivary amylase, gastric acid, pancreatic enzymes, insulin, glucagon, pancreatic polypeptide, ghrelin suppression, thermogenesis. Terry Powley at Purdue and Hans-Rudolf Berthoud framed the dorsal vagal complex as the hub. Michael Power and Jay Schulkin at Smithsonian and Georgetown published the canonical 2008 synthesis in Appetite.\n\nThe quantitative picture is the useful one. Cephalic-phase insulin release is roughly 1 to 3 percent of total postprandial insulin output — small in magnitude, as Lasschuijt and colleagues confirmed in a 2020 meta-analysis. But its effect on glycemic control is disproportionate. Bo Ahrén at Lund and Jens Juul Holst at Copenhagen ran the decisive study in 2001. Twelve healthy women. A ganglionic blocker that abolished the preabsorptive insulin response cut the first ten minutes of insulin output by 73 percent and measurably impaired glucose clearance over the following hour. Simulation work by Trombetta and colleagues in 2019 estimates that including the cephalic response reduces modeled postprandial glucose by about 20 percent and insulin by about 25 percent.\n\nForebrain attention gates the vagal output. Nederkoorn, Smulders and Jansen at Maastricht showed as early as 2000 that salivary, cardiac and gastric cephalic responses track self-reported attentional engagement. Brunstrom and Mitchell at Bristol showed television-watching during eating blunts the salivary response.\n\nThe head starts the meal. The brain writes the first line of the digestive instruction set. Distraction does not erase the line. It just writes it faintly.",
+        "zh": "Pavlov凭着一项和铃铛、狗有关的发现获得1904年诺贝尔奖，但那项发现实际谈的是胃。他把狗的食道改做体外造瘘，食物咀嚼、吞咽后不进入胃，仍能记录到大量胃液——仅由看见、嗅到、咀嚼的动作本身触发。他称之为「精神性分泌」。切断迷走神经，反应即消失。消化，他由此证明，始于头部。\n\n一个世纪的工作填入了其余细节。蒙内尔中心的Teff制定了现代人类实验范式——改良式假饲、含吐法——并描绘出全套反应：唾液淀粉酶、胃酸、胰酶、胰岛素、胰高血糖素、胰多肽、饥饿素抑制、产热。普度大学的Powley与Berthoud将背侧迷走复合体定位为枢纽。史密森尼与乔治城大学的Power与Schulkin于2008年在《Appetite》发表权威综述。\n\n量化数据最有用。头期胰岛素释放约占餐后胰岛素总量的1%至3%——量级很小，Lasschuijt等人2020年的荟萃分析予以确认。但它对血糖控制的影响与量级不成比例。隆德大学的Ahrén与哥本哈根大学的Holst在2001年做了决定性实验：12名健康女性，用神经节阻断剂消除吸收前胰岛素反应，前十分钟胰岛素输出被切去73%，随后一小时葡萄糖清除显著受损。Trombetta等人2019年的模型推算：纳入头期反应，餐后血糖可下降约20%、胰岛素下降约25%。\n\n前脑注意力控制迷走输出的阀门。马斯特里赫特大学Nederkoorn等人早在2000年就指出，唾液、心率和胃部的头期反应与自述注意投入一致。布里斯托大学Brunstrom与Mitchell证明，边看电视边吃饭会削弱唾液反应。\n\n头启动这一餐。大脑写下消化指令集的第一行。分心没有抹掉这一行，只是写得很轻。"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Television Study",
+        "zh": "电视实验"
+      },
+      "image": "/opinion/img/the-phantom-meal-04-television.webp",
+      "quote": {
+        "en": "Television watching during lunch increases afternoon snack intake of young women by roughly 25% — not because lunch was smaller, but because lunch was less well remembered.",
+        "zh": "据希格斯与伍德沃德2009年研究，午餐时看电视使年轻女性下午点心摄入量增加约25%——不是因为午餐吃得少，而是因为午餐记不牢。"
+      },
+      "attribution": "Suzanne Higgs & Emma Woodward, Appetite, 2009",
+      "body": {
+        "en": "France Bellisle at CNRS Paris ran the cleanest early experiments. In a 2001 study, women given an audio detection task during lunch ate about 15 percent more than women eating silently. In 2004, Bellisle, Dalix and Slama compared television viewing against eating alone and against listening to a recorded story. Television at lunch produced a roughly 14 percent increase in intake. The audio story produced a smaller bump. The pure sensory channel that hijacked the eyes was the one that mattered most.\n\nThe upper bound came from Eric Blass and colleagues at Johns Hopkins in 2006. Subjects eating pizza while watching television consumed about 36 percent more calories than subjects eating pizza alone. Marion Hetherington at Leeds reproduced the effect the same year and added a crucial control: eating with strangers produced an intermediate increase. The distraction effect is not the same as simple social facilitation.\n\nThe more important experiments came afterward, from the Birmingham group. Suzanne Higgs and Emma Woodward ran the 2009 afternoon-snack study. Two matched lunches — one with television, one without. Immediate intake barely differed. But when the same women were offered biscuits two hours later, the television group ate roughly 25 percent more. They rated the memory of the lunch as less vivid. Their mood and hunger ratings did not differ. The only thing that differed was the record.\n\nThe Bristol group nailed the mechanism in 2011. Oldham-Cooper, Brunstrom and colleagues had 44 participants eat a fixed lunch while either playing computer solitaire or attending to the food. The solitaire group felt less full, remembered the meal less accurately, and ate roughly twice as many biscuits in a taste test thirty minutes later.\n\nWillpower had nothing to do with it. The subjects were ordinary young adults eating a fixed lunch under laboratory conditions. The only variable was whether the brain was allowed to encode the meal. When encoding was blocked, the appetite rebounded within an hour, as if the lunch had happened to somebody else.",
+        "zh": "巴黎CNRS的Bellisle最早做出了最干净的实验。2001年的研究中，午餐时执行听觉辨别任务的女性比安静进食的女性多吃约15%。2004年Bellisle、Dalix与Slama进一步比较：单独进食、看电视、听录音故事三种条件下的摄入量。电视午餐使摄入量增加约14%。录音故事的增幅较小。劫持眼睛的那条纯感官通道，影响最大。\n\n效应的上限来自约翰斯·霍普金斯大学Blass等人2006年的数据：边看电视边吃披萨的人比独自进食者多摄入约36%热量。同年利兹大学的Hetherington重做了实验，并引入一项关键对照：与陌生人同桌产生的增幅居中。分心效应不等于社交助长效应。\n\n更重要的实验来自其后，伯明翰小组的贡献。希格斯与伍德沃德主持了2009年的下午点心研究。两组匹配的午餐——一组开电视，一组不开。当场摄入量几乎没差。但两小时后对同一批女性提供饼干时，电视组多吃约25%。她们给午餐记忆的「鲜明度」打分较低，情绪和饥饿评分则无差别。唯一有差别的是那份记录。\n\n布里斯托小组在2011年锁定了机制。Oldham-Cooper、Brunstrom等人让44名受试者吃一份份量固定的午餐，一半玩电脑单人纸牌、一半专注于食物。单人纸牌组饱腹感更低，对午餐的回忆更不准确；半小时后的饼干试吃中，他们吃下的数量约为另一组的两倍。\n\n与意志力无关。受试者是实验室条件下吃固定午餐的普通年轻人。唯一变量是大脑是否被允许为这餐建立记忆。编码一旦被阻断，食欲一小时之内就反弹——仿佛那顿午餐发生在别人身上。"
+      }
+    },
+    {
+      "id": 5,
+      "type": "chart",
+      "heading": {
+        "en": "Two Failure Modes",
+        "zh": "两种失效模式"
+      },
+      "image": "/opinion/img/the-phantom-meal-05-failure-modes.webp",
+      "metrics": [
+        {
+          "value": "d = 0.45",
+          "label": {
+            "en": "Pooled effect of distraction on immediate intake, 24 studies (Robinson et al., 2013)",
+            "zh": "分心对当餐摄入的合并效应量，24项研究（Robinson等，2013）"
+          }
+        },
+        {
+          "value": "d = 0.76",
+          "label": {
+            "en": "Pooled effect on later intake — roughly twice the immediate effect (Robinson et al., 2013)",
+            "zh": "对后续摄入的合并效应量——约为当餐的两倍（Robinson等，2013）"
+          }
+        },
+        {
+          "value": "~40/40/20",
+          "label": {
+            "en": "Adults who under-eat / over-eat / are unchanged under acute stress (Torres & Nowson, 2007)",
+            "zh": "急性压力下少吃/多吃/无变化的成人比例（Torres与Nowson，2007）"
+          }
+        },
+        {
+          "value": "~25%",
+          "label": {
+            "en": "Weight-loss deficit for late-lunchers vs early-lunchers on matched diets (Garaulet, 2013)",
+            "zh": "等量饮食下晚午餐者较早午餐者的减重落差（Garaulet，2013）"
+          }
+        },
+        {
+          "value": "~228 kcal",
+          "label": {
+            "en": "Extra intake in boys with TV at lunch — compensation for a preload broken (Bellissimo, 2007)",
+            "zh": "男孩午餐开电视后多摄入的热量——预餐补偿机制失效（Bellissimo，2007）"
+          }
+        }
+      ],
+      "body": {
+        "en": "The literature does not say distraction makes people eat more. It says distraction makes people eat badly — sometimes more, sometimes less, almost always dysregulated. Eric Robinson, Paul Aveyard and Suzanne Higgs pooled 24 trials in 2013 in the American Journal of Clinical Nutrition. Attentive eating reduced immediate intake by a standardized mean difference of 0.45. It reduced later intake by 0.76 — nearly twice as large. The carryover effect was statistically larger than the contemporaneous one. Memory, not mouth, governed the day.\n\nThe bidirectional failure is less advertised but better documented than the overeating story alone. Sonnentag, Venz and Casper's 2017 survey of European office workers found desk-lunchers ate shorter, smaller meals and arrived at the afternoon with elevated hunger. Trougakos and colleagues at Toronto showed in 2014 that work-through lunches shrink the meal and inflate the afternoon snack. Torres and Nowson at Deakin reviewed the stress-eating literature and found roughly 40 percent of adults under-eat under acute stress, 40 percent over-eat, and 20 percent are unchanged.\n\nThe children's data is even cleaner. Bellissimo and colleagues at Toronto gave boys aged 9 to 14 a glucose preload, then a free-access lunch, with or without television. The children without television compensated — they ate less lunch, as expected, because the preload had filled them. The children with television did not compensate. Their intake became unresponsive to the preload, averaging about 228 extra kilocalories. The satiety signal was not merely ignored. It was uncoupled.\n\nCircadian disruption then piles on top. Garaulet and colleagues at Murcia showed that on identical prescribed diets, subjects who ate lunch after three in the afternoon lost roughly 25 percent less weight than subjects who ate earlier. Frank Scheer at Harvard demonstrated in 2009 that forced circadian misalignment — a shift-work analog for late-night eating — elevates postprandial glucose, insulin and blood pressure within ten days.\n\nOne intervention, five dysregulations. Inflated next-meal hunger. Suppressed current hunger under stress. Broken preload compensation. Displaced circadian timing. And, in the background, the 73 percent cephalic-phase cut that started it all. The failure is not a single arrow pointing up. It is a needle that no longer points anywhere.",
+        "zh": "文献不是说「分心让人多吃」。文献说的是：分心让人吃得失序——有时多、有时少，几乎总是失调。利物浦的Robinson、牛津的Aveyard与伯明翰的Higgs在2013年把24项随机试验放在同一张表上。专注进食使当餐摄入降低的标准化均值差为0.45，使后续摄入降低0.76——将近两倍。延迟效应在统计上大于即时效应。决定一整天的，不是嘴，而是记忆。\n\n双向失效被谈论得少，证据却更扎实。Sonnentag、Venz与Casper在2017年的欧洲办公室调查显示，工位午餐的人吃得更短、更少，下午饥饿感反而更高。多伦多大学Trougakos等人2014年证明，边工作边吃午餐会缩小正餐、放大下午点心。Deakin大学Torres与Nowson综述了压力与进食的研究：急性压力下约四成成人少吃，四成多吃，两成无变化。\n\n儿童数据更干净。多伦多Bellissimo等人让9至14岁男孩先喝一份葡萄糖预餐，再自由取用午餐，一半看电视、一半不看。不看电视的组按预期做出补偿——他们午餐吃得较少，因为已被预餐填饱。看电视的组没有补偿。他们的摄入不再对预餐做出反应，平均多出约228千卡。饱腹信号并非被忽视，而是脱钩。\n\n昼夜节律随即加码。Murcia大学Garaulet团队显示：在等量处方饮食下，下午三点后才吃午餐的人减重幅度比早午餐者低约25%。哈佛大学Frank Scheer在2009年证明，人为造成的昼夜错位——相当于夜班式晚间进食——在十天内就会抬高餐后血糖、胰岛素与血压。\n\n一个干预，五处失序。其一，下一餐饥饿感被放大；其二，压力下当餐饥饿被压低；其三，预餐补偿机制破裂；其四，昼夜时点被挪动；其五，背景处那73%的头期胰岛素缺口。失效不是一支朝上的箭，而是一根不再指向任何方向的指针。"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The Satiety Ledger",
+        "zh": "饱腹账本"
+      },
+      "image": "/opinion/img/the-phantom-meal-06-ledger.webp",
+      "quote": {
+        "en": "Focusing on food during lunch enhances lunch memory and decreases later snack intake — a symmetric result in both directions.",
+        "zh": "据希格斯与多诺休2011年研究，午餐时专注于食物会强化对午餐的记忆，并降低随后的点心摄入——效应在两个方向上对称。"
+      },
+      "attribution": "Suzanne Higgs & Jessica Donohoe, Appetite, 2011",
+      "body": {
+        "en": "Suzanne Higgs has spent two decades documenting a single claim: the brain runs an eating ledger, and the size of the next meal is largely a function of what was last written to it. In 2002 she asked healthy subjects to recall their lunch immediately before an afternoon snack. They ate about 30 percent less than controls asked to recall a neutral event. A cognitive intervention — nothing more than asking the subject to think about the last meal — reached into the body and dialed down the next one.\n\nIn 2011, with Jessica Donohoe, she ran the symmetric version. Focusing attention on a lunch increased vividness of memory and decreased later snack intake by a similar margin. In 2014, with Kersbergen and Robinson, she extended the effect into overweight and obese populations: attentive eating cut afternoon biscuit intake by roughly 24 percent. The signal was robust across BMI.\n\nJeff Brunstrom at Bristol asked whether real portion or remembered portion drove the next meal. In 2012 he built a pre-registered self-refilling soup bowl that manipulated perceived intake independently of actual intake. Three hours later, subjects' hunger tracked the perceived portion more than the actual portion. Memory of the meal, not the meal itself, set the next hunger signal.\n\nThe ledger runs continuously. It writes entries when attention is present and fails to write when attention is not. The entries govern appetite over the following hours. A meal eaten in front of a screen is not a smaller meal. It is a meal recorded in disappearing ink. The stomach processes it. The ledger does not.\n\nThis is why the afternoon biscuit count doubles after a distracted lunch and not during it. The downstream failure is not contemporaneous with the error. The error is the failure to record. The consequence arrives two hours later, when the body asks the ledger what it last ate and the ledger answers: nothing.",
+        "zh": "希格斯花了二十年记录同一个断言：大脑在经营一本进食账本，下一餐的份量在很大程度上取决于最近一笔登记的内容。2002年她让健康受试者在下午点心前立刻回忆自己吃了什么午餐，结果他们比回忆中性事件的对照组少吃约三成。一个纯认知层面的干预——不过是让受试者想一想上一顿——竟伸进身体里，把下一顿的旋钮调低。\n\n2011年，她与多诺休完成了对称版本：午餐时刻意注意食物，会强化对午餐的记忆，并以相近幅度降低后续点心摄入。2014年与Kersbergen、Robinson合作，将效应推进到超重和肥胖人群：专注进食使下午饼干摄入量下降约24%。信号跨BMI稳定。\n\n布里斯托的Brunstrom则问了一个新问题：决定下一顿的，是真实份量还是被感知的份量？2012年他搭建了一只经过预注册的自动续汤碗，在不改变实际摄入的前提下操纵感知摄入。三小时后，受试者的饥饿感更紧密地跟随感知份量而非实际份量。决定下一次饥饿信号的，不是那顿饭本身，而是对那顿饭的记忆。\n\n账本一直在运转。有注意力在场时登记，注意力不在时则漏记。登记条目决定随后几小时的食欲。屏幕前的一餐不是更少的一餐，而是用会消失的墨水写成的一餐。胃处理了它，账本没有。\n\n这就是为何饼干数量在心不在焉的午餐之后、而非之中翻倍。下游的失效并不与错误同步。错误在于没有登记，后果两小时后到达——身体问账本「最近吃了什么」，账本答：没有。"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Glycemic Tax",
+        "zh": "血糖税"
+      },
+      "image": "/opinion/img/the-phantom-meal-07-glycemic.webp",
+      "quote": {
+        "en": "Blocking the cephalic insulin response cut the ten-minute preabsorptive insulin output by 73 ± 11% and impaired glucose clearance at 25 to 60 minutes post-meal.",
+        "zh": "据2001年《糖尿病》期刊数据，阻断头期胰岛素反应使餐后前十分钟吸收前胰岛素分泌下降73±11%，并损害餐后25至60分钟的葡萄糖清除。"
+      },
+      "attribution": "Bo Ahrén & Jens Juul Holst, Diabetes, 2001",
+      "body": {
+        "en": "The Ahrén and Holst result is small, specific, and load-bearing. Twelve healthy women at Lund University. A standardized mixed meal. An intravenous ganglionic blocker — trimethaphan — administered to abolish the cephalic-phase insulin response. The first ten minutes of preabsorptive insulin output fell by 73 percent. Glucose clearance at 25 to 60 minutes postprandial was significantly impaired. The subjects were the same. The meal was the same. Only the first phase — the anticipatory release triggered by the taste, smell, and attention of eating — had been removed.\n\nTrombetta, Mari and colleagues modeled the consequences in 2019. Including the cephalic response reduces postprandial glucose by roughly 20 percent and postprandial insulin by roughly 25 percent in their simulations. Lasschuijt and colleagues confirmed in a 2020 meta-analysis that cephalic-phase insulin release is small in magnitude — 1 to 3 percent of total insulin output — but functionally obligatory for normal glycemic control. Wiedemann, Wölnerhanssen and colleagues titled their 2023 Physiological Reviews synthesis The Elusive Cephalic Phase Insulin Response because the signal is small and noisy. Elusive does not mean absent. Eliminate it pharmacologically and glucose control breaks.\n\nThe human-attention data is thinner than the pharmacological data but directionally consistent. Nederkoorn at Maastricht showed cephalic responses track attentional engagement. Brunstrom and Mitchell at Bristol showed television attenuates the salivary response. The Park and Lim study at Ajou in 2019, with 43 participants, found that subjects who ate while working on a computer reported higher post-meal hunger and lower satiety than controls who ate quietly, without any difference in immediate energy intake.\n\nThe clinical correlate is Ashley Mason's SHINE trial at UCSF. 194 obese adults enrolled in a 5.5-month diet-and-exercise program, half assigned to an additional mindfulness arm. At 12-month follow-up, the mindfulness arm maintained fasting glucose while the control group drifted upward. Weight loss did not differ. Attention appeared to do metabolic work that weight alone did not capture.\n\nThe claim has to be kept narrow. Assertions that distraction destroys digestion are rhetorical. Assertions that distraction revokes the metabolic discount of the cephalic phase are supported. A meal eaten without attention is not indigestible. It is just more expensive in insulin terms than the same meal eaten with.",
+        "zh": "Ahrén与Holst的结果小、具体，却承重。隆德大学，12名健康女性，标准混合餐，静脉注射神经节阻断剂三甲芬——以抹除头期胰岛素反应。前十分钟的吸收前胰岛素分泌跌去73%。餐后25至60分钟的葡萄糖清除显著受损。受试者相同，餐相同，唯一被移除的是第一阶段——由看、闻、注意进食这一动作本身所触发的前瞻性释放。\n\nTrombetta、Mari等人在2019年把后果放入模型。他们的模拟显示：纳入头期反应使餐后血糖下降约20%、餐后胰岛素下降约25%。Lasschuijt等人2020年的荟萃分析确认：头期胰岛素释放量级小——占胰岛素总输出的1%至3%——但在正常血糖控制中是功能性必需品。Wiedemann等人2023年在《Physiological Reviews》把综述命名为《捉摸不定的头期胰岛素反应》，因为信号小且噪声大。捉摸不定不等于不存在。用药物把它消掉，血糖控制就断。\n\n关于人类注意力的数据比药理学数据稀薄，但方向一致。马斯特里赫特大学Nederkoorn证明头期反应与注意投入一致。布里斯托的Brunstrom与Mitchell证明看电视削弱唾液反应。韩国Ajou大学Park与Lim2019年对43人的研究显示，一边用电脑一边进食的受试者餐后饥饿感更高、饱腹感更低，而当餐热量摄入与对照组无差。\n\n临床对应物是加州大学旧金山分校Ashley Mason的SHINE试验。194名肥胖成年人参加为期5.5个月的饮食+运动项目，一半额外分到正念臂。12个月随访时，正念组维持了空腹血糖，对照组缓缓抬升。减重幅度无差异。注意力似乎在体重之外另做了一份代谢层面的功。\n\n框架要诚实。「分心毁消化」是修辞，证据并不支持。「分心退还了头期反应所带来的代谢特权」则有据可查。没专注吃下的一餐不是消化不了的一餐，而只是比同一餐在胰岛素账面上更贵的一餐。"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Enjoyment Deficit",
+        "zh": "愉悦赤字"
+      },
+      "image": "/opinion/img/the-phantom-meal-08-enjoyment.webp",
+      "quote": {
+        "en": "A human mind is a wandering mind, and a wandering mind is an unhappy mind. The ability to think about what is not happening is a cognitive achievement that comes at an emotional cost.",
+        "zh": "「人类的心是漫游的心，漫游的心是不快乐的心。能够想着并未发生的事，是一项付出情绪代价的认知成就。」"
+      },
+      "attribution": "Matthew Killingsworth & Daniel Gilbert, Science, 2010",
+      "body": {
+        "en": "Barbara Rolls at Penn State described sensory-specific satiety in 1981 and it remains one of the most-replicated findings in eating psychology. The pleasantness of a food declines as you eat it. The tenth bite is less pleasurable than the first. The brain's built-in portion-control device for any single food.\n\nMarion Hetherington reviewed the circuitry in 2016 and argued it is not automatic. It depends on registering the flavor. Suzanne Higgs extended the claim in 2015: distraction impairs encoding of the meal, delaying the satiation signal and promoting continued intake. The taste arrives at the receptors. It never binds to memory. The hedonic brake never engages because the brain has no record of having tasted anything.\n\nThe savoring literature shows the positive inverse. Brian Meier and colleagues in 2017 asked subjects to eat the same piece of chocolate mindfully or ordinarily. Same dose, larger mood increase in the mindful condition. Jordi Quoidbach and Elizabeth Dunn in 2013 showed that a week of abstinence from chocolate made the next piece taste better than it tasted for unlimited-access controls. Black and Parker in 2016 and Chun, Diehl and MacInnis in 2017 closed the loop: attending to the tasting experience raises reported pleasure and reduces subsequent consumption. Fred Bryant and Joseph Veroff defined the construct in 2007: second-order consciousness of pleasure, not vague pleasantness.\n\nMatthew Killingsworth and Daniel Gilbert ran the largest-scale demonstration of the cost. Their 2010 paper in Science reported 250,000 experience samples from 5,000 iPhone users. Minds wandered 46.9 percent of the time. Eating ranked among the happier activities — above working, commuting, computer use. But when minds wandered during eating, the activity dropped on the happiness ranking. On-task happiness averaged 66. Mind-wandering happiness averaged 56.\n\nKahneman's peak-end rule completes the picture. People judge an experience by its most intense moment and by how it ends. Rode, Rozin and Durlach showed in 2007 that the last bite exerts outsize influence on remembered meal pleasure. A meal eaten while mind-wandering has no peak because attention never landed, and no bookmarked end because the brain did not encode an episode. The calorie is absorbed. The pleasure check is never cashed. The hunger returns on schedule.",
+        "zh": "1981年，宾州州立大学Barbara Rolls发表了「感官特异性饱腹」，这一发现至今仍是饮食心理学中被重复验证次数最多的之一。一种食物越吃越不愉悦，第十口不如第一口。这是大脑对单一食物内置的份量控制器。\n\n利兹大学Hetherington2016年综述其回路，认为它并非自动运转——它依赖于对风味的登记。伯明翰大学Higgs在2015年推进了这一主张：分心损害对该餐的编码，延迟饱足感信号，助推继续进食。味道到达受体，却无法与记忆绑定。享乐刹车从未扣上，因为大脑没有「尝过什么」的记录。\n\n品味学文献给出正向的反例。Meier等人2017年让受试者以正念方式或普通方式吃同一块巧克力。同样剂量，正念组情绪提振更大。Quoidbach与Dunn2013年证明，戒一周巧克力后再尝下一块，愉悦度高于不受限组。Black与Parker2016年、Chun、Diehl与MacInnis2017年合力关上这个逻辑闭环：专注于品尝本身既能提升体验愉悦，又能减少后续消费。Bryant与Veroff2007年给出了定义：品味不是一种模糊的愉悦感，而是对愉悦的二阶意识。\n\n规模最大的一项代价测量来自Killingsworth与Gilbert。据两人2010年发表于《Science》的研究，样本为5000名iPhone用户、25万次经验抽样。心智在46.9%的时间处于漫游状态。进食位列较快乐活动之上——高于工作、通勤、使用电脑。但一旦吃饭时心智漫游，该活动在幸福排名中下滑。专注状态下的平均幸福分是66分，心智漫游状态下是56分。\n\nKahneman的峰终定律收尾。人按一段体验的最强时刻与其收尾来评判它。Rode、Rozin与Durlach在2007年证明，最后一口对记忆中的进餐愉悦有超额影响。心智漫游中吃的一餐没有峰值，因为注意力从未落下；也没有被标记的结尾，因为大脑未曾编码这段情节。热量被吸收，愉悦的支票却未被兑现。饥饿，如期回来。"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The Meal Itself Is the Unit",
+        "zh": "单元问题：另一版"
+      },
+      "image": "/opinion/img/the-phantom-meal-09-unit.webp",
+      "quote": {
+        "en": "People tend to consume in natural units — one plate, one bowl, one sandwich. The definition of a unit is elastic. A meal itself is a unit, and a distracted meal does not count as one.",
+        "zh": "据宾州大学罗津2006年「单元偏差」研究，人按自然单元进食——一盘、一碗、一份三明治。单元定义有弹性；一餐本身就是一个单元，而心不在焉的一餐在记忆里不算。"
+      },
+      "attribution": "Andrew Geier, Paul Rozin, Gheorghe Doros, Psychological Science, 2006",
+      "body": {
+        "en": "Andrew Geier, Paul Rozin and Gheorghe Doros at Penn named the effect in 2006: unit bias. People consume in natural units — one plate, one bowl, one sandwich, one cookie. Double the unit, intake roughly doubles. Halve the unit, intake roughly halves. The subjective definition of a single unit is the operative dial.\n\nSee the Whole Plate applied this to portions. The phantom-meal argument applies it one level up. The relevant unit is not a piece of food on the plate. It is the meal itself.\n\nA meal is what the ledger treats as one countable event. Three meals a day is the default human schedule because three meals-per-day is what the brain's accounting system expects to see. Appetite calibrates around that count. Miss a breakfast, hunger builds. Eat an extra dinner — if the brain logs it — hunger attenuates.\n\nThe phantom-meal failure sits upstream of unit bias. A distracted meal is not a small unit or a large unit. It is not registered as a unit at all. Two distracted meals register as zero meals. Three distracted meals register as zero meals. The body has been fed. The ledger has not been written. The count remains stuck at whatever the last attentive meal was.\n\nThis is why the downstream dysregulation is so large relative to the acute effect. A 14 percent increase in television-lunch intake is the small bill. The real charge is that the television lunch did not count. The brain's accounting treats the next meal as the first meal of the day. Hunger is calibrated accordingly. Satiety signals are benchmarked against a baseline that does not include what actually entered the stomach.\n\nRozin's original portion-size work and the phantom-meal framing converge on the same claim. Units are cognitive, not caloric. Attention is what creates them. A meal without attention is food without a unit, and food without a unit is food that the ledger does not know how to count.",
+        "zh": "宾大Geier、罗津与Doros在2006年给这一效应命名：单元偏差。人按自然单元进食——一盘、一碗、一个三明治、一块饼干。单元翻倍，摄入大致翻倍；单元减半，摄入大致减半。真正在起作用的旋钮，是「一个单元」的主观定义。\n\n《先看全盘》把它用于份量。幽灵餐的论证则把它提升一级：相关单元不是盘子上的一块食物，而是一餐本身。\n\n一餐是账本愿意登记为一个可数事件的东西。一日三餐之所以是人类默认时刻表，是因为大脑的计账系统预期看到的是三餐。食欲围绕这个计数做校准。漏掉早餐，饥饿累积；多吃一餐——若大脑记上了——饥饿减弱。\n\n幽灵餐的失效位于单元偏差之上一级。心不在焉的一餐，不是一个小单元或大单元，而是根本没有作为单元被登记。两次心不在焉的进食在账本里登记为零餐。三次也是零餐。身体被喂饱了，账本没写字，计数卡在上一次专注进餐的那个数上。\n\n这也解释了为何下游的失序相对即时效应大得不成比例。电视午餐当场多摄入14%只是小额账单。真账单是：那顿电视午餐没进账。大脑的记账把下一餐当作一天的第一餐，饥饿依此校准，饱腹信号以不包含刚入胃食物的基线作参考。\n\n罗津最早的份量研究与幽灵餐框架收敛于同一主张：单元是认知的，不是热量的。创造单元的是注意力。没有注意力的一餐是没有单元的食物，而没有单元的食物，账本不知道怎么数。"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "The Snacking Continuum",
+        "zh": "零食连续谱"
+      },
+      "image": "/opinion/img/the-phantom-meal-10-snacking.webp",
+      "quote": {
+        "en": "More than 50% of adults ate across a window longer than 15 hours per day. Restricting the window to 10 or 11 hours produced about 3.5 kg of weight loss over 16 weeks without any calorie counting.",
+        "zh": "据加州索尔克研究所Gill与Panda2015年数据，超过50%的成年人每日进食窗口跨过15小时；将窗口压至10至11小时，16周内减重约3.5公斤，无需计算热量。"
+      },
+      "attribution": "Shubhroz Gill & Satchidananda Panda, Cell Metabolism, 2015",
+      "body": {
+        "en": "Satchidananda Panda at the Salk Institute ran a smartphone-logging study in 2015. Healthy adults photographed every item they ate or drank, every day, for three weeks. More than half of them ate across a daily window longer than 15 hours. Many ate across windows longer than 17. The concept of three structured meals a day had been replaced by continuous, low-grade intake — coffee, energy drink, breakfast bar, desk snack, lunch at screen, afternoon coffee with cookie, cocktail, dinner, dessert, late snack, late-night beverage.\n\nThe historical baseline is stark. Popkin and Duffey at the University of North Carolina analyzed NHANES dietary surveys and found that American adults in 1977 averaged just under three eating occasions per day. By 2006 the number had climbed toward five or six. Not bigger meals. More of them. Shorter ones. More of them done alongside something else.\n\nThe amnesic-lunch experiment has effectively been scaled to the national level. Any single eating occasion that the brain does not clearly register becomes a candidate for being forgotten. The Rozin patients ate three lunches because they had no memory of the first two. A modern adult eats six eating occasions a day partly because few of them are vivid enough to function as ledger entries. The hunger that follows each one is calibrated against a baseline that does not fully include the one before.\n\nPanda's subsequent intervention work shows the lever. Restricting the eating window to 10 or 11 hours, without instructing subjects to change what they ate or how much, produced roughly 3.5 kilograms of weight loss over 16 weeks. The intervention worked for reasons only partly caloric. Fewer eating occasions are easier to remember. A shorter window produces sharper onsets and offsets. The ledger gets legible entries again.\n\nSix vague eating occasions produce less satiety than three vivid ones with the same total calories. The continuous, half-attended drift is not just a metabolic problem in the cephalic and glycemic sense. It is a memory-architecture problem. There is no such thing as a clearly remembered blur.",
+        "zh": "索尔克研究所的Panda在2015年主持了一项手机记录研究。健康成年人连续三周每天拍照记录每一样吃下和喝下的东西。超过一半人每日进食窗口长于15小时，许多人长于17小时。一日三正餐已经被持续性的低强度摄入取代——咖啡、能量饮料、早餐棒、工位小食、屏幕午餐、下午咖啡配饼干、鸡尾酒、晚餐、甜点、夜宵、深夜饮品。\n\n历史基线的对比很鲜明。北卡罗来纳大学Popkin与Duffey分析NHANES调查数据，发现1977年美国成年人平均每日略低于三次进食场合。到2006年，这一数字爬升至五到六次。不是更大的餐，而是更多的餐、更短的餐、更多是边做别的事边吃的餐。\n\n失忆者午餐实验已在国家层面被放大。任何一次没被大脑清楚登记的进食场合，都成了被遗忘的候选。罗津的病人连续吃下三顿午餐，因为对前两顿没有记忆。今天的成年人每天完成六次进食，部分原因也是其中鲜有哪一次足够鲜明、可充当账本条目。随后到来的饥饿，按不包含上一次进食的基线做校准。\n\nPanda之后的干预实验指出了那根杠杆。不改变吃什么或吃多少，仅把进食窗口压到10至11小时，16周内减重约3.5公斤。干预起效的原因只有一部分是热量：其一，更少的进食场合更容易记住；其二，更短的窗口有更锐利的开始与结束；其三，账本重新有了可读的条目。\n\n六次模糊的进食比三次鲜明的、总热量相同的进食更不饱足。持续的、半心半意的漂移不仅是头期和血糖意义上的代谢问题，也是记忆架构问题——记忆里清清楚楚的一团模糊，是不存在的。"
+      }
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "heading": {
+        "en": "The Duration Question",
+        "zh": "时长问题"
+      },
+      "image": "/opinion/img/the-phantom-meal-11-duration.webp",
+      "quote": {
+        "en": "Portions in Paris restaurants were about 25% smaller than portions in matched Philadelphia restaurants. And the French took longer to eat them — even at McDonald's.",
+        "zh": "据罗津等2003年《心理科学》研究，巴黎餐厅的份量比匹配的费城餐厅小约25%；而法国人吃这些更小的份量花的时间却更长——即便在麦当劳也是如此。"
+      },
+      "attribution": "Paul Rozin et al., Psychological Science, 2003",
+      "body": {
+        "en": "The INSEE time-use survey, harmonized by the OECD in 2016, reported that French adults spend roughly 131 minutes a day eating and drinking. Americans spend about 61. The British and Germans fall in between but cluster closer to the American figure. The French are not dieting. They are eating at a different pace.\n\nPaul Rozin's 2003 paper in Psychological Science made the finding precise. Paired restaurants in Paris and Philadelphia — same chain, same category, same meal — served portions roughly 25 percent smaller in Paris. Supermarket serving suggestions, recipe-book specifications, and single-serving packaged goods also ran smaller in Paris. The French were not rationing themselves. The environment had rationed them.\n\nAnd the French took longer, even at McDonald's. Same menu, same restaurant chain, same calories. About 10 extra minutes at the table. Jean-Pierre Poulain's survey work for the French agriculture ministry documents that most French adults still sit down to three structured meals at synchronized times, a pattern he contrasts with the de-structuration and vagabond feeding he observes in other wealthy countries. Alan Warde at Manchester has traced the opposite arc in Britain: meals fragmenting, solitary eating rising, concurrency with other activities increasing.\n\nDuration is the hidden variable, and attention is what sets duration. A 90-minute meal cannot be done while doing something else — it is the thing you are doing. A 12-minute desk lunch cannot be attended to even if you wanted to. Structure enforces attention. The 20-minute satiety lag, which Barbara Rolls documented decades ago, requires duration simply to reach the hypothalamus. A meal that ends in 12 minutes ends before the brain has received the signal that eating occurred.\n\nThe French paradox is not a paradox. Longer meals, smaller portions, structured timing, communal seating. Every variable that the phantom-meal framework identifies as load-bearing is set to the opposite of the American default. The effect on obesity rates is not mysterious. It is what the literature would predict.\n\nThis is not culinary chauvinism. It is architecture.",
+        "zh": "据OECD 2016年对法国国家统计局时间利用调查的口径调整数据，法国成年人每日进食与饮水约131分钟，美国约61分钟，英德居中、更接近美国一端。法国人并非在节食，而是在以不同节奏进食。\n\n罗津2003年发表于《心理科学》的研究把发现具象化了。配对的巴黎与费城餐厅——同一连锁、同一品类、同一餐——巴黎方的份量约小25%。超市建议份量、食谱规格、单份包装食品同样在巴黎偏小。法国人并非在给自己设限，而是环境已经代为设好限。\n\n而法国人即便在麦当劳吃的也更久。同样的菜单、同样的连锁、同样的热量，在桌上多了大约10分钟。Jean-Pierre Poulain为法国农业部所做的调查记录显示：多数法国成年人仍在同步时段坐下吃三顿结构化的正餐。他把这一格局与其他富裕国家观察到的「去结构化」和「游荡式进食」对照。曼彻斯特大学Alan Warde在英国追踪的正是反向曲线——餐食碎片化、独自进食上升、与其他活动并发的进食增加。\n\n时长是隐藏变量，而注意力决定时长。90分钟的一餐无法边做别的事边吃——它就是你正在做的事。12分钟的工位午餐就算想专注也无从专注。结构强制了注意力。Barbara Rolls多年前就记录过那20分钟的饱腹时滞，这段时滞本身就需要一定时长才能抵达下丘脑。12分钟内结束的一餐，结束得比「大脑收到进食信号」这件事还早。\n\n法国悖论并非悖论。更长的餐时、更小的份量、结构化的时点、同桌共食——幽灵餐框架认定承重的每一个变量，都被设成美国默认值的反面。它对肥胖率的影响不神秘，正是文献所预测的。\n\n这不是烹饪沙文主义，是建筑学。"
+      }
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "heading": {
+        "en": "The Desk Lunch Problem",
+        "zh": "工位午餐"
+      },
+      "image": "/opinion/img/the-phantom-meal-12-desk.webp",
+      "quote": {
+        "en": "Between 38 and 65 percent of European office workers eat lunch at their desk. They eat shorter, smaller meals and arrive at the afternoon with elevated hunger.",
+        "zh": "据Sonnentag等2017年跨欧洲调查数据，38%至65%的欧洲办公室职员在工位上吃午餐，他们吃得更短、更少，下午饥饿感反而更高。"
+      },
+      "attribution": "Sabine Sonnentag, Noelle Venz, Anne Casper, Journal of Occupational Health Psychology, 2017",
+      "body": {
+        "en": "Sabine Sonnentag and colleagues at Mannheim ran surveys across European office populations and found the desk-lunch rate clustered between 38 and 65 percent depending on country and sector. Desk-lunchers reported lower meal satisfaction, shorter meal duration — about 15 minutes versus 30 or more for proper lunches — and higher afternoon hunger. They also reported less post-lunch recovery, the subjective sense of having been away from work.\n\nJohn Trougakos and colleagues at Toronto filled in the downstream in 2014. Work-through lunches shrank the meal and inflated the afternoon snack. The deficit compounded across the day: less eaten at a lunch that did not function as a break, more eaten later at snacks that did not function as meals. End-of-day fatigue was higher.\n\nJames Hollis at Purdue has documented the smaller mechanism. In a 2014 paper with Zhu, subjects who chewed each bite 40 times instead of 15 ate about 12 percent less food, reported higher satiety, and showed a different profile of gut peptide release — more cholecystokinin, less ghrelin. Chewing is not a health-culture fetish. It is the oral-sensory component of the cephalic phase, the physical rhythm through which the meal gets encoded.\n\nRichard Mattes at Purdue added the corrective. More chewing increases absorption, not decreases it. Mattes and Cassady's almond study found that chewing almonds 40 times instead of 10 increased lipid bioaccessibility and triglyceride response, because fewer particles escaped intact through the gut. The satiety benefit of chewing is real. The absorption penalty is the opposite of what wellness writing claims.\n\nThe desk lunch fails along every axis the research identifies. Short duration denies the cephalic phase its time. Screen-driven distraction denies the memory system its entry. Underchewed bites deliver weaker oral-sensory signals. Solitary consumption removes the social witnesses that a communal meal provides. Every available self-regulation channel is degraded by a single environmental default.\n\nThis is not a personal-willpower problem. It is a building plan. The desk is not set up for eating. Eating is what the worker does anyway, because the alternative is not eating, and the afternoon tax is paid at three in the pantry.",
+        "zh": "曼海姆大学Sonnentag等人在多国办公室职员中做了调查，工位午餐的比例依国家与行业在38%至65%之间。工位午餐者自评满意度更低、时长更短——约15分钟，而正式午餐多在30分钟以上——且下午饥饿感更高。他们对「从工作中抽身」的主观恢复感也更弱。\n\n多伦多大学John Trougakos等人在2014年补齐了下游。边吃边工作的午餐把正餐缩小、把下午点心放大。赤字在一天里叠加：一次不像休息的午餐吃得少，随后一次不像正餐的点心吃得多；一天结束时的疲劳更重。\n\n普度大学James Hollis记录了更细的机制。他与Zhu在2014年的论文中，受试者把每口咀嚼次数从15次提到40次，平均少吃约12%，饱腹感更高，肠肽释放谱也不同——胆囊收缩素更多、饥饿素更少。咀嚼不是养生癖好，而是头期反应里的口腔感官分量，也是这餐被编码的物理节奏。\n\n普度大学Richard Mattes给出必要修正：多咀嚼增加吸收，而非减少。Mattes与Cassady的杏仁研究显示，咀嚼40次比10次时脂质生物可及性和甘油三酯反应都更高，因为更少颗粒完整逃过肠道。咀嚼的饱足益处是真的；吸收方面的「副作用」则与流行写作宣称的方向相反。\n\n工位午餐在研究识别的每一条轴上都失败。一是时长过短，头期反应没有时间；二是屏幕驱动的分心，记忆系统没有条目可写；三是咀嚼不足，口腔感官信号偏弱；四是独自进食，少了社交层面的见证者。每一条可用的自我调节通道，都被同一个环境默认值削弱。\n\n这不是个人意志力问题，而是建筑平面图问题。工位不是为吃饭设计的。工人照样在那里吃，因为替代选项是不吃；下午的账单，会在三点钟的零食柜边被结清。"
+      }
+    },
+    {
+      "id": 13,
+      "type": "chart",
+      "heading": {
+        "en": "Five Channels, One Intervention",
+        "zh": "五条通道，一次干预"
+      },
+      "image": "/opinion/img/the-phantom-meal-13-channels.webp",
+      "metrics": [
+        {
+          "value": "Cephalic",
+          "label": {
+            "en": "Preabsorptive insulin, salivary, gastric acid response — blunted (Ahrén & Holst, 2001)",
+            "zh": "吸收前胰岛素、唾液、胃酸反应——被削弱（Ahrén与Holst，2001）"
+          }
+        },
+        {
+          "value": "Glycemic",
+          "label": {
+            "en": "Postprandial glucose clearance ~20% worse without the cephalic phase (Trombetta, 2019)",
+            "zh": "无头期反应时餐后葡萄糖清除下降约20%（Trombetta，2019）"
+          }
+        },
+        {
+          "value": "Memory",
+          "label": {
+            "en": "Meal encoding attenuated; later snack intake doubles (Oldham-Cooper, 2011)",
+            "zh": "对该餐的编码减弱；后续点心摄入翻倍（Oldham-Cooper，2011）"
+          }
+        },
+        {
+          "value": "Hedonic",
+          "label": {
+            "en": "Sensory-specific satiety delayed; mind-wandering cost ~10 happiness points (Killingsworth, 2010)",
+            "zh": "感官特异性饱腹延迟；心智漫游使幸福评分下滑约10分（Killingsworth，2010）"
+          }
+        },
+        {
+          "value": "Satiety",
+          "label": {
+            "en": "Preload compensation uncoupled in distracted children (Bellissimo, 2007)",
+            "zh": "分心儿童中预餐补偿机制脱钩（Bellissimo，2007）"
+          }
+        }
+      ],
+      "body": {
+        "en": "Five channels the meal ought to use. Five channels that one environmental variable can degrade at once.\n\nThe cephalic-phase channel is the fastest, firing before food touches the stomach. Sight, smell, chew, anticipation — all of it routes through vagal output to saliva, gastric acid, pancreatic enzymes, and insulin. Attention gates the output. Distraction attenuates it. Ahrén and Holst's pharmacological abolition was extreme but instructive. The effect of distraction is smaller and harder to measure but travels the same neural corridor.\n\nThe glycemic channel follows. Trombetta's simulations suggest a 20 percent rise in postprandial glucose and 25 percent rise in postprandial insulin when the cephalic signal is absent. Mason's SHINE trial suggests attention-based interventions pull fasting glucose back toward normal over 12 months even without weight change.\n\nThe memory channel is the longest-lived. Higgs and Brunstrom have shown it shapes the next meal's hunger on a 3-hour timescale. Robinson's meta-analysis shows its downstream effect is roughly twice the immediate one. A meal that was not encoded is a meal that will not be subtracted from the next hunger signal.\n\nThe hedonic channel is the most subjectively obvious. Rolls's sensory-specific satiety. Meier's mindful chocolate. Killingsworth's mind-wandering happiness gap. A meal eaten with attention delivers a larger mood increase per calorie. A distracted meal delivers calories without the credit.\n\nThe satiety channel integrates the other four. Hormonal fullness is real but slow. The 20-minute delay between stomach stretch and hypothalamic registration is why duration matters. Fast distracted meals end before the signal arrives. Bellissimo's data on children shows the most dramatic failure — distracted children no longer adjust intake in response to a preload. The feedback loop is broken outright.\n\nFive channels. One intervention — a screen, a task, a meeting, a podcast parsed for information rather than ambience. Five channels degraded at once. Willpower had nothing to do with it.",
+        "zh": "一餐本该动用五条通道。一项环境变量可以一次把五条都削弱。\n\n头期反应通道最快，在食物触及胃之前就启动。看见、嗅到、咀嚼、预期——全部经由迷走输出，分派到唾液、胃酸、胰酶和胰岛素。注意力控制阀门，分心将其缩小。Ahrén与Holst的药物性消除是极端案例，但结论清晰。分心的效应较小、更难测量，却走同一条神经廊道。\n\n血糖通道紧随其后。Trombetta的模拟显示：头期信号缺席时，餐后血糖上升约20%、胰岛素上升约25%。加州大学旧金山分校Mason的SHINE试验显示：在12个月内，以注意力为基础的干预可以把空腹血糖拉回正常方向，即便体重没变。\n\n记忆通道最长寿。希格斯与Brunstrom证明它塑造下一餐的饥饿，时间尺度达数小时。Robinson的荟萃分析显示其下游效应约为当餐效应的两倍。一顿没被编码的餐，就是不会从下一次饥饿信号里被减去的一餐。\n\n享乐通道主观上最明显。Rolls的感官特异性饱腹。Meier的正念巧克力。Killingsworth的心智漫游幸福差。专注吃下的一餐，单位热量带来更大的情绪提升；心不在焉的一餐，只带来热量，不兑现奖励。\n\n饱足通道整合其余四者。激素水平的饱腹真实但缓慢。胃壁拉伸与下丘脑登记之间存在约20分钟的时滞——这也是时长为何重要。匆匆且心不在焉的一餐在信号抵达之前就结束。Bellissimo关于儿童的数据显示了最戏剧性的失败：分心的儿童不再根据预餐调整摄入，反馈回路彻底断裂。\n\n五条通道。一次干预——一个屏幕、一项任务、一场会议、一个被当作信息而非环境去解析的播客。五条通道同时被削弱。与意志力无关。"
+      }
+    },
+    {
+      "id": 14,
+      "type": "content",
+      "heading": {
+        "en": "A Dinner Companion Is Not a Distraction",
+        "zh": "同席者不是干扰"
+      },
+      "image": "/opinion/img/the-phantom-meal-14-companion.webp",
+      "quote": {
+        "en": "People who eat socially more often are happier, more trusting, better connected, and more satisfied with their lives. The causal arrow runs from eating-together to bondedness, not the other way.",
+        "zh": "据牛津大学邓巴2017年社交进食研究：较常与他人共食者更快乐、更信任、更连结、生活满意度更高；因果箭头从「共食」指向「联结」，而非反向。"
+      },
+      "attribution": "Robin Dunbar, Adaptive Human Behavior and Physiology, 2017",
+      "body": {
+        "en": "The word distraction conflates two opposite things. A dinner companion is presence. A phone is absence. They are not on the same axis. They are on opposite sides of a different axis — presence versus absence — and pretending they belong together is the single most expensive category error in the modern discourse on eating.\n\nRobin Dunbar at Oxford published Breaking Bread in 2017. The survey was large; the path analysis controlled for the usual confounders. Eating socially more often predicted higher life satisfaction, more trust, more local friendships, more sense of engagement — and the causal direction ran from eating together to bondedness, not from pre-existing sociability to more shared meals. Humans ate in groups for two million years before the television tray. The machinery is not optional; it is installed.\n\nShared meals extend duration. Conversation is not distraction from the meal. It is co-attention to it. One person notices the food and mentions it. Another notices the mention and looks. Both cephalic responses fire. Both memory systems encode. The meal is witnessed twice — once by each pair of eyes — and the satiety ledger gets two entries for the price of one.\n\nThe French-paradox data sits on top of this. Rozin's 2003 portions study. INSEE's 131 minutes at the table. Poulain's documentation of three structured meals in the French day, synchronized across households. The meals are smaller, longer, communal, and remembered. None of those variables is independent. Duration enables attention. Company enforces duration. Structure preserves the timing. The architecture does the work that willpower would otherwise be asked to do.\n\nA phone at dinner does the opposite on every axis. It shortens the meal because attention is cheaper elsewhere. It fragments memory because the mind is not in the room. It silences the table because a head looking down breaks eye contact. It is the opposite of a dinner companion in the exact ways the research measures.\n\nThe real prescription is not eat in silent focus. It is eat with witnesses — human when possible, your own attention when alone. The witness category admits friends, family, a partner, a table of strangers at a pension dinner in Umbria. It does not admit a screen. A screen is absence costumed as company.",
+        "zh": "「分心」一词把两件相反的事合在了一起。同席者是在场，手机是不在场。它们不在同一条轴上，而在另一条轴的两端——「在场/不在场」。把它们混为一谈，是现代进食话语里最昂贵的一次范畴错误。\n\n牛津大学Robin Dunbar于2017年发表《共食》。样本量大，路径分析控制了常见混淆变量。常与人共食者有更高的生活满意度、更高信任、更多本地友谊、更强参与感——且因果箭头从「共食」指向「联结」，而非由预存的社交倾向带来更多共餐。人类在电视餐盘出现之前，群居共食了两百万年。这套机制不是可选项，是出厂即装。\n\n共食拉长时长。餐桌上的谈话不是对餐食的分心，而是对餐食的共同注意。一人注意到食物并提起；另一人注意到这句话并望过去。两个头期反应同时启动，两套记忆系统同时编码。一餐被见证两次——每一双眼睛见证一次——饱腹账本以一次就餐的成本拿到两笔登记。\n\n法国悖论的数据叠在其上。罗津2003年的份量研究。法国国家统计研究所的131分钟餐时。Poulain记录下的法国一日三顿结构化、同步化进食。餐变小、变长、共同、被记住。以上每一个变量都不独立。时长使注意成为可能，同伴强制时长，结构保存时点。建筑学做了意志力本应被要求做的事。\n\n餐桌上的手机在每一条轴上都做相反的事。其一，它缩短了就餐，因为注意力在别处更便宜；其二，它碎裂记忆，因为心智不在房间里；其三，它让餐桌安静下来，因为低头的人打断了目光接触。它正是同席者的反面——而且是研究可测量的那几种反面。\n\n真正的处方不是「沉默专注地吃」，而是「在见证下吃」——条件允许就找人类见证，独自进餐就由自己的注意力充当。见证者一类允许朋友、家人、伴侣，或翁布里亚一家家庭旅舍同桌的陌生人。它不接受屏幕。屏幕是一身同伴打扮的缺席。"
+      }
+    },
+    {
+      "id": 15,
+      "type": "content",
+      "heading": {
+        "en": "When the Phantom Is a Mercy",
+        "zh": "幽灵餐也可以是仁慈"
+      },
+      "image": "/opinion/img/the-phantom-meal-15-mercy.webp",
+      "quote": {
+        "en": "Permission to enjoy is the opposite of a protocol. Non-judgmental noticing is the evidence-based intervention; moral auditing is the failure mode.",
+        "zh": "允许享用与制定规程正相反。非评判的觉察才是有证据的干预；道德审计则是失败模式。"
+      },
+      "body": {
+        "en": "The prescription is conditional. The chemotherapy patient whose mouth tastes of metal, the widow in the first week after a loss, the shift nurse coming off a 14-hour trauma case, the parent at the end of the third night without sleep — they are not required to witness their meal. Attention has a cost. Some days the organism cannot pay it. A phantom meal at those moments is a mercy, not a failure.\n\nThe orthorexia literature is the second caveat. Nadja Barthels and colleagues at Aachen, Jennifer Mia Dunn at Northern Ontario, and Ulrike Strahler's reviews all converge: orthorexia nervosa is characterized by excessive, rule-governed, morally inflected attention to food quality, and it correlates with neuroticism, perfectionism, and anxiety rather than with health. Non-judgmental mindful eating in the Kristeller tradition is protective. Attention-with-verdict is the pathology.\n\nThe sweet spot is attention without audit. Notice the food. Do not grade it. Notice the body. Do not prosecute it. Jean Kristeller at Indiana State built the Mindfulness-Based Eating Awareness Training protocol over thirty years of NIH-funded trials, and the outcome variable that moves most reliably is disinhibition — not weight, not calories, but the subject's relationship to the act of eating itself. Permission is the mechanism. Surveillance is the failure mode.\n\nThe pattern is familiar from every other domain. A principle that produces good outcomes when applied lightly produces bad outcomes when applied with fanaticism. The same attention that saves one meal from being a phantom can turn the next meal into a tribunal. The goal is a meal that counts in memory, not a meal that stands trial.\n\nThe caveat matters because the rest of the argument is strict. Attention is the load-bearing variable in five channels. That is true. But people are not five channels. They are also exhausted, grieving, ill, interrupted, and human. The phantom meal is the default failure mode. It is not always the wrong answer.",
+        "zh": "处方是有条件的。口腔里泛着金属味的化疗病人、失去亲人的第一周、下了14小时急诊班的护士、连续第三夜无眠的家长——都不被要求为自己的餐做见证。注意力有成本，某些日子身体付不起。那些时刻的幽灵餐是仁慈，不是失败。\n\n关于「正食症」的文献是第二条告诫。亚琛的Barthels、北安大略的Dunn、Strahler的多篇综述收敛于同一结论：正食症的特征是对食物质量的过度、规则化、道德化的注意，且与神经质、完美主义、焦虑相关，而非与健康相关。Kristeller传统中的非评判式正念进食具有保护作用；带有审判的注意力才是病理。\n\n最佳区间是「不做审计的注意力」。注意食物，不给它打分；注意身体，不起诉它。印第安纳州立大学Kristeller用三十年时间、一系列NIH资助试验搭起正念饮食觉察训练（MB-EAT）的范式。最可靠变动的结果指标是「去抑制」——不是体重、不是热量，而是受试者与进食行为本身的关系。允许是机制，监控是失败模式。\n\n熟悉的读者会在许多领域认出这一格局：一条原则温和施用时带来好结果，狂热施用就带来坏结果。把一餐从幽灵状态里救出来的那种注意力，同样能把下一餐变成法庭。目标是让一餐在记忆里算数，而非把一餐送上审判席。\n\n这条告诫值得单独点出。注意力在五条通道中都是承重变量，这是真话。但人不止是五条通道。人还会疲惫、哀伤、生病、被打断——他们是人。幽灵餐是默认失效模式，但并不总是错误答案。"
+      }
+    },
+    {
+      "id": 16,
+      "type": "content",
+      "heading": {
+        "en": "Who Is Witnessing?",
+        "zh": "谁在见证？"
+      },
+      "image": "/opinion/img/the-phantom-meal-16-witness.webp",
+      "quote": {
+        "en": "At every meal, something must register that eating occurred. If alone, you are the witness. If with others, they are the witnesses. If nobody is witnessing, the meal disappears and the body pays the tax.",
+        "zh": "每一餐都需要有人登记「进食已发生」。独自时，你是见证者；有人共食时，他们是见证者；无人见证时，这一餐消失，身体交税。"
+      },
+      "body": {
+        "en": "The argument resolves into a single question asked at every meal. Who is writing the ledger entry?\n\nIf you are alone, you are the witness. Your attention is the ledger. Look at the food. Notice the first bite. Notice whether you are hungry or not. Notice the taste changing as the dish progresses. Notice when the pleasure curve starts to flatten. Notice the last bite. Do not grade any of it. The brain does not need a verdict. It needs an entry.\n\nIf you are with others, they are the witnesses. The conversation is the ledger. Someone mentions the food. Someone else notices the mention. Someone refills the glasses. Someone asks for more bread. Every line of the conversation is a line in the ledger. Each of you is writing on behalf of the other. The communal meal is the oldest satiety ledger humans possess, older by two million years than any tool for eating alone.\n\nIf nobody is witnessing — if the television is on, the phone is up, Slack is open, email is parsing in the background — the meal disappears. The stomach processes it. The digestive system bills the body for the work. The pancreas releases insulin on a schedule attenuated by 73 percent or so. Memory fails to post the entry. Two hours later hunger returns on schedule, uncorrected by what entered the body. The afternoon biscuit count doubles. The evening intake rises. The following day the cycle restarts on the same undercount.\n\nThis is the control-versus-trust distinction from See the Whole Plate, translated into the eating layer. When you are alone, you have to see the whole plate — because you are the only observer in the system. When you are with others, the plate is seen collectively; you can relax your individual vigilance without losing the ledger. When the table is full of screens, nobody is looking, and the system fails.\n\nThe only catastrophic configuration is the third one. The research does not say you must eat in silent contemplation. It says a meal must be witnessed by someone. The identity of the someone is negotiable. The existence of the someone is not.",
+        "zh": "论证落回一个在每一餐都该问一次的问题：谁在给账本写条目？\n\n独自进食时，你是见证者，你的注意力就是账本。看一眼食物，注意第一口，注意你是不是真饿了，注意味道在进餐中的变化，注意愉悦曲线何时开始变平，注意最后一口。对这一切不打分。大脑不需要判决，它需要条目。\n\n与人同食时，他们是见证者，谈话就是账本。有人提到那道菜，另一人注意到这句话，有人给众人续杯，有人要更多面包。谈话的每一行都是账本的一行。你们在为彼此写字。共食是人类最古老的饱腹账本，比任何「独自进食的工具」年长两百万年。\n\n无人见证时——电视开着、手机竖着、Slack亮着、邮箱在后台解析——这一餐消失。胃代为处理，消化系统为其劳动结账，胰腺在被削掉约73%的节奏上释放胰岛素。记忆未能登账。两小时后，饥饿如期回来，不因进入身体的食物而调整。下午饼干数翻倍，夜晚摄入上升。次日又以同样少算的基线重启循环。\n\n这就是《先看全盘》中「掌控对信任」的对应物，搬进了进食层面。独自吃时，你必须看全盘——因为你是系统里唯一的观察者。与人同吃时，盘子被共同看见；个体警觉可以放松，账本不会因此丢失。桌面一旦被屏幕填满，无人观察，系统就失灵。\n\n唯一灾难性的配置是第三种。研究并没有要你在沉默冥想中进食，它说的是：一餐需要有人见证。见证者是谁可以协商，见证者要存在则没得商量。"
+      }
+    },
+    {
+      "id": 17,
+      "type": "summary",
+      "heading": {
+        "en": "Make the Meal Count",
+        "zh": "让这一餐算数"
+      },
+      "image": "/opinion/img/the-phantom-meal-17-summary.webp",
+      "quote": {
+        "en": "A meal is a transaction between stomach and mind. When the mind shows up, the body charges a fair price. When the mind is absent, the body pays the full bill and collects nothing in return.",
+        "zh": "一餐是胃与心智之间的交易。心智到场，身体按公允价格结算；心智缺席，身体付全款却什么也收不到。"
+      },
+      "body": {
+        "en": "The argument is one principle applied twice. Attention is a digestive input and attention is a satiety ledger — the same principle wearing two hats. The meal is a two-party transaction between stomach and mind. Distraction breaks the handshake, and the body pays on both sides.\n\nThe evidence converges across five channels, three decades, and a dozen research groups. Rozin's amnesic patients. Pavlov's psychic secretion. Ahrén and Holst's 73 percent cut in preabsorptive insulin. Bellisle's television study. Higgs's memory-of-meal canon. Brunstrom's self-refilling bowl. Robinson's 24-study meta-analysis. Killingsworth and Gilbert's wandering mind. Panda's smartphone-logged 15-hour eating windows. Rozin's Paris-versus-Philadelphia portions. Sonnentag's 38-to-65 percent desk-lunch rate. Trougakos's work-through compensation. Dunbar's breaking bread. Mason's SHINE fasting glucose. One mechanism running through every finding: eating counts only when the brain is allowed to write it down.\n\nThe prescription is not silent-focus mindfulness. It is witness. The identity of the witness is negotiable. Your own attention, a dinner companion, a table of friends, a family, a pension host asking whether you want more. The witness writes the ledger entry. The entry does the metabolic work. The work is what the next meal will be sized against.\n\nThe failure mode is not weakness. It is architecture. A desk, a phone, a Slack channel, an open laptop, a commute, a car, a working lunch. The environment has removed the witness. The subject is not a glutton and not ascetic. The subject is an ordinary adult eating under conditions engineered for the phantom condition.\n\nWillpower had nothing to do with it. Put a human at the table. Put yourself at the table. Put the screen away. Eat the meal. Let the brain post the entry. The rest of the day gets quieter because the ledger is no longer asking what was last eaten and getting nothing in reply.",
+        "zh": "全篇论证是一条原则的两次应用。一是注意力作为消化的输入；二是注意力作为饱腹账本——同一原则戴两顶帽子。一餐是胃与心智之间的对账。心智缺席，身体两头都要付钱。\n\n证据在五条通道、三十年、十余个研究组之间收敛。罗津的失忆者。Pavlov的「精神性分泌」。Ahrén与Holst那73%的吸收前胰岛素缺口。Bellisle的电视实验。希格斯的进食记忆经典序列。Brunstrom的自动续碗。Robinson24项研究的荟萃分析。Killingsworth与Gilbert的漫游心智。Panda手机记录里超过15小时的进食窗口。罗津的巴黎—费城份量比较。Sonnentag38%至65%的工位午餐率。Trougakos的边工作边进食补偿。邓巴的《共食》。加州大学旧金山分校Mason的SHINE空腹血糖。一条机制贯穿所有发现：只有大脑被允许写下来，这餐才算数。\n\n处方不是沉默专注的正念，而是见证。见证者是谁可以协商——你自己的注意力、同席者、朋友围坐、家人同桌、家庭旅舍主人问你要不要再来一份。见证者写下条目，条目承担代谢层面的工作，下一餐据此定量。\n\n失效模式不是软弱，是建筑学。一个工位、一部手机、一个Slack频道、一台打开的笔记本、一段通勤、一辆车、一次工作午餐——环境已经把见证者移走。受试者既不贪食也不禁欲，只是在为幽灵条件精心设计过的环境里吃饭的普通人。\n\n与意志力无关。让一个人坐到桌边。让你自己坐到桌边。把屏幕收起来。把这一餐吃掉。让大脑登一条条目。这一天余下的时间就会安静下来，因为账本不再问「最近吃过什么」而得不到任何回答。"
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Witness yourself",
+            "zh": "独自进食，亲自记账"
+          },
+          "body": {
+            "en": "Solo meals require attention as the ledger entry. Notice the first bite and the last bite. Do not grade the food. Do not grade yourself. The brain needs an entry, not a verdict.",
+            "zh": "独自一餐，必须亲自记账。注意第一口和最后一口。不要给食物打分，不要给自己打分。大脑要的是一条条目，不是一纸判决。"
+          }
+        },
+        {
+          "title": {
+            "en": "Witness each other",
+            "zh": "与人同食，相互记账"
+          },
+          "body": {
+            "en": "Shared meals outsource the ledger to the table. Conversation is co-attention to the food. Eye contact is duration. Two pairs of eyes log the meal at the same time and for the same price.",
+            "zh": "与人同食，把账本外包给餐桌。谈话是对食物的共同注意，目光接触是时长。两双眼睛同时记下一餐——成本不变。"
+          }
+        },
+        {
+          "title": {
+            "en": "The phantom condition",
+            "zh": "幽灵状态"
+          },
+          "body": {
+            "en": "Screens are absence costumed as company. Nobody writes the entry. The stomach is full, the ledger is empty, and the afternoon pays the tax in biscuits.",
+            "zh": "屏幕是一身同伴打扮的缺席。无人记账。胃饱了，账本空着，下午以饼干清税。"
+          }
+        }
+      ]
+    }
+  ]
+}

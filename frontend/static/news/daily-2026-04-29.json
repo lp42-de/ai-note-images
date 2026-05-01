@@ -1,0 +1,551 @@
+{
+  "slug": "daily-2026-04-29",
+  "title": {
+    "en": "2026-04-29"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Defense Secretary Hegseth Testifies on Iran Conflict and Budget"
+      },
+      "body": {
+        "en": "Defense Secretary Pete Hegseth appeared before the House Armed Services Committee today to discuss the ongoing military conflict with Iran and the administration's proposed $1.5 trillion defense budget. The hearing focused on the legality of current naval operations and the strategic goals of the port blockade in the Persian Gulf."
+      },
+      "leftFraming": {
+        "en": "Progressive lawmakers and critics highlighted the absence of a formal declaration of war, questioning the humanitarian impact of the blockade on Iranian civilians. They argued that the record-breaking defense budget diverts essential funding from domestic social programs and climate initiatives."
+      },
+      "rightFraming": {
+        "en": "Supporters of the administration praised Hegseth for his firm stance against Iranian nuclear ambitions and his commitment to restoring American naval dominance. They emphasized that the increased defense spending is necessary to counter global threats and protect vital energy corridors."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/hegseth-testifies-congress-iran-conflict-budget-2026-04-29/",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/29/hegseth-defense-budget-iran-war-legality/",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/hegseth-takes-on-democrats-defense-budget-iran-strategy/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "King Charles III Urges NATO Unity in Address to Congress"
+      },
+      "body": {
+        "en": "In a historic speech to a joint session of Congress, King Charles III emphasized the enduring importance of the NATO alliance during his four-day state visit to Washington. The monarch called for continued international cooperation to maintain global stability amidst rising geopolitical tensions."
+      },
+      "leftFraming": {
+        "en": "Commentators noted the King's subtle rebuke of isolationist 'America First' rhetoric, interpreting his speech as a defense of the liberal international order. Activists also used the visit to highlight the need for greater UK-US cooperation on global climate justice and reparations."
+      },
+      "rightFraming": {
+        "en": "Traditionalists celebrated the visit as a reaffirmation of the 'Special Relationship' and the shared values of the Anglosphere. Some conservative pundits, however, suggested the King should avoid involving himself in the political debates surrounding NATO's future funding and U.S. sovereignty."
+      },
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/king-charles-nato-speech-congress-2026-04-29/",
+          "bias": "central"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/apr/29/king-charles-nato-speech-us-congress-trump/",
+          "bias": "left"
+        },
+        {
+          "name": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/royal-family/2026/04/29/king-charles-nato-speech-congress-state-visit/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Supreme Court Hears Arguments on Birthright Citizenship"
+      },
+      "body": {
+        "en": "The Supreme Court heard oral arguments today regarding a challenge to the long-standing interpretation of the 14th Amendment's birthright citizenship clause. President Trump made a rare appearance at the court to witness the proceedings, which stem from an executive order seeking to limit citizenship for children of non-citizens."
+      },
+      "leftFraming": {
+        "en": "Civil rights advocates warned that overturning birthright citizenship would create a permanent underclass and violate the fundamental principles of the Constitution. They described the President's presence in the courtroom as an attempt to intimidate the judiciary and advance a nativist agenda."
+      },
+      "rightFraming": {
+        "en": "Legal scholars supporting the challenge argued that the amendment was never intended to grant automatic citizenship to children of those in the country illegally. They praised the administration for taking a decisive step toward clarifying the law and securing the nation's borders."
+      },
+      "sources": [
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/articles/supreme-court-birthright-citizenship-arguments-2026-04-29/",
+          "bias": "central"
+        },
+        {
+          "name": "MSNBC",
+          "url": "https://www.msnbc.com/supreme-court/oral-arguments-birthright-citizenship-trump-appearance-2026-04-29/",
+          "bias": "left"
+        },
+        {
+          "name": "National Review",
+          "url": "https://www.nationalreview.com/2026/04/birthright-citizenship-at-the-supreme-court-a-constitutional-reckoning/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Elon Musk Testifies in High-Stakes Trial Against OpenAI"
+      },
+      "body": {
+        "en": "Elon Musk appeared in court this week to testify against OpenAI, alleging the company breached its founding agreement by prioritizing commercial profits over public benefit. The trial has brought internal communications and the evolution of artificial general intelligence (AGI) safety protocols into the public spotlight."
+      },
+      "leftFraming": {
+        "en": "Critics of big tech argued that the trial reveals the inherent dangers of allowing private corporations to control transformative AI technologies without public oversight. They emphasized the need for strict regulations to prevent the monopolization of AGI for corporate gain."
+      },
+      "rightFraming": {
+        "en": "Business analysts focused on the contractual and intellectual property aspects of the dispute, viewing Musk's lawsuit as a necessary attempt to enforce accountability in the tech sector. They highlighted the importance of transparency and adhering to original mission statements in venture-backed nonprofits."
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-04-29/musk-testifies-openai-trial-agi-mission/",
+          "bias": "central"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/elon-musk-openai-trial-testimony-ai-safety/",
+          "bias": "left"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/tech/2026/04/29/musk-vs-openai-trial-legal-battle-for-ai-future/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Former FBI Director James Comey Indicted for Second Time"
+      },
+      "body": {
+        "en": "The Department of Justice has announced a second indictment against former FBI Director James Comey, this time related to the mishandling of sensitive information and conduct described as threatening to national security. The charges come amidst ongoing investigations into the 2016 election and subsequent federal probes."
+      },
+      "leftFraming": {
+        "en": "Legal experts and political opponents decried the indictment as a politically motivated misuse of the justice system designed to harass a prominent critic of the administration. They argued that the charges lack substance and represent a dangerous precedent for targeting former government officials."
+      },
+      "rightFraming": {
+        "en": "Supporters of the move hailed the indictment as a long-overdue step toward accountability for 'deep state' actors who allegedly undermined the presidency. They argued that no one is above the law, especially those who were entrusted with the nation's most sensitive secrets."
+      },
+      "sources": [
+        {
+          "name": "USA Today",
+          "url": "https://www.usatoday.com/story/news/politics/2026/04/29/james-comey-indicted-second-time-doj/",
+          "bias": "central"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/04/29/politics/comey-indictment-justice-department-analysis/",
+          "bias": "left"
+        },
+        {
+          "name": "Breitbart News",
+          "url": "https://www.breitbart.com/politics/2026/04/29/justice-served-comey-indicted-again-over-deep-state-threats/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Report Names Europe as Fastest-Warming Continent"
+      },
+      "body": {
+        "en": "The 2026 State of the Climate report, released by Copernicus and the WMO, confirms that Europe remains the fastest-warming continent on Earth. Temperatures in 2025 and early 2026 reached record highs, leading to significant glacier retreat in the Alps and record-breaking ocean temperatures in the Mediterranean."
+      },
+      "leftFraming": {
+        "en": "Environmental activists emphasized that the report is a stark warning that current climate policies are insufficient to prevent catastrophic feedback loops. They demanded an immediate end to fossil fuel subsidies and a rapid acceleration of the European Green Deal's transition goals."
+      },
+      "rightFraming": {
+        "en": "Economic analysts noted the high cost of climate adaptation but cautioned against radical policies that could undermine European industrial competitiveness. They argued for a balanced approach that focuses on technological innovation and nuclear energy alongside renewable sources."
+      },
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/green/2026/04/29/europe-fastest-warming-continent-copernicus-report/",
+          "bias": "central"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/environment/article/2026/04/29/climate-europe-warming-twice-as-fast-as-global-average/",
+          "bias": "left"
+        },
+        {
+          "name": "The Times",
+          "url": "https://www.thetimes.co.uk/article/europe-warming-crisis-alps-glaciers-2026-climate-report/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU Leaders Convene to Operationalize Article 42.7 Defense Clause"
+      },
+      "body": {
+        "en": "European Union defense ministers are meeting in Brussels today to discuss the implementation of Article 42.7, the EU's mutual defense clause. The meeting follows a series of drone strikes on European assets in the Mediterranean, prompting calls for a more autonomous and integrated EU defense capability."
+      },
+      "leftFraming": {
+        "en": "Supporters of European integration argued that the move is a necessary step toward 'strategic autonomy,' reducing reliance on the U.S. and NATO. They emphasized that a unified EU defense could better address regional security challenges and promote peace through collective strength."
+      },
+      "rightFraming": {
+        "en": "Skeptics warned that operationalizing the EU defense clause could create unnecessary duplication with NATO and strain relations with the United States. They argued that national sovereignty over defense matters must be preserved and that individual states should decide their own military involvements."
+      },
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/eu-defense-ministers-article-42-7-security-summit/a-20260429/",
+          "bias": "central"
+        },
+        {
+          "name": "El Pa\u00eds",
+          "url": "https://elpais.com/internacional/2026-04-29/la-ue-debate-su-autonomia-estrategica-frente-a-los-ataques-en-el-mediterraneo.html",
+          "bias": "left"
+        },
+        {
+          "name": "Daily Mail",
+          "url": "https://www.dailymail.co.uk/news/article-20260429/EU-army-fears-defense-clause-meeting-brussels.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "European Commission Investigates Meta Under Digital Services Act"
+      },
+      "body": {
+        "en": "The European Commission has launched a formal investigation into Meta, alleging that Facebook and Instagram have failed to adequately protect minors from harmful content. The probe focuses on addictive design features and the effectiveness of age-verification tools under the new Digital Services Act (DSA)."
+      },
+      "leftFraming": {
+        "en": "Child safety advocates praised the Commission for taking tough action against tech giants that prioritize profit over the mental health of children. They called for stricter regulations on algorithms that promote harmful content and exploit psychological vulnerabilities in young users."
+      },
+      "rightFraming": {
+        "en": "Tech industry analysts cautioned that overly aggressive enforcement could stifle innovation and burden companies with excessive compliance costs. They argued that the responsibility for monitoring children's online behavior should lie primarily with parents rather than platform providers."
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/meta-dsa-investigation-european-commission-2026-04-29/",
+          "bias": "central"
+        },
+        {
+          "name": "The Independent",
+          "url": "https://www.independent.co.uk/tech/meta-investigation-eu-dsa-children-safety-2026-04-29/",
+          "bias": "left"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/meta-eu-kommission-prueft-jugendschutz-bei-facebook-und-instagram/20260429.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Major Power Outage Affects Iberian Peninsula"
+      },
+      "body": {
+        "en": "Spain and Portugal experienced a widespread power outage yesterday, affecting millions of homes and businesses across the Iberian Peninsula. Initial reports suggest the blackout was caused by a technical failure in a high-voltage transmission line, exacerbated by high demand during an early-season heatwave."
+      },
+      "leftFraming": {
+        "en": "Environmentalists pointed to the blackout as evidence of an aging and vulnerable energy grid that is ill-equipped for the challenges of climate change. They called for massive public investment in decentralized renewable energy systems and more resilient smart-grid technology."
+      },
+      "rightFraming": {
+        "en": "Infrastructure experts focused on the need for increased investment in traditional energy sources and grid stabilization to ensure a reliable power supply. They argued that the rapid transition to intermittent renewables has made the system more prone to instability and failure."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/energy/iberian-peninsula-power-outage-spain-portugal-2026-04-29/",
+          "bias": "central"
+        },
+        {
+          "name": "P\u00fablico",
+          "url": "https://www.publico.pt/2026/04/29/sociedade/noticia/apagao-iberico-milhoes-sem-luz-em-portugal-e-espanha-20260429/",
+          "bias": "left"
+        },
+        {
+          "name": "ABC Espa\u00f1a",
+          "url": "https://www.abc.es/espana/abci-gran-apagao-espana-y-portugal-averia-electrica-20260429.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Protests in Brussels Demand Suspension of EU-Israel Agreement"
+      },
+      "body": {
+        "en": "Demonstrators gathered outside the European Parliament in Brussels today to demand the suspension of the EU-Israel Association Agreement. The protest, organized by several political groups and NGOs, highlights growing concern over civilian casualties in the ongoing conflicts in Gaza and southern Lebanon."
+      },
+      "leftFraming": {
+        "en": "Protesters argued that the EU has a moral and legal obligation to suspend trade privileges with countries that violate international human rights law. They condemned what they called a double standard in European foreign policy and demanded immediate sanctions to force a ceasefire."
+      },
+      "rightFraming": {
+        "en": "Foreign policy analysts warned that suspending the agreement would undermine the EU's influence in the region and damage a vital strategic partnership. They argued that maintaining diplomatic and economic ties is the only way to facilitate dialogue and promote long-term stability in the Middle East."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/29/brussels-protests-eu-israel-association-agreement-suspension/",
+          "bias": "central"
+        },
+        {
+          "name": "Nieuwsblad",
+          "url": "https://www.nieuwsblad.be/cnt/dmf20260429_protest-brussel-eu-israel-verdrag/",
+          "bias": "left"
+        },
+        {
+          "name": "The Spectator",
+          "url": "https://www.spectator.co.uk/article/the-eu-israel-trade-deal-is-too-important-to-scrap/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "United Arab Emirates Officially Exits OPEC"
+      },
+      "body": {
+        "en": "The United Arab Emirates (UAE) has formally withdrawn from the Organization of the Petroleum Exporting Countries (OPEC), ending decades of membership. The move has sent ripples through global energy markets, as the UAE seeks to pursue a more independent oil production strategy and accelerate its transition to a diversified economy."
+      },
+      "leftFraming": {
+        "en": "Green energy advocates welcomed the move as a potential sign of cracks in the fossil fuel cartel, hoping it might lead to more competition and lower prices that could accelerate the shift to renewables. They emphasized the need for all petrostates to rapidly transition away from oil dependency."
+      },
+      "rightFraming": {
+        "en": "Energy market analysts warned that the UAE's exit could lead to increased price volatility and a loss of market stability previously provided by OPEC's production quotas. They viewed the move as a strategic power play that could weaken the influence of other major oil producers like Saudi Arabia."
+      },
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/04/29/uae-exits-opec-global-oil-market-impact-analysis/",
+          "bias": "central"
+        },
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/business/economy/uae-leaves-opec-shaking-up-global-energy-landscape/",
+          "bias": "left"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/Business/Energy/UAE-formally-withdraws-from-OPEC-to-pursue-independent-oil-policy/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Iran Proposes Reopening Strait of Hormuz in Exchange for Lifting Blockades"
+      },
+      "body": {
+        "en": "Tehran has offered to lift its blockade of the Strait of Hormuz if the United States agrees to end its naval blockade of Iranian ports and ease specific economic sanctions. The proposal comes as global energy prices remain high and international pressure for a de-escalation of the conflict mounts."
+      },
+      "leftFraming": {
+        "en": "Diplomatic sources characterized the proposal as a significant opening for peace that should be met with serious negotiation to prevent a wider war. They urged the international community to seize this opportunity to restore the flow of trade and address the humanitarian needs in the region."
+      },
+      "rightFraming": {
+        "en": "Defense analysts cautioned that the offer could be a tactical maneuver to gain relief from sanctions while maintaining their nuclear capabilities. They argued that the U.S. should maintain maximum pressure until Iran agrees to a comprehensive deal that includes verifiable nuclear disarmament."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/world-middle-east-20260429-iran-strait-of-hormuz-proposal/",
+          "bias": "central"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/20260429/iran-offers-reopen-strait-hormuz-amid-us-naval-tensions/",
+          "bias": "left"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/iran-strait-of-hormuz-proposal-a-trap-for-the-west-analysis-20260429/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Vietnam Celebrates 50th Anniversary of National Reunification"
+      },
+      "body": {
+        "en": "Vietnam held grand ceremonies and military parades in Ho Chi Minh City today to mark the 50th anniversary of the end of the Vietnam War and the reunification of the country. The events were attended by international dignitaries and highlighted Vietnam's economic progress and growing influence in Southeast Asia."
+      },
+      "leftFraming": {
+        "en": "Human rights groups used the anniversary to call for greater political openness and the release of activists in Vietnam. While acknowledging the country's economic achievements, they emphasized that true national reconciliation requires addressing ongoing issues of free speech and assembly."
+      },
+      "rightFraming": {
+        "en": "Strategic analysts focused on Vietnam's role as a key player in regional security and a vital alternative to China in global supply chains. They praised the country's pragmatic foreign policy and its efforts to modernize its military and infrastructure over the past five decades."
+      },
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/vietnam-reunification-50th-anniversary-ceremonies-2026-04-29/",
+          "bias": "central"
+        },
+        {
+          "name": "The Diplomat",
+          "url": "https://thediplomat.com/2026/04/vietnam-celebrates-50-years-of-unity-and-economic-transformation/",
+          "bias": "left"
+        },
+        {
+          "name": "The Australian",
+          "url": "https://www.theaustralian.com.au/world/vietnam-50th-anniversary-of-reunification-parade-and-diplomacy/news-story/20260429/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "South Korea Shortlists Candidates for Presidential Primary"
+      },
+      "body": {
+        "en": "The People Power Party (PPP) in South Korea has announced a shortlist of candidates for the upcoming June 3 presidential primary following the recent ouster of the former president. The political transition comes during a period of economic uncertainty and heightened tensions with North Korea."
+      },
+      "leftFraming": {
+        "en": "Opposition leaders argued that the shortlist reflects an attempt by the political establishment to maintain the status quo rather than pursuing genuine reform. They called for a more inclusive process that addresses the social inequalities and corruption scandals that led to the previous administration's downfall."
+      },
+      "rightFraming": {
+        "en": "Political commentators viewed the shortlist as a stable path forward for the country, emphasizing the experience and leadership qualities of the selected candidates. They argued that South Korea needs a firm hand to navigate the current security challenges and revitalize the national economy."
+      },
+      "sources": [
+        {
+          "name": "Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260429000100315/",
+          "bias": "central"
+        },
+        {
+          "name": "The Hankyoreh",
+          "url": "https://english.hani.co.kr/arti/english_edition/e_national/20260429.html",
+          "bias": "left"
+        },
+        {
+          "name": "The Chosun Ilbo",
+          "url": "https://english.chosun.com/site/data/html_dir/2026/04/29/2026042900001.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Severe Heatwave Grips Northern and Central India"
+      },
+      "body": {
+        "en": "A severe heatwave is sweeping across parts of India, with temperatures in several regions exceeding 46\u00b0C (115\u00b0F). The government has issued health warnings and implemented emergency measures to manage the increased demand for water and electricity as the pre-monsoon heat intensifies."
+      },
+      "leftFraming": {
+        "en": "Climate scientists pointed to the extreme temperatures as yet another example of how climate change is disproportionately affecting vulnerable populations in the Global South. They called for urgent international action to provide climate adaptation funding and technology to at-risk nations."
+      },
+      "rightFraming": {
+        "en": "Infrastructure experts focused on the challenges of managing large-scale energy grids during extreme weather events and the need for more resilient urban planning. They emphasized the importance of continuing to develop a mix of energy sources to ensure reliability during periods of peak demand."
+      },
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-heatwave-temperatures-cross-46-degrees-2026-04-29/",
+          "bias": "central"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://www.ndtv.com/india-news/heatwave-india-updates-46-degrees-celsius-health-advisory-2026-04-29/",
+          "bias": "left"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/heatwave-grips-north-india-power-demand-soars-2026-04-29/articleshow/20260429.cms",
+          "bias": "right"
+        }
+      ]
+    }
+  ]
+}

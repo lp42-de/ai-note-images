@@ -1,0 +1,848 @@
+{
+  "slug": "alice-in-wonderland",
+  "title": {
+    "en": "Alice's Adventures in Wonderland",
+    "zh": "爱丽丝漫游奇境",
+    "es": "Alicia en el País de las Maravillas"
+  },
+  "author": "Lewis Carroll",
+  "coverImage": "/classic/alice-in-wonderland/cover.webp",
+  "languages": ["en", "zh", "es"],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Down the Rabbit Hole",
+        "zh": "掉进兔子洞",
+        "es": "Por la madriguera del conejo"
+      },
+      "coverImage": "/classic/alice-in-wonderland/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s1.webp",
+          "text": {
+            "en": "So Alice is sitting on a riverbank with her sister, BORED out of her mind. Like that kind of bored where you start picking at grass and wondering what the point of anything is. Her sister's reading a book with no pictures, which Alice thinks is basically pointless. Honestly? Same.",
+            "zh": "爱丽丝坐在河边跟姐姐一起，无聊到要原地爆炸。就是那种无聊到拔草、开始怀疑人生的程度。她姐在看一本没有图的书，爱丽丝觉得这种书有啥意义？说实话，懂她。",
+            "es": "Alice está sentada a la orilla de un río con su hermana, MUERTA de aburrimiento. De ese aburrimiento donde arrancas pasto y te preguntas cuál es el sentido de todo. Su hermana lee un libro sin dibujos, que Alice considera básicamente inútil. Honestamente, la entiendo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s2.webp",
+          "text": {
+            "en": "Then a White Rabbit runs past wearing a WAISTCOAT and checking a pocket watch, muttering about being late. And instead of being like 'that's weird,' Alice just... chases it. Down a rabbit hole. Without even thinking about how she's going to get back up. Classic Alice move.",
+            "zh": "然后一只白兔穿着马甲、看着怀表跑过去，嘴里念叨着要迟到了。爱丽丝没有觉得奇怪，直接就追了过去。钻进了兔子洞。压根没想过怎么上来。经典爱丽丝操作。",
+            "es": "Entonces un Conejo Blanco pasa corriendo con un CHALECO y un reloj de bolsillo, murmurando que llega tarde. Y en vez de pensar 'qué raro,' Alice simplemente... lo persigue. Por una madriguera. Sin siquiera pensar cómo va a salir. Típico de Alice."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s3.webp",
+          "text": {
+            "en": "The rabbit hole turns into this long fall, like falling through the sky but underground? There are shelves on the walls with marmalade jars and maps. She has time to think about her cat Dinah. She falls for SO long she starts wondering if she'll come out the other side of the earth.",
+            "zh": "兔子洞变成一个超长的坠落通道，像是在地下往天上掉？墙上有架子放着果酱罐和地图。她掉的时候还有空想她的猫黛娜。她掉了那么久，都开始琢磨自己会不会从地球另一边出去。",
+            "es": "La madriguera se convierte en una caída larguísima, como caer por el cielo pero bajo tierra. Hay estantes en las paredes con frascos de mermelada y mapas. Tiene tiempo de pensar en su gata Dinah. Cae TANTO tiempo que empieza a preguntarse si saldrá por el otro lado del planeta."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s4.webp",
+          "text": {
+            "en": "She lands in a hallway full of locked doors. There's a tiny golden key on a glass table that opens one TINY door — like, barely big enough for a mouse. Behind it she can see the most beautiful garden ever. But she can't fit through. The frustration is so real.",
+            "zh": "她落在一个全是锁着的门的走廊里。玻璃桌上有一把金色小钥匙，打开了一扇超级小的门——小到可能只有老鼠能过。门后面是她见过最美的花园。但她根本挤不过去。这种抓狂感太真实了。",
+            "es": "Cae en un pasillo lleno de puertas cerradas. Hay una llavecita dorada en una mesa de cristal que abre una puerta DIMINUTA — como del tamaño de un ratón. Detrás ve el jardín más hermoso del mundo. Pero no cabe. La frustración es MUY real."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s5.webp",
+          "text": {
+            "en": "She finds a bottle labeled 'DRINK ME.' And what does Alice do? Drinks it. After checking that it doesn't say poison, sure. But still — random mysterious bottle in a weird underground hallway and she just goes for it. She shrinks down to ten inches tall. Problem: she left the key on the table.",
+            "zh": "她找到一个瓶子写着“喝我”。爱丽丝怎么做的？喝了。是的，她先确认了没写“毒药”。但还是——地下走廊里随便一个神秘瓶子她就敢喝。她缩到了十英寸高。问题是：钥匙还在桌子上。",
+            "es": "Encuentra una botella que dice 'BÉBEME.' ¿Y qué hace Alice? La bebe. Después de verificar que no dice veneno, claro. Pero igual — una botella misteriosa en un pasillo subterráneo raro y ella va con todo. Se encoge hasta medir diez pulgadas. Problema: dejó la llave en la mesa."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s6.webp",
+          "text": {
+            "en": "Then there's a cake that says 'EAT ME.' She eats it and grows ENORMOUS — like nine feet tall, head hitting the ceiling enormous. Now she can reach the key but she's way too big for the door. She's literally stuck between too big and too small and she starts crying.",
+            "zh": "然后出现一块蛋糕写着“吃我”。她吃了然后变得巨大——九英尺高，头顶着天花板那种巨大。现在她能够到钥匙了但又太大过不了门。她就卡在太大和太小之间，然后就哭了。",
+            "es": "Luego aparece un pastel que dice 'CÓMEME.' Lo come y crece ENORME — como de tres metros, golpeándose la cabeza con el techo. Ahora alcanza la llave pero es demasiado grande para la puerta. Literalmente está atrapada entre ser muy grande y muy pequeña y empieza a llorar."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s7.webp",
+          "text": {
+            "en": "Can we talk about how this is basically the most relatable metaphor ever? You finally get what you want but you're the wrong size for it. You change yourself to fit and then it still doesn't work. Alice is living every awkward phase of growing up in one hallway.",
+            "zh": "这不就是史上最有共鸣的隐喻吗？你终于得到了想要的东西，但你的尺寸不对。你改变自己去适应，结果还是不行。爱丽丝在一个走廊里活完了成长中每个尴尬阶段。",
+            "es": "¿Podemos hablar de cómo esta es básicamente la metáfora más identificable de la historia? Finalmente consigues lo que quieres pero no tienes el tamaño correcto. Te cambias para encajar y aún así no funciona. Alice está viviendo cada etapa incómoda de crecer en un solo pasillo."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s8.webp",
+          "text": {
+            "en": "She fans herself with the White Rabbit's gloves and starts shrinking again. She's constantly changing size and it's freaking her out because she doesn't even know WHO SHE IS anymore. She tries to remember her multiplication tables to prove she's still herself. They come out wrong. Everything is wrong.",
+            "zh": "她用白兔的手套扇风，又开始缩小了。她一直在变大变小，快疯了，因为她甚至不知道自己是谁了。她试着背乘法口诀来证明自己还是自己。全背错了。什么都是错的。",
+            "es": "Se abanica con los guantes del Conejo Blanco y empieza a encogerse otra vez. Cambia de tamaño constantemente y está enloqueciendo porque ya ni sabe QUIÉN ES. Intenta recitar las tablas de multiplicar para probar que sigue siendo ella misma. Le salen mal. Todo está mal."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s9.webp",
+          "text": {
+            "en": "She finally gets the right size, grabs the key, opens the little door, and squeezes through into the garden. Except it's not the beautiful garden she expected — it's Wonderland. And Wonderland doesn't follow ANY rules. She's through the door and there is absolutely no going back.",
+            "zh": "她终于变成了对的尺寸，拿到钥匙，打开小门，挤了进去。只是这不是她想象中的美丽花园——这是仙境。仙境不遵守任何规则。她已经过了门，再也回不去了。",
+            "es": "Finalmente consigue el tamaño correcto, agarra la llave, abre la puertita y se mete al jardín. Solo que no es el jardín hermoso que esperaba — es el País de las Maravillas. Y las Maravillas no siguen NINGUNA regla. Cruzó la puerta y no hay absolutamente vuelta atrás."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/alice-in-wonderland/art/ch1-s10.webp",
+          "text": {
+            "en": "And right away you can tell — this isn't a fairy tale where everything works out because the heroine is good and pure. Alice isn't particularly good. She's curious and impulsive and kind of judgmental. She's just a regular kid who followed a rabbit. And that's what makes her PERFECT.",
+            "zh": "你立刻就能感觉到——这不是一个因为女主角善良纯洁所以一切都会好的童话。爱丽丝并不特别善良。她好奇、冲动、还有点爱评判人。她只是一个追了兔子的普通小孩。这恰恰是她完美的原因。",
+            "es": "Y de inmediato te das cuenta — esto no es un cuento de hadas donde todo sale bien porque la heroína es buena y pura. Alice no es particularmente buena. Es curiosa, impulsiva y algo criticona. Solo es una niña normal que siguió a un conejo. Y eso es lo que la hace PERFECTA."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Pool of Tears",
+        "zh": "泪水池塘",
+        "es": "El charco de lágrimas"
+      },
+      "coverImage": "/classic/alice-in-wonderland/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s1.webp",
+          "text": {
+            "en": "So remember when Alice was giant and crying? Those tears flooded the entire hallway. Now that she's small, she's literally SWIMMING in her own tears. Think about that. She made an ocean out of her own sadness and now she has to survive in it. The symbolism writes itself.",
+            "zh": "还记得爱丽丝变巨大然后哭了吗？那些眼泪把整个走廊都淹了。现在她变小了，她真的在自己的泪水里游泳。想想看——她用自己的悲伤造了一片海，现在她得在里面求生。这个隐喻不用解释都懂。",
+            "es": "¿Recuerdan cuando Alice era gigante y estaba llorando? Esas lágrimas inundaron todo el pasillo. Ahora que es pequeña, literalmente está NADANDO en sus propias lágrimas. Piensen en eso. Creó un océano de su propia tristeza y ahora tiene que sobrevivir en él. El simbolismo se escribe solo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s2.webp",
+          "text": {
+            "en": "She meets a Mouse swimming in the pool of tears. Alice, trying to be friendly, starts talking about her cat Dinah — how great Dinah is at catching mice. The Mouse is TERRIFIED. Alice is so clueless sometimes. She literally cannot read the room, even when the room is a pool of her own tears.",
+            "zh": "她在泪水池里遇到一只老鼠。爱丽丝想表示友好，开始聊她的猫黛娜——黛娜抓老鼠有多厉害。老鼠吓得半死。爱丽丝有时候真的是零情商。她完全读不懂空气，即使这个空气是她自己哭出来的泪水池。",
+            "es": "Conoce a un Ratón nadando en el charco de lágrimas. Alice, tratando de ser amable, empieza a hablar de su gata Dinah — lo genial que es Dinah cazando ratones. El Ratón está ATERRORIZADO. Alice a veces no tiene ni idea. Literalmente no puede leer la situación, ni cuando la situación es una piscina de sus propias lágrimas."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s3.webp",
+          "text": {
+            "en": "Other creatures start showing up in the pool too — a Duck, a Dodo, a Lory, an Eaglet. They're all wet and miserable and cranky. It's basically the weirdest swim team ever assembled. They drag themselves to shore looking like drowned rats. Well, except the actual Mouse.",
+            "zh": "其他动物也开始出现在池塘里——鸭子、渡渡鸟、鹦鹉、小鹰。它们都湿透了、可怜兮兮的、暴躁得很。基本上是史上最奇怪的游泳队。它们拖着自己爬上岸，看起来像落水狗。嗯，除了那只真正的老鼠。",
+            "es": "Otras criaturas empiezan a aparecer en el charco — un Pato, un Dodo, un Loro, un Aguilucho. Todos están mojados, miserables y de mal humor. Es básicamente el equipo de natación más raro jamás reunido. Se arrastran a la orilla pareciendo ratas ahogadas. Bueno, excepto el Ratón real."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s4.webp",
+          "text": {
+            "en": "Alice keeps accidentally offending everyone. She mentions dogs to the Mouse — dogs chase mice! She mentions cats AGAIN. The Mouse is done with her. And honestly this is such a mood — you ever try to make conversation and just keep saying the exact wrong thing?",
+            "zh": "爱丽丝一直在不小心得罪所有人。她跟老鼠提狗——狗追老鼠啊！她又提到猫了。老鼠受不了她了。说实话这也太有共鸣了——你有没有试过聊天然后一直说错话的经历？",
+            "es": "Alice sigue ofendiendo a todos sin querer. Menciona perros al Ratón — ¡los perros persiguen ratones! Menciona gatos OTRA VEZ. El Ratón ya no la soporta. Y honestamente esto es muy relatable — ¿alguna vez intentaste hacer conversación y seguiste diciendo exactamente lo incorrecto?"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s5.webp",
+          "text": {
+            "en": "The Mouse tries to tell its story — why it hates cats and dogs. It's this long, winding tale and Carroll literally prints it on the page in the shape of a mouse's tail. A TALE that looks like a TAIL. Carroll was doing visual wordplay in 1865 and I honestly respect the commitment.",
+            "zh": "老鼠试着讲它的故事——为什么恨猫和狗。这是一个又长又弯的故事，卡罗尔真的把它印成了老鼠尾巴的形状。故事（tale）长得像尾巴（tail）。卡罗尔1865年就在玩视觉文字游戏了，我真心敬佩这种执着。",
+            "es": "El Ratón intenta contar su historia — por qué odia a los gatos y perros. Es un cuento largo y sinuoso y Carroll literalmente lo imprime en la página con forma de cola de ratón. Un CUENTO con forma de COLA. Carroll hacía juegos de palabras visuales en 1865 y honestamente respeto la dedicación."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s6.webp",
+          "text": {
+            "en": "Alice isn't even listening to the Mouse's story properly. She's distracted, thinking about other things, and the Mouse calls her out on it. 'You're not attending!' And Alice apologizes but she's clearly somewhere else. Which, okay, relatable, but also kind of rude?",
+            "zh": "爱丽丝根本没认真听老鼠讲故事。她走神了，在想别的事，老鼠直接点名批评她。“你没在听！”爱丽丝道了歉但她明显心不在焉。虽然，好吧，能理解，但也有点没礼貌？",
+            "es": "Alice ni siquiera está escuchando bien la historia del Ratón. Está distraída, pensando en otras cosas, y el Ratón la regaña. '¡No estás prestando atención!' Alice se disculpa pero claramente está en otro lado. Lo cual, ok, es relatable, pero también un poco grosero, ¿no?"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s7.webp",
+          "text": {
+            "en": "Everyone eventually abandons Alice. The Mouse storms off. The birds leave. She's alone again and she starts crying AGAIN. This girl cries a LOT. But like — she's seven years old, trapped in a nonsensical world where nobody makes sense and everyone gets mad at her. I'd cry too.",
+            "zh": "最后所有人都离开了爱丽丝。老鼠生气走了。鸟也飞走了。她又孤零零的了，然后她又开始哭了。这姑娘真的很能哭。但话说回来——她才七岁，困在一个荒谬的世界里，没人讲道理，所有人都对她生气。换我我也哭。",
+            "es": "Al final todos abandonan a Alice. El Ratón se va furioso. Los pájaros se van. Está sola otra vez y empieza a llorar OTRA VEZ. Esta chica llora MUCHO. Pero — tiene siete años, atrapada en un mundo absurdo donde nadie tiene sentido y todos se enojan con ella. Yo también lloraría."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s8.webp",
+          "text": {
+            "en": "Here's what gets me about this chapter — Alice keeps trying to apply real-world social rules to Wonderland and they keep FAILING. Being polite doesn't work. Making conversation doesn't work. Everything she learned about how to behave is useless here. And isn't that what growing up feels like?",
+            "zh": "这一章让我感触最深的是——爱丽丝一直试着把现实世界的社交规则用在仙境里，但全都失败了。礼貌没用。正常聊天没用。她学过的所有行为规范在这里都是废的。这不就是长大的感觉吗？",
+            "es": "Lo que me impacta de este capítulo es que Alice sigue tratando de aplicar las reglas sociales del mundo real en las Maravillas y siguen FALLANDO. Ser cortés no funciona. Hacer conversación no funciona. Todo lo que aprendió sobre cómo comportarse es inútil aquí. ¿Y no es así como se siente crecer?"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s9.webp",
+          "text": {
+            "en": "The White Rabbit runs past again, muttering about a Duchess and her fury if he's late. He drops his white kid gloves and fan. Alice picks them up. She's literally collecting clues from a world that refuses to explain itself. She doesn't understand anything yet but she keeps going. That takes guts.",
+            "zh": "白兔又跑过去了，念叨着公爵夫人如果他迟到会多生气。他掉了白色手套和扇子。爱丽丝捡了起来。她在一个拒绝解释自己的世界里收集线索。她什么都还不懂但她一直在走。这需要勇气。",
+            "es": "El Conejo Blanco pasa corriendo otra vez, murmurando sobre una Duquesa y su furia si llega tarde. Se le caen sus guantes blancos y su abanico. Alice los recoge. Literalmente está recolectando pistas de un mundo que se niega a explicarse. No entiende nada todavía pero sigue adelante. Eso requiere valor."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/alice-in-wonderland/art/ch2-s10.webp",
+          "text": {
+            "en": "Two chapters in and the pattern is clear: Wonderland gives Alice exactly what she asks for, but never in the way she wants it. She wanted to be small — she got too small. She wanted to be big — she got too big. Be careful what you wish for, especially in a world that takes everything literally.",
+            "zh": "两章读完规律已经很明显了：仙境会给爱丽丝她想要的东西，但永远不是以她想要的方式。她想变小——变得太小了。她想变大——变得太大了。许愿要小心，特别是在一个什么都当真的世界里。",
+            "es": "Dos capítulos y el patrón es claro: las Maravillas le dan a Alice exactamente lo que pide, pero nunca como lo quiere. Quería ser pequeña — quedó demasiado pequeña. Quería ser grande — quedó demasiado grande. Cuidado con lo que deseas, especialmente en un mundo que se toma todo literalmente."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Caucus Race",
+        "zh": "会议式赛跑",
+        "es": "La carrera loca"
+      },
+      "coverImage": "/classic/alice-in-wonderland/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s1.webp",
+          "text": {
+            "en": "So everyone's still wet from the pool of tears and they need to get dry. The Dodo — who talks like he swallowed a thesaurus — announces the solution: a Caucus Race. What's a Caucus Race? Nobody knows. You just run in circles until you're dry. There are no rules. There is no track.",
+            "zh": "大家还是从泪水池出来湿漉漉的，得想办法变干。渡渡鸟——说话像吞了一本词典——宣布解决方案：会议式赛跑。什么是会议式赛跑？没人知道。你就绕圈跑直到干了为止。没有规则，没有跑道。",
+            "es": "Todos siguen mojados del charco de lágrimas y necesitan secarse. El Dodo — que habla como si se hubiera tragado un diccionario — anuncia la solución: una Carrera Loca. ¿Qué es una Carrera Loca? Nadie sabe. Solo corres en círculos hasta secarte. No hay reglas. No hay pista."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s2.webp",
+          "text": {
+            "en": "Everyone runs in random directions at random speeds and stops whenever they feel like it. After about half an hour the Dodo yells 'The race is over!' and declares that EVERYONE has won. Which is hilarious and also kind of the most savage commentary on politics ever? Carroll was not subtle.",
+            "zh": "所有人朝随机方向用随机速度跑，想停就停。大概半小时后渡渡鸟喊“比赛结束了！”然后宣布所有人都赢了。这既搞笑又可能是史上最犀利的政治讽刺？卡罗尔一点都不含蓄。",
+            "es": "Todos corren en direcciones al azar a velocidades al azar y paran cuando les da la gana. Después de como media hora el Dodo grita '¡La carrera terminó!' y declara que TODOS ganaron. Lo cual es graciosísimo y también el comentario político más salvaje de la historia. Carroll no era sutil."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s3.webp",
+          "text": {
+            "en": "But everyone wants prizes. If everyone won, everyone gets a prize. The Dodo turns to Alice and says SHE has to give out the prizes. She finds some candy in her pocket and hands them out — one to each creature. Then they demand she get a prize too. The only thing left is a thimble. She gets her own thimble back as a prize.",
+            "zh": "但所有人都要奖品。既然所有人都赢了，所有人都得有奖品。渡渡鸟转向爱丽丝说得由她来发奖。她从口袋里掏出一些糖果分给大家——每个动物一颗。然后它们说她也得有奖品。剩下的只有一个顶针。她的奖品就是拿回自己的顶针。",
+            "es": "Pero todos quieren premios. Si todos ganaron, todos reciben premio. El Dodo se voltea hacia Alice y dice que ELLA tiene que dar los premios. Encuentra unos dulces en su bolsillo y los reparte — uno para cada criatura. Luego exigen que ella también reciba premio. Lo único que queda es un dedal. Recibe su propio dedal como premio."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s4.webp",
+          "text": {
+            "en": "The whole ceremony is SO serious. The Dodo presents the thimble like it's a medal of honor. Everyone claps. Alice tries not to laugh because the absurdity is OFF THE CHARTS. But here's the thing — they're all completely sincere. In Wonderland, nonsense is taken very seriously.",
+            "zh": "整个仪式超级严肃。渡渡鸟像颁发荣誉勋章一样递上顶针。所有人鼓掌。爱丽丝努力忍住不笑因为荒谬程度已经爆表了。但重点是——它们全都是认真的。在仙境里，荒谬是被非常认真对待的。",
+            "es": "Toda la ceremonia es TAN seria. El Dodo presenta el dedal como si fuera una medalla de honor. Todos aplauden. Alice trata de no reírse porque lo absurdo está FUERA DE CONTROL. Pero aquí está la cosa — todos son completamente sinceros. En las Maravillas, las tonterías se toman muy en serio."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s5.webp",
+          "text": {
+            "en": "Alice tries to get the Mouse to tell its long sad tale again. And the Mouse starts — it's about a dog named Fury who wants to prosecute the Mouse, and he'll be judge AND jury. It's a story about injustice that literally gets thinner and thinner on the page until it disappears. Like justice itself.",
+            "zh": "爱丽丝想让老鼠再讲一遍它那个长长的悲伤故事。老鼠开始讲了——是关于一只叫“暴怒”的狗要起诉老鼠，而且它要同时当法官和陪审团。这是一个关于不公正的故事，在页面上真的越变越细直到消失。就像正义本身一样。",
+            "es": "Alice intenta que el Ratón cuente su larga y triste historia otra vez. El Ratón empieza — es sobre un perro llamado Furia que quiere enjuiciar al Ratón, y él será juez Y jurado. Es una historia sobre la injusticia que literalmente se hace más y más delgada en la página hasta desaparecer. Como la justicia misma."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s6.webp",
+          "text": {
+            "en": "Alice puts her foot in it AGAIN by mentioning Dinah the cat. The Mouse gets furious and storms off. All the other animals leave too, making pointed remarks about how some people don't know when to stop talking. Alice is left completely alone. She starts crying. Third time this book. Girl needs a hug.",
+            "zh": "爱丽丝又说错话了，又提了猫黛娜。老鼠气炸了直接走人。其他动物也走了，还阴阳怪气地说有些人就是不知道什么时候该闭嘴。爱丽丝彻底孤零零了。她又哭了。这本书里第三次了。这姑娘需要一个拥抱。",
+            "es": "Alice mete la pata OTRA VEZ mencionando a Dinah la gata. El Ratón se enfurece y se va. Todos los animales se van también, haciendo comentarios punzantes sobre cómo algunos no saben cuándo dejar de hablar. Alice queda completamente sola. Empieza a llorar. Tercera vez en este libro. Esta niña necesita un abrazo."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s7.webp",
+          "text": {
+            "en": "But then she hears little pattering feet. The White Rabbit is back, looking for his gloves and fan, and he's PANICKING. He mistakes Alice for his servant and sends her to fetch them from his house. And Alice just... goes? She's so desperate for direction that she takes orders from a rabbit.",
+            "zh": "但然后她听到小碎步声。白兔回来了，在找它的手套和扇子，急得不行。它把爱丽丝当成了自己的仆人，让她去家里拿。爱丽丝就...去了？她太渴望有人指引方向了，以至于会听一只兔子的话。",
+            "es": "Pero entonces escucha pasitos pequeños. El Conejo Blanco está de vuelta, buscando sus guantes y abanico, y está ENTRANDO EN PÁNICO. Confunde a Alice con su sirvienta y la manda a buscarlos a su casa. ¿Y Alice simplemente... va? Está tan desesperada por dirección que acepta órdenes de un conejo."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s8.webp",
+          "text": {
+            "en": "In the Rabbit's house she finds another bottle. Because OF COURSE she does. She drinks it and grows so big she fills the entire house — arm out one window, foot up the chimney. The Rabbit can't get in and calls for help. They try throwing pebbles at her. The pebbles turn into little cakes.",
+            "zh": "在兔子家里她又发现了一个瓶子。因为当然了。她喝了然后长到了塞满整个房子——胳膊从窗户伸出去，脚从烟囱里顶上去。兔子进不去了叫人帮忙。它们朝她扔石子。石子变成了小蛋糕。",
+            "es": "En la casa del Conejo encuentra otra botella. Porque POR SUPUESTO. La bebe y crece tanto que llena toda la casa — un brazo por una ventana, un pie por la chimenea. El Conejo no puede entrar y pide ayuda. Le tiran piedritas. Las piedritas se convierten en pastelitos."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s9.webp",
+          "text": {
+            "en": "She eats the cake-pebbles and shrinks again, then runs into the forest. She meets a giant puppy — and when I say giant I mean it's giant TO HER because she's tiny. She plays fetch with it using a stick and has this brief, pure moment of joy. Sometimes you just need to play with a dog, you know?",
+            "zh": "她吃了蛋糕石子又缩小了，然后跑进了森林。她遇到一只巨大的小狗——说它巨大是因为她太小了所以小狗看起来巨大。她用一根棍子跟它玩了扔接游戏，体验了一段短暂的、纯粹的快乐。有时候你就是需要跟一只狗玩玩，你懂吗？",
+            "es": "Come los pastelitos-piedritas y se encoge otra vez, luego corre al bosque. Se encuentra con un cachorro gigante — y cuando digo gigante es gigante PARA ELLA porque es diminuta. Juega a buscar la pelota con un palo y tiene este momento breve y puro de alegría. A veces solo necesitas jugar con un perro, ¿sabes?"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s10.webp",
+          "text": {
+            "en": "She comes across a Caterpillar sitting on a mushroom, smoking a hookah. He asks her the most loaded question in literature: 'Who are you?' And Alice, who's been growing and shrinking and losing herself all day, says honestly: 'I hardly know, sir.' That answer hits DIFFERENT when you really think about it.",
+            "zh": "她碰到一只毛毛虫坐在蘑菇上抽水烟。它问了她文学史上最深的问题：“你是谁？”而爱丽丝，变大变小了一整天、一直在迷失自己，她诚实地回答：“先生，我不太知道。”你认真想想，这个答案的分量完全不一样。",
+            "es": "Se encuentra con una Oruga sentada en un hongo, fumando una pipa. Le hace la pregunta más cargada de la literatura: '¿Quién eres tú?' Y Alice, que ha estado creciendo y encogiendo y perdiéndose todo el día, responde honestamente: 'Apenas lo sé, señor.' Esa respuesta PEGA DIFERENTE cuando realmente lo piensas."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/alice-in-wonderland/art/ch3-s11.webp",
+          "text": {
+            "en": "The Caterpillar tells her one side of the mushroom makes you taller and the other side makes you shorter. He doesn't say which is which. Classic Wonderland — here's the tool, but NO instructions. Alice breaks off pieces from both sides. She's learning to navigate this world by trial and error. Just like life.",
+            "zh": "毛毛虫告诉她蘑菇的一边让你变高，另一边让你变矮。但它不说哪边是哪个。经典仙境风格——给你工具，但没有说明书。爱丽丝掰了两边各一块。她正在学习用试错法在这个世界里找路。就像人生一样。",
+            "es": "La Oruga le dice que un lado del hongo te hace más alto y el otro más bajo. No dice cuál es cuál. Clásico de las Maravillas — aquí tienes la herramienta, pero SIN instrucciones. Alice arranca pedazos de ambos lados. Está aprendiendo a navegar este mundo por prueba y error. Igual que la vida."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "A Mad Tea Party",
+        "zh": "疯狂茶会",
+        "es": "La fiesta de té loca"
+      },
+      "coverImage": "/classic/alice-in-wonderland/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s1.webp",
+          "text": {
+            "en": "Alice comes across a table set for tea under a tree. At the table: the March Hare, the Hatter, and a Dormouse that keeps falling asleep. This is THE iconic scene. The Mad Tea Party. And it is absolutely UNHINGED in the best way possible.",
+            "zh": "爱丽丝在一棵树下看到一张摆好茶具的桌子。桌边坐着：三月兔、帽匠、还有一只一直睡着的睡鼠。这就是那个经典场景。疯狂茶会。绝对是最好意义上的疯癫。",
+            "es": "Alice se encuentra con una mesa puesta para el té bajo un árbol. En la mesa: la Liebre de Marzo, el Sombrerero, y un Lirón que no para de dormirse. Esta es LA escena icónica. La Fiesta de Té Loca. Y es absolutamente DESQUICIADA de la mejor manera posible."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s2.webp",
+          "text": {
+            "en": "The very first thing they say to Alice is 'No room! No room!' even though the table is enormous and mostly empty. When Alice sits down anyway, the Hatter tells her she needs a haircut. No hello. No welcome. Just immediate rudeness. And Alice fires back — tells him it's rude to make personal remarks. GET HIM, Alice.",
+            "zh": "他们对爱丽丝说的第一句话是“没位子了！没位子了！”尽管桌子巨大而且大部分是空的。爱丽丝还是坐下了，帽匠说她该剪头发了。没有你好，没有欢迎，上来就损人。爱丽丝直接怼回去——说他发表人身攻击很没礼貌。怼得好啊爱丽丝。",
+            "es": "Lo primero que le dicen a Alice es '¡No hay lugar! ¡No hay lugar!' aunque la mesa es enorme y está casi vacía. Cuando Alice se sienta de todas formas, el Sombrerero le dice que necesita un corte de pelo. Ni hola. Ni bienvenida. Solo grosería inmediata. Y Alice contraataca — le dice que es grosero hacer comentarios personales. DILE, Alice."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s3.webp",
+          "text": {
+            "en": "The Hatter asks Alice a riddle: 'Why is a raven like a writing desk?' This is literally one of the most famous riddles in English literature. The answer? There IS no answer. Carroll never wrote one. He made up a riddle with no solution and it has been driving people insane for over 160 years.",
+            "zh": "帽匠问爱丽丝一个谜语：“为什么乌鸦像写字台？”这可能是英国文学史上最著名的谜语之一。答案？没有答案。卡罗尔从来没写过答案。他编了一个没有解的谜语，160多年来把人逼疯到现在。",
+            "es": "El Sombrerero le pregunta a Alice un acertijo: '¿En qué se parece un cuervo a un escritorio?' Este es literalmente uno de los acertijos más famosos de la literatura inglesa. ¿La respuesta? NO HAY respuesta. Carroll nunca escribió una. Inventó un acertijo sin solución y ha estado volviendo loca a la gente por más de 160 años."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s4.webp",
+          "text": {
+            "en": "Here's the backstory on the Hatter: he got in a fight with Time. Like, literally had a quarrel with Time itself. So now it's always six o'clock at his table — always tea-time, forever. They never clean up. They just move to the next seat when one gets dirty. They're TRAPPED in a permanent tea party.",
+            "zh": "帽匠的背景故事是这样的：他跟时间吵架了。就是字面意义上跟时间本身吵了一架。所以现在他的桌上永远是六点——永远是喝茶时间。他们从来不收拾。一个位子脏了就挪到下一个。他们被困在一个永恒的茶会里了。",
+            "es": "La historia del Sombrerero es esta: peleó con el Tiempo. Literalmente tuvo una pelea con el Tiempo mismo. Así que ahora siempre son las seis en su mesa — siempre hora del té, para siempre. Nunca limpian. Solo se mueven al siguiente asiento cuando uno se ensucia. Están ATRAPADOS en una fiesta de té permanente."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s5.webp",
+          "text": {
+            "en": "The conversation makes zero sense. 'I say what I mean' and 'I mean what I say' — the Hatter insists these are different things. He's right, actually? Like, 'I see what I eat' is NOT the same as 'I eat what I see.' Carroll is doing philosophy disguised as madness.",
+            "zh": "对话完全没有逻辑。“我说我想说的”和“我想说的就是我说的”——帽匠坚持说这是两回事。他其实说得对？比如，“我看到我吃的东西”和“我吃我看到的东西”不一样。卡罗尔在用疯癫伪装哲学。",
+            "es": "La conversación no tiene ningún sentido. 'Digo lo que pienso' y 'pienso lo que digo' — el Sombrerero insiste en que son cosas diferentes. Y tiene razón, ¿no? Como, 'veo lo que como' NO es lo mismo que 'como lo que veo.' Carroll está haciendo filosofía disfrazada de locura."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s6.webp",
+          "text": {
+            "en": "The Dormouse wakes up just enough to tell a story about three sisters who lived at the bottom of a treacle well. They ate treacle, drank treacle, drew treacle. 'You can't draw treacle,' Alice says. 'You can draw water,' the Dormouse replies. The logic is AIRTIGHT if you're insane.",
+            "zh": "睡鼠醒了一小会儿讲了一个故事，说三个姐妹住在糖浆井底。她们吃糖浆、喝糖浆、画糖浆。“你不能画糖浆，”爱丽丝说。“你能打水，”睡鼠说。如果你是疯的，这个逻辑完全没毛病。",
+            "es": "El Lirón se despierta lo suficiente para contar una historia sobre tres hermanas que vivían al fondo de un pozo de melaza. Comían melaza, bebían melaza, dibujaban melaza. 'No puedes dibujar melaza,' dice Alice. 'Puedes sacar agua,' responde el Lirón. La lógica es IMPECABLE si estás loco."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s7.webp",
+          "text": {
+            "en": "Alice keeps trying to find reason in the tea party and it keeps slipping away. Every question she asks gets answered with another question or a complete non-sequitur. It's maddening. The Hatter and the Hare are rude, the Dormouse keeps sleeping, and nobody cares what Alice thinks.",
+            "zh": "爱丽丝一直试着在茶会里找到道理，但道理一直在溜走。她问的每个问题要么被另一个问题回答，要么得到完全不相关的回答。快被逼疯了。帽匠和三月兔很没礼貌，睡鼠一直在睡，没人在乎爱丽丝怎么想。",
+            "es": "Alice sigue tratando de encontrar razón en la fiesta de té y se le sigue escapando. Cada pregunta que hace es respondida con otra pregunta o algo completamente sin sentido. Es enloquecedor. El Sombrerero y la Liebre son groseros, el Lirón sigue durmiendo, y a nadie le importa lo que piensa Alice."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s8.webp",
+          "text": {
+            "en": "They try to stuff the Dormouse into the teapot. They literally try to shove this poor sleepy mouse into a teapot. And Alice is SO done. She stands up and walks away, saying it's the STUPIDEST tea party she's ever been to. Finally — boundaries! Growth!",
+            "zh": "他们试着把睡鼠塞进茶壶里。他们真的试着把这只可怜的瞌睡老鼠塞进茶壶。爱丽丝彻底受不了了。她站起来走了，说这是她参加过的最蠢的茶会。终于——设定界限了！成长了！",
+            "es": "Intentan meter al Lirón en la tetera. Literalmente intentan meter a este pobre ratón dormilón en una tetera. Y Alice ESTÁ HARTA. Se levanta y se va, diciendo que es la fiesta de té más ESTÚPIDA a la que ha ido. Por fin — ¡límites! ¡Crecimiento!"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s9.webp",
+          "text": {
+            "en": "But here's the thing nobody talks about — as Alice walks away, the Hatter and the Hare are trying to drown the Dormouse in the teapot. And life at the table just goes on. They don't care that she left. They were there before her and they'll be there after. The party never ends. It CAN'T end.",
+            "zh": "但有一件事没人提——爱丽丝走后，帽匠和三月兔正试着把睡鼠淹在茶壶里。桌上的生活照常进行。他们不在乎她走了。她来之前他们就在，她走之后他们还在。茶会永远不会结束。它不能结束。",
+            "es": "Pero aquí está lo que nadie menciona — mientras Alice se va, el Sombrerero y la Liebre están tratando de ahogar al Lirón en la tetera. Y la vida en la mesa simplemente continúa. No les importa que se fue. Estaban ahí antes de ella y estarán después. La fiesta nunca termina. NO PUEDE terminar."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s10.webp",
+          "text": {
+            "en": "The Mad Tea Party is the heart of this book and I think it's because it captures something REAL — that feeling of being in a conversation where nobody's actually listening to each other. Everyone's just performing. It's social interaction without connection. And that? That's not Wonderland. That's Tuesday.",
+            "zh": "疯狂茶会是这本书的核心，我觉得是因为它捕捉到了一些真实的东西——那种你在一个没人真正在听彼此说话的对话里的感觉。每个人只是在表演。有社交互动但没有真正的连接。而这？这不是仙境。这是星期二。",
+            "es": "La Fiesta de Té Loca es el corazón de este libro y creo que es porque captura algo REAL — esa sensación de estar en una conversación donde nadie realmente escucha al otro. Todos solo están actuando. Es interacción social sin conexión. ¿Y eso? Eso no es el País de las Maravillas. Eso es un martes cualquiera."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/alice-in-wonderland/art/ch4-s11.webp",
+          "text": {
+            "en": "Walking away from that table is Alice's first real choice in Wonderland. She didn't fall into it. She wasn't pushed. She chose to leave a situation that was making her miserable. In a world where nothing makes sense, that one decision is perfectly, beautifully rational.",
+            "zh": "从那张桌子走开是爱丽丝在仙境里的第一个真正的选择。她不是掉进来的。没有人推她。她选择离开一个让她痛苦的处境。在一个什么都不合理的世界里，这一个决定是完美的、漂亮的理性。",
+            "es": "Alejarse de esa mesa es la primera decisión real de Alice en las Maravillas. No se cayó ahí. No la empujaron. Eligió irse de una situación que la hacía miserable. En un mundo donde nada tiene sentido, esa única decisión es perfecta y hermosamente racional."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Queen's Croquet Ground",
+        "zh": "王后的槌球场",
+        "es": "El campo de croquet de la Reina"
+      },
+      "coverImage": "/classic/alice-in-wonderland/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s1.webp",
+          "text": {
+            "en": "Alice finally finds the beautiful garden — and it's the Queen of Hearts' territory. There are playing-card gardeners PAINTING white roses red because they planted the wrong color and the Queen will have them executed. This is NOT a whimsical detail. This is a world run on terror.",
+            "zh": "爱丽丝终于找到了那个美丽的花园——是红心王后的地盘。有扑克牌园丁在把白玫瑰刷成红色，因为他们种错了颜色，王后会砍他们的头。这不是什么异想天开的细节。这是一个靠恐惧运转的世界。",
+            "es": "Alice finalmente encuentra el jardín hermoso — y es territorio de la Reina de Corazones. Hay jardineros naipes PINTANDO rosas blancas de rojo porque plantaron el color equivocado y la Reina los mandará ejecutar. Esto NO es un detalle caprichoso. Este es un mundo gobernado por el terror."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s2.webp",
+          "text": {
+            "en": "The Queen shows up with a whole procession — soldiers, courtiers, children, the White Rabbit, the King. And her solution to literally everything is 'OFF WITH THEIR HEADS!' Disagreement? Off with their heads. Bad croquet? Off with their heads. She's rage personified with a crown on.",
+            "zh": "王后带着一整队人马出场——士兵、大臣、孩子、白兔、国王。她解决所有问题的办法都是“砍掉他们的头！”意见不合？砍头。槌球打得不好？砍头。她是戴着皇冠的暴怒化身。",
+            "es": "La Reina aparece con toda una procesión — soldados, cortesanos, niños, el Conejo Blanco, el Rey. Y su solución para literalmente todo es '¡QUE LES CORTEN LA CABEZA!' ¿Desacuerdo? Que les corten la cabeza. ¿Mal croquet? Que les corten la cabeza. Es la ira personificada con una corona."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s3.webp",
+          "text": {
+            "en": "The croquet game is CHAOS. The mallets are live flamingos. The balls are hedgehogs. The arches are soldiers bent over. Everything is alive and nothing cooperates. Alice's flamingo keeps twisting around to look at her and the hedgehog just unrolls and walks away. You can't play a game when the equipment has opinions.",
+            "zh": "槌球比赛是一场混乱。球棒是活的火烈鸟。球是刺猬。球门是弯着腰的士兵。所有东西都是活的，没有东西配合。爱丽丝的火烈鸟一直扭头看她，刺猬直接展开身体走了。当器材有自己的想法时你没法打球。",
+            "es": "El juego de croquet es un CAOS. Los mazos son flamencos vivos. Las bolas son erizos. Los arcos son soldados doblados. Todo está vivo y nada coopera. El flamenco de Alice sigue girándose para mirarla y el erizo simplemente se desenrolla y se va. No puedes jugar cuando el equipo tiene opiniones."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s4.webp",
+          "text": {
+            "en": "The Queen cheats constantly and nobody dares say anything. She orders executions every other minute. The King quietly pardons everyone behind her back. It's this whole dysfunctional power dynamic — one person screaming orders and another person quietly undoing them. Sound familiar?",
+            "zh": "王后不停作弊但没人敢吭声。她每隔一分钟就下令处决人。国王在她背后偷偷赦免所有人。这是一整套失调的权力关系——一个人尖叫着下命令，另一个人悄悄撤销。听着耳熟吗？",
+            "es": "La Reina hace trampa constantemente y nadie se atreve a decir nada. Ordena ejecuciones cada dos minutos. El Rey tranquilamente perdona a todos a sus espaldas. Es toda una dinámica de poder disfuncional — una persona gritando órdenes y otra persona deshaciendo todo en silencio. ¿Les suena familiar?"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s5.webp",
+          "text": {
+            "en": "Alice meets the Cheshire Cat again — this time just its grin floating in the air above the croquet ground. The Cat trash-talks the Queen and the King tries to have it executed. But you can't behead something that's only a head. The Cat's grin without a body is one of the most ICONIC images in all of literature.",
+            "zh": "爱丽丝又遇到了柴郡猫——这次只有它的笑脸漂浮在槌球场上空。猫吐槽了王后，国王要处决它。但你没法砍一个只有头的东西的头。没有身体的猫的微笑是文学史上最经典的画面之一。",
+            "es": "Alice se encuentra con el Gato de Cheshire otra vez — esta vez solo su sonrisa flotando en el aire sobre el campo de croquet. El Gato habla mal de la Reina y el Rey intenta ejecutarlo. Pero no puedes decapitar algo que solo es una cabeza. La sonrisa del Gato sin cuerpo es una de las imágenes más ICÓNICAS de toda la literatura."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s6.webp",
+          "text": {
+            "en": "The Duchess shows up and tries to find a moral in everything. EVERYTHING. The mustard is hot because angry people are angry. Wait, that doesn't even make sense. She forces morals onto things that have none. She's basically every adult who tells you 'this is a learning moment' when you're just trying to survive.",
+            "zh": "公爵夫人出现了，试着从所有事情里找寓意。所有事情。芥末是辣的因为生气的人会生气。等等，这甚至说不通。她强行给没有道理的事情安上道理。她基本上就是每个在你只是想活下来时对你说“这是一个学习时刻”的大人。",
+            "es": "La Duquesa aparece e intenta encontrar una moraleja en todo. EN TODO. La mostaza es picante porque la gente enojada es enojada. Espera, eso ni siquiera tiene sentido. Fuerza moralejas en cosas que no las tienen. Es básicamente cada adulto que te dice 'esto es un momento de aprendizaje' cuando solo intentas sobrevivir."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s7.webp",
+          "text": {
+            "en": "The Queen threatens the Duchess too and she scurries away. Nobody is safe here. Not the gardeners, not the players, not the courtiers, not even the Duchess. The Queen is chaos embodied as authority. And the scariest part? Everyone just accepts it. They're so used to the madness they think it's normal.",
+            "zh": "王后也威胁了公爵夫人，她赶紧溜了。在这里没人是安全的。园丁不安全，球员不安全，大臣不安全，连公爵夫人也不安全。王后是以权威形态存在的混乱。最可怕的是？每个人都接受了。他们已经习惯了这种疯狂，觉得这很正常。",
+            "es": "La Reina amenaza a la Duquesa también y ella sale corriendo. Nadie está a salvo aquí. Ni los jardineros, ni los jugadores, ni los cortesanos, ni siquiera la Duquesa. La Reina es el caos personificado como autoridad. ¿Y lo más aterrador? Todos lo aceptan. Están tan acostumbrados a la locura que creen que es normal."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s8.webp",
+          "text": {
+            "en": "Here's what's incredible about Alice in this chapter — she's not scared. Not really. When the Queen screams at her, Alice just... stands her ground. 'Nonsense!' she says. At seven years old, facing down a tyrant queen who beheads people for fun, Alice calls nonsense what it is. Brave doesn't even cover it.",
+            "zh": "这一章里爱丽丝最了不起的地方是——她没有害怕。不是真的害怕。当王后朝她尖叫时，爱丽丝就是...站住不动。“胡说！”她说。七岁大，面对一个为了好玩就砍人头的暴君王后，爱丽丝直接说胡说就是胡说。用“勇敢”都不够形容。",
+            "es": "Lo increíble de Alice en este capítulo es que no tiene miedo. No realmente. Cuando la Reina le grita, Alice simplemente... se mantiene firme. '¡Tonterías!' dice. Con siete años, enfrentando a una reina tirana que decapita gente por diversión, Alice llama tonterías a las tonterías. Valiente ni siquiera lo cubre."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s9.webp",
+          "text": {
+            "en": "By the end of the croquet game, nearly everyone on the field has been sentenced to execution. The soldiers who were arches have been marched off. There's basically nobody left. The Queen has destroyed her own game by being too tyrannical to let anyone play it.",
+            "zh": "槌球赛结束时，场上几乎所有人都被判了死刑。当球门的士兵都被带走了。基本上没人剩下了。王后太暴虐了以至于没人能玩，她毁掉了自己的游戏。",
+            "es": "Al final del juego de croquet, casi todos en el campo han sido sentenciados a ejecución. Los soldados que eran arcos han sido llevados. Básicamente no queda nadie. La Reina ha destruido su propio juego por ser tan tirana que no deja a nadie jugarlo."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/alice-in-wonderland/art/ch5-s10.webp",
+          "text": {
+            "en": "Carroll wrote this in 1865 and somehow perfectly described every bad boss, every power-tripping authority figure, every person who'd rather destroy everything than admit they're wrong. The Queen of Hearts isn't fantasy. She's a WARNING. And Alice standing up to her? That's the whole point.",
+            "zh": "卡罗尔1865年写的这些，但不知怎么完美描述了每一个坏老板、每一个滥权的权威人物、每一个宁可毁掉一切也不肯承认自己错了的人。红心王后不是幻想。她是一个警告。而爱丽丝站起来反抗她？这才是重点。",
+            "es": "Carroll escribió esto en 1865 y de alguna manera describió perfectamente a cada mal jefe, cada figura de autoridad abusiva, cada persona que prefiere destruir todo antes que admitir que se equivoca. La Reina de Corazones no es fantasía. Es una ADVERTENCIA. ¿Y Alice enfrentándola? Ese es todo el punto."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Mock Turtle's Story",
+        "zh": "素甲鱼的故事",
+        "es": "La historia de la Falsa Tortuga"
+      },
+      "coverImage": "/classic/alice-in-wonderland/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s1.webp",
+          "text": {
+            "en": "The Queen sends Alice to meet the Mock Turtle — a creature that exists because mock turtle soup is a thing. He's basically a turtle with a calf's head. And he is the SADDEST character in this book. Just perpetually weeping. His companion is a Gryphon who's basically like 'ignore the crying, he does this.'",
+            "zh": "王后让爱丽丝去见素甲鱼——这个角色存在是因为“仿甲鱼汤”是一道真实的菜。他基本上是一只有着小牛头的乌龟。而且他是这本书里最悲伤的角色。一直在哭。他的同伴是一只鹰头狮，态度基本上是“别管他哭，他一直这样。”",
+            "es": "La Reina manda a Alice a conocer a la Falsa Tortuga — una criatura que existe porque la sopa de falsa tortuga es una cosa real. Básicamente es una tortuga con cabeza de ternero. Y es el personaje más TRISTE de este libro. Llorando perpetuamente. Su compañero es un Grifo que básicamente dice 'ignora el llanto, siempre hace eso.'"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s2.webp",
+          "text": {
+            "en": "The Mock Turtle tells Alice about his school under the sea. The teacher was a Turtle they called Tortoise — 'because he TAUGHT US.' The subjects? Reeling and Writhing instead of Reading and Writing. Ambition and Distraction instead of Addition and Subtraction. Carroll basically turned the entire Victorian education system into a pun.",
+            "zh": "素甲鱼给爱丽丝讲他海底的学校。老师是一只他们叫“陆龟”的乌龟——“因为他教（taught/tortoise谐音）我们。”课程？卷线和扭打代替阅读和写作。雄心和走神代替加法和减法。卡罗尔基本上把整个维多利亚教育体系变成了一个文字游戏。",
+            "es": "La Falsa Tortuga le cuenta a Alice sobre su escuela bajo el mar. El maestro era una Tortuga que llamaban Galápago — 'porque nos ENSEÑABA.' ¿Las materias? Marear y Retorcer en vez de Leer y Escribir. Ambición y Distracción en vez de Adición y Sustracción. Carroll básicamente convirtió todo el sistema educativo victoriano en un juego de palabras."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s3.webp",
+          "text": {
+            "en": "Every school subject is a pun. Mystery instead of History. Seaography instead of Geography. Drawling instead of Drawing. And the lessons got shorter every day — that's why they're called 'lessons,' because they LESSEN. I can't even be mad at these puns. They're terrible and perfect.",
+            "zh": "每个学科都是双关。神秘学代替历史。海学代替地理。拖腔学代替画画。而且课程每天越来越短——这就是为什么叫“课程（lessons）”，因为它们会“减少（lessen）”。我都没法生这些谐音梗的气。它们又烂又完美。",
+            "es": "Cada materia escolar es un juego de palabras. Misterio en vez de Historia. Maleografía en vez de Geografía. Balbuceo en vez de Dibujo. Y las lecciones se hacían más cortas cada día — por eso se llaman 'lecciones,' porque 'se reducen.' Ni puedo enojarme con estos juegos de palabras. Son terribles y perfectos."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s4.webp",
+          "text": {
+            "en": "The Mock Turtle gets really emotional about his school days. He cries when he talks about the old times. The Gryphon keeps telling him to get on with it. And there's something SO real about this — someone who can't stop being sad about the past while everyone around them is like 'dude, move on.'",
+            "zh": "素甲鱼说到他的学生时代就特别激动。一讲到从前就哭。鹰头狮一直催他赶紧往下说。这有一种特别真实的感觉——有个人沉浸在对过去的悲伤里走不出来，而周围的人都在说“哥们，往前看。”",
+            "es": "La Falsa Tortuga se pone muy emocional sobre sus días de escuela. Llora cuando habla de los viejos tiempos. El Grifo le sigue diciendo que continúe. Y hay algo MUY real en esto — alguien que no puede dejar de estar triste por el pasado mientras todos a su alrededor dicen 'amigo, supéralo.'"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s5.webp",
+          "text": {
+            "en": "They teach Alice the Lobster Quadrille — a dance where you line up with lobsters and get thrown out to sea and swim and come back. The Mock Turtle sings about it and it's both ridiculous and weirdly beautiful. 'Will you, won't you, will you, won't you, will you join the dance?'",
+            "zh": "他们教爱丽丝龙虾四组舞——一种跟龙虾排队然后被扔进海里游泳再回来的舞蹈。素甲鱼唱了一首关于它的歌，又荒谬又奇怪地好听。“你要不要，你要不要，你要不要来跳舞？”",
+            "es": "Le enseñan a Alice la Cuadrilla de la Langosta — un baile donde te pones en fila con langostas y te lanzan al mar, nadas y vuelves. La Falsa Tortuga canta sobre eso y es ridículo y extrañamente hermoso a la vez. '¿Quieres, no quieres, quieres, no quieres, quieres unirte al baile?'"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s6.webp",
+          "text": {
+            "en": "Alice tells them about her adventures so far and they're fascinated but keep correcting her. When she tries to recite a poem, it comes out completely wrong — about a Panther sharing a pie with an Owl. Her own memories are getting corrupted by Wonderland. She's losing herself piece by piece.",
+            "zh": "爱丽丝给他们讲了自己到现在的冒险，他们很感兴趣但一直在纠正她。她试着背一首诗，但完全背错了——变成了一只豹和一只猫头鹰分一个馅饼。她自己的记忆正在被仙境侵蚀。她在一点一点地失去自己。",
+            "es": "Alice les cuenta sus aventuras hasta ahora y están fascinados pero siguen corrigiéndola. Cuando intenta recitar un poema, sale completamente mal — sobre una Pantera compartiendo un pastel con un Búho. Sus propios recuerdos están siendo corrompidos por las Maravillas. Se está perdiendo poco a poco."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s7.webp",
+          "text": {
+            "en": "The Gryphon is actually kind of cool? He doesn't take anything too seriously. He tells Alice all the Queen's executions are fake — nobody ever actually gets beheaded. 'It's all her fancy,' he says. Which means the terror is all theater. The Queen is a bully running on pure bluff.",
+            "zh": "鹰头狮其实还挺酷的？他什么都不太当真。他告诉爱丽丝王后的处决全是假的——实际上从来没砍过谁的头。“全是她自己的幻想，”他说。也就是说恐惧全是演戏。王后就是一个靠纯吓唬运作的恶霸。",
+            "es": "¿El Grifo en realidad es bastante cool? No se toma nada demasiado en serio. Le dice a Alice que todas las ejecuciones de la Reina son falsas — nadie realmente es decapitado. 'Todo es su imaginación,' dice. Lo que significa que el terror es puro teatro. La Reina es una bravucona que funciona con puro farol."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s8.webp",
+          "text": {
+            "en": "The Mock Turtle sings 'Beautiful Soup' — a love song to soup. He sings it with such genuine emotion that you almost forget how ridiculous it is. Soup. He's singing a heartbreaking ballad about SOUP. And somehow it works because he means every word. Sincerity makes anything beautiful.",
+            "zh": "素甲鱼唱了“美丽的汤”——一首献给汤的情歌。他唱得感情那么真挚，你几乎忘了这有多荒谬。汤。他在唱一首关于汤的催泪情歌。但不知怎么就成了，因为他每个字都是认真的。真诚能让任何事物变得美丽。",
+            "es": "La Falsa Tortuga canta 'Hermosa Sopa' — una canción de amor a la sopa. La canta con tanta emoción genuina que casi olvidas lo ridículo que es. Sopa. Está cantando una balada desgarradora sobre SOPA. Y de alguna manera funciona porque lo dice en serio. La sinceridad hace todo hermoso."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s9.webp",
+          "text": {
+            "en": "Then someone shouts 'The trial's beginning!' and the Gryphon drags Alice away before the Mock Turtle can finish his song. Mid-note! They just leave him there, crying and singing to nobody. It's weirdly heartbreaking. He exists to be sad and unfinished. That's his whole purpose.",
+            "zh": "然后有人喊“审判开始了！”鹰头狮拖着爱丽丝就走了，素甲鱼的歌还没唱完。唱到一半！他们就把他留在那里，对着空气哭着唱歌。这莫名让人心碎。他存在的意义就是悲伤和未完成。这就是他的全部目的。",
+            "es": "Entonces alguien grita '¡El juicio va a empezar!' y el Grifo arrastra a Alice antes de que la Falsa Tortuga pueda terminar su canción. ¡A media nota! Simplemente lo dejan ahí, llorando y cantando para nadie. Es extrañamente desgarrador. Existe para estar triste e incompleto. Ese es todo su propósito."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/alice-in-wonderland/art/ch6-s10.webp",
+          "text": {
+            "en": "The Mock Turtle chapter is the quietest one in the book but it hits hardest. Under all the puns and the silly dances, there's this creature who's defined by what he's NOT. He's not a real turtle. He's a mock one. He's a copy of a thing, mourning a past that might not even be real. If that doesn't destroy you a little bit, I don't know what will.",
+            "zh": "素甲鱼这一章是全书最安静的，但冲击力最大。在所有双关语和傻乎乎的舞蹈下面，有一个被“不是什么”定义的生物。他不是真正的乌龟。他是仿制的。他是一个事物的复制品，在哀悼一个可能根本不真实的过去。如果这没让你心碎一点点，我不知道什么会。",
+            "es": "El capítulo de la Falsa Tortuga es el más tranquilo del libro pero el que más golpea. Debajo de todos los juegos de palabras y bailes tontos, hay una criatura definida por lo que NO es. No es una tortuga real. Es una falsa. Es una copia de algo, llorando un pasado que quizás ni siquiera es real. Si eso no te destruye un poquito, no sé qué lo hará."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Who Stole the Tarts?",
+        "zh": "谁偷了果馅饼？",
+        "es": "¿Quién robó las tartas?"
+      },
+      "coverImage": "/classic/alice-in-wonderland/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s1.webp",
+          "text": {
+            "en": "The trial. THE trial. The Knave of Hearts is accused of stealing the Queen's tarts. The King is the judge. The jury is twelve creatures scribbling on slates. The White Rabbit is the herald, reading the charges. And Alice? Alice is in the audience, growing bigger by the minute without realizing it.",
+            "zh": "审判来了。就是那个审判。红心侍卫被指控偷了王后的果馅饼。国王是法官。陪审团是十二只在石板上乱写的动物。白兔是传令官，宣读指控。爱丽丝？爱丽丝在观众席上，每分钟都在变大但她自己没意识到。",
+            "es": "El juicio. EL juicio. La Sota de Corazones es acusada de robar las tartas de la Reina. El Rey es el juez. El jurado son doce criaturas garabateando en pizarras. El Conejo Blanco es el heraldo, leyendo los cargos. ¿Y Alice? Alice está en la audiencia, creciendo más a cada minuto sin darse cuenta."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s2.webp",
+          "text": {
+            "en": "The evidence is the nursery rhyme itself — 'The Queen of Hearts, she made some tarts.' That's literally the entire case. A nursery rhyme. The prosecution's whole argument is a children's song. And the court takes it COMPLETELY seriously. If this isn't a commentary on the legal system, I don't know what is.",
+            "zh": "证据就是那首童谣——“红心王后，做了些饼。”这就是整个案件。一首童谣。控方的全部论据是一首儿歌。而法庭完全认真对待。如果这不是对法律体系的讽刺，我不知道什么是。",
+            "es": "La evidencia es la canción infantil misma — 'La Reina de Corazones hizo unas tartas.' Eso es literalmente todo el caso. Una canción infantil. Todo el argumento de la acusación es una canción de niños. Y la corte lo toma COMPLETAMENTE en serio. Si esto no es un comentario sobre el sistema legal, no sé qué es."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s3.webp",
+          "text": {
+            "en": "The first witness is the Hatter. He comes in with his teacup because — remember — it's ALWAYS teatime for him. He can't stop drinking tea even during a murder trial. The King threatens him, the Queen glares at him, and the Hatter is so nervous he bites his teacup instead of his bread.",
+            "zh": "第一个证人是帽匠。他拿着茶杯来的，因为——记得吗——对他来说永远是喝茶时间。即使在谋杀审判中他也不能停止喝茶。国王威胁他，王后瞪他，帽匠紧张到咬了茶杯而不是面包。",
+            "es": "El primer testigo es el Sombrerero. Viene con su taza de té porque — recuerden — SIEMPRE es hora del té para él. No puede dejar de tomar té ni durante un juicio por asesinato. El Rey lo amenaza, la Reina lo fulmin con la mirada, y el Sombrerero está tan nervioso que muerde su taza en vez del pan."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s4.webp",
+          "text": {
+            "en": "The Hatter's testimony is USELESS. He talks about what he had for tea. The King keeps saying 'give your evidence or be executed.' The Hatter starts shaking. The Dormouse tries to testify and immediately falls asleep. This entire judicial system is a joke and nobody seems to notice except Alice.",
+            "zh": "帽匠的证词完全没用。他说的全是喝茶喝了什么。国王一直说“提供证据否则处死你。”帽匠开始发抖。睡鼠试着作证然后立刻睡着了。整个司法系统就是个笑话，除了爱丽丝似乎没人注意到。",
+            "es": "El testimonio del Sombrerero es INÚTIL. Habla de lo que tomó en el té. El Rey sigue diciendo 'da tu evidencia o serás ejecutado.' El Sombrerero empieza a temblar. El Lirón intenta testificar e inmediatamente se duerme. Todo este sistema judicial es un chiste y nadie parece notarlo excepto Alice."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s5.webp",
+          "text": {
+            "en": "The Cook is called to testify. She made the tarts. What are they made of? 'Pepper,' she says. Just pepper. The Dormouse mutters 'treacle' in his sleep. Everyone starts arguing. The Queen demands someone be executed. It doesn't even matter who at this point.",
+            "zh": "厨子被叫来作证。她做的那些饼。用什么做的？“胡椒，”她说。只有胡椒。睡鼠在梦里嘟囔“糖浆”。所有人开始吵架。王后要求处决某人。到这个地步谁都无所谓了。",
+            "es": "Llaman a la Cocinera a testificar. Ella hizo las tartas. ¿De qué están hechas? 'Pimienta,' dice. Solo pimienta. El Lirón murmura 'melaza' dormido. Todos empiezan a discutir. La Reina exige que alguien sea ejecutado. Ya ni importa quién a estas alturas."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s6.webp",
+          "text": {
+            "en": "Alice notices she's been growing this whole time. She's getting bigger and bolder. The Dormouse complains she's squishing him and she doesn't even apologize — just tells him he shouldn't have sat next to her. Alice is done being polite. Alice is done playing by their rules.",
+            "zh": "爱丽丝注意到她一直在长大。她变得更大也更胆大。睡鼠抱怨她挤到他了，她连道歉都不道——只说他不该坐她旁边。爱丽丝不想再讲礼貌了。爱丽丝不想再按他们的规则玩了。",
+            "es": "Alice nota que ha estado creciendo todo este tiempo. Se está haciendo más grande y más valiente. El Lirón se queja de que lo está aplastando y ella ni se disculpa — solo le dice que no debió sentarse junto a ella. Alice ya no quiere ser educada. Alice ya no quiere jugar con sus reglas."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s7.webp",
+          "text": {
+            "en": "The King finds a letter supposedly written by the Knave. It's not in his handwriting. The King says that makes it MORE suspicious — he must have imitated someone else's writing. The logic is completely backwards and nobody questions it. Guilty until proven guilty, basically.",
+            "zh": "国王找到一封据说是侍卫写的信。不是他的笔迹。国王说这反而更可疑——他一定是模仿了别人的笔迹。逻辑完全是反的，没有人质疑。基本上就是有罪直到被证明有罪。",
+            "es": "El Rey encuentra una carta supuestamente escrita por la Sota. No es su letra. El Rey dice que eso la hace MÁS sospechosa — debe haber imitado la letra de otro. La lógica está completamente al revés y nadie la cuestiona. Culpable hasta que se demuestre culpable, básicamente."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s8.webp",
+          "text": {
+            "en": "The Queen demands 'Sentence first — verdict afterwards!' Think about that. Punishment before judgment. Conclusion before evidence. She wants to execute the Knave and THEN decide if he's guilty. It's the most perfectly terrifying inversion of justice ever written. And it was meant for children.",
+            "zh": "王后要求“先判刑——后定罪！”想想这个。先惩罚后审判。先下结论后看证据。她要先处死侍卫然后再决定他有没有罪。这是有史以来最完美、最恐怖的正义颠倒。而且这是写给小孩看的。",
+            "es": "La Reina exige '¡Sentencia primero — veredicto después!' Piensen en eso. Castigo antes del juicio. Conclusión antes de la evidencia. Quiere ejecutar a la Sota y DESPUÉS decidir si es culpable. Es la inversión de justicia más perfectamente aterradora jamás escrita. Y era para niños."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s9.webp",
+          "text": {
+            "en": "And THIS is when Alice has had enough. She's been growing throughout the trial and now she's HUGE — back to her full size, maybe bigger. She looks at this courtroom full of cards and animals and nonsense and she says the words that change everything: 'Who cares for you? You're nothing but a pack of cards!'",
+            "zh": "而这就是爱丽丝受够了的时刻。整个审判期间她一直在长大，现在她巨大了——回到了原来的尺寸，可能还更大。她看着这个充满纸牌、动物和废话的法庭，说出了改变一切的话：“谁在乎你们？你们只不过是一副纸牌！”",
+            "es": "Y ESTE es el momento en que Alice tiene suficiente. Ha estado creciendo durante todo el juicio y ahora es ENORME — de vuelta a su tamaño real, quizás más grande. Mira esta sala llena de cartas, animales y sinsentidos y dice las palabras que cambian todo: '¿A quién le importan ustedes? ¡No son más que un mazo de cartas!'"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/alice-in-wonderland/art/ch7-s10.webp",
+          "text": {
+            "en": "The whole deck rises up and flies at her face. Every card in the court attacks at once. It's chaos, it's terrifying, it's the entire system of Wonderland trying to silence the one person who called it what it is. And Alice? She's not scared anymore. She SWATS them away. She's bigger than all of it now.",
+            "zh": "整副纸牌飞起来扑向她的脸。法庭里每张牌同时攻击。混乱、恐怖、整个仙境系统试图让那个戳穿真相的人闭嘴。而爱丽丝？她不再害怕了。她把它们拍开。她现在比这一切都大了。",
+            "es": "Todo el mazo se levanta y vuela hacia su cara. Cada carta en la corte ataca a la vez. Es caos, es aterrador, es todo el sistema de las Maravillas tratando de silenciar a la única persona que lo llamó por lo que es. ¿Y Alice? Ya no tiene miedo. Los APARTA de un manotazo. Ahora es más grande que todo eso."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "Alice's Awakening",
+        "zh": "爱丽丝的觉醒",
+        "es": "El despertar de Alice"
+      },
+      "coverImage": "/classic/alice-in-wonderland/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s1.webp",
+          "text": {
+            "en": "Alice wakes up on the riverbank with her head in her sister's lap. Dead leaves are falling on her face — those were the cards. Her sister is brushing them off. The whole thing was a dream. Or was it? Carroll never says 'it was just a dream.' He says she WOKE UP. There's a difference.",
+            "zh": "爱丽丝醒了，头靠在姐姐腿上，在河边。枯叶落在她脸上——那些就是纸牌。姐姐在帮她拂掉。整件事是一场梦。还是不是？卡罗尔从来没说“只是一场梦。”他说她醒了。这有区别。",
+            "es": "Alice despierta en la orilla del río con la cabeza en el regazo de su hermana. Hojas secas caen en su cara — esas eran las cartas. Su hermana las está quitando. Todo fue un sueño. ¿O no? Carroll nunca dice 'solo fue un sueño.' Dice que DESPERTÓ. Hay una diferencia."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s2.webp",
+          "text": {
+            "en": "Alice tells her sister all about her adventure — the White Rabbit, the Cheshire Cat, the Mad Hatter, the Queen. She's breathless, excited, tumbling over her own words. And her sister listens. Really listens. And then Alice runs off to tea, because she's seven and it's teatime and she's hungry.",
+            "zh": "爱丽丝把她的冒险全告诉了姐姐——白兔、柴郡猫、疯帽匠、王后。她上气不接下气、兴奋得语无伦次。她姐姐在听。真的在听。然后爱丽丝跑去喝茶了，因为她七岁、到了喝茶时间、而且她饿了。",
+            "es": "Alice le cuenta a su hermana toda su aventura — el Conejo Blanco, el Gato de Cheshire, el Sombrerero Loco, la Reina. Está sin aliento, emocionada, tropezando con sus propias palabras. Y su hermana escucha. Realmente escucha. Y luego Alice sale corriendo a tomar el té, porque tiene siete años, es hora del té y tiene hambre."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s3.webp",
+          "text": {
+            "en": "But then Carroll does something INCREDIBLE. He stays with the sister. After Alice leaves, the sister sits there in the sunset and closes her eyes and starts dreaming too. She imagines everything Alice described. The white rabbit pattering past. The teacups clinking. The Queen's distant shrieks.",
+            "zh": "但然后卡罗尔做了一件不可思议的事。他留在了姐姐身边。爱丽丝离开后，姐姐坐在夕阳下，闭上眼睛，也开始做梦了。她想象了爱丽丝描述的一切。白兔跑过的碎步声。茶杯碰撞的叮当声。远处王后的尖叫。",
+            "es": "Pero entonces Carroll hace algo INCREÍBLE. Se queda con la hermana. Después de que Alice se va, la hermana se queda sentada al atardecer, cierra los ojos y empieza a soñar también. Imagina todo lo que Alice describió. El conejo blanco pasando corriendo. Las tazas de té tintineando. Los gritos distantes de la Reina."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s4.webp",
+          "text": {
+            "en": "The sister knows it's not real. She knows when she opens her eyes, the grass will just be grass and the wind will just be wind. But for a moment — for one beautiful, borrowed moment — she's in Wonderland too. And that's what stories DO. They let you visit places that aren't real and feel things that are.",
+            "zh": "姐姐知道这不是真的。她知道睁开眼睛的时候，草就只是草，风就只是风。但有那么一刻——一个美丽的、借来的瞬间——她也在仙境里了。这就是故事的力量。它让你去到不真实的地方，却感受到真实的东西。",
+            "es": "La hermana sabe que no es real. Sabe que cuando abra los ojos, el pasto será solo pasto y el viento será solo viento. Pero por un momento — por un hermoso momento prestado — ella también está en las Maravillas. Y eso es lo que HACEN las historias. Te dejan visitar lugares que no son reales y sentir cosas que sí lo son."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s5.webp",
+          "text": {
+            "en": "The sister thinks about Alice growing up. She imagines her as a woman, still with those bright, eager eyes. Still telling stories to children. Still keeping that 'simple and loving heart' of childhood. And I'm NOT crying, you're crying. Carroll just punched me right in the feelings with zero warning.",
+            "zh": "姐姐想着爱丽丝长大的样子。她想象她成为一个女人，还是有着那双明亮、热切的眼睛。还在给孩子们讲故事。还保留着童年那颗“简单而充满爱的心”。我没有哭，你在哭。卡罗尔毫无预警地一拳打在我的感情上。",
+            "es": "La hermana piensa en Alice creciendo. La imagina como mujer, todavía con esos ojos brillantes y ansiosos. Todavía contando historias a los niños. Todavía manteniendo ese 'corazón simple y amoroso' de la infancia. Y NO estoy llorando, tú estás llorando. Carroll me acaba de dar un puñetazo en los sentimientos sin aviso."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s6.webp",
+          "text": {
+            "en": "Here's what wrecks me: Carroll wrote this for a real little girl named Alice Liddell. He told her the story on a boat trip and she asked him to write it down. So when the sister imagines Alice growing up — Carroll is imagining the REAL Alice growing up. He's already mourning a childhood that hasn't ended yet.",
+            "zh": "最让我崩溃的是：卡罗尔是为一个叫爱丽丝·利德尔的真实女孩写的这个故事。他在一次划船旅行中给她讲了这个故事，她请他写下来。所以当姐姐想象爱丽丝长大——卡罗尔是在想象真正的爱丽丝长大。他已经在哀悼一个还没结束的童年了。",
+            "es": "Lo que me destruye es esto: Carroll escribió esto para una niña real llamada Alice Liddell. Le contó la historia en un paseo en bote y ella le pidió que la escribiera. Entonces cuando la hermana imagina a Alice creciendo — Carroll está imaginando a la Alice REAL creciendo. Ya está lamentando una infancia que aún no ha terminado."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s7.webp",
+          "text": {
+            "en": "The whole book is about identity. Who are you? Are you the same person you were this morning? Alice keeps changing size and forgetting poems and getting lost and finding herself. She walks into Wonderland as a bored girl and walks out as someone who can look at a Queen and say 'you're nothing.'",
+            "zh": "整本书都是关于身份认同的。你是谁？你还是今天早上的那个人吗？爱丽丝一直在变大变小、忘记诗句、迷路又找到自己。她走进仙境时是一个无聊的女孩，走出来时是一个能看着王后说“你什么都不是”的人。",
+            "es": "Todo el libro es sobre identidad. ¿Quién eres? ¿Eres la misma persona que eras esta mañana? Alice sigue cambiando de tamaño, olvidando poemas, perdiéndose y encontrándose. Entra a las Maravillas como una niña aburrida y sale como alguien que puede mirar a una Reina y decir 'no eres nada.'"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s8.webp",
+          "text": {
+            "en": "Wonderland isn't a magical kingdom. It's a nightmare dressed as a children's story. Nothing works, nobody helps, every authority figure is either cruel or useless, and the only way out is to stop believing in it. Alice doesn't defeat Wonderland with a sword or a spell. She defeats it by growing up.",
+            "zh": "仙境不是一个魔法王国。它是一个伪装成童话的噩梦。什么都不管用，没人帮忙，每个权威人物要么残忍要么没用，唯一的出路是停止相信它。爱丽丝不是用剑或魔法打败仙境的。她是通过长大打败它的。",
+            "es": "Las Maravillas no son un reino mágico. Es una pesadilla vestida de cuento infantil. Nada funciona, nadie ayuda, cada figura de autoridad es cruel o inútil, y la única salida es dejar de creer en ello. Alice no derrota a las Maravillas con una espada ni un hechizo. La derrota creciendo."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s9.webp",
+          "text": {
+            "en": "But here's the paradox — growing up means LEAVING Wonderland. And Wonderland, for all its madness, is also wonder. It's curiosity and impossibility and talking cats who disappear. Growing up saves you but it also costs you. You can't keep Wonderland AND be big enough to stand up to the Queen.",
+            "zh": "但悖论在这里——长大意味着离开仙境。而仙境，尽管充满疯狂，也是奇迹。它是好奇心、是不可能、是会消失的会说话的猫。长大拯救了你但也让你失去了一些东西。你不能既保留仙境又大到能反抗王后。",
+            "es": "Pero aquí está la paradoja — crecer significa DEJAR las Maravillas. Y las Maravillas, con toda su locura, también son maravilla. Es curiosidad e imposibilidad y gatos parlantes que desaparecen. Crecer te salva pero también te cuesta. No puedes quedarte con las Maravillas Y ser lo suficientemente grande para enfrentar a la Reina."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s10.webp",
+          "text": {
+            "en": "And that's why this book has lasted 160 years. Because every single person who reads it recognizes that feeling — the world doesn't make sense, nobody gives you a manual, you have to figure out who you are while everything keeps changing around you. Alice isn't just a character. Alice is ALL of us.",
+            "zh": "这就是为什么这本书留存了160年。因为每一个读它的人都能认出那种感觉——世界没有道理，没人给你说明书，你必须在一切都在变化的时候搞清楚自己是谁。爱丽丝不只是一个角色。爱丽丝是我们所有人。",
+            "es": "Y por eso este libro ha durado 160 años. Porque cada persona que lo lee reconoce esa sensación — el mundo no tiene sentido, nadie te da un manual, tienes que descubrir quién eres mientras todo sigue cambiando a tu alrededor. Alice no es solo un personaje. Alice somos TODOS nosotros."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/alice-in-wonderland/art/ch8-s11.webp",
+          "text": {
+            "en": "So read this book. Not because it's a classic. Not because some teacher told you to. Read it because a mathematician wrote the most illogical story ever told, because a seven-year-old girl stares down a queen, because somewhere in all the madness is the truest thing ever written about what it means to grow up. Curiouser and curiouser.",
+            "zh": "所以去读这本书。不是因为它是经典。不是因为哪个老师让你读。读它是因为一个数学家写了有史以来最不合逻辑的故事，因为一个七岁小女孩怒视了一个王后，因为在所有疯狂之中藏着关于成长最真实的话。越来越奇怪了。",
+            "es": "Así que lean este libro. No porque sea un clásico. No porque algún profesor se los mandó. Léanlo porque un matemático escribió la historia más ilógica jamás contada, porque una niña de siete años le planta cara a una reina, porque en algún lugar entre toda la locura está lo más verdadero que se ha escrito sobre lo que significa crecer. Curioser y curioser."
+          }
+        }
+      ]
+    }
+  ]
+}

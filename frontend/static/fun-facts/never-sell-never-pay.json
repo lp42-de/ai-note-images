@@ -1,0 +1,353 @@
+{
+  "slug": "never-sell-never-pay",
+  "title": {
+    "en": "The Hack That Runs the World",
+    "es": "El Truco Que Mueve el Mundo"
+  },
+  "languages": [
+    "en",
+    "es"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "The Hack That Runs the World",
+        "es": "El Truco Que Mueve el Mundo"
+      },
+      "stats": [
+        {
+          "value": "$8.5T",
+          "label": {
+            "en": "Unrealized billionaire gains",
+            "es": "Ganancias de multimillonarios sin cobrar"
+          },
+          "color": "#d4a040"
+        },
+        {
+          "value": "236",
+          "label": {
+            "en": "Years of US debt rolling",
+            "es": "Años de deuda rodante en EE.UU."
+          },
+          "color": "#2a7a6a"
+        },
+        {
+          "value": "$0",
+          "label": {
+            "en": "Tax on gains you don't sell",
+            "es": "Impuesto si no vendes"
+          },
+          "color": "#f85149"
+        }
+      ],
+      "bridge": {
+        "en": "The richest people on Earth almost never sell anything. Here's why.",
+        "es": "Las personas más ricas del planeta casi nunca venden nada. Aquí te explico por qué."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s1-gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#e8c050\"/><stop offset=\"100%\" stop-color=\"#d4a040\"/></linearGradient><linearGradient id=\"s1-teal\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#3a9a88\"/><stop offset=\"100%\" stop-color=\"#2a7a6a\"/></linearGradient></defs><rect x=\"250\" y=\"120\" width=\"300\" height=\"190\" rx=\"18\" fill=\"url(#s1-gold)\" opacity=\"0.95\"/><rect x=\"250\" y=\"120\" width=\"300\" height=\"190\" rx=\"18\" fill=\"none\" stroke=\"#b8860b\" stroke-width=\"2\"/><rect x=\"270\" y=\"205\" width=\"55\" height=\"38\" rx=\"5\" fill=\"#b8860b\" opacity=\"0.6\"/><line x1=\"270\" y1=\"160\" x2=\"530\" y2=\"160\" stroke=\"#b8860b\" stroke-width=\"1.5\" opacity=\"0.4\"/><line x1=\"270\" y1=\"175\" x2=\"430\" y2=\"175\" stroke=\"#b8860b\" stroke-width=\"1\" opacity=\"0.3\"/><circle cx=\"510\" cy=\"280\" r=\"22\" fill=\"none\" stroke=\"#b8860b\" stroke-width=\"1.5\" opacity=\"0.5\"/><text x=\"400\" y=\"370\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"22\" fill=\"#3a3028\" opacity=\"0.8\">BUY · BORROW · NEVER PAY</text><text x=\"400\" y=\"400\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.5\">The strategy billionaires and countries share</text><text x=\"180\" y=\"200\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#2a7a6a\" opacity=\"0.7\">Personal</text><path d=\"M185 200 L245 215\" stroke=\"#2a7a6a\" stroke-width=\"1\" opacity=\"0.4\" fill=\"none\"/><text x=\"620\" y=\"200\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#2a7a6a\" opacity=\"0.7\">Sovereign</text><path d=\"M615 200 L555 215\" stroke=\"#2a7a6a\" stroke-width=\"1\" opacity=\"0.4\" fill=\"none\"/></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s1-gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#e8c050\"/><stop offset=\"100%\" stop-color=\"#d4a040\"/></linearGradient><linearGradient id=\"s1-teal\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#3a9a88\"/><stop offset=\"100%\" stop-color=\"#2a7a6a\"/></linearGradient></defs><rect x=\"250\" y=\"120\" width=\"300\" height=\"190\" rx=\"18\" fill=\"url(#s1-gold)\" opacity=\"0.95\"/><rect x=\"250\" y=\"120\" width=\"300\" height=\"190\" rx=\"18\" fill=\"none\" stroke=\"#b8860b\" stroke-width=\"2\"/><rect x=\"270\" y=\"205\" width=\"55\" height=\"38\" rx=\"5\" fill=\"#b8860b\" opacity=\"0.6\"/><line x1=\"270\" y1=\"160\" x2=\"530\" y2=\"160\" stroke=\"#b8860b\" stroke-width=\"1.5\" opacity=\"0.4\"/><line x1=\"270\" y1=\"175\" x2=\"430\" y2=\"175\" stroke=\"#b8860b\" stroke-width=\"1\" opacity=\"0.3\"/><circle cx=\"510\" cy=\"280\" r=\"22\" fill=\"none\" stroke=\"#b8860b\" stroke-width=\"1.5\" opacity=\"0.5\"/><text x=\"400\" y=\"370\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"22\" fill=\"#3a3028\" opacity=\"0.8\">COMPRA · PIDE PRESTADO · NUNCA PAGUES</text><text x=\"400\" y=\"400\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.5\">La estrategia que comparten multimillonarios y países</text><text x=\"180\" y=\"200\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#2a7a6a\" opacity=\"0.7\">Personal</text><path d=\"M185 200 L245 215\" stroke=\"#2a7a6a\" stroke-width=\"1\" opacity=\"0.4\" fill=\"none\"/><text x=\"620\" y=\"200\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#2a7a6a\" opacity=\"0.7\">Soberano</text><path d=\"M615 200 L555 215\" stroke=\"#2a7a6a\" stroke-width=\"1\" opacity=\"0.4\" fill=\"none\"/></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Buy Everything, Sell Nothing",
+        "es": "Compra Todo, No Vendas Nada"
+      },
+      "body": {
+        "en": "Here's the first rule: never sell. When you sell a stock, you owe capital gains tax — up to 23.8% of your profit. So the ultra-rich just... don't sell. A stock that goes from $1 to a million? Taxes owed: zero.\n\nAmerica's wealthiest families are sitting on trillions in gains that have never been taxed. The trick is embarrassingly simple.",
+        "es": "La primera regla: nunca vendas. Cuando vendes una acción, hacienda te cobra impuestos sobre la ganancia — hasta un 23.8%. Entonces los ultra-ricos simplemente... no venden. ¿Una acción que sube de $1 a un millón? Impuestos: cero.\n\nLas familias más ricas de EE.UU. tienen billones en ganancias que nunca han pagado impuestos. El truco es ridículamente simple."
+      },
+      "quote": {
+        "en": "You only pay tax when you sell. So the richest people on Earth just... don't.",
+        "es": "Solo pagas impuestos cuando vendes. Así que los más ricos del planeta simplemente... no venden."
+      },
+      "attribution": {
+        "en": "",
+        "es": ""
+      },
+      "bridge": {
+        "en": "But if you never sell... how do you actually pay for things?",
+        "es": "Pero si nunca vendes... ¿cómo pagas tus cosas?"
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s2-up\" x1=\"0\" y1=\"1\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#2a7a6a\" stop-opacity=\"0.3\"/><stop offset=\"100%\" stop-color=\"#d4a040\" stop-opacity=\"0.8\"/></linearGradient></defs><path d=\"M80 400 L200 350 L300 370 L400 250 L500 200 L600 120 L720 80\" stroke=\"url(#s2-up)\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"720\" cy=\"80\" r=\"8\" fill=\"#d4a040\"/><text x=\"720\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#d4a040\">$200B+</text><text x=\"80\" y=\"420\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.6\">2010</text><text x=\"720\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.6\">2026</text><rect x=\"400\" y=\"300\" width=\"280\" height=\"80\" rx=\"8\" fill=\"#f85149\" opacity=\"0.12\"/><text x=\"540\" y=\"330\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f85149\" font-weight=\"bold\">TAX IF YOU SELL: 20-37%</text><text x=\"540\" y=\"358\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#f85149\" font-weight=\"bold\">TAX IF YOU DON'T: $0</text><rect x=\"100\" y=\"130\" width=\"200\" height=\"55\" rx=\"6\" fill=\"#d4a040\" opacity=\"0.15\"/><text x=\"200\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.7\">$8.5T unrealized gains</text><text x=\"200\" y=\"173\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Never taxed</text><text x=\"400\" y=\"470\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.5\">Rule #1: Never sell</text></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s2-up\" x1=\"0\" y1=\"1\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#2a7a6a\" stop-opacity=\"0.3\"/><stop offset=\"100%\" stop-color=\"#d4a040\" stop-opacity=\"0.8\"/></linearGradient></defs><path d=\"M80 400 L200 350 L300 370 L400 250 L500 200 L600 120 L720 80\" stroke=\"url(#s2-up)\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"720\" cy=\"80\" r=\"8\" fill=\"#d4a040\"/><text x=\"720\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#d4a040\">$200B+</text><text x=\"80\" y=\"420\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.6\">2010</text><text x=\"720\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.6\">2026</text><rect x=\"400\" y=\"300\" width=\"280\" height=\"80\" rx=\"8\" fill=\"#f85149\" opacity=\"0.12\"/><text x=\"540\" y=\"330\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#f85149\" font-weight=\"bold\">SI VENDES: 20-37%</text><text x=\"540\" y=\"358\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#f85149\" font-weight=\"bold\">SI NO VENDES: $0</text><rect x=\"100\" y=\"130\" width=\"200\" height=\"55\" rx=\"6\" fill=\"#d4a040\" opacity=\"0.15\"/><text x=\"200\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.7\">$8.5B sin cobrar</text><text x=\"200\" y=\"173\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Nunca pagaron impuestos</text><text x=\"400\" y=\"470\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.5\">Regla #1: Nunca vendas</text></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Live on Borrowed Money",
+        "es": "Vive de Dinero Prestado"
+      },
+      "body": {
+        "en": "If you can't sell, how do you buy a yacht? You borrow. Banks will lend against your stocks — basically a credit card backed by your portfolio instead of a salary. A billionaire borrows $100 million at 4-5% interest. That's $5 million a year to access $100 million tax-free.\n\nWhy? Loan proceeds aren't income. The IRS can't tax what you borrowed.",
+        "es": "Si no puedes vender, ¿cómo compras un yate? Pides prestado. Los bancos te prestan usando tus acciones como garantía — básicamente una tarjeta de crédito respaldada por tu portafolio. Un multimillonario pide $100 millones al 4-5% de interés. Son $5 millones al año para usar $100 millones libres de impuestos.\n\n¿Por qué funciona? Lo que pides prestado no cuenta como ingreso. Hacienda no puede cobrar impuestos sobre un préstamo."
+      },
+      "quote": {
+        "en": "Loan proceeds aren't income. That's the whole trick.",
+        "es": "Un préstamo no es ingreso. Ese es todo el truco."
+      },
+      "attribution": {
+        "en": "",
+        "es": ""
+      },
+      "bridge": {
+        "en": "It gets better. There's a third step — and it's the wildest one.",
+        "es": "Espera, que se pone mejor. Hay un tercer paso — y es el más increíble."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s3-gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#e8c050\"/><stop offset=\"100%\" stop-color=\"#d4a040\"/></linearGradient></defs><rect x=\"80\" y=\"150\" width=\"180\" height=\"200\" rx=\"10\" fill=\"#d4a040\" opacity=\"0.2\" stroke=\"#d4a040\" stroke-width=\"1.5\"/><text x=\"170\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#d4a040\" font-weight=\"bold\">YOUR STOCKS</text><text x=\"170\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#d4a040\" font-weight=\"bold\">$10B</text><text x=\"170\" y=\"240\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Collateral (never sold)</text><path d=\"M265 250 L340 250\" stroke=\"#2a7a6a\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arrow)\"/><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#2a7a6a\"/></marker></defs><rect x=\"345\" y=\"180\" width=\"130\" height=\"140\" rx=\"8\" fill=\"#2a7a6a\" opacity=\"0.15\" stroke=\"#2a7a6a\" stroke-width=\"1.5\"/><text x=\"410\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#2a7a6a\" font-weight=\"bold\">BANK</text><text x=\"410\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#2a7a6a\">SBLOC</text><text x=\"410\" y=\"255\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">4-5% interest</text><text x=\"410\" y=\"300\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.4\">Securities-Backed</text><text x=\"410\" y=\"312\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.4\">Line of Credit</text><path d=\"M480 250 L555 250\" stroke=\"#d4a040\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arrow2)\"/><defs><marker id=\"arrow2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#d4a040\"/></marker></defs><rect x=\"560\" y=\"150\" width=\"180\" height=\"200\" rx=\"10\" fill=\"#d4a040\" opacity=\"0.12\" stroke=\"#d4a040\" stroke-width=\"1.5\" stroke-dasharray=\"6 3\"/><text x=\"650\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#d4a040\" font-weight=\"bold\">CASH OUT</text><text x=\"650\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#d4a040\" font-weight=\"bold\">$100M</text><text x=\"650\" y=\"245\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Tax-free</text><text x=\"650\" y=\"265\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">(loans ≠ income)</text><rect x=\"200\" y=\"400\" width=\"400\" height=\"50\" rx=\"6\" fill=\"#f85149\" opacity=\"0.1\"/><text x=\"400\" y=\"430\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\">IRS sees: $0 taxable income</text></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s3-gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#e8c050\"/><stop offset=\"100%\" stop-color=\"#d4a040\"/></linearGradient></defs><rect x=\"80\" y=\"150\" width=\"180\" height=\"200\" rx=\"10\" fill=\"#d4a040\" opacity=\"0.2\" stroke=\"#d4a040\" stroke-width=\"1.5\"/><text x=\"170\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#d4a040\" font-weight=\"bold\">TUS ACCIONES</text><text x=\"170\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#d4a040\" font-weight=\"bold\">$10B</text><text x=\"170\" y=\"240\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Garantía (nunca vendidas)</text><path d=\"M265 250 L340 250\" stroke=\"#2a7a6a\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arrow)\"/><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#2a7a6a\"/></marker></defs><rect x=\"345\" y=\"180\" width=\"130\" height=\"140\" rx=\"8\" fill=\"#2a7a6a\" opacity=\"0.15\" stroke=\"#2a7a6a\" stroke-width=\"1.5\"/><text x=\"410\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#2a7a6a\" font-weight=\"bold\">BANCO</text><text x=\"410\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#2a7a6a\">SBLOC</text><text x=\"410\" y=\"255\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">4-5% interés</text><text x=\"410\" y=\"300\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.4\">Línea de Crédito</text><text x=\"410\" y=\"312\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.4\">con Garantía</text><path d=\"M480 250 L555 250\" stroke=\"#d4a040\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arrow2)\"/><defs><marker id=\"arrow2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#d4a040\"/></marker></defs><rect x=\"560\" y=\"150\" width=\"180\" height=\"200\" rx=\"10\" fill=\"#d4a040\" opacity=\"0.12\" stroke=\"#d4a040\" stroke-width=\"1.5\" stroke-dasharray=\"6 3\"/><text x=\"650\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#d4a040\" font-weight=\"bold\">EFECTIVO</text><text x=\"650\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#d4a040\" font-weight=\"bold\">$100M</text><text x=\"650\" y=\"245\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Libre de impuestos</text><text x=\"650\" y=\"265\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">(préstamo ≠ ingreso)</text><rect x=\"200\" y=\"400\" width=\"400\" height=\"50\" rx=\"6\" fill=\"#f85149\" opacity=\"0.1\"/><text x=\"400\" y=\"430\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\">Hacienda ve: $0 en ingresos gravables</text></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Magic Trick at Death",
+        "es": "El Truco Mágico al Morir"
+      },
+      "body": {
+        "en": "When you die, something called \"stepped-up basis\" kicks in. Your heirs inherit assets at current value — not what you paid. A stock bought at $1, now worth $1,000? Kids inherit at $1,000. The $999 gain vanishes. Never taxed.\n\nThe full play: buy, borrow to live, die. Tax bill disappears. Heirs start the cycle again. It's not a loophole — it's the law.",
+        "es": "Cuando mueres, hay una regla que se llama \"ajuste de base\" (stepped-up basis). Tus herederos reciben todo al valor actual — no al que tú pagaste. ¿Una acción comprada a $1 que ahora vale $1,000? Tus hijos la heredan a $1,000. La ganancia de $999 desaparece. Sin impuestos. Nunca.\n\nLa jugada completa: compra, pide prestado para vivir, muere. La cuenta de impuestos desaparece. Los herederos repiten el ciclo. No es un error en la ley — es la ley."
+      },
+      "quote": {
+        "en": "Buy, Borrow, Die isn't a glitch in the tax code. It IS the tax code.",
+        "es": "Compra, Pide Prestado, Muere no es un error del sistema fiscal. ES el sistema fiscal."
+      },
+      "attribution": {
+        "en": "Prof. Edward McCaffery, USC",
+        "es": "Prof. Edward McCaffery, USC"
+      },
+      "bridge": {
+        "en": "Here's the thing: this isn't just for billionaires.",
+        "es": "Fíjate: esto no es solo para multimillonarios."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s4-fade\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#d4a040\" stop-opacity=\"0.6\"/><stop offset=\"100%\" stop-color=\"#d4a040\" stop-opacity=\"0.05\"/></linearGradient></defs><text x=\"130\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.6\">YOU BUY AT</text><text x=\"130\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a7a6a\" font-weight=\"bold\">$1</text><path d=\"M220 120 L350 120\" stroke=\"#3a3028\" stroke-width=\"1.5\" opacity=\"0.3\" stroke-dasharray=\"6 3\"/><text x=\"400\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.5\">VALUE GROWS TO</text><text x=\"400\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"52\" fill=\"#d4a040\" font-weight=\"bold\">$1,000</text><text x=\"400\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.5\">unrealized gain: $999</text><path d=\"M400 190 L400 240\" stroke=\"#3a3028\" stroke-width=\"1.5\" opacity=\"0.3\"/><text x=\"400\" y=\"270\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">⟡ stepped-up basis ⟡</text><path d=\"M400 285 L400 320\" stroke=\"#3a3028\" stroke-width=\"1.5\" opacity=\"0.3\"/><text x=\"400\" y=\"350\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.6\">HEIRS INHERIT AT</text><text x=\"400\" y=\"390\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a7a6a\" font-weight=\"bold\">$1,000</text><rect x=\"280\" y=\"410\" width=\"240\" height=\"40\" rx=\"6\" fill=\"#f85149\" opacity=\"0.12\"/><text x=\"400\" y=\"436\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#f85149\" font-weight=\"bold\">Tax on $999 gain: $0</text><text x=\"670\" y=\"436\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.4\">IRC §1014</text></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s4-fade\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#d4a040\" stop-opacity=\"0.6\"/><stop offset=\"100%\" stop-color=\"#d4a040\" stop-opacity=\"0.05\"/></linearGradient></defs><text x=\"130\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.6\">COMPRAS A</text><text x=\"130\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a7a6a\" font-weight=\"bold\">$1</text><path d=\"M220 120 L350 120\" stroke=\"#3a3028\" stroke-width=\"1.5\" opacity=\"0.3\" stroke-dasharray=\"6 3\"/><text x=\"400\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.5\">EL VALOR SUBE A</text><text x=\"400\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"52\" fill=\"#d4a040\" font-weight=\"bold\">$1,000</text><text x=\"400\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.5\">ganancia sin cobrar: $999</text><path d=\"M400 190 L400 240\" stroke=\"#3a3028\" stroke-width=\"1.5\" opacity=\"0.3\"/><text x=\"400\" y=\"270\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"16\" fill=\"#3a3028\" opacity=\"0.7\">⟡ ajuste de base ⟡</text><path d=\"M400 285 L400 320\" stroke=\"#3a3028\" stroke-width=\"1.5\" opacity=\"0.3\"/><text x=\"400\" y=\"350\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.6\">LOS HEREDEROS RECIBEN A</text><text x=\"400\" y=\"390\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a7a6a\" font-weight=\"bold\">$1,000</text><rect x=\"280\" y=\"410\" width=\"240\" height=\"40\" rx=\"6\" fill=\"#f85149\" opacity=\"0.12\"/><text x=\"400\" y=\"436\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#f85149\" font-weight=\"bold\">Impuesto: $0</text><text x=\"670\" y=\"436\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.4\">IRC §1014</text></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Countries Do the Exact Same Thing",
+        "es": "Los Países Hacen Exactamente lo Mismo"
+      },
+      "body": {
+        "en": "Nations run the same play. They BORROW by selling bonds (government IOUs). They BUY infrastructure, military, schools. And the \"die\" phase? Perpetual rollover — when a bond matures, they issue a new one to replace it.\n\nThe US has been rolling since Hamilton in 1790. Japan owes over 230% of its annual output. The UK has rolled for 332 years — through world wars and the fall of an empire.",
+        "es": "Los países hacen la misma jugada. PIDEN PRESTADO vendiendo bonos (pagarés del gobierno). COMPRAN infraestructura, ejércitos, escuelas. ¿Y la fase de \"morir\"? Renovación perpetua — cuando un bono vence, emiten uno nuevo para reemplazarlo.\n\nEE.UU. lleva así desde Hamilton en 1790. Japón debe más del 230% de su producción anual. Reino Unido lleva 332 años — a través de guerras mundiales y la caída de un imperio."
+      },
+      "quote": {
+        "en": "Sovereign debt isn't really 'debt' in the household sense. It's closer to equity in a company that never closes.",
+        "es": "La deuda de un país no es realmente 'deuda' como la de tu casa. Es más como acciones de una empresa que nunca cierra."
+      },
+      "attribution": {
+        "en": "",
+        "es": ""
+      },
+      "bridge": {
+        "en": "One president actually tried to end the cycle.",
+        "es": "Un presidente intentó romper el ciclo."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">PERSONAL BBD</text><rect x=\"100\" y=\"80\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#d4a040\" opacity=\"0.15\" stroke=\"#d4a040\" stroke-width=\"1\"/><text x=\"180\" y=\"115\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#d4a040\" font-weight=\"bold\">BUY stocks</text><path d=\"M265 110 L310 110\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.4\" marker-end=\"url(#a5)\"/><defs><marker id=\"a5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#3a3028\" opacity=\"0.4\"/></marker></defs><rect x=\"315\" y=\"80\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#2a7a6a\" opacity=\"0.15\" stroke=\"#2a7a6a\" stroke-width=\"1\"/><text x=\"400\" y=\"115\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#2a7a6a\" font-weight=\"bold\">BORROW against</text><path d=\"M490 110 L535 110\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.4\" marker-end=\"url(#a5)\"/><rect x=\"540\" y=\"80\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#f85149\" opacity=\"0.1\" stroke=\"#f85149\" stroke-width=\"1\"/><text x=\"620\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\" font-weight=\"bold\">DIE</text><text x=\"620\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">step-up erases tax</text><path d=\"M400 170 L400 210\" stroke=\"#3a3028\" stroke-width=\"1\" stroke-dasharray=\"4 3\" opacity=\"0.3\"/><text x=\"400\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">same structure, bigger scale</text><path d=\"M400 240 L400 270\" stroke=\"#3a3028\" stroke-width=\"1\" stroke-dasharray=\"4 3\" opacity=\"0.3\"/><text x=\"400\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">SOVEREIGN BBD</text><rect x=\"100\" y=\"310\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#d4a040\" opacity=\"0.15\" stroke=\"#d4a040\" stroke-width=\"1\"/><text x=\"180\" y=\"335\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#d4a040\" font-weight=\"bold\">BUY infra,</text><text x=\"180\" y=\"352\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#d4a040\" font-weight=\"bold\">military, schools</text><path d=\"M265 340 L310 340\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.4\" marker-end=\"url(#a5)\"/><rect x=\"315\" y=\"310\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#2a7a6a\" opacity=\"0.15\" stroke=\"#2a7a6a\" stroke-width=\"1\"/><text x=\"400\" y=\"335\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#2a7a6a\" font-weight=\"bold\">BORROW bonds</text><text x=\"400\" y=\"355\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">300 auctions/yr (US)</text><path d=\"M490 340 L535 340\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.4\" marker-end=\"url(#a5)\"/><rect x=\"540\" y=\"310\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#2a7a6a\" opacity=\"0.1\" stroke=\"#2a7a6a\" stroke-width=\"1\"/><text x=\"620\" y=\"335\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#2a7a6a\" font-weight=\"bold\">ROLLOVER</text><text x=\"620\" y=\"355\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">never pay off — refinance</text><path d=\"M620 375 C620 410 540 410 540 375\" stroke=\"#2a7a6a\" stroke-width=\"1\" stroke-dasharray=\"4 2\" opacity=\"0.4\" fill=\"none\" marker-end=\"url(#a5)\"/><text x=\"140\" y=\"430\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">US: 236 years</text><text x=\"350\" y=\"430\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">UK: 332 years</text><text x=\"560\" y=\"430\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Japan: 230% debt/GDP</text></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">CPM PERSONAL</text><rect x=\"100\" y=\"80\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#d4a040\" opacity=\"0.15\" stroke=\"#d4a040\" stroke-width=\"1\"/><text x=\"180\" y=\"115\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#d4a040\" font-weight=\"bold\">COMPRA acciones</text><path d=\"M265 110 L310 110\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.4\" marker-end=\"url(#a5)\"/><defs><marker id=\"a5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#3a3028\" opacity=\"0.4\"/></marker></defs><rect x=\"315\" y=\"80\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#2a7a6a\" opacity=\"0.15\" stroke=\"#2a7a6a\" stroke-width=\"1\"/><text x=\"400\" y=\"115\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#2a7a6a\" font-weight=\"bold\">PIDE PRESTADO</text><path d=\"M490 110 L535 110\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.4\" marker-end=\"url(#a5)\"/><rect x=\"540\" y=\"80\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#f85149\" opacity=\"0.1\" stroke=\"#f85149\" stroke-width=\"1\"/><text x=\"620\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\" font-weight=\"bold\">MUERE</text><text x=\"620\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">el ajuste borra impuestos</text><path d=\"M400 170 L400 210\" stroke=\"#3a3028\" stroke-width=\"1\" stroke-dasharray=\"4 3\" opacity=\"0.3\"/><text x=\"400\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">misma estructura, mayor escala</text><path d=\"M400 240 L400 270\" stroke=\"#3a3028\" stroke-width=\"1\" stroke-dasharray=\"4 3\" opacity=\"0.3\"/><text x=\"400\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">CPM SOBERANO</text><rect x=\"100\" y=\"310\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#d4a040\" opacity=\"0.15\" stroke=\"#d4a040\" stroke-width=\"1\"/><text x=\"180\" y=\"335\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#d4a040\" font-weight=\"bold\">COMPRA infra,</text><text x=\"180\" y=\"352\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#d4a040\" font-weight=\"bold\">ejército, escuelas</text><path d=\"M265 340 L310 340\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.4\" marker-end=\"url(#a5)\"/><rect x=\"315\" y=\"310\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#2a7a6a\" opacity=\"0.15\" stroke=\"#2a7a6a\" stroke-width=\"1\"/><text x=\"400\" y=\"335\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#2a7a6a\" font-weight=\"bold\">PIDE PRESTADO bonos</text><text x=\"400\" y=\"355\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">300 subastas/año (EE.UU.)</text><path d=\"M490 340 L535 340\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.4\" marker-end=\"url(#a5)\"/><rect x=\"540\" y=\"310\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#2a7a6a\" opacity=\"0.1\" stroke=\"#2a7a6a\" stroke-width=\"1\"/><text x=\"620\" y=\"335\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#2a7a6a\" font-weight=\"bold\">RENOVACIÓN</text><text x=\"620\" y=\"355\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">nunca pagar — refinanciar</text><path d=\"M620 375 C620 410 540 410 540 375\" stroke=\"#2a7a6a\" stroke-width=\"1\" stroke-dasharray=\"4 2\" opacity=\"0.4\" fill=\"none\" marker-end=\"url(#a5)\"/><text x=\"140\" y=\"430\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">EE.UU.: 236 años</text><text x=\"350\" y=\"430\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">R. Unido: 332 años</text><text x=\"560\" y=\"430\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Japón: 230% deuda/PIB</text></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The Rollover That Never Stops",
+        "es": "La Renovación Que Nunca Para"
+      },
+      "body": {
+        "en": "In 1835, Andrew Jackson did something no leader has done before or since: paid off the entire US debt. Every cent. Zero dollars owed.\n\nTwo years later came the Panic of 1837 — one of America's worst economic crashes. Turns out an economy needs promises flowing through it. Zero debt wasn't freedom. It was suffocation. Nobody's tried it since.",
+        "es": "En 1835, el presidente Andrew Jackson hizo algo que ningún líder ha hecho antes ni después: pagó toda la deuda de EE.UU. Cada centavo. Cero dólares.\n\nDos años después llegó el Pánico de 1837 — una de las peores crisis económicas de la historia. Resulta que una economía necesita promesas circulando. Deuda cero no era libertad. Era asfixia. Nadie lo ha vuelto a intentar."
+      },
+      "quote": {
+        "en": "Andrew Jackson paid off every penny of US debt. Two years later, the economy crashed.",
+        "es": "Andrew Jackson pagó hasta el último centavo de deuda de EE.UU. Dos años después, la economía colapsó."
+      },
+      "attribution": {
+        "en": "",
+        "es": ""
+      },
+      "bridge": {
+        "en": "But the trick only works if people trust you. And trust has a price.",
+        "es": "Pero el truco solo funciona si la gente confía en ti. Y la confianza tiene un precio."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M80 120 L200 140 L300 100 L400 130 L500 90 L580 160 L600 400\" stroke=\"#2a7a6a\" stroke-width=\"2.5\" fill=\"none\" opacity=\"0.7\"/><circle cx=\"600\" cy=\"400\" r=\"10\" fill=\"#f85149\" opacity=\"0.8\"/><text x=\"600\" y=\"430\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\" font-weight=\"bold\">$0</text><text x=\"600\" y=\"448\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Jan 1835</text><path d=\"M600 400 L620 180 L650 420 L700 300 L750 280\" stroke=\"#f85149\" stroke-width=\"2\" fill=\"none\" opacity=\"0.6\"/><text x=\"700\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#f85149\">PANIC OF 1837</text><text x=\"80\" y=\"105\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">1790</text><text x=\"300\" y=\"85\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.4\">Hamilton starts rolling</text><rect x=\"100\" y=\"200\" width=\"260\" height=\"100\" rx=\"8\" fill=\"#d4a040\" opacity=\"0.08\"/><text x=\"230\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">300 auctions/year</text><text x=\"230\" y=\"252\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">Old bond matures →</text><text x=\"230\" y=\"274\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">New bond replaces it</text><text x=\"230\" y=\"292\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#2a7a6a\" opacity=\"0.5\">The chain never breaks</text><rect x=\"430\" y=\"200\" width=\"320\" height=\"65\" rx=\"8\" fill=\"#f85149\" opacity=\"0.08\"/><text x=\"590\" y=\"225\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\">Only time debt hit zero:</text><text x=\"590\" y=\"248\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\" font-weight=\"bold\">Andrew Jackson, 1835</text><text x=\"400\" y=\"480\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.4\">Lasted 1 year. Never tried again.</text></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M80 120 L200 140 L300 100 L400 130 L500 90 L580 160 L600 400\" stroke=\"#2a7a6a\" stroke-width=\"2.5\" fill=\"none\" opacity=\"0.7\"/><circle cx=\"600\" cy=\"400\" r=\"10\" fill=\"#f85149\" opacity=\"0.8\"/><text x=\"600\" y=\"430\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\" font-weight=\"bold\">$0</text><text x=\"600\" y=\"448\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Ene 1835</text><path d=\"M600 400 L620 180 L650 420 L700 300 L750 280\" stroke=\"#f85149\" stroke-width=\"2\" fill=\"none\" opacity=\"0.6\"/><text x=\"700\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#f85149\">PÁNICO DE 1837</text><text x=\"80\" y=\"105\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">1790</text><text x=\"300\" y=\"85\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.4\">Hamilton empieza a rodar</text><rect x=\"100\" y=\"200\" width=\"260\" height=\"100\" rx=\"8\" fill=\"#d4a040\" opacity=\"0.08\"/><text x=\"230\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">300 subastas/año</text><text x=\"230\" y=\"252\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">Bono viejo vence →</text><text x=\"230\" y=\"274\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.6\">Bono nuevo lo reemplaza</text><text x=\"230\" y=\"292\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#2a7a6a\" opacity=\"0.5\">La cadena nunca se rompe</text><rect x=\"430\" y=\"200\" width=\"320\" height=\"65\" rx=\"8\" fill=\"#f85149\" opacity=\"0.08\"/><text x=\"590\" y=\"225\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\">La única vez que la deuda llegó a cero:</text><text x=\"590\" y=\"248\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#f85149\" font-weight=\"bold\">Andrew Jackson, 1835</text><text x=\"400\" y=\"480\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.4\">Duró 1 año. Nunca se volvió a intentar.</text></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "What Trust Costs",
+        "es": "Lo Que Cuesta la Confianza"
+      },
+      "body": {
+        "en": "Imagine two people want to borrow your money. One has kept every promise for 236 years. The other broke their word twice. Who do you charge more?\n\nThat's how sovereign lending works. The US borrows at 4.4%. Russia pays 14.4% — triple — because it defaulted in 1918 and 1998. Trust isn't abstract. It has a price tag, measured in real money.",
+        "es": "Imagínate que dos personas te piden dinero prestado. Una ha cumplido cada promesa durante 236 años. La otra rompió su palabra dos veces. ¿A quién le cobras más?\n\nAsí funciona el crédito entre países. EE.UU. pide prestado al 4.4%. Rusia paga 14.4% — el triple — porque no pagó en 1918 y 1998. La confianza no es algo abstracto. Tiene un precio exacto, medido en dinero real."
+      },
+      "metrics": [
+        {
+          "value": "4.4%",
+          "label": {
+            "en": "US borrows at",
+            "es": "EE.UU. pide prestado al"
+          },
+          "color": "#2a7a6a"
+        },
+        {
+          "value": "2.4%",
+          "label": {
+            "en": "Japan borrows at",
+            "es": "Japón pide prestado al"
+          },
+          "color": "#3a9a88"
+        },
+        {
+          "value": "14.4%",
+          "label": {
+            "en": "Russia borrows at",
+            "es": "Rusia pide prestado al"
+          },
+          "color": "#f85149"
+        }
+      ],
+      "quote": {
+        "en": "The gap between what the US and Russia pay to borrow is ten full percentage points. That gap is trust.",
+        "es": "La diferencia entre lo que pagan EE.UU. y Rusia por pedir prestado es de diez puntos porcentuales. Esa diferencia es confianza."
+      },
+      "attribution": {
+        "en": "",
+        "es": ""
+      },
+      "bridge": {
+        "en": "What happens when a country breaks that trust?",
+        "es": "¿Qué pasa cuando un país rompe esa confianza?"
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"300\" width=\"100\" height=\"140\" rx=\"4\" fill=\"#3a9a88\" opacity=\"0.7\"/><text x=\"170\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#3a9a88\" font-weight=\"bold\">2.4%</text><text x=\"170\" y=\"465\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.7\">Japan</text><rect x=\"280\" y=\"240\" width=\"100\" height=\"200\" rx=\"4\" fill=\"#2a7a6a\" opacity=\"0.7\"/><text x=\"330\" y=\"228\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2a7a6a\" font-weight=\"bold\">4.4%</text><text x=\"330\" y=\"465\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.7\">United States</text><rect x=\"560\" y=\"80\" width=\"100\" height=\"360\" rx=\"4\" fill=\"#f85149\" opacity=\"0.6\"/><text x=\"610\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#f85149\" font-weight=\"bold\">14.4%</text><text x=\"610\" y=\"465\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.7\">Russia</text><line x1=\"385\" y1=\"340\" x2=\"555\" y2=\"260\" stroke=\"#3a3028\" stroke-width=\"1\" stroke-dasharray=\"5 3\" opacity=\"0.3\"/><text x=\"470\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.5\" transform=\"rotate(-10, 470, 285)\">1,000 basis points</text><text x=\"470\" y=\"302\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.4\" transform=\"rotate(-10, 470, 302)\">= the price of trust</text><text x=\"170\" y=\"485\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.35\">230% debt/GDP</text><text x=\"330\" y=\"485\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.35\">236 yrs rolling</text><text x=\"610\" y=\"485\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.35\">defaulted '18 + '98</text></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"300\" width=\"100\" height=\"140\" rx=\"4\" fill=\"#3a9a88\" opacity=\"0.7\"/><text x=\"170\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#3a9a88\" font-weight=\"bold\">2.4%</text><text x=\"170\" y=\"465\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.7\">Japón</text><rect x=\"280\" y=\"240\" width=\"100\" height=\"200\" rx=\"4\" fill=\"#2a7a6a\" opacity=\"0.7\"/><text x=\"330\" y=\"228\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2a7a6a\" font-weight=\"bold\">4.4%</text><text x=\"330\" y=\"465\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.7\">Estados Unidos</text><rect x=\"560\" y=\"80\" width=\"100\" height=\"360\" rx=\"4\" fill=\"#f85149\" opacity=\"0.6\"/><text x=\"610\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#f85149\" font-weight=\"bold\">14.4%</text><text x=\"610\" y=\"465\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.7\">Rusia</text><line x1=\"385\" y1=\"340\" x2=\"555\" y2=\"260\" stroke=\"#3a3028\" stroke-width=\"1\" stroke-dasharray=\"5 3\" opacity=\"0.3\"/><text x=\"470\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.5\" transform=\"rotate(-10, 470, 285)\">1,000 puntos base</text><text x=\"470\" y=\"302\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.4\" transform=\"rotate(-10, 470, 302)\">= el precio de la confianza</text><text x=\"170\" y=\"485\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.35\">230% deuda/PIB</text><text x=\"330\" y=\"485\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.35\">236 años rodando</text><text x=\"610\" y=\"485\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.35\">impagó '18 + '98</text></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Sovereign Step-Up",
+        "es": "El Ajuste de Base Soberano"
+      },
+      "body": {
+        "en": "Here's the fun fact nobody expects: when governments get overthrown, the new government almost always keeps paying the old one's debt.\n\nGermany paid wartime bonds until 2010. South Africa paid $20 billion in apartheid debt. Philippines paid Marcos's $28 billion. Across 200 years, the ratio is roughly four to one — honor versus refuse. The sovereign version of step-up basis: inherit, honor, continue.",
+        "es": "Dato que nadie se espera: cuando un gobierno cae, el nuevo casi siempre sigue pagando la deuda del anterior.\n\nAlemania pagó bonos de guerra hasta 2010. Sudáfrica pagó $20 mil millones de deuda del apartheid. Filipinas pagó los $28 mil millones de Marcos. En 200 años, la proporción es más o menos cuatro a uno — honor contra rechazo. El ajuste de base versión país: heredar, honrar, continuar."
+      },
+      "quote": {
+        "en": "New regimes honor old debts because breaking trust costs more than paying.",
+        "es": "Los gobiernos nuevos pagan deudas viejas porque romper la confianza cuesta más que pagar."
+      },
+      "attribution": {
+        "en": "",
+        "es": ""
+      },
+      "bridge": {
+        "en": "The five that refused? Here's what happened.",
+        "es": "¿Los cinco que se negaron? Esto es lo que pasó."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#2a7a6a\" opacity=\"0.7\">REGIME CHANGES: WHO PAID?</text><rect x=\"80\" y=\"80\" width=\"380\" height=\"220\" rx=\"12\" fill=\"#2a7a6a\" opacity=\"0.06\" stroke=\"#2a7a6a\" stroke-width=\"1.5\"/><text x=\"270\" y=\"115\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#2a7a6a\" font-weight=\"bold\">~20+</text><text x=\"270\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#2a7a6a\">HONORED THE DEBT</text><text x=\"270\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Meiji Japan (1868) · Germany (1953-2010)</text><text x=\"270\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">South Africa (1994) · Philippines (1986)</text><text x=\"270\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Chile (1990) · Argentina post-junta (1983)</text><text x=\"270\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Nicaragua (1979) · India/Pakistan (1947)</text><text x=\"270\" y=\"265\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#2a7a6a\" opacity=\"0.6\">Russia assumed all USSR debt (1991)</text><rect x=\"500\" y=\"80\" width=\"230\" height=\"220\" rx=\"12\" fill=\"#b84a3a\" opacity=\"0.06\" stroke=\"#b84a3a\" stroke-width=\"1.5\"/><text x=\"615\" y=\"115\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#b84a3a\" font-weight=\"bold\">5</text><text x=\"615\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#b84a3a\">REFUSED</text><text x=\"615\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Bolshevik Russia (1918)</text><text x=\"615\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Cuba (1959)</text><text x=\"615\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Guinea (1958)</text><text x=\"615\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Algeria (1962)</text><text x=\"400\" y=\"360\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">The sovereign version of step-up basis:</text><text x=\"400\" y=\"385\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#2a7a6a\" font-weight=\"bold\">New regime inherits → honors → continues the cycle</text><text x=\"400\" y=\"430\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.4\">Ratio: ~4:1 honor vs repudiate across 200 years</text></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#2a7a6a\" opacity=\"0.7\">CAMBIOS DE RÉGIMEN: ¿QUIÉN PAGÓ?</text><rect x=\"80\" y=\"80\" width=\"380\" height=\"220\" rx=\"12\" fill=\"#2a7a6a\" opacity=\"0.06\" stroke=\"#2a7a6a\" stroke-width=\"1.5\"/><text x=\"270\" y=\"115\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#2a7a6a\" font-weight=\"bold\">~20+</text><text x=\"270\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#2a7a6a\">HONRARON LA DEUDA</text><text x=\"270\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Japón Meiji (1868) · Alemania (1953-2010)</text><text x=\"270\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Sudáfrica (1994) · Filipinas (1986)</text><text x=\"270\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Chile (1990) · Argentina post-junta (1983)</text><text x=\"270\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Nicaragua (1979) · India/Pakistán (1947)</text><text x=\"270\" y=\"265\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#2a7a6a\" opacity=\"0.6\">Rusia asumió toda la deuda de la URSS (1991)</text><rect x=\"500\" y=\"80\" width=\"230\" height=\"220\" rx=\"12\" fill=\"#b84a3a\" opacity=\"0.06\" stroke=\"#b84a3a\" stroke-width=\"1.5\"/><text x=\"615\" y=\"115\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#b84a3a\" font-weight=\"bold\">5</text><text x=\"615\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#b84a3a\">SE NEGARON</text><text x=\"615\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Rusia bolchevique (1918)</text><text x=\"615\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Cuba (1959)</text><text x=\"615\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Guinea (1958)</text><text x=\"615\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">Argelia (1962)</text><text x=\"400\" y=\"360\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">El ajuste de base versión soberana:</text><text x=\"400\" y=\"385\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#2a7a6a\" font-weight=\"bold\">Nuevo régimen hereda → honra → continúa el ciclo</text><text x=\"400\" y=\"430\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#3a3028\" opacity=\"0.4\">Proporción: ~4:1 honrar vs rechazar en 200 años</text></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The Five That Said No",
+        "es": "Los Cinco Que Dijeron No"
+      },
+      "body": {
+        "en": "Only four governments have fully refused a predecessor's debt: Russia (1918), Cuba (1959), Guinea (1958), and Algeria (1962). Guinea and Algeria rejected debts imposed by colonial rulers — a different kind of refusal. Cuba's isolation today is mostly the US embargo, not bond markets alone.\n\nArgentina is a separate case — nine defaults on its own debt since independence. Fast to break a promise. A generation to rebuild one.",
+        "es": "Solo cuatro gobiernos han rechazado por completo la deuda de su predecesor: Rusia (1918), Cuba (1959), Guinea (1958) y Argelia (1962). Guinea y Argelia rechazaron deudas impuestas por colonizadores — un tipo diferente de negativa. El aislamiento de Cuba hoy se debe más al embargo de EE.UU. que solo a los mercados.\n\nArgentina es un caso aparte — nueve impagos de su propia deuda desde la independencia. Es una historia compleja: crisis, deuda externa impuesta, ciclos políticos difíciles. Romper una promesa toma una mañana. Reconstruir la confianza toma una generación."
+      },
+      "quote": {
+        "en": "Breaking a promise takes one morning. Rebuilding trust takes a generation.",
+        "es": "Romper una promesa toma una mañana. Reconstruir la confianza toma una generación."
+      },
+      "attribution": {
+        "en": "",
+        "es": ""
+      },
+      "bridge": {
+        "en": "The Latin word on every credit card? It means 'to believe.'",
+        "es": "¿La palabra latina que está en cada tarjeta de crédito? Significa 'creer'."
+      },
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#b84a3a\" opacity=\"0.7\">THE FIVE THAT REFUSED</text><rect x=\"50\" y=\"80\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.08\" stroke=\"#b84a3a\" stroke-width=\"1\"/><text x=\"120\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" font-weight=\"bold\">Russia 1918</text><text x=\"120\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Wiped Tsarist bonds</text><text x=\"120\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#b84a3a\" opacity=\"0.6\">Decades locked out</text><rect x=\"210\" y=\"80\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.08\" stroke=\"#b84a3a\" stroke-width=\"1\"/><text x=\"280\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" font-weight=\"bold\">Cuba 1959</text><text x=\"280\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Batista debts gone</text><text x=\"280\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#b84a3a\" opacity=\"0.6\">Still isolated: 67 yrs</text><rect x=\"370\" y=\"80\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.08\" stroke=\"#b84a3a\" stroke-width=\"1\"/><text x=\"440\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" font-weight=\"bold\">Guinea 1958</text><text x=\"440\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Refused French debt</text><text x=\"440\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#b84a3a\" opacity=\"0.6\">France destroyed infra</text><rect x=\"530\" y=\"80\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.08\" stroke=\"#b84a3a\" stroke-width=\"1\"/><text x=\"600\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" font-weight=\"bold\">Algeria 1962</text><text x=\"600\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Colonial debt refused</text><text x=\"600\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#b84a3a\" opacity=\"0.6\">After independence war</text><rect x=\"150\" y=\"250\" width=\"500\" height=\"50\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.06\"/><text x=\"400\" y=\"282\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#b84a3a\">Argentina: 9 defaults since independence. Each time, borrowing costs rose.</text><text x=\"400\" y=\"360\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">4 repudiations + Argentina (serial defaulter). Against dozens that honored.</text><text x=\"400\" y=\"390\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.5\">The BBD cycle survives wars, dictators, and fallen empires.</text><text x=\"400\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" opacity=\"0.7\">It almost never survives a broken promise.</text></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"400\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#b84a3a\" opacity=\"0.7\">LOS CINCO QUE SE NEGARON</text><rect x=\"50\" y=\"80\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.08\" stroke=\"#b84a3a\" stroke-width=\"1\"/><text x=\"120\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" font-weight=\"bold\">Rusia 1918</text><text x=\"120\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Borró bonos zaristas</text><text x=\"120\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#b84a3a\" opacity=\"0.6\">Décadas aislada</text><rect x=\"210\" y=\"80\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.08\" stroke=\"#b84a3a\" stroke-width=\"1\"/><text x=\"280\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" font-weight=\"bold\">Cuba 1959</text><text x=\"280\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Borró deuda de Batista</text><text x=\"280\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#b84a3a\" opacity=\"0.6\">Aislada: 67 años</text><rect x=\"370\" y=\"80\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.08\" stroke=\"#b84a3a\" stroke-width=\"1\"/><text x=\"440\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" font-weight=\"bold\">Guinea 1958</text><text x=\"440\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Rechazó deuda francesa</text><text x=\"440\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#b84a3a\" opacity=\"0.6\">Francia destruyó infra</text><rect x=\"530\" y=\"80\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.08\" stroke=\"#b84a3a\" stroke-width=\"1\"/><text x=\"600\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" font-weight=\"bold\">Argelia 1962</text><text x=\"600\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#3a3028\" opacity=\"0.5\">Rechazó deuda colonial</text><text x=\"600\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#b84a3a\" opacity=\"0.6\">Tras guerra de independencia</text><rect x=\"150\" y=\"250\" width=\"500\" height=\"50\" rx=\"8\" fill=\"#b84a3a\" opacity=\"0.06\"/><text x=\"400\" y=\"282\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#b84a3a\">Argentina: 9 impagos desde la independencia. Cada vez, el costo de pedir prestado subió.</text><text x=\"400\" y=\"360\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">4 rechazos + Argentina (impagos recurrentes). Contra decenas que honraron.</text><text x=\"400\" y=\"390\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#3a3028\" opacity=\"0.5\">El ciclo CPM sobrevive guerras, dictadores e imperios caídos.</text><text x=\"400\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#b84a3a\" opacity=\"0.7\">Casi nunca sobrevive a una promesa rota.</text></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "summary",
+      "heading": {
+        "en": "Your Credit Is Your Superpower",
+        "es": "Tu Crédito Es Tu Superpoder"
+      },
+      "body": {
+        "en": "\"Credit\" comes from the Latin credere — to believe. Every loan, every bond, every credit card is built on belief that a promise will be kept.\n\nBillionaires borrow against fortunes they never sell. Countries roll debt for centuries. Both work because lenders believe. Now you know the structure behind the world's oldest financial hack — and the single force that holds it together.",
+        "es": "\"Crédito\" viene del latín credere — creer. Fíjate: en español la conexión es directa. Cada préstamo, cada bono, cada tarjeta de crédito se basa en creer que una promesa se va a cumplir.\n\nLos multimillonarios piden prestado contra fortunas que nunca venden. Los países renuevan deuda durante siglos. Ambos funcionan porque los prestamistas creen. Ahora conoces la estructura detrás del truco financiero más antiguo del mundo — y la única fuerza que lo sostiene."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "BUY",
+            "es": "COMPRA"
+          },
+          "body": {
+            "en": "Hold what grows in value",
+            "es": "Guarda lo que sube de valor"
+          }
+        },
+        {
+          "title": {
+            "en": "BORROW",
+            "es": "PIDE PRESTADO"
+          },
+          "body": {
+            "en": "Use it without losing it",
+            "es": "Úsalo sin perderlo"
+          }
+        },
+        {
+          "title": {
+            "en": "CREDERE",
+            "es": "CREDERE"
+          },
+          "body": {
+            "en": "Latin for 'to believe' — the root of it all",
+            "es": "Latín para 'creer' — la raíz de todo"
+          }
+        }
+      ],
+      "svg": {
+        "en": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s10-glow\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#d4a040\" stop-opacity=\"0.3\"/><stop offset=\"100%\" stop-color=\"#2a7a6a\" stop-opacity=\"0.3\"/></linearGradient></defs><circle cx=\"400\" cy=\"230\" r=\"150\" fill=\"url(#s10-glow)\" opacity=\"0.4\"/><text x=\"400\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#d4a040\" font-weight=\"bold\">BUY</text><text x=\"400\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">assets that grow</text><path d=\"M400 180 L400 200\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.3\"/><text x=\"400\" y=\"225\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#2a7a6a\" font-weight=\"bold\">BORROW</text><text x=\"400\" y=\"245\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">against what you own</text><path d=\"M400 255 L400 275\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.3\"/><text x=\"400\" y=\"300\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#3a3028\" font-weight=\"bold\">KEEP YOUR WORD</text><text x=\"400\" y=\"320\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">trust = the real asset</text><text x=\"130\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.4\">Billionaires do it</text><text x=\"400\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.4\">Countries do it</text><text x=\"670\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#d4a040\" opacity=\"0.6\">Now you know</text><text x=\"400\" y=\"470\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">credere (Latin) = to believe</text></svg>",
+        "es": "<svg viewBox=\"0 0 800 500\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"s10-glow\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#d4a040\" stop-opacity=\"0.3\"/><stop offset=\"100%\" stop-color=\"#2a7a6a\" stop-opacity=\"0.3\"/></linearGradient></defs><circle cx=\"400\" cy=\"230\" r=\"150\" fill=\"url(#s10-glow)\" opacity=\"0.4\"/><text x=\"400\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#d4a040\" font-weight=\"bold\">COMPRA</text><text x=\"400\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">lo que sube de valor</text><path d=\"M400 180 L400 200\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.3\"/><text x=\"400\" y=\"225\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#2a7a6a\" font-weight=\"bold\">PIDE PRESTADO</text><text x=\"400\" y=\"245\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">contra lo que tienes</text><path d=\"M400 255 L400 275\" stroke=\"#3a3028\" stroke-width=\"1\" opacity=\"0.3\"/><text x=\"400\" y=\"300\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#3a3028\" font-weight=\"bold\">CUMPLE TU PALABRA</text><text x=\"400\" y=\"320\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.5\">confianza = el verdadero activo</text><text x=\"130\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.4\">Los multimillonarios lo hacen</text><text x=\"400\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3a3028\" opacity=\"0.4\">Los países lo hacen</text><text x=\"670\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#d4a040\" opacity=\"0.6\">Ahora tú lo sabes</text><text x=\"400\" y=\"470\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" fill=\"#3a3028\" opacity=\"0.6\">credere (latín) = creer</text></svg>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "games": [
+    {
+      "slug": "incredibox",
+      "title": "Incredibox",
+      "description": "Create music by dragging beats, effects, melodies, and voices onto animated characters.",
+      "gameUrl": "https://www.incredibox.com/demo/",
+      "imageUrl": "/games/thumbs/incredibox.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["music"]
+    },
+    {
+      "slug": "wordle",
+      "title": "Wordle",
+      "description": "Guess the five-letter word in six tries with color-coded clues.",
+      "gameUrl": "https://www.nytimes.com/games/wordle/index.html",
+      "imageUrl": "/games/thumbs/wordle.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["puzzle"]
+    },
+    {
+      "slug": "nyt-connections",
+      "title": "NYT Connections",
+      "description": "Find four groups of four words that share something in common.",
+      "gameUrl": "https://www.nytimes.com/games/connections",
+      "imageUrl": "/games/thumbs/nyt-connections.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["puzzle"]
+    },
+    {
+      "slug": "quick-draw",
+      "title": "Quick, Draw!",
+      "description": "Draw something and see if Google's AI can guess what it is in under 20 seconds.",
+      "gameUrl": "https://quickdraw.withgoogle.com/",
+      "imageUrl": "/games/thumbs/quick-draw.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["creative"]
+    },
+    {
+      "slug": "chrome-music-lab",
+      "title": "Chrome Music Lab",
+      "description": "Explore how music works through fun, hands-on experiments.",
+      "gameUrl": "https://musiclab.chromeexperiments.com/",
+      "imageUrl": "/games/thumbs/chrome-music-lab.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["music"]
+    },
+    {
+      "slug": "color-method",
+      "title": "Color Method",
+      "description": "Train your eye for color by matching hues as closely as possible.",
+      "gameUrl": "https://color.method.ac/",
+      "imageUrl": "/games/thumbs/color-method.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["design"]
+    },
+    {
+      "slug": "phet-simulations",
+      "title": "PhET Simulations",
+      "description": "Interactive math and science simulations from the University of Colorado.",
+      "gameUrl": "https://phet.colorado.edu/",
+      "imageUrl": "/games/thumbs/phet-simulations.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["stem"]
+    },
+    {
+      "slug": "code-org",
+      "title": "Code.org",
+      "description": "Learn to code with fun drag-and-drop puzzles and creative projects.",
+      "gameUrl": "https://code.org/",
+      "imageUrl": "/games/thumbs/code-org.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["coding"]
+    },
+    {
+      "slug": "seterra",
+      "title": "Seterra",
+      "description": "Test your geography knowledge with map quizzes for countries, capitals, and flags.",
+      "gameUrl": "https://www.geoguessr.com/quiz/seterra",
+      "imageUrl": "/games/thumbs/seterra.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["geography"]
+    },
+    {
+      "slug": "password-game",
+      "title": "Password Game",
+      "description": "Create a password that satisfies increasingly absurd and hilarious rules.",
+      "gameUrl": "https://neal.fun/password-game/",
+      "imageUrl": "/games/thumbs/password-game.svg",
+      "publishedAt": "2026-03-11",
+      "tags": ["puzzle"]
+    },
+    {
+      "slug": "little-alchemy-2",
+      "title": "Little Alchemy 2",
+      "description": "Combine elements to discover new ones — start with earth, water, fire, and air, then mix your way to 720+ items. Insanely addictive 'just one more combo' energy.",
+      "gameUrl": "https://littlealchemy2.com/",
+      "imageUrl": "/games/thumbs/little-alchemy-2.svg",
+      "publishedAt": "2026-03-12",
+      "tags": ["creative", "puzzle"]
+    },
+    {
+      "slug": "sandspiel",
+      "title": "Sandspiel",
+      "description": "A mesmerizing physics sandbox — draw with sand, water, fire, plants, and more. Watch elements interact in beautiful, unpredictable ways. Pure zen fun.",
+      "gameUrl": "https://sandspiel.club/",
+      "imageUrl": "/games/thumbs/sandspiel.svg",
+      "publishedAt": "2026-03-12",
+      "tags": ["creative", "stem"]
+    }
+  ]
+}

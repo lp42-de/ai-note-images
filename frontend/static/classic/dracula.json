@@ -1,0 +1,825 @@
+{
+  "slug": "dracula",
+  "title": {
+    "en": "Dracula",
+    "zh": "德古拉",
+    "es": "Drácula"
+  },
+  "author": "Bram Stoker",
+  "coverImage": "/classic/dracula/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Journey to the Castle",
+        "zh": "前往城堡",
+        "es": "Viaje al castillo"
+      },
+      "coverImage": "/classic/dracula/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dracula/art/ch1-s1.webp",
+          "text": {
+            "en": "So Jonathan Harker is this young lawyer who gets sent to Transylvania to help some count buy a house in London. He's writing everything in his journal, all excited about the trip. He notices the locals crossing themselves and giving him garlic when he mentions where he's going. Red flags EVERYWHERE and this man just keeps traveling.",
+            "zh": "乔纳森·哈克是个年轻律师，被派去特兰西瓦尼亚帮一个伯爵在伦敦买房子。他在日记里记录一切，对旅途超兴奋。但他发现当地人一听他要去哪，就开始画十字、塞大蒜给他。到处都是危险信号，这哥们还继续赶路。",
+            "es": "Jonathan Harker es un abogado joven que lo mandan a Transilvania para ayudar a un conde a comprar una casa en Londres. Va escribiendo todo en su diario, súper emocionado por el viaje. Nota que los lugareños se persignan y le dan ajo cuando menciona a dónde va. Señales de peligro POR TODOS LADOS y este hombre sigue viajando."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dracula/art/ch1-s2.webp",
+          "text": {
+            "en": "The carriage ride to the castle is TERRIFYING. Blue flames appear along the road, wolves howl in the darkness, and the driver has superhuman strength. Jonathan is like 'this is fine, totally normal business trip.' The driver is obviously Dracula himself but Jonathan hasn't figured that out yet. Babe, READ THE ROOM.",
+            "zh": "去城堡的马车之旅太恐怖了。路边出现蓝色火焰，黑暗中狼嚎不断，车夫还有超人的力量。乔纳森居然觉得'没事，完全正常的出差'。车夫明显就是德古拉本人，但乔纳森还没反应过来。拜托，看看气氛好吗！",
+            "es": "El viaje en carruaje al castillo es ATERRADOR. Llamas azules aparecen en el camino, los lobos aúllan en la oscuridad y el cochero tiene fuerza sobrehumana. Jonathan piensa 'todo bien, viaje de negocios totalmente normal.' El cochero obviamente es Drácula pero Jonathan no se ha dado cuenta. Amigo, LEE EL AMBIENTE."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dracula/art/ch1-s3.webp",
+          "text": {
+            "en": "Castle Dracula is this massive crumbling fortress on a cliff. Dracula greets Jonathan at the door — tall, pale, old, with pointed ears and weirdly sharp fingernails. His handshake is ice cold. He says 'Welcome to my house. Enter freely and of your own will.' Which sounds polite but is actually super sinister?",
+            "zh": "德古拉城堡是悬崖上一座巨大的残破堡垒。德古拉在门口迎接乔纳森——高大、苍白、年老，尖尖的耳朵和诡异的尖指甲。他的握手冰冷。他说'欢迎来到我家，请自由进入'。听起来很礼貌但其实超阴森？",
+            "es": "El Castillo Drácula es esta fortaleza enorme y derrumbada sobre un acantilado. Drácula recibe a Jonathan en la puerta — alto, pálido, viejo, con orejas puntiagudas y uñas extrañamente afiladas. Su apretón de manos es helado. Dice 'Bienvenido a mi casa. Entre libremente y por su propia voluntad.' Suena educado pero en realidad es súper siniestro."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dracula/art/ch1-s4.webp",
+          "text": {
+            "en": "Dracula serves dinner but never eats himself. He stays up all night talking about English customs and real estate law. Jonathan notices there are no mirrors anywhere. And Dracula gets weirdly intense about learning London's geography. Why does a Transylvanian count need to know every street in Piccadilly? SUSPICIOUS.",
+            "zh": "德古拉准备了晚餐但自己从不吃。他整晚不睡聊英国习俗和房地产法。乔纳森注意到整个城堡没有镜子。而且德古拉对学习伦敦地理特别狂热。一个特兰西瓦尼亚伯爵为什么要知道皮卡迪利的每条街？太可疑了。",
+            "es": "Drácula sirve la cena pero nunca come. Se queda despierto toda la noche hablando de costumbres inglesas y leyes inmobiliarias. Jonathan nota que no hay espejos en ningún lado. Y Drácula se pone intensísimo aprendiendo la geografía de Londres. ¿Por qué un conde transilvano necesita conocer cada calle de Piccadilly? SOSPECHOSO."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dracula/art/ch1-s5.webp",
+          "text": {
+            "en": "Jonathan cuts himself shaving and Dracula's eyes go WILD. He lunges for Jonathan's throat but stops when he touches the crucifix around his neck. Then he smashes the shaving mirror and says mirrors are 'vanity.' Sir, you just tried to attack me over a paper cut. The mirror is not the problem here.",
+            "zh": "乔纳森刮胡子割伤了自己，德古拉的眼神瞬间疯狂。他扑向乔纳森的喉咙，但碰到他脖子上的十字架时停住了。然后他砸碎剃须镜说镜子是'虚荣'。大哥，你刚才因为一个小伤口想攻击我。镜子不是问题所在好吗。",
+            "es": "Jonathan se corta afeitándose y los ojos de Drácula se vuelven LOCOS. Se lanza hacia la garganta de Jonathan pero se detiene al tocar el crucifijo en su cuello. Luego destroza el espejo de afeitar y dice que los espejos son 'vanidad.' Señor, usted acaba de intentar atacarme por un cortecito. El espejo no es el problema aquí."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dracula/art/ch1-s6.webp",
+          "text": {
+            "en": "Jonathan explores the castle and realizes every single door is locked. He's not a guest — he's a PRISONER. He looks out the window and sees Dracula crawling face-down along the castle wall like a lizard. Just casually scaling a vertical wall with his cloak spreading out like wings. Jonathan almost passes out. SAME.",
+            "zh": "乔纳森探索城堡，发现每扇门都锁着。他不是客人——他是囚犯！他从窗户往外看，看到德古拉像蜥蜴一样面朝下爬城墙。就那么随意地垂直爬墙，斗篷像翅膀一样展开。乔纳森差点晕过去。换我也会。",
+            "es": "Jonathan explora el castillo y se da cuenta de que cada puerta está cerrada con llave. No es un invitado — es un PRISIONERO. Mira por la ventana y ve a Drácula arrastrándose boca abajo por la pared del castillo como una lagartija. Escalando casualmente una pared vertical con su capa extendiéndose como alas. Jonathan casi se desmaya. YO TAMBIÉN."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dracula/art/ch1-s7.webp",
+          "text": {
+            "en": "The descriptions of Transylvania are SO beautiful though. Bram Stoker never actually went there but he researched everything. The Carpathian Mountains, the deep forests, the superstitious villages. He turns a real place into this dreamlike nightmare landscape. The beauty makes the horror hit harder, you know?",
+            "zh": "不过特兰西瓦尼亚的描写真的太美了。布莱姆·斯托克其实从没去过那里，但他研究了一切。喀尔巴阡山脉、深邃的森林、迷信的村庄。他把一个真实的地方变成了梦幻般的噩梦景观。美丽让恐怖感更强烈，你懂吗？",
+            "es": "Pero las descripciones de Transilvania son TAN hermosas. Bram Stoker nunca fue realmente allí pero investigó todo. Los Montes Cárpatos, los bosques profundos, los pueblos supersticiosos. Convierte un lugar real en un paisaje de pesadilla onírico. La belleza hace que el horror pegue más fuerte, ¿sabes?"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dracula/art/ch1-s8.webp",
+          "text": {
+            "en": "Here's what's genius about the structure: the entire book is told through journals, letters, and newspaper clippings. No omniscient narrator. You only know what the characters know, when they know it. So you're trapped in Jonathan's limited perspective, piecing together the horror just like he is. It's SO effective.",
+            "zh": "这本书结构的天才之处在于：整本书都通过日记、信件和报纸剪报来讲述。没有全知叙述者。你只能知道角色知道的，在他们知道的时候。所以你被困在乔纳森有限的视角里，和他一起拼凑恐怖。效果太好了。",
+            "es": "Lo genial de la estructura es que todo el libro se cuenta a través de diarios, cartas y recortes de periódico. Sin narrador omnisciente. Solo sabes lo que los personajes saben, cuando lo saben. Estás atrapado en la perspectiva limitada de Jonathan, armando el horror igual que él. Es SÚPER efectivo."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dracula/art/ch1-s9.webp",
+          "text": {
+            "en": "Jonathan keeps trying to send letters home to his fiancée Mina but Dracula intercepts everything. He's completely cut off from the world. The count asks him to write letters saying he's left the castle — predated for weeks from now. Jonathan realizes Dracula is planning his death and scheduling it. COLD-BLOODED.",
+            "zh": "乔纳森不断试着给未婚妻米娜寄信，但德古拉截获了一切。他完全与世隔绝。伯爵让他写信说已经离开城堡——日期提前几周。乔纳森意识到德古拉在计划他的死亡，而且还排好了时间表。太冷血了。",
+            "es": "Jonathan sigue intentando enviar cartas a su prometida Mina pero Drácula intercepta todo. Está completamente aislado del mundo. El conde le pide que escriba cartas diciendo que ya se fue del castillo — con fechas de semanas después. Jonathan se da cuenta de que Drácula está planeando su muerte y programándola. A SANGRE FRÍA."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dracula/art/ch1-s10.webp",
+          "text": {
+            "en": "The chapter ends with Jonathan writing in his journal that he is surrounded by fear and there is no escape. He can hear wolves howling below and something moving in the dark corridors. And you realize this polite English lawyer is completely alone in a vampire's fortress with no one coming to save him. The dread is UNREAL.",
+            "zh": "这一章以乔纳森在日记中写道他被恐惧包围、无处可逃结束。他能听到下面狼的嚎叫和黑暗走廊里什么东西在移动。你意识到这个彬彬有礼的英国律师完全独自在吸血鬼的城堡里，没人会来救他。那种恐惧感太真实了。",
+            "es": "El capítulo termina con Jonathan escribiendo en su diario que está rodeado de miedo y no hay escape. Puede oír lobos aullando abajo y algo moviéndose en los pasillos oscuros. Y te das cuenta de que este abogado inglés educado está completamente solo en la fortaleza de un vampiro sin nadie que venga a salvarlo. El terror es IRREAL."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Trapped in the Castle",
+        "zh": "困在城堡",
+        "es": "Atrapado en el castillo"
+      },
+      "coverImage": "/classic/dracula/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dracula/art/ch2-s1.webp",
+          "text": {
+            "en": "Jonathan discovers a wing of the castle Dracula told him not to enter. Obviously he goes in. He falls asleep in a dusty old room and wakes up to THREE gorgeous women materializing out of the moonlight. They have bright red lips and sharp white teeth and they're leaning over him whispering. This is the scariest seduction scene EVER.",
+            "zh": "乔纳森发现了德古拉警告他不要进入的城堡侧翼。他当然进去了。他在一个满是灰尘的房间里睡着了，醒来时三个美艳的女人从月光中现身。她们有鲜红的嘴唇和尖锐的白牙，俯身在他耳边低语。这是有史以来最恐怖的诱惑场景。",
+            "es": "Jonathan descubre un ala del castillo donde Drácula le dijo que no entrara. Obviamente entra. Se queda dormido en un cuarto viejo y polvoriento y despierta con TRES mujeres hermosísimas materializándose de la luz de luna. Tienen labios rojo brillante y dientes blancos afilados, inclinándose sobre él susurrando. Es la escena de seducción más aterradora DE LA HISTORIA."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dracula/art/ch2-s2.webp",
+          "text": {
+            "en": "One of the vampire women leans down to bite Jonathan's neck and he's paralyzed — terrified but also weirdly drawn to her. Then Dracula BURSTS in and throws her across the room. He snarls 'This man belongs to ME.' Then he gives them a bag that's... moving. With something small inside. Stoker leaves it to your imagination. NIGHTMARE FUEL.",
+            "zh": "一个女吸血鬼俯身要咬乔纳森的脖子，他动弹不得——害怕但又莫名被吸引。然后德古拉冲进来把她甩到房间另一头。他咆哮'这个人是我的。'然后给了她们一个……在动的袋子。里面有什么小东西。斯托克留给你想象。绝对的噩梦素材。",
+            "es": "Una de las vampiras se inclina para morder el cuello de Jonathan y él está paralizado — aterrorizado pero extrañamente atraído. Entonces Drácula IRRUMPE y la lanza al otro lado del cuarto. Gruñe 'Este hombre me pertenece A MÍ.' Luego les da una bolsa que se... mueve. Con algo pequeño adentro. Stoker lo deja a tu imaginación. COMBUSTIBLE DE PESADILLAS."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dracula/art/ch2-s3.webp",
+          "text": {
+            "en": "Jonathan tries to escape by climbing down the castle wall — using the same route he watched Dracula crawl. Imagine scaling a sheer cliff face hundreds of feet up because that's LESS scary than staying inside. He makes it to Dracula's room and finds boxes of earth. Fifty of them, each filled with Transylvanian soil.",
+            "zh": "乔纳森试图沿着城墙爬下去逃跑——就是他看到德古拉爬过的路线。想象一下攀爬几百英尺高的垂直悬崖，因为这比留在城堡里还不那么恐怖。他到达了德古拉的房间，发现了装满泥土的箱子。五十个，每个都装满了特兰西瓦尼亚的土。",
+            "es": "Jonathan intenta escapar bajando por la pared del castillo — usando la misma ruta que vio a Drácula trepar. Imagina escalar una pared vertical de cientos de metros porque es MENOS aterrador que quedarse adentro. Llega al cuarto de Drácula y encuentra cajas de tierra. Cincuenta, cada una llena de suelo transilvano."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dracula/art/ch2-s4.webp",
+          "text": {
+            "en": "He finds Dracula lying in one of the earth boxes, looking YOUNG. The old man he met at the door is now decades younger — flushed with stolen blood, lips redder, hair darker. He's been feeding. Jonathan tries to kill him with a shovel but the count's eyes snap open and Jonathan runs. So close, and yet so far.",
+            "zh": "他发现德古拉躺在一个土箱子里，看起来变年轻了。门口迎接他的老人现在年轻了几十岁——因偷来的血而红润，嘴唇更红，头发更黑。他一直在进食。乔纳森试图用铲子杀他，但伯爵突然睁眼，乔纳森吓得逃跑。差一点就成功了。",
+            "es": "Encuentra a Drácula acostado en una de las cajas de tierra, viéndose JOVEN. El anciano que lo recibió en la puerta ahora es décadas más joven — sonrojado con sangre robada, labios más rojos, cabello más oscuro. Se ha estado alimentando. Jonathan intenta matarlo con una pala pero los ojos del conde se abren de golpe y Jonathan huye. Tan cerca y tan lejos."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dracula/art/ch2-s5.webp",
+          "text": {
+            "en": "Meanwhile back in England, we meet Mina Murray, Jonathan's fiancée. She's writing to her best friend Lucy Westenra. Mina is smart, practical, and learns shorthand so she can help Jonathan's career. She is NOT just a damsel. She becomes the brains of the whole vampire-hunting operation later. Queen behavior honestly.",
+            "zh": "与此同时在英国，我们认识了乔纳森的未婚妻米娜·默里。她在给闺蜜露西·韦斯特拉写信。米娜聪明、务实，还学了速记来帮助乔纳森的事业。她绝不只是个等待被救的少女。她后来成了整个猎吸血鬼行动的大脑。真的是女王行为。",
+            "es": "Mientras tanto en Inglaterra, conocemos a Mina Murray, la prometida de Jonathan. Le escribe a su mejor amiga Lucy Westenra. Mina es inteligente, práctica, y aprende taquigrafía para ayudar en la carrera de Jonathan. NO es solo una damisela en peligro. Después se convierte en el cerebro de toda la operación de caza de vampiros. Comportamiento de reina, honestamente."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dracula/art/ch2-s6.webp",
+          "text": {
+            "en": "Lucy is the sweetest person alive. She's beautiful, kind, and has THREE men propose to her in one day — Dr. Seward who runs a lunatic asylum, Quincey Morris a Texan adventurer, and Arthur Holmwood a nobleman. She picks Arthur but feels terrible about hurting the others. 'Why can't a girl marry three men?' Girl, I FELT that.",
+            "zh": "露西是世界上最甜美的人。她美丽、善良，一天之内有三个男人向她求婚——经营精神病院的苏厄德医生、德克萨斯冒险家昆西·莫里斯、和贵族亚瑟·霍尔姆伍德。她选了亚瑟但为伤害其他人而难过。'为什么女孩不能嫁三个人？'姐妹，太有共鸣了。",
+            "es": "Lucy es la persona más dulce del mundo. Es hermosa, amable, y TRES hombres le proponen matrimonio en un día — el Dr. Seward que dirige un manicomio, Quincey Morris un aventurero texano, y Arthur Holmwood un noble. Elige a Arthur pero se siente terrible por lastimar a los otros. '¿Por qué una chica no puede casarse con tres hombres?' Amiga, LO SENTÍ."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dracula/art/ch2-s7.webp",
+          "text": {
+            "en": "Dr. Seward's patient Renfield is one of the creepiest characters in all of literature. He eats flies, then spiders that eat the flies, then birds that eat the spiders. He's building a food chain to absorb as many lives as possible. He calls Dracula 'Master' and can sense when the vampire is near. Absolutely unhinged.",
+            "zh": "苏厄德医生的病人伦菲尔德是文学史上最诡异的角色之一。他吃苍蝇，然后吃吃苍蝇的蜘蛛，再吃吃蜘蛛的鸟。他在建立一个食物链来吸收尽可能多的生命。他叫德古拉'主人'，还能感应到吸血鬼何时靠近。完全疯了。",
+            "es": "El paciente del Dr. Seward, Renfield, es uno de los personajes más escalofriantes de toda la literatura. Come moscas, luego arañas que comen moscas, luego pájaros que comen arañas. Está construyendo una cadena alimenticia para absorber tantas vidas como sea posible. Llama a Drácula 'Maestro' y puede sentir cuando el vampiro está cerca. Completamente desquiciado."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dracula/art/ch2-s8.webp",
+          "text": {
+            "en": "Back at the castle, the vampire women tell Jonathan that Dracula has left. They ask him 'Are you not afraid?' And then they LAUGH. Jonathan is alone with three hungry vampires and no protection. He writes in his journal that the castle door is locked and the only exit is the window — straight down the cliff.",
+            "zh": "回到城堡，女吸血鬼们告诉乔纳森德古拉已经离开了。她们问他'你不害怕吗？'然后大笑。乔纳森独自面对三个饥饿的吸血鬼，毫无保护。他在日记中写道城堡门锁着，唯一的出口是窗户——直通悬崖。",
+            "es": "De vuelta en el castillo, las vampiras le dicen a Jonathan que Drácula se fue. Le preguntan '¿No tienes miedo?' Y luego se RÍEN. Jonathan está solo con tres vampiras hambrientas y sin protección. Escribe en su diario que la puerta del castillo está cerrada y la única salida es la ventana — directo al precipicio."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dracula/art/ch2-s9.webp",
+          "text": {
+            "en": "Jonathan's last journal entry from the castle is desperate. He decides to climb down the wall or die trying because staying means becoming vampire food. He writes 'Goodbye all! Mina!' and you can FEEL his terror. This man went on a business trip and ended up in actual hell. Worst client meeting ever.",
+            "zh": "乔纳森在城堡写的最后一篇日记充满绝望。他决定爬墙下去，不成功便成仁，因为留下意味着成为吸血鬼的食物。他写道'再见了大家！米娜！'你能感受到他的恐惧。这个人出差结果到了真正的地狱。史上最糟糕的客户会面。",
+            "es": "La última entrada del diario de Jonathan desde el castillo es desesperada. Decide bajar por la pared o morir intentándolo porque quedarse significa ser comida de vampiros. Escribe '¡Adiós a todos! ¡Mina!' y puedes SENTIR su terror. Este hombre fue a un viaje de negocios y terminó en el infierno literal. La peor reunión con un cliente DE LA HISTORIA."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dracula/art/ch2-s10.webp",
+          "text": {
+            "en": "We don't find out what happens to Jonathan for CHAPTERS. Stoker just cuts away to England and leaves you hanging. Did he make it? Did the vampires get him? The suspense is actually painful. This book invented so many horror techniques we take for granted. The cliffhanger? The slow build? The unreliable narrator stuck in danger? All Dracula.",
+            "zh": "我们好几章都不知道乔纳森发生了什么。斯托克直接切到英国，让你悬着心。他逃出来了吗？吸血鬼抓到他了吗？悬念简直让人煎熬。这本书发明了太多我们现在习以为常的恐怖技巧。悬念？慢慢铺垫？困在危险中的不可靠叙述者？都是德古拉首创的。",
+            "es": "No descubrimos qué pasa con Jonathan durante CAPÍTULOS. Stoker simplemente corta a Inglaterra y te deja en suspenso. ¿Lo logró? ¿Lo atraparon las vampiras? El suspenso es físicamente doloroso. Este libro inventó tantas técnicas de terror que damos por sentado. ¿El suspenso? ¿La tensión gradual? ¿El narrador poco confiable atrapado en peligro? Todo es de Drácula."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Ship of Death",
+        "zh": "死亡之船",
+        "es": "El barco de la muerte"
+      },
+      "coverImage": "/classic/dracula/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dracula/art/ch3-s1.webp",
+          "text": {
+            "en": "A Russian ship called the Demeter crashes into the harbor at Whitby, England during a massive storm. When people board it, every single crew member is DEAD. The captain is lashed to the wheel with a crucifix in his hands, his face frozen in terror. And a huge black dog leaps off the ship and vanishes into the night. Dracula has arrived.",
+            "zh": "一艘名叫德米特号的俄罗斯船在一场巨大风暴中撞入英国惠特比港。人们登船时发现每个船员都死了。船长被绑在舵轮上，手里握着十字架，脸上凝固着恐惧。一只巨大的黑狗从船上跳下消失在夜色中。德古拉来了。",
+            "es": "Un barco ruso llamado Deméter se estrella en el puerto de Whitby, Inglaterra, durante una tormenta masiva. Cuando la gente sube, cada tripulante está MUERTO. El capitán está atado al timón con un crucifijo en las manos, su cara congelada en terror. Y un perro negro enorme salta del barco y desaparece en la noche. Drácula ha llegado."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dracula/art/ch3-s2.webp",
+          "text": {
+            "en": "The ship's log tells the whole story. Crew members vanished one by one during the voyage. Strange sounds below deck. The remaining sailors went mad with fear. The captain wrote that he could see a tall thin man who wasn't part of the crew appearing and disappearing. Dracula picked them off like a horror movie and the captain documented ALL of it.",
+            "zh": "船上的航海日志讲述了整个故事。航行中船员一个接一个消失。甲板下传来奇怪的声音。剩下的水手被恐惧逼疯了。船长写道他能看到一个不属于船员的高瘦男人出现又消失。德古拉像恐怖电影一样逐个消灭他们，船长记录了一切。",
+            "es": "El registro del barco cuenta toda la historia. Los tripulantes desaparecieron uno por uno durante el viaje. Sonidos extraños bajo cubierta. Los marineros restantes enloquecieron de miedo. El capitán escribió que podía ver a un hombre alto y delgado que no era parte de la tripulación apareciendo y desapareciendo. Drácula los eliminó como en una película de terror y el capitán documentó TODO."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dracula/art/ch3-s3.webp",
+          "text": {
+            "en": "The Demeter chapter is genuinely one of the scariest things ever written. It's told entirely through the captain's log — short entries getting more and more panicked. You know everyone dies. You know the creature is hunting them in the dark hold of the ship. And there's NOWHERE to run in the middle of the ocean. Pure claustrophobic terror.",
+            "zh": "德米特号这章是有史以来写过的最恐怖的东西之一。完全通过船长日志讲述——短短的条目越来越恐慌。你知道所有人都会死。你知道那个生物在黑暗的船舱里猎杀他们。在大海中央无处可逃。纯粹的幽闭恐惧式恐怖。",
+            "es": "El capítulo del Deméter es genuinamente una de las cosas más aterradoras jamás escritas. Se cuenta enteramente a través del registro del capitán — entradas cortas cada vez más desesperadas. Sabes que todos mueren. Sabes que la criatura los caza en la bodega oscura del barco. Y NO HAY ADÓNDE correr en medio del océano. Terror claustrofóbico puro."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dracula/art/ch3-s4.webp",
+          "text": {
+            "en": "Lucy and Mina are staying in Whitby when all this happens. Lucy has been sleepwalking, which she's never done before. Mina finds her one night in the churchyard on the cliff, in her white nightgown, with a dark figure bending over her. When Mina reaches her, Lucy has two small puncture wounds on her neck. Oh no. Oh NO.",
+            "zh": "这一切发生时露西和米娜正在惠特比度假。露西开始梦游，她以前从没这样。一天晚上米娜在悬崖上的教堂墓地找到她，穿着白色睡袍，一个黑色身影正俯身在她上方。米娜到达时，露西脖子上有两个小穿刺伤口。不。不不不。",
+            "es": "Lucy y Mina están quedándose en Whitby cuando todo esto pasa. Lucy ha estado caminando dormida, algo que nunca había hecho. Mina la encuentra una noche en el cementerio sobre el acantilado, en su camisón blanco, con una figura oscura inclinada sobre ella. Cuando Mina la alcanza, Lucy tiene dos pequeñas heridas de punción en el cuello. Oh no. OH NO."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dracula/art/ch3-s5.webp",
+          "text": {
+            "en": "Whitby is a real town and it's genuinely atmospheric. The ruined abbey on the cliff, the old churchyard with tilting gravestones, the 199 steps climbing up from the harbor. Stoker stayed there on vacation and was like 'this is perfect for my vampire novel.' He was SO right. You can still visit all these places today.",
+            "zh": "惠特比是一个真实的小镇，气氛感十足。悬崖上废弃的修道院、墓碑歪斜的古老教堂墓地、从港口向上延伸的199级台阶。斯托克在那里度假时想'这地方写吸血鬼小说太完美了。'他太对了。今天你还能去这些地方参观。",
+            "es": "Whitby es un pueblo real y genuinamente atmosférico. La abadía en ruinas sobre el acantilado, el viejo cementerio con lápidas inclinadas, los 199 escalones subiendo desde el puerto. Stoker se quedó ahí de vacaciones y pensó 'esto es perfecto para mi novela de vampiros.' Tenía TODA la razón. Puedes visitar todos estos lugares hoy."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dracula/art/ch3-s6.webp",
+          "text": {
+            "en": "Lucy starts getting weaker and paler every day. She has strange dreams about flapping wings and red eyes at her window. The puncture marks on her neck keep reopening. Dr. Seward is baffled — her blood is draining but he can't find the cause. She's wasting away right in front of everyone and nobody understands why.",
+            "zh": "露西每天都在变得更虚弱、更苍白。她做关于拍打翅膀和窗户红眼睛的怪梦。脖子上的穿刺伤口不断重新打开。苏厄德医生困惑不已——她的血在流失但找不到原因。她在所有人面前消瘦下去，没人理解为什么。",
+            "es": "Lucy se debilita y palidece más cada día. Tiene sueños extraños sobre alas aleteando y ojos rojos en su ventana. Las marcas de punción en su cuello siguen abriéndose. El Dr. Seward está desconcertado — su sangre se drena pero no puede encontrar la causa. Se consume frente a todos y nadie entiende por qué."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dracula/art/ch3-s7.webp",
+          "text": {
+            "en": "Fifty boxes of Transylvanian earth get delivered to a creepy old estate called Carfax, right next to Dr. Seward's asylum. Renfield goes absolutely BERSERK. He starts screaming 'The Master is coming!' and tries to escape. Nobody connects the dots yet. The vampire literally moved in next door and they don't even know vampires exist.",
+            "zh": "五十箱特兰西瓦尼亚的泥土被运到一个叫卡法克斯的阴森古宅，就在苏厄德医生的精神病院旁边。伦菲尔德彻底发疯了。他开始尖叫'主人要来了！'试图逃跑。但没人把线索联系起来。吸血鬼搬到隔壁了，他们甚至不知道吸血鬼存在。",
+            "es": "Cincuenta cajas de tierra transilvana son entregadas a una vieja propiedad escalofriante llamada Carfax, justo al lado del manicomio del Dr. Seward. Renfield se vuelve completamente LOCO. Empieza a gritar '¡El Maestro viene!' e intenta escapar. Nadie conecta los puntos todavía. El vampiro literalmente se mudó al lado y ni siquiera saben que los vampiros existen."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dracula/art/ch3-s8.webp",
+          "text": {
+            "en": "We get a newspaper article about a 'large dog' terrorizing the neighborhood, killing other animals and terrifying children. A zookeeper reports a wolf escaped from the zoo after a mysterious stranger visited at night. Dracula is gathering his animal army. He controls wolves, bats, rats, and fog itself. The man commands WEATHER. Overpowered much?",
+            "zh": "我们看到一篇关于'大狗'恐吓社区的新闻报道，杀死其他动物，吓唬小孩。动物园管理员报告一只狼在一个神秘陌生人夜访后逃脱了。德古拉在集结他的动物军队。他控制狼、蝙蝠、老鼠，甚至雾本身。这个人能控制天气。也太开挂了吧？",
+            "es": "Vemos un artículo periodístico sobre un 'perro grande' aterrorizando el vecindario, matando otros animales y asustando niños. Un cuidador del zoológico reporta que un lobo escapó después de que un extraño misterioso visitó de noche. Drácula está reuniendo su ejército animal. Controla lobos, murciélagos, ratas, y la niebla misma. El hombre controla el CLIMA. ¿No les parece demasiado poder?"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dracula/art/ch3-s9.webp",
+          "text": {
+            "en": "There's this incredible detail where Dracula is spotted walking around London in daylight — looking younger, blending in. He can walk in the sun, he just loses his powers during the day. That's from the original novel! The 'vampires die in sunlight' thing was made up later by movies. Book Dracula just gets weaker in daytime. Way scarier honestly.",
+            "zh": "有一个不可思议的细节：有人发现德古拉大白天在伦敦街上走——看起来更年轻，混在人群中。他能在阳光下行走，只是白天失去能力。这是原著里的设定！'吸血鬼见光就死'是后来电影编的。书里的德古拉白天只是变弱。说实话更恐怖。",
+            "es": "Hay un detalle increíble donde ven a Drácula caminando por Londres a la luz del día — viéndose más joven, mezclándose. Puede caminar bajo el sol, solo pierde sus poderes durante el día. ¡Eso es de la novela original! Lo de 'los vampiros mueren con la luz del sol' lo inventaron después las películas. El Drácula del libro solo se debilita de día. Mucho más aterrador la verdad."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dracula/art/ch3-s10.webp",
+          "text": {
+            "en": "Meanwhile, Mina gets a letter that Jonathan is alive — he's in a hospital in Budapest, barely conscious, raving about monsters. She rushes to him and they get married immediately. He gives her his journal but tells her not to read it unless something terrible happens. It's sealed with wax. You already KNOW that seal is getting broken.",
+            "zh": "与此同时，米娜收到信说乔纳森还活着——他在布达佩斯的医院里，几乎昏迷，不停说着怪物。她赶到他身边，他们立即结婚。他把日记给她但告诉她除非发生可怕的事否则不要读。日记用蜡封着。你就知道那个封印肯定会被打开。",
+            "es": "Mientras tanto, Mina recibe una carta de que Jonathan está vivo — está en un hospital en Budapest, apenas consciente, delirando sobre monstruos. Corre hacia él y se casan inmediatamente. Le da su diario pero le dice que no lo lea a menos que pase algo terrible. Está sellado con cera. Ya SABES que ese sello se va a romper."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Lucy's Transformation",
+        "zh": "露西的转变",
+        "es": "La transformación de Lucy"
+      },
+      "coverImage": "/classic/dracula/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dracula/art/ch4-s1.webp",
+          "text": {
+            "en": "Dr. Seward calls in his old mentor Professor Van Helsing from Amsterdam. Van Helsing takes one look at Lucy and his face goes white. He knows EXACTLY what's happening but won't say it out loud yet. He orders garlic flowers hung around Lucy's room and around her neck. The others think he's lost it. He hasn't.",
+            "zh": "苏厄德医生从阿姆斯特丹请来了他的老导师范海辛教授。范海辛看了露西一眼，脸就白了。他完全知道发生了什么，但还不肯说出来。他命令在露西房间四周和她脖子上挂大蒜花。其他人以为他疯了。他没有。",
+            "es": "El Dr. Seward llama a su antiguo mentor, el Profesor Van Helsing, desde Ámsterdam. Van Helsing le echa un vistazo a Lucy y su cara se pone blanca. Sabe EXACTAMENTE qué está pasando pero no lo dice en voz alta todavía. Ordena que cuelguen flores de ajo alrededor del cuarto de Lucy y en su cuello. Los demás piensan que perdió la razón. No la perdió."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dracula/art/ch4-s2.webp",
+          "text": {
+            "en": "They do FOUR blood transfusions on Lucy — Arthur, Seward, Van Helsing, and Quincey all give blood. But every night, the blood is somehow drained again. Van Helsing's garlic keeps working until Lucy's mother, trying to help, opens the window for fresh air and removes the garlic. MOM NO. The one night without protection and Dracula comes.",
+            "zh": "他们给露西做了四次输血——亚瑟、苏厄德、范海辛和昆西都献了血。但每天晚上，血又不知怎地被抽走了。范海辛的大蒜一直在起作用，直到露西的妈妈想帮忙，打开窗户通风并拿掉了大蒜。妈不要！没有保护的那一晚德古拉就来了。",
+            "es": "Le hacen CUATRO transfusiones de sangre a Lucy — Arthur, Seward, Van Helsing y Quincey todos dan sangre. Pero cada noche, la sangre de alguna manera se drena de nuevo. El ajo de Van Helsing funciona hasta que la madre de Lucy, intentando ayudar, abre la ventana para aire fresco y quita el ajo. ¡MAMÁ NO! La única noche sin protección y Drácula viene."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dracula/art/ch4-s3.webp",
+          "text": {
+            "en": "Lucy's mother dies of a heart attack when a wolf crashes through the window — sent by Dracula. Lucy is left completely unprotected and Dracula drains her almost dry. She writes a final note to Arthur calling him her husband. The servants are drugged. Nobody is coming to help. Stoker describes her lying there, pale as marble, and it WRECKS you.",
+            "zh": "当一只狼——被德古拉派来的——撞破窗户时，露西的妈妈心脏病发作死了。露西完全没有保护，德古拉几乎把她的血抽干。她给亚瑟写了最后一张纸条，称他为丈夫。仆人们被下了药。没人会来帮忙。斯托克描写她躺在那里，苍白如大理石，让人心碎。",
+            "es": "La madre de Lucy muere de un ataque al corazón cuando un lobo se estrella por la ventana — enviado por Drácula. Lucy queda completamente desprotegida y Drácula la drena casi por completo. Escribe una nota final a Arthur llamándolo su esposo. Los sirvientes están drogados. Nadie viene a ayudar. Stoker la describe acostada ahí, pálida como mármol, y te DESTRUYE."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dracula/art/ch4-s4.webp",
+          "text": {
+            "en": "Lucy dies. But it's not over. Van Helsing tells the men they need to go to her tomb. They find her coffin empty. That night, they see her in the churchyard — but she's CHANGED. Her sweet face is cruel now, her lips stained red. She's carrying a stolen child. She sees Arthur and says 'Come to me, my husband' in this horrible seductive voice.",
+            "zh": "露西死了。但还没结束。范海辛告诉男人们他们需要去她的墓穴。他们发现棺材是空的。那天晚上，他们在教堂墓地看到了她——但她变了。她甜美的脸庞变得残忍，嘴唇染红。她抱着一个偷来的孩子。她看到亚瑟说'来吧，我的丈夫'，用一种可怕的诱惑声音。",
+            "es": "Lucy muere. Pero no se acabó. Van Helsing les dice a los hombres que necesitan ir a su tumba. Encuentran su ataúd vacío. Esa noche, la ven en el cementerio — pero ha CAMBIADO. Su cara dulce ahora es cruel, sus labios manchados de rojo. Lleva un niño robado. Ve a Arthur y dice 'Ven a mí, esposo mío' con una voz horrible y seductora."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dracula/art/ch4-s5.webp",
+          "text": {
+            "en": "Arthur almost goes to her. That's how powerful vampire Lucy is — she can override his grief and common sense with one sentence. Van Helsing holds up a crucifix and she HISSES. The sweet girl they all loved is gone. What's left is a predator wearing her face. It's one of the most devastating scenes in the whole book.",
+            "zh": "亚瑟差点走向她。吸血鬼露西就是这么强大——一句话就能压过他的悲伤和理智。范海辛举起十字架，她发出嘶嘶声。他们深爱的甜美女孩已经不在了。留下的是一个披着她面孔的掠食者。这是整本书中最令人心碎的场景之一。",
+            "es": "Arthur casi va hacia ella. Así de poderosa es Lucy vampira — puede anular su duelo y sentido común con una sola frase. Van Helsing levanta un crucifijo y ella SISEA. La chica dulce que todos amaban se fue. Lo que queda es un depredador usando su cara. Es una de las escenas más devastadoras de todo el libro."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dracula/art/ch4-s6.webp",
+          "text": {
+            "en": "Van Helsing explains what must be done to free Lucy's soul. Arthur has to drive a wooden stake through her heart. HER FIANCÉ has to do it. Not Van Helsing, not Seward — Arthur. Because it has to be an act of love. Arthur sobbing as he hammers the stake while Lucy screams and writhes is absolutely gut-wrenching. I cried.",
+            "zh": "范海辛解释了必须做什么才能释放露西的灵魂。亚瑟必须把木桩钉入她的心脏。她的未婚夫必须做这件事。不是范海辛，不是苏厄德——是亚瑟。因为这必须是一个爱的行为。亚瑟一边哭一边锤木桩，露西尖叫挣扎，简直撕心裂肺。我哭了。",
+            "es": "Van Helsing explica lo que deben hacer para liberar el alma de Lucy. Arthur tiene que clavarle una estaca de madera en el corazón. SU PROMETIDO tiene que hacerlo. No Van Helsing, no Seward — Arthur. Porque tiene que ser un acto de amor. Arthur llorando mientras martilla la estaca mientras Lucy grita y se retuerce es absolutamente desgarrador. Lloré."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dracula/art/ch4-s7.webp",
+          "text": {
+            "en": "After the stake, Lucy's face becomes peaceful again. She looks like the sweet girl they loved. Van Helsing says her soul is now free. They cut off her head and fill her mouth with garlic to make sure she stays dead. It's gruesome but also somehow tender? Arthur says he finally feels like he's truly buried the woman he loved.",
+            "zh": "木桩之后，露西的脸重新变得安详。她看起来又像她们深爱的甜美女孩。范海辛说她的灵魂现在自由了。他们割下她的头，往嘴里塞满大蒜以确保她不会复活。很血腥但又莫名温柔？亚瑟说他终于觉得真正埋葬了他爱的女人。",
+            "es": "Después de la estaca, el rostro de Lucy se vuelve pacífico de nuevo. Se ve como la chica dulce que amaban. Van Helsing dice que su alma ahora es libre. Le cortan la cabeza y llenan su boca con ajo para asegurarse de que permanezca muerta. Es macabro pero también ¿de alguna manera tierno? Arthur dice que finalmente siente que realmente enterró a la mujer que amaba."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dracula/art/ch4-s8.webp",
+          "text": {
+            "en": "Now Van Helsing drops the truth bomb: the thing that killed Lucy is a vampire called Nosferatu, and he is HERE in London. He's been here for weeks, living in that creepy Carfax estate next to the asylum. All the boxes of earth? Those are his sleeping places. They need to destroy every single one or he can always come back.",
+            "zh": "现在范海辛抛出了真相炸弹：杀死露西的东西是一个叫诺斯费拉图的吸血鬼，他现在就在伦敦。他已经在这里待了好几周，住在精神病院旁边那个阴森的卡法克斯庄园。所有那些泥土箱子？都是他的睡觉地点。他们必须摧毁每一个，否则他永远都能回来。",
+            "es": "Ahora Van Helsing suelta la bomba de verdad: lo que mató a Lucy es un vampiro llamado Nosferatu, y está AQUÍ en Londres. Ha estado aquí por semanas, viviendo en esa escalofriante propiedad Carfax junto al manicomio. ¿Todas las cajas de tierra? Son sus lugares para dormir. Necesitan destruir cada una o siempre podrá volver."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dracula/art/ch4-s9.webp",
+          "text": {
+            "en": "The men are FURIOUS. Arthur wants revenge for Lucy. Quincey wants to fight. Seward wants answers. Van Helsing organizes them into a vampire hunting party. He explains the rules: vampires can't enter a house uninvited, they sleep in consecrated earth, crosses and garlic repel them, and they must be staked, beheaded, or burned. Study group from hell.",
+            "zh": "男人们怒不可遏。亚瑟想为露西复仇。昆西想要战斗。苏厄德想要答案。范海辛把他们组织成一个猎吸血鬼小队。他解释规则：吸血鬼未经邀请不能进入房屋，他们睡在神圣的泥土中，十字架和大蒜可以驱赶他们，必须被木桩钉死、砍头或烧死。来自地狱的学习小组。",
+            "es": "Los hombres están FURIOSOS. Arthur quiere venganza por Lucy. Quincey quiere pelear. Seward quiere respuestas. Van Helsing los organiza en un grupo de caza de vampiros. Explica las reglas: los vampiros no pueden entrar a una casa sin invitación, duermen en tierra consagrada, las cruces y el ajo los repelen, y deben ser estacados, decapitados o quemados. Grupo de estudio del infierno."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dracula/art/ch4-s10.webp",
+          "text": {
+            "en": "What makes Lucy's death hit so hard is that she was INNOCENT. She didn't do anything wrong. She was just sleeping by an open window and a monster chose her. Stoker makes you love Lucy in her letters — she's funny, warm, completely alive — and then takes her away slowly. It's grief told through a horror story. And it's devastating.",
+            "zh": "让露西的死如此沉重的是她是无辜的。她什么都没做错。她只是在开着的窗户旁睡觉，一个怪物选中了她。斯托克在信中让你爱上露西——她有趣、温暖、充满活力——然后慢慢把她夺走。这是通过恐怖故事讲述的悲伤。令人心碎。",
+            "es": "Lo que hace que la muerte de Lucy pegue tan fuerte es que era INOCENTE. No hizo nada malo. Solo estaba durmiendo junto a una ventana abierta y un monstruo la eligió. Stoker te hace amar a Lucy en sus cartas — es graciosa, cálida, completamente viva — y luego te la quita lentamente. Es duelo contado a través de una historia de terror. Y es devastador."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Mina and the Hunt Begins",
+        "zh": "米娜与猎杀开始",
+        "es": "Mina y la caza comienza"
+      },
+      "coverImage": "/classic/dracula/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dracula/art/ch5-s1.webp",
+          "text": {
+            "en": "Mina finally reads Jonathan's journal and realizes his Transylvanian nightmare was REAL. She shows it to Van Helsing and his reaction confirms everything. He reads it in one night and tells Mina that her husband is the bravest man alive. Then he says 'Madam Mina, you are one of God's women.' He immediately recognizes she's the smartest person in the room.",
+            "zh": "米娜终于读了乔纳森的日记，意识到他在特兰西瓦尼亚的噩梦是真的。她把日记给范海辛看，他的反应证实了一切。他一晚上就读完了，告诉米娜她丈夫是世上最勇敢的人。然后说'米娜夫人，你是上帝的女人。'他立刻认出她是房间里最聪明的人。",
+            "es": "Mina finalmente lee el diario de Jonathan y se da cuenta de que su pesadilla transilvana fue REAL. Se lo muestra a Van Helsing y su reacción confirma todo. Lo lee en una noche y le dice a Mina que su esposo es el hombre más valiente del mundo. Luego dice 'Señora Mina, usted es una mujer de Dios.' Inmediatamente reconoce que ella es la persona más inteligente del grupo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dracula/art/ch5-s2.webp",
+          "text": {
+            "en": "Mina is INCREDIBLE. She collects all the journals, letters, newspaper clippings, and Dr. Seward's phonograph recordings and types them into chronological order. She creates a complete timeline of Dracula's movements. Without her organizational brain, they'd have no idea what they're dealing with. She's basically building a case file against a vampire. Iconic.",
+            "zh": "米娜太厉害了。她收集所有日记、信件、报纸剪报和苏厄德医生的录音，按时间顺序整理打字。她建立了一份德古拉行踪的完整时间线。没有她的组织能力，他们根本不知道在面对什么。她基本上在建立一份针对吸血鬼的案卷。传奇。",
+            "es": "Mina es INCREÍBLE. Recopila todos los diarios, cartas, recortes de periódico y grabaciones fonográficas del Dr. Seward y los transcribe en orden cronológico. Crea una línea de tiempo completa de los movimientos de Drácula. Sin su cerebro organizativo, no tendrían idea de a qué se enfrentan. Básicamente está armando un expediente contra un vampiro. Icónica."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dracula/art/ch5-s3.webp",
+          "text": {
+            "en": "The team raids Carfax and finds most of the earth boxes, but some have already been moved across London. Dracula has been distributing his soil to multiple safe houses. The men have to track down every single one. Rats swarm them in the dark estate. It's disgusting and terrifying and they do it anyway. These guys go HARD.",
+            "zh": "团队突袭卡法克斯，找到了大部分泥土箱子，但有些已经被搬到伦敦各处。德古拉一直在把泥土分散到多个安全屋。男人们必须追踪每一个。老鼠在黑暗的庄园里围攻他们。又恶心又恐怖，但他们还是做了。这些人太猛了。",
+            "es": "El equipo asalta Carfax y encuentra la mayoría de las cajas de tierra, pero algunas ya fueron movidas por todo Londres. Drácula ha estado distribuyendo su tierra a múltiples refugios. Los hombres tienen que rastrear cada una. Las ratas los rodean en la oscura propiedad. Es asqueroso y aterrador y lo hacen de todas formas. Estos tipos van CON TODO."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dracula/art/ch5-s4.webp",
+          "text": {
+            "en": "Then the men make the WORST decision: they exclude Mina from the planning because they want to 'protect' her. Van Helsing who literally called her brilliant goes along with it. They leave her alone in the asylum at night. ALONE. In a building next to a vampire's lair. While the vampire knows exactly who she is. The audacity of these men.",
+            "zh": "然后男人们做了最糟糕的决定：他们把米娜排除在计划之外，因为要'保护'她。之前明明称赞她聪明的范海辛也同意了。他们晚上把她独自留在精神病院。独自一人。在一栋紧挨吸血鬼巢穴的建筑里。而吸血鬼清楚地知道她是谁。这些男人真是太自以为是了。",
+            "es": "Entonces los hombres toman la PEOR decisión: excluyen a Mina de la planificación porque quieren 'protegerla.' Van Helsing que literalmente la llamó brillante acepta. La dejan sola en el manicomio de noche. SOLA. En un edificio junto a la guarida de un vampiro. Mientras el vampiro sabe exactamente quién es ella. La audacia de estos hombres."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dracula/art/ch5-s5.webp",
+          "text": {
+            "en": "Renfield begs Dr. Seward to let him go. He's lucid, calm, almost sane. He says 'I am no lunatic. I pray you let me leave this house at once.' Something has changed in him — he's genuinely afraid now. But Seward refuses. That night Renfield is found smashed on his cell floor, dying. Dracula came through, and Renfield tried to stop him.",
+            "zh": "伦菲尔德恳求苏厄德医生放他走。他清醒、冷静，几乎正常。他说'我不是疯子。求你让我立刻离开这里。'他身上有什么变了——他现在是真的害怕。但苏厄德拒绝了。那天晚上伦菲尔德被发现摔在牢房地上，奄奄一息。德古拉来过了，伦菲尔德试图阻止他。",
+            "es": "Renfield le suplica al Dr. Seward que lo deje ir. Está lúcido, calmado, casi cuerdo. Dice 'No soy un lunático. Le ruego que me deje salir de esta casa de inmediato.' Algo cambió en él — ahora tiene genuino miedo. Pero Seward se niega. Esa noche encuentran a Renfield destrozado en el piso de su celda, muriendo. Drácula pasó por ahí, y Renfield intentó detenerlo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dracula/art/ch5-s6.webp",
+          "text": {
+            "en": "The men rush to Mina's room and find the most horrifying scene in the book. Dracula is there, forcing Mina to drink blood from a wound in his chest. Jonathan is in some kind of trance beside her. Dracula looks up at them with blazing red eyes. When they charge in with crucifixes, he turns to mist and vanishes. This scene HAUNTS me.",
+            "zh": "男人们冲向米娜的房间，发现了书中最恐怖的场景。德古拉在那里，强迫米娜从他胸口的伤口喝血。乔纳森在她旁边陷入某种恍惚。德古拉抬头看着他们，眼睛燃烧着红光。当他们拿着十字架冲进来时，他化为雾气消失了。这个场景一直萦绕在我脑海里。",
+            "es": "Los hombres corren al cuarto de Mina y encuentran la escena más horrificante del libro. Drácula está ahí, forzando a Mina a beber sangre de una herida en su pecho. Jonathan está en algún tipo de trance junto a ella. Drácula los mira con ojos rojos ardientes. Cuando cargan con crucifijos, se convierte en niebla y desaparece. Esta escena me PERSIGUE."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dracula/art/ch5-s7.webp",
+          "text": {
+            "en": "By forcing Mina to drink his blood, Dracula created a psychic link between them. He can now see through her eyes and know their plans. She has a red mark on her forehead where Van Helsing touches her with a holy wafer — it BURNS her skin. Mina cries 'Unclean! Unclean!' She's becoming contaminated and everyone knows it, including her.",
+            "zh": "通过强迫米娜喝他的血，德古拉在他们之间建立了心灵链接。他现在可以通过她的眼睛看到一切，知道他们的计划。范海辛用圣饼碰她额头时留下了一个红印——烫伤了她的皮肤。米娜哭道'不洁！不洁！'她正在被污染，所有人都知道，包括她自己。",
+            "es": "Al forzar a Mina a beber su sangre, Drácula creó un vínculo psíquico entre ellos. Ahora puede ver a través de sus ojos y conocer sus planes. Tiene una marca roja en la frente donde Van Helsing la toca con una hostia sagrada — le QUEMA la piel. Mina llora '¡Impura! ¡Impura!' Se está contaminando y todos lo saben, incluyendo ella."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dracula/art/ch5-s8.webp",
+          "text": {
+            "en": "But here's the twist that's SO smart: the psychic link works BOTH WAYS. When Van Helsing hypnotizes Mina at dawn and dusk — the liminal moments when the link is strongest — she can see through Dracula's eyes too. She describes hearing water lapping and chains creaking. They realize Dracula is on a SHIP. He's running back to Transylvania.",
+            "zh": "但这里有个超聪明的反转：心灵链接是双向的。当范海辛在黎明和黄昏——链接最强的过渡时刻——催眠米娜时，她也能通过德古拉的眼睛看到。她描述听到水声和锁链的嘎吱声。他们意识到德古拉在船上。他正在逃回特兰西瓦尼亚。",
+            "es": "Pero aquí está el giro que es TAN inteligente: el vínculo psíquico funciona en AMBAS direcciones. Cuando Van Helsing hipnotiza a Mina al amanecer y atardecer — los momentos liminales cuando el vínculo es más fuerte — ella puede ver a través de los ojos de Drácula también. Describe oír agua chapoteando y cadenas crujiendo. Se dan cuenta de que Drácula está en un BARCO. Está huyendo a Transilvania."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dracula/art/ch5-s9.webp",
+          "text": {
+            "en": "Mina makes them all promise: if she turns, they must stake her like they did Lucy. She doesn't want to become a monster. Jonathan breaks down crying. Van Helsing swears it. The ticking clock is NOW her transformation. Every hour Dracula lives, she gets closer to becoming a vampire. The hunt just got deeply personal.",
+            "zh": "米娜让他们所有人承诺：如果她转变了，必须像对露西一样用木桩钉她。她不想变成怪物。乔纳森崩溃大哭。范海辛发誓了。现在的倒计时是她的转变。德古拉每多活一小时，她就离变成吸血鬼更近一步。这场猎杀变得极其私人了。",
+            "es": "Mina les hace prometer a todos: si se transforma, deben estacarla como hicieron con Lucy. No quiere convertirse en un monstruo. Jonathan se derrumba llorando. Van Helsing lo jura. El reloj corriendo ahora es SU transformación. Cada hora que Drácula vive, ella se acerca más a convertirse en vampira. La caza se volvió profundamente personal."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dracula/art/ch5-s10.webp",
+          "text": {
+            "en": "The men sanitize all the earth boxes across London — they break into properties, bribe workers, and consecrate the soil so Dracula can't use them. He has nowhere safe to sleep in England anymore. So he flees on a ship called the Czarina Catherine, heading for the Black Sea. The hunters prepare to chase him across Europe. Road trip from HELL.",
+            "zh": "男人们净化了伦敦所有的泥土箱子——他们破门而入、贿赂工人、祝圣泥土让德古拉无法使用。他在英国再也没有安全的睡觉地方了。所以他乘一艘叫沙皇凯瑟琳号的船逃跑，前往黑海。猎人们准备追他穿越欧洲。来自地狱的公路旅行。",
+            "es": "Los hombres sanean todas las cajas de tierra por Londres — irrumpen en propiedades, sobornan trabajadores y consagran la tierra para que Drácula no pueda usarlas. Ya no tiene ningún lugar seguro para dormir en Inglaterra. Así que huye en un barco llamado Czarina Catherine, rumbo al Mar Negro. Los cazadores se preparan para perseguirlo por Europa. Viaje por carretera del INFIERNO."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "Van Helsing's Investigation",
+        "zh": "范海辛的调查",
+        "es": "La investigación de Van Helsing"
+      },
+      "coverImage": "/classic/dracula/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dracula/art/ch6-s1.webp",
+          "text": {
+            "en": "Van Helsing is such a fascinating character. He's a doctor, lawyer, philosopher, and metaphysician all in one. He KNOWS about vampires but he also knows nobody will believe him unless he proves it scientifically. So he gathers evidence carefully, testing every supernatural claim. He's basically a scientist investigating the impossible. I love him.",
+            "zh": "范海辛是一个非常迷人的角色。他集医生、律师、哲学家和形而上学家于一身。他知道吸血鬼的存在，但也知道除非用科学证明，否则没人会相信他。所以他仔细收集证据，测试每一个超自然声明。他基本上是一个调查不可能之事的科学家。我太喜欢他了。",
+            "es": "Van Helsing es un personaje fascinante. Es doctor, abogado, filósofo y metafísico todo en uno. SABE sobre vampiros pero también sabe que nadie le creerá a menos que lo pruebe científicamente. Así que reúne evidencia cuidadosamente, probando cada afirmación sobrenatural. Es básicamente un científico investigando lo imposible. Lo amo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dracula/art/ch6-s2.webp",
+          "text": {
+            "en": "The team splits up for the chase. Jonathan and Arthur take a steamship up the Danube. Quincey and Seward go overland on horseback. Van Helsing takes Mina on a separate route toward Castle Dracula itself. They're converging from multiple directions because Dracula must NOT reach his castle where he's most powerful.",
+            "zh": "团队为了追捕分头行动。乔纳森和亚瑟乘汽船沿多瑙河而上。昆西和苏厄德骑马走陆路。范海辛带米娜走另一条路直奔德古拉城堡。他们从多个方向包抄，因为德古拉绝不能回到他最强大的城堡。",
+            "es": "El equipo se separa para la persecución. Jonathan y Arthur toman un barco de vapor por el Danubio. Quincey y Seward van por tierra a caballo. Van Helsing lleva a Mina por una ruta separada hacia el Castillo Drácula mismo. Convergen desde múltiples direcciones porque Drácula NO debe llegar a su castillo donde es más poderoso."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dracula/art/ch6-s3.webp",
+          "text": {
+            "en": "Mina's condition worsens during the journey. She sleeps more, eats less, and the burn mark on her forehead stays angry red. At dawn and dusk she goes into trances and reports what she senses through Dracula. He's moving fast upriver. She's both their greatest weapon and their ticking time bomb. The irony is crushing.",
+            "zh": "旅途中米娜的状况恶化了。她睡得更多、吃得更少，额头上的烧伤保持着愤怒的红色。在黎明和黄昏她会进入恍惚状态，报告通过德古拉感知到的。他正在快速逆流而上。她既是他们最强大的武器，也是定时炸弹。这种讽刺令人窒息。",
+            "es": "La condición de Mina empeora durante el viaje. Duerme más, come menos, y la marca de quemadura en su frente sigue rojo furioso. Al amanecer y atardecer entra en trances y reporta lo que siente a través de Drácula. Se mueve rápido río arriba. Es tanto su arma más poderosa como su bomba de tiempo. La ironía es aplastante."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dracula/art/ch6-s4.webp",
+          "text": {
+            "en": "Van Helsing's research reveals that Dracula was based on a REAL person — Vlad Tepes, a 15th-century Romanian prince known as Vlad the Impaler. He was famous for impaling his enemies on stakes. The vampire Dracula studied at something called the Scholomance — a legendary school where the Devil taught dark arts. Even his education is terrifying.",
+            "zh": "范海辛的研究揭示德古拉基于一个真实人物——弗拉德·采佩什，15世纪的罗马尼亚王子，被称为穿刺公。他以将敌人钉在木桩上闻名。吸血鬼德古拉在一个叫舒洛曼斯的地方学习——一所传说中魔鬼教授黑暗艺术的学校。连他的教育背景都很恐怖。",
+            "es": "La investigación de Van Helsing revela que Drácula se basó en una persona REAL — Vlad Tepes, un príncipe rumano del siglo XV conocido como Vlad el Empalador. Era famoso por empalar a sus enemigos en estacas. El vampiro Drácula estudió en algo llamado la Scholomance — una escuela legendaria donde el Diablo enseñaba artes oscuras. Hasta su educación es aterradora."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dracula/art/ch6-s5.webp",
+          "text": {
+            "en": "The race across Europe is told through telegrams, train schedules, and ship manifests. It feels like a thriller. Stoker researched actual shipping routes and rail timetables to make it realistic. You're checking maps wondering if they'll catch up in time. A Gothic horror novel turns into a breathless chase story and it WORKS perfectly.",
+            "zh": "穿越欧洲的追逐通过电报、火车时刻表和船运清单来讲述。感觉像一部惊悚片。斯托克研究了真实的航运路线和铁路时刻表使其逼真。你会查看地图，想知道他们能否及时赶上。一本哥特恐怖小说变成了一个令人窒息的追逐故事，效果完美。",
+            "es": "La carrera por Europa se cuenta a través de telegramas, horarios de trenes y manifiestos de barcos. Se siente como un thriller. Stoker investigó rutas de envío reales y horarios ferroviarios para hacerlo realista. Estás revisando mapas preguntándote si llegarán a tiempo. Una novela de horror gótico se convierte en una historia de persecución sin aliento y FUNCIONA perfectamente."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dracula/art/ch6-s6.webp",
+          "text": {
+            "en": "Van Helsing notices that Mina is changing even in small ways. Her teeth are getting sharper. She pulls away from garlic. She can't eat normal food. But she FIGHTS it. She stays awake when she wants to sleep, prays when the darkness calls. Mina's willpower against the vampire curse is one of the most powerful things in the book.",
+            "zh": "范海辛注意到米娜在细微之处也在变化。她的牙齿变得更尖。她开始回避大蒜。她吃不下正常食物。但她在反抗。她想睡却保持清醒，黑暗召唤时她祈祷。米娜对抗吸血鬼诅咒的意志力是书中最强大的东西之一。",
+            "es": "Van Helsing nota que Mina está cambiando incluso en pequeños detalles. Sus dientes se están afilando. Se aleja del ajo. No puede comer comida normal. Pero LUCHA contra eso. Se mantiene despierta cuando quiere dormir, reza cuando la oscuridad la llama. La fuerza de voluntad de Mina contra la maldición vampírica es una de las cosas más poderosas del libro."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dracula/art/ch6-s7.webp",
+          "text": {
+            "en": "Here's something wild about this book: it was published in 1897 and it has more technology than most Victorian novels. Typewriters, phonographs, telegrams, blood transfusions, train schedules. Stoker was OBSESSED with modernity fighting ancient evil. It's science versus superstition, the new world versus the old. That tension gives the book so much energy.",
+            "zh": "这本书有个很疯狂的点：它出版于1897年，却比大多数维多利亚小说有更多科技。打字机、留声机、电报、输血、火车时刻表。斯托克痴迷于现代性与古老邪恶的对抗。是科学对迷信，新世界对旧世界。这种张力给了这本书巨大的能量。",
+            "es": "Algo loco de este libro: se publicó en 1897 y tiene más tecnología que la mayoría de novelas victorianas. Máquinas de escribir, fonógrafos, telegramas, transfusiones de sangre, horarios de tren. Stoker estaba OBSESIONADO con la modernidad luchando contra el mal antiguo. Es ciencia versus superstición, el nuevo mundo versus el viejo. Esa tensión le da al libro tanta energía."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dracula/art/ch6-s8.webp",
+          "text": {
+            "en": "Dracula himself barely appears in the novel — he has maybe a dozen speaking scenes in the whole book. But his PRESENCE is everywhere. In Lucy's pale face. In Renfield's ravings. In the bite marks and nightmares and wolves. Stoker understood that the scariest monster is the one you can't see. The one you only glimpse in reflections that don't reflect.",
+            "zh": "德古拉本人在小说中很少出场——整本书可能只有十几个说话场景。但他的存在感无处不在。在露西苍白的脸上。在伦菲尔德的疯言疯语中。在咬痕、噩梦和狼群中。斯托克明白最可怕的怪物是你看不到的那个。你只能在不会反射的镜子里瞥见的那个。",
+            "es": "Drácula mismo apenas aparece en la novela — tiene quizás una docena de escenas hablando en todo el libro. Pero su PRESENCIA está en todas partes. En la cara pálida de Lucy. En los delirios de Renfield. En las marcas de mordida, las pesadillas y los lobos. Stoker entendió que el monstruo más aterrador es el que no puedes ver. El que solo vislumbras en reflejos que no reflejan."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dracula/art/ch6-s9.webp",
+          "text": {
+            "en": "The Gypsies — the Szgany — are transporting Dracula's earth box upriver on a boat toward his castle. They're his loyal servants, moving fast. The hunters track their progress through local informants and Mina's visions. It becomes this frantic calculation: can they intercept the box before it reaches the Borgo Pass? The math is NOT looking good.",
+            "zh": "吉普赛人——齐格尼人——正在用船沿河上游运送德古拉的泥土箱子回城堡。他们是他忠诚的仆人，行动很快。猎人通过当地线人和米娜的异象追踪他们的进展。变成了一场疯狂的计算：他们能在箱子到达博尔戈山口之前截住吗？数据看起来不妙。",
+            "es": "Los gitanos — los Szgany — transportan la caja de tierra de Drácula río arriba en un bote hacia su castillo. Son sus siervos leales, moviéndose rápido. Los cazadores rastrean su progreso a través de informantes locales y las visiones de Mina. Se convierte en un cálculo frenético: ¿pueden interceptar la caja antes de que llegue al Paso de Borgo? Las matemáticas NO se ven bien."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dracula/art/ch6-s10.webp",
+          "text": {
+            "en": "As they get closer to Transylvania, the landscape becomes familiar from Jonathan's journal — those same dark forests, those same mountain passes. Everything has come full circle. The novel began with a young man traveling innocently into darkness, and now a whole army of people who've lost everything are marching back to finish it. The symmetry is PERFECT.",
+            "zh": "当他们靠近特兰西瓦尼亚时，景色变得和乔纳森日记中描述的一样——同样黑暗的森林，同样的山口。一切都回到了原点。小说以一个年轻人天真地走向黑暗开始，现在一整支失去一切的人的军队正在回来结束这一切。这种对称太完美了。",
+            "es": "A medida que se acercan a Transilvania, el paisaje se vuelve familiar del diario de Jonathan — esos mismos bosques oscuros, esos mismos pasos de montaña. Todo ha cerrado el círculo. La novela comenzó con un joven viajando inocentemente hacia la oscuridad, y ahora todo un ejército de personas que han perdido todo marcha de regreso para terminar con esto. La simetría es PERFECTA."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Racing to Transylvania",
+        "zh": "奔向特兰西瓦尼亚",
+        "es": "Carrera hacia Transilvania"
+      },
+      "coverImage": "/classic/dracula/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dracula/art/ch7-s1.webp",
+          "text": {
+            "en": "Van Helsing and Mina reach Castle Dracula ahead of the others. He draws a circle of holy wafer crumbs around Mina for protection and goes inside alone. When he enters, the three vampire women from Jonathan's journal are there — beautiful, terrifying, beckoning him. Even Van Helsing, who knows EVERYTHING, almost falls under their spell. Nobody is immune.",
+            "zh": "范海辛和米娜比其他人先到达德古拉城堡。他用圣饼碎屑在米娜周围画了一个保护圈，独自进入城堡。当他进入时，乔纳森日记中的三个女吸血鬼在那里——美丽、恐怖、向他招手。连知道一切的范海辛都差点被她们的魔力控制。没有人能免疫。",
+            "es": "Van Helsing y Mina llegan al Castillo Drácula antes que los demás. Dibuja un círculo de migajas de hostia sagrada alrededor de Mina para protección y entra solo. Cuando entra, las tres vampiras del diario de Jonathan están ahí — hermosas, terroríficas, llamándolo. Incluso Van Helsing, que lo sabe TODO, casi cae bajo su hechizo. Nadie es inmune."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dracula/art/ch7-s2.webp",
+          "text": {
+            "en": "Van Helsing stakes all three vampire women in their coffins. It's awful — they're gorgeous and pleading and they scream as they die. But he does it because it has to be done. He also finds and destroys Dracula's own coffin in the castle crypt. Even if the count somehow escapes the hunters, he can never come home again.",
+            "zh": "范海辛在棺材里用木桩钉死了三个女吸血鬼。太可怕了——她们美丽而哀求，死时尖叫。但他必须这么做。他还在城堡地下墓穴找到并摧毁了德古拉自己的棺材。即使伯爵以某种方式逃脱猎人，他也永远不能回家了。",
+            "es": "Van Helsing estaca a las tres vampiras en sus ataúdes. Es horrible — son hermosas y suplican y gritan al morir. Pero lo hace porque tiene que hacerse. También encuentra y destruye el propio ataúd de Drácula en la cripta del castillo. Incluso si el conde de alguna manera escapa de los cazadores, nunca podrá volver a casa."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dracula/art/ch7-s3.webp",
+          "text": {
+            "en": "Outside the castle, Mina sits in her holy circle as snow falls. Wolves circle her but can't cross the barrier. She watches them prowling all night. She writes that she is 'calm in the midst of terror' — she has accepted that she might die or transform, and either way she'll face it with grace. This woman is made of STEEL.",
+            "zh": "城堡外面，米娜坐在圣洁圆圈中，雪花飘落。狼群围绕着她但无法越过屏障。她整晚看着它们巡逻。她写道自己'在恐惧中保持平静'——她已经接受自己可能死去或转变，无论如何她都将优雅地面对。这个女人是钢铁做的。",
+            "es": "Afuera del castillo, Mina se sienta en su círculo sagrado mientras cae la nieve. Los lobos la rodean pero no pueden cruzar la barrera. Los observa merodeando toda la noche. Escribe que está 'tranquila en medio del terror' — ha aceptado que podría morir o transformarse, y de cualquier forma lo enfrentará con gracia. Esta mujer está hecha de ACERO."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dracula/art/ch7-s4.webp",
+          "text": {
+            "en": "The two groups of hunters are converging on the Borgo Pass. Jonathan and Arthur on horseback from one direction. Quincey and Seward from another. They can see the Szgany wagon carrying Dracula's box racing toward the castle. The sun is setting. If Dracula reaches the castle after dark, he'll have full vampire powers. It's literally a race against SUNSET.",
+            "zh": "两组猎人正在向博尔戈山口汇合。乔纳森和亚瑟从一个方向骑马而来。昆西和苏厄德从另一个方向。他们能看到载着德古拉箱子的齐格尼马车正冲向城堡。太阳在落山。如果德古拉在天黑后到达城堡，他将拥有完整的吸血鬼力量。这简直是和日落的赛跑。",
+            "es": "Los dos grupos de cazadores convergen en el Paso de Borgo. Jonathan y Arthur a caballo desde una dirección. Quincey y Seward desde otra. Pueden ver el carro Szgany llevando la caja de Drácula corriendo hacia el castillo. El sol se está poniendo. Si Drácula llega al castillo después del anochecer, tendrá poderes vampíricos completos. Es literalmente una carrera contra el ATARDECER."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dracula/art/ch7-s5.webp",
+          "text": {
+            "en": "The Szgany fight back. They're armed and loyal to Dracula. The hunters charge through them on horseback in this wild, desperate battle in the snow. Jonathan is fighting with a kukri knife, absolutely feral. He's been waiting to face this monster since that castle trapped him. All his rage and trauma is pouring out in this moment.",
+            "zh": "齐格尼人反击了。他们武装齐全，忠于德古拉。猎人们在雪地中骑马冲过他们，展开疯狂绝望的战斗。乔纳森挥舞着廓尔喀弯刀战斗，完全疯了。自从被困在那座城堡以来，他一直在等待面对这个怪物。他所有的愤怒和创伤在这一刻倾泻而出。",
+            "es": "Los Szgany contraatacan. Están armados y son leales a Drácula. Los cazadores cargan a través de ellos a caballo en esta batalla salvaje y desesperada en la nieve. Jonathan pelea con un cuchillo kukri, completamente feral. Ha estado esperando enfrentar a este monstruo desde que el castillo lo atrapó. Toda su rabia y trauma se desbordan en este momento."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dracula/art/ch7-s6.webp",
+          "text": {
+            "en": "They reach the wagon just as the sun touches the horizon. The last rays of daylight are fading. Jonathan and Quincey leap onto the wagon and pry open the earth box. Inside is Dracula — eyes blazing red, a triumphant smile on his face because sunset is SECONDS away. He thinks he's won. He almost has.",
+            "zh": "他们在太阳触及地平线的那一刻到达了马车。最后的阳光正在消退。乔纳森和昆西跳上马车，撬开泥土箱。里面是德古拉——眼睛燃烧着红光，脸上挂着胜利的微笑，因为日落只有几秒钟了。他以为自己赢了。他几乎赢了。",
+            "es": "Llegan al carro justo cuando el sol toca el horizonte. Los últimos rayos de luz se desvanecen. Jonathan y Quincey saltan al carro y abren la caja de tierra. Adentro está Drácula — ojos rojos ardientes, una sonrisa triunfante en su cara porque el atardecer está a SEGUNDOS. Cree que ganó. Casi lo logra."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dracula/art/ch7-s7.webp",
+          "text": {
+            "en": "The whole journey — from London to Budapest to the Danube to the Carpathian Mountains — takes weeks. Every diary entry and telegram ratchets up the tension. Who will get there first? Will Mina turn before they can kill Dracula? The pacing in this section is absolutely MASTERFUL. Stoker builds suspense like nobody else.",
+            "zh": "整个旅程——从伦敦到布达佩斯到多瑙河到喀尔巴阡山脉——持续了好几周。每一篇日记和电报都让紧张感升级。谁会先到那里？米娜会在他们杀死德古拉之前转变吗？这部分的节奏把控绝对是大师级的。斯托克制造悬念的能力无人能及。",
+            "es": "Todo el viaje — de Londres a Budapest, al Danubio, a los Montes Cárpatos — toma semanas. Cada entrada de diario y telegrama aumenta la tensión. ¿Quién llegará primero? ¿Se transformará Mina antes de que puedan matar a Drácula? El ritmo en esta sección es absolutamente MAGISTRAL. Stoker construye suspenso como nadie."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dracula/art/ch7-s8.webp",
+          "text": {
+            "en": "Jonathan transforms during this journey. He goes from a frightened young man to someone cold and determined. Mina writes that his face has become 'set and stern' and there's no fear in him anymore, only purpose. Being trapped in that castle broke something in him, but it also forged something harder. His character arc is INCREDIBLE.",
+            "zh": "乔纳森在这段旅程中蜕变了。他从一个害怕的年轻人变成了冷静而坚定的人。米娜写道他的脸变得'坚毅而严峻'，他不再有恐惧，只有目标。被困在那座城堡里打碎了他内心的某些东西，但也锻造了更坚硬的东西。他的角色成长令人惊叹。",
+            "es": "Jonathan se transforma durante este viaje. Pasa de ser un joven asustado a alguien frío y determinado. Mina escribe que su cara se ha vuelto 'firme y severa' y ya no hay miedo en él, solo propósito. Estar atrapado en ese castillo rompió algo en él, pero también forjó algo más duro. Su arco de personaje es INCREÍBLE."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dracula/art/ch7-s9.webp",
+          "text": {
+            "en": "There's this beautiful moment where Mina says she pities Dracula. Even as he's corrupting her, she says 'That poor soul who has wrought all this misery is the saddest case of all.' She recognizes that he was human once, centuries ago, and what he's become is its own kind of hell. Mina's empathy even for the monster is what makes her the hero.",
+            "zh": "有一个很美的时刻，米娜说她同情德古拉。即使他在腐蚀她，她说'那个造成所有这些苦难的可怜灵魂是所有人中最悲惨的。'她认识到他曾经也是人，几个世纪前，而他变成的样子本身就是一种地狱。米娜对怪物的同理心才是让她成为英雄的原因。",
+            "es": "Hay un momento hermoso donde Mina dice que compadece a Drácula. Incluso mientras la corrompe, dice 'Esa pobre alma que ha causado toda esta miseria es el caso más triste de todos.' Reconoce que fue humano una vez, hace siglos, y en lo que se convirtió es su propio tipo de infierno. La empatía de Mina incluso por el monstruo es lo que la hace la heroína."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dracula/art/ch7-s10.webp",
+          "text": {
+            "en": "The final approach to Castle Dracula happens in a blizzard. The hunters are freezing, exhausted, racing against time. Mina is barely conscious. The wolves are closing in. Everything Stoker has been building for 400 pages is converging into this one moment. You can feel every ounce of tension in your bones. This is peak Gothic horror storytelling.",
+            "zh": "最后接近德古拉城堡时正值暴风雪。猎人们寒冷、疲惫、与时间赛跑。米娜几乎失去意识。狼群在逼近。斯托克用400页铺垫的一切都汇聚到了这一个时刻。你能感受到每一丝紧张深入骨髓。这是哥特恐怖叙事的巅峰。",
+            "es": "La aproximación final al Castillo Drácula ocurre en una tormenta de nieve. Los cazadores están congelados, exhaustos, corriendo contra el tiempo. Mina apenas está consciente. Los lobos se acercan. Todo lo que Stoker ha construido durante 400 páginas converge en este momento. Puedes sentir cada gramo de tensión en tus huesos. Esto es la cima de la narrativa de horror gótico."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "The Final Confrontation",
+        "zh": "最终对决",
+        "es": "La confrontación final"
+      },
+      "coverImage": "/classic/dracula/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dracula/art/ch8-s1.webp",
+          "text": {
+            "en": "Jonathan slashes Dracula's throat with his kukri knife while Quincey drives a bowie knife into his heart. It happens in a single desperate moment as the sun dips below the mountains. Dracula's body crumbles to dust instantly. Centuries of evil, gone in one breath. The look on his face as he dies is — and this is wild — PEACE. Almost like he was grateful.",
+            "zh": "乔纳森用廓尔喀弯刀划开了德古拉的喉咙，同时昆西将猎刀刺入他的心脏。这发生在太阳落入山脉的那一个绝望瞬间。德古拉的身体瞬间化为灰烬。几个世纪的邪恶，一瞬间消失。他死时脸上的表情——这很疯狂——是安详。几乎像是他很感激。",
+            "es": "Jonathan le corta la garganta a Drácula con su cuchillo kukri mientras Quincey le clava un cuchillo bowie en el corazón. Sucede en un solo momento desesperado mientras el sol se hunde detrás de las montañas. El cuerpo de Drácula se desintegra en polvo instantáneamente. Siglos de maldad, desaparecidos en un suspiro. La expresión en su cara al morir es — y esto es increíble — PAZ. Casi como si estuviera agradecido."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dracula/art/ch8-s2.webp",
+          "text": {
+            "en": "But Quincey Morris is dying. He was stabbed by the Szgany during the fight and he's bleeding out in the snow. His last act was driving the knife into Dracula's heart. He looks at Mina and sees the burn mark on her forehead VANISH — the curse is broken. He smiles and says 'It was worth it for this.' Then he dies. I am SOBBING.",
+            "zh": "但昆西·莫里斯正在死去。他在战斗中被齐格尼人刺伤，在雪地中流血。他最后的行动是将刀刺入德古拉的心脏。他看着米娜，看到她额头上的烧伤消失了——诅咒被打破了。他微笑着说'为了这个，一切都值了。'然后他死了。我哭死了。",
+            "es": "Pero Quincey Morris está muriendo. Fue apuñalado por los Szgany durante la pelea y se desangra en la nieve. Su último acto fue clavar el cuchillo en el corazón de Drácula. Mira a Mina y ve la marca de quemadura en su frente DESVANECERSE — la maldición se rompió. Sonríe y dice 'Valió la pena por esto.' Luego muere. Estoy LLORANDO."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dracula/art/ch8-s3.webp",
+          "text": {
+            "en": "The moment Dracula dies, Mina is FREE. The vampire taint leaves her completely. The red mark heals without a scar. She's herself again — fully human, fully alive. Jonathan holds her in the snow as the castle looms behind them. They survived. Against an immortal monster, they actually won. But the cost was real people they loved.",
+            "zh": "德古拉死的那一刻，米娜自由了。吸血鬼的污染完全离开了她。红印愈合了，没有留下疤痕。她又是自己了——完全的人类，完全活着。乔纳森在雪地中抱着她，城堡在他们身后耸立。他们活下来了。面对一个不朽的怪物，他们真的赢了。但代价是他们爱的真实的人。",
+            "es": "El momento en que Drácula muere, Mina es LIBRE. La corrupción vampírica la abandona completamente. La marca roja sana sin cicatriz. Es ella misma de nuevo — completamente humana, completamente viva. Jonathan la sostiene en la nieve mientras el castillo se cierne detrás de ellos. Sobrevivieron. Contra un monstruo inmortal, realmente ganaron. Pero el costo fueron personas reales que amaban."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dracula/art/ch8-s4.webp",
+          "text": {
+            "en": "There's a short epilogue set seven years later. Jonathan and Mina have a son. They named him Quincey, after the man who died saving Mina. Little Quincey's birthday is the same day the vampire died. Van Helsing holds the boy and calls him 'a bundle of names' linking everyone who fought together. It's bittersweet and absolutely perfect.",
+            "zh": "有一个七年后的短尾声。乔纳森和米娜有了一个儿子。他们给他取名昆西，纪念为救米娜而死的人。小昆西的生日正是吸血鬼死去的那天。范海辛抱着男孩称他为'一束名字'，连接着所有一起战斗的人。苦涩而甜蜜，绝对完美。",
+            "es": "Hay un breve epílogo ambientado siete años después. Jonathan y Mina tienen un hijo. Lo llamaron Quincey, por el hombre que murió salvando a Mina. El cumpleaños del pequeño Quincey es el mismo día que murió el vampiro. Van Helsing sostiene al niño y lo llama 'un manojo de nombres' conectando a todos los que lucharon juntos. Es agridulce y absolutamente perfecto."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dracula/art/ch8-s5.webp",
+          "text": {
+            "en": "Jonathan notes that they went back over all the documents Mina compiled and realized there's almost no concrete proof any of it happened. The typewritten pages, the phonograph cylinders, the telegrams — none of it would hold up in court. Van Helsing laughs and says they don't need proof. They LIVED it. The truth doesn't always need evidence.",
+            "zh": "乔纳森注意到他们重新检查了米娜编纂的所有文件，发现几乎没有任何具体证据证明这一切发生过。打字的页面、留声机唱筒、电报——没有一样在法庭上站得住脚。范海辛笑着说他们不需要证据。他们亲身经历了。真相不一定需要证据。",
+            "es": "Jonathan nota que revisaron todos los documentos que Mina compiló y se dieron cuenta de que casi no hay prueba concreta de que algo pasó. Las páginas mecanografiadas, los cilindros del fonógrafo, los telegramas — nada se sostendría en un tribunal. Van Helsing se ríe y dice que no necesitan pruebas. Lo VIVIERON. La verdad no siempre necesita evidencia."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dracula/art/ch8-s6.webp",
+          "text": {
+            "en": "What blows my mind is that Stoker wrote this in 1897 and it STILL holds up. The found-footage format? Horror movies use it constantly. The charismatic villain? Every sexy vampire since owes Dracula a debt. The strong female lead who outsmarts the monster? Mina walked so Buffy could run. This book literally INVENTED modern horror.",
+            "zh": "让我震撼的是斯托克1897年写的这本书到现在还不过时。伪纪录片格式？恐怖电影一直在用。有魅力的反派？此后每一个性感吸血鬼都欠德古拉一份人情。比怪物更聪明的女主角？米娜先行一步，巴菲才能奔跑。这本书literally发明了现代恐怖。",
+            "es": "Lo que me vuela la cabeza es que Stoker escribió esto en 1897 y TODAVÍA se mantiene. ¿El formato de metraje encontrado? Las películas de terror lo usan constantemente. ¿El villano carismático? Cada vampiro sexy desde entonces le debe una deuda a Drácula. ¿La protagonista fuerte que supera al monstruo? Mina caminó para que Buffy pudiera correr. Este libro literalmente INVENTÓ el horror moderno."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dracula/art/ch8-s7.webp",
+          "text": {
+            "en": "The real horror of Dracula isn't fangs or coffins — it's VIOLATION. Dracula enters homes uninvited, corrupts innocent people, drains them against their will. He turns Lucy into a predator and forces Mina to drink from him. It's about consent and boundaries and the terror of something ancient that doesn't care about either. That's why it still resonates.",
+            "zh": "德古拉真正的恐怖不是尖牙或棺材——是侵犯。德古拉不请自入，腐蚀无辜的人，违背他们的意愿吸取他们。他把露西变成掠食者，强迫米娜喝他的血。这是关于同意和边界，以及对两者都不在乎的古老存在的恐惧。这就是为什么它至今仍引起共鸣。",
+            "es": "El verdadero horror de Drácula no son los colmillos ni los ataúdes — es la VIOLACIÓN. Drácula entra a casas sin invitación, corrompe personas inocentes, las drena contra su voluntad. Convierte a Lucy en depredadora y obliga a Mina a beber de él. Es sobre consentimiento, límites y el terror de algo antiguo que no respeta ninguno. Por eso todavía resuena."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dracula/art/ch8-s8.webp",
+          "text": {
+            "en": "Fun fact: Bram Stoker originally wanted to call the book 'The Un-Dead' and the vampire was going to be named Count Wampyr. He found the name 'Dracula' in a library book about Romanian history and changed it. IMAGINE if he hadn't. 'Count Wampyr' sounds like a cereal mascot, not the most iconic villain in literary history. Thank goodness for libraries.",
+            "zh": "冷知识：布莱姆·斯托克原本想把书叫'不死者'，吸血鬼本来叫瓦姆皮尔伯爵。他在图书馆一本关于罗马尼亚历史的书里发现了'德古拉'这个名字，然后改了。想象一下如果他没改。'瓦姆皮尔伯爵'听起来像麦片吉祥物，不是文学史上最标志性的反派。感谢图书馆。",
+            "es": "Dato curioso: Bram Stoker originalmente quería llamar al libro 'El No-Muerto' y el vampiro se iba a llamar Conde Wampyr. Encontró el nombre 'Drácula' en un libro de biblioteca sobre historia rumana y lo cambió. IMAGINA si no lo hubiera hecho. 'Conde Wampyr' suena como mascota de cereal, no como el villano más icónico de la historia literaria. Gracias a Dios por las bibliotecas."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dracula/art/ch8-s9.webp",
+          "text": {
+            "en": "Stoker never saw the book become a massive success — it sold okay during his lifetime but didn't explode until the 1922 film Nosferatu and the 1931 Bela Lugosi movie. Now Dracula is THE vampire. Every vampire story since — Twilight, Buffy, Interview with the Vampire, Castlevania — is standing on Bram Stoker's shoulders. He created an entire GENRE.",
+            "zh": "斯托克从没看到这本书大获成功——他在世时销量还行，但直到1922年的《诺斯费拉图》和1931年贝拉·卢戈西的电影才爆红。现在德古拉就是吸血鬼的代名词。之后的每个吸血鬼故事——暮光之城、巴菲、夜访吸血鬼、恶魔城——都站在斯托克的肩膀上。他创造了一整个类型。",
+            "es": "Stoker nunca vio que el libro se convirtiera en un éxito masivo — se vendió bien durante su vida pero no explotó hasta la película Nosferatu de 1922 y la de Bela Lugosi de 1931. Ahora Drácula ES el vampiro. Cada historia de vampiros desde entonces — Crepúsculo, Buffy, Entrevista con el Vampiro, Castlevania — está parada sobre los hombros de Bram Stoker. Creó un GÉNERO entero."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dracula/art/ch8-s10.webp",
+          "text": {
+            "en": "Read this book. I mean it. It's not like the movies — it's BETTER. It's scarier, sadder, more romantic, and more feminist than any adaptation. The friendship between the hunters, Mina's brilliance, Lucy's tragedy, and Dracula's terrifying quiet power — none of the movies capture all of it. The original is still the best vampire story ever told. Period.",
+            "zh": "去读这本书。我是认真的。它不像电影——它更好。比任何改编都更恐怖、更悲伤、更浪漫、更女性主义。猎人之间的友谊、米娜的聪慧、露西的悲剧、德古拉可怕的静默力量——没有一部电影能捕捉到全部。原著至今仍是有史以来最好的吸血鬼故事。句号。",
+            "es": "Lee este libro. Lo digo en serio. No es como las películas — es MEJOR. Es más aterrador, más triste, más romántico y más feminista que cualquier adaptación. La amistad entre los cazadores, la brillantez de Mina, la tragedia de Lucy, y el aterrador poder silencioso de Drácula — ninguna película captura todo. El original sigue siendo la mejor historia de vampiros jamás contada. Punto."
+          }
+        }
+      ]
+    }
+  ]
+}

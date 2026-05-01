@@ -1,0 +1,242 @@
+{
+  "slug": "spot-the-red-flags",
+  "title": {
+    "en": "Red Flags Aren't Just for Dating"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Red Flags Aren't Just for Dating"
+      },
+      "subheading": {
+        "en": "Manipulation has a pattern. Learn to see it -- in relationships, friendships, and everywhere in between."
+      },
+      "bridge": {
+        "en": "Let's start with why this is so hard to spot..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,95)'><circle cx='0' cy='0' r='50' fill='#dc2626' opacity='0.04'/><circle cx='0' cy='0' r='35' fill='#dc2626' opacity='0.06'/><g transform='translate(0,-8)'><path d='M0,-20 L12,-8 L7,-8 L7,12 L-7,12 L-7,-8 L-12,-8 Z' fill='#dc2626' opacity='0.7'/><line x1='0' y1='18' x2='0' y2='28' stroke='#dc2626' stroke-width='3' stroke-linecap='round'/></g></g><text x='170' y='170' fill='#374151' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>Manipulation has a pattern.</text><text x='170' y='190' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>Learn to see it.</text><g fill='#dc2626' opacity='0.15'><circle cx='55' cy='50' r='3'/><circle cx='285' cy='55' r='4'/><circle cx='50' cy='185' r='3'/><circle cx='290' cy='180' r='3'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why It's So Hard to See"
+      },
+      "quote": {
+        "en": "Nobody walks into a toxic relationship knowing it's toxic. It starts feeling like the best thing that ever happened to you."
+      },
+      "attribution": {
+        "en": "Lundy Bancroft, Why Does He Do That?"
+      },
+      "body": {
+        "en": "Here's the thing about manipulation: it never starts with the bad part.\n\nIt starts with someone who makes you feel seen. Someone who texts back instantly. Someone who says all the right things. Someone who seems to understand you better than anyone else ever has. It feels incredible -- because it's designed to.\n\nThe early phase of a manipulative relationship -- romantic or platonic -- feels like connection on a level you've never experienced. That's not a coincidence. It's a strategy. And the intensity of that beginning is exactly what makes the later parts so confusing, because you keep thinking: \"But it was so good at the start. Maybe I can get back to that.\"\n\nYou can't. Because the start wasn't real. It was the setup."
+      },
+      "bridge": {
+        "en": "Let's look at exactly how that setup works..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE TIMELINE YOU DON'T SEE</text><g transform='translate(40,55)'><path d='M0,80 Q65,-30 130,40 Q195,110 260,90' fill='none' stroke='#dc2626' stroke-width='2.5'/><circle cx='0' cy='80' r='5' fill='#16a34a' opacity='0.6'/><text x='0' y='100' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Start</text><text x='0' y='112' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>\"Amazing\"</text><circle cx='65' cy='15' r='5' fill='#eab308' opacity='0.6'/><text x='65' y='5' fill='#a16207' font-size='8' text-anchor='middle' font-family='sans-serif'>Peak</text><text x='65' y='-7' fill='#a16207' font-size='7' text-anchor='middle' font-family='sans-serif'>\"Best ever\"</text><circle cx='130' cy='45' r='5' fill='#dc2626' opacity='0.4'/><text x='130' y='65' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Shift</text><text x='130' y='77' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>\"Confusing\"</text><circle cx='260' cy='90' r='5' fill='#dc2626' opacity='0.8'/><text x='260' y='110' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Trapped</text><text x='260' y='122' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>\"Can't leave\"</text></g><g transform='translate(40,185)'><rect width='260' height='22' rx='4' fill='#dc2626' opacity='0.06'/><text x='130' y='15' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>The start wasn't real. It was the setup.</text></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Phase 1: Love-Bombing"
+      },
+      "quote": {
+        "en": "Love-bombing isn't love. It's a down payment on control."
+      },
+      "attribution": {
+        "en": "Relationship psychology"
+      },
+      "body": {
+        "en": "Love-bombing is when someone overwhelms you with attention, affection, and validation at an intensity that feels too good to be true -- because it is.\n\nIn dating: \"You're the only person who truly gets me.\" Constant texting. Gifts out of nowhere. Wanting to be exclusive after a week. Saying \"I love you\" before they've seen you handle a bad day.\n\nIn friendships: \"You're my only real friend.\" Inside jokes that exclude everyone else. Getting upset if you hang out with other people. Making you feel like the most important person alive.\n\nThe key tell: it's too much, too fast, and it comes with an unspoken expectation of loyalty. Real connection builds gradually. Love-bombing skips the building phase and goes straight to intensity. Pay attention to the speed."
+      },
+      "bridge": {
+        "en": "Once you're hooked, the next phase starts..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>LOVE-BOMBING SIGNALS</text><g transform='translate(170,100)'><circle cx='0' cy='0' r='55' fill='#dc2626' opacity='0.04'/><text x='0' y='-32' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>\"You're the only one\"</text><text x='45' y='-12' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>Constant</text><text x='45' y='-2' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>texts</text><text x='40' y='25' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>Gifts</text><text x='0' y='45' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>\"I love you\" (week 1)</text><text x='-45' y='20' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>Exclusive</text><text x='-45' y='30' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>fast</text><text x='-42' y='-15' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>Too much</text><text x='-42' y='-5' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>too fast</text><circle cx='0' cy='0' r='15' fill='#dc2626' opacity='0.1'/><text x='0' y='4' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOU</text></g><g transform='translate(40,175)'><rect width='260' height='30' rx='4' fill='#dc2626' opacity='0.06'/><text x='130' y='12' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Real connection builds gradually.</text><text x='130' y='24' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Love-bombing skips the building. Pay attention to the speed.</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Phase 2: Isolation"
+      },
+      "quote": {
+        "en": "They don't lock the door. They convince you that everyone outside the room is the problem."
+      },
+      "attribution": {
+        "en": "Domestic violence research"
+      },
+      "body": {
+        "en": "Once the bond is set, the next move is cutting you off from the people who might help you see what's happening.\n\nIt rarely sounds like \"Don't talk to them.\" It sounds like: \"I just don't think Sarah is a real friend. She talks behind your back.\" \"Your mom doesn't understand us.\" \"I feel like your friends don't want us to be happy.\" \"You're different when you're around them -- I like you better when it's just us.\"\n\nSlowly, your circle shrinks. Not because someone banned you from seeing your friends -- but because they made it uncomfortable enough that you stopped on your own. And the smaller your world gets, the more you depend on them. That's the point.\n\nIf someone consistently makes you feel guilty for spending time with other people, that is not love. That is control wearing a mask."
+      },
+      "bridge": {
+        "en": "And when you push back, they have a script for that too..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>HOW ISOLATION WORKS</text><g transform='translate(170,110)'><circle cx='0' cy='0' r='18' fill='#dc2626' opacity='0.12'/><text x='0' y='4' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOU</text><g fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif' opacity='0.3'><text x='-55' y='-35'>Best friend</text><text x='55' y='-30'>Mom</text><text x='-60' y='15'>Group chat</text><text x='60' y='20'>Team</text><text x='0' y='55'>Other friends</text></g><g stroke='#dc2626' stroke-width='1.5' opacity='0.5'><line x1='-15' y1='-10' x2='-45' y2='-30' stroke-dasharray='4,4'/><line x1='15' y1='-8' x2='45' y2='-25' stroke-dasharray='4,4'/><line x1='-18' y1='5' x2='-50' y2='10' stroke-dasharray='4,4'/><line x1='18' y1='5' x2='50' y2='15' stroke-dasharray='4,4'/><line x1='0' y1='18' x2='0' y2='45' stroke-dasharray='4,4'/><path d='M-30,-22 L-28,-18' stroke='#dc2626' stroke-width='2.5'/><path d='M-34,-20 L-28,-18' stroke='#dc2626' stroke-width='2.5'/><path d='M30,-18 L32,-14' stroke='#dc2626' stroke-width='2.5'/><path d='M26,-16 L32,-14' stroke='#dc2626' stroke-width='2.5'/></g></g><g transform='translate(40,180)'><rect width='260' height='25' rx='4' fill='#dc2626' opacity='0.06'/><text x='130' y='16' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Your circle shrinks. Your dependence grows. That's the point.</text></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Guilt Trip and the Gaslight"
+      },
+      "quote": {
+        "en": "Guilt-tripping is emotional debt collection for a loan you never took. Gaslighting is making you doubt the receipt."
+      },
+      "attribution": {
+        "en": "Psychology of coercive control"
+      },
+      "body": {
+        "en": "Two weapons. Learn both.\n\nGuilt-tripping: \"After everything I've done for you, this is how you treat me?\" \"I stayed up all night worrying and you can't even text back.\" \"I guess I'm just not important to you.\" It turns every boundary you set into proof that YOU are the bad person. You end up apologizing for having needs.\n\nGaslighting: \"That never happened.\" \"You're remembering it wrong.\" \"You're being so dramatic.\" \"Nobody else thinks that's a big deal.\" It makes you distrust your own memory, your own feelings, your own reality. After enough gaslighting, you start thinking: \"Maybe I AM overreacting. Maybe the problem IS me.\"\n\nIt's not you. If someone consistently makes you question your own experience, that's not a difference of opinion. That's manipulation."
+      },
+      "bridge": {
+        "en": "There's another one that's especially sneaky..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>TWO WEAPONS</text><g transform='translate(40,50)'><rect width='260' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='15' y='18' fill='#dc2626' font-size='10' font-family='sans-serif' font-weight='700'>Guilt-tripping</text><text x='15' y='35' fill='#374151' font-size='8' font-family='sans-serif'>\"After everything I've done for you...\"</text><text x='15' y='50' fill='#374151' font-size='8' font-family='sans-serif'>\"I guess I'm not important to you.\"</text><text x='15' y='63' fill='#6b7280' font-size='7' font-family='sans-serif'>Your boundaries = proof you're the bad person</text></g><g transform='translate(40,135)'><rect width='260' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='15' y='18' fill='#dc2626' font-size='10' font-family='sans-serif' font-weight='700'>Gaslighting</text><text x='15' y='35' fill='#374151' font-size='8' font-family='sans-serif'>\"That never happened.\" \"You're overreacting.\"</text><text x='15' y='50' fill='#374151' font-size='8' font-family='sans-serif'>\"Nobody else thinks that's a big deal.\"</text><text x='15' y='63' fill='#6b7280' font-size='7' font-family='sans-serif'>Your reality = something you can't trust anymore</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The Jealousy Disguise"
+      },
+      "quote": {
+        "en": "Jealousy is not proof of love. It's proof of insecurity -- and when unchecked, it becomes a cage."
+      },
+      "attribution": {
+        "en": "Healthy relationship research"
+      },
+      "body": {
+        "en": "\"I'm not controlling. I just care about you so much.\"\n\nThis is the most common disguise manipulation wears. Jealousy repackaged as devotion. Checking your phone because they're \"worried.\" Getting upset when you talk to someone else because they \"can't help how they feel.\" Wanting to know where you are at all times because they \"just want to make sure you're safe.\"\n\nHere's the test: does their \"caring\" result in you having LESS freedom? Do you change your behavior to avoid their reaction? Do you think twice before talking to certain people because of how they'll respond?\n\nIf yes -- that's not protection. That's surveillance. Real love makes your world bigger, not smaller. Real love isn't threatened by your other relationships. And real love never requires you to shrink yourself to keep someone comfortable."
+      },
+      "bridge": {
+        "en": "This doesn't just happen in dating..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE JEALOUSY TEST</text><g transform='translate(40,50)'><rect width='260' height='45' rx='8' fill='#dc2626' opacity='0.06'/><text x='130' y='16' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>What they say:</text><text x='130' y='33' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>\"I'm not controlling. I just care so much.\"</text></g><g transform='translate(40,110)'><text x='0' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Ask yourself:</text><g transform='translate(0,12)'><rect width='260' height='22' rx='4' fill='#dc2626' opacity='0.05'/><text x='12' y='15' fill='#374151' font-size='8' font-family='sans-serif'>Do I have LESS freedom because of their \"caring\"?</text></g><g transform='translate(0,38)'><rect width='260' height='22' rx='4' fill='#dc2626' opacity='0.05'/><text x='12' y='15' fill='#374151' font-size='8' font-family='sans-serif'>Do I change my behavior to avoid their reaction?</text></g><g transform='translate(0,64)'><rect width='260' height='22' rx='4' fill='#dc2626' opacity='0.05'/><text x='12' y='15' fill='#374151' font-size='8' font-family='sans-serif'>Do I avoid people because of how they'll respond?</text></g></g><g transform='translate(40,190)'><rect width='260' height='22' rx='4' fill='#16a34a' opacity='0.08'/><text x='130' y='15' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>If yes: that's not protection. That's surveillance.</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "It Happens in Friendships Too"
+      },
+      "quote": {
+        "en": "Toxic friendships use the same playbook as toxic relationships. The only difference is the label."
+      },
+      "attribution": {
+        "en": "Adolescent psychology research"
+      },
+      "body": {
+        "en": "Everything you just read? It happens between friends too. Maybe even more often, because nobody talks about it.\n\nThe friend who gets mad if you hang out with other people. The friend who guilt-trips you into canceling plans. The friend who says \"I was just joking\" after saying something cruel. The friend who tells your secrets to prove a point. The friend who makes you feel like you owe them for being your friend.\n\nA manipulative friendship can be just as damaging as a manipulative relationship -- sometimes more, because you don't have the language for it. There's no \"breaking up\" with a friend. There's no hotline for toxic friendships.\n\nBut the patterns are identical: love-bombing, isolation, guilt, gaslighting. And the solution is the same: recognize the pattern, name it, and decide what you deserve."
+      },
+      "bridge": {
+        "en": "So how do you know for sure? There's one test that never fails..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>SAME PLAYBOOK, DIFFERENT LABEL</text><g transform='translate(40,50)'><g><rect width='125' height='130' rx='8' fill='#dc2626' opacity='0.06'/><text x='62' y='20' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Dating</text><text x='62' y='40' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Love-bombing</text><text x='62' y='55' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Isolation</text><text x='62' y='70' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Guilt-tripping</text><text x='62' y='85' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Gaslighting</text><text x='62' y='100' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Jealousy</text><text x='62' y='120' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Control</text></g><g transform='translate(135,0)'><rect width='125' height='130' rx='8' fill='#dc2626' opacity='0.06'/><text x='62' y='20' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Friendship</text><text x='62' y='40' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Love-bombing</text><text x='62' y='55' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Isolation</text><text x='62' y='70' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Guilt-tripping</text><text x='62' y='85' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Gaslighting</text><text x='62' y='100' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Jealousy</text><text x='62' y='120' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Control</text></g></g><g transform='translate(40,195)'><rect width='260' height='18' rx='4' fill='#dc2626' opacity='0.04'/><text x='130' y='13' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>The patterns are identical. The solution is the same.</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Gut Check That Never Fails"
+      },
+      "quote": {
+        "en": "If you consistently feel smaller after spending time with someone, that's not insecurity. That's data."
+      },
+      "attribution": {
+        "en": "A truth worth trusting"
+      },
+      "body": {
+        "en": "Manipulation is hard to spot with logic because manipulators are good at making their behavior sound reasonable. So stop trying to analyze it and ask yourself one question:\n\nDo I feel bigger or smaller around this person?\n\nBigger means: more confident, more yourself, more free to say what you think, more connected to other people in your life.\n\nSmaller means: walking on eggshells, second-guessing yourself, apologizing for things that aren't wrong, feeling drained after every conversation, editing yourself to keep the peace.\n\nYou don't need to prove that someone is manipulating you. You don't need a checklist. You don't need evidence that would hold up in court. If you consistently feel smaller around someone -- that feeling is the evidence. Trust it."
+      },
+      "bridge": {
+        "en": "If you see the pattern, here's what to do..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE ONE QUESTION</text><g transform='translate(170,90)'><rect x='-120' y='-30' width='240' height='60' rx='12' fill='#dc2626' opacity='0.06' stroke='#dc2626' stroke-width='2'/><text x='0' y='-5' fill='#374151' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>Do I feel bigger</text><text x='0' y='15' fill='#374151' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>or smaller around this person?</text></g><g transform='translate(40,145)'><g><rect width='125' height='50' rx='6' fill='#16a34a' opacity='0.08'/><text x='62' y='18' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>BIGGER</text><text x='62' y='33' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Confident, free, connected</text><text x='62' y='44' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>More yourself</text></g><g transform='translate(135,0)'><rect width='125' height='50' rx='6' fill='#dc2626' opacity='0.08'/><text x='62' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>SMALLER</text><text x='62' y='33' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Eggshells, drained, editing</text><text x='62' y='44' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Less yourself</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "What to Do If You See the Pattern"
+      },
+      "quote": {
+        "en": "You don't owe someone an explanation for protecting yourself. 'I'm done' is a complete sentence."
+      },
+      "attribution": {
+        "en": "Boundary-setting principle"
+      },
+      "body": {
+        "en": "If you recognize these patterns in a relationship or friendship, here's your plan:\n\n1. Name it to yourself first. \"This person is manipulating me.\" Say it out loud if you need to. Naming the pattern breaks its power.\n2. Talk to someone outside the relationship. A parent, counselor, therapist, or trusted friend who ISN'T connected to the person. Get an outside perspective.\n3. You do NOT owe them an explanation. You don't need to justify leaving. \"This isn't working for me\" is enough. \"I need space\" is enough. Silence is enough.\n4. Expect the pushback. They may cry. They may threaten. They may love-bomb you again. This is the pattern reasserting itself. It doesn't mean you're wrong.\n5. If you feel unsafe, tell an adult immediately. If someone threatens to hurt themselves if you leave, that is manipulation -- and it's a reason to involve a counselor or call 988 (Suicide & Crisis Lifeline), not a reason to stay."
+      },
+      "bridge": {
+        "en": "Remember this..."
+      },
+      "cards": [
+        {
+          "title": { "en": "Name it to yourself" },
+          "body": { "en": "\"This person is manipulating me.\" Say it. Naming the pattern breaks its power over you." }
+        },
+        {
+          "title": { "en": "Talk to someone outside" },
+          "body": { "en": "Parent, counselor, friend not connected to the person. An outside perspective cuts through the fog." }
+        },
+        {
+          "title": { "en": "You don't owe an explanation" },
+          "body": { "en": "\"This isn't working for me\" is enough. \"I need space\" is enough. Silence is enough." }
+        },
+        {
+          "title": { "en": "Expect the pushback" },
+          "body": { "en": "Tears, threats, love-bombing round 2. This is the pattern fighting to survive. It doesn't mean you're wrong." }
+        },
+        {
+          "title": { "en": "If you feel unsafe, get help" },
+          "body": { "en": "Threats of self-harm = manipulation + crisis. Call 988 or tell an adult. That's not a reason to stay." }
+        }
+      ],
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR EXIT PLAN</text><g transform='translate(40,45)'><g><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.06'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.12'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>1</text><text x='32' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Name it to yourself</text></g><g transform='translate(0,32)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.06'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.12'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>2</text><text x='32' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Talk to someone outside the relationship</text></g><g transform='translate(0,64)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.06'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.12'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>3</text><text x='32' y='17' fill='#374151' font-size='9' font-family='sans-serif'>You do NOT owe them an explanation</text></g><g transform='translate(0,96)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.06'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.12'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>4</text><text x='32' y='17' fill='#374151' font-size='9' font-family='sans-serif'>Expect the pushback (it's the pattern)</text></g><g transform='translate(0,128)'><rect width='260' height='26' rx='5' fill='#dc2626' opacity='0.06'/><circle cx='14' cy='13' r='9' fill='#dc2626' opacity='0.12'/><text x='14' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>5</text><text x='32' y='17' fill='#374151' font-size='9' font-family='sans-serif'>If unsafe, tell an adult / call 988</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Deserve to Feel Bigger"
+      },
+      "quote": {
+        "en": "The right people make you feel more like yourself, not less."
+      },
+      "attribution": {
+        "en": "A truth worth building on"
+      },
+      "body": {
+        "en": "You now know what manipulation looks like -- not the cartoon villain version, but the real version. The one that starts with \"you're the only person who gets me\" and ends with you apologizing for having boundaries.\n\nYou know the phases: love-bombing, isolation, guilt, gaslighting, jealousy dressed as care. You know these patterns show up in friendships just as much as dating. And you know the one question that cuts through all of it: do I feel bigger or smaller around this person?\n\nYou are allowed to leave relationships that drain you. You are allowed to outgrow friendships that hold you back. You don't owe your loyalty to someone who uses it against you.\n\nYou deserve people who make you feel more like yourself, not less. People who celebrate your other relationships instead of competing with them. People who hear \"no\" and respect it instead of punishing you for it. Those people exist. Go find them."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,80)'><circle cx='0' cy='0' r='50' fill='#dc2626' opacity='0.04'/><circle cx='0' cy='0' r='35' fill='#16a34a' opacity='0.06'/><g fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' opacity='0.7'><text x='-35' y='-25'>Confident</text><text x='40' y='-20'>Free</text><text x='-40' y='15'>Connected</text><text x='35' y='20'>Yourself</text><text x='0' y='45'>Growing</text></g><circle cx='0' cy='0' r='16' fill='#16a34a' opacity='0.1'/><text x='0' y='5' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOU</text></g><text x='170' y='158' fill='#374151' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>You deserve relationships</text><text x='170' y='176' fill='#374151' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>that make you feel bigger.</text><text x='170' y='200' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>Not smaller.</text><text x='170' y='220' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Those people exist. Go find them.</text></svg>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)" rx="16"/>
+  <!-- Bouncing sound bars -->
+  <g transform="translate(160,60)">
+    <rect x="0" y="80" width="28" height="120" rx="14" fill="#fbbf24" opacity="0.9"><animate attributeName="height" values="120;180;120" dur="0.8s" repeatCount="indefinite"/><animate attributeName="y" values="80;20;80" dur="0.8s" repeatCount="indefinite"/></rect>
+    <rect x="50" y="40" width="28" height="160" rx="14" fill="#f472b6" opacity="0.9"><animate attributeName="height" values="160;100;160" dur="0.7s" repeatCount="indefinite"/><animate attributeName="y" values="40;100;40" dur="0.7s" repeatCount="indefinite"/></rect>
+    <rect x="100" y="100" width="28" height="100" rx="14" fill="#34d399" opacity="0.9"><animate attributeName="height" values="100;180;100" dur="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="100;20;100" dur="0.9s" repeatCount="indefinite"/></rect>
+    <rect x="150" y="60" width="28" height="140" rx="14" fill="#60a5fa" opacity="0.9"><animate attributeName="height" values="140;80;140" dur="0.6s" repeatCount="indefinite"/><animate attributeName="y" values="60;120;60" dur="0.6s" repeatCount="indefinite"/></rect>
+    <rect x="200" y="90" width="28" height="110" rx="14" fill="#fb923c" opacity="0.9"><animate attributeName="height" values="110;170;110" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="90;30;90" dur="1s" repeatCount="indefinite"/></rect>
+    <rect x="250" y="50" width="28" height="150" rx="14" fill="#e879f9" opacity="0.9"><animate attributeName="height" values="150;90;150" dur="0.75s" repeatCount="indefinite"/><animate attributeName="y" values="50;110;50" dur="0.75s" repeatCount="indefinite"/></rect>
+  </g>
+  <text x="320" y="310" text-anchor="middle" font-family="system-ui,sans-serif" font-size="32" font-weight="800" fill="white" letter-spacing="2">INCREDIBOX</text>
+</svg>

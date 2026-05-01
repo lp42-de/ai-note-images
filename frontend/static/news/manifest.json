@@ -1,0 +1,109 @@
+{
+  "decks": [
+    {
+      "slug": "daily-2026-04-30",
+      "title": {
+        "en": "2026-04-30"
+      },
+      "description": {
+        "en": "15 stories across 3 regions."
+      },
+      "publishedAt": "2026-04-30T12:00:00Z",
+      "slideCount": 15,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "daily-2026-04-29",
+      "title": {
+        "en": "2026-04-29"
+      },
+      "description": {
+        "en": "15 stories across 3 regions."
+      },
+      "publishedAt": "2026-04-29T12:00:00Z",
+      "slideCount": 15,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "daily-2026-04-28",
+      "title": {
+        "en": "2026-04-28"
+      },
+      "description": {
+        "en": "15 stories across 4 regions."
+      },
+      "publishedAt": "2026-04-28T12:00:00Z",
+      "slideCount": 15,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "daily-2026-04-27",
+      "title": {
+        "en": "2026-04-27"
+      },
+      "description": {
+        "en": "15 stories across 3 regions."
+      },
+      "publishedAt": "2026-04-27T12:00:00Z",
+      "slideCount": 15,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "daily-2026-04-26",
+      "title": {
+        "en": "2026-04-26"
+      },
+      "description": {
+        "en": "15 stories across 3 regions."
+      },
+      "publishedAt": "2026-04-26T12:00:00Z",
+      "slideCount": 15,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "daily-2026-04-25",
+      "title": {
+        "en": "2026-04-25"
+      },
+      "description": {
+        "en": "15 stories across 3 regions."
+      },
+      "publishedAt": "2026-04-25T12:00:00Z",
+      "slideCount": 15,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "daily-2026-04-24",
+      "title": {
+        "en": "2026-04-24"
+      },
+      "description": {
+        "en": "18 stories across 6 regions."
+      },
+      "publishedAt": "2026-04-24T12:00:00Z",
+      "slideCount": 18,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    }
+  ]
+}

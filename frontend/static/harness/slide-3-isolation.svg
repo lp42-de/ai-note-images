@@ -1,0 +1,43 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f8f9fa; }
+      .person { fill: #1a3a52; }
+      .bubble { fill: #e0e7ff; stroke: #4f46e5; stroke-width: 2; }
+      .label { font-family: -apple-system, sans-serif; font-size: 16px; fill: #1a3a52; }
+      .title { font-family: -apple-system, sans-serif; font-size: 24px; font-weight: bold; fill: #1a3a52; }
+      .problem { fill: #d97706; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="600" class="bg"/>
+  <text x="600" y="50" text-anchor="middle" class="title">The Agent Ceiling</text>
+
+  <!-- Agent A back-to-back with Agent B -->
+  <circle cx="300" cy="250" r="25" class="person"/>
+  <text x="300" y="320" text-anchor="middle" class="label">Agent A</text>
+
+  <circle cx="500" cy="250" r="25" class="person"/>
+  <text x="500" y="320" text-anchor="middle" class="label">Agent B</text>
+
+  <!-- Thought bubbles (separate) -->
+  <circle cx="280" cy="140" r="40" class="bubble"/>
+  <text x="280" y="145" text-anchor="middle" class="label" font-size="12">Found X:</text>
+  <text x="280" y="165" text-anchor="middle" class="label" font-size="12">Database uses</text>
+  <text x="280" y="185" text-anchor="middle" class="label" font-size="12">transactions</text>
+
+  <circle cx="520" cy="140" r="40" class="bubble"/>
+  <text x="520" y="145" text-anchor="middle" class="label" font-size="12">Investigating:</text>
+  <text x="520" y="165" text-anchor="middle" class="label" font-size="12">Session state</text>
+  <text x="520" y="185" text-anchor="middle" class="label" font-size="12">management</text>
+
+  <!-- X between them (broken connection) -->
+  <text x="400" y="270" text-anchor="middle" class="problem" font-size="48" font-weight="bold">✕</text>
+
+  <!-- Bottom explanation -->
+  <rect x="250" y="420" width="700" height="130" fill="none" stroke="#d97706" stroke-width="2" rx="8"/>
+  <text x="600" y="455" text-anchor="middle" class="label" font-weight="bold" fill="#d97706" font-size="18">Radio Silence</text>
+  <text x="600" y="490" text-anchor="middle" class="label" fill="#1a3a52">Agent A finds something important, but Agent B</text>
+  <text x="600" y="515" text-anchor="middle" class="label" fill="#1a3a52">doesn't know. Result: missed opportunity to iterate.</text>
+  <text x="600" y="540" text-anchor="middle" class="label" fill="#1a3a52">They work in silos. No coordination.</text>
+</svg>

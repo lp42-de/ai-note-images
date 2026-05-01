@@ -1,0 +1,289 @@
+{
+  "slug": "feedback-is-a-gift",
+  "title": {
+    "en": "Feedback Is a Gift"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Feedback Is a Gift"
+      },
+      "subheading": {
+        "en": "Learning to hear \"here's how to make it better\" without hearing \"you're not good enough.\""
+      },
+      "bridge": {
+        "en": "The first time someone gave me real feedback, I wanted to disappear. Here's what I wish I'd known..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><defs><linearGradient id='fg-bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#fdf8f0'/><stop offset='100%' stop-color='#f5efe3'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#fg-bg)'/><g transform='translate(170,95)'><rect x='-30' y='-25' width='60' height='55' rx='8' fill='none' stroke='#b45309' stroke-width='2' opacity='0.5'/><rect x='-25' y='-20' width='50' height='45' rx='6' fill='#b45309' opacity='0.06'/><path d='M-20,-25 Q0,-45 20,-25' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='0' cy='-45' r='4' fill='#b45309' opacity='0.4'/><line x1='-12' y1='0' x2='12' y2='0' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/><line x1='-12' y1='8' x2='8' y2='8' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/><line x1='-12' y1='16' x2='10' y2='16' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/></g><g opacity='0.15'><circle cx='70' cy='180' r='4' fill='#1e3a5f'/><circle cx='270' cy='180' r='4' fill='#1e3a5f'/></g><text x='170' y='200' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>unwrap it</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why Feedback Stings"
+      },
+      "quote": {
+        "en": "We all need people who will give us feedback. That's how we improve."
+      },
+      "attribution": {
+        "en": "Bill Gates"
+      },
+      "body": {
+        "en": "Someone says 'your introduction was a little weak' and your brain hears 'you are weak.' That's not a character flaw. That's your brain's identity threat response.\n\nWhen we receive feedback, our brain treats it like a physical threat. The amygdala fires. Cortisol spikes. We go into fight-or-flight -- defending ourselves, shutting down, or mentally discrediting the person who dared to critique us.\n\nThis is why even well-intentioned feedback can feel like an attack. Your brain isn't distinguishing between 'your essay needs a stronger conclusion' and 'you're not good enough.' It's blurring them together. The first step to receiving feedback well is understanding this: the sting is biological. It's your brain protecting your identity. And you can learn to override it."
+      },
+      "bridge": {
+        "en": "The override starts with one crucial distinction..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><circle cx='0' cy='0' r='35' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.3'/><circle cx='0' cy='0' r='18' fill='#b45309' opacity='0.08'/><text x='0' y='4' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>identity</text><g stroke='#b45309' stroke-width='1.5' opacity='0.4'><path d='M-35,-10 L-45,-15' fill='none'/><path d='M35,-10 L45,-15' fill='none'/><path d='M-30,20 L-40,28' fill='none'/><path d='M30,20 L40,28' fill='none'/><path d='M0,-35 L0,-45' fill='none'/></g><text x='-50' y='-18' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.5'>threat</text><text x='45' y='-18' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.5'>threat</text></g><text x='170' y='170' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>the sting is biological, not personal</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Behavior vs. Identity"
+      },
+      "quote": {
+        "en": "You are not your mistakes. You are not your struggles."
+      },
+      "attribution": {
+        "en": "Elizabeth Gilbert"
+      },
+      "body": {
+        "en": "Here's the reframe that changes everything: feedback is about what you did, not who you are.\n\n'Your introduction was weak' is about one paragraph in one essay. It is not a statement about your intelligence, your worth, or your future. But your brain will try to make it one.\n\nPractice this separation: 'The feedback is about the introduction. Not about me.' Say it in your head every time. This isn't denial -- it's accuracy. A coach who says 'your footwork needs work' isn't saying 'you're a bad athlete.' They're saying 'here's one specific thing that will make you better.'\n\nThe people who improve fastest are the ones who can hear feedback about behavior without letting it touch their identity. That's a skill. And like every skill, it gets easier with practice."
+      },
+      "bridge": {
+        "en": "There's a mindset that makes this separation much easier..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><rect x='-95' y='-25' width='85' height='55' rx='8' fill='#1e3a5f' opacity='0.08'/><text x='-52' y='-5' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>behavior</text><text x='-52' y='10' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>what you did</text><text x='-52' y='22' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.3'>changeable</text><line x1='-5' y1='0' x2='5' y2='0' stroke='#b45309' stroke-width='2' opacity='0.4'/><rect x='10' y='-25' width='85' height='55' rx='8' fill='#b45309' opacity='0.12'/><text x='52' y='-5' text-anchor='middle' font-size='9' fill='#b45309' font-family='Georgia'>identity</text><text x='52' y='10' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>who you are</text><text x='52' y='22' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.4'>not at stake</text></g><text x='170' y='175' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>feedback is about the work, not the person</text></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Growth Mindset Reframe"
+      },
+      "quote": {
+        "en": "In a growth mindset, challenges are exciting rather than threatening."
+      },
+      "attribution": {
+        "en": "Carol Dweck"
+      },
+      "body": {
+        "en": "Carol Dweck's research revealed something powerful: people with a fixed mindset hear feedback as judgment. People with a growth mindset hear it as information.\n\nFixed: 'They said my presentation was disorganized. I'm terrible at presenting.' Growth: 'They said my presentation was disorganized. Now I know what to fix next time.'\n\nSame feedback. Completely different experience. The growth mindset doesn't mean pretending criticism doesn't hurt. It means believing that the thing being criticized can improve. And that belief changes your entire relationship with feedback.\n\nThe next time someone gives you a critique, try replacing 'I'm not good at this' with 'I'm not good at this yet.' That three-letter word -- yet -- is the entire difference between a fixed and growth mindset."
+      },
+      "bridge": {
+        "en": "Now let's build a practical system for receiving feedback well..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,80)'><rect x='-100' y='-20' width='90' height='50' rx='8' fill='#1e3a5f' opacity='0.08'/><text x='-55' y='0' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>fixed</text><text x='-55' y='14' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.3'>\"I'm terrible\"</text><rect x='10' y='-20' width='90' height='50' rx='8' fill='#b45309' opacity='0.15'/><text x='55' y='0' text-anchor='middle' font-size='9' fill='#b45309' font-family='Georgia' font-weight='bold'>growth</text><text x='55' y='14' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>\"not yet\"</text><text x='0' y='50' text-anchor='middle' font-size='10' fill='#b45309' font-family='Georgia' font-weight='bold' opacity='0.6'>yet</text></g></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "How to Receive Feedback"
+      },
+      "quote": {
+        "en": "Feedback is the breakfast of champions."
+      },
+      "attribution": {
+        "en": "Ken Blanchard"
+      },
+      "body": {
+        "en": "There's a four-step process that turns even painful feedback into fuel.\n\nListen fully: don't interrupt, don't defend, don't start crafting your rebuttal. Just listen. Let them finish completely.\n\nAsk clarifying questions: 'Can you give me an example?' or 'What would you change specifically?' This shows you're taking it seriously and gives you actionable detail.\n\nSay thank you: even if it stings. 'Thank you for telling me that. I appreciate the honesty.' This is hard. Do it anyway. It keeps the door open for more feedback -- which is exactly what you want.\n\nDecide later what to keep: you don't have to accept every piece of feedback. Some of it will be wrong. But you can't evaluate it in the moment because your emotions are too loud. Wait 24 hours, then decide what's useful."
+      },
+      "bridge": {
+        "en": "Receiving is one side. But what about giving feedback to others?"
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Listen Fully"
+          },
+          "body": {
+            "en": "No interruptions. No mental rebuttals. Just absorb. You can process later -- right now, your only job is to hear it."
+          }
+        },
+        {
+          "title": {
+            "en": "Ask Questions"
+          },
+          "body": {
+            "en": "'Can you give me an example?' turns vague criticism into specific, actionable information. This is where feedback becomes useful."
+          }
+        },
+        {
+          "title": {
+            "en": "Say Thank You"
+          },
+          "body": {
+            "en": "Even when it hurts. Thanking someone for feedback keeps the door open. The people who get the most feedback improve the fastest."
+          }
+        },
+        {
+          "title": {
+            "en": "Decide Later"
+          },
+          "body": {
+            "en": "Wait 24 hours. Let the sting fade. Then ask: was this accurate? Is it actionable? Keep what serves you. Release what doesn't."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,50)'><rect x='-110' y='0' width='220' height='110' rx='10' fill='#1e3a5f' opacity='0.05'/><rect x='-100' y='10' width='200' height='20' rx='4' fill='#1e3a5f' opacity='0.1'/><text x='-90' y='24' font-size='7' fill='#1e3a5f' font-family='Georgia'>1. Listen fully -- no interruptions</text><rect x='-100' y='35' width='200' height='20' rx='4' fill='#b45309' opacity='0.1'/><text x='-90' y='49' font-size='7' fill='#b45309' font-family='Georgia'>2. Ask: \"Can you give me an example?\"</text><rect x='-100' y='60' width='200' height='20' rx='4' fill='#1e3a5f' opacity='0.1'/><text x='-90' y='74' font-size='7' fill='#1e3a5f' font-family='Georgia'>3. Say: \"Thank you for the honesty.\"</text><rect x='-100' y='85' width='200' height='20' rx='4' fill='#b45309' opacity='0.12'/><text x='-90' y='99' font-size='7' fill='#b45309' font-family='Georgia' font-weight='bold'>4. Decide what to keep -- 24 hrs later</text></g></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "How to Give Feedback"
+      },
+      "quote": {
+        "en": "Kind honesty is the highest form of respect."
+      },
+      "attribution": {
+        "en": "leadership principle"
+      },
+      "body": {
+        "en": "Giving feedback is just as important as receiving it. And most people are terrible at it -- either too vague ('good job!'), too harsh ('this was bad'), or too dishonest ('it's perfect!' when it isn't).\n\nGreat feedback has three qualities: specific, kind, and actionable.\n\nSpecific: not 'your essay was weak' but 'your third paragraph lost focus -- the argument drifted from education funding to school lunches.'\n\nKind: delivered with the intent to help, not to show how smart you are. Tone matters as much as content.\n\nActionable: the person should walk away knowing exactly what to change. 'Tighten paragraph three by picking one example and cutting the rest.'\n\nIf your feedback isn't all three, it's not ready to share."
+      },
+      "bridge": {
+        "en": "But there's a better framework than the classic feedback sandwich..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,80)'><circle cx='-50' cy='0' r='30' fill='#1e3a5f' opacity='0.06'/><text x='-50' y='4' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia'>specific</text><circle cx='50' cy='0' r='30' fill='#1e3a5f' opacity='0.06'/><text x='50' y='4' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia'>actionable</text><circle cx='0' cy='-35' r='30' fill='#b45309' opacity='0.1'/><text x='0' y='-32' text-anchor='middle' font-size='8' fill='#b45309' font-family='Georgia' font-weight='bold'>kind</text><rect x='-15' y='-10' width='30' height='15' rx='7' fill='#b45309' opacity='0.12'/><text x='0' y='1' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>ready</text></g><text x='170' y='170' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>all three, or it's not ready</text></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "I Noticed, I Wonder, What If"
+      },
+      "quote": {
+        "en": "The sandwich is stale. Try a better recipe."
+      },
+      "attribution": {
+        "en": "feedback wisdom"
+      },
+      "body": {
+        "en": "You've probably heard of the feedback sandwich: positive, negative, positive. The problem? Everyone sees through it. The moment you say something nice, they're bracing for the 'but.'\n\nTry this instead: I Noticed, I Wonder, What If.\n\n'I noticed your introduction grabbed my attention right away -- that opening question was strong.' (Observation, not judgment.)\n\n'I wonder if the middle section could be tighter. It felt like it covered too many points.' (Curiosity, not criticism.)\n\n'What if you picked your two strongest arguments and cut the rest? That might make the whole thing land harder.' (Suggestion, not command.)\n\nThis framework feels collaborative instead of judgmental. You're thinking alongside them, not grading them. And that's the kind of feedback people actually use."
+      },
+      "bridge": {
+        "en": "This framework works beautifully in group projects..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "I Noticed"
+          },
+          "body": {
+            "en": "Start with what you observed. Not 'good job' but 'I noticed X worked well because Y.' Specific observation shows you paid attention."
+          }
+        },
+        {
+          "title": {
+            "en": "I Wonder"
+          },
+          "body": {
+            "en": "'I wonder if...' opens a door without pushing someone through it. It's curiosity, not criticism. It invites reflection."
+          }
+        },
+        {
+          "title": {
+            "en": "What If"
+          },
+          "body": {
+            "en": "'What if you tried...' offers a path forward without commanding. The person keeps their autonomy while getting direction."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,45)'><rect x='-120' y='10' width='75' height='45' rx='8' fill='#1e3a5f' opacity='0.85'/><text x='-82' y='28' text-anchor='middle' font-size='8' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>I noticed</text><text x='-82' y='42' text-anchor='middle' font-size='6' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>observation</text><rect x='-37' y='10' width='75' height='45' rx='8' fill='#b45309' opacity='0.85'/><text x='0' y='28' text-anchor='middle' font-size='8' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>I wonder</text><text x='0' y='42' text-anchor='middle' font-size='6' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>curiosity</text><rect x='45' y='10' width='75' height='45' rx='8' fill='#1e3a5f' opacity='0.85'/><text x='82' y='28' text-anchor='middle' font-size='8' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>what if</text><text x='82' y='42' text-anchor='middle' font-size='6' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>suggestion</text></g><g transform='translate(170,120)'><rect x='-110' y='0' width='220' height='40' rx='8' fill='#1e3a5f' opacity='0.05'/><text x='0' y='15' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>collaborative, not judgmental</text><text x='0' y='30' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>thinking alongside, not grading</text></g></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Peer Feedback in Group Projects"
+      },
+      "quote": {
+        "en": "We are stronger together than we are alone."
+      },
+      "attribution": {
+        "en": "Walter Payton"
+      },
+      "body": {
+        "en": "Group projects are feedback boot camp. You're working with people at different skill levels, with different standards, and you have to give and receive feedback without destroying the relationship.\n\nRule 1: Critique the work, never the person. 'This section needs more evidence' not 'You didn't try hard enough.'\n\nRule 2: Start with what's working. People hear the critique better when they know you also see the good.\n\nRule 3: Make it a conversation, not a verdict. 'How do you feel about this section? I had a thought about how to strengthen it.' Let them participate in the improvement.\n\nRule 4: Put it in writing when possible. Written feedback is easier to process because the person can read it without the social pressure of responding in real-time."
+      },
+      "bridge": {
+        "en": "Most people wait for feedback to come to them. But the best learners go get it..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='-35' cy='-15' r='10' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.4'/><circle cx='0' cy='-25' r='10' fill='none' stroke='#b45309' stroke-width='1.5'/><circle cx='35' cy='-15' r='10' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.4'/><circle cx='-20' cy='15' r='10' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.4'/><circle cx='20' cy='15' r='10' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.4'/><path d='M-27,-10 Q-15,-18 -8,-20' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.4'/><path d='M27,-10 Q15,-18 8,-20' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.4'/><path d='M-15,10 Q-8,-5 -5,-17' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.4'/><path d='M15,10 Q8,-5 5,-17' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.4'/><text x='0' y='45' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>critique the work, not the person</text></g></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Ask for Feedback Proactively"
+      },
+      "quote": {
+        "en": "The only way to do great work is to love what you do -- and know how to make it better."
+      },
+      "attribution": {
+        "en": "growth principle"
+      },
+      "body": {
+        "en": "Most people wait for feedback. The best people go get it.\n\nAfter a presentation: 'What's one thing I could do better next time?' After a group project: 'How was working with me? I'm trying to improve.' After an essay draft: 'Can you read this and tell me where you got confused?'\n\nThese questions do something powerful: they signal that you're not fragile. You're a person who wants to get better, not a person who needs to be handled carefully. That makes people more honest. And honest feedback is the only kind that helps.\n\nPro tip: ask for specific feedback, not general. 'Was my conclusion strong?' is better than 'What did you think?' Specificity gives people permission to be useful instead of just polite."
+      },
+      "bridge": {
+        "en": "Let's put it all into practice..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,80)'><circle cx='0' cy='-10' r='14' fill='none' stroke='#b45309' stroke-width='2'/><line x1='0' y1='4' x2='0' y2='20' stroke='#b45309' stroke-width='2'/><path d='M0,10 L-12,2' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' fill='none'/><path d='M-12,2 L-20,-8' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' fill='none'/><path d='M0,10 L12,2' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' fill='none'/><path d='M12,2 L20,-8' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' fill='none'/><text x='-40' y='-20' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>\"What's one</text><text x='-40' y='-12' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>thing I could</text><text x='-40' y='-4' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>do better?\"</text><text x='35' y='-15' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.5'>go get it</text></g><text x='170' y='170' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>the best learners don't wait -- they ask</text></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Get Better on Purpose"
+      },
+      "quote": {
+        "en": "The only impossible journey is the one you never begin."
+      },
+      "attribution": {
+        "en": "Tony Robbins"
+      },
+      "body": {
+        "en": "There are two kinds of people: those who improve by accident and those who improve on purpose. The difference is feedback.\n\nPeople who improve by accident stumble into lessons, occasionally get lucky, and grow slowly. People who improve on purpose seek out feedback, process it honestly, apply what works, and grow fast. That's you now.\n\nYou know why feedback stings and how to separate behavior from identity. You know the four-step receiving process. You know how to give feedback that's specific, kind, and actionable. You have the I Noticed / I Wonder / What If framework. And you know how to ask for feedback proactively.\n\nThis week's challenge: ask one person for specific feedback on something you care about. Listen fully. Say thank you. Wait 24 hours. Then decide what to keep. That's one cycle. The more cycles you run, the faster you grow."
+      },
+      "bridge": {
+        "en": "Every piece of feedback is a gift. Unwrap it."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "This Week's Challenge"
+          },
+          "body": {
+            "en": "Ask one person for specific feedback. Listen. Thank them. Wait 24 hours. Decide what to keep. That's your first feedback cycle."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Feedback Toolkit"
+          },
+          "body": {
+            "en": "Receiving: Listen, question, thank, decide. Giving: I Noticed, I Wonder, What If. Proactive: ask specific questions, not general ones."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Identity"
+          },
+          "body": {
+            "en": "I get better on purpose. Feedback is information, not judgment. I seek it out, process it honestly, and use it to grow."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='55' fill='none' stroke='#b45309' stroke-width='2' opacity='0.25'/><circle cx='0' cy='0' r='40' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='0' cy='0' r='22' fill='#b45309' opacity='0.12'/><path d='M0,-12 L8,-4 L-2,8 L-10,0 Z' fill='none' stroke='#1e3a5f' stroke-width='2' stroke-linejoin='round'/><line x1='8' y1='-4' x2='14' y2='-10' stroke='#1e3a5f' stroke-width='1.5'/><circle cx='14' cy='-10' r='3' fill='#b45309' opacity='0.4'/><g fill='#b45309' opacity='0.35'><circle cx='0' cy='-58' r='2.5'/><circle cx='40' cy='-40' r='2'/><circle cx='-40' cy='-40' r='2'/><circle cx='55' cy='5' r='2'/><circle cx='-55' cy='5' r='2'/><circle cx='40' cy='40' r='2'/><circle cx='-40' cy='40' r='2'/><circle cx='0' cy='58' r='2.5'/></g></g><text x='170' y='195' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>get better on purpose</text></svg>"
+    }
+  ]
+}

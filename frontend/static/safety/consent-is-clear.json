@@ -1,0 +1,169 @@
+{
+  "slug": "consent-is-clear",
+  "title": {
+    "en": "Consent Is Not Complicated"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Consent Is Not Complicated"
+      },
+      "subheading": {
+        "en": "Yes means yes. Everything else means no."
+      },
+      "bridge": {
+        "en": "Let's start with what consent actually is..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,90)'><circle r='50' fill='none' stroke='#dc2626' stroke-width='2' opacity='0.1'/><circle r='35' fill='none' stroke='#dc2626' stroke-width='1.5' opacity='0.15'/><circle r='20' fill='#dc2626' opacity='0.08'/><polyline points='-8,0 -3,6 10,-8' fill='none' stroke='#dc2626' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.7'/><text y='35' text-anchor='middle' font-size='9' fill='#dc2626' font-family='sans-serif' font-weight='700' opacity='0.5'>CLEAR</text></g><g fill='#dc2626' opacity='0.15'><circle cx='55' cy='45' r='3'/><circle cx='285' cy='55' r='2.5'/><circle cx='50' cy='185' r='2.5'/><circle cx='290' cy='180' r='3'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Enthusiastic Consent: The Real Standard"
+      },
+      "body": {
+        "en": "There's a world of difference between 'I guess...' and 'Yes!'\n\nConsent isn't the absence of no. It's the presence of yes -- a clear, enthusiastic, freely given yes. Not 'fine.' Not silence. Not a shrug. Not going along with it because it's easier than saying no.\n\nThink of it like this: if you offered someone food and they said 'I guess...' you wouldn't force-feed them. You'd say 'no worries' and move on. Apply that same standard everywhere. Enthusiastic consent means both people are genuinely into it. Anything less isn't consent -- it's compliance."
+      },
+      "bridge": {
+        "en": "And here's the part people forget -- consent isn't a one-time thing..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE DIFFERENCE</text><g transform='translate(45,45)'><rect width='115' height='80' rx='8' fill='#fecaca'/><text x='57' y='22' text-anchor='middle' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>NOT CONSENT</text><line x1='15' y1='30' x2='100' y2='30' stroke='#dc2626' stroke-width='0.5' opacity='0.3'/><text x='57' y='46' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>\"I guess...\"</text><text x='57' y='60' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>Silence</text><text x='57' y='74' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>A shrug</text></g><g transform='translate(180,45)'><rect width='115' height='80' rx='8' fill='#dc2626' opacity='0.1'/><text x='57' y='22' text-anchor='middle' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>CONSENT</text><line x1='15' y1='30' x2='100' y2='30' stroke='#dc2626' stroke-width='0.5' opacity='0.3'/><text x='57' y='46' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>\"Yes!\"</text><text x='57' y='60' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>Clear and specific</text><text x='57' y='74' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>Freely given</text></g><g transform='translate(50,145)'><rect width='240' height='35' rx='6' fill='#dc2626' opacity='0.06'/><text x='120' y='15' text-anchor='middle' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='600'>Anything less than enthusiastic</text><text x='120' y='29' text-anchor='middle' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='600'>isn't consent -- it's compliance.</text></g><text x='170' y='205' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>If they're not into it, stop.</text></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Consent Is Ongoing"
+      },
+      "body": {
+        "en": "Saying yes once doesn't mean yes forever. You can change your mind at ANY point -- in the middle of a conversation, in the middle of an activity, in the middle of anything.\n\n'I was okay with it earlier but I'm not now' is completely valid. 'I said yes last time but I don't want to this time' is completely valid. 'I want to stop right now' is completely valid.\n\nConsent is not a contract you sign at the beginning. It's a continuous check-in. The moment someone says stop, looks uncomfortable, goes quiet, or pulls away -- it's over. Full stop. No questions. No guilt trips."
+      },
+      "bridge": {
+        "en": "And consent isn't just about physical things..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>CONSENT IS ONGOING</text><g transform='translate(170,90)'><line x1='-110' y1='0' x2='110' y2='0' stroke='#dc2626' stroke-width='1.5' opacity='0.2'/><circle cx='-80' cy='0' r='12' fill='#dc2626' opacity='0.15'/><text x='-80' y='4' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='600'>Yes</text><circle cx='-20' cy='0' r='12' fill='#dc2626' opacity='0.15'/><text x='-20' y='4' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='600'>Yes</text><circle cx='40' cy='0' r='12' fill='#dc2626' opacity='0.15'/><text x='40' y='4' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='600'>Stop</text><line x1='52' y1='0' x2='110' y2='0' stroke='#dc2626' stroke-width='2' opacity='0.5'/><line x1='50' y1='-8' x2='50' y2='8' stroke='#dc2626' stroke-width='2.5'/><text x='80' y='-12' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>IT'S OVER</text></g><g transform='translate(50,125)'><rect width='240' height='55' rx='8' fill='#dc2626' opacity='0.06'/><text x='120' y='17' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>\"I was okay earlier but I'm not now.\"</text><text x='120' y='31' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>\"I said yes last time but not this time.\"</text><text x='120' y='45' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>\"I want to stop right now.\"</text></g><text x='170' y='205' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>All valid. Always.</text></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Consent Goes Way Beyond Physical"
+      },
+      "body": {
+        "en": "Consent isn't just about sex. It applies everywhere in your life.\n\nPhotos: don't take or post pictures of someone without asking. Hugging: not everyone wants to be touched -- ask first. Personal info: someone told you something private? That's not yours to share. Posting about someone: tagging, reposting, sharing their story -- did they say that was okay?\n\nEvery time you assume it's fine without asking, you're making a decision for someone else's body, image, or story. That's not your call to make. Consent is respect in action -- in every context, not just the obvious ones."
+      },
+      "bridge": {
+        "en": "Now let's talk about the ugly side -- when 'asking' becomes pressure..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>CONSENT IN EVERYDAY LIFE</text><g transform='translate(45,42)'><g><rect width='120' height='35' rx='6' fill='#dc2626' opacity='0.06'/><text x='12' y='14' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>PHOTOS</text><text x='12' y='28' fill='#374151' font-size='7.5' font-family='sans-serif'>Ask before posting</text></g><g transform='translate(130,0)'><rect width='120' height='35' rx='6' fill='#dc2626' opacity='0.06'/><text x='12' y='14' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>TOUCH</text><text x='12' y='28' fill='#374151' font-size='7.5' font-family='sans-serif'>Ask before hugging</text></g><g transform='translate(0,42)'><rect width='120' height='35' rx='6' fill='#dc2626' opacity='0.06'/><text x='12' y='14' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>SECRETS</text><text x='12' y='28' fill='#374151' font-size='7.5' font-family='sans-serif'>Not yours to share</text></g><g transform='translate(130,42)'><rect width='120' height='35' rx='6' fill='#dc2626' opacity='0.06'/><text x='12' y='14' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>SOCIAL MEDIA</text><text x='12' y='28' fill='#374151' font-size='7.5' font-family='sans-serif'>Ask before tagging</text></g><g transform='translate(0,84)'><rect width='120' height='35' rx='6' fill='#dc2626' opacity='0.06'/><text x='12' y='14' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>STORIES</text><text x='12' y='28' fill='#374151' font-size='7.5' font-family='sans-serif'>Their story, their call</text></g><g transform='translate(130,84)'><rect width='120' height='35' rx='6' fill='#dc2626' opacity='0.06'/><text x='12' y='14' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>SPACE</text><text x='12' y='28' fill='#374151' font-size='7.5' font-family='sans-serif'>Respect boundaries</text></g></g><text x='170' y='200' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Consent is respect in action -- everywhere.</text></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "What Coercion Looks Like"
+      },
+      "body": {
+        "en": "Coercion is pressure disguised as persuasion. And it voids consent completely.\n\n'If you loved me, you would.' 'Everyone else does it.' 'You owe me.' 'I'll tell everyone if you don't.' 'Don't be so uptight.' 'You already said yes before.' 'Come on, just this once.'\n\nEvery single one of these is manipulation. If someone has to be talked into it, worn down, guilt-tripped, or threatened -- that's not consent. It doesn't matter if they eventually say 'fine.' Consent given under pressure isn't consent. Period. If you have to convince someone, the answer was already no."
+      },
+      "bridge": {
+        "en": "And there's another situation where consent is impossible..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>COERCION IS NOT CONSENT</text><g transform='translate(45,40)'><rect width='250' height='130' rx='8' fill='#fecaca'/><g fill='#374151' font-size='8' font-family='sans-serif'><text x='15' y='22'>\"If you loved me, you would.\"</text><text x='15' y='40'>\"Everyone else does it.\"</text><text x='15' y='58'>\"You owe me.\"</text><text x='15' y='76'>\"I'll tell everyone if you don't.\"</text><text x='15' y='94'>\"Don't be so uptight.\"</text><text x='15' y='112'>\"You already said yes before.\"</text></g><g transform='translate(175,15)'><rect width='60' height='105' rx='5' fill='#dc2626' opacity='0.1'/><text x='30' y='20' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>ALL</text><text x='30' y='38' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>OF</text><text x='30' y='56' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>THESE</text><text x='30' y='74' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>ARE</text><text x='30' y='92' text-anchor='middle' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>NO.</text></g></g><text x='170' y='195' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>If you have to convince them, the answer was already no.</text></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Silence Is Not Consent"
+      },
+      "body": {
+        "en": "Let's be crystal clear: not saying no is not the same as saying yes.\n\nPeople freeze. People go silent because they're scared, shocked, or don't know what to do. People go along with things because fighting back feels dangerous. Someone who doesn't resist isn't consenting -- they might be terrified.\n\nThe absence of 'no' is not permission. The absence of 'stop' is not an invitation. The only thing that means yes is yes -- spoken clearly, freely, and without fear. If you're not sure whether someone is into it, you already have your answer."
+      },
+      "bridge": {
+        "en": "And there are situations where consent literally cannot exist..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>SILENCE IS NOT CONSENT</text><g transform='translate(170,90)'><circle r='45' fill='#dc2626' opacity='0.04'/><circle r='30' fill='#dc2626' opacity='0.06'/><text y='-8' text-anchor='middle' font-size='28' fill='#dc2626' opacity='0.2'>...</text><text y='18' text-anchor='middle' font-size='8' fill='#dc2626' font-family='sans-serif' font-weight='600' opacity='0.6'>silence</text></g><g transform='translate(50,145)'><rect width='240' height='40' rx='8' fill='#dc2626' opacity='0.08'/><text x='120' y='16' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>Not saying no =/= saying yes.</text><text x='120' y='32' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>Freezing =/= agreeing.</text></g><text x='170' y='210' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>If you're not sure, you already have your answer.</text></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Intoxication and Consent"
+      },
+      "body": {
+        "en": "If someone is drunk, high, or otherwise impaired -- they cannot consent. Full stop.\n\nIt doesn't matter if they 'seemed into it.' It doesn't matter if they initiated. An impaired person cannot make a clear, informed decision. That's not a gray area -- that's the law in most places, and it's basic human decency everywhere.\n\nHere's a simple test: if they couldn't safely drive a car right now, they can't consent to anything else either. And being drunk yourself doesn't excuse ignoring someone else's impairment. 'We were both drunk' is not a defense. The person who acts is responsible for their actions."
+      },
+      "bridge": {
+        "en": "Okay -- you understand what consent IS. Now let's talk about how to say no..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE SIMPLE TEST</text><g transform='translate(170,100)'><rect x='-100' y='-45' width='200' height='90' rx='10' fill='#dc2626' opacity='0.06'/><text y='-20' text-anchor='middle' font-size='9' fill='#374151' font-family='sans-serif'>Can they safely drive a car</text><text y='-6' text-anchor='middle' font-size='9' fill='#374151' font-family='sans-serif'>right now?</text><line x1='-60' y1='10' x2='60' y2='10' stroke='#dc2626' stroke-width='0.5' opacity='0.3'/><g transform='translate(-35,30)'><rect x='-20' y='-10' width='40' height='20' rx='4' fill='#fecaca'/><text y='4' text-anchor='middle' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>NO</text></g><text x='0' y='34' text-anchor='middle' fill='#374151' font-size='14'>=</text><g transform='translate(35,30)'><rect x='-25' y='-10' width='50' height='20' rx='4' fill='#dc2626' opacity='0.12'/><text y='4' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif' font-weight='700'>Can't consent</text></g></g><text x='170' y='180' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Impaired = cannot consent. No gray area.</text><text x='170' y='200' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Being drunk yourself is not a defense.</text></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "How to Say No"
+      },
+      "body": {
+        "en": "You don't need a reason. You don't need an excuse. You don't need to be polite about it. 'No' is a complete sentence.\n\n'No thanks.' 'I don't want to.' 'I'm not comfortable with that.' 'Stop.' All valid. All final.\n\nYou don't owe anyone an explanation for your boundaries. Not your partner. Not your friend. Not anyone. If someone needs a reason before they'll respect your no, that person does not respect you.\n\nAnd here's the thing: saying no gets easier with practice. The first time feels impossible. The tenth time feels natural. Start small. Practice with low-stakes situations. Build that muscle. Your no is powerful -- use it."
+      },
+      "bridge": {
+        "en": "You know how to say no. But do you know how to ASK?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>\"NO\" IS A COMPLETE SENTENCE</text><g transform='translate(55,42)'><g><rect width='105' height='30' rx='6' fill='#dc2626' opacity='0.08'/><text x='52' y='20' text-anchor='middle' fill='#374151' font-size='9' font-family='sans-serif'>\"No thanks.\"</text></g><g transform='translate(115,0)'><rect width='115' height='30' rx='6' fill='#dc2626' opacity='0.08'/><text x='57' y='20' text-anchor='middle' fill='#374151' font-size='9' font-family='sans-serif'>\"I don't want to.\"</text></g><g transform='translate(0,38)'><rect width='145' height='30' rx='6' fill='#dc2626' opacity='0.08'/><text x='72' y='20' text-anchor='middle' fill='#374151' font-size='9' font-family='sans-serif'>\"I'm not comfortable.\"</text></g><g transform='translate(155,38)'><rect width='75' height='30' rx='6' fill='#dc2626' opacity='0.1'/><text x='37' y='20' text-anchor='middle' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>\"Stop.\"</text></g></g><g transform='translate(50,135)'><rect width='240' height='45' rx='8' fill='#dc2626' opacity='0.06'/><text x='120' y='17' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>You don't owe anyone an explanation.</text><text x='120' y='35' text-anchor='middle' fill='#dc2626' font-size='8.5' font-family='sans-serif' font-weight='600'>If they need a reason, they don't respect you.</text></g><text x='170' y='207' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Saying no gets easier with practice. Start small.</text></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "How to Check for Consent"
+      },
+      "body": {
+        "en": "Checking for consent isn't awkward -- it's attractive. It shows confidence and respect.\n\nAsk directly: 'Is this okay?' 'Do you want to?' 'Are you comfortable?' Watch body language: are they leaning in or pulling away? Relaxed or tense? Making eye contact or looking away? Engaged or silent?\n\nThe golden rule: when in doubt, the answer is no. Don't interpret ambiguity as permission. Don't wait for someone to physically stop you. Don't assume silence means go ahead.\n\nChecking in doesn't kill the moment. Ignoring someone's discomfort does. The person who asks 'is this okay?' is always the stronger one in the room."
+      },
+      "bridge": {
+        "en": "Let's close with who you are and what you stand for..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>HOW TO CHECK</text><g transform='translate(45,42)'><rect width='250' height='55' rx='8' fill='#dc2626' opacity='0.06'/><text x='125' y='17' text-anchor='middle' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>ASK</text><text x='125' y='33' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>\"Is this okay?\" \"Do you want to?\"</text><text x='125' y='47' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>\"Are you comfortable?\"</text></g><g transform='translate(45,105)'><rect width='250' height='55' rx='8' fill='#dc2626' opacity='0.06'/><text x='125' y='17' text-anchor='middle' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>WATCH</text><text x='125' y='33' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>Leaning in or pulling away?</text><text x='125' y='47' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>Relaxed or tense? Engaged or silent?</text></g><g transform='translate(50,170)'><rect width='240' height='28' rx='6' fill='#dc2626' opacity='0.1'/><text x='120' y='18' text-anchor='middle' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>When in doubt = no.</text></g><text x='170' y='215' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Asking \"is this okay?\" is always the stronger move.</text></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Your Body, Your Boundaries, Your Rules"
+      },
+      "body": {
+        "en": "Consent is not complicated. People who say it is are usually the ones who don't want to practice it.\n\nYou now know: enthusiastic yes is the only yes. Consent is ongoing and can be withdrawn anytime. It applies to photos, touch, secrets, and social media -- not just physical intimacy. Coercion, silence, and intoxication all mean no. And checking for consent isn't weakness -- it's the strongest thing you can do.\n\nYour body. Your boundaries. Your rules. Always. No exceptions. No apologies. And you hold others to the same standard -- because that's what respect looks like."
+      },
+      "quote": {
+        "en": "Consent isn't the absence of no. It's the presence of yes."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><g transform='translate(170,70)'><circle r='45' fill='#dc2626' opacity='0.04'/><circle r='30' fill='#dc2626' opacity='0.06'/><circle r='15' fill='#dc2626' opacity='0.1'/><path d='M-10,-12 L-10,5 C-10,12 0,17 0,17 C0,17 10,12 10,5 L10,-12 Z' fill='#dc2626' opacity='0.2' stroke='#dc2626' stroke-width='1.5'/><polyline points='-4,-1 -1,3 6,-5' fill='none' stroke='#dc2626' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(50,130)'><rect width='240' height='50' rx='8' fill='#dc2626' opacity='0.08'/><text x='120' y='20' text-anchor='middle' fill='#dc2626' font-size='11' font-family='sans-serif' font-weight='700'>Your body. Your boundaries.</text><text x='120' y='38' text-anchor='middle' fill='#dc2626' font-size='11' font-family='sans-serif' font-weight='700'>Your rules. Always.</text></g><circle cx='170' cy='205' r='3' fill='#dc2626' opacity='0.3'/></svg>"
+      }
+    }
+  ]
+}

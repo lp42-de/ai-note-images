@@ -1,0 +1,75 @@
+{
+  "slug": "don-quixote",
+  "title": {
+    "en": "Don Quixote",
+    "zh": "堂吉诃德",
+    "es": "Don Quijote"
+  },
+  "author": "Miguel de Cervantes",
+  "coverImage": "/classic/don-quixote/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Knight of La Mancha",
+        "zh": "拉曼查的骑士",
+        "es": "El Caballero de La Mancha"
+      },
+      "coverImage": "/classic/don-quixote/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/don-quixote/art/ch1-s1.webp",
+          "text": {
+            "en": "An old man reads too many books about knights and goes COMPLETELY MAD. He decides he’s a knight errant, names his bony horse Rocinante, declares a peasant girl his lady love, and rides off to right wrongs and fight injustice. He is magnificent. He is delusional. He is Don Quixote.",
+            "zh": "一个老人看了太多骑士小说，彻底疯了。他觉得自己是一个游侠骑士，给他的瘦马取名罗西南多，把一个农家女孩封为他的女士，然后骑马出去行侠仗义、锄强扶弱。他很伟大。他很疯狂。他是堂吉诃德。",
+            "es": "Un viejo lee demasiados libros de caballeros y se vuelve COMPLETAMENTE LOCO. Decide que es un caballero andante, nombra a su flaco caballo Rocinante, declara a una campesina su dama, y sale a enmendar injusticias. Es magnífico. Tiene delirios. Es Don Quijote."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/don-quixote/art/ch1-s2.webp",
+          "text": {
+            "en": "He attacks windmills thinking they’re giants. He charges a flock of sheep thinking they’re an army. His squire Sancho Panza — short, fat, practical — follows him because somewhere deep down, Sancho believes the dream too. We all need a little madness to keep going.",
+            "zh": "他把风车当巨人去冲。把羊群当军队去打。他的侍从桑丘·潘沙——矮、胖、务实——跟着他，因为心底里桑丘也相信那个梦。我们都需要一点疯狂才能继续前行。",
+            "es": "Él ataca molinos de viento pensando que son gigantes. Carga contra un rebaño de ovejas pensando que es un ejército. Su escudero Sancho Panza — bajo, gordo, práctico — lo sigue porque en el fondo, Sancho también cree en el sueño. Todos necesitamos un poco de locura para seguir."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Impossible Dream",
+        "zh": "不可能的梦",
+        "es": "El sueño imposible"
+      },
+      "coverImage": "/classic/don-quixote/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/don-quixote/art/ch2-s1.webp",
+          "text": {
+            "en": "The world laughs at Don Quixote. Mocks him. Beats him. But he never stops believing that the world SHOULD be noble and just, even when it isn’t. And isn’t that the most human thing? To keep believing in something better despite all evidence to the contrary?",
+            "zh": "世界嘲笑堂吉诃德。嘲弄他。打他。但他永远不停止相信世界应该是崇高和公正的，即使现实不是。这不是最人性化的事吗？即使所有证据都相反，依然相信更美好的东西？",
+            "es": "El mundo se ríe de Don Quijote. Se burla de él. Lo golpea. Pero él nunca deja de creer que el mundo DEBERÍA ser noble y justo, aunque no lo sea. ¿Y no es eso lo más humano? ¿Seguir creyendo en algo mejor a pesar de toda evidencia en contra?"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/don-quixote/art/ch2-s2.webp",
+          "text": {
+            "en": "On his deathbed, Don Quixote ‘recovers his sanity’ and renounces his adventures. It’s presented as a happy ending. But it’s the SADDEST moment in the book. Because the world just killed the most beautiful, impossible dream. And Cervantes wrote the first modern novel to ask: is the dreamer crazy, or is it the world?",
+            "zh": "在他的临终之床，堂吉诃德‘恢复了理智’并放弃了他的冒险。这被当作喜剧结尾。但这是全书最悲伤的时刻。因为世界刚刚杀死了最美丽、最不可能的梦。塞万提斯写了第一部现代小说来问：是梦想家疯了，还是世界疯了？",
+            "es": "En su lecho de muerte, Don Quijote ‘recupera la cordura’ y renuncia a sus aventuras. Se presenta como un final feliz. Pero es el momento MÁS TRISTE del libro. Porque el mundo acaba de matar el sueño más hermoso e imposible. Y Cervantes escribió la primera novela moderna para preguntar: ¿el soñador está loco, o lo está el mundo?"
+          }
+        }
+      ]
+    }
+  ]
+}

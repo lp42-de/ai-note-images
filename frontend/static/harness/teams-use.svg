@@ -1,0 +1,81 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="600" fill="#f8f9fa"/>
+
+  <!-- Title -->
+  <text x="600" y="40" font-size="32" font-weight="600" text-anchor="middle" fill="#1a3a52">
+    Teams: Interconnected Specialists
+  </text>
+
+  <!-- Central hub -->
+  <circle cx="600" cy="300" r="60" fill="#d97706" opacity="0.15"/>
+
+  <!-- Node positions in web pattern -->
+  <!-- Define connection lines first -->
+  <defs>
+    <marker id="connArrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#0d9488" opacity="0.6"/>
+    </marker>
+  </defs>
+
+  <!-- Hub to node connections -->
+  <line x1="600" y1="240" x2="600" y2="140" stroke="#0d9488" stroke-width="1.5" opacity="0.6"/>
+  <line x1="600" y1="360" x2="600" y2="460" stroke="#0d9488" stroke-width="1.5" opacity="0.6"/>
+  <line x1="540" y1="300" x2="440" y2="300" stroke="#0d9488" stroke-width="1.5" opacity="0.6"/>
+  <line x1="660" y1="300" x2="760" y2="300" stroke="#0d9488" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Diagonal connections -->
+  <line x1="545" y1="245" x2="455" y2="205" stroke="#0d9488" stroke-width="1.5" opacity="0.6"/>
+  <line x1="655" y1="245" x2="745" y2="205" stroke="#0d9488" stroke-width="1.5" opacity="0.6"/>
+  <line x1="545" y1="355" x2="455" y2="395" stroke="#0d9488" stroke-width="1.5" opacity="0.6"/>
+  <line x1="655" y1="355" x2="745" y2="395" stroke="#0d9488" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Node-to-node connections (forming a web) -->
+  <line x1="420" y1="170" x2="780" y2="170" stroke="#0d9488" stroke-width="1" opacity="0.4"/>
+  <line x1="420" y1="430" x2="780" y2="430" stroke="#0d9488" stroke-width="1" opacity="0.4"/>
+  <line x1="400" y1="300" x2="800" y2="300" stroke="#0d9488" stroke-width="1" opacity="0.4"/>
+
+  <!-- Top node -->
+  <circle cx="600" cy="120" r="35" fill="#0d9488" opacity="0.9"/>
+  <text x="600" y="128" font-size="12" font-weight="600" text-anchor="middle" fill="white">Design</text>
+
+  <!-- Bottom node -->
+  <circle cx="600" cy="480" r="35" fill="#0d9488" opacity="0.9"/>
+  <text x="600" y="488" font-size="12" font-weight="600" text-anchor="middle" fill="white">Testing</text>
+
+  <!-- Left node -->
+  <circle cx="420" cy="300" r="35" fill="#0d9488" opacity="0.9"/>
+  <text x="420" y="308" font-size="12" font-weight="600" text-anchor="middle" fill="white">Backend</text>
+
+  <!-- Right node -->
+  <circle cx="780" cy="300" r="35" fill="#0d9488" opacity="0.9"/>
+  <text x="780" y="308" font-size="12" font-weight="600" text-anchor="middle" fill="white">Frontend</text>
+
+  <!-- Top-left node -->
+  <circle cx="440" cy="170" r="35" fill="#0d9488" opacity="0.9"/>
+  <text x="440" y="178" font-size="12" font-weight="600" text-anchor="middle" fill="white">Research</text>
+
+  <!-- Top-right node -->
+  <circle cx="760" cy="170" r="35" fill="#0d9488" opacity="0.9"/>
+  <text x="760" y="178" font-size="12" font-weight="600" text-anchor="middle" fill="white">DevOps</text>
+
+  <!-- Bottom-left node -->
+  <circle cx="440" cy="430" r="35" fill="#0d9488" opacity="0.9"/>
+  <text x="440" y="438" font-size="12" font-weight="600" text-anchor="middle" fill="white">Docs</text>
+
+  <!-- Bottom-right node -->
+  <circle cx="760" cy="430" r="35" fill="#0d9488" opacity="0.9"/>
+  <text x="760" y="438" font-size="12" font-weight="600" text-anchor="middle" fill="white">Security</text>
+
+  <!-- Central coordinator -->
+  <circle cx="600" cy="300" r="25" fill="#d97706" opacity="0.85"/>
+  <text x="600" y="307" font-size="11" font-weight="600" text-anchor="middle" fill="white">Team</text>
+
+  <!-- Key features -->
+  <text x="600" y="530" font-size="13" font-weight="600" text-anchor="middle" fill="#1a3a52">
+    Rich communication · Shared coordination
+  </text>
+  <text x="600" y="555" font-size="12" fill="#666" text-anchor="middle">
+    Best for: Complex features, distributed systems, multi-domain dependencies
+  </text>
+</svg>

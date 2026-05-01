@@ -1,0 +1,1227 @@
+{
+  "slug": "moby-dick",
+  "title": { "en": "Moby Dick", "zh": "白鲸记", "es": "Moby Dick" },
+  "author": "Herman Melville",
+  "coverImage": "/classic/moby-dick/cover.webp",
+  "languages": ["en", "zh", "es"],
+  "chapters": [
+    {
+      "id": 1,
+      "title": { "en": "Call Me Ishmael", "zh": "叫我以实玛利", "es": "Llámenme Ismael" },
+      "coverImage": "/classic/moby-dick/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/moby-dick/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so picture this — there's this guy named Ishmael, and he's basically having the worst existential crisis ever. Like, he's so done with life on land that he decides the only cure is to go to sea. Not on a cruise or anything fun — on a whaling ship. In the 1800s. Where people literally hunt giant whales with hand-thrown spears. Bold choice, my dude.",
+            "zh": "好吧你听我说——有个叫以实玛利的家伙，基本上正在经历史上最严重的存在主义危机。他对陆地上的生活彻底厌倦了，觉得唯一的药方就是去航海。不是什么豪华邮轮哦——是捕鲸船。在19世纪。那种人们用手扔鱼叉猎杀巨鲸的时代。真是个大胆的选择啊兄弟。",
+            "es": "A ver, imagínate esto — hay un tipo llamado Ismael que básicamente está teniendo la peor crisis existencial de la historia. Está tan harto de la vida en tierra que decide que la única cura es irse al mar. No en un crucero ni nada divertido — en un barco ballenero. En el siglo XIX. Donde la gente literalmente caza ballenas gigantes con arpones lanzados a mano. Decisión audaz, amigo."
+          },
+          "caption": {
+            "en": "Ishmael gazes at the harbor, yearning for the sea",
+            "zh": "以实玛利凝望着港口，渴望大海",
+            "es": "Ismael contempla el puerto, anhelando el mar"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/moby-dick/art/ch1-s2.webp",
+          "text": {
+            "en": "He ends up at this sketchy inn in New Bedford called the Spouter-Inn, and the only bed available means sharing with a total stranger. Ishmael is NOT thrilled about this. He waits up half the night for his roommate, and when the guy finally shows up? He's this massive, tattooed Pacific Islander named Queequeg who's literally carrying a shrunken head. Ishmael nearly has a heart attack.",
+            "zh": "他在新贝德福德找到一家叫「喷水客栈」的破旅馆，唯一空出来的床意味着要跟一个陌生人同睡。以实玛利完全不开心。他等了半夜室友才来，结果那人一进门？是个浑身纹身的巨大波利尼西亚人，叫魁魁格，手里还拎着一个缩小的人头。以实玛利差点当场吓晕过去。",
+            "es": "Termina en una posada sospechosa en New Bedford llamada el Spouter-Inn, y la única cama disponible significa compartir con un completo desconocido. Ismael NO está nada contento. Se queda despierto media noche esperando a su compañero de cuarto, y cuando el tipo finalmente aparece? Es un isleño del Pacífico enorme y tatuado llamado Queequeg que literalmente lleva una cabeza reducida. A Ismael casi le da un infarto."
+          },
+          "caption": {
+            "en": "Queequeg arrives at the Spouter-Inn",
+            "zh": "魁魁格到达喷水客栈",
+            "es": "Queequeg llega al Spouter-Inn"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/moby-dick/art/ch1-s3.webp",
+          "text": {
+            "en": "But here's the beautiful part — by morning, Ishmael wakes up with Queequeg's arm draped over him like they're old friends, and somehow it's the most comforted he's felt in ages. They start talking, and Queequeg turns out to be this incredibly noble, gentle soul who just happens to look terrifying to a sheltered American dude. It's giving instant best friends energy.",
+            "zh": "但最美的来了——到了早上，以实玛利醒来发现魁魁格的手臂搭在自己身上，像老朋友一样，而他居然觉得好久没有这么安心过了。他们聊起来，魁魁格其实是个无比高贵温柔的灵魂，只是对一个没见过世面的美国人来说看起来有点吓人。这完全就是一见如故的友谊啊。",
+            "es": "Pero aquí viene lo hermoso — por la mañana, Ismael se despierta con el brazo de Queequeg sobre él como si fueran viejos amigos, y de alguna manera es lo más reconfortado que se ha sentido en años. Empiezan a hablar, y resulta que Queequeg es un alma increíblemente noble y gentil que simplemente parece aterrador para un americano protegido. La energía de mejores amigos instantáneos es real."
+          },
+          "caption": {
+            "en": "An unlikely friendship begins",
+            "zh": "一段不可思议的友谊就此开始",
+            "es": "Una amistad inesperada comienza"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/moby-dick/art/ch1-s4.webp",
+          "text": {
+            "en": "Queequeg is actually a prince from a Polynesian island who left home to learn about the wider world. He's been working on whaling ships for years and he's an absolute beast with a harpoon. He and Ishmael decide right then and there to go whaling together. Queequeg even does this whole ritual where he declares them bosom friends forever. We've all been there with a new bestie, right?",
+            "zh": "魁魁格其实是波利尼西亚一个岛上的王子，离开家乡是为了见识更广阔的世界。他在捕鲸船上干了好多年，鱼叉技术简直无敌。他和以实玛利当场就决定一起去捕鲸。魁魁格还举行了一个仪式，宣布他们是永远的挚友。咱们跟新闺蜜不也这样吗对吧？",
+            "es": "Queequeg en realidad es un príncipe de una isla polinesia que dejó su hogar para conocer el mundo. Ha trabajado en barcos balleneros durante años y es absolutamente letal con el arpón. Él e Ismael deciden ahí mismo ir a cazar ballenas juntos. Queequeg hasta hace todo un ritual donde los declara amigos del alma para siempre. Todos hemos estado ahí con un nuevo mejor amigo, ¿verdad?"
+          },
+          "caption": {
+            "en": "Queequeg and Ishmael become bosom friends",
+            "zh": "魁魁格和以实玛利结为挚友",
+            "es": "Queequeg e Ismael se vuelven amigos del alma"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/moby-dick/art/ch1-s5.webp",
+          "text": {
+            "en": "They head to Nantucket — THE whaling capital of the world — and pick out a ship called the Pequod. And this ship? It's wild. Old and weather-beaten, decorated with whale bones and teeth like some kind of floating haunted house. The owners, Peleg and Bildad, are these hilarious old retired captains who haggle over their wages forever.",
+            "zh": "他们去了南塔克特——全世界的捕鲸之都——挑了一条叫「裴阔德号」的船。这条船？简直太离谱了。又老又破，用鲸骨和鲸齿装饰，活像一座漂浮的鬼屋。船主佩勒格和比尔达是两个超搞笑的退休老船长，为了工资跟他们讨价还价了一百年。",
+            "es": "Se dirigen a Nantucket — LA capital ballenera del mundo — y eligen un barco llamado el Pequod. ¿Y este barco? Es una locura. Viejo y desgastado, decorado con huesos y dientes de ballena como una especie de casa embrujada flotante. Los dueños, Peleg y Bildad, son estos viejos capitanes retirados hilarantes que regatean sus salarios por una eternidad."
+          },
+          "caption": {
+            "en": "The Pequod in Nantucket harbor",
+            "zh": "停泊在南塔克特港的裴阔德号",
+            "es": "El Pequod en el puerto de Nantucket"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/moby-dick/art/ch1-s6.webp",
+          "text": {
+            "en": "There's just one tiny detail nobody wants to talk about — the captain. Captain Ahab. When Ishmael asks about him, everyone gets super cagey. Peleg finally admits Ahab lost his leg to a whale and he's been... different since. 'He's a grand, ungodly, god-like man,' Peleg says, which is honestly the most ominous character description of all time.",
+            "zh": "只有一个小细节没人愿意提——船长。亚哈船长。以实玛利一问起他，所有人都开始支支吾吾。佩勒格最后承认亚哈被一头鲸咬掉了一条腿，从那以后就……变了。'他是个伟大的、不敬神的、神一般的人，'佩勒格说。老实说这是有史以来最不祥的人物描述了。",
+            "es": "Solo hay un pequeño detalle del que nadie quiere hablar — el capitán. El Capitán Ahab. Cuando Ismael pregunta por él, todos se ponen evasivos. Peleg finalmente admite que Ahab perdió su pierna por una ballena y desde entonces ha estado... diferente. 'Es un hombre grandioso, impío, divino,' dice Peleg, que honestamente es la descripción de personaje más ominosa de todos los tiempos."
+          },
+          "caption": {
+            "en": "Peleg speaks of Captain Ahab",
+            "zh": "佩勒格谈起亚哈船长",
+            "es": "Peleg habla del Capitán Ahab"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/moby-dick/art/ch1-s7.webp",
+          "text": {
+            "en": "As they're leaving the docks, this creepy old sailor named Elijah stops them. He's all mysterious warnings and dark prophecies about Ahab and the Pequod. 'Ye've shipped, have ye?' he says with this haunted look. Ishmael brushes it off as crazy talk, but we're all getting major horror movie vibes here. Like, maybe listen to the creepy prophet guy?",
+            "zh": "他们正要离开码头的时候，一个诡异的老水手叫以利亚拦住了他们。满嘴都是关于亚哈和裴阔德号的神秘警告和黑暗预言。'你们上船了是吧？'他用那种见了鬼的眼神说。以实玛利把这当疯话不理，但我们都感受到了浓浓的恐怖片氛围啊。拜托，听听那个诡异的预言家好吗？",
+            "es": "Cuando están saliendo del muelle, un viejo marinero espeluznante llamado Elías los detiene. Todo advertencias misteriosas y profecías oscuras sobre Ahab y el Pequod. '¿Ya se embarcaron, eh?' dice con una mirada atormentada. Ismael lo descarta como locura, pero todos estamos captando vibras de película de terror aquí. O sea, ¿quizás escuchen al tipo profeta espeluznante?"
+          },
+          "caption": {
+            "en": "Elijah delivers his ominous warning",
+            "zh": "以利亚发出不祥的警告",
+            "es": "Elías entrega su advertencia ominosa"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/moby-dick/art/ch1-s8.webp",
+          "text": {
+            "en": "Christmas morning. The Pequod sets sail into the freezing Atlantic. The crew is a wild mix — there's Starbuck, the serious, moral first mate from Nantucket. Stubb, the laid-back second mate who smokes his pipe through literally everything. And Flask, the tiny, aggressive third mate who treats whale-hunting like a personal vendetta against the entire species.",
+            "zh": "圣诞节早晨。裴阔德号驶入冰冷的大西洋。船员组合相当野——大副斯达巴克，严肃正直的南塔克特人。二副斯塔布，那种什么事都叼着烟斗的淡定哥。还有三副弗拉斯克，个子小但攻击性拉满，捕鲸对他来说就像跟整个鲸鱼物种有私仇似的。",
+            "es": "Mañana de Navidad. El Pequod zarpa hacia el Atlántico helado. La tripulación es una mezcla salvaje — está Starbuck, el primer oficial serio y moral de Nantucket. Stubb, el segundo oficial relajado que fuma su pipa a través de literalmente todo. Y Flask, el tercer oficial pequeño y agresivo que trata la caza de ballenas como una venganza personal contra toda la especie."
+          },
+          "caption": {
+            "en": "The Pequod departs on Christmas morning",
+            "zh": "裴阔德号在圣诞清晨起航",
+            "es": "El Pequod zarpa en la mañana de Navidad"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/moby-dick/art/ch1-s9.webp",
+          "text": {
+            "en": "The harpooneers are next-level incredible. Besides Queequeg, there's Tashtego, a Native American from Martha's Vineyard descended from warriors, and Daggoo, this towering African man who radiates absolute magnificence. Each harpooneer is paired with a mate, and together they make up the most diverse, badass whaling crew you can imagine.",
+            "zh": "鱼叉手们更是各个非凡。除了魁魁格，还有塔斯提哥——来自玛莎葡萄园岛的美洲原住民，战士的后代，以及达格——一个高大威猛的非洲人，浑身散发着王者气场。每个鱼叉手配一个副手，他们组成了你能想象到的最多元、最彪悍的捕鲸团队。",
+            "es": "Los arponeros son increíbles a otro nivel. Además de Queequeg, está Tashtego, un nativo americano de Martha's Vineyard descendiente de guerreros, y Daggoo, este hombre africano imponente que irradia magnificencia absoluta. Cada arponero está emparejado con un oficial, y juntos forman la tripulación ballenera más diversa y ruda que puedas imaginar."
+          },
+          "caption": {
+            "en": "The harpooneers of the Pequod",
+            "zh": "裴阔德号的鱼叉手们",
+            "es": "Los arponeros del Pequod"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/moby-dick/art/ch1-s10.webp",
+          "text": {
+            "en": "Days pass. Then weeks. And Captain Ahab still hasn't shown his face. The crew goes about their routines — climbing the rigging, scanning for whale spouts — but there's this tension building beneath everything. Everyone knows their captain is up there in his cabin, and everyone's wondering: what kind of man are they really sailing for? The anticipation is killing us.",
+            "zh": "日子一天天过去。然后一周周过去。亚哈船长还是没有露面。船员们照常干活——爬桅杆、瞭望鲸鱼喷水——但一切之下都有一种紧张感在积聚。每个人都知道船长在船舱里，每个人都在想：他们到底在为一个什么样的人卖命？这种悬念简直让人受不了。",
+            "es": "Pasan los días. Luego semanas. Y el Capitán Ahab todavía no ha mostrado su rostro. La tripulación sigue con sus rutinas — trepando el aparejo, buscando chorros de ballenas — pero hay una tensión creciendo debajo de todo. Todos saben que su capitán está arriba en su camarote, y todos se preguntan: ¿para qué clase de hombre están navegando realmente? La anticipación nos está matando."
+          },
+          "caption": {
+            "en": "The crew waits for their unseen captain",
+            "zh": "船员们等待着那个未露面的船长",
+            "es": "La tripulación espera a su capitán invisible"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": { "en": "The Captain", "zh": "船长", "es": "El Capitán" },
+      "coverImage": "/classic/moby-dick/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/moby-dick/art/ch2-s1.webp",
+          "text": {
+            "en": "And then one day, he appears. Captain Ahab steps onto the quarterdeck and honestly? The description gives me chills every time. He's tall, weathered, with this long white scar running down his face like a lightning bolt. And his leg — one leg is flesh and bone, the other is carved from the jawbone of a sperm whale. He stands there planted in the deck like a man grown from the ship itself.",
+            "zh": "然后有一天，他出现了。亚哈船长走上了后甲板，说实话？每次读到这段描写我都起鸡皮疙瘩。他很高，饱经风霜，脸上有一道长长的白色疤痕像闪电一样。他的腿——一条是血肉之躯，另一条是用抹香鲸的颌骨雕成的。他就那样钉在甲板上，像是从船上长出来的一样。",
+            "es": "Y entonces un día, aparece. El Capitán Ahab sube a la cubierta de popa y ¿honestamente? La descripción me da escalofríos cada vez. Es alto, curtido, con esta larga cicatriz blanca recorriendo su rostro como un rayo. Y su pierna — una pierna es de carne y hueso, la otra está tallada del hueso de la mandíbula de un cachalote. Se planta ahí en la cubierta como un hombre que creció del barco mismo."
+          },
+          "caption": {
+            "en": "Captain Ahab reveals himself on the quarterdeck",
+            "zh": "亚哈船长在后甲板上现身",
+            "es": "El Capitán Ahab se revela en la cubierta de popa"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/moby-dick/art/ch2-s2.webp",
+          "text": {
+            "en": "His eyes though. That's what gets you. There's this burning intensity, like a furnace behind them that never goes out. You can tell immediately this is a man consumed by something — something that's eaten away at every soft, human part of him and left only iron will and white-hot rage. The crew feels it too. Everyone stands a little straighter when he's around.",
+            "zh": "但是他的眼睛。那才是真正震撼你的。里面有一种灼热的强度，像一个永不熄灭的熔炉。你一眼就能看出这是一个被什么东西吞噬了的人——那东西侵蚀掉了他所有柔软和人性的部分，只剩下钢铁般的意志和白热的愤怒。船员们也感觉到了。他在的时候，每个人都不由自主地站直了一些。",
+            "es": "Pero sus ojos. Eso es lo que te atrapa. Hay esta intensidad ardiente, como un horno detrás de ellos que nunca se apaga. Puedes notar inmediatamente que este es un hombre consumido por algo — algo que ha devorado cada parte suave y humana de él y solo ha dejado voluntad de hierro y rabia al rojo vivo. La tripulación lo siente también. Todos se paran un poco más derechos cuando él está cerca."
+          },
+          "caption": {
+            "en": "The burning intensity in Ahab's eyes",
+            "zh": "亚哈眼中灼热的光芒",
+            "es": "La intensidad ardiente en los ojos de Ahab"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/moby-dick/art/ch2-s3.webp",
+          "text": {
+            "en": "Then comes the Quarter-Deck scene, and honestly this might be the most iconic moment in all of American literature. Ahab gathers the entire crew and nails a gold Spanish doubloon to the mainmast. 'Whosoever of ye raises me a white-headed whale with a wrinkled brow and crooked jaw — he shall have this gold ounce!' The crew goes absolutely feral.",
+            "zh": "然后就到了后甲板那场戏，说实话这可能是整个美国文学史上最经典的一刻。亚哈把全体船员召集起来，把一枚西班牙金币钉在主桅杆上。'你们当中谁先发现那头白脑袋、皱眉头、歪下巴的白鲸——这枚金币就是他的！'船员们瞬间沸腾了。",
+            "es": "Entonces viene la escena del Alcázar, y honestamente este podría ser el momento más icónico de toda la literatura americana. Ahab reúne a toda la tripulación y clava un doblón de oro español en el mástil principal. '¡Quien de ustedes me aviste una ballena de cabeza blanca con frente arrugada y mandíbula torcida — tendrá esta onza de oro!' La tripulación enloquece por completo."
+          },
+          "caption": {
+            "en": "Ahab nails the gold doubloon to the mast",
+            "zh": "亚哈将金币钉上桅杆",
+            "es": "Ahab clava el doblón de oro en el mástil"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/moby-dick/art/ch2-s4.webp",
+          "text": {
+            "en": "Here's the thing — this isn't a normal whaling voyage anymore. Ahab doesn't care about filling the hold with whale oil and making the owners rich. He has ONE target: Moby Dick. The great white sperm whale that took his leg. He's been obsessing over this whale for years, and now he's dragged an entire ship's crew into his personal revenge quest. And they're cheering for it.",
+            "zh": "重点来了——这不再是一次普通的捕鲸航行了。亚哈根本不在乎装满鲸油让船主发财。他只有一个目标：莫比·迪克。那头咬掉他腿的巨大白色抹香鲸。他对这头鲸念念不忘了好几年，现在他把整船人都拖进了他的私人复仇之旅。而他们还在为此欢呼。",
+            "es": "Aquí está el asunto — esto ya no es un viaje ballenero normal. A Ahab no le importa llenar la bodega con aceite de ballena y hacer ricos a los dueños. Tiene UN solo objetivo: Moby Dick. El gran cachalote blanco que le arrancó la pierna. Ha estado obsesionado con esta ballena durante años, y ahora ha arrastrado a toda una tripulación a su búsqueda personal de venganza. Y están vitoreándolo."
+          },
+          "caption": {
+            "en": "The crew rallies behind Ahab's obsession",
+            "zh": "船员们响应亚哈的执念",
+            "es": "La tripulación se une a la obsesión de Ahab"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/moby-dick/art/ch2-s5.webp",
+          "text": {
+            "en": "Except Starbuck. Beautiful, tragic Starbuck sees right through it. 'Vengeance on a dumb brute!' he protests. 'To be enraged with a dumb thing, Captain Ahab, seems blasphemous.' He's the voice of reason on a ship that's already drunk on madness. But Ahab shuts him down with pure charisma. 'Talk not to me of blasphemy, man; I'd strike the sun if it insulted me.'",
+            "zh": "除了斯达巴克。美丽而悲剧的斯达巴克一眼就看穿了。'向一头蠢兽复仇！'他抗议道。'对一个没有理性的东西发怒，亚哈船长，这简直是亵渎。'他是这艘已经被疯狂灌醉的船上唯一理性的声音。但亚哈用纯粹的人格魅力把他镇住了。'别跟我谈亵渎，老弟；太阳要是侮辱了我，我连太阳也要打。'",
+            "es": "Excepto Starbuck. El hermoso y trágico Starbuck lo ve claramente. '¡Venganza contra una bestia muda!' protesta. 'Enfurecerse con algo sin razón, Capitán Ahab, parece blasfemo.' Él es la voz de la razón en un barco que ya está ebrio de locura. Pero Ahab lo calla con puro carisma. 'No me hables de blasfemia, hombre; golpearía al sol si me insultara.'"
+          },
+          "caption": {
+            "en": "Starbuck challenges Ahab's mad quest",
+            "zh": "斯达巴克质疑亚哈的疯狂追寻",
+            "es": "Starbuck desafía la loca misión de Ahab"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/moby-dick/art/ch2-s6.webp",
+          "text": {
+            "en": "The ritual that follows is straight-up terrifying. Ahab makes the three harpooneers cross their lances, pours grog into the harpoon sockets, and makes the crew drink from them like some kind of dark communion. 'Death to Moby Dick! God hunt us all, if we do not hunt Moby Dick to his death!' It's cult-leader energy at its most magnetic and most dangerous.",
+            "zh": "接下来的仪式简直恐怖。亚哈让三个鱼叉手把长矛交叉，往鱼叉槽里倒酒，让船员们像某种黑暗圣餐一样从里面喝。'莫比·迪克去死！如果我们不追杀莫比·迪克，就让上帝追杀我们！'这是邪教教主式的魅力——既极度迷人，又极度危险。",
+            "es": "El ritual que sigue es directamente aterrador. Ahab hace que los tres arponeros crucen sus lanzas, vierte grog en las cavidades de los arpones, y hace que la tripulación beba de ellos como una especie de comunión oscura. '¡Muerte a Moby Dick! ¡Que Dios nos cace a todos si no cazamos a Moby Dick hasta matarlo!' Es energía de líder de culto en su forma más magnética y más peligrosa."
+          },
+          "caption": {
+            "en": "The dark ritual on the quarterdeck",
+            "zh": "后甲板上的黑暗仪式",
+            "es": "El ritual oscuro en el alcázar"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/moby-dick/art/ch2-s7.webp",
+          "text": {
+            "en": "What really makes Ahab terrifying isn't just the rage — it's how smart he is about it. He knows exactly how to play each crew member. He's studied human nature the way a general studies a battlefield. The crew didn't just agree to hunt Moby Dick — they WANT to now. He's turned his personal vendetta into their collective crusade. That's power.",
+            "zh": "让亚哈真正可怕的不只是愤怒——是他有多聪明。他确切地知道怎么操控每一个船员。他研究人性就像将军研究战场。船员们不只是同意去猎杀莫比·迪克——他们现在是主动想去。他把自己的私仇变成了集体的圣战。这就是权力。",
+            "es": "Lo que realmente hace aterrador a Ahab no es solo la rabia — es lo inteligente que es al respecto. Sabe exactamente cómo manejar a cada tripulante. Ha estudiado la naturaleza humana como un general estudia un campo de batalla. La tripulación no solo aceptó cazar a Moby Dick — ahora lo QUIEREN. Ha convertido su vendetta personal en una cruzada colectiva. Eso es poder."
+          },
+          "caption": {
+            "en": "Ahab's charisma bends the crew to his will",
+            "zh": "亚哈的魅力让船员们屈从于他的意志",
+            "es": "El carisma de Ahab doblega a la tripulación a su voluntad"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/moby-dick/art/ch2-s8.webp",
+          "text": {
+            "en": "The gold doubloon stays nailed to the mast, gleaming in the sun, and different crew members see different things in it. Ahab sees himself — ego and defiance. Starbuck sees a warning of doom. Stubb sees it as a joke. Pip, poor sweet Pip, sees a belly button — the center of the world. One coin, a dozen truths. It's basically a mirror that shows you who you really are.",
+            "zh": "金币就那样钉在桅杆上，在阳光下闪闪发光，不同的船员从中看到了不同的东西。亚哈看到了自己——自我和反抗。斯达巴克看到了毁灭的警告。斯塔布觉得它是个笑话。可怜的小派普看到了一个肚脐——世界的中心。一枚硬币，十几个真相。它基本上就是一面照出你真实自我的镜子。",
+            "es": "El doblón de oro queda clavado en el mástil, brillando al sol, y diferentes tripulantes ven cosas diferentes en él. Ahab se ve a sí mismo — ego y desafío. Starbuck ve una advertencia de perdición. Stubb lo ve como un chiste. Pip, el pobre y dulce Pip, ve un ombligo — el centro del mundo. Una moneda, una docena de verdades. Básicamente es un espejo que muestra quién eres realmente."
+          },
+          "caption": {
+            "en": "The gold doubloon — a mirror for the soul",
+            "zh": "金币——灵魂之镜",
+            "es": "El doblón de oro — un espejo del alma"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/moby-dick/art/ch2-s9.webp",
+          "text": {
+            "en": "Late at night, Ahab stands alone at the rail, staring into the black water. And here's what breaks your heart — you realize this obsession didn't just happen overnight. Losing his leg to Moby Dick broke something fundamental in him. The whale didn't just take a limb — it took his sense that the universe made any sense at all. His rage is really just grief wearing armor.",
+            "zh": "深夜，亚哈独自站在船栏旁，凝视着漆黑的海水。让你心碎的来了——你意识到这种执念不是一夜之间产生的。被莫比·迪克咬掉腿摧毁了他内心某个根本的东西。那头鲸不只是夺走了一条腿——它夺走了他认为这个宇宙还有意义的信念。他的愤怒其实只是披着铠甲的悲伤。",
+            "es": "Tarde en la noche, Ahab se para solo en la barandilla, mirando el agua negra. Y aquí es donde se te rompe el corazón — te das cuenta de que esta obsesión no surgió de la noche a la mañana. Perder su pierna ante Moby Dick rompió algo fundamental en él. La ballena no solo le quitó un miembro — le quitó la sensación de que el universo tenía algún sentido. Su rabia es realmente solo dolor usando armadura."
+          },
+          "caption": {
+            "en": "Ahab alone with the darkness of the sea",
+            "zh": "亚哈独自面对大海的黑暗",
+            "es": "Ahab a solas con la oscuridad del mar"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/moby-dick/art/ch2-s10.webp",
+          "text": {
+            "en": "The Pequod has a new mission now, and there's no turning back. Every wave carries them closer to the white whale, and every day Ahab's obsession tightens its grip on the ship. Starbuck knows they're heading for disaster. Stubb lights another pipe and shrugs. And Ishmael watches it all unfold, already sensing he's part of something that will either become legend — or a tragedy.",
+            "zh": "裴阔德号现在有了新使命，再也回不了头了。每一个浪都把他们推向白鲸更近，每一天亚哈的执念都对这条船收紧了控制。斯达巴克知道他们正在驶向灾难。斯塔布点上另一支烟斗耸耸肩。而以实玛利看着这一切展开，已经隐约感觉到自己正在参与一件要么成为传奇、要么成为悲剧的事。",
+            "es": "El Pequod tiene una nueva misión ahora, y no hay vuelta atrás. Cada ola los lleva más cerca de la ballena blanca, y cada día la obsesión de Ahab aprieta más su control sobre el barco. Starbuck sabe que van hacia el desastre. Stubb enciende otra pipa y se encoge de hombros. E Ismael observa todo desarrollarse, ya sintiendo que es parte de algo que se convertirá en leyenda — o en tragedia."
+          },
+          "caption": {
+            "en": "The Pequod sails toward its fate",
+            "zh": "裴阔德号驶向命运",
+            "es": "El Pequod navega hacia su destino"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": { "en": "The Hunt Begins", "zh": "猎杀开始", "es": "La Caza Comienza" },
+      "coverImage": "/classic/moby-dick/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/moby-dick/art/ch3-s1.webp",
+          "text": {
+            "en": "Finally, the moment everyone's been waiting for — 'There she blows!' rings out from the masthead. A sperm whale spotted on the horizon. The whole ship erupts into controlled chaos. Boats are lowered, oars are grabbed, and suddenly you realize — oh. They're actually going to row up to a creature the size of a school bus and stab it with pointy sticks. Terrifying.",
+            "zh": "终于到了所有人期待已久的时刻——'那边喷水了！'从桅顶传来呼喊。一头抹香鲸出现在地平线上。整条船瞬间爆发成有组织的混乱。放下小艇，抓起船桨，然后你突然意识到——哦。他们真的要划到一个校车那么大的生物旁边然后用尖棍子捅它。太恐怖了。",
+            "es": "Finalmente, el momento que todos esperaban — '¡Allá sopla!' resuena desde el tope del mástil. Un cachalote avistado en el horizonte. Todo el barco estalla en caos controlado. Se bajan los botes, se agarran los remos, y de repente te das cuenta — oh. Realmente van a remar hacia una criatura del tamaño de un autobús escolar y apuñalarla con palos puntiagudos. Aterrador."
+          },
+          "caption": {
+            "en": "The first whale is sighted",
+            "zh": "第一头鲸鱼被发现了",
+            "es": "Se avista la primera ballena"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/moby-dick/art/ch3-s2.webp",
+          "text": {
+            "en": "The whale hunt is absolute insanity up close. The boats bounce on waves while the harpooneers stand at the bow, balanced like surfers, waiting for the perfect moment. Queequeg launches his harpoon with this incredible grace — it's both beautiful and brutal. The whale thrashes, the boat spins, men shout, water sprays everywhere. It's nature at its most raw and violent and alive.",
+            "zh": "近距离观看捕鲸简直是彻头彻尾的疯狂。小艇在浪上颠簸，鱼叉手站在船头像冲浪者一样保持平衡，等待最佳时机。魁魁格以一种不可思议的优雅投出鱼叉——既美丽又残酷。鲸鱼翻腾，小艇旋转，人们呼喊，水花四溅。这是大自然最原始、最暴力、也最鲜活的时刻。",
+            "es": "La caza de ballenas es una locura absoluta de cerca. Los botes rebotan en las olas mientras los arponeros se paran en la proa, equilibrados como surfistas, esperando el momento perfecto. Queequeg lanza su arpón con una gracia increíble — es hermoso y brutal a la vez. La ballena se sacude, el bote gira, los hombres gritan, el agua salpica por todos lados. Es la naturaleza en su forma más cruda, violenta y viva."
+          },
+          "caption": {
+            "en": "Queequeg launches his harpoon",
+            "zh": "魁魁格投出他的鱼叉",
+            "es": "Queequeg lanza su arpón"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/moby-dick/art/ch3-s3.webp",
+          "text": {
+            "en": "Stubb gets the first clean kill, and he does it with his pipe still clamped between his teeth because of course he does. He's so casual about the whole thing it's almost funny. 'Pull, pull, my fine hearts-alive,' he calls to his rowers, like they're out for a Sunday paddle. The whale spouts blood, the sea turns red, and Stubb asks the cook to prepare him a whale steak for dinner. Legend.",
+            "zh": "斯塔布拿下了第一个干净利落的猎杀，而且他全程叼着烟斗因为他就是这样的人。他对整件事的淡定程度几乎让人觉得好笑。'划啊划啊，我的好伙计们，'他对桨手们喊道，好像他们只是在周日划划船而已。鲸鱼喷出血来，大海变红，斯塔布让厨子给他做一块鲸鱼排当晚餐。传奇。",
+            "es": "Stubb consigue la primera matanza limpia, y lo hace con su pipa todavía entre los dientes porque por supuesto que sí. Es tan casual sobre todo el asunto que casi es gracioso. 'Remen, remen, mis buenos corazones,' les dice a sus remeros, como si estuvieran de paseo dominical. La ballena escupe sangre, el mar se tiñe de rojo, y Stubb le pide al cocinero que le prepare un bistec de ballena para la cena. Leyenda."
+          },
+          "caption": {
+            "en": "Stubb makes his first kill, pipe in mouth",
+            "zh": "斯塔布叼着烟斗完成了第一次猎杀",
+            "es": "Stubb hace su primera captura, pipa en boca"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/moby-dick/art/ch3-s4.webp",
+          "text": {
+            "en": "After the kill comes the real work — processing the whale. They haul the massive carcass alongside the ship and start 'cutting in.' The blubber gets peeled off in a long spiral strip, like unrolling the world's grossest fruit peel. The whole ship becomes a greasy, bloody factory. It's disgusting and fascinating and Ishmael describes every single detail because he's that kind of nerd.",
+            "zh": "猎杀之后才是真正的工作——处理鲸鱼。他们把巨大的尸体拖到船边开始「剥皮」。鲸脂被像剥水果皮一样螺旋状地剥下来，只不过是全世界最恶心的水果皮。整条船变成了一个油腻腻、血淋淋的工厂。又恶心又迷人，以实玛利把每一个细节都描述了一遍，因为他就是那种书呆子。",
+            "es": "Después de la matanza viene el verdadero trabajo — procesar la ballena. Arrastran el cadáver masivo junto al barco y comienzan a 'cortar.' La grasa se pela en una larga tira espiral, como desenrollar la cáscara de fruta más asquerosa del mundo. Todo el barco se convierte en una fábrica grasienta y sangrienta. Es asqueroso y fascinante e Ismael describe cada detalle porque así es él de nerd."
+          },
+          "caption": {
+            "en": "The crew processes the whale alongside the ship",
+            "zh": "船员们在船边处理鲸鱼",
+            "es": "La tripulación procesa la ballena junto al barco"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/moby-dick/art/ch3-s5.webp",
+          "text": {
+            "en": "The try-works at night is genuinely one of the most haunting scenes in the book. Giant iron pots on deck, fires roaring underneath, rendering whale blubber into oil. The red glow lights up the crew's faces from below, and the whole ship looks like it's sailed straight into hell. The men are shadows moving through smoke and flame, and the smell must be absolutely ungodly.",
+            "zh": "夜间的炼油作业真的是书中最令人难忘的场景之一。甲板上的巨大铁锅，下面烈火熊熊，把鲸脂熬成油。红色的火光从下方照亮船员的脸，整条船看起来就像直接驶入了地狱。水手们是穿过烟雾和火焰的影子，那味道一定绝对不是人间能闻的。",
+            "es": "Las calderas de noche es genuinamente una de las escenas más inquietantes del libro. Enormes ollas de hierro en cubierta, fuegos rugiendo debajo, convirtiendo grasa de ballena en aceite. El resplandor rojo ilumina los rostros de la tripulación desde abajo, y todo el barco parece haber navegado directo al infierno. Los hombres son sombras moviéndose entre humo y llamas, y el olor debe ser absolutamente infernal."
+          },
+          "caption": {
+            "en": "The try-works blaze in the night",
+            "zh": "炼油锅在夜色中燃烧",
+            "es": "Las calderas arden en la noche"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/moby-dick/art/ch3-s6.webp",
+          "text": {
+            "en": "Ishmael is at the helm during the try-works one night and falls into this trance staring at the fire. He nearly steers the ship into a catastrophe before snapping awake. It's this gorgeous metaphor — stare too long into the fire of obsession and you'll lose your way. It's a warning he should probably pass along to a certain one-legged captain, but we all know Ahab isn't listening.",
+            "zh": "有天晚上以实玛利在炼油时掌舵，盯着火焰进入了一种恍惚状态。他差点把船开向灾难才猛然惊醒。这是一个绝美的隐喻——盯着执念之火看太久，你就会迷失方向。这个警告他大概应该转告给某位独腿船长，但我们都知道亚哈根本不会听。",
+            "es": "Ismael está al timón durante las calderas una noche y cae en un trance mirando el fuego. Casi dirige el barco hacia una catástrofe antes de despertar de golpe. Es una metáfora hermosa — mira demasiado tiempo al fuego de la obsesión y perderás tu rumbo. Es una advertencia que probablemente debería pasarle a cierto capitán de una pierna, pero todos sabemos que Ahab no está escuchando."
+          },
+          "caption": {
+            "en": "Ishmael nearly loses himself at the helm",
+            "zh": "以实玛利在舵前差点迷失自我",
+            "es": "Ismael casi se pierde a sí mismo en el timón"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/moby-dick/art/ch3-s7.webp",
+          "text": {
+            "en": "Between hunts, life at sea has this strange rhythm. Long stretches of nothing — just blue water in every direction, the creak of the ship, men mending ropes and telling stories. Ishmael uses these quiet moments to go full science mode, giving us entire chapters about whale anatomy, whale behavior, whale taxonomy. It's like a nature documentary hosted by your most enthusiastic friend.",
+            "zh": "猎杀之间，海上生活有一种奇特的节奏。漫长的空白——四面八方只有蓝色的海水，船的嘎吱声，水手们修补绳索讲故事。以实玛利利用这些安静的时刻开启了全面科学模式，用整整好几章给我们讲鲸鱼解剖学、鲸鱼行为学、鲸鱼分类学。就像你那个最有热情的朋友主持的自然纪录片。",
+            "es": "Entre cacerías, la vida en el mar tiene este ritmo extraño. Largos tramos de nada — solo agua azul en todas direcciones, el crujido del barco, hombres reparando cuerdas y contando historias. Ismael usa estos momentos tranquilos para ponerse en modo ciencia total, dándonos capítulos enteros sobre anatomía de ballenas, comportamiento, taxonomía. Es como un documental de naturaleza presentado por tu amigo más entusiasta."
+          },
+          "caption": {
+            "en": "Quiet days at sea between the hunts",
+            "zh": "猎杀间隙宁静的海上时光",
+            "es": "Días tranquilos en el mar entre cacerías"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/moby-dick/art/ch3-s8.webp",
+          "text": {
+            "en": "They encounter other whaling ships — it's called a 'gam,' this old tradition where two ships pull alongside each other and the crews visit back and forth. Captains swap news, sailors swap stories, and everyone asks the same question: 'Have you seen the White Whale?' Each ship has its own answer, its own encounter, its own scars. The legend of Moby Dick keeps growing.",
+            "zh": "他们遇到了其他捕鲸船——这叫「碰头会」，是一种古老的传统，两条船并排停靠，船员们互相串门。船长们交换新闻，水手们交换故事，每个人都问同一个问题：'你们见过白鲸吗？'每条船都有自己的回答、自己的遭遇、自己的伤疤。莫比·迪克的传说越来越大。",
+            "es": "Se encuentran con otros barcos balleneros — se llama un 'gam,' esta vieja tradición donde dos barcos se ponen lado a lado y las tripulaciones se visitan mutuamente. Los capitanes intercambian noticias, los marineros intercambian historias, y todos hacen la misma pregunta: '¿Han visto a la Ballena Blanca?' Cada barco tiene su propia respuesta, su propio encuentro, sus propias cicatrices. La leyenda de Moby Dick sigue creciendo."
+          },
+          "caption": {
+            "en": "Two ships meet for a gam at sea",
+            "zh": "两条船在海上碰头",
+            "es": "Dos barcos se encuentran para un gam en el mar"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/moby-dick/art/ch3-s9.webp",
+          "text": {
+            "en": "One night, a massive pale shape surfaces near the ship and everyone freaks out thinking it's Moby Dick. Turns out it's a giant squid — enormous, ghostly white, with tentacles writhing in the moonlight. Even Starbuck, who doesn't scare easily, goes pale. The ocean is full of monsters, and the one they're hunting is the biggest monster of all.",
+            "zh": "一天夜里，一个巨大的白色形体在船边浮出水面，所有人都以为是莫比·迪克吓疯了。结果是一只巨型乌贼——庞大、幽灵般洁白，触手在月光下蠕动。连不怎么会被吓到的斯达巴克都脸色发白。大海充满了怪物，而他们正在追猎的是所有怪物中最大的一个。",
+            "es": "Una noche, una forma pálida y masiva emerge cerca del barco y todos enloquecen pensando que es Moby Dick. Resulta ser un calamar gigante — enorme, blanco fantasmal, con tentáculos retorciéndose bajo la luz de la luna. Hasta Starbuck, que no se asusta fácilmente, palidece. El océano está lleno de monstruos, y el que están cazando es el monstruo más grande de todos."
+          },
+          "caption": {
+            "en": "A giant squid surfaces in the moonlight",
+            "zh": "一只巨型乌贼在月光下浮出水面",
+            "es": "Un calamar gigante emerge bajo la luz de la luna"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/moby-dick/art/ch3-s10.webp",
+          "text": {
+            "en": "Through it all, Ahab barely participates in the regular hunts. He watches from the deck, impatient, dismissive. Regular whales are beneath him now. He's saving himself for one whale and one whale only. The crew fills the ship with oil and should be celebrating their success, but Ahab's obsession casts a shadow over everything. Success doesn't matter when the real prey is still out there.",
+            "zh": "自始至终，亚哈几乎不参与普通的捕猎。他站在甲板上旁观，不耐烦，不屑一顾。普通的鲸鱼现在配不上他了。他只为一头鲸而来，只为那一头。船员们装满了鲸油本该庆祝成功，但亚哈的执念给一切蒙上了阴影。当真正的猎物还在那里时，成功又有什么意义呢。",
+            "es": "A través de todo, Ahab apenas participa en las cacerías regulares. Observa desde la cubierta, impaciente, despectivo. Las ballenas normales están por debajo de él ahora. Se está reservando para una ballena y solo una ballena. La tripulación llena el barco con aceite y debería celebrar su éxito, pero la obsesión de Ahab proyecta una sombra sobre todo. El éxito no importa cuando la verdadera presa todavía está ahí afuera."
+          },
+          "caption": {
+            "en": "Ahab watches from the deck, waiting for his whale",
+            "zh": "亚哈在甲板上注视着，等待着他的鲸鱼",
+            "es": "Ahab observa desde cubierta, esperando a su ballena"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": { "en": "The White Whale's Shadow", "zh": "白鲸的阴影", "es": "La Sombra de la Ballena Blanca" },
+      "coverImage": "/classic/moby-dick/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/moby-dick/art/ch4-s1.webp",
+          "text": {
+            "en": "The Pequod keeps meeting other ships, and every single one has a Moby Dick story. First up: the Town-Ho. Its crew tells this wild tale where Moby Dick seemed to deliver actual justice — killing a tyrannical officer who'd been abusing the crew. It's almost like the whale has a mind of its own, punishing the wicked. Ishmael loves this story so much he retells it in a bar later.",
+            "zh": "裴阔德号不断遇到其他船只，每一条都有关于莫比·迪克的故事。首先是城镇号。它的船员讲了一个疯狂的故事：莫比·迪克似乎真的主持了正义——杀死了一个一直虐待船员的暴虐军官。就好像这头鲸有自己的思想，在惩罚恶人。以实玛利太爱这个故事了，后来在酒吧里又讲了一遍。",
+            "es": "El Pequod sigue encontrándose con otros barcos, y cada uno tiene una historia de Moby Dick. Primero: el Town-Ho. Su tripulación cuenta esta historia salvaje donde Moby Dick pareció impartir justicia real — matando a un oficial tiránico que había estado abusando de la tripulación. Es casi como si la ballena tuviera mente propia, castigando a los malvados. A Ismael le encanta tanto esta historia que la recuenta en un bar después."
+          },
+          "caption": {
+            "en": "The Town-Ho's tale of Moby Dick's justice",
+            "zh": "城镇号关于莫比·迪克主持正义的故事",
+            "es": "El relato del Town-Ho sobre la justicia de Moby Dick"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/moby-dick/art/ch4-s2.webp",
+          "text": {
+            "en": "Then there's the Jeroboam — and this one's properly unsettling. They have a crew member named Gabriel who's basically set himself up as a prophet. He warned the captain never to hunt Moby Dick, and when the ship's mate ignored him and went after the whale? The mate was killed. Now Gabriel rules the ship through pure fear. 'The White Whale is the Shaker God!' he screams across the water.",
+            "zh": "然后是耶罗波安号——这个就真的让人不安了。他们有个叫加百列的船员，基本上自封为先知。他警告船长永远不要猎杀莫比·迪克，结果船上的大副不听他的去追那头鲸？大副被杀了。现在加百列用纯粹的恐惧统治着这条船。'白鲸是震教的上帝！'他隔着海面尖叫。",
+            "es": "Luego está el Jeroboam — y este es perturbador de verdad. Tienen un tripulante llamado Gabriel que básicamente se ha autoproclamado profeta. Advirtió al capitán que nunca cazara a Moby Dick, y cuando el oficial del barco lo ignoró y fue tras la ballena? El oficial murió. Ahora Gabriel gobierna el barco a través del puro miedo. '¡La Ballena Blanca es el Dios Shaker!' grita a través del agua."
+          },
+          "caption": {
+            "en": "Gabriel the prophet warns against hunting the whale",
+            "zh": "先知加百列警告不要猎杀白鲸",
+            "es": "Gabriel el profeta advierte contra cazar la ballena"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/moby-dick/art/ch4-s3.webp",
+          "text": {
+            "en": "The encounter that really hits different is the Samuel Enderby, a British ship whose captain lost his arm to Moby Dick. Captain Boomer is this cheerful, well-adjusted guy who basically went 'well that happened' and moved on with his life. He does NOT want round two. When Ahab asks which way the whale went, Boomer is like... dude. Why would you go looking for it? Let it go.",
+            "zh": "真正让人感触不同的是塞缪尔·恩德比号，一条英国船，船长被莫比·迪克咬掉了一只手臂。布默船长是个开朗豁达的家伙，基本上就是'好吧这事发生了'然后继续过日子。他完全不想来第二次。当亚哈问白鲸往哪个方向去了，布默的反应是……老兄，你为什么要去找它？放下吧。",
+            "es": "El encuentro que realmente pega diferente es el Samuel Enderby, un barco británico cuyo capitán perdió su brazo ante Moby Dick. El Capitán Boomer es este tipo alegre y bien ajustado que básicamente dijo 'bueno, eso pasó' y siguió con su vida. NO quiere una segunda ronda. Cuando Ahab pregunta hacia dónde fue la ballena, Boomer está como... hermano. ¿Por qué irías a buscarla? Déjalo ir."
+          },
+          "caption": {
+            "en": "Captain Boomer — the man who chose to move on",
+            "zh": "布默船长——选择放下的人",
+            "es": "Capitán Boomer — el hombre que eligió seguir adelante"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/moby-dick/art/ch4-s4.webp",
+          "text": {
+            "en": "And that contrast is everything. Two men, same whale, same violence — completely different responses. Boomer lost an arm and chose life. Ahab lost a leg and chose death. It's not about what the whale did to them. It's about what they decided it meant. Ahab turned his wound into a war against the entire universe, and that's the tragedy in a nutshell.",
+            "zh": "这个对比说明了一切。两个人，同一头鲸，同样的暴力——完全不同的回应。布默失去了一只手臂，选择了生活。亚哈失去了一条腿，选择了死亡。这不是关于鲸鱼对他们做了什么。而是关于他们决定让它意味着什么。亚哈把他的伤口变成了对整个宇宙的战争，这就是悲剧的本质。",
+            "es": "Y ese contraste lo es todo. Dos hombres, misma ballena, misma violencia — respuestas completamente diferentes. Boomer perdió un brazo y eligió la vida. Ahab perdió una pierna y eligió la muerte. No se trata de lo que la ballena les hizo. Se trata de lo que decidieron que significaba. Ahab convirtió su herida en una guerra contra todo el universo, y esa es la tragedia en resumen."
+          },
+          "caption": {
+            "en": "Two captains, two choices",
+            "zh": "两个船长，两种选择",
+            "es": "Dos capitanes, dos elecciones"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/moby-dick/art/ch4-s5.webp",
+          "text": {
+            "en": "Meanwhile, there's this mysterious figure on the Pequod who's been lurking in the shadows since they left port. His name is Fedallah, and he's Ahab's personal harpooner — a tall, turbaned man from somewhere in the East who Ahab secretly smuggled aboard. He and his crew appeared like phantoms one morning, and nobody knows what to make of them.",
+            "zh": "与此同时，裴阔德号上有个神秘人物从出港起就一直潜伏在阴影中。他叫费达拉，是亚哈的私人鱼叉手——一个高大的、戴着头巾的东方人，被亚哈秘密偷偷带上了船。他和他的手下有天早上像幽灵一样出现，没人知道该怎么看他们。",
+            "es": "Mientras tanto, hay esta figura misteriosa en el Pequod que ha estado acechando en las sombras desde que salieron del puerto. Se llama Fedallah, y es el arponero personal de Ahab — un hombre alto con turbante de algún lugar del Este que Ahab introdujo en secreto a bordo. Él y su tripulación aparecieron como fantasmas una mañana, y nadie sabe qué pensar de ellos."
+          },
+          "caption": {
+            "en": "Fedallah, Ahab's shadowy harpooner",
+            "zh": "费达拉，亚哈神秘的鱼叉手",
+            "es": "Fedallah, el sombrío arponero de Ahab"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/moby-dick/art/ch4-s6.webp",
+          "text": {
+            "en": "Fedallah gives Ahab a prophecy that sounds reassuring but is actually horrifying once you know the ending. He says Ahab can only die after seeing two hearses at sea — the first not made by mortal hands, the second made of American wood. And that only hemp can kill Ahab. Ahab laughs. How can there be hearses at sea? He thinks he's immortal. He is so, so wrong.",
+            "zh": "费达拉给了亚哈一个听起来让人安心但知道结局后其实恐怖至极的预言。他说亚哈只有在海上看到两副棺材后才会死——第一副不是凡人之手造的，第二副由美国木材制成。而且只有麻绳才能杀死亚哈。亚哈大笑。海上哪来的棺材？他以为自己是不死的。他大错特错了。",
+            "es": "Fedallah le da a Ahab una profecía que suena tranquilizadora pero es en realidad horripilante una vez que conoces el final. Dice que Ahab solo puede morir después de ver dos carrozas fúnebres en el mar — la primera no hecha por manos mortales, la segunda hecha de madera americana. Y que solo el cáñamo puede matar a Ahab. Ahab se ríe. ¿Cómo puede haber carrozas fúnebres en el mar? Cree que es inmortal. Está tan, tan equivocado."
+          },
+          "caption": {
+            "en": "Fedallah whispers his dark prophecy",
+            "zh": "费达拉低声说出他黑暗的预言",
+            "es": "Fedallah susurra su oscura profecía"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/moby-dick/art/ch4-s7.webp",
+          "text": {
+            "en": "Ishmael, bless his nerdy heart, uses these long voyaging days to basically write an encyclopedia of whales. He categorizes them by size, debates whether they're fish or mammals (spoiler: he gets it wrong and it's adorable), and genuinely tries to understand these magnificent creatures beyond just hunting them. It's like his way of processing the madness around him — through knowledge.",
+            "zh": "以实玛利，感谢他那颗书呆子的心，利用这漫长的航行日基本上写了一部鲸鱼百科全书。他按大小分类，争论它们是鱼还是哺乳动物（剧透：他搞错了而且很可爱），真诚地试图超越猎杀去理解这些壮丽的生物。这就像是他处理周围疯狂的方式——通过知识。",
+            "es": "Ismael, bendito su corazón nerd, usa estos largos días de navegación para básicamente escribir una enciclopedia de ballenas. Las categoriza por tamaño, debate si son peces o mamíferos (spoiler: se equivoca y es adorable), y genuinamente intenta entender estas criaturas magníficas más allá de solo cazarlas. Es como su forma de procesar la locura a su alrededor — a través del conocimiento."
+          },
+          "caption": {
+            "en": "Ishmael studies whales with scholarly devotion",
+            "zh": "以实玛利以学者的热忱研究鲸鱼",
+            "es": "Ismael estudia las ballenas con devoción académica"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/moby-dick/art/ch4-s8.webp",
+          "text": {
+            "en": "But underneath all the whale facts and ship encounters, there's this growing sense of dread. The deeper they sail into the Pacific, the closer they get to Moby Dick's known waters, the more the air itself seems to thicken. Even the ocean changes — broader, emptier, more alien. They're leaving the mapped world behind and entering something older and more dangerous.",
+            "zh": "但在所有鲸鱼知识和遇船故事的下面，有一种不断增长的恐惧感。他们越深入太平洋，越接近莫比·迪克已知的海域，空气本身似乎就越浓稠。甚至海洋都变了——更广阔、更空旷、更陌生。他们正在离开有地图的世界，进入某种更古老、更危险的领域。",
+            "es": "Pero debajo de todos los datos sobre ballenas y encuentros con barcos, hay esta sensación creciente de temor. Cuanto más se adentran en el Pacífico, más cerca llegan de las aguas conocidas de Moby Dick, más parece espesarse el aire mismo. Incluso el océano cambia — más amplio, más vacío, más alienígena. Están dejando atrás el mundo mapeado y entrando en algo más antiguo y más peligroso."
+          },
+          "caption": {
+            "en": "The Pequod sails deeper into unknown waters",
+            "zh": "裴阔德号驶入更深的未知海域",
+            "es": "El Pequod navega más profundo en aguas desconocidas"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/moby-dick/art/ch4-s9.webp",
+          "text": {
+            "en": "Ahab starts spending entire nights on deck, scanning the horizon with a feverish intensity that worries even the most hardened sailors. He barely eats. He barely sleeps. He's becoming less human and more like a force of nature — inevitable, unstoppable, pointed at one single target. The line between the hunter and his obsession is dissolving, and everyone can see it.",
+            "zh": "亚哈开始整夜整夜地待在甲板上，以一种让最老练的水手都担忧的狂热强度扫视着地平线。他几乎不吃。几乎不睡。他越来越不像一个人，更像一股自然之力——不可避免、不可阻挡、直指一个目标。猎人和他的执念之间的界限正在消融，每个人都看得出来。",
+            "es": "Ahab comienza a pasar noches enteras en cubierta, escudriñando el horizonte con una intensidad febril que preocupa incluso a los marineros más curtidos. Apenas come. Apenas duerme. Se está volviendo menos humano y más como una fuerza de la naturaleza — inevitable, imparable, apuntando a un solo objetivo. La línea entre el cazador y su obsesión se está disolviendo, y todos pueden verlo."
+          },
+          "caption": {
+            "en": "Ahab scans the horizon through sleepless nights",
+            "zh": "亚哈在无眠的夜里扫视着地平线",
+            "es": "Ahab escudriña el horizonte en noches sin dormir"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/moby-dick/art/ch4-s10.webp",
+          "text": {
+            "en": "The ocean stretches infinite and indifferent in every direction. Whatever Moby Dick is — monster, god, metaphor, just a really angry whale — he's out there somewhere, and the Pequod is closing in. Every mile they sail is a mile they can't take back. The shadow of the White Whale grows longer, and the ship sails deeper into it, willingly, helplessly, inevitably.",
+            "zh": "大海在每个方向无限延伸，冷漠无情。不管莫比·迪克是什么——怪物、神、隐喻、还是一头真的很暴躁的鲸鱼——他就在某处，而裴阔德号正在逼近。他们航行的每一海里都是无法收回的。白鲸的阴影越来越长，而船越来越深地驶入其中，自愿地，无助地，不可避免地。",
+            "es": "El océano se extiende infinito e indiferente en todas direcciones. Sea lo que sea Moby Dick — monstruo, dios, metáfora, simplemente una ballena muy enojada — está ahí afuera en algún lugar, y el Pequod se acerca. Cada milla que navegan es una milla que no pueden retomar. La sombra de la Ballena Blanca crece más larga, y el barco navega más profundo en ella, voluntariamente, indefensamente, inevitablemente."
+          },
+          "caption": {
+            "en": "The shadow of Moby Dick looms ever closer",
+            "zh": "莫比·迪克的阴影越来越近",
+            "es": "La sombra de Moby Dick se cierne cada vez más cerca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": { "en": "Hearts at Sea", "zh": "海上之心", "es": "Corazones en el Mar" },
+      "coverImage": "/classic/moby-dick/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/moby-dick/art/ch5-s1.webp",
+          "text": {
+            "en": "Okay, we need to talk about Pip. Little Pip. He's the youngest, smallest crew member — a Black boy from Alabama who plays the tambourine and has this sweet, cheerful spirit that doesn't belong on a ship full of rough whalers. He's the kind of person you want to protect at all costs. Which is exactly why what happens next destroys me every time.",
+            "zh": "好吧，我们得聊聊派普。小派普。他是最年轻、最小的船员——一个来自阿拉巴马的黑人男孩，会打手鼓，有一种甜蜜欢快的灵魂，完全不属于一条满是粗犷捕鲸人的船。他是那种你想不惜一切代价保护的人。这也正是接下来发生的事每次都让我崩溃的原因。",
+            "es": "Bueno, necesitamos hablar de Pip. El pequeño Pip. Es el tripulante más joven y más pequeño — un chico negro de Alabama que toca la pandereta y tiene este espíritu dulce y alegre que no pertenece a un barco lleno de rudos balleneros. Es el tipo de persona que quieres proteger a toda costa. Que es exactamente por qué lo que pasa después me destruye cada vez."
+          },
+          "caption": {
+            "en": "Pip, the ship's gentle tambourine player",
+            "zh": "派普，船上温柔的手鼓手",
+            "es": "Pip, el gentil tamborilero del barco"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/moby-dick/art/ch5-s2.webp",
+          "text": {
+            "en": "Pip gets assigned to a whaleboat — not his usual gig — and during the hunt, the whale line tangles around him. In his panic, he jumps overboard. The crew has to cut the line to save him, which means they lose the whale. Stubb is furious. He tells Pip: do that again, and we leave you in the water. A warning that should have been empty. Should have been.",
+            "zh": "派普被分配到一条捕鲸艇上——不是他平时的活——在追猎中，鲸绳缠住了他。他慌了，跳下了船。船员们不得不割断绳子救他，这意味着他们丢了那头鲸。斯塔布气坏了。他告诉派普：再来一次，我们就把你留在水里。一个本该只是空话的警告。本该是的。",
+            "es": "A Pip lo asignan a un bote ballenero — no es su trabajo habitual — y durante la caza, la línea de la ballena se enreda alrededor de él. En su pánico, salta por la borda. La tripulación tiene que cortar la línea para salvarlo, lo que significa que pierden la ballena. Stubb está furioso. Le dice a Pip: hazlo de nuevo y te dejamos en el agua. Una advertencia que debería haber sido vacía. Debería haber sido."
+          },
+          "caption": {
+            "en": "Pip panics and jumps from the whaleboat",
+            "zh": "派普惊慌失措从捕鲸艇上跳下",
+            "es": "Pip entra en pánico y salta del bote"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/moby-dick/art/ch5-s3.webp",
+          "text": {
+            "en": "It happens again. Pip panics, jumps, and this time — they leave him. A tiny boy, alone in the middle of the Pacific Ocean. Imagine that for a second. Nothing but water in every direction, stretching to infinity. The sky above, the abyss below, and absolutely nothing else. No sound except the waves. Just Pip, treading water, watching the boats disappear.",
+            "zh": "又发生了。派普恐慌了，跳了，这次——他们把他留下了。一个小小的男孩，独自在太平洋中央。想象一下。四面八方除了水什么都没有，延伸到无限。头顶是天空，脚下是深渊，除此之外什么都没有。除了海浪声没有任何声音。只有派普，踩着水，看着小船消失。",
+            "es": "Pasa de nuevo. Pip entra en pánico, salta, y esta vez — lo dejan. Un niño pequeño, solo en medio del Océano Pacífico. Imagina eso por un segundo. Nada más que agua en todas direcciones, extendiéndose hasta el infinito. El cielo arriba, el abismo abajo, y absolutamente nada más. Ningún sonido excepto las olas. Solo Pip, manteniéndose a flote, viendo los botes desaparecer."
+          },
+          "caption": {
+            "en": "Pip abandoned in the infinite ocean",
+            "zh": "派普被遗弃在无垠的大海中",
+            "es": "Pip abandonado en el océano infinito"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/moby-dick/art/ch5-s4.webp",
+          "text": {
+            "en": "They pick him up eventually — another ship spots him by pure luck. But the boy who comes back isn't the same boy who went in. The infinity of the ocean swallowed his sanity. Melville writes that Pip saw 'God's foot upon the treadle of the loom' — the machinery of the universe laid bare — and his mind couldn't handle it. The ocean showed him everything, and everything was too much.",
+            "zh": "他们最终救了他——另一条船纯靠运气发现了他。但回来的那个男孩已经不是下水时的那个男孩了。大海的无限吞噬了他的理智。梅尔维尔写道派普看到了'上帝踩在织布机踏板上的脚'——宇宙的机器赤裸裸地展现在眼前——他的心灵承受不住了。大海让他看见了一切，而一切太多了。",
+            "es": "Lo recogen eventualmente — otro barco lo avista por pura suerte. Pero el chico que regresa no es el mismo que cayó al agua. La infinidad del océano tragó su cordura. Melville escribe que Pip vio 'el pie de Dios sobre el pedal del telar' — la maquinaria del universo expuesta — y su mente no pudo soportarlo. El océano le mostró todo, y todo fue demasiado."
+          },
+          "caption": {
+            "en": "Pip returns, forever changed by the infinite deep",
+            "zh": "派普回来了，被无尽的深海永远改变",
+            "es": "Pip regresa, cambiado para siempre por la profundidad infinita"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/moby-dick/art/ch5-s5.webp",
+          "text": {
+            "en": "Now Pip wanders the ship speaking in riddles and fragments, referring to himself in third person. 'Pip's missing,' he says. 'Has anybody seen Pip?' It's heartbreaking because he's not wrong — the real Pip IS gone. What's left is just a shell walking the deck, a boy who looked into the void and the void looked back. The crew doesn't know what to do with him.",
+            "zh": "现在派普在船上游荡，说着谜语和碎片般的话，用第三人称称呼自己。'派普不见了，'他说。'有人看到派普吗？'这太令人心碎了因为他没说错——真正的派普确实不在了。剩下的只是一个行走在甲板上的空壳，一个凝视过虚空而虚空也回望了他的男孩。船员们不知道该拿他怎么办。",
+            "es": "Ahora Pip deambula por el barco hablando en acertijos y fragmentos, refiriéndose a sí mismo en tercera persona. 'Pip se perdió,' dice. '¿Alguien ha visto a Pip?' Es desgarrador porque no está equivocado — el verdadero Pip SÍ se fue. Lo que queda es solo una cáscara caminando por la cubierta, un chico que miró al vacío y el vacío le devolvió la mirada. La tripulación no sabe qué hacer con él."
+          },
+          "caption": {
+            "en": "Pip wanders the deck, lost to madness",
+            "zh": "派普在甲板上游荡，迷失在疯狂中",
+            "es": "Pip deambula por la cubierta, perdido en la locura"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/moby-dick/art/ch5-s6.webp",
+          "text": {
+            "en": "And then Ahab does something that absolutely wrecks me. He takes Pip's hand. This terrifying, obsessed, iron-willed captain looks at this broken boy and says, 'Thou touchest my inmost centre, boy.' He sees himself in Pip. They're both broken by the sea, both lost inside themselves. It's the most human Ahab has been since we met him, and it comes from recognizing shared damage.",
+            "zh": "然后亚哈做了一件让我彻底崩溃的事。他握住了派普的手。这个可怕的、执念深重的、意志如铁的船长看着这个破碎的男孩说：'孩子，你触及了我内心最深处。'他在派普身上看到了自己。他们都被大海摧毁了，都迷失在自我之中。这是我们认识亚哈以来他最人性化的时刻，而它来自于对共同伤痛的认知。",
+            "es": "Y entonces Ahab hace algo que me destroza por completo. Toma la mano de Pip. Este capitán aterrador, obsesionado, de voluntad de hierro mira a este chico roto y dice, 'Tocas mi centro más íntimo, muchacho.' Se ve a sí mismo en Pip. Ambos están rotos por el mar, ambos perdidos dentro de sí mismos. Es lo más humano que Ahab ha sido desde que lo conocimos, y viene de reconocer el daño compartido."
+          },
+          "caption": {
+            "en": "Ahab takes Pip's hand in a rare moment of tenderness",
+            "zh": "亚哈在罕见的温柔时刻握住了派普的手",
+            "es": "Ahab toma la mano de Pip en un raro momento de ternura"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/moby-dick/art/ch5-s7.webp",
+          "text": {
+            "en": "From that moment on, Ahab keeps Pip close. He lets the boy stay in his cabin, talks to him, almost treats him like a son. It's this tiny crack in Ahab's armor where light gets in, and it makes everything so much more painful because you see what Ahab could be — what he probably was before the whale — if he could just let go of his rage. But he can't. He won't.",
+            "zh": "从那一刻起，亚哈把派普留在身边。他让这个男孩待在他的船舱里，跟他说话，几乎把他当儿子一样对待。这是亚哈铠甲上的一道小小裂缝，光线从中透入，让一切变得更加痛苦，因为你看到了亚哈本可以成为的样子——在鲸鱼之前他大概就是那样的——如果他能放下愤怒的话。但他做不到。他不愿意。",
+            "es": "Desde ese momento, Ahab mantiene a Pip cerca. Deja que el chico se quede en su camarote, le habla, casi lo trata como a un hijo. Es esta pequeña grieta en la armadura de Ahab donde entra la luz, y hace todo mucho más doloroso porque ves lo que Ahab podría ser — lo que probablemente era antes de la ballena — si pudiera soltar su rabia. Pero no puede. No quiere."
+          },
+          "caption": {
+            "en": "A father's gentleness breaks through the obsession",
+            "zh": "父亲般的温柔穿透了执念",
+            "es": "La gentileza de un padre atraviesa la obsesión"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/moby-dick/art/ch5-s8.webp",
+          "text": {
+            "en": "Starbuck watches this with a mix of hope and despair. If Ahab can be this gentle with Pip, why can't he turn the ship around? Why can't love win over obsession? Starbuck represents everything good and reasonable, and he's powerless against Ahab's will. It's the cruelest thing about this story — the good people see the disaster coming and can't stop it.",
+            "zh": "斯达巴克带着希望和绝望交织的心情看着这一切。如果亚哈能对派普这么温柔，为什么不能调转船头？为什么爱不能战胜执念？斯达巴克代表着一切善良和理性，却在亚哈的意志面前无能为力。这是这个故事最残酷的地方——好人眼睁睁看着灾难来临却无法阻止。",
+            "es": "Starbuck observa esto con una mezcla de esperanza y desesperación. Si Ahab puede ser tan gentil con Pip, ¿por qué no puede dar la vuelta al barco? ¿Por qué el amor no puede ganar sobre la obsesión? Starbuck representa todo lo bueno y razonable, y es impotente contra la voluntad de Ahab. Es lo más cruel de esta historia — las personas buenas ven venir el desastre y no pueden detenerlo."
+          },
+          "caption": {
+            "en": "Starbuck watches with hope and despair",
+            "zh": "斯达巴克带着希望和绝望注视着",
+            "es": "Starbuck observa con esperanza y desesperación"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/moby-dick/art/ch5-s9.webp",
+          "text": {
+            "en": "There's also Queequeg's coffin moment, and it's wild. Queequeg gets sick — like, deathly sick — and has a coffin made for himself because that's his cultural practice. He lies in it, ready to die. And then? He just... decides not to die. Gets back up, gets better, and the coffin becomes a sea chest for his belongings. Only Queequeg could literally refuse death by choice.",
+            "zh": "还有魁魁格棺材的那个情节，超级疯狂。魁魁格生病了——是那种快死了的病——让人给自己做了一口棺材因为那是他的文化习俗。他躺在里面，准备好了赴死。然后呢？他就……决定不死了。站起来，好了，棺材变成了装他东西的箱子。只有魁魁格能靠自己的意志拒绝死亡。",
+            "es": "También está el momento del ataúd de Queequeg, y es una locura. Queequeg se enferma — como, mortalmente enfermo — y manda hacer un ataúd para sí mismo porque es su práctica cultural. Se acuesta en él, listo para morir. ¿Y entonces? Simplemente... decide no morir. Se levanta, se mejora, y el ataúd se convierte en un baúl para sus pertenencias. Solo Queequeg podría literalmente rechazar la muerte por elección."
+          },
+          "caption": {
+            "en": "Queequeg decides he's not done living yet",
+            "zh": "魁魁格决定他还没活够",
+            "es": "Queequeg decide que aún no ha terminado de vivir"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/moby-dick/art/ch5-s10.webp",
+          "text": {
+            "en": "That coffin is going to matter later — trust me. But for now, it just adds to this feeling that everything on the Pequod is tangled up with death. The ship sails on with a mad captain, a broken boy, a coffin-turned-sea-chest, and a crew that's in too deep to turn back. The human hearts on this ship are beautiful and fragile, and the ocean doesn't care about either.",
+            "zh": "那口棺材后面会派上用场——相信我。但现在，它只是增添了裴阔德号上一切都与死亡纠缠不清的感觉。船继续航行，带着一个疯狂的船长、一个破碎的男孩、一口变成箱子的棺材、以及一群已经太深入而无法回头的船员。这条船上的人心是美丽而脆弱的，而大海对两者都毫不在乎。",
+            "es": "Ese ataúd va a importar después — confía en mí. Pero por ahora, solo añade a esta sensación de que todo en el Pequod está enredado con la muerte. El barco navega con un capitán loco, un chico roto, un ataúd convertido en baúl, y una tripulación que está demasiado metida para dar la vuelta. Los corazones humanos en este barco son hermosos y frágiles, y al océano no le importa ninguna de las dos cosas."
+          },
+          "caption": {
+            "en": "Life and death intertwine aboard the Pequod",
+            "zh": "生与死在裴阔德号上交织",
+            "es": "La vida y la muerte se entrelazan a bordo del Pequod"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": { "en": "Fire on the Water", "zh": "水上之火", "es": "Fuego en el Agua" },
+      "coverImage": "/classic/moby-dick/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/moby-dick/art/ch6-s1.webp",
+          "text": {
+            "en": "A typhoon hits the Pequod, and it is absolutely apocalyptic. The sea turns into mountains of black water, the wind screams like something alive, and the ship is tossed around like a toy. Rain hammers down so hard you can't tell where the ocean ends and the sky begins. This is the ocean saying: you are nothing. You are dust. Turn back.",
+            "zh": "一场台风袭击了裴阔德号，简直是末日降临。大海变成黑色水墙，风像活物一样尖叫，船像玩具一样被抛来抛去。雨下得太猛了，你分不清海洋在哪里结束天空在哪里开始。这是大海在说：你什么都不是。你是尘埃。回头吧。",
+            "es": "Un tifón golpea al Pequod, y es absolutamente apocalíptico. El mar se convierte en montañas de agua negra, el viento grita como algo vivo, y el barco es sacudido como un juguete. La lluvia golpea tan fuerte que no puedes distinguir dónde termina el océano y dónde comienza el cielo. Esto es el océano diciendo: no eres nada. Eres polvo. Da la vuelta."
+          },
+          "caption": {
+            "en": "The typhoon engulfs the Pequod",
+            "zh": "台风吞噬了裴阔德号",
+            "es": "El tifón envuelve al Pequod"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/moby-dick/art/ch6-s2.webp",
+          "text": {
+            "en": "And then — St. Elmo's fire. Lightning strikes the three masts and they light up with this eerie, ghostly flame that doesn't burn but glows. Three tall pillars of pale fire against the black storm. The crew is absolutely terrified. In their world, this is a sign from God. A warning. A divine 'NO.' Starbuck falls to his knees. 'God is against thee, old man!'",
+            "zh": "然后——圣艾尔摩之火。闪电击中三根桅杆，它们燃起一种诡异的、幽灵般的火焰，不燃烧却发出光芒。三根苍白的火柱矗立在黑色风暴之中。船员们吓坏了。在他们的世界里，这是上帝的预兆。一个警告。一个神圣的「不行」。斯达巴克跪倒在地。'上帝在反对你，老头！'",
+            "es": "Y entonces — el fuego de San Telmo. Un rayo golpea los tres mástiles y se iluminan con esta llama espeluznante y fantasmal que no quema pero brilla. Tres altos pilares de fuego pálido contra la tormenta negra. La tripulación está absolutamente aterrorizada. En su mundo, esto es una señal de Dios. Una advertencia. Un 'NO' divino. Starbuck cae de rodillas. '¡Dios está en tu contra, viejo!'"
+          },
+          "caption": {
+            "en": "St. Elmo's fire blazes on the masts",
+            "zh": "圣艾尔摩之火在桅杆上燃烧",
+            "es": "El fuego de San Telmo arde en los mástiles"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/moby-dick/art/ch6-s3.webp",
+          "text": {
+            "en": "And what does Ahab do? He grabs the lightning chains with his bare hands. He holds the burning metal and screams into the storm. 'I now know thee, thou clear spirit, and I now know that thy right worship is defiance!' He's literally fighting God. Or Nature. Or whatever force the universe throws at him. He will not bend. He will not bow. Peak Ahab. Absolute peak.",
+            "zh": "亚哈怎么做？他赤手抓住了避雷链。他握着灼热的金属对着风暴咆哮。'我现在认识你了，你这清澈的灵体，我现在知道对你最正确的崇拜就是反抗！'他在跟上帝对打。或者大自然。或者宇宙扔给他的任何力量。他不会屈服。他不会低头。巅峰亚哈。绝对巅峰。",
+            "es": "¿Y qué hace Ahab? Agarra las cadenas del pararrayos con las manos desnudas. Sostiene el metal ardiente y grita a la tormenta. '¡Ahora te conozco, espíritu claro, y ahora sé que la verdadera adoración hacia ti es el desafío!' Está literalmente peleando con Dios. O la Naturaleza. O cualquier fuerza que el universo le lance. No se doblará. No se inclinará. Ahab en su máxima expresión. Absolutamente máximo."
+          },
+          "caption": {
+            "en": "Ahab defies the storm with his bare hands",
+            "zh": "亚哈赤手空拳对抗风暴",
+            "es": "Ahab desafía la tormenta con las manos desnudas"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/moby-dick/art/ch6-s4.webp",
+          "text": {
+            "en": "The storm destroys the ship's compass. Think about that — they're in the middle of the Pacific with no way to navigate. Any normal captain would take this as the final sign to turn back. Ahab? He builds a new compass from a sail needle and a lance. 'Ahab can mend all,' he declares. He'll navigate by his own will now, not God's instruments. The audacity is unreal.",
+            "zh": "风暴毁了船上的罗盘。想想看——他们在太平洋中央，没有任何导航工具。任何正常的船长都会把这当作最后的回头信号。亚哈呢？他用一根帆针和一支矛造了一个新罗盘。'亚哈什么都能修好，'他宣布。他现在靠自己的意志导航，不需要上帝的工具。这种胆量简直不可思议。",
+            "es": "La tormenta destruye la brújula del barco. Piensa en eso — están en medio del Pacífico sin forma de navegar. Cualquier capitán normal tomaría esto como la señal final para regresar. ¿Ahab? Construye una nueva brújula con una aguja de vela y una lanza. 'Ahab puede arreglar todo,' declara. Navegará por su propia voluntad ahora, no por los instrumentos de Dios. La audacia es irreal."
+          },
+          "caption": {
+            "en": "Ahab forges a new compass by his own will",
+            "zh": "亚哈凭自己的意志打造了一个新罗盘",
+            "es": "Ahab forja una nueva brújula por su propia voluntad"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/moby-dick/art/ch6-s5.webp",
+          "text": {
+            "en": "That night, Starbuck stands outside Ahab's cabin door holding a musket. He could end this right now. One shot, the ship turns around, the crew goes home to their families. It would be murder, yes, but it would save thirty lives. Starbuck stares at the door, the gun trembling in his hands, and fights the hardest moral battle of his life.",
+            "zh": "那天晚上，斯达巴克拿着一支火枪站在亚哈船舱门外。他现在就可以结束这一切。一枪，船调头，船员们回家跟家人团聚。是的，这是谋杀，但能救三十条人命。斯达巴克盯着门，枪在手中颤抖，打着他这辈子最艰难的道德之战。",
+            "es": "Esa noche, Starbuck se para fuera de la puerta del camarote de Ahab sosteniendo un mosquete. Podría terminar con esto ahora mismo. Un disparo, el barco da la vuelta, la tripulación vuelve a casa con sus familias. Sería asesinato, sí, pero salvaría treinta vidas. Starbuck mira la puerta, el arma temblando en sus manos, y pelea la batalla moral más difícil de su vida."
+          },
+          "caption": {
+            "en": "Starbuck faces the hardest choice of his life",
+            "zh": "斯达巴克面临一生中最艰难的抉择",
+            "es": "Starbuck enfrenta la decisión más difícil de su vida"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/moby-dick/art/ch6-s6.webp",
+          "text": {
+            "en": "He can't do it. He puts the gun down. Starbuck is too good, too moral, too bound by duty and law to kill a man — even a man who's leading them all to their deaths. And that's the tragedy of being the good person on a doomed ship. Your goodness becomes the very thing that ensures the doom. Sometimes the right thing and the moral thing aren't the same thing.",
+            "zh": "他做不到。他放下了枪。斯达巴克太善良了，太有道德了，太受责任和法律约束了，杀不了一个人——即使这个人正在带他们所有人走向死亡。这就是在一条注定毁灭的船上做好人的悲剧。你的善良恰恰成了确保毁灭的东西。有时候正确的事和道德的事并不一样。",
+            "es": "No puede hacerlo. Baja el arma. Starbuck es demasiado bueno, demasiado moral, demasiado atado por el deber y la ley para matar a un hombre — incluso a un hombre que los está llevando a todos a la muerte. Y esa es la tragedia de ser la persona buena en un barco condenado. Tu bondad se convierte en lo mismo que asegura la condena. A veces lo correcto y lo moral no son la misma cosa."
+          },
+          "caption": {
+            "en": "Starbuck lowers the musket",
+            "zh": "斯达巴克放下了火枪",
+            "es": "Starbuck baja el mosquete"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/moby-dick/art/ch6-s7.webp",
+          "text": {
+            "en": "The ship's blacksmith forges Ahab's special harpoon — the one meant specifically for Moby Dick. Ahab insists it be baptized not in water but in blood. The three harpooneers prick their skin, and Ahab plunges the white-hot barb into the blood, hissing: 'Ego non baptizo te in nomine patris — sed in nomine diaboli!' I baptize thee not in the name of the father — but the devil. Chills.",
+            "zh": "船上的铁匠打造了亚哈的特制鱼叉——专门为莫比·迪克准备的那支。亚哈坚持不用水洗礼而用血。三个鱼叉手刺破皮肤，亚哈把白热的倒钩浸入血中，嘶嘶地说：'我不以天父之名为你施洗——而以魔鬼之名！'我不以圣父之名为你施洗——而以魔鬼之名。鸡皮疙瘩。",
+            "es": "El herrero del barco forja el arpón especial de Ahab — el destinado específicamente para Moby Dick. Ahab insiste en que sea bautizado no en agua sino en sangre. Los tres arponeros se pinchan la piel, y Ahab hunde la púa al rojo vivo en la sangre, susurrando: '¡Ego non baptizo te in nomine patris — sed in nomine diaboli!' No te bautizo en el nombre del padre — sino del diablo. Escalofríos."
+          },
+          "caption": {
+            "en": "The harpoon is baptized in blood",
+            "zh": "鱼叉在血中受洗",
+            "es": "El arpón es bautizado en sangre"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/moby-dick/art/ch6-s8.webp",
+          "text": {
+            "en": "A sailor falls from the rigging and drowns. The life buoy — a sealed cask that should float — sinks immediately. It's been at sea too long, waterlogged and useless. They need a replacement, and the carpenter's solution is darkly perfect: he seals up Queequeg's coffin and turns it into the new life buoy. A coffin to save lives. The irony is so thick you could cut it with a harpoon.",
+            "zh": "一个水手从索具上掉下来淹死了。救生浮标——一个本该漂浮的密封桶——立刻沉了下去。它在海上太久了，进了水，没用了。他们需要替换品，木匠的方案黑暗而完美：他把魁魁格的棺材密封起来做成了新的救生浮标。用棺材来救命。这讽刺浓得你可以用鱼叉切开。",
+            "es": "Un marinero cae del aparejo y se ahoga. La boya salvavidas — un barril sellado que debería flotar — se hunde inmediatamente. Ha estado en el mar demasiado tiempo, empapada e inútil. Necesitan un reemplazo, y la solución del carpintero es oscuramente perfecta: sella el ataúd de Queequeg y lo convierte en la nueva boya salvavidas. Un ataúd para salvar vidas. La ironía es tan espesa que podrías cortarla con un arpón."
+          },
+          "caption": {
+            "en": "A coffin becomes a life buoy",
+            "zh": "一口棺材变成了救生浮标",
+            "es": "Un ataúd se convierte en boya salvavidas"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/moby-dick/art/ch6-s9.webp",
+          "text": {
+            "en": "After the storm passes, there's this eerie calm. The sea goes glassy and still, the sky clears to an impossible blue, and the Pequod drifts forward like a ghost ship. It should feel peaceful but it doesn't — it feels like the ocean is holding its breath. Like something enormous is waiting just below the surface. The calm before the storm is nothing compared to the calm before the whale.",
+            "zh": "风暴过后，出现了一种诡异的平静。大海变得像镜面一样光滑静止，天空澄净到不可思议的蓝色，裴阔德号像幽灵船一样漂向前方。这应该让人觉得宁静但并不——感觉像是大海在屏住呼吸。像有什么庞然大物正在水面下等待。暴风雨前的平静跟白鲸前的平静比起来根本不算什么。",
+            "es": "Después de que pasa la tormenta, hay esta calma inquietante. El mar se vuelve cristalino e inmóvil, el cielo se despeja a un azul imposible, y el Pequod avanza como un barco fantasma. Debería sentirse pacífico pero no lo es — se siente como si el océano estuviera conteniendo la respiración. Como si algo enorme estuviera esperando justo debajo de la superficie. La calma antes de la tormenta no es nada comparada con la calma antes de la ballena."
+          },
+          "caption": {
+            "en": "An eerie calm settles over the sea",
+            "zh": "一种诡异的平静笼罩着大海",
+            "es": "Una calma inquietante se posa sobre el mar"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/moby-dick/art/ch6-s10.webp",
+          "text": {
+            "en": "Everything on this ship now points toward one inevitable end. The blood-baptized harpoon. The coffin life buoy. The broken compass rebuilt by a man who thinks he can out-navigate God. The good man who couldn't pull the trigger. Every choice, every failure, every symbol is lining up like dominoes. The Pequod isn't just sailing toward Moby Dick — it's falling toward him. Like gravity.",
+            "zh": "这条船上的一切现在都指向一个不可避免的结局。血洗的鱼叉。棺材做的救生浮标。被一个认为自己能比上帝更会导航的人重建的破罗盘。那个无法扣动扳机的好人。每一个选择、每一个失败、每一个象征都像多米诺骨牌一样排列起来。裴阔德号不只是在驶向莫比·迪克——它在坠向他。像重力一样。",
+            "es": "Todo en este barco ahora apunta hacia un final inevitable. El arpón bautizado en sangre. La boya-ataúd. La brújula rota reconstruida por un hombre que cree poder navegar mejor que Dios. El hombre bueno que no pudo jalar el gatillo. Cada elección, cada fracaso, cada símbolo se alinea como fichas de dominó. El Pequod no solo navega hacia Moby Dick — está cayendo hacia él. Como la gravedad."
+          },
+          "caption": {
+            "en": "Every omen points toward the inevitable",
+            "zh": "每一个预兆都指向不可避免的结局",
+            "es": "Cada presagio señala lo inevitable"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": { "en": "Final Warnings", "zh": "最后的警告", "es": "Últimas Advertencias" },
+      "coverImage": "/classic/moby-dick/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/moby-dick/art/ch7-s1.webp",
+          "text": {
+            "en": "They meet the Rachel, and this one's going to haunt you. Her captain is frantic, desperate, barely holding it together. His son — his twelve-year-old son — was in a whaleboat that got dragged away by Moby Dick the day before. The boy is somewhere out there, alone on the ocean. The captain begs Ahab to help search. Father to father. Man to man. Please.",
+            "zh": "他们遇到了拉结号，这段会在你脑海里挥之不去。她的船长疯了一般，绝望，几乎崩溃。他的儿子——十二岁的儿子——前一天在一条捕鲸艇上被莫比·迪克拖走了。男孩在某个地方，独自漂在大海上。船长求亚哈帮忙寻找。父亲对父亲。男人对男人。求你了。",
+            "es": "Se encuentran con el Rachel, y este te va a perseguir. Su capitán está frenético, desesperado, apenas manteniéndose entero. Su hijo — su hijo de doce años — estaba en un bote ballenero que fue arrastrado por Moby Dick el día anterior. El chico está en algún lugar, solo en el océano. El capitán le suplica a Ahab que ayude a buscarlo. De padre a padre. De hombre a hombre. Por favor."
+          },
+          "caption": {
+            "en": "The Rachel's captain begs for help finding his son",
+            "zh": "拉结号船长恳求帮忙寻找他的儿子",
+            "es": "El capitán del Rachel suplica ayuda para encontrar a su hijo"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/moby-dick/art/ch7-s2.webp",
+          "text": {
+            "en": "Ahab refuses. He actually refuses. A child is lost at sea and Ahab won't spare a single day to search because Moby Dick was here yesterday — which means the whale is close. He can FEEL it. The Rachel's captain sails away alone, still searching, and you can see in his eyes the exact moment he realizes no help is coming. It's one of the most quietly devastating moments in the book.",
+            "zh": "亚哈拒绝了。他真的拒绝了。一个孩子在海上失踪了，亚哈连一天都不愿意花来搜救，因为莫比·迪克昨天就在这里——这意味着鲸鱼近了。他能感觉到。拉结号船长独自驶去，仍在搜寻，你能从他的眼神中看到他意识到不会有人来帮忙的那个瞬间。这是书中最安静而毁灭性的时刻之一。",
+            "es": "Ahab se niega. Realmente se niega. Un niño está perdido en el mar y Ahab no va a dedicar un solo día a buscarlo porque Moby Dick estuvo aquí ayer — lo que significa que la ballena está cerca. Puede SENTIRLO. El capitán del Rachel se aleja solo, aún buscando, y puedes ver en sus ojos el momento exacto en que se da cuenta de que no vendrá ayuda. Es uno de los momentos más silenciosamente devastadores del libro."
+          },
+          "caption": {
+            "en": "The Rachel sails away alone",
+            "zh": "拉结号独自驶去",
+            "es": "El Rachel se aleja solo"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/moby-dick/art/ch7-s3.webp",
+          "text": {
+            "en": "Then the Delight — the last ship they'll ever meet. She's a wreck. Splintered wood, torn sails, and a funeral happening on deck. They just fought Moby Dick and lost badly. Five men dead, one boat completely destroyed. 'Hast thou seen the White Whale?' Ahab calls. The captain just stares at him. 'Look,' he says, pointing to the coffin sliding into the sea.",
+            "zh": "然后是欢乐号——他们将遇到的最后一条船。她是一片废墟。碎裂的木头、撕烂的帆、甲板上正在进行的葬礼。他们刚跟莫比·迪克打了一仗，惨败。五人死亡，一条船彻底毁了。'你见过白鲸吗？'亚哈喊道。船长只是盯着他。'看，'他说，指着正滑入大海的棺材。",
+            "es": "Luego el Delight — el último barco que encontrarán jamás. Es un desastre. Madera astillada, velas rotas, y un funeral en cubierta. Acababan de pelear con Moby Dick y perdieron mal. Cinco hombres muertos, un bote completamente destruido. '¿Has visto a la Ballena Blanca?' grita Ahab. El capitán solo lo mira. 'Mira,' dice, señalando el ataúd deslizándose al mar."
+          },
+          "caption": {
+            "en": "The Delight buries her dead at sea",
+            "zh": "欢乐号在海上安葬逝者",
+            "es": "El Delight entierra a sus muertos en el mar"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/moby-dick/art/ch7-s4.webp",
+          "text": {
+            "en": "'Hast thou a hearse for thy dead?' the Delight's captain shouts back at the Pequod as she pulls away. And there, lashed to the stern of Ahab's ship, is Queequeg's coffin-turned-life-buoy. The Delight's captain sees it and falls silent. Even a stranger can read the omen. The Pequod carries its own funeral with it, and everyone can see it except the one man who matters.",
+            "zh": "'你有给你死人的棺材吗？'欢乐号船长朝渐行渐远的裴阔德号喊回去。就在那里，绑在亚哈船尾的，是魁魁格那口变成救生浮标的棺材。欢乐号船长看到了，沉默了。连陌生人都能读懂这个预兆。裴阔德号随身携带着自己的葬礼，每个人都看得出来，除了那个最关键的人。",
+            "es": "'¿Tienes una carroza fúnebre para tus muertos?' grita el capitán del Delight al Pequod mientras se aleja. Y ahí, atado a la popa del barco de Ahab, está el ataúd-boya de Queequeg. El capitán del Delight lo ve y queda en silencio. Hasta un extraño puede leer el presagio. El Pequod lleva su propio funeral consigo, y todos pueden verlo excepto el único hombre que importa."
+          },
+          "caption": {
+            "en": "The Pequod carries its own funeral",
+            "zh": "裴阔德号携带着自己的葬礼",
+            "es": "El Pequod lleva su propio funeral"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/moby-dick/art/ch7-s5.webp",
+          "text": {
+            "en": "That night, Ahab has one final quiet moment with Starbuck, and it might be the most human scene Melville ever wrote. Ahab leans on the rail and talks about his wife, his boy back in Nantucket. 'When I think of this life I have led,' he says, 'the desolation of solitude it has been.' For one moment he's not a monster or a legend. He's just a tired old sailor who misses home.",
+            "zh": "那天晚上，亚哈和斯达巴克有了最后一个安静的时刻，这可能是梅尔维尔写过的最有人情味的场景。亚哈靠在栏杆上谈起他的妻子，他在南塔克特的儿子。'当我想到我过的这种生活，'他说，'这是多么孤独的荒凉。'有那么一刻他不是怪物也不是传说。他只是一个想家的疲惫老水手。",
+            "es": "Esa noche, Ahab tiene un último momento tranquilo con Starbuck, y podría ser la escena más humana que Melville jamás escribió. Ahab se apoya en la barandilla y habla de su esposa, su hijo en Nantucket. 'Cuando pienso en esta vida que he llevado,' dice, 'la desolación de la soledad que ha sido.' Por un momento no es un monstruo ni una leyenda. Es solo un viejo marinero cansado que extraña su hogar."
+          },
+          "caption": {
+            "en": "Ahab remembers his family in Nantucket",
+            "zh": "亚哈想起了他在南塔克特的家人",
+            "es": "Ahab recuerda a su familia en Nantucket"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/moby-dick/art/ch7-s6.webp",
+          "text": {
+            "en": "Starbuck seizes the moment. 'Oh, my Captain, let us fly these deadly waters! Let us home!' His voice breaks. He's not just asking his captain — he's begging. Turn the ship around. Choose your wife. Choose your son. Choose life. It's the last offer of salvation, and you can feel how desperately Starbuck wants Ahab to take it.",
+            "zh": "斯达巴克抓住了这个时机。'哦船长，让我们逃离这片死亡之水吧！让我们回家！'他的声音颤抖了。他不只是在请求他的船长——他在恳求。调转船头。选择你的妻子。选择你的儿子。选择生命。这是最后的救赎机会，你能感受到斯达巴克多么绝望地希望亚哈接受。",
+            "es": "Starbuck aprovecha el momento. '¡Oh, mi Capitán, huyamos de estas aguas mortales! ¡Volvamos a casa!' Su voz se quiebra. No solo está pidiéndole a su capitán — está suplicando. Da la vuelta al barco. Elige a tu esposa. Elige a tu hijo. Elige la vida. Es la última oferta de salvación, y puedes sentir cuán desesperadamente Starbuck quiere que Ahab la tome."
+          },
+          "caption": {
+            "en": "Starbuck begs Ahab to choose home",
+            "zh": "斯达巴克恳求亚哈选择回家",
+            "es": "Starbuck le suplica a Ahab que elija el hogar"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/moby-dick/art/ch7-s7.webp",
+          "text": {
+            "en": "And Ahab almost does. You can see it in his eyes — the pull of home, of love, of a normal life. For one heartbeat, he's on the edge. Then he whispers the most devastating line in the book: 'What is it, what nameless, inscrutable, unearthly thing is it... that against all natural lovings and longings, I so keep pushing?' Even Ahab doesn't understand his own obsession. He just knows he can't stop.",
+            "zh": "亚哈差一点就答应了。你能从他眼中看到——家的牵引、爱的牵引、正常生活的牵引。有一个心跳的时间，他就在边缘。然后他低声说出了全书最毁灭性的一句话：'是什么，是什么无名的、深不可测的、超凡的东西……让我抵抗所有自然的爱意和渴望，还是一意孤行？'连亚哈自己都不理解自己的执念。他只知道他停不下来。",
+            "es": "Y Ahab casi lo hace. Puedes verlo en sus ojos — la atracción del hogar, del amor, de una vida normal. Por un latido, está al borde. Entonces susurra la línea más devastadora del libro: '¿Qué es, qué cosa innombrable, inescrutable, sobrenatural es... que contra todos los amores y anhelos naturales, sigo empujando así?' Ni siquiera Ahab entiende su propia obsesión. Solo sabe que no puede parar."
+          },
+          "caption": {
+            "en": "Ahab at the edge — and unable to turn back",
+            "zh": "亚哈站在边缘——却无法回头",
+            "es": "Ahab al borde — e incapaz de dar la vuelta"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/moby-dick/art/ch7-s8.webp",
+          "text": {
+            "en": "A single tear falls down Ahab's cheek. One tear. In the entire book, it's the only time he cries, and it drops into the ocean and disappears. That tear contains everything — his love for his family, his knowledge of what he's doing, his inability to stop. The sea takes it like it takes everything: silently, completely, without giving anything back.",
+            "zh": "一滴泪从亚哈脸上滑落。一滴泪。在整本书里，这是他唯一一次哭泣，那滴泪落入大海消失了。那滴泪包含了一切——他对家人的爱、他对自己在做什么的清醒认知、他无法停止的无力。大海接受了它，就像它接受一切：无声地，完全地，不给予任何回报。",
+            "es": "Una sola lágrima cae por la mejilla de Ahab. Una lágrima. En todo el libro, es la única vez que llora, y cae al océano y desaparece. Esa lágrima contiene todo — su amor por su familia, su conocimiento de lo que está haciendo, su incapacidad de parar. El mar la toma como toma todo: silenciosamente, completamente, sin devolver nada."
+          },
+          "caption": {
+            "en": "One tear falls into the endless sea",
+            "zh": "一滴泪落入无尽的大海",
+            "es": "Una lágrima cae al mar infinito"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/moby-dick/art/ch7-s9.webp",
+          "text": {
+            "en": "Pip appears at the cabin door. 'Here, boy; Ahab's cabin shall be Pip's home henceforth.' It's tender and terrible at the same time — Ahab choosing a broken boy over his own son, this ship over his home, death over life. Pip takes his hand, and together the mad captain and the mad boy stand at the edge of the world. Two souls destroyed by the same ocean, holding on to each other.",
+            "zh": "派普出现在船舱门口。'来吧孩子；从今以后亚哈的船舱就是派普的家。'这既温柔又可怕——亚哈选择了一个破碎的男孩而不是自己的儿子，选择了这条船而不是家，选择了死亡而不是生命。派普握住他的手，疯狂的船长和疯狂的男孩一起站在世界的边缘。两个被同一片海洋摧毁的灵魂，紧紧抓着彼此。",
+            "es": "Pip aparece en la puerta del camarote. 'Ven, muchacho; el camarote de Ahab será el hogar de Pip de ahora en adelante.' Es tierno y terrible al mismo tiempo — Ahab eligiendo a un chico roto sobre su propio hijo, este barco sobre su hogar, la muerte sobre la vida. Pip toma su mano, y juntos el capitán loco y el chico loco se paran al borde del mundo. Dos almas destruidas por el mismo océano, aferrándose el uno al otro."
+          },
+          "caption": {
+            "en": "Two broken souls at the edge of the world",
+            "zh": "两个破碎的灵魂站在世界的边缘",
+            "es": "Dos almas rotas al borde del mundo"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/moby-dick/art/ch7-s10.webp",
+          "text": {
+            "en": "Dawn breaks on the last day before the chase. The ocean is impossibly beautiful — golden light on calm water, dolphins leaping, birds wheeling overhead. It's as if the world is showing Ahab everything he's about to lose. Everything he's choosing to destroy. The Pequod sails into this golden morning, and somewhere beneath those shining waters, Moby Dick waits.",
+            "zh": "追猎前的最后一天破晓了。大海美得不可思议——金色的光芒洒在平静的水面上，海豚跳跃，海鸟在头顶盘旋。仿佛世界在向亚哈展示他即将失去的一切。他正在选择毁灭的一切。裴阔德号驶入这个金色的早晨，而在那些闪亮的海水之下某处，莫比·迪克在等待。",
+            "es": "El amanecer rompe en el último día antes de la persecución. El océano es imposiblemente hermoso — luz dorada sobre agua calma, delfines saltando, aves girando arriba. Es como si el mundo le estuviera mostrando a Ahab todo lo que está a punto de perder. Todo lo que está eligiendo destruir. El Pequod navega hacia esta mañana dorada, y en algún lugar bajo esas aguas brillantes, Moby Dick espera."
+          },
+          "caption": {
+            "en": "A golden dawn before the final hunt",
+            "zh": "最后一猎前的金色黎明",
+            "es": "Un amanecer dorado antes de la caza final"
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": { "en": "The Chase", "zh": "追猎", "es": "La Persecución" },
+      "coverImage": "/classic/moby-dick/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/moby-dick/art/ch8-s1.webp",
+          "text": {
+            "en": "Day one. Ahab himself spots it first — of course he does. After all these miles, all these months, all this madness, he's the one who sees the white shape rising from the deep. 'There she blows! — there she blows! A hump like a snow-hill! It is Moby Dick!' His voice carries across the water like a battle cry, and for the first time, we see the whale. He is everything they said. And more.",
+            "zh": "第一天。亚哈自己第一个发现了它——当然是他。经过这么多海里、这么多月、这么多疯狂，是他看到了从深处升起的白色身影。'那边喷水了！——那边喷水了！像雪山一样的驼峰！是莫比·迪克！'他的声音像战斗号角一样传过海面，我们第一次看到了那头鲸。它就像他们说的那样。甚至更甚。",
+            "es": "Día uno. El propio Ahab lo avista primero — por supuesto que sí. Después de todas estas millas, todos estos meses, toda esta locura, él es quien ve la forma blanca surgiendo de las profundidades. '¡Allá sopla! — ¡allá sopla! ¡Una joroba como una colina de nieve! ¡Es Moby Dick!' Su voz recorre el agua como un grito de guerra, y por primera vez, vemos la ballena. Es todo lo que dijeron. Y más."
+          },
+          "caption": {
+            "en": "Moby Dick rises from the deep",
+            "zh": "莫比·迪克从深处浮现",
+            "es": "Moby Dick emerge de las profundidades"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/moby-dick/art/ch8-s2.webp",
+          "text": {
+            "en": "Moby Dick is massive, ancient, and covered in scars — old harpoons still embedded in his white hide like pins in a pincushion. His crooked jaw, his wrinkled brow, that impossible milky whiteness — he's less like an animal and more like a force of nature given form. Beautiful and terrible and absolutely, completely indifferent to the tiny men in tiny boats coming for him.",
+            "zh": "莫比·迪克巨大、古老、满身伤疤——旧鱼叉仍然扎在他白色的皮肤里，像针插在针垫上。他歪斜的下颚、褶皱的额头、那种不可思议的乳白色——他不像动物，更像一股被赋予了形体的自然之力。美丽而可怕，对那些坐着小船来找他的渺小人类完全、彻底地无动于衷。",
+            "es": "Moby Dick es masivo, antiguo, y cubierto de cicatrices — viejos arpones todavía incrustados en su piel blanca como alfileres en un acerico. Su mandíbula torcida, su frente arrugada, esa blancura lechosa imposible — es menos como un animal y más como una fuerza de la naturaleza con forma. Hermoso y terrible y absoluta, completamente indiferente a los pequeños hombres en pequeños botes que vienen por él."
+          },
+          "caption": {
+            "en": "The great white whale in all his terrible glory",
+            "zh": "伟大的白鲸展现着他可怕的荣光",
+            "es": "La gran ballena blanca en toda su terrible gloria"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/moby-dick/art/ch8-s3.webp",
+          "text": {
+            "en": "Ahab's boat goes first, naturally. He rows straight for Moby Dick with that blood-baptized harpoon raised high. But the whale is no fool — he dives deep, surfaces underneath Ahab's boat, and bites it clean in half. Just snaps it like a cracker. Ahab is thrown into the churning water, one-legged, raging, while his crew scrambles for their lives. Day one goes to the whale.",
+            "zh": "亚哈的船当然打头阵。他举着那支血洗过的鱼叉直冲莫比·迪克。但这头鲸可不傻——它深潜，从亚哈的船底浮出，一口把船咬成两半。像掰饼干一样。亚哈被甩进翻涌的海水中，独腿，咆哮，他的船员们拼命逃生。第一天的胜者是鲸鱼。",
+            "es": "El bote de Ahab va primero, naturalmente. Rema directo hacia Moby Dick con ese arpón bautizado en sangre en alto. Pero la ballena no es tonta — se sumerge profundo, sale debajo del bote de Ahab, y lo parte en dos limpiamente. Lo quiebra como una galleta. Ahab es lanzado al agua agitada, con una pierna, furioso, mientras su tripulación lucha por sus vidas. El día uno es para la ballena."
+          },
+          "caption": {
+            "en": "Moby Dick destroys Ahab's boat on the first day",
+            "zh": "莫比·迪克在第一天摧毁了亚哈的船",
+            "es": "Moby Dick destruye el bote de Ahab en el primer día"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/moby-dick/art/ch8-s4.webp",
+          "text": {
+            "en": "They pull Ahab from the water and he's immediately planning day two. His ivory leg is shattered, he's bruised and battered, and his crew is begging him to stop. Does he stop? Obviously not. 'Ahab is forever Ahab, man,' he says. He has a new leg carved from the broken keel of the destroyed boat. He literally rebuilds himself from wreckage. This man will not quit.",
+            "zh": "他们把亚哈从水里拉出来，他立刻开始计划第二天。他的象牙腿碎了，浑身青肿遍体鳞伤，船员们求他停手。他停了吗？显然没有。'亚哈永远是亚哈，'他说。他让人从被毁的船的断龙骨上削出了一条新腿。他真的用残骸重建了自己。这个人不会放弃。",
+            "es": "Sacan a Ahab del agua y inmediatamente está planeando el día dos. Su pierna de marfil está destrozada, está magullado y golpeado, y su tripulación le suplica que pare. ¿Para? Obviamente no. 'Ahab es por siempre Ahab, hombre,' dice. Manda tallar una nueva pierna de la quilla rota del bote destruido. Literalmente se reconstruye de los escombros. Este hombre no se rendirá."
+          },
+          "caption": {
+            "en": "Ahab rebuilds himself from the wreckage",
+            "zh": "亚哈从废墟中重建自己",
+            "es": "Ahab se reconstruye de los escombros"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/moby-dick/art/ch8-s5.webp",
+          "text": {
+            "en": "Day two. Three boats lower again. The chase is longer this time — Moby Dick leads them on a wild pursuit through crashing waves. When they finally get close, the whale tangles all three boats' harpoon lines into a massive knot, drags them together, and smashes them against each other. It's strategic. It's intelligent. This whale knows exactly what it's doing.",
+            "zh": "第二天。三条船再次下水。这次追猎更久——莫比·迪克在汹涌的海浪中领着他们疯狂追逐。当他们终于靠近时，鲸鱼把三条船的鱼叉绳搅成一个巨大的结，把它们拖到一起，互相撞击粉碎。这是有策略的。是有智慧的。这头鲸完全知道自己在做什么。",
+            "es": "Día dos. Tres botes bajan de nuevo. La persecución es más larga esta vez — Moby Dick los lleva en una persecución salvaje a través de olas rompientes. Cuando finalmente se acercan, la ballena enreda las líneas de arpón de los tres botes en un nudo masivo, los arrastra juntos y los estrella unos contra otros. Es estratégico. Es inteligente. Esta ballena sabe exactamente lo que hace."
+          },
+          "caption": {
+            "en": "Moby Dick tangles the boats on day two",
+            "zh": "莫比·迪克在第二天缠住了捕鲸艇",
+            "es": "Moby Dick enreda los botes en el día dos"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/moby-dick/art/ch8-s6.webp",
+          "text": {
+            "en": "In the chaos, Fedallah disappears. Ahab searches for him in the wreckage but he's gone — pulled under by the lines, swallowed by the sea. The mysterious harpooner who prophesied Ahab's death has become its first herald. And Ahab's ivory leg is snapped again. He's carried back to the Pequod broken in body but absolutely unbroken in will. Tomorrow he goes again.",
+            "zh": "在混乱中，费达拉消失了。亚哈在残骸中搜寻他但他不见了——被绳子拽入水下，被大海吞噬。那个预言了亚哈之死的神秘鱼叉手成了死亡的第一个先声。亚哈的象牙腿又断了。他身体残破地被抬回裴阔德号但意志完全不屈。明天他还要去。",
+            "es": "En el caos, Fedallah desaparece. Ahab lo busca en los escombros pero se ha ido — arrastrado bajo el agua por las líneas, tragado por el mar. El misterioso arponero que profetizó la muerte de Ahab se ha convertido en su primer heraldo. Y la pierna de marfil de Ahab se rompe de nuevo. Lo llevan de vuelta al Pequod roto en cuerpo pero absolutamente inquebrantable en voluntad. Mañana va de nuevo."
+          },
+          "caption": {
+            "en": "Fedallah vanishes into the deep",
+            "zh": "费达拉消失在深海中",
+            "es": "Fedallah desaparece en las profundidades"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/moby-dick/art/ch8-s7.webp",
+          "text": {
+            "en": "Day three. The final day. Ahab stands at the bow of his boat, and this time there's something different about him — a terrible calm, like a man who's already accepted what's coming. They spot Moby Dick and row toward him. And then Ahab sees it: Fedallah's body, tangled in the old harpoon lines, lashed to the whale's back. The first hearse — not made by mortal hands.",
+            "zh": "第三天。最后一天。亚哈站在船头，这次他身上有些不同——一种可怕的平静，像一个已经接受了即将到来之事的人。他们发现了莫比·迪克，向它划去。然后亚哈看到了：费达拉的尸体，缠在旧鱼叉绳中，绑在鲸鱼背上。第一副棺材——不是凡人之手造的。",
+            "es": "Día tres. El día final. Ahab se para en la proa de su bote, y esta vez hay algo diferente en él — una calma terrible, como un hombre que ya ha aceptado lo que viene. Avistan a Moby Dick y reman hacia él. Y entonces Ahab lo ve: el cuerpo de Fedallah, enredado en las viejas líneas de arpón, atado a la espalda de la ballena. La primera carroza fúnebre — no hecha por manos mortales."
+          },
+          "caption": {
+            "en": "The first hearse revealed on the whale's back",
+            "zh": "第一副棺材出现在鲸鱼背上",
+            "es": "La primera carroza fúnebre revelada en el lomo de la ballena"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/moby-dick/art/ch8-s8.webp",
+          "text": {
+            "en": "The prophecy is coming true. Ahab sees it, understands it, and still doesn't turn back. Because Moby Dick does something no whale has ever done — he turns away from the boats and charges straight at the Pequod itself. The massive whale rams the ship's hull with his full force. Wood splinters. Water pours in. The ship — the second hearse, made of American wood — begins to sink.",
+            "zh": "预言正在成真。亚哈看到了，理解了，还是没有回头。因为莫比·迪克做了一件从没有鲸鱼做过的事——他转身离开小船，直冲裴阔德号本身。巨大的白鲸以全力撞向船体。木头碎裂。海水涌入。这条船——第二副棺材，由美国木材制成——开始沉没。",
+            "es": "La profecía se está cumpliendo. Ahab lo ve, lo entiende, y aún así no da la vuelta. Porque Moby Dick hace algo que ninguna ballena ha hecho jamás — se aleja de los botes y embiste directamente al Pequod mismo. La masiva ballena golpea el casco del barco con toda su fuerza. La madera se astilla. El agua entra. El barco — la segunda carroza fúnebre, hecha de madera americana — comienza a hundirse."
+          },
+          "caption": {
+            "en": "Moby Dick rams the Pequod",
+            "zh": "莫比·迪克撞向裴阔德号",
+            "es": "Moby Dick embiste al Pequod"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/moby-dick/art/ch8-s9.webp",
+          "text": {
+            "en": "Ahab watches his ship dying and knows exactly what's happening. Both hearses, fulfilled. And the hemp — the harpoon line. It's all there. He doesn't care. He raises his harpoon one final time and hurls it at the white whale with every ounce of rage and grief and madness left in him. 'From hell's heart I stab at thee; for hate's sake I spit my last breath at thee!'",
+            "zh": "亚哈看着他的船在死去，清楚地知道正在发生什么。两副棺材，都应验了。还有麻绳——鱼叉绳。一切都在那里。他不在乎。他最后一次举起鱼叉，用他体内剩余的每一分愤怒、悲伤和疯狂掷向白鲸。'从地狱的心脏我刺向你；为了仇恨我将最后一口气吐向你！'",
+            "es": "Ahab observa su barco muriendo y sabe exactamente lo que está pasando. Ambas carrozas fúnebres, cumplidas. Y el cáñamo — la línea del arpón. Todo está ahí. No le importa. Levanta su arpón una última vez y lo lanza a la ballena blanca con cada onza de rabia y dolor y locura que le queda. '¡Desde el corazón del infierno te apuñalo; por odio te escupo mi último aliento!'"
+          },
+          "caption": {
+            "en": "Ahab's final throw against the white whale",
+            "zh": "亚哈对白鲸的最后一击",
+            "es": "El último lanzamiento de Ahab contra la ballena blanca"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/moby-dick/art/ch8-s10.webp",
+          "text": {
+            "en": "The harpoon line catches around Ahab's neck — the hemp of the prophecy — and in one terrible instant, the whale dives and drags him under. Gone. Just like that. A lifetime of rage, a lifetime of grief, ended by a loop of rope and the pull of the deep. The greatest, most terrifying, most human villain in literature disappears beneath a wave and the ocean closes over him like he never existed.",
+            "zh": "鱼叉绳缠住了亚哈的脖子——预言中的麻绳——在可怕的一瞬间，鲸鱼潜入水中把他拖了下去。没了。就这样。一辈子的愤怒，一辈子的悲伤，被一圈绳子和深海的拉力终结。文学史上最伟大、最恐怖、最有人性的反派消失在海浪之下，大海在他身上合拢，像他从未存在过一样。",
+            "es": "La línea del arpón se enreda alrededor del cuello de Ahab — el cáñamo de la profecía — y en un instante terrible, la ballena se sumerge y lo arrastra bajo el agua. Se fue. Así de simple. Toda una vida de rabia, toda una vida de dolor, terminada por un lazo de cuerda y la fuerza de las profundidades. El villano más grande, más aterrador, más humano de la literatura desaparece bajo una ola y el océano se cierra sobre él como si nunca hubiera existido."
+          },
+          "caption": {
+            "en": "The sea claims Captain Ahab",
+            "zh": "大海收走了亚哈船长",
+            "es": "El mar reclama al Capitán Ahab"
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/moby-dick/art/ch8-s11.webp",
+          "text": {
+            "en": "The Pequod goes down in a vortex, spinning, sinking, pulling everything with it. The mast disappears last, and as it does, Tashtego — who'd climbed to the top — is still nailing a flag to it, a sky-hawk's wing caught between the hammer and the wood. The ship takes a piece of heaven down with it. Every soul on board goes into the dark. Every single one.",
+            "zh": "裴阔德号在一个漩涡中沉没，旋转着，下沉着，把一切都拽了下去。桅杆最后消失，而在那一刻，爬到顶端的塔斯提哥还在往上面钉旗帜，一只天鹰的翅膀被夹在了锤子和木头之间。这条船带着一片天堂一起沉入了深渊。船上的每一个灵魂都坠入了黑暗。每一个。",
+            "es": "El Pequod se hunde en un vórtice, girando, hundiéndose, arrastrando todo consigo. El mástil desaparece al final, y mientras lo hace, Tashtego — que había trepado hasta arriba — todavía está clavando una bandera, el ala de un halcón del cielo atrapada entre el martillo y la madera. El barco se lleva un pedazo de cielo consigo. Cada alma a bordo entra en la oscuridad. Cada una."
+          },
+          "caption": {
+            "en": "The Pequod spirals into the deep",
+            "zh": "裴阔德号旋转着沉入深海",
+            "es": "El Pequod se hunde en espiral hacia las profundidades"
+          }
+        },
+        {
+          "id": 12,
+          "illustration": "/classic/moby-dick/art/ch8-s12.webp",
+          "text": {
+            "en": "Except one. Ishmael. Thrown clear of the vortex by sheer luck, he floats in the empty ocean, clinging to — you guessed it — Queequeg's coffin. The life buoy. A coffin saves the only survivor of a ship full of death. Queequeg's love, turned to wood, keeps his friend alive. It's the most perfectly circular piece of symbolism in all of literature and I will never get over it.",
+            "zh": "除了一个人。以实玛利。被纯粹的运气甩出漩涡，他漂浮在空旷的大海上，抱着——你猜对了——魁魁格的棺材。那个救生浮标。一口棺材救了一条满是死亡的船上唯一的幸存者。魁魁格的爱，化作木头，让他的朋友活了下来。这是整个文学史上最完美的循环象征，我永远无法释怀。",
+            "es": "Excepto uno. Ismael. Lanzado fuera del vórtice por pura suerte, flota en el océano vacío, aferrado a — adivinaste — el ataúd de Queequeg. La boya salvavidas. Un ataúd salva al único sobreviviente de un barco lleno de muerte. El amor de Queequeg, convertido en madera, mantiene vivo a su amigo. Es la pieza de simbolismo más perfectamente circular de toda la literatura y nunca lo superaré."
+          },
+          "caption": {
+            "en": "Ishmael clings to Queequeg's coffin",
+            "zh": "以实玛利抱着魁魁格的棺材",
+            "es": "Ismael se aferra al ataúd de Queequeg"
+          }
+        },
+        {
+          "id": 13,
+          "illustration": "/classic/moby-dick/art/ch8-s13.webp",
+          "text": {
+            "en": "And who finds him? The Rachel. Remember her? The ship whose captain begged Ahab for help finding his lost son — and Ahab refused. She's still out there, still searching for her missing children. And instead she finds another orphan. 'It was the devious-cruising Rachel, that in her retracing search after her missing children, only found another orphan.' The last line of the book. Perfect. Devastating. Unforgettable.",
+            "zh": "谁找到了他？拉结号。还记得吗？那条船长恳求亚哈帮忙寻找失踪儿子而被拒绝的船。她还在那里，还在搜寻她失踪的孩子。结果她找到了另一个孤儿。'那是迂回航行的拉结号，在她回溯搜寻失踪孩子们的途中，只找到了另一个孤儿。'全书最后一句话。完美。毁灭性的。永生难忘。",
+            "es": "¿Y quién lo encuentra? El Rachel. ¿Lo recuerdas? El barco cuyo capitán le suplicó a Ahab ayuda para encontrar a su hijo perdido — y Ahab se negó. Todavía está ahí afuera, todavía buscando a sus hijos perdidos. Y en cambio encuentra a otro huérfano. 'Fue el Rachel de rumbo errante, que en su búsqueda retrógrada tras sus hijos perdidos, solo encontró otro huérfano.' La última línea del libro. Perfecta. Devastadora. Inolvidable."
+          },
+          "caption": {
+            "en": "The Rachel finds another orphan",
+            "zh": "拉结号找到了另一个孤儿",
+            "es": "El Rachel encuentra a otro huérfano"
+          }
+        }
+      ]
+    }
+  ]
+}

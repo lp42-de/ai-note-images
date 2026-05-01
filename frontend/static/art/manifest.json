@@ -1,0 +1,418 @@
+{
+  "pieces": [
+    {
+      "slug": "city-lights-observation",
+      "title": "Beijing Skyline at Night",
+      "description": "A girl gazes out over the Beijing nightscape as a Van Gogh swirling sky spirals above cubist-fractured city blocks. Molten gold highways cut through Picasso-style geometric buildings while thick impasto brushstrokes and luminous starbursts fill every inch of canvas.",
+      "imageUrl": "/art/city-lights-observation.webp",
+      "style": "cubist-impressionist",
+      "model": "gemini-2.5-flash-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "golden-bridge-walk",
+      "title": "Golden Afternoon on the Bridge",
+      "description": "Two figures on a forest suspension bridge bathed in golden hour light. Cubist geometric faces with bold angular planes and blue sunglasses, a swirling Van Gogh sun radiating cadmium yellow, and the bridge fragmenting into mosaic-like facets of amber, ochre, and ultramarine.",
+      "imageUrl": "/art/golden-bridge-walk.webp",
+      "style": "cubist-expressionist",
+      "model": "chatgpt-4o",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "museum-wonder",
+      "title": "Wonder at the Gallery",
+      "description": "A comic-book girl grins with hands on cheeks as a melting black sculpture erupts into eyeballs, tentacles, and surrealist chaos behind her. Ben-Day dots flood the gallery floor while pop art panels of hot pink, cyan, and electric orange frame the impossible scene. A blend of ChatGPT's figure with Gemini's surrealist background.",
+      "imageUrl": "/art/museum-wonder.webp",
+      "style": "pop-surrealist",
+      "model": "gemini-2.5-flash-image + chatgpt-4o",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "courtyard-rosa",
+      "title": "Rosa in the Courtyard",
+      "description": "A girl in a vivid pink dress drifts through a dreamlike courtyard rendered in fauvist color and Rivera-style flattened planes. Teal brick, bold architectural lines, and saturated washes of magenta and turquoise dissolve the scene into a Mexican muralist reverie.",
+      "imageUrl": "/art/courtyard-rosa.webp",
+      "style": "mexican-fauvism",
+      "model": "chatgpt-4o",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "spaghetti-girl",
+      "title": "Spaghetti Slurp",
+      "description": "A girl mid-slurp on spaghetti, rendered in pop art with bold outlines and Ghibli watercolor background. Her face carries a subtle Picasso cubist twist \u2014 angular geometric planes, off-center nose, and slightly mismatched eyes that playfully obscure identity while keeping the fun pop art energy.",
+      "imageUrl": "/art/spaghetti-girl.webp",
+      "style": "pop-art-ghibli-cubist",
+      "model": "gemini-2.5-flash-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "rhine-falls-ukiyoe",
+      "title": "The Great Falls",
+      "description": "A father-daughter funster duo in matching oversized sunglasses strike a pose before a thundering Hokusai-style waterfall. Bold ukiyo-e woodblock lines, flat ultramarine waves, and Hiroshige cloud streaks frame the scene while the waterfall reflects in both pairs of shades. Matching attitude, matching cool.",
+      "imageUrl": "/art/rhine-falls-ukiyoe.webp",
+      "style": "ukiyo-e-expressionist",
+      "model": "gemini-2.5-flash-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "splash-pad-pointillism",
+      "title": "Summer Fountain",
+      "description": "A girl splashes through a park fountain on a golden summer afternoon, painted entirely in Seurat's pointillist technique. Thousands of luminous dots of cerulean, viridian, and cadmium orange shimmer across wet ground and spraying water, capturing the pure joy of childhood in prismatic light.",
+      "imageUrl": "/art/splash-pad-pointillism.webp",
+      "style": "pointillism",
+      "model": "gemini-2.5-flash-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "forest-lake-inkwash",
+      "title": "Misty Lake Reverie",
+      "description": "Father and daughter at a serene mountain lake in traditional Chinese ink wash. The father wears a bold red Guan Yu Peking Opera face \u2014 heroic general patterns with thick black eyebrow swoops \u2014 while the daughter nestles close, her face untouched. Delicate brushwork, misty peaks, and jade-green water complete the shanshui scroll.",
+      "imageUrl": "/art/forest-lake-inkwash.webp",
+      "style": "chinese-ink-wash",
+      "model": "gemini-2.5-flash-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "cafe-window-reverie",
+      "title": "Golden Light at the Caf\u00e9",
+      "description": "A girl in a straw hat sits at a caf\u00e9 counter, lost in a quiet moment as golden afternoon light floods through the window. Rendered in a Vermeer-meets-Monet style \u2014 luminous interior light bathes every surface in warm amber while the street scene outside dissolves into shimmering impressionist brushwork of viridian trees and dappled sunlight.",
+      "imageUrl": "/art/cafe-window-reverie.webp",
+      "style": "vermeer-impressionist",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "river-kayak-monet",
+      "title": "Summer River Paddle",
+      "description": "A girl in a red life vest and straw hat paddles an orange kayak down a lush green river, rendered in Monet's impressionist style. Thick impasto brushstrokes of viridian, emerald, and cadmium yellow shimmer across the water's surface while the dense canopy dissolves into a dreamy haze of dappled light and luminous reflections.",
+      "imageUrl": "/art/river-kayak-monet.webp",
+      "style": "monet-impressionist",
+      "model": "gemini-3-pro-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "village-stroll-cezanne",
+      "title": "Proven\u00e7al Village Stroll",
+      "description": "Two figures walk along a sun-drenched stone village street rendered in C\u00e9zanne's post-impressionist style. Warm ochre and sienna stone walls built from bold geometric brushstrokes, wrought-iron balconies draped in cascading greenery, and a girl in a luminous yellow dress glowing against the earthy Mediterranean palette.",
+      "imageUrl": "/art/village-stroll-cezanne.webp",
+      "style": "cezanne-post-impressionist",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "garden-arch-mucha",
+      "title": "Through the Flowering Arch",
+      "description": "A girl steps through a lush flowering vine archway into a sunlit boutique, reimagined as an Art Nouveau illustration in the style of Alphonse Mucha. Sinuous golden ornamental borders frame the composition while white jasmine blossoms cascade overhead and lavender hydrangeas bloom at her feet \u2014 a lithographic poster of botanical elegance.",
+      "imageUrl": "/art/garden-arch-mucha.webp",
+      "style": "art-nouveau",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "cobblestone-promenade",
+      "title": "Cobblestone Promenade",
+      "description": "A girl in a bold patterned outfit strolls through a charming European old town, rendered in a blend of Pissarro's impressionist street scenes and Dufy's fauvist lightness. Lavender-washed cobblestones, warm peach and apricot stone facades, crimson caf\u00e9 umbrellas, and airy transparent washes over confident sketchy outlines capture the breezy joie de vivre of a summer afternoon.",
+      "imageUrl": "/art/cobblestone-promenade.webp",
+      "style": "pissarro-dufy-fauvist",
+      "model": "gemini-3-pro-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "golden-rice-klimt",
+      "title": "Golden Harvest",
+      "description": "A girl stands amid shimmering rice paddies before a Dong village and drum tower, transformed into a Gustav Klimt golden landscape. The fields become a tapestry of gold leaf and ornamental swirls, mountains dissolve into malachite mosaic tessellation, and the village fractures into Byzantine geometric patterns \u2014 all under a sky of spiraling gold suns and lapis lazuli clouds.",
+      "imageUrl": "/art/golden-rice-klimt.webp",
+      "style": "klimt-golden-landscape",
+      "model": "gemini-3-pro-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "guizhou-street-ink",
+      "title": "Guizhou Old Street",
+      "description": "A girl meets a figure in a golden yellow robe on a bustling Guizhou old town street, rendered in the style of Qi Baishi \u2014 expressive calligraphic ink strokes meet vivid color washes. Cinnabar red shop signs with bold Chinese calligraphy, warm sienna architectural lines, and splashes of gamboge and pink against a rice paper ground capture the living spirit of a traditional market street.",
+      "imageUrl": "/art/guizhou-street-ink.webp",
+      "style": "qi-baishi-ink-color",
+      "model": "gemini-3-pro-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "miao-silver-byzantine",
+      "title": "Silver Crown, Golden Halo",
+      "description": "A girl in full Miao silver headdress and traditional costume split between two worlds \u2014 the left half rendered as a Byzantine mosaic icon with gold tessera halo, the right in silvery tessera with Picasso cubist facial distortion: angular geometric planes, off-center nose, and bold dark outlines fragment the features into abstract identity. East meets West, sacred mosaic meets cubist mask.",
+      "imageUrl": "/art/miao-silver-byzantine.webp",
+      "style": "byzantine-mosaic",
+      "model": "flux-2-max + gemini-3-pro-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "garden-village-bonnard",
+      "title": "Garden Path in Bloom",
+      "description": "A girl in a bright yellow top walks through a lush European village garden, rendered in Pierre Bonnard's intimist style. Warm terracotta roofs glow against a shimmering impressionist sky while dense greenery erupts in emerald, chartreuse, and viridian with dabs of scarlet flowers \u2014 the entire scene vibrates like a private garden paradise captured in thick painterly texture.",
+      "imageUrl": "/art/garden-village-bonnard.webp",
+      "style": "bonnard-intimist",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "garden-village-chagall",
+      "title": "Moonlit Village Garden",
+      "description": "The same village garden reimagined as a Marc Chagall floating dreamscape. Terracotta roofs tilt at impossible angles under a violet-ultramarine sky with a golden crescent moon. A violin drifts beside a rooftop while flowers and leaves cascade through the air. The girl in yellow walks a luminous golden path through jewel-toned blooms \u2014 pure Chagallian wonder and gravity-defying magic.",
+      "imageUrl": "/art/garden-village-chagall.webp",
+      "style": "chagall-dreamscape",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "cottage-garden-potter",
+      "title": "The Garden Path",
+      "description": "A girl walks a narrow cottage garden path lined with pink cosmos, hollyhocks, and wild roses, rendered as a Beatrix Potter watercolor illustration. Delicate pen-and-ink outlines with soft transparent washes on cream paper, a robin perched on the rustic fence, and seabirds wheeling overhead as the path opens to the sea beyond \u2014 an English storybook garden brought to life.",
+      "imageUrl": "/art/cottage-garden-potter.webp",
+      "style": "beatrix-potter-watercolor",
+      "model": "flux-2-max + gpt-image-1.5 + gemini-3-pro-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "cafe-terrace-lautrec",
+      "title": "Caf\u00e9 des Amis",
+      "description": "A girl walks through an outdoor caf\u00e9 terrace in a dreamy blend of Toulouse-Lautrec and Edward Hopper. Bold poster outlines and flat navy-olive washes dissolve toward the bottom-right into Hopper's cinematic realism \u2014 solid three-dimensional caf\u00e9 furniture casting deep geometric cobalt shadows in raking golden afternoon light. Two art worlds meeting in one dreamscape.",
+      "imageUrl": "/art/cafe-terrace-lautrec.webp",
+      "style": "lautrec-hopper-dreamscape",
+      "model": "gemini-2.5-flash-image + gemini-3-pro-image + gpt-image-1.5",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "alpine-lake-friedrich",
+      "title": "Wanderer at the Lake",
+      "description": "A girl gazes out over a misty alpine lake as a ghostly sailboat drifts through the haze, rendered in the style of Caspar David Friedrich. The classic R\u00fcckenfigur pose \u2014 a solitary figure contemplating nature's sublime vastness. Moody atmospheric clouds merge with the mountain in cool jade and slate tones, suffused with the quiet spiritual power of German Romantic landscape painting.",
+      "imageUrl": "/art/alpine-lake-friedrich.webp",
+      "style": "friedrich-romantic",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "quebec-chateau-ghibli",
+      "title": "Castle on the Hill",
+      "description": "Two figures on a sweeping green lawn before the Ch\u00e2teau Frontenac, rendered as a Studio Ghibli watercolor background. Luminous cumulus clouds billow across a soft cerulean sky while the fairy-tale ch\u00e2teau rises above Old Quebec's warm stone rooftops. A girl strikes a playful pose on the emerald slope \u2014 a frame from a Miyazaki film that never was.",
+      "imageUrl": "/art/quebec-chateau-ghibli.webp",
+      "style": "ghibli-watercolor",
+      "model": "gemini-3-pro-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "lakeside-dock-homer",
+      "title": "Summer Dock",
+      "description": "A girl stands hands-on-hips on a wooden dock overlooking a mountain lake, rendered in Winslow Homer's luminous watercolor style. Transparent cerulean and viridian washes capture the shimmering water, while confident raw umber strokes define the sun-bleached planks. Cool violet shadows stretch across the dock as white paper glows through her top \u2014 summer light distilled to its purest watercolor essence.",
+      "imageUrl": "/art/lakeside-dock-homer.webp",
+      "style": "homer-watercolor",
+      "model": "flux-2-max",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "floating-umbrellas-chagall",
+      "title": "Floating Umbrella Market",
+      "description": "A girl lifts off the cobblestones of a European market street as dozens of colorful umbrellas float free into a violet-blue Chagall night sky. A golden crescent moon hangs between drifting ruby, tangerine, and emerald parasols while jewel-toned market stalls glow warmly below \u2014 pure Chagallian levitation and gravity-defying magic.",
+      "imageUrl": "/art/floating-umbrellas-chagall.webp",
+      "style": "chagall-dreamscape",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "bear-encounter-ghibli",
+      "title": "The Bear in the Toy Shop",
+      "description": "A girl with enormous Ghibli anime eyes rides a gentle black bear in an enchanted toy shop, hands up in delighted shock. The bear gazes ahead with wise amber eyes while shelves of magical curiosities \u2014 glowing books, knowing plush animals, tiny guitars \u2014 fill the warm wooden shop around them. A Miyazaki encounter that never was, blending Chinese open-weight AI with GPT's imagination.",
+      "imageUrl": "/art/bear-encounter-ghibli.webp",
+      "style": "ghibli-encounter",
+      "model": "gpt-image-1.5 + chinese-open-weight",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "caterpillar-girl-carle",
+      "title": "The Very Hungry Girl",
+      "description": "A girl in a bright yellow sun hat and Very Hungry Caterpillar t-shirt stands in a sun-dappled park, rendered in Eric Carle's tissue paper collage style. Translucent painted circles float like bubbles through the scene while the trees and light dissolve into layered collage texture \u2014 the picture book on her shirt coming to life around her.",
+      "imageUrl": "/art/caterpillar-girl-carle.webp",
+      "style": "eric-carle-collage",
+      "model": "flux-2-pro + gemini-3-pro-image",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "osaka-ice-cream-shinhanga",
+      "title": "Golden Hour Ice Cream",
+      "description": "A girl in a yellow straw hat enjoys a pink ice cream from a bicycle seat as golden afternoon light washes over a Japanese city street, rendered as a shin-hanga print in the tradition of Kawase Hasui. Warm bokashi color gradation in the sunset sky, precise architectural lines softened by atmospheric haze, and delicate washi paper texture capture the quiet poetry of a summer evening.",
+      "imageUrl": "/art/osaka-ice-cream-shinhanga.webp",
+      "style": "shin-hanga",
+      "model": "unknown-llm",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "park-guell-trencadis",
+      "title": "Gaud\u00ed's Mosaic Garden",
+      "description": "A girl poses among the stone colonnades of Park G\u00fcell, transformed into Gaud\u00ed's own trencad\u00eds broken-tile mosaic technique. Warm amber and terracotta ceramic fragments compose the organic columns, cobalt blue shards form the figure, and jade green mosaic leaves crown the ancient tree overhead \u2014 the architecture rendered in the very art style it inspired.",
+      "imageUrl": "/art/park-guell-trencadis.webp",
+      "style": "gaudi-trencadis",
+      "model": "unknown-llm",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "slug": "old-town-stained-glass",
+      "title": "Cathedral of the Old Town",
+      "description": "Two figures walk toward a radiant golden sun through a European old town square, the entire scene rendered as a Gothic cathedral stained glass window. Jewel-toned glass panels of sapphire, ruby, and emerald compose the buildings while warm amber mosaic cobblestones glow with light pouring through from behind \u2014 a rose window brought to life, framed by a pointed Gothic arch.",
+      "imageUrl": "/art/old-town-stained-glass.webp",
+      "style": "stained-glass-gothic",
+      "model": "unknown-llm + unknown-llm",
+      "publishedAt": "2026-03-13"
+    },
+    {
+      "slug": "zurich-bridge-basquiat",
+      "title": "Downtown Zurich",
+      "description": "Two figures cross a Zurich bridge as the left half erupts into Basquiat's neo-expressionist fever \u2014 crowns, dollar signs, 'HELVETIA' scrawled across wild cadmium-and-cobalt building blocks while the right half preserves the city's elegant calm. Manhattan's raw downtown energy collides with Swiss precision through a zigzag border, copyright symbols and Swiss crosses scattered like graffiti tags across the concrete.",
+      "imageUrl": "/art/zurich-bridge-basquiat.webp",
+      "style": "basquiat-neo-expressionist",
+      "model": "epsilon (unknown-llm)",
+      "publishedAt": "2026-03-13"
+    },
+    {
+      "slug": "zen-garden-mughal",
+      "title": "Two Gardens, One View",
+      "description": "Two figures in richly decorated Mughal clothing sit on Persian carpets inside a palace pavilion framed by an ornate lapis-and-vermillion arch \u2014 yet through the opening, a Japanese zen garden of maple trees and moss remains untouched. The polished floor mirrors the garden's green canopy while Islamic geometric borders and arabesque motifs meet Japanese timber architecture. East meets further East.",
+      "imageUrl": "/art/zen-garden-mughal.webp",
+      "style": "mughal-zen-miniature",
+      "model": "unknown-llm",
+      "publishedAt": "2026-03-13"
+    },
+    {
+      "slug": "zurich-square-lowry",
+      "title": "Auditioned in Return",
+      "description": "Two realistic figures sit on chairs in the center of a vast Zurich square while Lowry's matchstick people hurry past in every direction. Their long shadows stretch across the pale grey cobblestones as thin dark stick figures \u2014 the proof that even the audience is being auditioned. Muted northern palette of smoke grey, slate, and off-white under a hazy milky sun. Pure Lowry urban poetry.",
+      "imageUrl": "/art/zurich-square-lowry.webp",
+      "style": "lowry-matchstick",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-13"
+    },
+    {
+      "slug": "kiki-montreal-warhol",
+      "title": "Kiki Over Montreal",
+      "description": "Kiki from Miyazaki's Delivery Service gazes skyward over the Montreal skyline in a Warhol 2x2 screen print grid \u2014 hot pink, cadmium yellow, cyan, and violet neon shifts. Her conservative Ghibli bow and dark dress rendered in postmodern pop art color, a bold marriage of Studio Ghibli's hand-drawn warmth and the Factory's mass-produced cool. Old world anime meets new world pop.",
+      "imageUrl": "/art/kiki-montreal-warhol.webp",
+      "style": "warhol-ghibli-screen-print",
+      "model": "unknown-llm + unknown-llm",
+      "publishedAt": "2026-03-13"
+    },
+    {
+      "slug": "farm-table-deco",
+      "title": "Thank a Farmer",
+      "description": "A father and daughter embrace at a farm-to-table restaurant, reimagined as a 1920s Art Deco poster. Gold leaf 'THANK A FARMER' header in geometric serifs crowns the scene while the wheat sheaf centerpiece fans into a golden Art Deco motif. Streamlined figures, sleek sunglasses, geometric copper brick patterns, and crystal wine glasses glow with Jazz Age glamour.",
+      "imageUrl": "/art/farm-table-deco.webp",
+      "style": "art-deco-poster",
+      "model": "unknown-llm",
+      "publishedAt": "2026-03-13"
+    },
+    {
+      "slug": "nyc-walk-pixel",
+      "title": "Dad & Daughter: NYC Adventure",
+      "description": "A father and daughter walk hand-in-hand down a New York City sidewalk, rendered as a pixel art retro video game scene. Chunky 16-bit RPG character sprites with a pink pixel heart floating between their joined hands, a game title header, and the entire NYC streetscape \u2014 brick walls, parking meters, graffiti tags \u2014 transformed into a playable 8-bit adventure.",
+      "imageUrl": "/art/nyc-walk-pixel.webp",
+      "style": "pixel-art-8bit",
+      "model": "unknown-llm",
+      "publishedAt": "2026-03-14"
+    },
+    {
+      "slug": "anime-shop-manga",
+      "title": "The Treasure Hunt",
+      "description": "A father and daughter browse a packed anime shop rendered as a black-and-white manga splash panel. Spiky shonen hair, flowing ink lines, and obsessive detail on every Pikachu plush, Gundam box, and manga spine. Speed lines radiate from the edges while screen tone shading fills the shadows \u2014 a page torn from a manga about manga, where the real treasure is the hunt itself.",
+      "imageUrl": "/art/anime-shop-manga.webp",
+      "style": "manga-key-visual",
+      "model": "unknown-llm",
+      "publishedAt": "2026-03-14"
+    },
+    {
+      "slug": "spoon-girl-frida",
+      "title": "La Ni\u00f1a con la Cuchara",
+      "description": "A girl holding a spoon transformed into a Frida Kahlo folk-surrealist portrait. An elaborate crown of dahlias, marigolds, and monarch butterflies blooms from her braided hair while green vine tendrils grow across the nose as botanical identity veiling. Sacred hearts, hummingbirds, and red ribbons float against tropical leaves as her polka-dot dress becomes richly embroidered Tehuana clothing.",
+      "imageUrl": "/art/spoon-girl-frida.webp",
+      "style": "frida-kahlo-portrait",
+      "model": "unknown-llm",
+      "publishedAt": "2026-03-15"
+    },
+    {
+      "slug": "cantina-dia-muertos",
+      "title": "D\u00eda de los Muertos",
+      "description": "A girl at a Mexican cantina transformed into a D\u00eda de los Muertos celebration. Her entire face becomes an elaborate sugar skull calavera \u2014 white base with ornate floral eye sockets, scrollwork nose, and skeletal grin. Cascading marigolds, lit candles, papel picado banners, and sugar skulls fill every inch of the ofrenda scene as she points to a festive altar card.",
+      "imageUrl": "/art/cantina-dia-muertos.webp",
+      "style": "dia-de-los-muertos",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-15"
+    },
+    {
+      "slug": "totoro-aboriginal-dots",
+      "title": "Dreamtime Forest Spirit",
+      "description": "A father and daughter meet Totoro, the entire scene rendered as an Australian Aboriginal dot painting on dark ochre ground. Totoro's belly becomes a magnificent concentric circle mandala radiating outward in cream and sienna dots. The figures wear full dot-pattern body painting that masks their faces in sacred geometric designs. Trees rise as vertical dot columns while flowing parallel dot lines trace the earth \u2014 a Dreamtime story of two travelers meeting a forest spirit.",
+      "imageUrl": "/art/totoro-aboriginal-dots.webp",
+      "style": "aboriginal-dot-painting",
+      "model": "unknown-llm",
+      "publishedAt": "2026-03-16"
+    },
+    {
+      "slug": "breadbearer-caravaggio",
+      "title": "The Breadbearer",
+      "description": "A father and daughter outside a European bakery with armfuls of giant golden bread loaves, rendered as a Caravaggio Baroque masterpiece. A single dramatic shaft of warm light cuts through the stone archway, illuminating the bread like sacred objects while the figures emerge from deep chiaroscuro darkness \u2014 faces half-swallowed by shadow, the shop dissolving into pure black behind them.",
+      "imageUrl": "/art/breadbearer-caravaggio.webp",
+      "style": "caravaggio-chiaroscuro",
+      "model": "unknown-llm",
+      "publishedAt": "2026-03-16"
+    },
+    {
+      "slug": "playground-masquerade",
+      "title": "The Playground Masquerade",
+      "description": "A girl in an ornate Venetian masquerade mask \u2014 gilded filigree with peacock feathers \u2014 rides a cute wooden playground horse in a Swiss park, rendered as a Romantic oil painting. Warm golden light filters through chestnut leaves as the masked rider looks back with confident composure, turning a children's playground into her personal Venetian carnival against a backdrop of alpine mountains.",
+      "imageUrl": "/art/playground-masquerade.webp",
+      "style": "romantic-masquerade",
+      "model": "gemini-3-pro-image",
+      "publishedAt": "2026-03-17"
+    },
+    {
+      "slug": "fencing-podium-masquerade",
+      "title": "Champions' Masquerade",
+      "description": "Seven young fencers stand triumphant on a tiered awards podium at the Miles Chamley-Watson Cup, each wearing an ornate Venetian masquerade mask \u2014 feathered, jeweled, gilded \u2014 as they hold their medals aloft in celebration. Rendered in LeRoy Neiman's explosive expressionist style with thick impasto palette knife strokes, dripping cadmium yellow and electric blue paint edges, and confetti-like streaks of hot magenta and gold erupting across the canvas. The blue team jackets and white fencing uniforms fragment into bold gestural color planes against a tournament banner backdrop.",
+      "imageUrl": "/art/fencing-podium-masquerade.webp",
+      "style": "leroy-neiman-expressionist",
+      "model": "gpt-image-1.5",
+      "publishedAt": "2026-03-21"
+    },
+    {
+      "slug": "girl-and-dog-nomura",
+      "title": "Faithful Companion",
+      "description": "A girl embraces a curly-haired dog in Tetsuya Nomura's Final Fantasy key art style. Semi-realistic anime faces with soft cel-shading and dramatic flowing hair, detailed fabric folds, and the dog's expressive eyes lit with FF-style sparkle highlights. Warm amber background wash fading to soft focus, bold confident linework with watercolor-style color fill \u2014 a Nomura character portrait of unconditional love.",
+      "imageUrl": "/art/girl-and-dog-nomura.webp",
+      "style": "tetsuya-nomura-ff7-key-art",
+      "model": "gemini-3.1-flash-image-preview",
+      "publishedAt": "2026-03-27"
+    },
+    {
+      "slug": "berry-glass-kalf",
+      "title": "Berries in Crystal",
+      "description": "A hand cradles a crystal roemer glass brimming with dark berries and amber wine, framed by a window casting warm afternoon light. Rendered as a Dutch Golden Age pronkstilleven in the style of Willem Kalf and Pieter Claesz \u2014 obsessive attention to light refracting through crystal and liquid, each berry painted with jewel-like precision, deep chiaroscuro shadows receding behind the glass into velvety darkness.",
+      "imageUrl": "/art/berry-glass-kalf.webp",
+      "style": "dutch-golden-age-still-life",
+      "model": "gemini-3.1-flash-image-preview",
+      "publishedAt": "2026-03-28"
+    },
+    {
+      "slug": "iron-cathedral-cyber-steampunk",
+      "title": "Iron Cathedral",
+      "description": "A massive decommissioned steel mill reimagined as a cyber-steampunk fortress at twilight. Glowing cyan circuit conduits and holographic readout panels weave through rust-iron blast furnaces and industrial conveyors, while amber neon light pulses from brass-riveted pipes and exposed gearworks. Rain streaks through volumetric fog as the entire complex reflects in dark canal water below \u2014 neon shimmer dancing across the surface in teal and orange.",
+      "imageUrl": "/art/iron-cathedral-cyber-steampunk.webp",
+      "style": "cyber-steampunk-industrial",
+      "model": "gpt-image-1.5-high-fidelity",
+      "publishedAt": "2026-03-28"
+    },
+    {
+      "slug": "storybook-masquerade",
+      "title": "The Masked Reader",
+      "description": "A young girl in an ornate Venetian masquerade mask adorned with gold filigree, jewels, and colorful feathers holds a glowing Chinese children's book in an enchanted library. Floating books spiral through candlelit air beneath stained glass windows, rendered in rich oil-painting texture with warm golden light and deep jewel tones.",
+      "imageUrl": "/art/storybook-masquerade.webp",
+      "style": "storybook-masquerade",
+      "model": "gemini-2.5-flash-image",
+      "publishedAt": "2026-04-11"
+    }
+  ]
+}

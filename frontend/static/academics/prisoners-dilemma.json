@@ -1,0 +1,223 @@
+{
+  "slug": "prisoners-dilemma",
+  "title": {
+    "en": "Would You Betray Your Best Friend?"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Would You Betray Your Best Friend?"
+      },
+      "subheading": {
+        "en": "Game theory says the smartest move is to betray your partner. But the SMARTEST-smartest move? Cooperate — if you'll play more than once. Math explains loyalty."
+      },
+      "bridge": {
+        "en": "Imagine this scenario..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#f8f7ff'/><g transform='translate(170,95)'><circle cx='-50' cy='0' r='28' fill='#7c3aed' opacity='0.12' stroke='#7c3aed' stroke-width='2'/><text x='-50' y='5' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOU</text><circle cx='50' cy='0' r='28' fill='#ec4899' opacity='0.12' stroke='#ec4899' stroke-width='2'/><text x='50' y='5' fill='#ec4899' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>FRIEND</text><text x='0' y='5' fill='#6b7280' font-size='18' text-anchor='middle' font-family='sans-serif'>?</text></g><g transform='translate(170,155)'><text x='0' y='0' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>BETRAY or COOPERATE?</text><text x='0' y='20' fill='#6b7280' font-size='9' text-anchor='middle' font-family='sans-serif'>The most famous problem in game theory</text></g><g fill='#7c3aed' opacity='0.12'><circle cx='50' cy='40' r='5'/><circle cx='290' cy='45' r='4'/><circle cx='55' cy='190' r='6'/><circle cx='285' cy='185' r='5'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The Setup"
+      },
+      "quote": {
+        "en": "You and your best friend committed a crime. The police separate you into different rooms. Each of you has one choice: betray or stay loyal."
+      },
+      "attribution": {
+        "en": "The Prisoner's Dilemma, formalized by Albert Tucker (1950)"
+      },
+      "body": {
+        "en": "You and your best friend get caught. The police put you in separate rooms — no communication. A detective offers each of you the same deal:\n\nIf you betray your friend and they stay loyal: you go FREE, they get 3 YEARS.\n\nIf you stay loyal and they betray you: you get 3 YEARS, they go free.\n\nIf you BOTH betray each other: you BOTH get 2 YEARS.\n\nIf you BOTH stay loyal: you BOTH get 1 YEAR (minor charge only).\n\nYou don't know what your friend will choose. You can't talk to them. You have to decide right now. What do you do?\n\nPause and actually think about it before reading on. Most people's gut says \"stay loyal.\" But the math says something uncomfortable."
+      },
+      "bridge": {
+        "en": "Let's look at the numbers..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE DEAL</text><g transform='translate(40,50)'><g transform='translate(0,0)'><rect width='260' height='35' rx='6' fill='#7c3aed' opacity='0.06'/><text x='10' y='14' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='600'>You betray, friend loyal:</text><text x='210' y='14' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='700'>YOU free</text><text x='210' y='28' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='700'>FRIEND 3 yrs</text></g><g transform='translate(0,42)'><rect width='260' height='35' rx='6' fill='#ec4899' opacity='0.06'/><text x='10' y='14' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='600'>You loyal, friend betrays:</text><text x='210' y='14' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='700'>YOU 3 yrs</text><text x='210' y='28' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='700'>FRIEND free</text></g><g transform='translate(0,84)'><rect width='260' height='35' rx='6' fill='#ec4899' opacity='0.06'/><text x='10' y='14' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='600'>Both betray:</text><text x='210' y='20' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='700'>BOTH 2 yrs</text></g><g transform='translate(0,126)'><rect width='260' height='35' rx='6' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='10' y='14' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='600'>Both loyal:</text><text x='210' y='20' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='700'>BOTH 1 yr</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Payoff Matrix"
+      },
+      "quote": {
+        "en": "No matter what your friend does, betraying gives you a better outcome. That's the trap."
+      },
+      "attribution": {
+        "en": "Dominant strategy analysis"
+      },
+      "body": {
+        "en": "Let's map this out as a grid. Your choices are rows, your friend's choices are columns. The numbers show YOUR jail time:\n\nIf your friend stays LOYAL: you betray = 0 years, you stay loyal = 1 year. Betraying is better.\n\nIf your friend BETRAYS: you betray = 2 years, you stay loyal = 3 years. Betraying is STILL better.\n\nThis is the devastating insight: no matter what your friend does, you're better off betraying. And your friend faces the exact same logic. So rational players both betray — and both get 2 years.\n\nBut wait. If they'd both stayed loyal, they'd each get only 1 year. By both being \"rational,\" they ended up WORSE than if they'd both been \"irrational\" and cooperated.\n\nThis is the dilemma. Individual rationality leads to collective disaster. The best strategy for each person is the worst strategy for the group."
+      },
+      "bridge": {
+        "en": "Game over? Not quite. There's a twist..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE PAYOFF MATRIX (your years in jail)</text><g transform='translate(95,55)'><rect x='0' y='0' width='75' height='25' rx='4' fill='none'/><text x='112' y='17' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Friend Loyal</text><text x='187' y='17' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Friend Betrays</text><g transform='translate(0,30)'><text x='-10' y='25' fill='#7c3aed' font-size='9' text-anchor='end' font-family='sans-serif' font-weight='700'>You Loyal</text><rect x='75' y='5' width='75' height='35' rx='4' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='112' y='28' fill='#7c3aed' font-size='14' text-anchor='middle' font-family='monospace' font-weight='800'>1 yr</text><rect x='150' y='5' width='75' height='35' rx='4' fill='#ec4899' opacity='0.08'/><text x='187' y='28' fill='#ec4899' font-size='14' text-anchor='middle' font-family='monospace' font-weight='800'>3 yrs</text></g><g transform='translate(0,70)'><text x='-10' y='25' fill='#7c3aed' font-size='9' text-anchor='end' font-family='sans-serif' font-weight='700'>You Betray</text><rect x='75' y='5' width='75' height='35' rx='4' fill='#7c3aed' opacity='0.06'/><text x='112' y='28' fill='#7c3aed' font-size='14' text-anchor='middle' font-family='monospace' font-weight='800'>0 yrs</text><rect x='150' y='5' width='75' height='35' rx='4' fill='#ec4899' opacity='0.06'/><text x='187' y='28' fill='#ec4899' font-size='14' text-anchor='middle' font-family='monospace' font-weight='800'>2 yrs</text></g></g><g transform='translate(55,190)'><text x='0' y='0' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='600'>Both betray = 2+2 = 4 total years</text></g><g transform='translate(55,206)'><text x='0' y='0' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='600'>Both loyal = 1+1 = 2 total years (BETTER!)</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Twist: Play Again"
+      },
+      "quote": {
+        "en": "The Prisoner's Dilemma played ONCE rewards betrayal. Played REPEATEDLY, it rewards trust. One change transforms everything."
+      },
+      "attribution": {
+        "en": "The iterated Prisoner's Dilemma"
+      },
+      "body": {
+        "en": "The classic dilemma is a one-shot game. You choose, the game ends, you never see your partner again. In that scenario, betrayal really is the rational choice — there are no consequences.\n\nBut real life isn't a one-shot game. You interact with the same people repeatedly. Your classmates, coworkers, friends, teammates — you'll face the same people tomorrow, next week, next year.\n\nWhen you play the Prisoner's Dilemma REPEATEDLY with the same partner — called the iterated version — everything changes. Now there are consequences. Betray someone today, and they'll betray you tomorrow. Build trust, and you can cooperate for mutual benefit round after round.\n\nIn the one-shot game, betrayal wins. In the iterated game, cooperation wins. And since real life is almost always iterated — you almost always see the person again — the math suddenly aligns with what your gut already knew."
+      },
+      "bridge": {
+        "en": "But what specific strategy wins? Someone tested this..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>ONE-SHOT vs. ITERATED</text><g transform='translate(85,120)'><rect x='-65' y='-60' width='130' height='105' rx='10' fill='#ec4899' opacity='0.06' stroke='#ec4899' stroke-width='1.5'/><text x='0' y='-42' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>ONE-SHOT</text><text x='0' y='-22' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>Play once, never again</text><text x='0' y='-4' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>No consequences</text><text x='0' y='20' fill='#ec4899' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>BETRAY wins</text><text x='0' y='38' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Strangers, one-time deals</text></g><g transform='translate(255,120)'><rect x='-65' y='-60' width='130' height='105' rx='10' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='2'/><text x='0' y='-42' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>ITERATED</text><text x='0' y='-22' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>Play repeatedly</text><text x='0' y='-4' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>Actions have memory</text><text x='0' y='20' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>COOPERATE wins</text><text x='0' y='38' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Friends, classmates, teams</text></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Tit-for-Tat Wins"
+      },
+      "quote": {
+        "en": "In 1980, political scientist Robert Axelrod held a tournament. He invited the world's best game theorists to submit strategies. The winner was four lines of code."
+      },
+      "attribution": {
+        "en": "Axelrod's tournaments (1980, 1984)"
+      },
+      "body": {
+        "en": "Robert Axelrod invited experts in game theory, economics, psychology, and computer science to submit strategies for the iterated Prisoner's Dilemma. Each strategy played against every other strategy, hundreds of rounds per matchup.\n\nComplex strategies with elaborate logic entered. Strategies that tried to exploit patterns. Strategies that played mind games. Strategies with hundreds of lines of code.\n\nThe winner was Tit-for-Tat, submitted by mathematician Anatol Rapoport. The entire strategy:\n\n1. Start by cooperating.\n2. After that, do whatever the other player did last round.\n\nThat's it. Cooperate first. Then mirror. If they cooperate, you cooperate. If they betray, you betray back. If they return to cooperating, you forgive immediately.\n\nAxelrod ran the tournament twice. Tit-for-Tat won both times. The simplest strategy in the entire competition beat every sophisticated scheme."
+      },
+      "bridge": {
+        "en": "Why does something so simple win?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>TIT-FOR-TAT: THE WINNING STRATEGY</text><g transform='translate(170,80)'><rect x='-120' y='-30' width='240' height='55' rx='10' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='2'/><text x='0' y='-8' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE ENTIRE ALGORITHM:</text><text x='0' y='10' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>1. Start nice (cooperate)</text><text x='0' y='24' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>2. Copy what they did last round</text></g><g transform='translate(40,125)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' font-weight='600'>Example round sequence:</text><g transform='translate(0,15)' font-size='8' font-family='monospace'><text x='0' y='0' fill='#7c3aed'>YOU:</text><text x='40' y='0' fill='#7c3aed'>C</text><text x='60' y='0' fill='#7c3aed'>C</text><text x='80' y='0' fill='#ec4899'>D</text><text x='100' y='0' fill='#7c3aed'>C</text><text x='120' y='0' fill='#7c3aed'>C</text><text x='140' y='0' fill='#7c3aed'>C</text><text x='160' y='0' fill='#ec4899'>D</text><text x='180' y='0' fill='#7c3aed'>C</text></g><g transform='translate(0,30)' font-size='8' font-family='monospace'><text x='0' y='0' fill='#ec4899'>THEM:</text><text x='40' y='0' fill='#7c3aed'>C</text><text x='60' y='0' fill='#ec4899'>D</text><text x='80' y='0' fill='#7c3aed'>C</text><text x='100' y='0' fill='#7c3aed'>C</text><text x='120' y='0' fill='#7c3aed'>C</text><text x='140' y='0' fill='#ec4899'>D</text><text x='160' y='0' fill='#7c3aed'>C</text><text x='180' y='0' fill='#7c3aed'>C</text></g><text x='210' y='8' fill='#6b7280' font-size='7' font-family='sans-serif'>C = cooperate</text><text x='210' y='20' fill='#6b7280' font-size='7' font-family='sans-serif'>D = defect</text></g><g transform='translate(55,195)'><text x='0' y='0' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='600'>Beat every complex strategy. Twice.</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Why Nice Beats Mean"
+      },
+      "quote": {
+        "en": "Every single top-scoring strategy in Axelrod's tournament was 'nice' — meaning it never betrayed first. Every bottom-scoring strategy was 'mean.'"
+      },
+      "attribution": {
+        "en": "Axelrod's four properties of winning strategies"
+      },
+      "body": {
+        "en": "Axelrod analyzed what all the winning strategies had in common and found four properties:\n\nNice: never betray first. Always start cooperative. Let the other person make the first hostile move.\n\nRetaliatory: if betrayed, punish immediately. Don't be a pushover. If they betray you, betray them back the very next round.\n\nForgiving: after punishing, return to cooperation quickly. Don't hold grudges. If they start cooperating again, match them immediately.\n\nClear: be predictable. The best strategies were simple enough that opponents could figure out how they worked and adjust accordingly.\n\nMean strategies — ones that betrayed first or betrayed randomly — consistently scored lower. They won individual rounds against trusting opponents, but then those opponents stopped cooperating. The mean strategy's short-term gains were destroyed by long-term retaliation.\n\nIn the iterated game, reputation matters. And nice, clear strategies build the best reputations."
+      },
+      "bridge": {
+        "en": "This isn't just theory. You've seen this play out..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>FOUR PROPERTIES OF WINNERS</text><g transform='translate(40,50)'><g transform='translate(0,0)'><rect width='125' height='55' rx='8' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='62' y='18' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>NICE</text><text x='62' y='32' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Never betray first</text><text x='62' y='44' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Start cooperative</text></g><g transform='translate(135,0)'><rect width='125' height='55' rx='8' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1.5'/><text x='62' y='18' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>RETALIATORY</text><text x='62' y='32' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Punish betrayal</text><text x='62' y='44' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Immediately</text></g><g transform='translate(0,65)'><rect width='125' height='55' rx='8' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='62' y='18' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>FORGIVING</text><text x='62' y='32' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Return to cooperation</text><text x='62' y='44' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Don't hold grudges</text></g><g transform='translate(135,65)'><rect width='125' height='55' rx='8' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1.5'/><text x='62' y='18' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>CLEAR</text><text x='62' y='32' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Be predictable</text><text x='62' y='44' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Others can trust you</text></g></g><g transform='translate(55,190)'><text x='0' y='0' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='600'>ALL top strategies were nice. ALL bottom ones were mean.</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "You've Seen This Game Before"
+      },
+      "quote": {
+        "en": "Golden Balls, Survivor alliances, the entire Cold War — the Prisoner's Dilemma is hiding everywhere."
+      },
+      "attribution": {
+        "en": "Real-world examples"
+      },
+      "body": {
+        "en": "Golden Balls: a UK game show where two contestants split a jackpot. Each secretly chooses \"Split\" or \"Steal.\" Both split? They share the money. One steals? The stealer takes everything. Both steal? Nobody gets anything. It's literally the Prisoner's Dilemma on live TV. The most viral episode? A contestant announced \"I'm going to steal\" — then split. His honesty about betrayal ironically built trust.\n\nSurvivor alliances: contestants form cooperating groups, but eventually someone has to betray the alliance. The social dynamics are pure iterated PD — reputation, retaliation, and forgiveness play out over 39 days.\n\nThe Cold War: the US and USSR in nuclear standoff. Both building weapons (mutual betrayal = expensive). Arms treaties = cooperation. Mutually Assured Destruction (MAD) is enforced tit-for-tat: if you strike, I strike back. The strategy kept the peace for 45 years.\n\nThe math that explains friendship also explains geopolitics."
+      },
+      "bridge": {
+        "en": "So how do you actually build trust?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE DILEMMA IN THE WILD</text><g transform='translate(40,50)'><g transform='translate(0,0)'><rect width='260' height='45' rx='8' fill='#ec4899' opacity='0.06'/><text x='10' y='16' fill='#ec4899' font-size='10' font-family='sans-serif' font-weight='700'>Golden Balls (TV)</text><text x='10' y='32' fill='#6b7280' font-size='8' font-family='sans-serif'>Split or Steal? Literal PD on live television.</text></g><g transform='translate(0,52)'><rect width='260' height='45' rx='8' fill='#7c3aed' opacity='0.06'/><text x='10' y='16' fill='#7c3aed' font-size='10' font-family='sans-serif' font-weight='700'>Survivor Alliances</text><text x='10' y='32' fill='#6b7280' font-size='8' font-family='sans-serif'>39 days of iterated cooperation and betrayal.</text></g><g transform='translate(0,104)'><rect width='260' height='45' rx='8' fill='#ec4899' opacity='0.06'/><text x='10' y='16' fill='#ec4899' font-size='10' font-family='sans-serif' font-weight='700'>Cold War / MAD</text><text x='10' y='32' fill='#6b7280' font-size='8' font-family='sans-serif'>Nuclear tit-for-tat kept the peace for 45 years.</text></g></g><g transform='translate(55,205)'><text x='0' y='0' fill='#7c3aed' font-size='8' font-family='sans-serif' font-weight='600'>Same math. Friendships to geopolitics.</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Trust-Building Equation"
+      },
+      "quote": {
+        "en": "Start nice. Punish betrayal. Forgive quickly. Be clear about what you'll do. That's not just game theory — it's how every strong relationship works."
+      },
+      "attribution": {
+        "en": "From Axelrod's findings to your life"
+      },
+      "body": {
+        "en": "Tit-for-tat isn't just a math strategy. It's a blueprint for how trust actually works in real relationships.\n\nStart nice: give people the benefit of the doubt. Assume good intentions until proven wrong. Every strong friendship, team, and partnership starts with an act of trust.\n\nPunish betrayal: if someone crosses you, respond. Not with revenge — but with consequences. Stop cooperating. Let them feel the loss. This isn't petty; it's necessary. Without consequences, nice people get exploited.\n\nForgive quickly: this is where most people fail. They punish and then hold the grudge forever. Tit-for-tat forgives the MOMENT the other person returns to cooperation. One round of punishment, then back to trust. No grudges.\n\nBe clear: people can't cooperate with you if they can't predict you. Be consistent. Say what you'll do, then do it.\n\nThe math says: this combination outperforms every other approach. Not just in theory. In tournaments, in evolution, in life."
+      },
+      "bridge": {
+        "en": "And this connects to something deeper..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE TRUST BLUEPRINT</text><g transform='translate(50,55)'><line x1='120' y1='0' x2='120' y2='140' stroke='#7c3aed' stroke-width='2' opacity='0.2'/><g transform='translate(0,0)'><circle cx='120' cy='0' r='8' fill='#7c3aed' opacity='0.2' stroke='#7c3aed' stroke-width='1.5'/><text x='120' y='4' fill='#7c3aed' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>1</text><text x='140' y='4' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Start nice</text></g><g transform='translate(0,35)'><circle cx='120' cy='0' r='8' fill='#ec4899' opacity='0.2' stroke='#ec4899' stroke-width='1.5'/><text x='120' y='4' fill='#ec4899' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>2</text><text x='140' y='4' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Punish betrayal</text></g><g transform='translate(0,70)'><circle cx='120' cy='0' r='8' fill='#7c3aed' opacity='0.2' stroke='#7c3aed' stroke-width='1.5'/><text x='120' y='4' fill='#7c3aed' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>3</text><text x='140' y='4' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Forgive quickly</text></g><g transform='translate(0,105)'><circle cx='120' cy='0' r='8' fill='#ec4899' opacity='0.2' stroke='#ec4899' stroke-width='1.5'/><text x='120' y='4' fill='#ec4899' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>4</text><text x='140' y='4' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Be clear and predictable</text></g><g transform='translate(0,140)'><circle cx='120' cy='0' r='8' fill='#7c3aed' opacity='0.3' stroke='#7c3aed' stroke-width='2'/><text x='120' y='4' fill='#7c3aed' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>&#x2713;</text><text x='140' y='4' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='700'>REPEAT</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Why Loyalty Works (Mathematically)"
+      },
+      "quote": {
+        "en": "Friendship isn't just a feeling. It's a strategy — the most successful one ever discovered."
+      },
+      "attribution": {
+        "en": "Game theory meets real life"
+      },
+      "body": {
+        "en": "Think about your closest friendships. Without knowing it, you've been playing the iterated Prisoner's Dilemma your entire life.\n\nWhen a friend cancels plans to help you study (cooperation), you remember and do the same for them later (reciprocity). When someone talks behind your back (betrayal), you pull away (retaliation). When they apologize sincerely, you let it go (forgiveness).\n\nThis isn't just emotional instinct. It's mathematically optimal behavior. Evolution didn't just stumble into cooperation — the math shows that tit-for-tat-like strategies outcompete selfish ones in populations over time. Animals that cooperate survive better than pure cheaters, because cheaters eventually get cut off.\n\nThe Prisoner's Dilemma explains why trust is hard to build and easy to break. It takes many rounds of cooperation to establish trust, but one betrayal resets it. The math matches the feeling: betrayal hurts disproportionately because mathematically, it IS disproportionately costly.\n\nBeing a good friend isn't naive. It's the highest-scoring strategy in the game."
+      },
+      "bridge": {
+        "en": "One final thought..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>FRIENDSHIP AS GAME THEORY</text><g transform='translate(40,55)'><g transform='translate(0,0)'><rect width='260' height='35' rx='6' fill='#7c3aed' opacity='0.06'/><text x='10' y='14' fill='#374151' font-size='9' font-family='sans-serif'>Friend helps you study</text><text x='10' y='28' fill='#7c3aed' font-size='8' font-family='sans-serif' font-weight='600'>= Cooperation. You reciprocate later.</text></g><g transform='translate(0,42)'><rect width='260' height='35' rx='6' fill='#ec4899' opacity='0.06'/><text x='10' y='14' fill='#374151' font-size='9' font-family='sans-serif'>Someone talks behind your back</text><text x='10' y='28' fill='#ec4899' font-size='8' font-family='sans-serif' font-weight='600'>= Betrayal. You pull away.</text></g><g transform='translate(0,84)'><rect width='260' height='35' rx='6' fill='#7c3aed' opacity='0.06'/><text x='10' y='14' fill='#374151' font-size='9' font-family='sans-serif'>They apologize sincerely</text><text x='10' y='28' fill='#7c3aed' font-size='8' font-family='sans-serif' font-weight='600'>= Return to cooperation. You forgive.</text></g></g><g transform='translate(40,180)'><rect x='0' y='0' width='260' height='25' rx='6' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='130' y='16' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>You've been playing optimal game theory all along.</text></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Being Good Is the Smartest Strategy"
+      },
+      "quote": {
+        "en": "Math doesn't just explain the universe — it explains why being a good friend is the smartest strategy."
+      },
+      "attribution": {
+        "en": "Your edge"
+      },
+      "body": {
+        "en": "People sometimes say math is cold and impersonal. That it's disconnected from human experience. The Prisoner's Dilemma proves the opposite.\n\nMathematics — cold, rigorous, emotionless mathematics — analyzed every possible strategy for interacting with other people and concluded that the best approach is: be nice first, stand up for yourself when crossed, forgive quickly, and be honest about who you are.\n\nThat's not a math textbook. That's advice from your grandmother. The numbers agree with your heart.\n\nSo no, you wouldn't betray your best friend. Not because you're irrational or naive, but because you've been unconsciously running the most successful strategy in game theory since you were five years old.\n\nMath doesn't just explain atoms and orbits. It explains why loyalty, forgiveness, and trust are the smartest choices a person can make. And now you know the proof."
+      },
+      "bridge": {
+        "en": ""
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f8f7ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>WHAT YOU NOW KNOW</text><g transform='translate(40,50)'><g transform='translate(0,0)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Betrayal wins one-shot games</text></g><g transform='translate(0,22)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Cooperation wins repeated games (real life)</text></g><g transform='translate(0,44)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Tit-for-tat: start nice, mirror, forgive fast</text></g><g transform='translate(0,66)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Nice strategies beat mean ones — always</text></g><g transform='translate(0,88)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Golden Balls to Cold War: same math everywhere</text></g><g transform='translate(0,110)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Friendship IS optimal game theory</text></g><g transform='translate(0,140)'><rect x='-5' y='-12' width='270' height='28' rx='8' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='130' y='5' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Being good is mathematically the smartest strategy.</text></g></g></svg>"
+      }
+    }
+  ]
+}

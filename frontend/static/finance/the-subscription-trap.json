@@ -1,0 +1,237 @@
+{
+  "slug": "the-subscription-trap",
+  "title": {
+    "en": "The Subscription Trap"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "The Subscription Trap"
+      },
+      "subheading": {
+        "en": "That $4.99/month is quietly eating $60/year — here's how to audit your spending."
+      },
+      "bridge": {
+        "en": "Quick — how many subscriptions are you paying for right now?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#f0fdf4'/><g transform='translate(170,95)'><g transform='translate(-55,-45)'><rect width='110' height='70' rx='12' fill='#16a34a' opacity='0.1' stroke='#16a34a' stroke-width='2'/><g transform='translate(10,12)'><rect width='90' height='10' rx='3' fill='#dc2626' opacity='0.12'/><text x='45' y='8' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>$4.99/mo</text></g><g transform='translate(10,26)'><rect width='90' height='10' rx='3' fill='#dc2626' opacity='0.1'/><text x='45' y='8' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>$9.99/mo</text></g><g transform='translate(10,40)'><rect width='90' height='10' rx='3' fill='#dc2626' opacity='0.08'/><text x='45' y='8' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>$5.99/mo</text></g><g transform='translate(10,54)'><rect width='90' height='10' rx='3' fill='#dc2626' opacity='0.06'/><text x='45' y='8' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>$3.99/mo  ???</text></g></g><g transform='translate(-20,40)'><rect width='55' height='25' rx='5' fill='#dc2626' opacity='0.12'/><text x='27' y='17' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>$300</text></g><g transform='translate(40,40)'><text x='0' y='17' fill='#6b7280' font-size='8' font-family='sans-serif'>/year</text></g></g><g fill='#16a34a' opacity='0.12'><circle cx='50' cy='45' r='4'/><circle cx='290' cy='50' r='3'/><circle cx='55' cy='195' r='5'/><circle cx='285' cy='190' r='4'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The Creep You Don't Notice"
+      },
+      "quote": {
+        "en": "The average American has 12 paid subscriptions. Most can't name more than half of them."
+      },
+      "attribution": {
+        "en": "C+R Research consumer survey"
+      },
+      "body": {
+        "en": "Subscription creep is what happens when small recurring charges stack up so quietly that you don't notice them eating your money.\n\nIt starts innocently. Spotify. iCloud storage. A streaming service. A game pass. An app you downloaded for one project that quietly started billing monthly. A free trial you swore you'd cancel.\n\nThe average teen has 5-8 active subscriptions, and most can't list them all without checking. That's not an accident -- it's the entire business model. Companies know that once you subscribe, you'll probably forget about it or feel too lazy to cancel. They call this \"passive retention,\" and it's worth billions.\n\nHere's the uncomfortable truth: you are almost certainly paying for something right now that you haven't used in over a month. Let's find out what."
+      },
+      "bridge": {
+        "en": "First, let's do the math they hope you never do..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>SUBSCRIPTION CREEP</text><g transform='translate(40,48)'><g><rect width='260' height='35' rx='8' fill='#16a34a' opacity='0.08'/><text x='15' y='14' fill='#6b7280' font-size='8' font-family='sans-serif'>Average teen subscriptions:</text><text x='15' y='28' fill='#16a34a' font-size='12' font-family='sans-serif' font-weight='700'>5-8 active</text><text x='150' y='28' fill='#dc2626' font-size='8' font-family='sans-serif'>most can't name them all</text></g></g><g transform='translate(40,100)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' font-weight='600'>How it happens:</text><g transform='translate(0,16)'><circle cx='8' cy='0' r='3' fill='#16a34a' opacity='0.5'/><text x='18' y='4' fill='#374151' font-size='8' font-family='sans-serif'>Start with one or two you love</text></g><g transform='translate(0,32)'><circle cx='8' cy='0' r='3' fill='#f59e0b' opacity='0.5'/><text x='18' y='4' fill='#374151' font-size='8' font-family='sans-serif'>Add a free trial... forget to cancel</text></g><g transform='translate(0,48)'><circle cx='8' cy='0' r='3' fill='#dc2626' opacity='0.5'/><text x='18' y='4' fill='#374151' font-size='8' font-family='sans-serif'>Download an app... auto-renews quietly</text></g><g transform='translate(0,64)'><circle cx='8' cy='0' r='3' fill='#dc2626' opacity='0.7'/><text x='18' y='4' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Now you're paying for 6 things you barely use</text></g></g><text x='170' y='205' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>They call it \"passive retention.\" It's worth billions.</text></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The $4.99 Illusion"
+      },
+      "quote": {
+        "en": "$4.99 doesn't sound like much. Until you multiply it by 12. Then multiply by 5 subscriptions."
+      },
+      "attribution": {
+        "en": "Subscription math"
+      },
+      "body": {
+        "en": "Subscriptions are priced monthly for one reason: monthly sounds small. Let's do the math they hope you never do.\n\n$4.99/month = $59.88/year.\n$9.99/month = $119.88/year.\n$14.99/month = $179.88/year.\n\nNow stack a few typical teen subscriptions:\n\nSpotify Premium: $11.99/mo = $143.88/year\niCloud 50GB: $0.99/mo = $11.88/year\nA streaming service: $8.99/mo = $107.88/year\nA game subscription: $9.99/mo = $119.88/year\nAn app you forgot about: $4.99/mo = $59.88/year\n\nTotal: $36.95/month sounds manageable.\nTotal: $443.40/year hits different.\n\nThat's a round-trip flight. A new phone. Concert tickets for you AND a friend. All quietly leaking out $5 at a time."
+      },
+      "bridge": {
+        "en": "And the sneakiest part? Many of those started as free trials..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MONTHLY vs. ANNUAL: THE REAL COST</text><g transform='translate(30,42)'><g><rect width='130' height='28' rx='5' fill='#16a34a' opacity='0.06'/><text x='10' y='18' fill='#374151' font-size='8' font-family='sans-serif'>Spotify</text><text x='105' y='18' fill='#6b7280' font-size='7' font-family='sans-serif'>$11.99/mo</text></g><g transform='translate(140,0)'><rect width='130' height='28' rx='5' fill='#dc2626' opacity='0.06'/><text x='65' y='18' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>$143.88/yr</text></g><g transform='translate(0,32)'><rect width='130' height='28' rx='5' fill='#16a34a' opacity='0.06'/><text x='10' y='18' fill='#374151' font-size='8' font-family='sans-serif'>Streaming</text><text x='108' y='18' fill='#6b7280' font-size='7' font-family='sans-serif'>$8.99/mo</text></g><g transform='translate(140,32)'><rect width='130' height='28' rx='5' fill='#dc2626' opacity='0.06'/><text x='65' y='18' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>$107.88/yr</text></g><g transform='translate(0,64)'><rect width='130' height='28' rx='5' fill='#16a34a' opacity='0.06'/><text x='10' y='18' fill='#374151' font-size='8' font-family='sans-serif'>Game pass</text><text x='108' y='18' fill='#6b7280' font-size='7' font-family='sans-serif'>$9.99/mo</text></g><g transform='translate(140,64)'><rect width='130' height='28' rx='5' fill='#dc2626' opacity='0.06'/><text x='65' y='18' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>$119.88/yr</text></g><g transform='translate(0,96)'><rect width='130' height='28' rx='5' fill='#16a34a' opacity='0.06'/><text x='10' y='18' fill='#374151' font-size='8' font-family='sans-serif'>Forgot-about app</text><text x='108' y='18' fill='#6b7280' font-size='7' font-family='sans-serif'>$4.99/mo</text></g><g transform='translate(140,96)'><rect width='130' height='28' rx='5' fill='#dc2626' opacity='0.06'/><text x='65' y='18' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>$59.88/yr</text></g></g><g transform='translate(30,175)'><rect width='280' height='30' rx='8' fill='#dc2626' opacity='0.08' stroke='#dc2626' stroke-width='1.5'/><text x='140' y='12' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>$36.95/mo sounds fine.</text><text x='140' y='25' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>$443.40/year = a round-trip flight.</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Free Trial Trap"
+      },
+      "quote": {
+        "en": "If they need your credit card for a 'free' trial, it's not free. It's a bet that you'll forget."
+      },
+      "attribution": {
+        "en": "Subscription business model"
+      },
+      "body": {
+        "en": "Free trials are not gifts. They are a business strategy built on one prediction: you will forget to cancel.\n\nHere's how the trap works:\n\nStep 1: \"Try it free for 7 days!\" Sounds great. But they require your credit card upfront.\n\nStep 2: You use it for two days, then forget about it.\n\nStep 3: Day 8, auto-renew kicks in. You're now paying $9.99/month.\n\nStep 4: You don't notice for 3-4 months because the charge is small and you don't check statements.\n\nStep 5: By the time you notice, you've paid $30-40 for something you used twice.\n\nCompanies know exactly what percentage of free trial users forget to cancel. It's usually 40-60%. That's not a flaw in the system -- it IS the system. The free trial is the product. The forgetful subscriber is the customer."
+      },
+      "bridge": {
+        "en": "Time to find out what you're actually paying for..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE FREE TRIAL TRAP</text><g transform='translate(30,42)'><g><rect width='55' height='55' rx='8' fill='#16a34a' opacity='0.12'/><text x='27' y='20' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>DAY 1</text><text x='27' y='35' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>FREE!</text><text x='27' y='48' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>enter card</text></g><g transform='translate(60,0)'><rect width='55' height='55' rx='8' fill='#16a34a' opacity='0.08'/><text x='27' y='20' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>DAY 3</text><text x='27' y='35' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Use it</text><text x='27' y='48' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>fun!</text></g><g transform='translate(120,0)'><rect width='55' height='55' rx='8' fill='#f59e0b' opacity='0.08'/><text x='27' y='20' fill='#f59e0b' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>DAY 5</text><text x='27' y='35' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Forget</text><text x='27' y='48' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>about it</text></g><g transform='translate(180,0)'><rect width='55' height='55' rx='8' fill='#dc2626' opacity='0.08' stroke='#dc2626' stroke-width='1.5'/><text x='27' y='20' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>DAY 8</text><text x='27' y='35' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>CHARGED</text><text x='27' y='48' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>$9.99</text></g><g transform='translate(240,0)'><rect width='55' height='55' rx='8' fill='#dc2626' opacity='0.12'/><text x='27' y='20' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>MONTH 4</text><text x='27' y='35' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>$39.96</text><text x='27' y='48' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>gone</text></g></g><g transform='translate(40,115)'><rect width='260' height='40' rx='8' fill='#dc2626' opacity='0.06'/><text x='130' y='16' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>40-60% of free trial users forget to cancel.</text><text x='130' y='32' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>That's not a flaw. That IS the business model.</text></g><g transform='translate(40,170)'><rect width='260' height='30' rx='6' fill='#16a34a' opacity='0.1' stroke='#16a34a' stroke-width='1.5'/><text x='130' y='19' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>Rule: Set a cancel reminder THE SECOND you sign up.</text></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Subscription Audit"
+      },
+      "quote": {
+        "en": "You can't cut what you can't see. Step one is making the invisible visible."
+      },
+      "attribution": {
+        "en": "Financial awareness"
+      },
+      "body": {
+        "en": "Right now -- not later, right now -- grab your phone and do this:\n\niPhone: Settings > [your name] > Subscriptions. This shows every subscription billed through Apple.\n\nAndroid: Google Play > Payments & subscriptions > Subscriptions.\n\nThen check your bank or card statements for the last 3 months. Look for any recurring charge you don't immediately recognize. Sort by amount -- the small ones ($1.99, $4.99) are the ones that hide best.\n\nAlso check: Venmo and PayPal recurring payments. Amazon Subscribe & Save. Any website you gave your card number to.\n\nWrite down every single subscription you find. Name it, the amount, and when it renews. Don't judge yet -- just list. You need the full picture before you can decide what stays and what goes."
+      },
+      "bridge": {
+        "en": "Now let's sort them into three categories..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR SUBSCRIPTION AUDIT</text><g transform='translate(30,42)'><g><rect width='280' height='32' rx='6' fill='#16a34a' opacity='0.1'/><circle cx='18' cy='16' r='9' fill='#16a34a' opacity='0.2'/><text x='18' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>1</text><text x='35' y='13' fill='#374151' font-size='8' font-family='sans-serif' font-weight='600'>Phone settings</text><text x='35' y='26' fill='#6b7280' font-size='7' font-family='sans-serif'>iPhone: Settings > Name > Subscriptions</text></g><g transform='translate(0,38)'><rect width='280' height='32' rx='6' fill='#16a34a' opacity='0.08'/><circle cx='18' cy='16' r='9' fill='#16a34a' opacity='0.15'/><text x='18' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>2</text><text x='35' y='13' fill='#374151' font-size='8' font-family='sans-serif' font-weight='600'>Bank/card statements (last 3 months)</text><text x='35' y='26' fill='#6b7280' font-size='7' font-family='sans-serif'>Look for small recurring charges</text></g><g transform='translate(0,76)'><rect width='280' height='32' rx='6' fill='#16a34a' opacity='0.06'/><circle cx='18' cy='16' r='9' fill='#16a34a' opacity='0.12'/><text x='18' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>3</text><text x='35' y='13' fill='#374151' font-size='8' font-family='sans-serif' font-weight='600'>Venmo, PayPal, Amazon recurring</text><text x='35' y='26' fill='#6b7280' font-size='7' font-family='sans-serif'>Check for auto-payments you forgot</text></g><g transform='translate(0,114)'><rect width='280' height='32' rx='6' fill='#16a34a' opacity='0.04'/><circle cx='18' cy='16' r='9' fill='#16a34a' opacity='0.1'/><text x='18' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>4</text><text x='35' y='13' fill='#374151' font-size='8' font-family='sans-serif' font-weight='600'>List everything: name, amount, renewal date</text><text x='35' y='26' fill='#6b7280' font-size='7' font-family='sans-serif'>Don't judge yet — just get the full picture</text></g></g><text x='170' y='205' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Do this right now. Not later. Now.</text></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The Three-Category Sort"
+      },
+      "quote": {
+        "en": "Love it, could live without it, or forgot I had it. That third category is pure waste."
+      },
+      "attribution": {
+        "en": "Subscription audit framework"
+      },
+      "body": {
+        "en": "Now take your list and sort every subscription into one of three categories:\n\nLove It -- I use this regularly and it genuinely improves my life. Spotify if you listen daily. A streaming service you watch every week. Keep these.\n\nCould Live Without -- I use it sometimes, but honestly, I'd survive without it. Maybe I'd miss it for a week, then forget. These are candidates for cutting. Challenge yourself: pause it for one month. If you don't miss it, cancel it.\n\nForgot I Had It -- I didn't even know I was still paying for this. These are instant cancels. Zero debate. If you forgot it existed, you don't need it. This is free money you're about to give back to yourself.\n\nMost people find that 30-40% of their subscriptions fall into category two or three. That's not a small number -- that's real money you can redirect to things you actually care about."
+      },
+      "bridge": {
+        "en": "But here's the thing -- canceling isn't always easy..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>SORT YOUR SUBSCRIPTIONS</text><g transform='translate(25,42)'><g><rect width='90' height='85' rx='8' fill='#16a34a' opacity='0.12' stroke='#16a34a' stroke-width='1.5'/><text x='45' y='22' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>LOVE IT</text><text x='45' y='38' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Use regularly</text><text x='45' y='50' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Improves life</text><text x='45' y='68' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>KEEP</text></g><g transform='translate(100,0)'><rect width='90' height='85' rx='8' fill='#f59e0b' opacity='0.08' stroke='#f59e0b' stroke-width='1.5'/><text x='45' y='22' fill='#f59e0b' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>MEH</text><text x='45' y='38' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Use sometimes</text><text x='45' y='50' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Could survive without</text><text x='45' y='68' fill='#f59e0b' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>PAUSE 1 MONTH</text></g><g transform='translate(200,0)'><rect width='90' height='85' rx='8' fill='#dc2626' opacity='0.08' stroke='#dc2626' stroke-width='1.5'/><text x='45' y='22' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>FORGOT</text><text x='45' y='38' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Didn't know</text><text x='45' y='50' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>I was paying</text><text x='45' y='68' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>CANCEL NOW</text></g></g><g transform='translate(35,145)'><rect width='270' height='45' rx='8' fill='#16a34a' opacity='0.06'/><text x='135' y='16' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Most people find 30-40% are category 2 or 3.</text><text x='135' y='32' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>That's real money you can redirect to things you care about.</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Canceling Is Designed to Be Hard"
+      },
+      "quote": {
+        "en": "If signing up takes one tap and canceling takes ten minutes, that's not an accident. It's a strategy."
+      },
+      "attribution": {
+        "en": "Dark pattern design"
+      },
+      "body": {
+        "en": "You've decided to cancel. Now comes the obstacle course they built to stop you.\n\nGuilt screens: \"Are you SURE? You'll lose all your saved playlists!\" (You usually won't.)\n\nThe counteroffer: \"How about 50% off for 3 months?\" They're banking on you giving up. If you wanted to leave, leave.\n\nThe phone call requirement: Some services force you to call a number to cancel. They know most people won't bother. Call anyway -- or search \"[service name] cancel without calling\" for workarounds.\n\nThe buried cancel button: Five menus deep, behind \"Account,\" then \"Manage Plan,\" then \"Billing,\" then a tiny text link that says \"Downgrade\" instead of \"Cancel.\"\n\nDon't let the friction win. The harder they make it to cancel, the more they were relying on your inertia, not your satisfaction. If canceling is a battle, that tells you everything about the company's priorities."
+      },
+      "bridge": {
+        "en": "Before you resubscribe to anything, check if there's a free alternative..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE CANCELLATION OBSTACLE COURSE</text><g transform='translate(30,42)'><g><rect width='280' height='30' rx='6' fill='#dc2626' opacity='0.06'/><text x='15' y='19' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Guilt screen:</text><text x='95' y='19' fill='#374151' font-size='8' font-family='sans-serif'>\"You'll lose EVERYTHING!\" (you won't)</text></g><g transform='translate(0,36)'><rect width='280' height='30' rx='6' fill='#dc2626' opacity='0.05'/><text x='15' y='19' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Counteroffer:</text><text x='100' y='19' fill='#374151' font-size='8' font-family='sans-serif'>\"50% off for 3 months?\" (still leaving)</text></g><g transform='translate(0,72)'><rect width='280' height='30' rx='6' fill='#dc2626' opacity='0.04'/><text x='15' y='19' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Phone call:</text><text x='85' y='19' fill='#374151' font-size='8' font-family='sans-serif'>\"Call to cancel\" (they know you won't)</text></g><g transform='translate(0,108)'><rect width='280' height='30' rx='6' fill='#dc2626' opacity='0.03'/><text x='15' y='19' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='600'>Buried button:</text><text x='100' y='19' fill='#374151' font-size='8' font-family='sans-serif'>5 menus deep, labeled \"Downgrade\"</text></g></g><g transform='translate(40,180)'><rect width='260' height='25' rx='6' fill='#16a34a' opacity='0.1' stroke='#16a34a' stroke-width='1.5'/><text x='130' y='17' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>The harder it is to cancel, the less they deserve your money.</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Free Alternatives You're Missing"
+      },
+      "quote": {
+        "en": "Before you pay for anything, ask: is there a free version that does 80% of what I need?"
+      },
+      "attribution": {
+        "en": "Smart spending principle"
+      },
+      "body": {
+        "en": "Before you keep a subscription, check if a free alternative exists:\n\nMusic: Spotify Free (ads, but free), YouTube Music free tier, SoundCloud, your local library's Hoopla or Libby app (yes, libraries stream music).\n\nStreaming: Tubi, Pluto TV, and YouTube are free with ads. Share a family plan instead of individual accounts -- most services allow 2-6 people.\n\nCloud storage: Google gives 15GB free. iCloud gives 5GB. If you're paying for more, clean up your photos first -- most people have GBs of duplicates and screenshots.\n\nApps and tools: Canva Free does 90% of what Canva Pro does. Google Docs replaces Microsoft 365. Notion free tier is generous.\n\nBooks and audiobooks: Your library card gives free access to Libby (ebooks), Hoopla (audiobooks), and often Kanopy (movies). This alone can replace $20+/month in subscriptions.\n\nThe free tier isn't always worse. Sometimes it's just... less convenient. And \"less convenient\" might be worth $120/year to you."
+      },
+      "cards": [
+        {
+          "title": { "en": "Library apps are free gold" },
+          "body": { "en": "Libby (ebooks), Hoopla (audiobooks + music + movies), Kanopy (films). All free with your library card. This replaces $20+/month." }
+        },
+        {
+          "title": { "en": "Share family plans" },
+          "body": { "en": "Most streaming and music services offer family plans for 2-6 people. Split the cost with family or friends — everyone saves." }
+        },
+        {
+          "title": { "en": "Clean before you pay for storage" },
+          "body": { "en": "Before paying for iCloud or Google storage, delete duplicate photos, old screenshots, and large videos. You might not need the upgrade." }
+        }
+      ],
+      "bridge": {
+        "en": "If you do keep a subscription, here's how to pay less for it..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>FREE ALTERNATIVES</text><g transform='translate(25,42)'><g><rect width='140' height='38' rx='6' fill='#16a34a' opacity='0.08'/><text x='10' y='16' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700'>Music</text><text x='10' y='30' fill='#6b7280' font-size='7' font-family='sans-serif'>Spotify Free, Hoopla, SoundCloud</text></g><g transform='translate(150,0)'><rect width='140' height='38' rx='6' fill='#16a34a' opacity='0.08'/><text x='10' y='16' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700'>Streaming</text><text x='10' y='30' fill='#6b7280' font-size='7' font-family='sans-serif'>Tubi, Pluto TV, family plans</text></g><g transform='translate(0,44)'><rect width='140' height='38' rx='6' fill='#16a34a' opacity='0.06'/><text x='10' y='16' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700'>Storage</text><text x='10' y='30' fill='#6b7280' font-size='7' font-family='sans-serif'>Google 15GB, clean photos first</text></g><g transform='translate(150,44)'><rect width='140' height='38' rx='6' fill='#16a34a' opacity='0.06'/><text x='10' y='16' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700'>Tools</text><text x='10' y='30' fill='#6b7280' font-size='7' font-family='sans-serif'>Canva Free, Google Docs, Notion</text></g><g transform='translate(75,88)'><rect width='140' height='38' rx='6' fill='#16a34a' opacity='0.1' stroke='#16a34a' stroke-width='1.5'/><text x='10' y='16' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700'>Library card</text><text x='10' y='30' fill='#6b7280' font-size='7' font-family='sans-serif'>Libby, Hoopla, Kanopy = FREE</text></g></g><text x='170' y='185' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Less convenient\" might be worth $120/year to you.</text><text x='170' y='200' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Or it might not. That's YOUR call now.</text></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Annual vs. Monthly (and the Reminder Trick)"
+      },
+      "quote": {
+        "en": "Annual plans save money. But only if you'll actually use the service for 12 months."
+      },
+      "attribution": {
+        "en": "Subscription optimization"
+      },
+      "body": {
+        "en": "For subscriptions you decide to keep, you have one more decision: monthly or annual?\n\nAnnual plans are almost always cheaper -- typically 15-30% less than paying monthly. Spotify Premium is $11.99/month ($143.88/year) vs. $119.99/year if you pay upfront. That's $24 saved.\n\nBut there's a catch: you're locked in. If you pay annually for something you stop using in month 3, you just overpaid for 9 months of nothing. Only go annual for subscriptions firmly in your \"Love It\" category.\n\nAnd here's the habit that saves hundreds: the moment you start ANY free trial or subscription, set a calendar reminder for one day before it renews. Label it: \"Cancel [service name]? Renews tomorrow.\"\n\nThis takes 10 seconds. It gives Future You the chance to decide intentionally instead of paying by default. It's the single most effective anti-subscription-trap habit you can build."
+      },
+      "bridge": {
+        "en": "Let's put it all together..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>ANNUAL vs. MONTHLY + THE REMINDER TRICK</text><g transform='translate(35,48)'><g><rect width='125' height='55' rx='8' fill='#16a34a' opacity='0.08'/><text x='62' y='18' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>MONTHLY</text><text x='62' y='34' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>$11.99/mo = $143.88/yr</text><text x='62' y='48' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>flexible, cancel anytime</text></g><g transform='translate(140,0)'><rect width='125' height='55' rx='8' fill='#16a34a' opacity='0.12' stroke='#16a34a' stroke-width='1.5'/><text x='62' y='18' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>ANNUAL</text><text x='62' y='34' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>$119.99/yr (save $24)</text><text x='62' y='48' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>only for \"Love It\" subs</text></g></g><g transform='translate(35,120)'><rect width='270' height='60' rx='10' fill='#16a34a' opacity='0.1' stroke='#16a34a' stroke-width='1.5'/><text x='135' y='18' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE 10-SECOND HABIT</text><text x='135' y='34' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Start a trial or sub → set calendar reminder</text><text x='135' y='48' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Cancel [name]? Renews tomorrow.\"</text></g><text x='170' y='205' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Decide intentionally. Never pay by default.</text></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Decide What Deserves Your Money"
+      },
+      "quote": {
+        "en": "A subscription you chose is an investment. A subscription you forgot is a leak."
+      },
+      "attribution": {
+        "en": "A truth worth remembering"
+      },
+      "body": {
+        "en": "Here's what you can do right now, today:\n\nRun the audit. Check your phone settings and bank statements. List every subscription. Sort them: Love It, Meh, Forgot. Cancel the Forgots immediately. Pause the Mehs for one month. Set renewal reminders for everything that stays.\n\nThat process takes about 15 minutes. And it will probably save you $100-200 per year -- money that was quietly draining away while you weren't looking.\n\nBut this isn't just about saving money. It's about something bigger: deciding on purpose what gets your money every month. Not by default. Not because canceling is hard. Not because $4.99 sounds small. Because you looked at it, thought about it, and said \"yes, this is worth it\" -- or \"no, it's not.\"\n\nYou are someone who decides what deserves her money. Every month. On purpose. And that's a habit that compounds for life."
+      },
+      "bridge": {
+        "en": "You decide what deserves your money. Every month. On purpose."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#f0fdf4'/><g transform='translate(170,75)'><circle cx='0' cy='0' r='50' fill='#16a34a' opacity='0.06' stroke='#16a34a' stroke-width='1.5' stroke-dasharray='6,4'/><text x='0' y='-25' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>audit your subs</text><text x='0' y='-12' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>3-category sort</text><text x='0' y='1' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>cancel the forgots</text><text x='0' y='14' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>set reminders</text><text x='0' y='27' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>your toolkit</text><circle cx='0' cy='0' r='65' fill='none' stroke='#16a34a' stroke-width='2' opacity='0.4'/><text x='0' y='-72' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>INTENTIONAL SPENDING</text><g fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' opacity='0.7'><text x='-60' y='-30'>aware</text><text x='62' y='-25'>deliberate</text><text x='-58' y='30'>in control</text><text x='58' y='35'>no leaks</text><text x='0' y='58'>on purpose</text></g></g><text x='170' y='175' fill='#374151' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>Not by default. Not because it's hard to cancel.</text><text x='170' y='195' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>Because you decided it's worth it.</text><text x='170' y='218' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>15 minutes today saves $100-200 per year.</text></svg>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "slug": "deepfakes-your-playbook",
+  "title": {
+    "en": "Deepfakes Are Real -- Here's Your Playbook"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Deepfakes Are Real -- Here's Your Playbook"
+      },
+      "subheading": {
+        "en": "Someone can fake a photo of you. Here's exactly what to do about it."
+      },
+      "bridge": {
+        "en": "First, let's be clear about what we're dealing with..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,100)'><rect x='-40' y='-55' width='80' height='100' rx='10' fill='#f5f5f5' stroke='#d1d5db' stroke-width='1.5'/><rect x='-32' y='-45' width='64' height='60' rx='6' fill='#e5e7eb'/><circle cx='0' cy='-22' r='14' fill='#d1d5db'/><circle cx='0' cy='-22' r='14' fill='none' stroke='#dc2626' stroke-width='2' stroke-dasharray='4,3'/><path d='M-8,-28 L8,-16' stroke='#dc2626' stroke-width='2.5' stroke-linecap='round'/><path d='M8,-28 L-8,-16' stroke='#dc2626' stroke-width='2.5' stroke-linecap='round'/><g transform='translate(-28,22)'><rect width='56' height='14' rx='3' fill='#dc2626' opacity='0.15'/><text x='28' y='10' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>AI GENERATED</text></g></g><g transform='translate(170,165)'><path d='M-20,-12 C-10,-12 -8,-2 -8,-2 L0,12 L8,-2 C8,-2 10,-12 20,-12' fill='none' stroke='#dc2626' stroke-width='2.5' stroke-linecap='round'/><circle cx='-20' cy='-12' r='4' fill='#dc2626' opacity='0.2'/><circle cx='20' cy='-12' r='4' fill='#dc2626' opacity='0.2'/></g><g fill='#dc2626' opacity='0.15'><circle cx='55' cy='55' r='3'/><circle cx='285' cy='60' r='4'/><circle cx='50' cy='180' r='3'/><circle cx='290' cy='175' r='3'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "What Deepfakes Actually Are"
+      },
+      "quote": {
+        "en": "A deepfake is an AI-generated image or video that puts your face on someone else's body. It can be made in under a minute."
+      },
+      "attribution": {
+        "en": "AI safety researchers"
+      },
+      "body": {
+        "en": "A deepfake takes a real photo of your face and uses artificial intelligence to generate a fake image or video of you -- doing things you never did, in places you never were, wearing things you never wore.\n\nFive years ago this required expensive software and technical skill. Today, there are free apps and websites that can generate a convincing fake from a single social media photo in under 60 seconds. You don't need to upload anything. Someone just needs one clear photo of your face. That selfie you posted last Tuesday? That's enough."
+      },
+      "bridge": {
+        "en": "And the scale of this problem is exploding..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>HOW DEEPFAKES ARE MADE</text><g transform='translate(40,50)'><g><rect width='75' height='75' rx='8' fill='#e5e7eb'/><circle cx='37' cy='30' r='15' fill='#d1d5db'/><text x='37' y='60' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Your photo</text></g><g transform='translate(90,20)'><text x='0' y='20' fill='#dc2626' font-size='20' font-family='sans-serif'>+</text></g><g transform='translate(120,0)'><rect width='75' height='75' rx='8' fill='#dc2626' opacity='0.08'/><text x='37' y='30' fill='#dc2626' font-size='16' text-anchor='middle' font-family='sans-serif'>AI</text><text x='37' y='50' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Free app</text><text x='37' y='62' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>60 seconds</text></g><g transform='translate(210,20)'><text x='0' y='20' fill='#dc2626' font-size='20' font-family='sans-serif'>=</text></g><g transform='translate(235,0)'><rect width='75' height='75' rx='8' fill='#dc2626' opacity='0.12' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='37' cy='30' r='15' fill='#dc2626' opacity='0.2'/><path d='M29,24 L45,36' stroke='#dc2626' stroke-width='2'/><path d='M45,24 L29,36' stroke='#dc2626' stroke-width='2'/><text x='37' y='60' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>FAKE</text></g></g><g transform='translate(40,150)'><rect width='260' height='40' rx='6' fill='#dc2626' opacity='0.06'/><text x='130' y='16' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>All it takes: one clear photo of your face.</text><text x='130' y='32' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>That selfie from last Tuesday? That's enough.</text></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Numbers Are Staggering"
+      },
+      "quote": {
+        "en": "Reports of AI-generated child exploitation imagery to NCMEC jumped from 6,835 to 440,419 in six months. A 6,000% increase."
+      },
+      "attribution": {
+        "en": "National Center for Missing & Exploited Children, 2025"
+      },
+      "body": {
+        "en": "This isn't a hypothetical future problem. It's happening now, at scale.\n\n13% of sextortion victims in a recent Thorn study reported being targeted with an AI-generated deepfake nude -- an image that never existed, created from their social media photos. One in five teens has experienced some form of sextortion. And the tools are getting cheaper, faster, and more accessible every month.\n\nIn May 2025, President Trump signed the Take It Down Act -- the first federal law criminalizing the distribution of non-consensual explicit deepfakes. The law exists because the problem is that serious."
+      },
+      "bridge": {
+        "en": "Behind every statistic is a real person. Like Elliston..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE SCALE OF THE PROBLEM</text><g transform='translate(40,50)'><rect width='260' height='50' rx='8' fill='#dc2626' opacity='0.08'/><text x='15' y='20' fill='#dc2626' font-size='24' font-family='sans-serif' font-weight='700'>6,000%</text><text x='130' y='20' fill='#374151' font-size='9' font-family='sans-serif'>increase in AI-generated</text><text x='130' y='35' fill='#374151' font-size='9' font-family='sans-serif'>exploitation reports (NCMEC)</text></g><g transform='translate(40,115)'><g><rect width='120' height='45' rx='6' fill='#dc2626' opacity='0.06'/><text x='60' y='18' fill='#dc2626' font-size='18' text-anchor='middle' font-family='sans-serif' font-weight='700'>13%</text><text x='60' y='35' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>targeted with AI fakes</text></g><g transform='translate(140,0)'><rect width='120' height='45' rx='6' fill='#dc2626' opacity='0.06'/><text x='60' y='18' fill='#dc2626' font-size='18' text-anchor='middle' font-family='sans-serif' font-weight='700'>1 in 5</text><text x='60' y='35' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>teens face sextortion</text></g></g><g transform='translate(40,175)'><rect width='260' height='28' rx='4' fill='#16a34a' opacity='0.08'/><text x='130' y='18' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Take It Down Act (2025): first federal law criminalizing deepfake distribution</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Elliston's Story"
+      },
+      "quote": {
+        "en": "I was 14. A classmate made a deepfake nude of me. I didn't know where to turn or how to get it removed."
+      },
+      "attribution": {
+        "en": "Elliston Berry, deepfake victim and advocate"
+      },
+      "body": {
+        "en": "Elliston Berry was 14 years old when she discovered a classmate had taken her social media photos and used AI to create deepfake nude images of her. The images were shared on social media.\n\nShe didn't know what a deepfake was. She didn't know how to report it. She didn't know where to start getting the images taken down. She felt alone, ashamed, and confused -- even though she had done absolutely nothing wrong.\n\nElliston didn't stay silent. She became an advocate, helping create a training course so other teens know exactly what to do. Her message: this is not your fault, you are not alone, and there are specific steps you can take right now."
+      },
+      "bridge": {
+        "en": "So how do you even tell if something is a deepfake?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>A REAL STORY</text><g transform='translate(170,100)'><circle cx='0' cy='-20' r='28' fill='#dc2626' opacity='0.06'/><g transform='translate(-12,-32)'><circle cx='12' cy='8' r='8' fill='#dc2626' opacity='0.15'/><path d='M4,18 C4,14 8,10 12,10 C16,10 20,14 20,18' fill='#dc2626' opacity='0.1'/></g><text x='0' y='25' fill='#374151' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>Age 14</text><text x='0' y='42' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Classmate used AI on her photos</text><text x='0' y='56' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Didn't know what to do</text></g><g transform='translate(40,170)'><rect width='260' height='30' rx='6' fill='#dc2626' opacity='0.08'/><text x='130' y='12' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>\"This is not your fault.</text><text x='130' y='25' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>You are not alone.\"</text></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "How to Spot a Deepfake"
+      },
+      "quote": {
+        "en": "Deepfakes are getting better, but they're not perfect yet. If you know what to look for, you can catch them."
+      },
+      "attribution": {
+        "en": "Digital forensics researchers"
+      },
+      "body": {
+        "en": "Current deepfakes often have tells. Look for:\n\nFace and skin: Unnatural smoothness, blurring at the edges where the face meets the hair or background. Skin tone that doesn't match the neck or hands.\n\nEyes and mouth: Irregular blinking, teeth that look smudged or fused together, lips that don't sync perfectly with speech in videos.\n\nBackground: Warped lines behind the person, furniture or objects that bend unnaturally, inconsistent lighting or shadows.\n\nDetails: Earrings that don't match, weird fingers, jewelry that melts into skin, text or logos that look distorted.\n\nBut here's the hard truth: AI is improving fast. You may not always be able to tell. That's why knowing what to DO matters more than knowing how to spot them."
+      },
+      "bridge": {
+        "en": "If it happens to you or someone you know, here's the exact playbook..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>DEEPFAKE RED FLAGS</text><g transform='translate(40,45)'><g><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><circle cx='15' cy='19' r='8' fill='#dc2626' opacity='0.12'/><text x='15' y='22' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>!</text><text x='30' y='16' fill='#374151' font-size='8' font-family='sans-serif'>Blurry face</text><text x='30' y='28' fill='#374151' font-size='8' font-family='sans-serif'>edges</text></g><g transform='translate(135,0)'><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><circle cx='15' cy='19' r='8' fill='#dc2626' opacity='0.12'/><text x='15' y='22' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>!</text><text x='30' y='16' fill='#374151' font-size='8' font-family='sans-serif'>Mismatched</text><text x='30' y='28' fill='#374151' font-size='8' font-family='sans-serif'>skin tone</text></g><g transform='translate(0,48)'><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><circle cx='15' cy='19' r='8' fill='#dc2626' opacity='0.12'/><text x='15' y='22' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>!</text><text x='30' y='16' fill='#374151' font-size='8' font-family='sans-serif'>Smudged</text><text x='30' y='28' fill='#374151' font-size='8' font-family='sans-serif'>teeth/eyes</text></g><g transform='translate(135,48)'><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><circle cx='15' cy='19' r='8' fill='#dc2626' opacity='0.12'/><text x='15' y='22' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>!</text><text x='30' y='16' fill='#374151' font-size='8' font-family='sans-serif'>Warped</text><text x='30' y='28' fill='#374151' font-size='8' font-family='sans-serif'>background</text></g><g transform='translate(0,96)'><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><circle cx='15' cy='19' r='8' fill='#dc2626' opacity='0.12'/><text x='15' y='22' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>!</text><text x='30' y='16' fill='#374151' font-size='8' font-family='sans-serif'>Weird</text><text x='30' y='28' fill='#374151' font-size='8' font-family='sans-serif'>fingers</text></g><g transform='translate(135,96)'><rect width='125' height='38' rx='6' fill='#dc2626' opacity='0.06'/><circle cx='15' cy='19' r='8' fill='#dc2626' opacity='0.12'/><text x='15' y='22' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>!</text><text x='30' y='16' fill='#374151' font-size='8' font-family='sans-serif'>Distorted</text><text x='30' y='28' fill='#374151' font-size='8' font-family='sans-serif'>text/logos</text></g></g><text x='170' y='200' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>AI is improving fast -- knowing what to DO matters more than spotting fakes</text></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "If It Happens to You: The Playbook"
+      },
+      "quote": {
+        "en": "Don't panic. Don't engage. Don't delete evidence. Follow these steps in order."
+      },
+      "attribution": {
+        "en": "NCMEC and FBI guidance"
+      },
+      "body": {
+        "en": "If you discover a deepfake of yourself, here's exactly what to do:\n\n1. Screenshot everything. The image, the URL, the username of whoever posted or sent it. Timestamps matter. Save it all somewhere private.\n2. Do NOT engage with the person. Don't reply, don't threaten, don't negotiate. Any response gives them leverage.\n3. Report to Take It Down (takeitdown.ncmec.org). NCMEC's free service helps remove explicit images of minors from participating platforms. You don't need to share the image -- they use a hash.\n4. Tell a trusted adult. A parent, school counselor, or another adult you trust. You need someone in your corner.\n5. Report to your school. If the creator is a classmate, your school has a legal obligation to act.\n6. File a report with the FBI at ic3.gov or call the CyberTipline at 1-800-843-5678.\n\nYou did nothing wrong. The person who created it committed a crime."
+      },
+      "bridge": {
+        "en": "You also have the law on your side now..."
+      },
+      "cards": [
+        {
+          "title": { "en": "Screenshot everything" },
+          "body": { "en": "The image, URL, username, timestamps. Save privately. This is your evidence. Do not delete anything." }
+        },
+        {
+          "title": { "en": "Do NOT engage" },
+          "body": { "en": "Don't reply, threaten, or negotiate. Any response gives them leverage. Silence protects you." }
+        },
+        {
+          "title": { "en": "Report to Take It Down" },
+          "body": { "en": "takeitdown.ncmec.org -- NCMEC's free service to remove explicit images of minors. Uses a hash, not the image itself." }
+        },
+        {
+          "title": { "en": "Tell a trusted adult" },
+          "body": { "en": "Parent, counselor, teacher. You need someone in your corner. This is too big to handle alone." }
+        },
+        {
+          "title": { "en": "Report to school + FBI" },
+          "body": { "en": "School must act if a classmate is involved. FBI: ic3.gov or CyberTipline 1-800-843-5678." }
+        }
+      ],
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR ACTION PLAN</text><g transform='translate(40,45)'><g><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.08'/><circle cx='14' cy='12' r='9' fill='#dc2626' opacity='0.15'/><text x='14' y='16' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>1</text><text x='30' y='16' fill='#374151' font-size='9' font-family='sans-serif'>Screenshot everything</text></g><g transform='translate(0,30)'><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.08'/><circle cx='14' cy='12' r='9' fill='#dc2626' opacity='0.15'/><text x='14' y='16' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>2</text><text x='30' y='16' fill='#374151' font-size='9' font-family='sans-serif'>Do NOT engage with the person</text></g><g transform='translate(0,60)'><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.08'/><circle cx='14' cy='12' r='9' fill='#dc2626' opacity='0.15'/><text x='14' y='16' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>3</text><text x='30' y='16' fill='#374151' font-size='9' font-family='sans-serif'>Report to Take It Down (NCMEC)</text></g><g transform='translate(0,90)'><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.08'/><circle cx='14' cy='12' r='9' fill='#dc2626' opacity='0.15'/><text x='14' y='16' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>4</text><text x='30' y='16' fill='#374151' font-size='9' font-family='sans-serif'>Tell a trusted adult</text></g><g transform='translate(0,120)'><rect width='260' height='24' rx='5' fill='#dc2626' opacity='0.08'/><circle cx='14' cy='12' r='9' fill='#dc2626' opacity='0.15'/><text x='14' y='16' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>5</text><text x='30' y='16' fill='#374151' font-size='9' font-family='sans-serif'>Report to school + FBI (ic3.gov)</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Law Is on Your Side"
+      },
+      "quote": {
+        "en": "Creating or sharing a deepfake of a minor is a federal crime. Full stop."
+      },
+      "attribution": {
+        "en": "Take It Down Act, signed May 2025"
+      },
+      "body": {
+        "en": "Here's what the law says now:\n\nThe Take It Down Act (2025) makes it a federal crime to distribute non-consensual explicit imagery, including AI-generated deepfakes. Platforms are legally required to remove reported content within 48 hours.\n\nMany states have additional laws. Some specifically criminalize deepfake creation, not just distribution. Penalties include felony charges, sex offender registration, and prison time.\n\nFor minors, existing child exploitation laws also apply. Creating a deepfake nude of anyone under 18 falls under federal child sexual abuse material (CSAM) laws -- even if the image is AI-generated and no real photo was involved.\n\nThe person who creates it is the criminal. Not you."
+      },
+      "bridge": {
+        "en": "Prevention is power. Here's how to reduce your risk..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>LEGAL PROTECTIONS</text><g transform='translate(40,50)'><rect width='260' height='55' rx='8' fill='#16a34a' opacity='0.06' stroke='#16a34a' stroke-width='1.5'/><text x='130' y='18' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>Take It Down Act (2025)</text><text x='130' y='34' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Federal crime to distribute deepfakes</text><text x='130' y='48' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Platforms must remove within 48 hours</text></g><g transform='translate(40,120)'><g><rect width='120' height='45' rx='6' fill='#dc2626' opacity='0.06'/><text x='60' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>State Laws</text><text x='60' y='35' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Felony charges possible</text></g><g transform='translate(140,0)'><rect width='120' height='45' rx='6' fill='#dc2626' opacity='0.06'/><text x='60' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>CSAM Laws</text><text x='60' y='35' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Under-18 = federal crime</text></g></g><g transform='translate(40,180)'><rect width='260' height='25' rx='4' fill='#dc2626' opacity='0.06'/><text x='130' y='17' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>The creator is the criminal. Not you.</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Reduce Your Risk"
+      },
+      "quote": {
+        "en": "You shouldn't have to hide. But you can make yourself a harder target."
+      },
+      "attribution": {
+        "en": "Digital safety practice"
+      },
+      "body": {
+        "en": "You can't prevent deepfakes entirely -- someone only needs one photo. But you can reduce the supply of high-quality images:\n\n1. Lock your social media profiles to private. Public profiles are the #1 source for deepfake creators.\n2. Audit tagged photos. Untag yourself from photos you didn't post. Others' public accounts can expose your face.\n3. Think before posting clear face shots. Group photos, angled shots, and photos with sunglasses give AI less to work with.\n4. Disable \"Allow others to download\" on TikTok. This prevents easy saving of your videos.\n5. Reverse image search yourself occasionally. Google Images or TinEye can show if your photos appear where you didn't post them.\n\nNone of this is about shame or fear. It's about making informed choices about your digital footprint."
+      },
+      "bridge": {
+        "en": "What if it's not you, but someone you care about?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>REDUCE YOUR EXPOSURE</text><g transform='translate(40,45)'><g><rect width='260' height='28' rx='6' fill='#dc2626' opacity='0.06'/><rect x='8' y='6' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='19' fill='#374151' font-size='9' font-family='sans-serif'>Set all social profiles to private</text></g><g transform='translate(0,35)'><rect width='260' height='28' rx='6' fill='#dc2626' opacity='0.06'/><rect x='8' y='6' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='19' fill='#374151' font-size='9' font-family='sans-serif'>Untag yourself from others' public photos</text></g><g transform='translate(0,70)'><rect width='260' height='28' rx='6' fill='#dc2626' opacity='0.06'/><rect x='8' y='6' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='19' fill='#374151' font-size='9' font-family='sans-serif'>Be selective with clear face-forward shots</text></g><g transform='translate(0,105)'><rect width='260' height='28' rx='6' fill='#dc2626' opacity='0.06'/><rect x='8' y='6' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='19' fill='#374151' font-size='9' font-family='sans-serif'>Disable TikTok video downloads</text></g><g transform='translate(0,140)'><rect width='260' height='28' rx='6' fill='#dc2626' opacity='0.06'/><rect x='8' y='6' width='16' height='16' rx='3' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='34' y='19' fill='#374151' font-size='9' font-family='sans-serif'>Reverse image search yourself periodically</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "How to Support a Friend"
+      },
+      "quote": {
+        "en": "One in seven victims harmed themselves. Your response in that first moment matters more than you think."
+      },
+      "attribution": {
+        "en": "Thorn research, 2025"
+      },
+      "body": {
+        "en": "If a friend tells you they've been deepfaked, here's what they need from you:\n\nSay this: \"This is not your fault. I believe you. Let's figure out what to do.\" That's it. Those three sentences are more powerful than you realize.\n\nDo NOT: share or forward the image, even to show others how messed up it is. Every share makes removal harder and causes more harm.\n\nDo NOT: tell them to \"just ignore it.\" This minimizes real trauma.\n\nHelp them walk through the playbook: screenshot evidence, report to Take It Down, tell a trusted adult. Offer to sit with them while they do it. Sometimes the hardest part is making the first call.\n\nOne in seven sextortion victims harmed themselves. Being the friend who shows up could literally save someone's life."
+      },
+      "bridge": {
+        "en": "Remember this..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>WHAT TO SAY (AND NOT SAY)</text><g transform='translate(40,50)'><rect width='260' height='55' rx='8' fill='#16a34a' opacity='0.06' stroke='#16a34a' stroke-width='1.5'/><text x='130' y='18' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>SAY THIS:</text><text x='130' y='33' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>\"This is not your fault.\"</text><text x='130' y='47' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>\"I believe you. Let's figure this out.\"</text></g><g transform='translate(40,120)'><rect width='260' height='55' rx='8' fill='#dc2626' opacity='0.06' stroke='#dc2626' stroke-width='1.5'/><text x='130' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>NEVER DO THIS:</text><text x='130' y='33' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>Share or forward the image</text><text x='130' y='47' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>Say \"just ignore it\"</text></g><g transform='translate(40,188)'><rect width='260' height='22' rx='4' fill='#dc2626' opacity='0.06'/><text x='130' y='15' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Being the friend who shows up could save someone's life.</text></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Your Image Belongs to You"
+      },
+      "quote": {
+        "en": "A fake image doesn't change who you are. Not even a pixel of it."
+      },
+      "attribution": {
+        "en": "A truth no algorithm can fabricate"
+      },
+      "body": {
+        "en": "You now know what deepfakes are, how they're made, and how fast this problem is growing. You know how to spot the signs. You have a step-by-step playbook if it ever happens to you. You know the law is on your side. And you know how to show up for a friend.\n\nHere's what matters most: a deepfake is a lie someone told about you using technology. It doesn't change who you are. It doesn't define you. It doesn't diminish you. The shame belongs entirely to the person who created it.\n\nYour face, your body, your image -- they belong to you. No AI, no app, no person gets to take that from you. And now you have the knowledge to fight back."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,85)'><circle cx='0' cy='0' r='45' fill='#dc2626' opacity='0.04'/><circle cx='0' cy='0' r='32' fill='#dc2626' opacity='0.06'/><g transform='translate(-16,-20)'><path d='M16,0 C26,0 32,6 32,14 L32,17 C32,19 30,21 28,21 L4,21 C2,21 0,19 0,17 L0,14 C0,6 6,0 16,0Z' fill='none' stroke='#dc2626' stroke-width='2'/><rect x='4' y='21' width='24' height='18' rx='3' fill='#dc2626' opacity='0.1' stroke='#dc2626' stroke-width='2'/><path d='M16,27 L16,33' stroke='#dc2626' stroke-width='2' stroke-linecap='round'/><circle cx='16' cy='29' r='2.5' fill='#dc2626'/></g><g transform='translate(0,30)'><path d='M-20,0 C-15,-10 -5,-15 0,-15 C5,-15 15,-10 20,0' fill='none' stroke='#dc2626' stroke-width='2' stroke-linecap='round'/><path d='M-25,5 C-18,-8 -6,-18 0,-18 C6,-18 18,-8 25,5' fill='none' stroke='#dc2626' stroke-width='1.5' stroke-linecap='round' opacity='0.4'/></g></g><text x='170' y='165' fill='#374151' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>Your image belongs to you.</text><text x='170' y='185' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>No AI gets to take that.</text><text x='170' y='210' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>And now you have the knowledge to fight back.</text></svg>"
+      }
+    }
+  ]
+}

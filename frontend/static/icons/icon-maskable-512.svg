@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0f1012" rx="0"/>
+  <text x="256" y="228.352" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-weight="700" font-size="153.6" fill="#00993d">AI</text>
+  <text x="256" y="332.8" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-weight="600" font-size="92.16" fill="#e8e9eb">Note</text>
+</svg>

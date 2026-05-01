@@ -1,0 +1,108 @@
+{
+  "slug": "oci-setup-guide",
+  "title": { "en": "OCI Free Tier: From Zero to A1 ARM Instance" },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": { "en": "OCI Free Tier: From Zero to A1 ARM Instance" },
+      "subheading": { "en": "Oracle Cloud gives you 4 ARM cores and 24 GB RAM — forever free. Here's exactly how to set it up for programmatic access with Claude Code or any automation tool." },
+      "image": "/fun-facts/oci-setup-guide/slide-01.webp",
+      "bridge": { "en": "First, let's talk about why you need separate accounts — and what that means." }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": { "en": "One Person, One Account, One IP" },
+      "quote": { "en": "Oracle enforces strict account isolation. Each OCI account must belong to a different person, created from a different machine with a different IP address, and tied to a different credit card." },
+      "body": { "en": "Oracle's free tier is genuinely free — but they're serious about preventing abuse. Here's what each account needs:\n\n• A unique person's name and email address\n• A unique credit card (prepaid cards usually don't work)\n• A unique IP address at sign-up time (use different networks or a VPN)\n• A different browser or device for each registration\n\nIf Oracle detects duplicate accounts, they'll terminate all of them — including any running instances. Don't try to game this. If you need multiple accounts, they must genuinely belong to different people.\n\nThe credit card is only for identity verification — you won't be charged unless you explicitly upgrade to a paid account." },
+      "image": "/fun-facts/oci-setup-guide/slide-02.webp",
+      "stats": [
+        { "value": "1", "label": { "en": "Account per person" }, "color": "#f59e0b" },
+        { "value": "1", "label": { "en": "Credit card per account" }, "color": "#ef4444" },
+        { "value": "1", "label": { "en": "IP per registration" }, "color": "#3b82f6" }
+      ],
+      "bridge": { "en": "Got your unique identity ready? Let's create the account." }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": { "en": "Create Your OCI Account" },
+      "quote": { "en": "Sign up at cloud.oracle.com — pick your home region carefully, because free-tier resources are locked to it forever." },
+      "body": { "en": "Step-by-step account creation:\n\n1. Go to cloud.oracle.com and click 'Sign Up'\n2. Enter your name, email, and country\n3. Verify your email — check spam folders\n4. Set your cloud account name (this becomes your tenancy name)\n5. Choose your HOME REGION — this is permanent and cannot be changed\n6. Enter your address and phone number\n7. Add a credit card for verification ($1 temporary hold, refunded)\n8. Complete the CAPTCHA and agree to terms\n\nRegion tip: Pick a region close to your users. US regions (Ashburn, Phoenix) tend to have better A1 availability. Popular regions like London or Frankfurt often have capacity shortages.\n\nAfter sign-up, your account enters a provisioning period (usually 5-15 minutes). You'll receive an email when your tenancy is ready." },
+      "image": "/fun-facts/oci-setup-guide/slide-03.webp",
+      "cards": [
+        { "title": { "en": "Best Regions" }, "body": { "en": "US-Ashburn, US-Phoenix, US-Chicago — usually have A1 capacity" } },
+        { "title": { "en": "Avoid" }, "body": { "en": "EU-Frankfurt, UK-London — often out of A1 capacity for weeks" } },
+        { "title": { "en": "Permanent" }, "body": { "en": "Home region cannot be changed after account creation" } }
+      ],
+      "bridge": { "en": "Account ready? Now let's set up programmatic access." }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": { "en": "Generate Your API Signing Key" },
+      "quote": { "en": "OCI uses RSA key pairs to authenticate CLI and SDK requests — similar to SSH keys but specifically for the OCI API." },
+      "body": { "en": "Run these commands on the machine that will call the OCI API:\n\nmkdir -p ~/.oci\nopenssl genrsa -out ~/.oci/oci_api_key.pem 2048\nchmod 600 ~/.oci/oci_api_key.pem\nopenssl rsa -pubout -in ~/.oci/oci_api_key.pem -out ~/.oci/oci_api_key_public.pem\n\nNow upload the public key to OCI Console:\n\n1. Sign in at cloud.oracle.com\n2. Click your Profile icon (top right) → User Settings\n3. Under Resources, click 'API Keys'\n4. Click 'Add API Key'\n5. Select 'Paste a public key'\n6. Paste the contents of ~/.oci/oci_api_key_public.pem\n7. Click 'Add'\n\nOCI will display a Configuration File Preview — save this! It contains your tenancy OCID, user OCID, fingerprint, and region. You'll need all four for the CLI config.\n\nYou can have up to 3 API key pairs per user." },
+      "image": "/fun-facts/oci-setup-guide/slide-04.webp",
+      "bridge": { "en": "Key generated and uploaded — now let's configure the CLI." }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": { "en": "Configure the OCI CLI" },
+      "quote": { "en": "The ~/.oci/config file tells the CLI who you are and how to authenticate. It's four IDs and a key path." },
+      "body": { "en": "Install the OCI CLI:\n\nbash -c \"$(curl -L https://raw.githubusercontent.com/oracle/oci-cli/master/scripts/install/install.sh)\"\n\nCreate ~/.oci/config with these five fields:\n\n[DEFAULT]\nuser=ocid1.user.oc1..aaaa...      # Your User OCID\nfingerprint=12:34:56:78:...        # Shown after API key upload\nkey_file=~/.oci/oci_api_key.pem    # Path to your private key\ntenancy=ocid1.tenancy.oc1..aaaa... # Your Tenancy OCID\nregion=us-ashburn-1                # Your home region\n\nWhere to find each value:\n• User OCID: Profile → User Settings → copy OCID\n• Tenancy OCID: Profile → Tenancy → copy OCID\n• Fingerprint: Shown when you uploaded the API key\n• Region: Your home region identifier\n\nTest it:\n\noci iam user get --user-id <your-user-ocid>\n\nIf you manage multiple tenancies, add named profiles:\n\n[carolxuus]\nuser=ocid1.user.oc1..different...\ntenancy=ocid1.tenancy.oc1..different...\nregion=us-ashburn-1\nfingerprint=aa:bb:cc:...\nkey_file=~/.oci/oci_api_key.pem\n\nUse with: oci --profile carolxuus iam user get ..." },
+      "image": "/fun-facts/oci-setup-guide/slide-05.webp",
+      "bridge": { "en": "CLI is talking to OCI. Now we need SSH keys for the actual instances." }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": { "en": "SSH Keys + Network Setup" },
+      "quote": { "en": "SSH keys let you log into instances. The network (VCN) gives them internet access. Both must exist before you launch anything." },
+      "body": { "en": "Generate an SSH key pair:\n\nssh-keygen -t ed25519 -f ~/.ssh/oci_a1 -C \"oci-a1-instance\"\n\nThis creates ~/.ssh/oci_a1 (private) and ~/.ssh/oci_a1.pub (public). You'll paste the public key when creating the instance.\n\nFor the network, use the VCN Wizard (easiest):\n\n1. Navigation menu → Networking → Virtual Cloud Networks\n2. Click 'Start VCN Wizard' → 'Create VCN with Internet Connectivity'\n3. Name it (e.g., 'a1-free-vcn'), accept defaults\n4. Click 'Create' — this builds the VCN, subnets, internet gateway, NAT gateway, and route tables in one step\n\nOr via CLI:\n\noci network vcn create --compartment-id $C --cidr-block \"10.0.0.0/16\" --display-name \"my-vcn\"\noci network internet-gateway create --compartment-id $C --vcn-id $VCN --is-enabled true\noci network subnet create --compartment-id $C --vcn-id $VCN --cidr-block \"10.0.1.0/24\"\n\nMake sure your security list allows SSH (port 22) ingress from 0.0.0.0/0 — the wizard does this by default." },
+      "image": "/fun-facts/oci-setup-guide/slide-06.webp",
+      "bridge": { "en": "Infrastructure ready — time to launch the actual instance." }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": { "en": "Launch Your A1 Flex Instance" },
+      "quote": { "en": "The A1 Flex shape gives you up to 4 OCPUs and 24 GB RAM on the Always Free tier — enough to run serious workloads." },
+      "body": { "en": "Via OCI Console:\n\n1. Navigation menu → Compute → Instances → Create Instance\n2. Name: whatever you want (e.g., 'agentic-a1')\n3. Image: Oracle Linux or Ubuntu (both work great)\n4. Shape: Change shape → Ampere → VM.Standard.A1.Flex\n5. OCPUs: 4, Memory: 24 GB (maximum free tier)\n6. Networking: Select your VCN and public subnet\n7. Add SSH key: Paste your ~/.ssh/oci_a1.pub\n8. Click 'Create'\n\nVia CLI:\n\noci compute instance launch \\\n  --compartment-id $C \\\n  --availability-domain \"$AD\" \\\n  --shape \"VM.Standard.A1.Flex\" \\\n  --shape-config '{\"ocpus\": 4, \"memoryInGBs\": 24}' \\\n  --display-name \"my-a1\" \\\n  --image-id $IMAGE_ID \\\n  --subnet-id $SUBNET_ID \\\n  --assign-public-ip true \\\n  --ssh-authorized-keys-file ~/.ssh/oci_a1.pub\n\nOut of Capacity? A1 instances are popular. If you get 'Out of host capacity':\n• Try a different availability domain (there are usually 3)\n• Try a smaller config (2 OCPUs / 12 GB) then resize later\n• Retry at off-peak hours (early morning UTC)\n• Use github.com/hitrov/oci-arm-host-capacity to auto-retry" },
+      "image": "/fun-facts/oci-setup-guide/slide-07.webp",
+      "stats": [
+        { "value": "4", "label": { "en": "ARM OCPUs" }, "color": "#10b981" },
+        { "value": "24 GB", "label": { "en": "RAM" }, "color": "#6366f1" },
+        { "value": "$0", "label": { "en": "Forever" }, "color": "#f59e0b" }
+      ],
+      "bridge": { "en": "Instance running? Let's connect and verify everything works." }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": { "en": "Connect & Store Your Credentials" },
+      "quote": { "en": "SSH in, verify the instance, then store all your OCIDs and keys somewhere safe — you'll need them for automation." },
+      "body": { "en": "Connect to your instance:\n\nssh -i ~/.ssh/oci_a1 -o IdentitiesOnly=yes opc@<public-ip>\n\nDefault user is 'opc' for Oracle Linux, 'ubuntu' for Ubuntu images.\n\nWhat to store for automation (Claude Code, scripts, CI/CD):\n\n• Tenancy OCID — identifies your cloud account\n• User OCID — identifies the API user\n• Fingerprint — identifies which API key to use\n• Region — your home region\n• API private key — the PEM file (keep secure!)\n• SSH private key — for instance access\n• Instance OCID — identifies your specific instance\n• Compartment OCID — where your resources live\n• VCN/Subnet OCIDs — network identifiers\n• Public IP — your instance's address\n\nPro tip: Store these in AWS SSM Parameter Store, HashiCorp Vault, or a secrets manager — not in plain text files or git repos. Our setup uses AWS SSM as the single source of truth for all OCI credentials.\n\nFor Claude Code agentic loops, the OCI CLI config at ~/.oci/config plus the SSH key are all you need. Claude can then run oci compute commands to manage instances programmatically." },
+      "image": "/fun-facts/oci-setup-guide/slide-08.webp",
+      "bridge": { "en": "One last thing — the complete reference card." }
+    },
+    {
+      "id": 9,
+      "type": "summary",
+      "heading": { "en": "Quick Reference Card" },
+      "body": { "en": "Everything you need to go from zero to a running A1 instance, in order." },
+      "image": "/fun-facts/oci-setup-guide/slide-09.webp",
+      "cards": [
+        { "title": { "en": "1. Account" }, "body": { "en": "cloud.oracle.com → unique person, card, IP per account" } },
+        { "title": { "en": "2. API Key" }, "body": { "en": "openssl genrsa → upload public key → get fingerprint" } },
+        { "title": { "en": "3. CLI Config" }, "body": { "en": "~/.oci/config with tenancy, user, fingerprint, region, key_file" } },
+        { "title": { "en": "4. SSH Key" }, "body": { "en": "ssh-keygen -t ed25519 → paste .pub at instance launch" } },
+        { "title": { "en": "5. Network" }, "body": { "en": "VCN Wizard → creates VCN, subnet, gateway in one click" } },
+        { "title": { "en": "6. Launch" }, "body": { "en": "VM.Standard.A1.Flex → 4 OCPUs, 24 GB RAM → $0 forever" } }
+      ]
+    }
+  ]
+}

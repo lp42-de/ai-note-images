@@ -1,0 +1,122 @@
+{
+  "slug": "romeo-and-juliet",
+  "title": {
+    "en": "Romeo and Juliet",
+    "zh": "罗密欧与朱丽叶",
+    "es": "Romeo y Julieta"
+  },
+  "author": "William Shakespeare",
+  "coverImage": "/classic/romeo-and-juliet/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Star-Crossed",
+        "zh": "命中注定",
+        "es": "Destinos cruzados"
+      },
+      "coverImage": "/classic/romeo-and-juliet/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/romeo-and-juliet/art/ch1-s1.webp",
+          "text": {
+            "en": "Two families in Verona HATE each other. Montagues vs Capulets. Nobody even remembers why anymore. Into this mess walks Romeo — a hopeless romantic who falls in love every other Tuesday — and Juliet, who is literally thirteen and already smarter than every adult around her.",
+            "zh": "维罗纳两个家族永不为尊永不拉倒。蒙太古对凯普莱特。没人记得为什么了。在这团乱麻中登场的是罗密欧——一个每隔一天就爱上一个人的无可救药的浪漫主义者——和朱丽叶，才十三岁就已经比身边所有大人都聪明。",
+            "es": "Dos familias en Verona se ODIAN. Montescos vs Capuletos. Nadie recuerda por qué. En este desastre aparece Romeo — un romántico sin remedio que se enamora cada martes — y Julieta, que tiene literalmente trece años y ya es más inteligente que todos los adultos a su alrededor."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/romeo-and-juliet/art/ch1-s2.webp",
+          "text": {
+            "en": "They meet at a party. Eyes across the room. And Shakespeare writes the most perfect first meeting in history — they speak in a shared sonnet, trading lines back and forth like a dance. By the time their lips meet, you’re already gone. These two are DOOMED and you don’t care.",
+            "zh": "他们在一个派对上相遇。四目相对。莎士比亚写了史上最完美的初次相遇——他们交替说着一首十四行诗，像跳舞一样。等他们的唇碰在一起时，你已经完全陷进去了。这两个人注定没有好下场，但你根本不在乎。",
+            "es": "Se conocen en una fiesta. Miradas cruzadas. Y Shakespeare escribe el primer encuentro más perfecto de la historia — hablan en un soneto compartido, intercambiando versos como un baile. Cuando sus labios se encuentran, ya estás perdido. Estos dos están CONDENADOS y no te importa."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/romeo-and-juliet/art/ch1-s3.webp",
+          "text": {
+            "en": "The balcony scene. ‘But soft, what light through yonder window breaks?’ Romeo is hiding in her garden like an absolute fool and Juliet is talking to the stars about him without knowing he’s there. It’s the most romantic scene ever written and it’s been copied a million times and nobody has EVER done it better.",
+            "zh": "阳台上的那场戏。罗密欧像个傻瓜一样藏在她的花园里，朱丽叶对着星星说着他的名字却不知道他就在下面。这是有史以来最浪漫的场景，被模仿了无数次，但没人超越。",
+            "es": "La escena del balcón. Romeo se esconde en su jardín como un tonto absoluto y Julieta le habla a las estrellas sobre él sin saber que está ahí. Es la escena más romántica jamás escrita y ha sido copiada un millón de veces y nadie lo ha hecho MEJOR."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Secret Wedding",
+        "zh": "秘密婚礼",
+        "es": "La boda secreta"
+      },
+      "coverImage": "/classic/romeo-and-juliet/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/romeo-and-juliet/art/ch2-s1.webp",
+          "text": {
+            "en": "They get married in SECRET the next day. Friar Lawrence agrees because he thinks it’ll end the family feud. (Narrator: it does not end the family feud.) These two have known each other for approximately 24 hours. It is absolutely insane and absolutely perfect.",
+            "zh": "第二天他们就秘密结婚了。劳伦斯神父同意了因为他觉得这能结束家族世仇。（旁白：没有结束。）他们认识大约二十四小时。完全疯狂，完全完美。",
+            "es": "Se casan en SECRETO al día siguiente. Fray Lorenzo acepta porque cree que terminará la enemistad familiar. (Narrador: no termina la enemistad.) Se conocen hace aproximadamente 24 horas. Es absolutamente una locura y absolutamente perfecto."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/romeo-and-juliet/art/ch2-s2.webp",
+          "text": {
+            "en": "Then everything goes wrong FAST. Romeo’s friend Mercutio gets killed by Juliet’s cousin Tybalt. Romeo kills Tybalt in revenge. He’s banished from Verona. One day married, the next day exiled. The speed at which joy turns to horror is what makes Shakespeare a genius.",
+            "zh": "然后一切迅速崩盘。罗密欧的朋友茂库西奥被朱丽叶的表哥提伯尔特杀了。罗密欧为复仇杀了提伯尔特。被放逐出维罗纳。前一天结婚，第二天流放。喜悲转换的速度说明了莎士比亚为什么是天才。",
+            "es": "Entonces todo se tuerce RÁPIDO. Mercucio, amigo de Romeo, es asesinado por Tybalt, primo de Julieta. Romeo mata a Tybalt en venganza. Lo destierran de Verona. Un día casado, al siguiente exiliado. La velocidad con que la alegría se convierte en horror es lo que hace a Shakespeare un genio."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/romeo-and-juliet/art/ch2-s3.webp",
+          "text": {
+            "en": "Juliet’s parents try to force her to marry someone else. She takes a potion that makes her appear dead. The plan is Romeo will come rescue her from the tomb. But the message never reaches him. He thinks she’s really dead. He buys poison. He goes to her tomb. He drinks it beside her body.",
+            "zh": "朱丽叶的父母要强迫她嫁给别人。她喝了一种让她看起来像死了的药。计划是罗密欧来坟墓救她。但信没有送到。他以为她真的死了。他买了毒药。去了她的坟墓。在她身旁喝下了毒药。",
+            "es": "Los padres de Julieta intentan obligarla a casarse con otro. Ella toma una poción que la hace parecer muerta. El plan es que Romeo la rescate de la tumba. Pero el mensaje nunca le llega. Cree que realmente murió. Compra veneno. Va a su tumba. Lo bebe junto a su cuerpo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Tomb",
+        "zh": "坟墓",
+        "es": "La tumba"
+      },
+      "coverImage": "/classic/romeo-and-juliet/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/romeo-and-juliet/art/ch3-s1.webp",
+          "text": {
+            "en": "Juliet wakes up. She sees Romeo dead beside her. She takes his dagger and kills herself. They are fourteen and sixteen years old. Two children dead because the adults around them couldn’t stop hating each other. That’s the real tragedy. Not the love. The hate.",
+            "zh": "朱丽叶醒来了。她看到罗密欧死在身旁。她拿起他的匕首自尽了。他们一个十四岁一个十六岁。两个孩子死了，因为身边的大人停不下仗恨。这才是真正的悲剧。不是爱。是恨。",
+            "es": "Julieta despierta. Ve a Romeo muerto a su lado. Toma su daga y se mata. Tienen catorce y dieciséis años. Dos niños muertos porque los adultos a su alrededor no podían dejar de odiarse. Esa es la verdadera tragedia. No el amor. El odio."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/romeo-and-juliet/art/ch3-s2.webp",
+          "text": {
+            "en": "The families finally make peace — over the bodies of their children. Too late. Always too late. Shakespeare wrote this 430 years ago and it still makes people cry because it’s STILL happening. Everywhere. Every day. Kids paying for adults’ wars.",
+            "zh": "两个家族终于和解了——在他们孩子的尸体前。太迟了。总是太迟。莎士比亚430年前写的，今天依然让人落泪，因为这件事今天依然在发生。到处都是。每一天。孩子们在为大人的战争付代价。",
+            "es": "Las familias finalmente hacen las paces — sobre los cuerpos de sus hijos. Demasiado tarde. Siempre demasiado tarde. Shakespeare escribió esto hace 430 años y aún hace llorar a la gente porque SIGUE pasando. En todas partes. Cada día. Niños pagando por las guerras de los adultos."
+          }
+        }
+      ]
+    }
+  ]
+}

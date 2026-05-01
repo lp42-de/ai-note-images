@@ -1,0 +1,247 @@
+{
+  "slug": "lead-the-room-youre-in",
+  "title": {
+    "en": "Lead the Room You're In"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Lead the Room You're In"
+      },
+      "subheading": {
+        "en": "You don't need a title to run a meeting that actually matters."
+      },
+      "bridge": {
+        "en": "I once sat through a meeting so bad I wrote the entire periodic table from memory..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><defs><linearGradient id='lr-bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#fdf8f0'/><stop offset='100%' stop-color='#f5efe3'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#lr-bg)'/><g transform='translate(170,105)'><ellipse cx='0' cy='10' rx='55' ry='22' fill='none' stroke='#1e3a5f' stroke-width='2'/><ellipse cx='0' cy='10' rx='55' ry='22' fill='#1e3a5f' opacity='0.04'/><circle cx='-45' cy='-15' r='7' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.5'/><circle cx='-20' cy='-28' r='7' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.5'/><circle cx='20' cy='-28' r='7' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.5'/><circle cx='45' cy='-15' r='7' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.5'/><circle cx='0' cy='40' r='9' fill='none' stroke='#b45309' stroke-width='2.5'/><line x1='0' y1='49' x2='0' y2='60' stroke='#b45309' stroke-width='2'/><g fill='#b45309' opacity='0.4'><circle cx='-8' cy='-45' r='2'/><circle cx='8' cy='-45' r='2'/><circle cx='0' cy='-50' r='1.5'/></g></g><text x='170' y='200' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>lead from any seat</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why Most Meetings Fail"
+      },
+      "quote": {
+        "en": "Meetings are indispensable when you don't want to do anything."
+      },
+      "attribution": {
+        "en": "John Kenneth Galbraith"
+      },
+      "body": {
+        "en": "Think about the last meeting you sat through. Did it have a point? Did anything actually happen afterward? If you're honest, the answer is probably no.\n\nMost meetings fail for three reasons: no agenda, no time limit, and no follow-up. People show up, talk in circles, run over by twenty minutes, and leave without a single clear next step. The result? Everyone's time was wasted, and the same meeting happens again next week. You've seen this. You've felt the frustration. The good news is: fixing it isn't complicated. It just takes one person who's willing to lead."
+      },
+      "bridge": {
+        "en": "So what does a meeting that actually works look like?"
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='50' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.3'/><path d='M0,-50 A50,50 0 1,1 -35,35' fill='none' stroke='#b45309' stroke-width='3' stroke-linecap='round'/><line x1='0' y1='0' x2='0' y2='-40' stroke='#1e3a5f' stroke-width='1.5'/><line x1='0' y1='0' x2='30' y2='15' stroke='#b45309' stroke-width='1.5'/><circle cx='0' cy='0' r='3' fill='#1e3a5f'/><text x='55' y='5' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.7'>+20 min</text><text x='0' y='70' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>time wasted in circles</text></g></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Open, Discuss, Close"
+      },
+      "quote": {
+        "en": "Begin with the end in mind."
+      },
+      "attribution": {
+        "en": "Stephen Covey"
+      },
+      "body": {
+        "en": "Every good meeting has exactly three acts.\n\nOpen: state the purpose. One sentence. 'We're here to decide the theme for the spring fundraiser.' That sentence does more work than most people realize -- it tells everyone why they're in the room and what success looks like.\n\nDiscuss: work through the agenda. Keep it focused. If a side topic comes up, park it. 'Great point -- let's add that to next week.'\n\nClose: summarize decisions and assign action items. 'Maya is booking the venue by Friday. Jordan is drafting the flyer by Monday.' If you close without clear next steps, the meeting didn't count."
+      },
+      "bridge": {
+        "en": "But a good structure needs a good agenda to fill it..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,40)'><rect x='-130' y='10' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.9'/><text x='-90' y='32' text-anchor='middle' font-size='11' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>OPEN</text><text x='-90' y='47' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>state purpose</text><rect x='-40' y='10' width='80' height='50' rx='8' fill='#b45309' opacity='0.9'/><text x='0' y='32' text-anchor='middle' font-size='11' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>DISCUSS</text><text x='0' y='47' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>work agenda</text><rect x='50' y='10' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.9'/><text x='90' y='32' text-anchor='middle' font-size='11' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>CLOSE</text><text x='90' y='47' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>action items</text><line x1='-50' y1='35' x2='-40' y2='35' stroke='#b45309' stroke-width='2' stroke-linecap='round'/><line x1='40' y1='35' x2='50' y2='35' stroke='#b45309' stroke-width='2' stroke-linecap='round'/></g><g transform='translate(170,130)'><rect x='-110' y='0' width='220' height='45' rx='8' fill='#1e3a5f' opacity='0.06'/><text x='-100' y='16' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.7'>\"We're here to decide...\"</text><text x='-100' y='28' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.7'>\"Let's park that for next week.\"</text><text x='-100' y='40' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.7'>\"Maya books venue by Friday.\"</text></g></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Write an Agenda That Works"
+      },
+      "quote": {
+        "en": "Give me six hours to chop down a tree and I will spend the first four sharpening the axe."
+      },
+      "attribution": {
+        "en": "Abraham Lincoln"
+      },
+      "body": {
+        "en": "A real agenda is not a list of vague topics. It's a decision map.\n\nBad agenda: '1. Fundraiser. 2. Budget. 3. Other business.' Good agenda: '1. Vote on fundraiser theme (5 min). 2. Approve budget for supplies (10 min). 3. Assign booth coordinators (5 min).'\n\nSee the difference? Each item has a verb (vote, approve, assign) and a time box. The verb tells people what they need to do. The time box tells them how long it will take. Send the agenda before the meeting. People who know what's coming are more prepared and less anxious."
+      },
+      "bridge": {
+        "en": "Speaking of time boxes -- let's talk about why they matter so much..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,55)'><rect x='-100' y='0' width='200' height='110' rx='10' fill='#1e3a5f' opacity='0.06'/><rect x='-90' y='10' width='180' height='28' rx='5' fill='#b45309' opacity='0.15'/><text x='-80' y='28' font-size='8' fill='#b45309' font-family='Georgia' font-weight='bold'>1. Vote on theme</text><text x='70' y='28' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>5 min</text><rect x='-90' y='44' width='180' height='28' rx='5' fill='#1e3a5f' opacity='0.1'/><text x='-80' y='62' font-size='8' fill='#1e3a5f' font-family='Georgia'>2. Approve budget</text><text x='66' y='62' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>10 min</text><rect x='-90' y='78' width='180' height='28' rx='5' fill='#1e3a5f' opacity='0.1'/><text x='-80' y='96' font-size='8' fill='#1e3a5f' font-family='Georgia'>3. Assign booths</text><text x='70' y='96' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>5 min</text></g><text x='170' y='195' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>verb + time box = clarity</text></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Power of the Time Box"
+      },
+      "quote": {
+        "en": "Work expands to fill the time available."
+      },
+      "attribution": {
+        "en": "Parkinson's Law"
+      },
+      "body": {
+        "en": "Without a time limit, every discussion expands until someone's stomach growls loud enough to end it. That's not a strategy.\n\nTime-boxing means giving each agenda item a set number of minutes. When the time is up, you make a decision or table it. 'We have two minutes left on this. Can we decide now, or should we continue next meeting?'\n\nThis feels uncomfortable at first. You might worry about cutting people off. But here's what actually happens: people get more focused. They stop circling. They say what matters. A 20-minute meeting with time boxes accomplishes more than an hour without them."
+      },
+      "bridge": {
+        "en": "Time-boxing keeps the train on the tracks. But who's driving it?"
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,95)'><rect x='-100' y='-35' width='60' height='70' rx='6' fill='#b45309' opacity='0.2'/><text x='-70' y='-5' text-anchor='middle' font-size='18' fill='#b45309' font-family='Georgia' font-weight='bold'>5</text><text x='-70' y='15' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>min</text><rect x='-30' y='-35' width='60' height='70' rx='6' fill='#b45309' opacity='0.3'/><text x='0' y='-5' text-anchor='middle' font-size='18' fill='#b45309' font-family='Georgia' font-weight='bold'>10</text><text x='0' y='15' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>min</text><rect x='40' y='-35' width='60' height='70' rx='6' fill='#b45309' opacity='0.2'/><text x='70' y='-5' text-anchor='middle' font-size='18' fill='#b45309' font-family='Georgia' font-weight='bold'>5</text><text x='70' y='15' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>min</text><line x1='-100' y1='40' x2='100' y2='40' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/><text x='0' y='55' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>20 min total = more than enough</text></g></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Facilitate, Don't Dominate"
+      },
+      "quote": {
+        "en": "A leader is best when people barely know he exists."
+      },
+      "attribution": {
+        "en": "Lao Tzu"
+      },
+      "body": {
+        "en": "The best meeting leaders talk the least. That sounds backward, but it's true.\n\nYour job as facilitator is not to have the best ideas. It's to draw out everyone else's ideas. Ask questions: 'What do you think?' Direct traffic: 'We haven't heard from this side of the table yet.' Summarize: 'So it sounds like we're leaning toward option B -- does everyone agree?'\n\nWhen you facilitate well, people leave the meeting feeling heard. They feel like they contributed. And they'll show up next time actually wanting to be there. That's the difference between running a meeting and leading one."
+      },
+      "bridge": {
+        "en": "But what about the people who never speak up?"
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,95)'><circle cx='0' cy='0' r='45' fill='none' stroke='#1e3a5f' stroke-width='1' opacity='0.2'/><circle cx='0' cy='-45' r='8' fill='none' stroke='#b45309' stroke-width='2'/><circle cx='39' cy='22' r='8' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.5'/><circle cx='-39' cy='22' r='8' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.5'/><circle cx='22' cy='39' r='8' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.5'/><circle cx='-22' cy='39' r='8' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.5'/><path d='M0,-37 Q20,-10 39,14' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.5'/><path d='M0,-37 Q-20,-10 -39,14' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.5'/><path d='M0,-37 Q10,5 22,31' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.5'/><path d='M0,-37 Q-10,5 -22,31' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.5'/><text x='0' y='-55' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>facilitator</text></g></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Drawing Out Quiet Voices"
+      },
+      "quote": {
+        "en": "The quietest people have the loudest minds."
+      },
+      "attribution": {
+        "en": "Stephen Hawking"
+      },
+      "body": {
+        "en": "In every group, some people need an invitation to speak. Not because they have nothing to say -- usually the opposite.\n\nTry these: 'I'd love to hear from someone who hasn't spoken yet.' Or go around the table: 'Let's do a quick round -- everyone share one thought in 30 seconds.' Or use a written prompt: 'Take one minute to write your top idea on a sticky note, then we'll share.'\n\nThe round-robin and the sticky note trick work because they remove the social cost of jumping in. Quiet people don't need encouragement to think. They need a safe moment to share what they're already thinking."
+      },
+      "bridge": {
+        "en": "Quiet voices are one challenge. But what about the voice that won't stop?"
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "The Round-Robin"
+          },
+          "body": {
+            "en": "Go around the table. Each person gets 30 seconds. No interruptions. This equalizes airtime and gives quiet people a guaranteed slot."
+          }
+        },
+        {
+          "title": {
+            "en": "The Sticky Note"
+          },
+          "body": {
+            "en": "Everyone writes their idea silently, then shares. This removes the pressure of thinking on the spot and levels the playing field for introverts."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><circle cx='-60' cy='0' r='10' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.3'/><circle cx='-20' cy='-20' r='10' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.3'/><circle cx='20' cy='-20' r='10' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.3'/><circle cx='60' cy='0' r='10' fill='none' stroke='#b45309' stroke-width='2'/><g opacity='0.4'><path d='M-55,-8 L-55,-18' stroke='#1e3a5f' stroke-width='1' stroke-linecap='round'/><path d='M-15,-28 L-15,-38' stroke='#1e3a5f' stroke-width='1' stroke-linecap='round'/><path d='M25,-28 L25,-38' stroke='#1e3a5f' stroke-width='1' stroke-linecap='round'/></g><path d='M60,-8 L60,-22' stroke='#b45309' stroke-width='2' stroke-linecap='round'/><circle cx='60' cy='-26' r='3' fill='#b45309' opacity='0.4'/><circle cx='56' cy='-30' r='2' fill='#b45309' opacity='0.3'/><circle cx='64' cy='-30' r='2' fill='#b45309' opacity='0.3'/><text x='60' y='25' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>invited</text><text x='0' y='55' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>every voice matters</text></g></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Person Who Won't Stop Talking"
+      },
+      "quote": {
+        "en": "Tact is the ability to tell someone to go to hell in such a way that they look forward to the trip."
+      },
+      "attribution": {
+        "en": "Winston Churchill"
+      },
+      "body": {
+        "en": "Every meeting has one. The person who answers every question, tells a story for every point, and somehow turns a budget discussion into their vacation recap.\n\nYou don't need to be rude. You need to be clear. Try: 'Great point -- let me make sure we hear from others too.' Or: 'I want to respect everyone's time. Let's move to the next item.' Or the strongest move: 'Can you hold that thought? I want to come back to it if we have time at the end.'\n\nThe secret is that you're not shutting them down. You're opening the floor up. Most over-talkers don't realize they're doing it, and a gentle redirect is a kindness to everyone -- including them."
+      },
+      "bridge": {
+        "en": "Now that everyone's been heard, how do you actually decide things?"
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='-40' cy='0' r='12' fill='none' stroke='#b45309' stroke-width='2'/><g stroke='#b45309' stroke-width='1.2' opacity='0.5'><line x1='-28' y1='-5' x2='-15' y2='-10'/><line x1='-28' y1='0' x2='-10' y2='0'/><line x1='-28' y1='5' x2='-15' y2='10'/><line x1='-28' y1='-2' x2='-8' y2='-8'/><line x1='-28' y1='3' x2='-8' y2='8'/></g><circle cx='40' cy='-15' r='8' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.4'/><circle cx='40' cy='15' r='8' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.4'/><circle cx='60' cy='0' r='8' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.4'/><path d='M-12,0 L20,0' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='4,3' opacity='0.4'/><text x='-12' y='3' font-size='10' fill='#b45309' font-family='Georgia' opacity='0.6'>|</text><text x='0' y='50' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>redirect with respect</text></g></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Consensus vs. Voting"
+      },
+      "quote": {
+        "en": "Consensus is not the same as unanimity."
+      },
+      "attribution": {
+        "en": "leadership principle"
+      },
+      "body": {
+        "en": "Sometimes you need everyone to agree. Sometimes you just need to move.\n\nConsensus works for big decisions: 'Can everyone live with this?' It doesn't mean everyone loves it. It means nobody will block it. This takes longer but builds stronger commitment.\n\nVoting works for fast decisions: 'All in favor of the blue theme? Okay, blue wins.' Quick, clear, done.\n\nThe facilitator's job is knowing which tool to use. Ask yourself: will this decision affect everyone for a long time? Go for consensus. Is it a low-stakes choice between two decent options? Vote and move on. The worst thing you can do is use the wrong tool -- voting on something people feel deeply about, or seeking consensus on what color napkins to buy."
+      },
+      "bridge": {
+        "en": "Great -- the decision is made. But the meeting isn't over yet..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,55)'><rect x='-120' y='0' width='110' height='65' rx='10' fill='#1e3a5f' opacity='0.08'/><text x='-65' y='22' text-anchor='middle' font-size='10' fill='#1e3a5f' font-family='Georgia' font-weight='bold'>Consensus</text><text x='-65' y='38' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>\"Can everyone</text><text x='-65' y='50' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>live with this?\"</text><rect x='10' y='0' width='110' height='65' rx='10' fill='#b45309' opacity='0.12'/><text x='65' y='22' text-anchor='middle' font-size='10' fill='#b45309' font-family='Georgia' font-weight='bold'>Voting</text><text x='65' y='38' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>\"All in favor?</text><text x='65' y='50' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>Blue wins.\"</text></g><g transform='translate(170,150)'><text x='-60' y='0' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>big decisions</text><line x1='-20' y1='-3' x2='20' y2='-3' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/><text x='30' y='0' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>fast decisions</text></g></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "The Follow-Up Is the Meeting"
+      },
+      "quote": {
+        "en": "A meeting without follow-up is a meeting that never happened."
+      },
+      "attribution": {
+        "en": "Patrick Lencioni"
+      },
+      "body": {
+        "en": "The most important part of any meeting happens after it ends. Within 24 hours, send a summary: what was decided, what needs to happen, and who owns each action item.\n\nThree sentences is enough: 'We decided on the blue theme. Maya is booking the venue by Friday. Jordan is designing the flyer by Monday.' That's it. No long recap. No formal minutes. Just decisions and owners.\n\nThe person who sends the follow-up controls the narrative. They make sure things actually happen. And here's the thing -- nobody will fight you for that job. It's invisible leadership, and it's the most powerful kind.\n\nThis week's challenge: volunteer to run your next club meeting or group project check-in. Use the Open-Discuss-Close structure. Send the follow-up. Watch what happens."
+      },
+      "bridge": {
+        "en": "The room is yours. Go lead it."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "This Week's Challenge"
+          },
+          "body": {
+            "en": "Volunteer to facilitate your next group meeting. Write a three-item agenda with verbs and time boxes. Send the follow-up within 24 hours."
+          }
+        },
+        {
+          "title": {
+            "en": "Follow-Up Template"
+          },
+          "body": {
+            "en": "Three lines: 1) What we decided. 2) Who is doing what. 3) When it's due. Send it to everyone within 24 hours."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Leadership Identity"
+          },
+          "body": {
+            "en": "You don't need a title. You need a willingness to keep the group on track, make sure every voice is heard, and follow through. That's leadership."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,80)'><rect x='-70' y='-30' width='140' height='90' rx='10' fill='#1e3a5f' opacity='0.06'/><rect x='-60' y='-20' width='120' height='20' rx='4' fill='#b45309' opacity='0.15'/><circle cx='-48' cy='-10' r='4' fill='#b45309' opacity='0.5'/><text x='-38' y='-6' font-size='7' fill='#1e3a5f' font-family='Georgia'>Blue theme decided</text><rect x='-60' y='5' width='120' height='20' rx='4' fill='#1e3a5f' opacity='0.08'/><circle cx='-48' cy='15' r='4' fill='#1e3a5f' opacity='0.3'/><text x='-38' y='19' font-size='7' fill='#1e3a5f' font-family='Georgia'>Maya: venue by Fri</text><rect x='-60' y='30' width='120' height='20' rx='4' fill='#1e3a5f' opacity='0.08'/><circle cx='-48' cy='40' r='4' fill='#1e3a5f' opacity='0.3'/><text x='-38' y='44' font-size='7' fill='#1e3a5f' font-family='Georgia'>Jordan: flyer by Mon</text></g><text x='170' y='195' text-anchor='middle' font-size='8' fill='#b45309' font-family='Georgia' opacity='0.6'>decisions + owners = progress</text></svg>"
+    }
+  ]
+}

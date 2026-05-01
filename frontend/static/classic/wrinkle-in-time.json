@@ -1,0 +1,616 @@
+{
+  "slug": "wrinkle-in-time",
+  "title": {
+    "en": "A Wrinkle in Time",
+    "zh": "时间的皱纹",
+    "es": "Una arruga en el tiempo"
+  },
+  "author": "Madeleine L'Engle",
+  "coverImage": "/classic/wrinkle-in-time/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Dark and Stormy Night",
+        "zh": "风雨交加的夜晚",
+        "es": "La noche oscura y tormentosa"
+      },
+      "coverImage": "/classic/wrinkle-in-time/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wrinkle-in-time/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so picture this. It's the worst storm ever, wind screaming, trees bending sideways, and Meg Murry is lying in her attic bedroom completely unable to sleep. She's fourteen, her hair is a disaster, she got in a fight at school today, and basically everything about her life feels wrong. She's the kind of girl who is smart but makes everything harder for herself.",
+            "zh": "好，你想象一下。外面是有史以来最大的暴风雨，风在尖叫，树都被吹歪了，而梅格·默里躺在阁楼卧室里完全睡不着。她十四岁，头发乱成一团，今天在学校跟人打了一架，基本上她生活里的一切都感觉不对劲。她就是那种明明很聪明但总给自己找麻烦的女孩。",
+            "es": "Imagina esto. Es la peor tormenta de la historia, el viento aullando, los arboles doblados, y Meg Murry esta acostada en su habitacion del atico sin poder dormir. Tiene catorce anos, su pelo es un desastre, se peleo en la escuela hoy, y basicamente todo en su vida se siente mal. Es el tipo de chica que es inteligente pero se lo hace todo mas dificil."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wrinkle-in-time/art/ch1-s2.webp",
+          "text": {
+            "en": "Here's the thing about Meg — she HATES herself. Like genuinely. She thinks she's ugly, she thinks she's stupid even though she's actually a math genius, she thinks she doesn't fit anywhere. And the worst part? Her dad is gone. Just... gone. He was a physicist doing secret government work on something called a tesseract, and one day he disappeared. Nobody knows where he is.",
+            "zh": "梅格的问题是——她真的很讨厌自己。不是开玩笑的那种。她觉得自己丑，觉得自己笨（虽然她其实是个数学天才），觉得自己在哪里都格格不入。最糟糕的是什么？她爸爸不见了。就这么……不见了。他是个物理学家，在做一个叫超正方体的秘密政府项目，然后有一天就消失了。没人知道他在哪。",
+            "es": "Lo que pasa con Meg es que se ODIA a si misma. De verdad. Piensa que es fea, piensa que es tonta aunque en realidad es un genio de las matematicas, piensa que no encaja en ningun lugar. Y lo peor? Su papa se fue. Simplemente... desaparecio. Era un fisico trabajando en algo secreto del gobierno llamado teseracto, y un dia se esfumo. Nadie sabe donde esta."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wrinkle-in-time/art/ch1-s3.webp",
+          "text": {
+            "en": "People in town talk about them. They whisper that Mr. Murry ran off, that he left his family, that Mrs. Murry is foolish for still waiting. Meg gets in fights about it. She punched a boy today for saying something about her dad. She's furious and sad and she can't tell the difference between the two anymore.",
+            "zh": "镇上的人都在议论他们家。他们偷偷说默里先生跑了，抛弃了家人，说默里太太还在等是傻。梅格为这个跟人打架。今天她因为一个男孩说了她爸的坏话就揍了人家。她又愤怒又难过，已经分不清这两种感觉了。",
+            "es": "La gente del pueblo habla de ellos. Susurran que el senor Murry se largo, que abandono a su familia, que la senora Murry es tonta por seguir esperando. Meg se pelea por eso. Hoy le pego a un chico por decir algo sobre su papa. Esta furiosa y triste y ya no puede distinguir entre las dos cosas."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wrinkle-in-time/art/ch1-s4.webp",
+          "text": {
+            "en": "She goes downstairs for hot cocoa and finds her little brother Charles Wallace already there, like he KNEW she'd come. Charles Wallace is five and he's... different. He barely talked until he was four and everyone thinks he's not very bright. But actually he can practically read minds? He knows what people are feeling before they say it. He made her a sandwich. Of course he did.",
+            "zh": "她下楼去喝热可可，发现她的弟弟查尔斯·华莱士已经在那了，就好像他知道她会来。查尔斯·华莱士五岁，他……不一样。他四岁之前几乎不说话，所有人都觉得他不太聪明。但实际上他几乎能读心？他在别人开口之前就知道人家在想什么。他给她做了三明治。当然他会这么做。",
+            "es": "Baja por un chocolate caliente y encuentra a su hermanito Charles Wallace ya ahi, como si SUPIERA que ella vendria. Charles Wallace tiene cinco anos y es... diferente. Apenas hablo hasta los cuatro y todos piensan que no es muy listo. Pero en realidad casi puede leer mentes? Sabe lo que la gente siente antes de que lo digan. Le hizo un sandwich. Por supuesto que si."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wrinkle-in-time/art/ch1-s5.webp",
+          "text": {
+            "en": "Their mom comes in — Mrs. Murry, who is a microbiologist and absolutely beautiful and somehow manages to hold this family together even though her husband is missing and her heart is broken. She does experiments on her Bunsen burner while making dinner. She is goals. But you can see the sadness behind her eyes when she thinks no one is watching.",
+            "zh": "她们的妈妈进来了——默里太太，她是个微生物学家，非常漂亮，虽然丈夫失踪了、心都碎了，但不知道怎么把这个家维持住的。她一边做饭一边在本生灯上做实验。她太厉害了。但你能看到当她以为没人看的时候，她眼睛后面的悲伤。",
+            "es": "Su mama entra — la senora Murry, que es microbiologa y absolutamente hermosa y de alguna manera mantiene a esta familia unida aunque su esposo esta desaparecido y su corazon esta roto. Hace experimentos en su mechero Bunsen mientras cocina. Es admirable. Pero puedes ver la tristeza detras de sus ojos cuando cree que nadie la esta mirando."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wrinkle-in-time/art/ch1-s6.webp",
+          "text": {
+            "en": "Then their dog Fortinbras starts barking like crazy and someone POUNDS on the door. In the middle of this massive storm. And in walks this absolutely unhinged old woman. She's wearing about seventeen scarves, she's dripping wet, she smells like she lives in the woods. Her name is Mrs. Whatsit. She says she's been blown off course by the storm. Charles Wallace acts like they're old friends.",
+            "zh": "然后他们的狗福丁布拉斯开始疯狂地叫，有人在砰砰砰敲门。在这么大的暴风雨中间。然后走进来一个完全疯狂的老太太。她裹了大概十七条围巾，浑身湿透，闻起来像住在森林里的。她叫沃特希太太。她说她被暴风雨吹偏了方向。查尔斯·华莱士表现得好像他们是老朋友。",
+            "es": "Entonces su perro Fortinbras empieza a ladrar como loco y alguien GOLPEA la puerta. En medio de esta tormenta enorme. Y entra una senora vieja completamente desquiciada. Lleva como diecisiete bufandas, esta empapada, huele como si viviera en el bosque. Se llama la senora Quesera. Dice que la tormenta la desvio. Charles Wallace actua como si fueran viejos amigos."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wrinkle-in-time/art/ch1-s7.webp",
+          "text": {
+            "en": "Mrs. Whatsit eats about a million sandwiches, takes off her boots, sits by the fire, and chats like this is totally normal. Like she hasn't just appeared from nowhere in a hurricane. Charles Wallace is completely chill about it. Meg and her mom are looking at each other like WHAT IS HAPPENING.",
+            "zh": "沃特希太太吃了大概一百万个三明治，脱掉靴子，坐在火炉旁聊天，就好像这完全正常。就好像她没有在飓风中凭空出现一样。查尔斯·华莱士完全淡定。梅格和她妈互相看着，心想这到底在发生什么。",
+            "es": "La senora Quesera se come como un millon de sandwiches, se quita las botas, se sienta junto al fuego y platica como si fuera totalmente normal. Como si no hubiera aparecido de la nada en un huracan. Charles Wallace esta completamente tranquilo. Meg y su mama se miran como QUE ESTA PASANDO."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wrinkle-in-time/art/ch1-s8.webp",
+          "text": {
+            "en": "And then, right before she leaves, Mrs. Whatsit drops the BOMB. She turns to Mrs. Murry and says — super casually — 'By the way, there IS such a thing as a tesseract.' And Mrs. Murry goes white. Like actually loses all color in her face. Because the tesseract is what her husband was working on when he vanished. This random old lady knows about it. WHAT.",
+            "zh": "然后，就在她要离开之前，沃特希太太扔了个炸弹。她转向默里太太，超级随意地说——'顺便说一下，超正方体确实是存在的。'默里太太的脸刷地就白了。真的是所有血色都没了。因为超正方体就是她丈夫消失前在研究的东西。这个随便跑来的老太太竟然知道。什么？？",
+            "es": "Y entonces, justo antes de irse, la senora Quesera suelta la BOMBA. Se voltea hacia la senora Murry y dice — super casual — 'Por cierto, SI existe tal cosa como un teseracto.' Y la senora Murry se pone palida. Como que literalmente pierde todo el color de su cara. Porque el teseracto es en lo que su esposo trabajaba cuando desaparecio. Esta vieja random sabe de eso. QUE."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wrinkle-in-time/art/ch1-s9.webp",
+          "text": {
+            "en": "Meg lies awake after that, obviously. The storm keeps raging. Her dad is out there somewhere, she's sure of it. He didn't leave them. He didn't run away. Something happened to him. And now this weird woman walks in and says the one word that connects to everything? This isn't a coincidence. Something is starting. Meg can feel it in her bones, even if she doesn't understand it yet.",
+            "zh": "那之后梅格当然睡不着了。暴风雨还在肆虐。她爸爸在某个地方，她确信这一点。他没有抛弃他们。他没有逃走。是有什么事情发生在他身上了。现在这个怪女人走进来说了那个跟一切都有关的词？这不是巧合。有什么东西正在开始。梅格能感觉到，即使她还不理解。",
+            "es": "Meg se queda despierta despues de eso, obviamente. La tormenta sigue rugiendo. Su papa esta alla afuera en algun lugar, esta segura. No los abandono. No huyo. Algo le paso. Y ahora esta mujer rara entra y dice la unica palabra que conecta con todo? Esto no es coincidencia. Algo esta empezando. Meg lo siente en los huesos, aunque todavia no lo entiende."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Three Mrs. W's",
+        "zh": "三位W太太",
+        "es": "Las tres senoras W"
+      },
+      "coverImage": "/classic/wrinkle-in-time/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wrinkle-in-time/art/ch2-s1.webp",
+          "text": {
+            "en": "Next day, Charles Wallace takes Meg and their friend Calvin O'Keefe to meet Mrs. Whatsit properly. Calvin is this tall, red-haired boy from school — popular but secretly lonely, one of eleven kids, family doesn't really see him. He just sort of... showed up, like the universe told him to be there. And honestly? He's the first person who makes Meg feel like she's not broken.",
+            "zh": "第二天，查尔斯·华莱士带梅格和他们的朋友卡尔文·奥基夫去正式见沃特希太太。卡尔文是学校里一个高高的红头发男孩——表面受欢迎但其实很孤独，家里十一个孩子，家人根本不怎么关注他。他就这么……出现了，好像宇宙告诉他应该在那里。说真的？他是第一个让梅格觉得自己没有坏掉的人。",
+            "es": "Al dia siguiente, Charles Wallace lleva a Meg y a su amigo Calvin O'Keefe a conocer a la senora Quesera formalmente. Calvin es un chico alto y pelirrojo de la escuela — popular pero secretamente solo, uno de once hijos, su familia no lo ve realmente. Simplemente... aparecio, como si el universo le dijera que tenia que estar ahi. Y honestamente? Es la primera persona que hace que Meg sienta que no esta rota."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wrinkle-in-time/art/ch2-s2.webp",
+          "text": {
+            "en": "They meet Mrs. Who next. She's a small round woman who speaks almost entirely in quotations — Dante, Shakespeare, the Bible, Cervantes. She can barely form her own sentences anymore. She just borrows other people's words. It's funny but also kind of eerie? Like she's been alive so long she's moved past needing her own language.",
+            "zh": "然后他们见到了沃胡太太。她是个矮矮胖胖的女人，几乎完全用引用句子来说话——但丁、莎士比亚、圣经、塞万提斯。她几乎不能自己组织句子了。她只是借别人的话来说。挺好笑的但也有点诡异？就好像她活了太久，已经不需要自己的语言了。",
+            "es": "Luego conocen a la senora Quera. Es una mujer pequena y redonda que habla casi completamente en citas — Dante, Shakespeare, la Biblia, Cervantes. Apenas puede formar sus propias oraciones. Solo toma prestadas las palabras de otros. Es gracioso pero tambien un poco inquietante? Como si hubiera vivido tanto que ya no necesita su propio lenguaje."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wrinkle-in-time/art/ch2-s3.webp",
+          "text": {
+            "en": "And then there's Mrs. Which. She's the oldest, the most powerful, and she can barely materialize at all. She sort of shimmers in and out of visibility, like she exists on a different frequency. When she speaks, she stutters and stretches her words out: 'I ddo nott thinkk I willl materrialize complletely.' She's beyond physical form. That's how ancient she is.",
+            "zh": "然后就是沃奇太太。她是最老的、最强大的，而且她几乎无法完全现身。她有点像在可见和不可见之间闪烁，好像她存在于一个不同的频率上。她说话的时候结巴，把词拉得很长：'我不不认为我会完完全全现现身。'她已经超越了物质形态。她就是那么古老。",
+            "es": "Y luego esta la senora Cual. Es la mas vieja, la mas poderosa, y apenas puede materializarse. Parpadea entre visible e invisible, como si existiera en una frecuencia diferente. Cuando habla, tartamudea y estira sus palabras: 'Nno creeo quee mee materializaree completamentte.' Esta mas alla de la forma fisica. Asi de antigua es."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wrinkle-in-time/art/ch2-s4.webp",
+          "text": {
+            "en": "These three are NOT human. Let's be really clear about that. They look like old women, but they're actually cosmic beings — like, billions of years old, warriors of light, agents of the universe. They've been fighting darkness across galaxies. And they chose to show up as weird old ladies in small-town Connecticut. I kind of love that energy.",
+            "zh": "这三个不是人类。这一点必须搞清楚。她们看起来像老太太，但实际上是宇宙生命——几十亿岁了，光之战士，宇宙的使者。她们一直在跨银河系对抗黑暗。而她们选择以康涅狄格州小镇上古怪老太太的形象出现。我真的挺喜欢这种风格的。",
+            "es": "Estas tres NO son humanas. Dejemos eso muy claro. Parecen viejas, pero en realidad son seres cosmicos — tipo, miles de millones de anos, guerreras de la luz, agentes del universo. Han estado luchando contra la oscuridad a traves de galaxias. Y eligieron aparecer como viejitas raras en un pueblito de Connecticut. Me encanta esa energia."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wrinkle-in-time/art/ch2-s5.webp",
+          "text": {
+            "en": "They explain the tesseract. Okay so — you know how the shortest distance between two points is a straight line? WRONG. The shortest distance is a fold. Imagine an ant walking across a piece of fabric. Now imagine you fold the fabric so the two points touch. The ant just steps across. THAT'S tessering. You wrinkle space and time. You fold the universe like paper.",
+            "zh": "她们解释了超正方体。好——你知道两点之间最短的距离是直线对吧？错。最短的距离是折叠。想象一只蚂蚁在一块布上走。现在想象你把布折起来让两个点碰到一起。蚂蚁直接就跨过去了。这就是超时空穿越。你把空间和时间折叠起来。你像折纸一样折叠宇宙。",
+            "es": "Explican el teseracto. Okey — sabes como la distancia mas corta entre dos puntos es una linea recta? FALSO. La distancia mas corta es un pliegue. Imagina una hormiga caminando sobre una tela. Ahora imagina que doblas la tela para que los dos puntos se toquen. La hormiga simplemente cruza. ESO es tesear. Arrugas el espacio y el tiempo. Doblas el universo como papel."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wrinkle-in-time/art/ch2-s6.webp",
+          "text": {
+            "en": "And THIS is what Meg's father figured out. He didn't just theorize about it — he actually DID it. He tessered. He folded space-time and traveled somewhere. But something went wrong. He got stuck. He's not dead, they say. He's trapped. On another planet. Fighting a darkness so vast it swallows entire worlds. And these three cosmic grandmas are here to help the kids go get him.",
+            "zh": "而这就是梅格爸爸弄明白的东西。他不只是在理论上研究——他真的做到了。他进行了超时空穿越。他折叠了时空，到了某个地方。但出了问题。他被困住了。他没有死，她们说。他被困住了。在另一个星球上。在对抗一种巨大到能吞噬整个世界的黑暗。而这三个宇宙奶奶来这里是要帮孩子们去把他救回来。",
+            "es": "Y ESTO es lo que el papa de Meg descubrio. No solo teorizo — realmente lo HIZO. Teseo. Doblo el espacio-tiempo y viajo a algun lugar. Pero algo salio mal. Se quedo atrapado. No esta muerto, dicen. Esta atrapado. En otro planeta. Luchando contra una oscuridad tan vasta que devora mundos enteros. Y estas tres abuelitas cosmicas estan aqui para ayudar a los ninos a ir por el."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wrinkle-in-time/art/ch2-s7.webp",
+          "text": {
+            "en": "Meg is terrified. But also — her dad is ALIVE. He didn't leave them. He didn't choose to go. He's out there and he needs help and she will go through the fabric of the universe to get to him. Calvin looks at her and says 'Meg, you've got something those three can't explain. Don't lose it.' She has no idea what he means. Not yet.",
+            "zh": "梅格吓坏了。但同时——她爸爸还活着。他没有抛弃他们。他不是自己选择走的。他在那里需要帮助，而她愿意穿越整个宇宙的结构去找到他。卡尔文看着她说'梅格，你有某种那三个人也解释不了的东西。别丢掉它。'她完全不知道他是什么意思。还不知道。",
+            "es": "Meg esta aterrorizada. Pero tambien — su papa esta VIVO. No los abandono. No eligio irse. Esta alla afuera y necesita ayuda y ella atravesara el tejido del universo para llegar a el. Calvin la mira y dice 'Meg, tienes algo que esas tres no pueden explicar. No lo pierdas.' Ella no tiene idea de que quiere decir. Todavia no."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wrinkle-in-time/art/ch2-s8.webp",
+          "text": {
+            "en": "That night the stars are unbelievable. Meg stands outside and looks up and for the first time thinks: space isn't just far away. Space is where my dad is. The universe is not some abstract concept in a textbook. It's personal. It's a place she's about to go. The three Mrs. W's say they leave at dawn. Everything is about to change.",
+            "zh": "那天晚上星星美得不可思议。梅格站在外面抬头看，第一次这样想：太空不只是很远的地方。太空是我爸爸在的地方。宇宙不是教科书里的抽象概念。它是私人的。它是她即将要去的地方。三位W太太说她们黎明出发。一切都将要改变。",
+            "es": "Esa noche las estrellas son increibles. Meg se para afuera y mira hacia arriba y por primera vez piensa: el espacio no esta solo lejos. El espacio es donde esta mi papa. El universo no es un concepto abstracto en un libro de texto. Es personal. Es un lugar al que ella esta a punto de ir. Las tres senoras W dicen que se van al amanecer. Todo esta a punto de cambiar."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Tessering",
+        "zh": "超时空穿越",
+        "es": "Teseando"
+      },
+      "coverImage": "/classic/wrinkle-in-time/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wrinkle-in-time/art/ch3-s1.webp",
+          "text": {
+            "en": "They tesser. And oh my GOD. It's not like flying. It's not like falling. It's like your whole body becomes nothing and everything at the same time. The world flattens, dimensions fold, colors you've never seen before swirl around you. There's no up or down. Meg can't breathe, can't think, can't feel her own edges. For one second she doesn't exist. Then she does again.",
+            "zh": "他们超时空穿越了。天哪。不像飞行。不像坠落。像你的整个身体同时变成了虚无和一切。世界变平了，维度折叠了，你从没见过的颜色在你周围旋转。没有上也没有下。梅格不能呼吸，不能思考，感觉不到自己的边界。有那么一秒她不存在了。然后又存在了。",
+            "es": "Tesean. Y DIOS MIO. No es como volar. No es como caer. Es como si todo tu cuerpo se volviera nada y todo al mismo tiempo. El mundo se aplana, las dimensiones se doblan, colores que nunca has visto giran a tu alrededor. No hay arriba ni abajo. Meg no puede respirar, no puede pensar, no puede sentir sus propios bordes. Por un segundo no existe. Luego existe de nuevo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wrinkle-in-time/art/ch3-s2.webp",
+          "text": {
+            "en": "They land on Uriel. And it's... paradise? Fields of flowers that sing. LITERALLY sing. The colors are impossible — like if gold and green had a baby and that baby glowed. The air tastes sweet. Mountains rise in the distance, snow-capped and shining. Meg has never been anywhere beautiful like this. She didn't know beauty could be this BIG.",
+            "zh": "他们降落在乌瑞尔星。而这里……是天堂？花田在唱歌。真的在唱歌。颜色是不可能的——就像金色和绿色生了个孩子然后那个孩子在发光。空气尝起来是甜的。远处山峰耸立，银装素裹，闪闪发光。梅格从来没去过这么美的地方。她不知道美可以这么大。",
+            "es": "Aterrizan en Uriel. Y es... el paraiso? Campos de flores que cantan. LITERALMENTE cantan. Los colores son imposibles — como si el dorado y el verde tuvieran un bebe y ese bebe brillara. El aire sabe dulce. Montanas se levantan en la distancia, cubiertas de nieve y resplandecientes. Meg nunca ha estado en un lugar tan hermoso. No sabia que la belleza podia ser tan GRANDE."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wrinkle-in-time/art/ch3-s3.webp",
+          "text": {
+            "en": "Then Mrs. Whatsit transforms. She sheds her old-lady disguise and becomes this incredible winged creature — half horse, half angel, shimmering with light. She's magnificent. She was NEVER a little old lady. That was just a body she was borrowing. She lets them ride on her back and flies them up into the atmosphere of Uriel. Charles Wallace laughs with pure joy. Even Meg forgets to be scared.",
+            "zh": "然后沃特希太太变身了。她脱去了老太太的伪装，变成了一个不可思议的有翅膀的生物——半马半天使，全身闪烁着光芒。她太壮观了。她从来就不是个小老太太。那只是她借用的身体。她让他们骑在她背上，飞进乌瑞尔星的大气层。查尔斯·华莱士开心地纯粹地笑了。连梅格都忘了害怕。",
+            "es": "Entonces la senora Quesera se transforma. Se quita su disfraz de viejita y se convierte en esta increible criatura alada — mitad caballo, mitad angel, resplandeciendo con luz. Es magnifica. NUNCA fue una viejita. Eso era solo un cuerpo que estaba usando prestado. Los deja montar en su espalda y los lleva volando a la atmosfera de Uriel. Charles Wallace se rie con pura alegria. Hasta Meg se olvida de tener miedo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wrinkle-in-time/art/ch3-s4.webp",
+          "text": {
+            "en": "From up high, they see it. The Dark Thing. A massive shadow across the stars. Not a cloud, not a void — a THING. It pulses with wrongness. It's like looking at evil itself, if evil were a weather system the size of galaxies. It blocks out entire solar systems. Just looking at it makes Meg feel sick, cold, hopeless. She starts to cry without knowing why.",
+            "zh": "从高处，他们看到了。黑暗之物。星空中一个巨大的阴影。不是云，不是虚空——是一个东西。它散发着扭曲的脉动。就像在看邪恶本身，如果邪恶是一个银河系那么大的天气系统。它挡住了整个太阳系。光是看着它就让梅格觉得恶心、冰冷、绝望。她不知道为什么就开始哭了。",
+            "es": "Desde arriba, lo ven. La Cosa Oscura. Una sombra masiva a traves de las estrellas. No una nube, no un vacio — una COSA. Pulsa con maldad. Es como ver al mal en si mismo, si el mal fuera un sistema climatico del tamano de galaxias. Bloquea sistemas solares enteros. Solo mirarlo hace que Meg se sienta enferma, fria, sin esperanza. Empieza a llorar sin saber por que."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wrinkle-in-time/art/ch3-s5.webp",
+          "text": {
+            "en": "The Dark Thing is called the Black Thing, or just IT's shadow. It's the source of all evil in the universe. Not like a villain you can fight with a sword. More like... despair itself. Conformity. The loss of everything individual and alive. It's been spreading across the cosmos, swallowing planets, turning them gray and identical and dead inside. And Earth? Earth is partially under its shadow too.",
+            "zh": "黑暗之物被叫做黑影，或者就是它的阴影。它是宇宙中所有邪恶的源头。不是那种你能用剑打败的反派。更像是……绝望本身。统一。失去一切个性和活力。它一直在宇宙中蔓延，吞噬星球，让它们变得灰暗、千篇一律、内心死亡。而地球？地球也部分在它的阴影之下。",
+            "es": "La Cosa Oscura se llama la Cosa Negra, o simplemente la sombra de IT. Es la fuente de todo el mal en el universo. No como un villano que puedes pelear con una espada. Mas como... la desesperanza misma. La conformidad. La perdida de todo lo individual y vivo. Se ha estado expandiendo por el cosmos, devorando planetas, volviendolos grises e identicos y muertos por dentro. Y la Tierra? La Tierra tambien esta parcialmente bajo su sombra."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wrinkle-in-time/art/ch3-s6.webp",
+          "text": {
+            "en": "But here's the part that gives me chills. The Mrs. W's tell them that Earth has been fighting the Black Thing for centuries. And the fighters? Jesus. Buddha. Leonardo da Vinci. Shakespeare. Einstein. Beethoven. Gandhi. All the artists, all the thinkers, all the people who brought light and creativity and love into the world — they were ALL fighting the same darkness. Art is resistance. SCIENCE is resistance. Love is resistance.",
+            "zh": "但这个部分让我起鸡皮疙瘩。W太太们告诉他们地球已经跟黑暗之物斗争了好几个世纪。而那些战士？耶稣。佛陀。达芬奇。莎士比亚。爱因斯坦。贝多芬。甘地。所有的艺术家、所有的思想家、所有把光明和创造力和爱带进世界的人——他们都在跟同一种黑暗战斗。艺术就是抵抗。科学就是抵抗。爱就是抵抗。",
+            "es": "Pero esta es la parte que me pone la piel de gallina. Las senoras W les dicen que la Tierra ha estado luchando contra la Cosa Negra por siglos. Y los luchadores? Jesus. Buda. Leonardo da Vinci. Shakespeare. Einstein. Beethoven. Gandhi. Todos los artistas, todos los pensadores, todas las personas que trajeron luz y creatividad y amor al mundo — TODOS estaban luchando contra la misma oscuridad. El arte es resistencia. La CIENCIA es resistencia. El amor es resistencia."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wrinkle-in-time/art/ch3-s7.webp",
+          "text": {
+            "en": "They visit the Happy Medium next — a jolly woman with a crystal ball who shows them Earth shrouded in the Dark Thing's haze. It's not consumed. Not yet. But the shadow is there, pressing in. Meg sees her planet looking small and fragile and surrounded by darkness and thinks: that's my HOME. That tiny dot of light fighting not to go out. It looks exactly like how she feels.",
+            "zh": "然后他们去拜访了快乐灵媒——一个拿着水晶球的快活女人，给他们看被黑暗之物的迷雾笼罩的地球。没有被完全吞噬。还没有。但阴影就在那里，不断压迫。梅格看到她的星球看起来那么小、那么脆弱、被黑暗包围，想：那是我的家。那个小小的光点在拼命不熄灭。看起来跟她的感受一模一样。",
+            "es": "Luego visitan a la Medium Feliz — una mujer alegre con una bola de cristal que les muestra la Tierra envuelta en la bruma de la Cosa Oscura. No esta consumida. Todavia no. Pero la sombra esta ahi, presionando. Meg ve su planeta pequeno y fragil y rodeado de oscuridad y piensa: ese es mi HOGAR. Ese puntito de luz luchando por no apagarse. Se ve exactamente como ella se siente."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wrinkle-in-time/art/ch3-s8.webp",
+          "text": {
+            "en": "Charles Wallace is quiet through all of this. He watches, he absorbs, he understands in that weird deep way of his. Calvin puts his arm around Meg and tells her it'll be okay. And the three Mrs. W's prepare them for what comes next: Camazotz. The planet where Meg's father is trapped. A planet completely consumed by the Dark Thing. There is no more light there. They're going anyway.",
+            "zh": "整个过程查尔斯·华莱士都很安静。他在看，在吸收，以他那种奇怪而深刻的方式理解着。卡尔文搂着梅格告诉她一切会好的。而三位W太太在为他们准备接下来的事：卡马佐兹。梅格爸爸被困的星球。一个被黑暗之物完全吞噬的星球。那里不再有光。但他们还是要去。",
+            "es": "Charles Wallace esta callado durante todo esto. Observa, absorbe, entiende de esa manera profunda y rara que tiene. Calvin pone su brazo alrededor de Meg y le dice que va a estar bien. Y las tres senoras W los preparan para lo que sigue: Camazotz. El planeta donde el papa de Meg esta atrapado. Un planeta completamente consumido por la Cosa Oscura. Ya no hay luz ahi. Van a ir de todos modos."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wrinkle-in-time/art/ch3-s9.webp",
+          "text": {
+            "en": "Before they leave, each Mrs. W gives them a gift. Mrs. Whatsit gives Meg her love. Mrs. Who gives Meg her spectacles — glasses that can see through certain things. Mrs. Which gives Meg one piece of advice: your faults are your strengths. Meg thinks that's kind of a lousy gift. She wanted a weapon. She doesn't understand yet that she already IS one.",
+            "zh": "出发前，每位W太太给了他们一件礼物。沃特希太太给了梅格她的爱。沃胡太太给了梅格她的眼镜——能看穿某些东西的眼镜。沃奇太太给了梅格一条建议：你的缺点就是你的优势。梅格觉得这礼物挺差劲的。她想要武器。她还不明白她自己就是武器。",
+            "es": "Antes de irse, cada senora W les da un regalo. La senora Quesera le da a Meg su amor. La senora Quera le da a Meg sus lentes — lentes que pueden ver a traves de ciertas cosas. La senora Cual le da a Meg un consejo: tus defectos son tus fortalezas. Meg piensa que es un regalo bastante malo. Queria un arma. Todavia no entiende que ella ya ES una."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Camazotz",
+        "zh": "卡马佐兹",
+        "es": "Camazotz"
+      },
+      "coverImage": "/classic/wrinkle-in-time/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wrinkle-in-time/art/ch4-s1.webp",
+          "text": {
+            "en": "Camazotz looks normal at first. That's the horrifying part. They land in a town that looks like any American suburb. Houses in rows. Lawns perfectly mowed. Kids bouncing balls in driveways. But then you notice — every kid is bouncing their ball at the EXACT same rhythm. Every jump rope turns at the same speed. Every front door opens and closes at the same moment. It's synchronized. It's wrong.",
+            "zh": "卡马佐兹一开始看起来很正常。这是最恐怖的部分。他们降落在一个看起来像任何美国郊区的小镇。房子排成行。草坪修剪得完美。孩子们在车道上拍球。但然后你注意到——每个孩子拍球的节奏完全一样。每根跳绳转动的速度一样。每扇前门在同一时刻开关。完全同步。这不对劲。",
+            "es": "Camazotz se ve normal al principio. Esa es la parte aterradora. Aterrizan en un pueblo que se ve como cualquier suburbio americano. Casas en filas. Cesped perfectamente cortado. Ninos rebotando pelotas en las entradas. Pero luego notas — cada nino rebota su pelota al EXACTO mismo ritmo. Cada cuerda salta a la misma velocidad. Cada puerta se abre y cierra al mismo momento. Esta sincronizado. Esta mal."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wrinkle-in-time/art/ch4-s2.webp",
+          "text": {
+            "en": "One kid drops his ball off-rhythm and his mother YANKS him inside in terror. Like he committed a crime. Because he did, on this planet. Being different IS the crime. The three kids watch this and it hits them: this isn't order. This is control. Every person on Camazotz has given up their mind, their will, their self, to something called IT.",
+            "zh": "一个孩子拍球脱了节奏，他妈妈惊恐地把他拽进屋里。就好像他犯了罪。因为在这个星球上，他确实犯了罪。与众不同就是罪。三个孩子看到这一幕突然明白了：这不是秩序。这是控制。卡马佐兹上的每个人都把自己的思想、意志、自我，都交给了一个叫做\"它\"的东西。",
+            "es": "Un nino deja caer su pelota fuera de ritmo y su mama lo JALA adentro aterrorizada. Como si hubiera cometido un crimen. Porque en este planeta, si lo hizo. Ser diferente ES el crimen. Los tres ninos ven esto y les pega: esto no es orden. Esto es control. Cada persona en Camazotz ha entregado su mente, su voluntad, su ser, a algo llamado IT."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wrinkle-in-time/art/ch4-s3.webp",
+          "text": {
+            "en": "They go to CENTRAL Central Intelligence. Yes, that's what it's called. It's a giant building where everything is gray and everyone speaks in monotone and every hallway looks the same. A man with red eyes — literally glowing red eyes — sits behind a desk and talks to them in this calm, reasonable voice. He says IT provides everything. No pain, no conflict, no decisions. Why would anyone resist that?",
+            "zh": "他们去了中央中央情报部。对，就叫这个名字。是一座巨大的建筑，一切都是灰色的，每个人说话都是单调的，每条走廊看起来都一样。一个红眼睛的男人——真的是发光的红眼睛——坐在桌子后面用平静理性的声音跟他们说话。他说\"它\"提供一切。没有痛苦，没有冲突，没有选择。为什么有人要抵抗呢？",
+            "es": "Van a Inteligencia CENTRAL Central. Si, asi se llama. Es un edificio gigante donde todo es gris y todos hablan en monotono y cada pasillo se ve igual. Un hombre con ojos rojos — literalmente ojos rojos brillantes — se sienta detras de un escritorio y les habla con una voz calmada y razonable. Dice que IT les da todo. Sin dolor, sin conflicto, sin decisiones. Por que alguien resistiria eso?"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wrinkle-in-time/art/ch4-s4.webp",
+          "text": {
+            "en": "The man with the red eyes tries to hypnotize them. His eyes pulse, his voice gets inside your head. He offers food — a banquet that looks delicious but tastes like NOTHING. It's fake. Everything here is fake. The appearance of comfort without any actual substance. Charles Wallace eats it and says 'this is sand.' He sees through it. At first.",
+            "zh": "红眼男人试图催眠他们。他的眼睛脉动着，他的声音钻进你的脑子里。他提供食物——看起来很美味的宴席但尝起来什么味道都没有。是假的。这里一切都是假的。舒适的外表但没有任何实质。查尔斯·华莱士吃了一口说'这是沙子。'他看穿了。一开始是这样。",
+            "es": "El hombre de los ojos rojos trata de hipnotizarlos. Sus ojos pulsan, su voz se mete dentro de tu cabeza. Ofrece comida — un banquete que se ve delicioso pero sabe a NADA. Es falso. Todo aqui es falso. La apariencia de comodidad sin ninguna sustancia real. Charles Wallace lo come y dice 'esto es arena.' El lo ve. Al principio."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wrinkle-in-time/art/ch4-s5.webp",
+          "text": {
+            "en": "Meg resists by being angry. Calvin resists by being adaptable. But Charles Wallace? Charles Wallace tries to resist by going IN. He opens his mind to IT on purpose, thinking he's smart enough to understand it without being taken. He thinks he can beat it from the inside. He's five years old and he's trying to out-think a cosmic evil with his baby genius brain. Oh Charles Wallace. No.",
+            "zh": "梅格用愤怒来抵抗。卡尔文用适应力来抵抗。但查尔斯·华莱士呢？查尔斯·华莱士试图通过进入来抵抗。他故意向\"它\"敞开心灵，觉得自己够聪明，能理解它而不被吞噬。他觉得他能从内部打败它。他才五岁，他在试图用他的小天才大脑来智胜一个宇宙级的邪恶。查尔斯·华莱士啊。不要。",
+            "es": "Meg resiste con enojo. Calvin resiste siendo adaptable. Pero Charles Wallace? Charles Wallace trata de resistir ENTRANDO. Abre su mente a IT a proposito, pensando que es suficientemente inteligente para entenderlo sin ser atrapado. Piensa que puede vencerlo desde adentro. Tiene cinco anos y esta tratando de superar en pensamiento a un mal cosmico con su cerebrito genio. Oh Charles Wallace. No."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wrinkle-in-time/art/ch4-s6.webp",
+          "text": {
+            "en": "They're taken through Camazotz. They see people living in identical houses eating identical meals at identical times. Anyone who gets sick is 'processed' — which definitely means killed. There's a boy who brought home a different kind of flower and his parents are weeping because they know what happens to people who are different here. It's conformity as violence. It's sameness as death.",
+            "zh": "他们被带着穿过卡马佐兹。他们看到人们住在一模一样的房子里，在完全相同的时间吃完全相同的饭。任何生病的人都被'处理'——这肯定意味着被杀。有个男孩带了一朵不一样的花回家，他的父母在哭，因为他们知道在这里与众不同的人会怎样。统一就是暴力。相同就是死亡。",
+            "es": "Los llevan por Camazotz. Ven personas viviendo en casas identicas comiendo comidas identicas a horas identicas. Cualquiera que se enferma es 'procesado' — que definitivamente significa matado. Hay un nino que trajo a casa una flor diferente y sus padres estan llorando porque saben lo que le pasa a la gente que es diferente aqui. Es conformidad como violencia. Es igualdad como muerte."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wrinkle-in-time/art/ch4-s7.webp",
+          "text": {
+            "en": "And behind it all, pulsing at the center of the planet, is IT. The brain. A literal giant brain that sits on a dais and pulses with cold, rhythmic power. IT doesn't have a body. IT doesn't need one. IT is pure mind, pure control, and IT's heartbeat — this horrible, steady PULSE — is what keeps every person on Camazotz in sync. Your heart starts to match it. That's how it gets you.",
+            "zh": "而在这一切背后，在星球中心脉动着的，是\"它\"。大脑。一个真实的巨大大脑坐在台座上，散发着冰冷的、有节奏的力量。\"它\"没有身体。\"它\"不需要。\"它\"是纯粹的思想、纯粹的控制，而\"它\"的心跳——那种可怕的、稳定的脉动——就是让卡马佐兹上每个人保持同步的东西。你的心跳开始跟它一致。它就是这样抓住你的。",
+            "es": "Y detras de todo, pulsando en el centro del planeta, esta IT. El cerebro. Un cerebro gigante literal que se sienta en un estrado y pulsa con poder frio y ritmico. IT no tiene cuerpo. IT no necesita uno. IT es mente pura, control puro, y el latido de IT — este horrible y constante PULSO — es lo que mantiene a cada persona en Camazotz sincronizada. Tu corazon empieza a coincidir con el. Asi es como te atrapa."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wrinkle-in-time/art/ch4-s8.webp",
+          "text": {
+            "en": "Meg realizes something terrifying: IT's argument makes SENSE. No more suffering. No more inequality. No more war. Just... peace. Perfect, forced, empty peace. And for a girl who hates herself as much as Meg does, the idea of not having to think or feel or struggle anymore is almost... tempting. That's what makes it so dangerous. The best evil doesn't look evil. It looks like relief.",
+            "zh": "梅格意识到一件可怕的事：\"它\"的论点说得通。不再有痛苦。不再有不平等。不再有战争。只是……和平。完美的、被强迫的、空洞的和平。对于像梅格这样讨厌自己的女孩来说，不用再思考、感受或挣扎的想法几乎……很诱人。这就是它如此危险的原因。最好的邪恶看起来不像邪恶。它看起来像解脱。",
+            "es": "Meg se da cuenta de algo aterrador: el argumento de IT tiene SENTIDO. No mas sufrimiento. No mas desigualdad. No mas guerra. Solo... paz. Perfecta, forzada, vacia paz. Y para una chica que se odia tanto como Meg, la idea de no tener que pensar o sentir o luchar mas es casi... tentadora. Eso es lo que lo hace tan peligroso. El mejor mal no se ve como mal. Se ve como alivio."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Charles Wallace",
+        "zh": "查尔斯·华莱士",
+        "es": "Charles Wallace"
+      },
+      "coverImage": "/classic/wrinkle-in-time/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wrinkle-in-time/art/ch5-s1.webp",
+          "text": {
+            "en": "Charles Wallace walks toward IT. Meg is screaming at him to stop. Calvin grabs his arm. But Charles Wallace shakes them off and walks right up to the pulsing brain because he is SURE he can handle it. He's the smartest person he knows. He can feel minds, read emotions, see truth. He genuinely believes his intelligence can defeat this thing. He's wrong. He's so wrong.",
+            "zh": "查尔斯·华莱士走向\"它\"。梅格冲他尖叫让他停下。卡尔文抓住他的胳膊。但查尔斯·华莱士挣开他们，径直走向那个跳动的大脑，因为他确信自己能应付。他是他认识的最聪明的人。他能感知心灵、读懂情感、看到真相。他真的相信他的智慧能打败这个东西。他错了。大错特错。",
+            "es": "Charles Wallace camina hacia IT. Meg le grita que se detenga. Calvin le agarra el brazo. Pero Charles Wallace se los sacude y camina directo hacia el cerebro pulsante porque esta SEGURO de que puede manejarlo. Es la persona mas inteligente que conoce. Puede sentir mentes, leer emociones, ver la verdad. Genuinamente cree que su inteligencia puede vencer esto. Esta equivocado. Tan equivocado."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wrinkle-in-time/art/ch5-s2.webp",
+          "text": {
+            "en": "IT takes him. It's instant. One moment Charles Wallace is there — bright, curious, warm, HER Charles Wallace — and the next his eyes go flat. His voice changes. He's still talking, still using his words, but it's not him. It's IT wearing Charles Wallace like a puppet. He smiles and it doesn't reach his eyes. He speaks and the words are cold and logical and completely empty of love.",
+            "zh": "\"它\"抓住了他。是瞬间的。上一秒查尔斯·华莱士还在那里——聪明、好奇、温暖，她的查尔斯·华莱士——下一秒他的眼睛变得空洞。他的声音变了。他还在说话，还在用他的词，但那不是他了。是\"它\"像操纵木偶一样穿着查尔斯·华莱士。他笑了但笑意到不了眼睛。他说话但那些词冰冷、逻辑、完全没有爱。",
+            "es": "IT lo atrapa. Es instantaneo. Un momento Charles Wallace esta ahi — brillante, curioso, calido, SU Charles Wallace — y al siguiente sus ojos se apagan. Su voz cambia. Todavia habla, todavia usa sus palabras, pero no es el. Es IT usando a Charles Wallace como un titere. Sonrie y la sonrisa no llega a sus ojos. Habla y las palabras son frias y logicas y completamente vacias de amor."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wrinkle-in-time/art/ch5-s3.webp",
+          "text": {
+            "en": "This is the worst part of the whole book and I will die on that hill. Because Charles Wallace LOOKS the same. He's still a little boy with big eyes and messy hair. But everything that made him HIM is gone. And Meg has to stand there and look at her brother's face and know that someone else is looking back. He even says cruel things to her — things the real Charles Wallace would never say. He uses her insecurities against her.",
+            "zh": "这是整本书最可怕的部分，我说到死都不会改。因为查尔斯·华莱士看起来还是一样的。他还是那个大眼睛乱头发的小男孩。但让他成为他的一切都不见了。而梅格必须站在那里看着她弟弟的脸，知道是别的什么东西在回望她。他甚至对她说残忍的话——真正的查尔斯·华莱士绝不会说的话。他利用她的不安全感来攻击她。",
+            "es": "Esta es la peor parte de todo el libro y me muero en esta colina. Porque Charles Wallace SE VE igual. Todavia es un ninito con ojos grandes y pelo desordenado. Pero todo lo que lo hacia SER EL ya no esta. Y Meg tiene que pararse ahi y mirar la cara de su hermano y saber que alguien mas esta mirando de vuelta. Incluso le dice cosas crueles — cosas que el verdadero Charles Wallace nunca diria. Usa sus inseguridades en contra de ella."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wrinkle-in-time/art/ch5-s4.webp",
+          "text": {
+            "en": "IT-Charles-Wallace leads them to Mr. Murry. DAD. He's trapped in a transparent column, like a glass prison. He can see them but can't get out. Meg uses Mrs. Who's spectacles to walk through the column and reaches him and just COLLAPSES into his arms. She's been so brave and so scared for so long and now her dad is here and she thought this would fix everything.",
+            "zh": "被控制的查尔斯·华莱士带他们去找默里先生。爸爸。他被困在一根透明的柱子里，像一个玻璃监狱。他能看到他们但出不来。梅格用沃胡太太的眼镜穿过柱子到了他身边，然后直接瘫倒在他怀里。她勇敢了那么久、害怕了那么久，现在她爸爸在这里了，她以为这会解决一切。",
+            "es": "IT-Charles-Wallace los lleva con el senor Murry. PAPA. Esta atrapado en una columna transparente, como una prision de cristal. Puede verlos pero no puede salir. Meg usa los lentes de la senora Quera para atravesar la columna y lo alcanza y simplemente se DERRUMBA en sus brazos. Ha sido tan valiente y ha tenido tanto miedo por tanto tiempo y ahora su papa esta aqui y penso que esto arreglaria todo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wrinkle-in-time/art/ch5-s5.webp",
+          "text": {
+            "en": "But it doesn't fix everything. Mr. Murry is weak, he's been imprisoned for over a year, and he doesn't know how to fight IT either. He can tesser, but he can't save Charles Wallace. When IT increases its power, the pulsing grows stronger, and Meg feels her own heartbeat trying to sync up. She fights it with fury, with stubbornness, with the pure refusal to give in.",
+            "zh": "但这没有解决一切。默里先生很虚弱，他被囚禁了一年多，他也不知道怎么跟\"它\"战斗。他能超时空穿越，但他救不了查尔斯·华莱士。当\"它\"增强力量时，脉动变得更强，梅格感觉自己的心跳在试图与之同步。她用愤怒来对抗，用固执，用纯粹的拒绝屈服。",
+            "es": "Pero no arregla todo. El senor Murry esta debil, ha estado prisionero por mas de un ano, y tampoco sabe como pelear contra IT. Puede tesear, pero no puede salvar a Charles Wallace. Cuando IT aumenta su poder, el pulso se hace mas fuerte, y Meg siente su propio corazon tratando de sincronizarse. Lo combate con furia, con terquedad, con la pura negacion a rendirse."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wrinkle-in-time/art/ch5-s6.webp",
+          "text": {
+            "en": "Mr. Murry tessers them out. He grabs Meg and Calvin and they wrinkle away from Camazotz. But Charles Wallace doesn't come. They leave him behind. They LEAVE HIM. Meg is screaming as they tesser and the last thing she sees is her little brother's empty eyes watching them disappear. He doesn't even look sad. That's how complete IT's control is.",
+            "zh": "默里先生带他们超时空穿越了。他抓住梅格和卡尔文，他们从卡马佐兹折叠离开。但查尔斯·华莱士没有跟来。他们把他留下了。他们把他留下了。梅格在穿越的时候尖叫着，她看到的最后一幕是她弟弟空洞的眼睛看着他们消失。他甚至不显得难过。'它'的控制就是这么彻底。",
+            "es": "El senor Murry los tesea fuera. Agarra a Meg y Calvin y se arrugan lejos de Camazotz. Pero Charles Wallace no viene. Lo dejan atras. Lo DEJAN. Meg esta gritando mientras tesean y lo ultimo que ve son los ojos vacios de su hermanito mirandolos desaparecer. Ni siquiera se ve triste. Asi de completo es el control de IT."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wrinkle-in-time/art/ch5-s7.webp",
+          "text": {
+            "en": "They land on a gray planet called Ixchel. Meg is badly hurt from the tesser — her body is frozen, she can barely move, she's furious at her father for leaving Charles Wallace behind. 'You left him!' she screams. And here's the devastation: her dad doesn't have a plan. He's not an action hero. He's a scientist who got in over his head and he couldn't save his own son.",
+            "zh": "他们降落在一个叫伊克切尔的灰色星球上。梅格在穿越中受了重伤——身体冻住了，几乎不能动，她对爸爸把查尔斯·华莱士留下来这件事怒不可遏。'你把他留下了！'她尖叫。最让人崩溃的是：她爸爸没有计划。他不是动作英雄。他是一个陷得太深的科学家，他连自己的儿子都救不了。",
+            "es": "Aterrizan en un planeta gris llamado Ixchel. Meg esta muy herida por el teser — su cuerpo esta congelado, apenas puede moverse, esta furiosa con su padre por dejar a Charles Wallace atras. 'Lo dejaste!' grita. Y aqui esta la devastacion: su papa no tiene un plan. No es un heroe de accion. Es un cientifico que se metio en algo mas grande que el y no pudo salvar a su propio hijo."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wrinkle-in-time/art/ch5-s8.webp",
+          "text": {
+            "en": "On Ixchel, tall blind creatures called beasts care for Meg. They can't see but they can feel everything — warmth, love, emotion. One of them, whom Meg calls Aunt Beast, holds her and wraps her in tenderness and Meg just... breaks. She cries for her brother, for her dad who isn't the hero she imagined, for herself. Sometimes you have to fall completely apart before you can figure out what you're made of.",
+            "zh": "在伊克切尔星上，高大失明的生物照顾梅格。他们看不见但能感受一切——温暖、爱、情感。其中一个，梅格叫她野兽阿姨，抱着她，用温柔包裹着她，梅格就……崩溃了。她为弟弟哭泣，为不是她想象中那个英雄的爸爸哭泣，为自己哭泣。有时候你必须彻底崩溃，才能弄清楚自己是由什么构成的。",
+            "es": "En Ixchel, criaturas altas y ciegas llamadas bestias cuidan a Meg. No pueden ver pero pueden sentir todo — calor, amor, emocion. Una de ellas, a quien Meg llama Tia Bestia, la sostiene y la envuelve en ternura y Meg simplemente... se quiebra. Llora por su hermano, por su papa que no es el heroe que imagino, por ella misma. A veces tienes que desmoronarte completamente antes de descubrir de que estas hecha."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wrinkle-in-time/art/ch5-s9.webp",
+          "text": {
+            "en": "The three Mrs. W's appear on Ixchel. They can't go to Camazotz themselves — the Dark Thing is too strong there even for them. Someone has to go back for Charles Wallace. Calvin can't do it. Mr. Murry can't do it. It has to be someone who has a connection to Charles Wallace that IT can't replicate. It has to be Meg. She's the only one. And she knows it.",
+            "zh": "三位W太太出现在伊克切尔。她们不能亲自去卡马佐兹——即使对她们来说那里的黑暗之力也太强了。必须有人回去救查尔斯·华莱士。卡尔文不行。默里先生不行。必须是一个跟查尔斯·华莱士有着'它'无法复制的联系的人。必须是梅格。只能是她。她知道。",
+            "es": "Las tres senoras W aparecen en Ixchel. No pueden ir a Camazotz ellas mismas — la Cosa Oscura es demasiado fuerte ahi incluso para ellas. Alguien tiene que volver por Charles Wallace. Calvin no puede. El senor Murry no puede. Tiene que ser alguien que tenga una conexion con Charles Wallace que IT no pueda replicar. Tiene que ser Meg. Ella es la unica. Y lo sabe."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Return",
+        "zh": "回去",
+        "es": "El regreso"
+      },
+      "coverImage": "/classic/wrinkle-in-time/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wrinkle-in-time/art/ch6-s1.webp",
+          "text": {
+            "en": "Meg tessers back to Camazotz alone. ALONE. She's fourteen and terrified and she's walking back into the mouth of a cosmic horror by herself. No Mrs. Whatsit to protect her. No Calvin's arm around her shoulders. No dad. Just Meg, with her messy hair and her stubborn heart and her absolute refusal to abandon her brother. She is shaking the entire time.",
+            "zh": "梅格独自超时空穿越回卡马佐兹。独自一人。她十四岁，吓得要死，她一个人走回宇宙恐怖的大嘴里。没有沃特希太太保护她。没有卡尔文的手臂搭在她肩上。没有爸爸。只有梅格，带着她乱糟糟的头发、她固执的心和她绝对不会抛弃弟弟的决心。她全程都在发抖。",
+            "es": "Meg tesea de vuelta a Camazotz sola. SOLA. Tiene catorce anos y esta aterrorizada y esta caminando de vuelta a la boca de un horror cosmico por si misma. Sin la senora Quesera para protegerla. Sin el brazo de Calvin en sus hombros. Sin papa. Solo Meg, con su pelo desordenado y su corazon terco y su absoluta negacion a abandonar a su hermano. Esta temblando todo el tiempo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wrinkle-in-time/art/ch6-s2.webp",
+          "text": {
+            "en": "She finds Charles Wallace standing in front of IT. The giant brain pulses. Charles Wallace looks at her with those empty eyes and says 'Why did you come back? You can't win. IT is stronger than anything you have.' And he's right, kind of. Meg is not stronger than IT. She's not smarter. She doesn't have magic or weapons or cosmic power. She has nothing.",
+            "zh": "她找到查尔斯·华莱士站在\"它\"面前。巨大的大脑在跳动。查尔斯·华莱士用那双空洞的眼睛看着她说'你为什么回来？你赢不了。它比你拥有的任何东西都强。'他说得对，某种程度上。梅格没有比\"它\"更强。也不比它更聪明。她没有魔法，没有武器，没有宇宙力量。她什么都没有。",
+            "es": "Encuentra a Charles Wallace parado frente a IT. El cerebro gigante pulsa. Charles Wallace la mira con esos ojos vacios y dice 'Por que volviste? No puedes ganar. IT es mas fuerte que cualquier cosa que tengas.' Y tiene razon, en cierto modo. Meg no es mas fuerte que IT. No es mas inteligente. No tiene magia ni armas ni poder cosmico. No tiene nada."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wrinkle-in-time/art/ch6-s3.webp",
+          "text": {
+            "en": "IT pushes at her mind. That horrible pulse, that rhythm that wants to swallow her heartbeat and make it its own. She feels herself slipping. It would be so easy to just... let go. Stop fighting. Join the sameness. No more pain, no more self-doubt, no more being the girl who doesn't fit. IT whispers that she's worthless anyway. Why fight for a self she doesn't even like?",
+            "zh": "\"它\"推挤着她的思想。那种可怕的脉动，那种想要吞噬她的心跳、让她变成自己一部分的节奏。她感觉自己在滑落。放手就好了……多容易。不再战斗。加入统一。不再有痛苦，不再有自我怀疑，不再是那个格格不入的女孩。\"它\"低语说她反正毫无价值。为一个她自己都不喜欢的自我而战有什么意义？",
+            "es": "IT empuja su mente. Ese horrible pulso, ese ritmo que quiere tragarse su latido y hacerlo suyo. Siente que se esta resbalando. Seria tan facil simplemente... dejarse ir. Dejar de pelear. Unirse a la igualdad. Sin mas dolor, sin mas inseguridad, sin mas ser la chica que no encaja. IT le susurra que de todos modos no vale nada. Para que pelear por un yo que ni siquiera le gusta?"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wrinkle-in-time/art/ch6-s4.webp",
+          "text": {
+            "en": "She tries anger first. That's her default, always has been. She screams at IT, rages at it, throws all her fury at that pulsing brain. But anger doesn't work. IT absorbs it. IT feeds on strong emotions, twists them, uses them as fuel. Anger just makes IT stronger. So that's out. She tries logic. Recites math, the periodic table, the irrational numbers. IT does math better. Everything she tries, IT does it better.",
+            "zh": "她先尝试了愤怒。那是她的默认模式，一直都是。她冲\"它\"尖叫、怒吼，把所有愤怒砸向那个跳动的大脑。但愤怒没有用。\"它\"吸收了。\"它\"靠强烈的情感为食，扭曲它们，当作燃料。愤怒只会让\"它\"更强。那行不通。她试了逻辑。背数学、元素周期表、无理数。\"它\"数学更好。她试的每样东西，\"它\"都做得更好。",
+            "es": "Primero intenta con enojo. Ese es su modo predeterminado, siempre lo ha sido. Le grita a IT, le lanza toda su furia a ese cerebro pulsante. Pero el enojo no funciona. IT lo absorbe. IT se alimenta de emociones fuertes, las tuerce, las usa como combustible. El enojo solo hace a IT mas fuerte. Asi que eso no. Intenta con logica. Recita matematicas, la tabla periodica, numeros irracionales. IT hace mejor las matematicas. Todo lo que intenta, IT lo hace mejor."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wrinkle-in-time/art/ch6-s5.webp",
+          "text": {
+            "en": "She's running out of ideas. She's running out of strength. Charles Wallace is right THERE, five feet away, and she can't reach him. He looks at her and recites cold facts about why resistance is futile and she wants to scream because those lips used to say 'I love you, Meg' and now they're just... a machine. A beautiful little machine saying horrible things.",
+            "zh": "她的办法用完了。力气也快没了。查尔斯·华莱士就在那里，五英尺远，她却够不到他。他看着她冷冰冰地陈述为什么抵抗毫无意义，她想尖叫，因为那张嘴以前说的是'我爱你，梅格'而现在只是……一台机器。一台说着可怕的话的漂亮小机器。",
+            "es": "Se le estan acabando las ideas. Se le esta acabando la fuerza. Charles Wallace esta AHI MISMO, a metro y medio, y no puede alcanzarlo. La mira y recita hechos frios sobre por que la resistencia es inutil y ella quiere gritar porque esos labios solian decir 'te amo, Meg' y ahora son solo... una maquina. Una hermosa maquinita diciendo cosas horribles."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wrinkle-in-time/art/ch6-s6.webp",
+          "text": {
+            "en": "And then Mrs. Which's gift comes back to her. Your faults are your strengths. What does Meg have that IT doesn't? Not intelligence — IT has more. Not anger — IT can use it. Not stubbornness — wait. Actually. Maybe stubbornness. But stubbornness for what? What is the one thing a giant evil brain cannot do, cannot feel, cannot compute? What is the thing that makes no logical sense at all?",
+            "zh": "然后沃奇太太的礼物回到了她脑海里。你的缺点就是你的优势。梅格有什么是\"它\"没有的？不是智力——\"它\"有更多。不是愤怒——\"它\"能利用。不是固执——等等。也许固执。但为什么而固执？一个巨大的邪恶大脑做不到、感受不到、计算不了的那个东西是什么？那个完全不合逻辑的东西是什么？",
+            "es": "Y entonces el regalo de la senora Cual vuelve a ella. Tus defectos son tus fortalezas. Que tiene Meg que IT no tiene? No inteligencia — IT tiene mas. No enojo — IT puede usarlo. No terquedad — espera. De hecho. Quiza terquedad. Pero terquedad para que? Cual es la unica cosa que un cerebro malvado gigante no puede hacer, no puede sentir, no puede computar? Cual es la cosa que no tiene ningun sentido logico?"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Love",
+        "zh": "爱",
+        "es": "Amor"
+      },
+      "coverImage": "/classic/wrinkle-in-time/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wrinkle-in-time/art/ch7-s1.webp",
+          "text": {
+            "en": "Love. It's love. The answer is so simple it almost seems stupid, but it's love. IT can calculate, IT can control, IT can reason and argue and overpower. But IT cannot love. IT literally does not have the capacity. Love is irrational, it's messy, it's choosing someone even when they hurt you, even when it makes no sense. IT can't replicate it. IT can't even understand it.",
+            "zh": "爱。是爱。答案简单到几乎显得愚蠢，但就是爱。\"它\"能计算，\"它\"能控制，\"它\"能推理辩论和压制。但\"它\"不能爱。\"它\"字面意义上没有这个能力。爱是非理性的、混乱的、是即使对方伤害你也选择他们、即使毫无道理也选择。\"它\"复制不了。\"它\"甚至理解不了。",
+            "es": "Amor. Es amor. La respuesta es tan simple que casi parece tonta, pero es amor. IT puede calcular, IT puede controlar, IT puede razonar y argumentar y dominar. Pero IT no puede amar. IT literalmente no tiene la capacidad. El amor es irracional, es desordenado, es elegir a alguien incluso cuando te lastima, incluso cuando no tiene sentido. IT no puede replicarlo. IT ni siquiera puede entenderlo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wrinkle-in-time/art/ch7-s2.webp",
+          "text": {
+            "en": "Meg looks at Charles Wallace and starts talking to him. Not to IT. To HIM. She says 'Charles Wallace, I love you.' And IT pushes back hard, the pulse hammering, trying to drown her out. But she says it again. 'I love you, Charles Wallace.' She thinks about making sandwiches at midnight. She thinks about his hand in hers. She thinks about how he always knew when she was sad.",
+            "zh": "梅格看着查尔斯·华莱士开始对他说话。不是对\"它\"。对他。她说'查尔斯·华莱士，我爱你。'\"它\"猛烈地反击，脉动像锤子一样敲打着，试图淹没她的声音。但她又说了一遍。'我爱你，查尔斯·华莱士。'她想起午夜一起做三明治。她想起他的手握在她手里。她想起他总是知道她什么时候难过。",
+            "es": "Meg mira a Charles Wallace y empieza a hablarle. No a IT. A EL. Dice 'Charles Wallace, te amo.' Y IT empuja con fuerza, el pulso martillando, tratando de ahogarla. Pero lo dice de nuevo. 'Te amo, Charles Wallace.' Piensa en hacer sandwiches a medianoche. Piensa en su mano en la suya. Piensa en como el siempre sabia cuando ella estaba triste."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wrinkle-in-time/art/ch7-s3.webp",
+          "text": {
+            "en": "IT is confused. Love doesn't compute. It's not an equation. It's not a force IT can absorb or redirect. Every time Meg says 'I love you' it's like throwing a wrench into IT's perfect machinery. The pulse stutters. Charles Wallace blinks. Just for a SECOND, something flickers behind those empty eyes. Something that was always there, buried under IT's control.",
+            "zh": "\"它\"困惑了。爱无法计算。它不是方程式。它不是\"它\"能吸收或转移的力量。每次梅格说'我爱你'就像往\"它\"的完美机器里扔了一个扳手。脉动卡顿了。查尔斯·华莱士眨了眨眼。就那么一秒，那双空洞的眼睛后面有什么东西闪了一下。那个一直都在的东西，被埋在\"它\"的控制之下。",
+            "es": "IT esta confundido. El amor no computa. No es una ecuacion. No es una fuerza que IT pueda absorber o redirigir. Cada vez que Meg dice 'te amo' es como lanzar una llave inglesa a la maquinaria perfecta de IT. El pulso tartamudea. Charles Wallace parpadea. Solo por un SEGUNDO, algo parpadea detras de esos ojos vacios. Algo que siempre estuvo ahi, enterrado bajo el control de IT."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wrinkle-in-time/art/ch7-s4.webp",
+          "text": {
+            "en": "Meg doesn't stop. She pours every ounce of love she has into her words. She loves his weird brilliance. She loves that he made her a sandwich when she couldn't sleep. She loves that he never fits in either. She loves that he trusted her to come back. She loves him stubbornly, illogically, with the same stubbornness that everyone told her was her biggest flaw. Her flaw IS her strength. MRS. WHICH WAS RIGHT.",
+            "zh": "梅格没有停下。她把每一丝爱都倾注到她的话语里。她爱他古怪的聪明。她爱他在她睡不着的时候给她做三明治。她爱他也从来不合群。她爱他相信她会回来。她固执地、不合逻辑地爱着他，用的正是所有人都说是她最大缺点的那份固执。她的缺点就是她的优势。沃奇太太是对的。",
+            "es": "Meg no se detiene. Vierte cada gota de amor que tiene en sus palabras. Ama su brillantez rara. Ama que le hizo un sandwich cuando no podia dormir. Ama que el tampoco encaja. Ama que confio en que ella volveria. Lo ama tercamente, ilogicamente, con la misma terquedad que todos le dijeron que era su mayor defecto. Su defecto ES su fortaleza. LA SENORA CUAL TENIA RAZON."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wrinkle-in-time/art/ch7-s5.webp",
+          "text": {
+            "en": "Charles Wallace's eyes change. The emptiness cracks. He looks at her — really LOOKS at her — and says 'Meg?' Like he's waking up from a dream. Like he's been drowning and just broke the surface. And then he runs to her. He throws his arms around her and he's crying and he says 'Meg, I knew you'd come back. I knew it.' The little boy is BACK. IT couldn't hold him against love like that.",
+            "zh": "查尔斯·华莱士的眼睛变了。空洞裂开了。他看着她——真正地看着她——说'梅格？'就像他从梦中醒来。就像他一直在溺水而刚刚浮出水面。然后他跑向她。他扑进她怀里哭着说'梅格，我知道你会回来的。我就知道。'小男孩回来了。\"它\"抵不过那样的爱。",
+            "es": "Los ojos de Charles Wallace cambian. El vacio se resquebraja. La mira — realmente la MIRA — y dice 'Meg?' Como si estuviera despertando de un sueno. Como si se estuviera ahogando y acabara de romper la superficie. Y entonces corre hacia ella. La abraza y esta llorando y dice 'Meg, sabia que volverias. Lo sabia.' El ninito VOLVIO. IT no pudo retenerlo contra un amor asi."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wrinkle-in-time/art/ch7-s6.webp",
+          "text": {
+            "en": "IT screams. Not with sound — with force. The whole room shakes, the brain pulses wildly, out of rhythm for the first time. But it's too late. Charles Wallace is free. Meg grabs his hand and suddenly the Mrs. W's are there, folding space around them, tessering them home. The wrinkle opens and closes and they're falling through stars and dimensions and colors that don't have names.",
+            "zh": "\"它\"尖叫了。不是用声音——是用力量。整个房间在震动，大脑疯狂地跳动，第一次失去了节奏。但已经太晚了。查尔斯·华莱士自由了。梅格抓住他的手，突然W太太们出现了，在他们周围折叠空间，带他们回家。皱纹打开又关闭，他们穿过星星和维度和没有名字的颜色在坠落。",
+            "es": "IT grita. No con sonido — con fuerza. Todo el cuarto tiembla, el cerebro pulsa salvajemente, fuera de ritmo por primera vez. Pero es demasiado tarde. Charles Wallace es libre. Meg le agarra la mano y de repente las senoras W estan ahi, doblando el espacio a su alrededor, teseandolos a casa. La arruga se abre y se cierra y estan cayendo a traves de estrellas y dimensiones y colores que no tienen nombre."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wrinkle-in-time/art/ch7-s7.webp",
+          "text": {
+            "en": "They land in their own backyard. Their BACKYARD. The garden, the house, the light in the kitchen window. Mr. Murry is there. Calvin is there. The twins Sandy and Dennys come running out. Their mom bursts through the door. And Meg is holding Charles Wallace's hand and he's himself again and their dad is HOME and for the first time in maybe her whole life, Meg feels like she belongs.",
+            "zh": "他们降落在自己家的后院。后院。花园、房子、厨房窗户里的灯光。默里先生在那里。卡尔文在那里。双胞胎桑迪和丹尼斯跑了出来。他们的妈妈冲出门来。梅格拉着查尔斯·华莱士的手，他又是他自己了，他们的爸爸回家了，可能这辈子第一次，梅格觉得自己属于这里。",
+            "es": "Aterrizan en su propio patio trasero. Su PATIO. El jardin, la casa, la luz en la ventana de la cocina. El senor Murry esta ahi. Calvin esta ahi. Los gemelos Sandy y Dennys salen corriendo. Su mama sale volando por la puerta. Y Meg esta sosteniendo la mano de Charles Wallace y el es el mismo otra vez y su papa esta EN CASA y por primera vez en quiza toda su vida, Meg siente que pertenece."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wrinkle-in-time/art/ch7-s8.webp",
+          "text": {
+            "en": "Mrs. Whatsit, Mrs. Who, and Mrs. Which shimmer in the garden for just a moment. They don't say goodbye — they don't need to. Mrs. Whatsit says 'I haven't been a star for a very long time, but I'm still dazzled by the light you carry.' And then they're gone. Back to fighting darkness across the universe. But they left Meg with the truth she needed all along: being different isn't a defect. It's a superpower.",
+            "zh": "沃特希太太、沃胡太太和沃奇太太在花园里闪烁了片刻。她们没有说再见——不需要。沃特希太太说'我很久没有做星星了，但你身上的光仍然让我目眩。'然后她们就走了。回到跨宇宙对抗黑暗的战斗中去。但她们留给梅格一个她一直都需要的真相：与众不同不是缺陷。它是超能力。",
+            "es": "La senora Quesera, la senora Quera y la senora Cual brillan en el jardin por solo un momento. No se despiden — no necesitan hacerlo. La senora Quesera dice 'No he sido una estrella por mucho tiempo, pero todavia me deslumbra la luz que llevas.' Y luego se van. De vuelta a pelear contra la oscuridad a traves del universo. Pero le dejaron a Meg la verdad que necesitaba todo el tiempo: ser diferente no es un defecto. Es un superpoder."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wrinkle-in-time/art/ch7-s9.webp",
+          "text": {
+            "en": "And that's A Wrinkle in Time. A book about a girl who thinks she's nothing special and saves the entire universe with love. A book that says the weird kids, the angry kids, the ones who don't fit in — THEY'RE the warriors. Your stubbornness is a weapon. Your sensitivity is a gift. Your refusal to be like everyone else? That's literally what defeats evil. Madeleine L'Engle wrote this for every kid who ever felt broken. You're not broken. You're a wrinkle in time.",
+            "zh": "这就是《时间的皱纹》。一本关于一个觉得自己毫不特别的女孩用爱拯救了整个宇宙的书。一本告诉你那些古怪的孩子、愤怒的孩子、格格不入的孩子——他们才是战士。你的固执是武器。你的敏感是天赋。你拒绝跟别人一样？那就是打败邪恶的东西。马德琳·英格尔写这本书是给每一个觉得自己坏掉了的孩子。你没有坏。你是时间的皱纹。",
+            "es": "Y eso es Una arruga en el tiempo. Un libro sobre una chica que piensa que no es nada especial y salva al universo entero con amor. Un libro que dice que los ninos raros, los ninos enojados, los que no encajan — ELLOS son los guerreros. Tu terquedad es un arma. Tu sensibilidad es un regalo. Tu negacion a ser como todos los demas? Eso es literalmente lo que derrota al mal. Madeleine L'Engle escribio esto para cada nino que alguna vez se sintio roto. No estas roto. Eres una arruga en el tiempo."
+          }
+        }
+      ]
+    }
+  ]
+}

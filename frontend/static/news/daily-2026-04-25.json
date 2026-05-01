@@ -1,0 +1,486 @@
+{
+  "slug": "daily-2026-04-25",
+  "title": {
+    "en": "2026-04-25"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Assassination Attempt on President Trump at WHCD"
+      },
+      "body": {
+        "en": "A 31-year-old suspect, Cole Tomas Allen, was arrested after firing shots at the Washington Hilton during the White House Correspondents' Dinner. President Trump, the First Lady, and VP JD Vance were safely evacuated, while a Secret Service officer was saved by his ballistic vest."
+      },
+      "leftFraming": {
+        "en": "Critics questioned the security failure at such a high-profile event and used the incident to call for stricter firearm regulations. They also expressed concern over the rising climate of political violence and the potential for further instability."
+      },
+      "rightFraming": {
+        "en": "Supporters praised the Secret Service for their swift response and used the attack to highlight the ongoing threats against the President. They argued that the suspect's background and motives must be thoroughly investigated to prevent future attempts."
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/apr/25/trump-whcd-shooting-incident/",
+          "bias": "left"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Assassination_attempts_on_Donald_Trump",
+          "bias": "central"
+        },
+        {
+          "name": "Justice Department",
+          "url": "https://www.justice.gov/opa/pr/suspect-charged-washington-hilton-shooting/",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Trump Abruptly Cancels Peace Mission to Pakistan"
+      },
+      "body": {
+        "en": "President Trump ordered special envoys Steve Witkoff and Jared Kushner to return home, canceling high-level talks with Iran scheduled in Islamabad. Trump cited internal Iranian infighting and a desire to avoid 'unproductive' long-distance travel, stating the U.S. would 'deal by telephone' instead."
+      },
+      "leftFraming": {
+        "en": "Diplomatic experts warned that canceling the talks could lead to a dangerous escalation and missed opportunities for a peaceful resolution. They criticized the administration's reliance on 'telephone diplomacy' for complex geopolitical negotiations."
+      },
+      "rightFraming": {
+        "en": "Administration officials defended the decision, stating that the U.S. will not participate in 'charades' while Iran remains unstable. They emphasized that the U.S. maintains a position of strength and will only negotiate on its own terms."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/25/trump-cancels-envoy-trip-pakistan-iran-talks/",
+          "bias": "central"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-calls-off-islamabad-peace-mission/article20260425.ece",
+          "bias": "central"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/trump-cancels-kushner-witkoff-pakistan-trip-2026-04-25/",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Tragic Mass Shooting in Shreveport Leaves Eight Children Dead"
+      },
+      "body": {
+        "en": "A 31-year-old suspect, Shamar Elkins, killed eight children in a domestic violence incident in Shreveport, Louisiana, before being killed by police following a pursuit. The horrific attack has devastated the local community as authorities investigate the events leading up to the tragedy."
+      },
+      "leftFraming": {
+        "en": "Gun control advocates pointed to the tragedy as another example of the urgent need for comprehensive background checks and red flag laws. They argued that domestic abusers should never have access to firearms, especially in residential settings."
+      },
+      "rightFraming": {
+        "en": "Law enforcement supporters highlighted the bravery of the officers who stopped the suspect, preventing further loss of life. They emphasized the importance of addressing mental health and domestic violence issues through local community support."
+      },
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/shreveport-louisiana-mass-shooting-elkins-2026-04-25/",
+          "bias": "central"
+        },
+        {
+          "name": "USA Today",
+          "url": "https://www.usatoday.com/story/news/nation/2026/04/25/shreveport-louisiana-shooting-children-killed/20260425001/",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "EF4 Tornado Hits Enid as Wildfires Rage in Georgia"
+      },
+      "body": {
+        "en": "A powerful EF4 tornado caused massive destruction in Enid, Oklahoma, as a multi-day weather system battered the Plains. Simultaneously, in Georgia, massive wildfires in Brantley County destroyed nearly 90 homes, forcing widespread evacuations and emergency responses."
+      },
+      "leftFraming": {
+        "en": "Environmentalists linked these extreme weather events to climate change, urging immediate action to reduce emissions and invest in resilient infrastructure. They called for more federal aid for communities on the front lines of climate disasters."
+      },
+      "rightFraming": {
+        "en": "Disaster relief agencies focused on the immediate response and recovery efforts, praising the resilience of the affected communities. They emphasized the need for better early warning systems and land management practices to mitigate future risks."
+      },
+      "sources": [
+        {
+          "name": "Weather Channel",
+          "url": "https://weather.com/news/news/2026-04-25-oklahoma-tornado-georgia-wildfires/",
+          "bias": "central"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/04/25/us/enid-tornado-georgia-wildfires-update/",
+          "bias": "left"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Dozens Detained After Veterans' Protest at Capitol"
+      },
+      "body": {
+        "en": "More than 60 military veterans and family members were arrested after staging a sit-in at the Cannon House Office Building in Washington, D.C. The protesters were demanding an end to the ongoing military conflict with Iran and a shift in federal defense spending priorities."
+      },
+      "leftFraming": {
+        "en": "Supporters of the veterans praised their courage in speaking out against what they call an 'unnecessary war.' They argued that the voices of those who have served should be prioritized in debates over national security and foreign policy."
+      },
+      "rightFraming": {
+        "en": "Critics argued that while they respect the service of the protesters, disrupting government proceedings is an inappropriate way to voice political dissent. They maintained that current military actions are necessary to protect American interests."
+      },
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/25/veterans-protest-iran-war-arrests-dc/",
+          "bias": "left"
+        },
+        {
+          "name": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/2026/04/25/veterans-arrested-cannon-building-protest/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU and U.S. Sign Landmark Critical Minerals Pact"
+      },
+      "body": {
+        "en": "The European Union and the United States signed a memorandum of understanding to coordinate the supply of critical minerals. The agreement is specifically designed to reduce dependence on China for materials essential to the defense and high-tech industries."
+      },
+      "leftFraming": {
+        "en": "Supporters of the pact argued that it is a vital step toward 'de-risking' the European economy from Chinese influence. However, some activists warned that the hunt for minerals must not come at the expense of environmental standards or human rights in mining regions."
+      },
+      "rightFraming": {
+        "en": "Business analysts praised the deal as a necessary move to secure supply chains for Western industries. They emphasized that cooperation between the EU and U.S. is essential to counter China's dominance in the global green energy transition."
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/eu-us-critical-minerals-pact-2026-04-25/",
+          "bias": "central"
+        },
+        {
+          "name": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-us-critical-minerals-deal-china-dependence/",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU Leaders Debate Suspension of Israel Trade Agreement"
+      },
+      "body": {
+        "en": "At an informal summit in Cyprus, EU leaders debated whether to terminate the EU-Israel Association Agreement. Spanish Prime Minister Pedro S\u00e1nchez led the push, arguing that Israel's actions in the Middle East breach human rights obligations, though other nations remain divided."
+      },
+      "leftFraming": {
+        "en": "Proponents of the suspension argued that the EU must use its economic leverage to enforce international law and stop civilian casualties. They praised S\u00e1nchez for his leadership in challenging what they see as a double standard in EU policy."
+      },
+      "rightFraming": {
+        "en": "Skeptics, including representatives from Germany and Italy, warned that terminating the agreement would damage a vital strategic partnership and reduce the EU's influence in the region. They argued for continued dialogue over punitive economic measures."
+      },
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/04/25/eu-leaders-cyprus-summit-israel-trade-agreement/",
+          "bias": "central"
+        },
+        {
+          "name": "El Pa\u00eds",
+          "url": "https://elpais.com/internacional/2026-04-25/sanchez-presiona-a-la-ue-para-suspender-el-acuerdo-con-israel.html",
+          "bias": "left"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "France and Greece Renew Strategic Defense Partnership"
+      },
+      "body": {
+        "en": "French President Emmanuel Macron and Greek Prime Minister Kyriakos Mitsotakis met in Athens to renew their bilateral strategic defense partnership. Macron emphasized that the EU's mutual defense clause is 'not just words,' citing joint military aid to Cyprus as a key example."
+      },
+      "leftFraming": {
+        "en": "Supporters of the move saw it as a cornerstone of European 'strategic autonomy,' demonstrating that EU nations can coordinate defense independently of NATO. They argued that such partnerships are essential for maintaining stability in the Eastern Mediterranean."
+      },
+      "rightFraming": {
+        "en": "Critics cautioned that bilateral defense pacts could undermine the cohesion of the broader NATO alliance and create friction with other regional powers. They argued that defense spending should be more closely integrated within existing international frameworks."
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/04/25/macron-mitsotakis-renew-france-greece-defense-pact/",
+          "bias": "left"
+        },
+        {
+          "name": "Kathimerini",
+          "url": "https://www.ekathimerini.com/news/123456/macron-mitsotakis-renew-strategic-partnership-in-athens/",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "French Prosecutors Charge 88 in Massive Crypto Kidnapping Ring"
+      },
+      "body": {
+        "en": "Prosecutors in France have charged 88 individuals in connection with a series of violent kidnappings and extortion attempts targeting wealthy cryptocurrency investors. The criminal network allegedly used sophisticated tracking methods to identify and target victims across Europe."
+      },
+      "leftFraming": {
+        "en": "Advocates for digital privacy argued that the case highlights the dangers of public blockchain data and the need for better tools to protect investor anonymity. They called for more robust security measures to prevent such targeted violence in the future."
+      },
+      "rightFraming": {
+        "en": "Law enforcement officials praised the multi-agency effort that broke up the ring, emphasizing that the 'Wild West' era of crypto-crime is ending. They argued that increased regulation and transparency in the sector are necessary to protect the public."
+      },
+      "sources": [
+        {
+          "name": "Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/france-charges-88-in-crypto-kidnapping-extortion-ring/",
+          "bias": "central"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/world-europe-20260425-france-crypto-gang-charges/",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Ireland Warns EU Housing Rules May Backfire"
+      },
+      "body": {
+        "en": "The Irish government has warned that Brussels' attempts to simplify housing regulations through 'omnibus' rules are causing friction and could slow down urgent construction. Several EU nations joined Ireland in expressing concern that the one-size-fits-all approach ignores local market conditions."
+      },
+      "leftFraming": {
+        "en": "Housing activists argued that the EU should focus on funding public housing projects rather than deregulating the private market. They expressed concern that the new rules would prioritize the interests of large developers over the needs of low-income tenants."
+      },
+      "rightFraming": {
+        "en": "Market analysts argued that streamlining regulations is necessary to address the continent-wide housing shortage. They suggested that the friction is a natural part of transitioning to a more efficient and integrated European housing market."
+      },
+      "sources": [
+        {
+          "name": "Irish Times",
+          "url": "https://www.irishtimes.com/business/economy/2026/04/25/ireland-warns-eu-housing-omnibus-backfire/",
+          "bias": "central"
+        },
+        {
+          "name": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/business/2026/04/25/eu-housing-regulation-clash-ireland-warning/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Iran-U.S. Standoff in Islamabad Ends Without Breakthrough"
+      },
+      "body": {
+        "en": "Iranian Foreign Minister Abbas Araghchi concluded meetings in Islamabad, Pakistan, without a breakthrough in the standoff with the U.S. Iran continues to insist on indirect talks and refuses to meet American representatives directly until the naval blockade on its ports is lifted."
+      },
+      "leftFraming": {
+        "en": "Diplomatic sources characterized the deadlock as a failure of both sides to move past rigid preconditions. They urged the international community to provide a neutral platform for mediation to prevent a further deterioration of the security situation in the Persian Gulf."
+      },
+      "rightFraming": {
+        "en": "Defense analysts argued that Iran's refusal to negotiate directly is a stalling tactic designed to buy time for its regional ambitions. They maintained that the U.S. blockade is a necessary tool of pressure that should not be lifted without significant concessions."
+      },
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/20260425/iran-us-standoff-islamabad-talks-fail/",
+          "bias": "central"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/20260425/iran-us-talks-deadlock-islamabad-blockade-remains/",
+          "bias": "left"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Iran Resumes Commercial International Flights from Tehran"
+      },
+      "body": {
+        "en": "Despite the ongoing diplomatic tensions, Iran has resumed commercial international flights from Tehran\u2019s Imam Khomeini International Airport for the first time in two months. Initial routes have been restored to Istanbul, Muscat, and Medina, providing a much-needed link for travelers."
+      },
+      "leftFraming": {
+        "en": "Humanitarian organizations welcomed the resumption of flights as a positive sign that could ease the isolation of the Iranian people. They called for more measures to facilitate the movement of civilians and essential goods amidst the ongoing regional conflicts."
+      },
+      "rightFraming": {
+        "en": "Security analysts cautioned that the resumption of flights could be used by Tehran to bypass sanctions or transport sensitive materials. They urged regional neighbors to maintain strict monitoring of cargo and passenger lists to ensure safety."
+      },
+      "sources": [
+        {
+          "name": "Press TV",
+          "url": "https://www.presstv.ir/Detail/2026/04/25/Iran-resumes-international-flights-Tehran-airport/",
+          "bias": "right"
+        },
+        {
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/iran-tehran-airport-resumes-flights-amid-us-tensions/",
+          "bias": "left"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Netanyahu Orders Hard Strikes on Hezbollah Following Escalation"
+      },
+      "body": {
+        "en": "Israeli Prime Minister Benjamin Netanyahu has ordered the military to 'strike Hezbollah hard,' effectively ending a brief period of de-escalation. The order follows reported ceasefire violations and the collapse of the Islamabad peace talks, raising fears of a full-scale regional war."
+      },
+      "leftFraming": {
+        "en": "International observers warned that a massive military escalation would have devastating consequences for civilians in both Lebanon and Israel. They called for an immediate return to diplomatic efforts and the deployment of international peacekeepers to the border."
+      },
+      "rightFraming": {
+        "en": "Security experts in Israel argued that the strikes are a necessary response to persistent threats and that a firm military stance is the only way to restore deterrence. They emphasized that the responsibility for the escalation lies with Hezbollah and its backers."
+      },
+      "sources": [
+        {
+          "name": "Haaretz",
+          "url": "https://www.haaretz.com/israel-news/2026-04-25/netanyahu-orders-military-to-strike-hezbollah-hard/0000018f-20260425/",
+          "bias": "left"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/israel-strikes-hezbollah-netanyahu-orders-escalation-20260425/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Sanya 2026 Asian Beach Games Highlight Regional Sports"
+      },
+      "body": {
+        "en": "The Sanya 2026 Asian Beach Games continued in China, featuring major competitions in beach volleyball, 3x3 basketball, and sailing. A notable highlight was an all-Qatari Round of 16 clash in men's beach volleyball, showcasing the rising talent in the region."
+      },
+      "leftFraming": {
+        "en": "Cultural commentators praised the games for promoting regional unity and showcasing the diverse athletic talents of Asian nations. They emphasized the importance of sports diplomacy in fostering positive relations amidst geopolitical tensions."
+      },
+      "rightFraming": {
+        "en": "Sports analysts focused on the competitive nature of the events and the professionalization of beach sports across Asia. They noted that the games serve as an important stepping stone for athletes preparing for global competitions."
+      },
+      "sources": [
+        {
+          "name": "Qatar News Agency",
+          "url": "https://www.qna.org.qa/en/news-area/news/2026-04-25/sanya-2026-asian-beach-games-updates/",
+          "bias": "central"
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20260425/sanya-asian-beach-games-highlights/index.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "China Wins Blind Football Asian Championship"
+      },
+      "body": {
+        "en": "China defeated Japan 1-0 to win the 2026 IBSA Men's Blind Football Asian Championship, securing their eighth regional title. The victory also earns them a direct spot in the 2028 Los Angeles Paralympics, continuing their dominance in the sport."
+      },
+      "leftFraming": {
+        "en": "Disability rights advocates celebrated the win as an inspiration for athletes with impairments across Asia. They called for more funding and visibility for para-sports to ensure that all athletes have the opportunity to compete at the highest level."
+      },
+      "rightFraming": {
+        "en": "Sports commentators praised the tactical discipline and skill of the Chinese team, noting that their consistent performance sets a high standard for the region. They emphasized the importance of rigorous training and development programs in achieving such success."
+      },
+      "sources": [
+        {
+          "name": "Asian News Network",
+          "url": "https://asianews.network/china-wins-blind-football-asian-championship-2026/",
+          "bias": "central"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/Spotlight/Sports/China-secures-eighth-blind-football-asian-title/",
+          "bias": "right"
+        }
+      ]
+    }
+  ]
+}

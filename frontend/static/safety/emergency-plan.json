@@ -1,0 +1,241 @@
+{
+  "slug": "emergency-plan",
+  "title": {
+    "en": "When Things Go Wrong: Your Emergency Plan"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "When Things Go Wrong: Your Emergency Plan"
+      },
+      "subheading": {
+        "en": "911, first aid, bystander mode -- be the one who knows what to do."
+      },
+      "bridge": {
+        "en": "Here's why this matters more than you think..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#fef2f2'/><g transform='translate(170,85)'><circle cx='0' cy='0' r='55' fill='#dc2626' opacity='0.04'/><circle cx='0' cy='0' r='38' fill='#dc2626' opacity='0.06'/><g transform='translate(-18,-22)'><rect x='4' y='0' width='28' height='38' rx='4' fill='none' stroke='#dc2626' stroke-width='2'/><circle cx='18' cy='8' r='4' fill='#dc2626' opacity='0.2'/><line x1='10' y1='16' x2='26' y2='16' stroke='#dc2626' stroke-width='1.5' opacity='0.3'/><line x1='10' y1='22' x2='26' y2='22' stroke='#dc2626' stroke-width='1.5' opacity='0.3'/><line x1='10' y1='28' x2='20' y2='28' stroke='#dc2626' stroke-width='1.5' opacity='0.3'/><g stroke='#dc2626' stroke-width='1.5' opacity='0.5'><line x1='-6' y1='10' x2='-14' y2='6'/><line x1='-6' y1='20' x2='-14' y2='24'/><line x1='40' y1='10' x2='48' y2='6'/><line x1='40' y1='20' x2='48' y2='24'/></g></g></g><text x='170' y='165' fill='#374151' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>Most people freeze.</text><text x='170' y='185' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>You won't.</text><g fill='#dc2626' opacity='0.15'><circle cx='50' cy='45' r='3'/><circle cx='290' cy='50' r='4'/><circle cx='55' cy='200' r='3'/><circle cx='285' cy='195' r='3'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why Emergency Skills Matter"
+      },
+      "quote": {
+        "en": "In a crisis, the difference between someone who helps and someone who watches is almost never courage. It's preparation. The person who acts is the one who already knows what to do."
+      },
+      "attribution": {
+        "en": "American Red Cross training"
+      },
+      "body": {
+        "en": "Here's what actually happens in an emergency: most people freeze. Not because they don't care. Not because they're cowards. Because their brains hit a wall -- they don't know what to do, so they do nothing. They stand there, waiting for someone else to take charge.\n\nResearch on bystander behavior shows that in groups, people are actually LESS likely to help. It's called the bystander effect -- everyone assumes someone else will step up. The larger the crowd, the longer it takes for anyone to act.\n\nBut there's a simple fix: knowledge. Studies show that people who have even basic emergency training are dramatically more likely to act. Not because they're braver. Because they've already rehearsed the steps in their mind. When the moment comes, they don't have to think -- they just do.\n\nThat's what this deck is for. By the time you finish reading, you'll know how to call for help effectively, handle the most common emergencies, and be the person who acts while everyone else is still processing what happened.\n\nYou don't need to be a paramedic. You just need to know the basics -- and you're about to."
+      },
+      "bridge": {
+        "en": "Let's start with the most important skill: calling 911..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>WHAT HAPPENS IN AN EMERGENCY</text><g transform='translate(30,45)'><g><rect width='130' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='65' y='22' fill='#dc2626' font-size='22' text-anchor='middle' font-family='sans-serif' font-weight='700'>70%</text><text x='65' y='40' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>of people freeze</text><text x='65' y='55' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Bystander effect</text></g><g transform='translate(150,0)'><rect width='130' height='70' rx='8' fill='#22c55e' opacity='0.08'/><text x='65' y='22' fill='#22c55e' font-size='22' text-anchor='middle' font-family='sans-serif' font-weight='700'>You</text><text x='65' y='40' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>will know what to do</text><text x='65' y='55' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>After this deck</text></g></g><g transform='translate(30,135)'><rect width='280' height='60' rx='8' fill='#dc2626' opacity='0.05'/><text x='140' y='20' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>The difference isn't courage.</text><text x='140' y='38' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>It's preparation.</text></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "How to Call 911 (The Right Way)"
+      },
+      "quote": {
+        "en": "The first 60 seconds of a 911 call determine how fast help arrives. Location first. Always location first."
+      },
+      "attribution": {
+        "en": "NENA (National Emergency Number Association)"
+      },
+      "body": {
+        "en": "You'd think calling 911 is simple. But in a real emergency, people panic, forget details, and waste critical seconds. Here's the framework that dispatchers wish everyone knew:\n\n**Location first.** Before anything else, say where you are. \"I'm at 425 Oak Street, apartment 3B\" or \"I'm in the parking lot behind Target on Main Street.\" If you're somewhere unfamiliar, check your maps app, look for street signs, or describe landmarks. If you get disconnected, they can still send help if they have your location.\n\n**What happened.** Keep it simple and specific. \"Someone collapsed and isn't breathing.\" \"There's been a car accident, two vehicles, someone is trapped.\" \"A person is having a seizure.\" Don't diagnose -- describe what you see.\n\n**Stay on the line.** The dispatcher will tell you what to do while help is coming. They might walk you through CPR, tell you how to control bleeding, or give you instructions to keep someone safe. Don't hang up unless they tell you to.\n\n**You can call 911 even without cell service.** Any phone -- even one without an active plan -- can dial 911. If you find an old phone in a drawer, it can still save a life.\n\n**You won't get in trouble.** Many states have Good Samaritan laws that protect you when you call for help, even if there are drugs or alcohol involved."
+      },
+      "bridge": {
+        "en": "While you wait for help, here's what you can do..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE 911 FRAMEWORK</text><g transform='translate(30,42)'><g><rect width='280' height='32' rx='6' fill='#dc2626' opacity='0.1'/><circle cx='16' cy='16' r='10' fill='#dc2626' opacity='0.2'/><text x='16' y='20' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>1</text><text x='35' y='14' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>LOCATION FIRST</text><text x='35' y='26' fill='#374151' font-size='7' font-family='sans-serif'>Address, intersection, or landmarks</text></g><g transform='translate(0,38)'><rect width='280' height='32' rx='6' fill='#dc2626' opacity='0.06'/><circle cx='16' cy='16' r='10' fill='#dc2626' opacity='0.15'/><text x='16' y='20' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>2</text><text x='35' y='14' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='600'>What happened</text><text x='35' y='26' fill='#374151' font-size='7' font-family='sans-serif'>Describe what you see, don't diagnose</text></g><g transform='translate(0,76)'><rect width='280' height='32' rx='6' fill='#dc2626' opacity='0.06'/><circle cx='16' cy='16' r='10' fill='#dc2626' opacity='0.15'/><text x='16' y='20' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>3</text><text x='35' y='14' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='600'>Stay on the line</text><text x='35' y='26' fill='#374151' font-size='7' font-family='sans-serif'>Dispatcher will guide you until help arrives</text></g></g><g transform='translate(30,160)'><rect width='135' height='40' rx='6' fill='#dc2626' opacity='0.05'/><text x='68' y='16' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>No cell plan?</text><text x='68' y='30' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>911 still works</text></g><g transform='translate(175,160)'><rect width='135' height='40' rx='6' fill='#dc2626' opacity='0.05'/><text x='68' y='16' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Afraid of trouble?</text><text x='68' y='30' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>Good Samaritan laws</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "First Aid Basics That Save Lives"
+      },
+      "quote": {
+        "en": "You don't need a medical degree. Three skills -- stop bleeding, clear an airway, position for recovery -- cover the vast majority of emergencies."
+      },
+      "attribution": {
+        "en": "American Red Cross"
+      },
+      "body": {
+        "en": "These three techniques are simple, require no equipment, and cover most emergencies you're likely to encounter:\n\n**Stop bleeding with pressure.** If someone is bleeding badly, grab the cleanest cloth you can find -- a shirt, a towel, anything -- and press it firmly against the wound. Press HARD and don't let go. Don't peek to check if it's working. Just maintain steady, firm pressure until help arrives. If blood soaks through, add more cloth on top -- don't remove the first layer.\n\n**Choking: the Heimlich maneuver.** Stand behind the person. Make a fist with one hand and place it just above their belly button. Grab your fist with your other hand. Pull sharply inward and upward -- hard, quick thrusts. Repeat until the object comes out or they can breathe. For yourself: use the back of a chair, pressing your upper abdomen against it with sharp force.\n\n**Recovery position.** If someone is unconscious but breathing, roll them onto their side with their top knee bent forward for stability. Tilt their head back slightly to keep the airway open. This prevents them from choking if they vomit -- which is common when someone passes out.\n\nThese aren't complicated. But in the moment, knowing them makes you the most useful person in the room."
+      },
+      "bridge": {
+        "en": "There's one emergency that's becoming more common..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>3 SKILLS THAT COVER MOST EMERGENCIES</text><g transform='translate(22,42)'><g><rect width='92' height='130' rx='8' fill='#dc2626' opacity='0.06'/><text x='46' y='22' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Stop bleeding</text><text x='46' y='42' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Clean cloth</text><text x='46' y='55' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Press HARD</text><text x='46' y='68' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Don't let go</text><text x='46' y='85' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>If it soaks through:</text><text x='46' y='97' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>add more cloth on top</text><text x='46' y='115' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Never remove</text><text x='46' y='125' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>first layer</text></g><g transform='translate(102,0)'><rect width='92' height='130' rx='8' fill='#dc2626' opacity='0.06'/><text x='46' y='22' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Heimlich</text><text x='46' y='42' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Stand behind</text><text x='46' y='55' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Fist above navel</text><text x='46' y='68' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Pull in + up</text><text x='46' y='85' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Hard, quick thrusts</text><text x='46' y='97' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Repeat until clear</text><text x='46' y='115' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Self: use a</text><text x='46' y='125' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>chair back</text></g><g transform='translate(204,0)'><rect width='92' height='130' rx='8' fill='#dc2626' opacity='0.06'/><text x='46' y='22' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Recovery</text><text x='46' y='42' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Roll onto side</text><text x='46' y='55' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Top knee bent</text><text x='46' y='68' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Head tilted back</text><text x='46' y='85' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Keeps airway open</text><text x='46' y='97' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Prevents choking</text><text x='46' y='115' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>For unconscious</text><text x='46' y='125' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>but breathing</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Overdose Response: What You Need to Know"
+      },
+      "quote": {
+        "en": "Fentanyl has changed everything. A pill that looks like Adderall or Xanax can be lethal. Knowing how to respond to an overdose isn't optional anymore -- it's essential."
+      },
+      "attribution": {
+        "en": "CDC overdose prevention"
+      },
+      "body": {
+        "en": "This isn't about judgment. It's about keeping people alive. Overdose is now the leading cause of accidental death for Americans under 45, and fentanyl -- which is showing up in pills, powders, and substances that don't look like \"hard drugs\" -- has made this everyone's problem.\n\nHow to recognize an overdose:\n- Slow, shallow, or stopped breathing\n- Blue or gray lips and fingertips\n- Unresponsive -- won't wake up when you shake them or shout\n- Gurgling or snoring sounds (airway is compromised)\n- Pinpoint pupils (opioid-specific)\n\nWhat to do:\n\n**Call 911 immediately.** Don't wait to see if they \"sleep it off.\" Every minute without oxygen causes brain damage.\n\n**Narcan (naloxone) if available.** Narcan reverses opioid overdoses and is available without a prescription at most pharmacies. Spray it in one nostril. If no response in 2-3 minutes, give a second dose. It cannot hurt someone who isn't overdosing -- there's zero risk in using it.\n\n**Recovery position.** Put them on their side so they don't choke.\n\n**Stay with them.** Even after Narcan, effects can wear off. Stay until paramedics arrive.\n\n**You will not get in trouble.** Most states have Good Samaritan overdose laws. Calling 911 protects you legally."
+      },
+      "bridge": {
+        "en": "Now let's make sure help can reach YOU if something happens..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>OVERDOSE RESPONSE</text><g transform='translate(30,42)'><g><rect width='280' height='24' rx='5' fill='#dc2626' opacity='0.06'/><text x='10' y='16' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>Recognize:</text><text x='80' y='16' fill='#374151' font-size='7' font-family='sans-serif'>Slow breathing, blue lips, unresponsive, gurgling</text></g><g transform='translate(0,32)'><rect width='280' height='28' rx='5' fill='#dc2626' opacity='0.08'/><circle cx='14' cy='14' r='8' fill='#dc2626' opacity='0.2'/><text x='14' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>1</text><text x='30' y='12' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>Call 911 immediately</text><text x='30' y='24' fill='#374151' font-size='7' font-family='sans-serif'>Don't wait to see if they \"sleep it off\"</text></g><g transform='translate(0,66)'><rect width='280' height='28' rx='5' fill='#dc2626' opacity='0.08'/><circle cx='14' cy='14' r='8' fill='#dc2626' opacity='0.2'/><text x='14' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>2</text><text x='30' y='12' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>Narcan if available</text><text x='30' y='24' fill='#374151' font-size='7' font-family='sans-serif'>Spray in nostril. No prescription needed. Zero risk.</text></g><g transform='translate(0,100)'><rect width='280' height='28' rx='5' fill='#dc2626' opacity='0.08'/><circle cx='14' cy='14' r='8' fill='#dc2626' opacity='0.2'/><text x='14' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>3</text><text x='30' y='12' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>Recovery position + stay</text><text x='30' y='24' fill='#374151' font-size='7' font-family='sans-serif'>Side position, don't leave until medics arrive</text></g></g><g transform='translate(30,178)'><rect width='280' height='28' rx='6' fill='#22c55e' opacity='0.08'/><text x='140' y='18' fill='#22c55e' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Good Samaritan laws protect you. Call for help.</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "ICE Contacts: Set Them Up Now"
+      },
+      "quote": {
+        "en": "If you're unconscious and a paramedic picks up your phone, ICE contacts are the first thing they look for. Don't make them guess who to call."
+      },
+      "attribution": {
+        "en": "Emergency medical technician protocol"
+      },
+      "body": {
+        "en": "ICE stands for \"In Case of Emergency.\" It's a universal standard that first responders know to look for on your phone. If you're ever unconscious, injured, or unable to communicate, these contacts tell paramedics who to call.\n\nHow to set it up right now:\n\n**iPhone:** Open Health app > Medical ID > Edit > add Emergency Contacts. Also toggle \"Show When Locked\" so paramedics can access it without your passcode.\n\n**Android:** Open Contacts > create contacts named \"ICE - Mom\" or \"ICE - Dad.\" Also: Settings > Safety & Emergency > Emergency Contacts.\n\nWho to add:\n- A parent or guardian (primary)\n- A second family member (backup)\n- A close family friend or neighbor who lives nearby\n- Your doctor (if you have medical conditions)\n\nAlso in Medical ID, add:\n- Allergies (especially drug allergies)\n- Medications you take\n- Blood type (if you know it)\n- Medical conditions (asthma, diabetes, epilepsy, etc.)\n\nThis takes 3 minutes to set up. If you're ever in an accident, it could save your life -- because the paramedic won't waste time trying to figure out who to notify while you need treatment.\n\nDo it now. Literally right now. Then come back to this deck."
+      },
+      "bridge": {
+        "en": "Now let's talk about what to do when someone ELSE is in danger..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>SET UP ICE CONTACTS NOW</text><g transform='translate(30,45)'><g><rect width='135' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='68' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>iPhone</text><text x='68' y='34' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Health app</text><text x='68' y='46' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Medical ID > Edit</text><text x='68' y='62' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>\"Show When Locked\" ON</text></g><g transform='translate(145,0)'><rect width='135' height='70' rx='8' fill='#dc2626' opacity='0.06'/><text x='68' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Android</text><text x='68' y='34' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Contacts: \"ICE - Mom\"</text><text x='68' y='46' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Settings > Safety</text><text x='68' y='62' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Emergency Contacts</text></g></g><g transform='translate(30,130)'><rect width='280' height='65' rx='8' fill='#dc2626' opacity='0.05'/><text x='140' y='18' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>ALSO ADD TO MEDICAL ID:</text><text x='70' y='36' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Allergies</text><text x='140' y='36' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Medications</text><text x='210' y='36' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Blood type</text><text x='140' y='52' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Medical conditions (asthma, diabetes, etc.)</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Bystander Intervention: The 5 D's"
+      },
+      "quote": {
+        "en": "You don't have to be a hero. You don't have to confront anyone. There are five different ways to intervene, and most of them are completely invisible."
+      },
+      "attribution": {
+        "en": "Right To Be (formerly Hollaback!) bystander training"
+      },
+      "body": {
+        "en": "If you see someone being harassed, followed, threatened, or in a situation that feels wrong -- you have five options. Pick the one that feels safest for YOU:\n\n**Direct.** Address the situation head-on. \"Hey, leave her alone.\" \"That's not okay.\" This works when you feel safe and the aggressor might back down with an audience. Don't escalate -- state the boundary and hold it.\n\n**Distract.** Create an interruption. Walk up to the person being targeted and say \"Hey! I've been looking for you, let's go.\" Pretend you know them. Ask for directions. \"Accidentally\" spill your drink. The goal is breaking the dynamic without confrontation.\n\n**Delegate.** Get someone with more authority. Tell a teacher, a bouncer, a store employee, a bus driver. Call 911. You don't have to handle it yourself -- but you DO have to make sure someone does.\n\n**Delay.** If it's too late or unsafe to intervene in the moment, check on the person afterward. \"Are you okay? I saw what happened. Can I walk with you?\" This matters more than you think -- it tells the person they weren't invisible.\n\n**Document.** Record what's happening on your phone. But ONLY if someone else is already helping. Recording without helping is just... watching. Document to support the person, not for content.\n\nOne rule: never put yourself in physical danger. Your safety matters too."
+      },
+      "bridge": {
+        "en": "What about the most serious threats?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE 5 D'S</text><g transform='translate(30,42)'><g><rect width='135' height='32' rx='6' fill='#dc2626' opacity='0.08'/><text x='10' y='14' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>Direct</text><text x='10' y='26' fill='#374151' font-size='7' font-family='sans-serif'>\"That's not okay.\"</text></g><g transform='translate(145,0)'><rect width='135' height='32' rx='6' fill='#dc2626' opacity='0.08'/><text x='10' y='14' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>Distract</text><text x='10' y='26' fill='#374151' font-size='7' font-family='sans-serif'>\"Hey! I've been looking for you\"</text></g><g transform='translate(0,38)'><rect width='135' height='32' rx='6' fill='#dc2626' opacity='0.08'/><text x='10' y='14' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>Delegate</text><text x='10' y='26' fill='#374151' font-size='7' font-family='sans-serif'>Get someone with authority</text></g><g transform='translate(145,38)'><rect width='135' height='32' rx='6' fill='#dc2626' opacity='0.08'/><text x='10' y='14' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>Delay</text><text x='10' y='26' fill='#374151' font-size='7' font-family='sans-serif'>Check on them after</text></g><g transform='translate(0,76)'><rect width='280' height='32' rx='6' fill='#dc2626' opacity='0.08'/><text x='10' y='14' fill='#dc2626' font-size='9' font-family='sans-serif' font-weight='700'>Document</text><text x='10' y='26' fill='#374151' font-size='7' font-family='sans-serif'>Record ONLY if someone else is already helping</text></g></g><g transform='translate(30,165)'><rect width='280' height='40' rx='8' fill='#dc2626' opacity='0.05'/><text x='140' y='16' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Pick the one that feels safest for you.</text><text x='140' y='32' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>Never put yourself in physical danger.</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Active Threat: Run, Hide, Fight"
+      },
+      "quote": {
+        "en": "This is the hardest section of this deck. But knowing this protocol means your brain has a plan when it needs one most."
+      },
+      "attribution": {
+        "en": "DHS active threat guidelines"
+      },
+      "body": {
+        "en": "Nobody wants to think about this. But having a mental framework means your brain defaults to action instead of paralysis. The Department of Homeland Security's protocol is simple:\n\n**RUN.** If you can get out, get out. Don't wait to see what's happening. Don't go back for your stuff. Don't try to convince others -- just tell them to come and go. Run away from the sound, not toward it. Once you're out, keep going until you're far from the building. Call 911.\n\n**HIDE.** If you can't run, hide. Find a room with a door that locks. Barricade the door with furniture. Turn off lights. Silence your phone completely -- not vibrate, silent. Stay low and away from windows. Be absolutely quiet.\n\n**FIGHT.** This is the absolute last resort -- only if your life is in immediate danger and you cannot run or hide. Use anything as a weapon: a fire extinguisher, a chair, a laptop. Commit fully. Aim for vulnerable areas: eyes, throat. Act as a group if possible.\n\nOther things to know:\n- When police arrive, show your hands immediately. Drop anything you're carrying. Follow their instructions exactly. They don't know who's who.\n- Know exits. Wherever you go -- school, mall, theater -- notice where the exits are. It takes 2 seconds and could save your life.\n\nYou will probably never need this. But your brain having a plan is the difference between freezing and surviving."
+      },
+      "bridge": {
+        "en": "Let's build your personal emergency readiness..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>RUN. HIDE. FIGHT.</text><g transform='translate(22,45)'><g><rect width='92' height='100' rx='8' fill='#dc2626' opacity='0.08'/><text x='46' y='22' fill='#dc2626' font-size='14' text-anchor='middle' font-family='sans-serif' font-weight='700'>RUN</text><text x='46' y='40' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>If you can get out,</text><text x='46' y='52' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>get out.</text><text x='46' y='68' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Leave your stuff.</text><text x='46' y='80' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Run from the sound.</text><text x='46' y='92' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Call 911 outside.</text></g><g transform='translate(102,0)'><rect width='92' height='100' rx='8' fill='#dc2626' opacity='0.06'/><text x='46' y='22' fill='#dc2626' font-size='14' text-anchor='middle' font-family='sans-serif' font-weight='700'>HIDE</text><text x='46' y='40' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Lock the door.</text><text x='46' y='52' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Barricade.</text><text x='46' y='68' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Lights off.</text><text x='46' y='80' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Phone SILENT.</text><text x='46' y='92' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Stay low + quiet.</text></g><g transform='translate(204,0)'><rect width='92' height='100' rx='8' fill='#dc2626' opacity='0.04'/><text x='46' y='22' fill='#dc2626' font-size='14' text-anchor='middle' font-family='sans-serif' font-weight='700'>FIGHT</text><text x='46' y='40' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Last resort only.</text><text x='46' y='52' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Use anything.</text><text x='46' y='68' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Commit fully.</text><text x='46' y='80' fill='#6b7280' font-size='6' text-anchor='middle' font-family='sans-serif'>Act as a group.</text><text x='46' y='92' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>Eyes, throat.</text></g></g><g transform='translate(22,158)'><rect width='296' height='40' rx='6' fill='#dc2626' opacity='0.05'/><text x='148' y='16' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>When police arrive: hands up, drop everything, follow orders.</text><text x='148' y='32' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>Always know where the exits are.</text></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Your Emergency Kit"
+      },
+      "quote": {
+        "en": "The best emergency kit isn't a backpack full of gear. It's five simple things that fit in your pocket or your phone."
+      },
+      "attribution": {
+        "en": "Practical preparedness"
+      },
+      "body": {
+        "en": "You don't need a survival bag. You need these five things handled at all times:\n\n**Phone charged.** Keep your phone above 20% whenever possible. A dead phone in an emergency is useless. Carry a portable charger if you're going to be out all day. Enable power saving mode when you're running low.\n\n**ID on you.** Your driver's license, school ID, or state ID. If you're ever found unconscious, separated from your group, or need to identify yourself to authorities, an ID speeds up everything. Keep a photo of your ID in your phone too.\n\n**Cash.** Not a lot. $20 is enough. If your phone dies, your card gets declined, or you need a cab from a situation you need to leave immediately -- cash works when everything else fails.\n\n**Emergency numbers memorized.** Not just saved in your phone -- actually memorized. Your parent's number, one other trusted adult, and 911. If your phone is dead or you're using someone else's phone, you need to know these by heart.\n\n**A plan.** Know your meeting point if you get separated from friends. Know who's driving you home. Know what you'll do if the plan falls apart. \"What's my exit?\" should be a habit, not an afterthought.",
+      "cards": [
+        {
+          "label": { "en": "Phone charged" },
+          "detail": { "en": "Keep above 20%. Carry a portable charger." }
+        },
+        {
+          "label": { "en": "ID on you" },
+          "detail": { "en": "Physical + photo backup in your phone." }
+        },
+        {
+          "label": { "en": "$20 cash" },
+          "detail": { "en": "Works when everything else fails." }
+        },
+        {
+          "label": { "en": "Numbers memorized" },
+          "detail": { "en": "Parent + trusted adult + 911. By heart." }
+        },
+        {
+          "label": { "en": "Exit plan" },
+          "detail": { "en": "Meeting point, ride home, backup plan." }
+        }
+      ],
+      "bridge": {
+        "en": "One last thing..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><text x='170' y='28' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR POCKET EMERGENCY KIT</text><g transform='translate(30,42)'><g><rect width='135' height='55' rx='8' fill='#dc2626' opacity='0.06'/><text x='68' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Phone charged</text><text x='68' y='34' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Above 20% always</text><text x='68' y='46' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Portable charger</text></g><g transform='translate(145,0)'><rect width='135' height='55' rx='8' fill='#dc2626' opacity='0.06'/><text x='68' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>ID on you</text><text x='68' y='34' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Physical + phone backup</text><text x='68' y='46' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Speeds up everything</text></g><g transform='translate(0,62)'><rect width='135' height='55' rx='8' fill='#dc2626' opacity='0.06'/><text x='68' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>$20 cash</text><text x='68' y='34' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>When tech fails</text><text x='68' y='46' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Cab, food, phone call</text></g><g transform='translate(145,62)'><rect width='135' height='55' rx='8' fill='#dc2626' opacity='0.06'/><text x='68' y='18' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Numbers memorized</text><text x='68' y='34' fill='#374151' font-size='7' text-anchor='middle' font-family='sans-serif'>Parent + adult + 911</text><text x='68' y='46' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>By heart, not just saved</text></g></g><g transform='translate(30,170)'><rect width='280' height='35' rx='8' fill='#dc2626' opacity='0.08'/><text x='140' y='14' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>Exit plan</text><text x='140' y='28' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>\"What's my exit?\" is a habit, not an afterthought.</text></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Are the Person Who Acts"
+      },
+      "quote": {
+        "en": "You are the person who acts when everyone else freezes. And that saves lives -- starting with your own."
+      },
+      "attribution": {
+        "en": "The truth about you"
+      },
+      "body": {
+        "en": "Most people go through life hoping they'll never need any of this. And honestly? They probably won't need all of it. But the ones who do need it -- and don't know it -- are the ones who freeze, who watch, who wish afterward they'd done something.\n\nThat's not you anymore.\n\nYou know how to call 911 and actually be useful on the phone. You know how to stop someone from bleeding out. You know the signs of an overdose and that Narcan exists. You have ICE contacts set up on your phone. You know five ways to intervene when someone else is in trouble. You have an emergency kit that fits in your pocket.\n\nYou don't need to be fearless. You don't need to be the strongest person in the room. You just need to be the one who knows what to do -- and now you do.\n\nEvery skill in this deck is something you can teach someone else. Share it. Walk your friends through the 5 D's. Show your younger sibling how to set up ICE contacts. Teach someone the recovery position. The more people who know this stuff, the safer everyone gets.\n\nYou are not a bystander. You are the person who acts. And that changes everything."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fef2f2'/><g transform='translate(170,68)'><circle cx='0' cy='0' r='45' fill='#dc2626' opacity='0.04'/><circle cx='0' cy='0' r='30' fill='#dc2626' opacity='0.06'/><g transform='translate(-12,-16)'><path d='M12,2 L15,8 L22,9 L17,14 L18,21 L12,18 L6,21 L7,14 L2,9 L9,8Z' fill='#dc2626' opacity='0.25' stroke='#dc2626' stroke-width='1.5' stroke-linejoin='round'/></g></g><text x='170' y='132' fill='#374151' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>You don't need to be fearless.</text><text x='170' y='150' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>You just need to know what to do.</text><text x='170' y='175' fill='#dc2626' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>You are the person who acts.</text><text x='170' y='195' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>And that saves lives.</text><g fill='#dc2626' opacity='0.12'><circle cx='50' cy='35' r='3'/><circle cx='290' cy='40' r='4'/><circle cx='45' cy='200' r='3'/><circle cx='295' cy='195' r='3'/></g></svg>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "slug": "explosive-lunge",
+  "title": {
+    "en": "The Explosive Lunge"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "The Explosive Lunge"
+      },
+      "subheading": {
+        "en": "Speed comes from the back leg. Always."
+      },
+      "bridge": {
+        "en": "Every fencer lunges. Few fencers lunge well. Here's what separates the two..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#0f172a'/><defs><linearGradient id='el-g1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.3'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#el-g1)'/><g transform='translate(170,110)'><circle cx='-30' cy='-25' r='9' fill='none' stroke='#f59e0b' stroke-width='2.5'/><line x1='-30' y1='-16' x2='-20' y2='10' stroke='#f59e0b' stroke-width='2.5'/><line x1='-35' y1='-8' x2='-50' y2='0' stroke='#f59e0b' stroke-width='2'/><line x1='-25' y1='-12' x2='40' y2='-30' stroke='#f59e0b' stroke-width='2.5'/><line x1='-25' y1='15' x2='-55' y2='35' stroke='#f59e0b' stroke-width='2.5'/><line x1='-15' y1='15' x2='20' y2='35' stroke='#f59e0b' stroke-width='2.5'/><circle cx='45' cy='-32' r='3' fill='#f59e0b'/></g><path d='M100,150 L80,145' stroke='#2563eb' stroke-width='3' marker-end='url(#arr-el1)'/><path d='M105,152 L90,160' stroke='#2563eb' stroke-width='3' marker-end='url(#arr-el1)'/><text x='75' y='175' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>PUSH</text><defs><marker id='arr-el1' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#2563eb'/></marker></defs><rect x='40' y='185' width='260' height='8' rx='2' fill='#1e293b' stroke='#334155' stroke-width='0.5'/><text x='170' y='215' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>EXPLOSIVE EXTENSION</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The Defining Action"
+      },
+      "quote": {
+        "en": "A fencer's lunge is their fingerprint. No two are exactly alike."
+      },
+      "attribution": {
+        "en": "Fencing tradition"
+      },
+      "body": {
+        "en": "The lunge is the most important single action in fencing. Every other technique -- the parry, the disengage, the fleche -- exists in relation to it. You score with the lunge or you set up the lunge.\n\nA great lunge is fast, long, and decisive. It closes distance in a fraction of a second and delivers the blade to the target before the opponent can react. A bad lunge is short, slow, and hesitant. It arrives late and falls short.\n\nThe difference isn't talent. It's mechanics. And mechanics can be trained."
+      },
+      "bridge": {
+        "en": "Let's start with the mistake almost everyone makes..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>the action everything revolves around</text><g transform='translate(170,110)'><circle cx='0' cy='0' r='60' fill='none' stroke='#334155' stroke-width='1' stroke-dasharray='4 4'/><circle cx='0' cy='0' r='30' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='5' fill='#f59e0b' font-size='14' text-anchor='middle' font-weight='700' font-family='sans-serif'>LUNGE</text><text x='0' y='-55' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>parry</text><text x='55' y='5' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>riposte</text><text x='0' y='60' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>fleche</text><text x='-55' y='5' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>disengage</text><text x='40' y='-42' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>feint</text><text x='-40' y='-42' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>beat</text><text x='42' y='48' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>counter</text><text x='-42' y='48' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>bind</text></g></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Front-Leg Mistake"
+      },
+      "quote": {
+        "en": "Kicking the front foot forward is falling, not lunging."
+      },
+      "attribution": {
+        "en": "Biomechanics"
+      },
+      "body": {
+        "en": "The most common lunge error: leading with the front leg. Kicking it forward like you're stepping over a puddle.\n\nWhy is this wrong? Because the front leg has no power. It's a guide, not a motor. When you kick the front foot first, your body falls forward. You lose balance. Your lunge is short because there's no force behind it. And your recovery is slow because you're off-center.\n\nWatch beginners lunge. You'll see the front foot fly up, the body tip forward, the back leg trailing behind. It looks like a controlled stumble. Because it is one."
+      },
+      "bridge": {
+        "en": "Here's where the power actually comes from..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#ef4444' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>WRONG: FRONT-LEG KICK</text><g transform='translate(170,100)'><circle cx='-10' cy='-25' r='8' fill='none' stroke='#ef4444' stroke-width='2'/><line x1='-10' y1='-17' x2='-5' y2='8' stroke='#ef4444' stroke-width='2'/><line x1='-15' y1='-8' x2='-30' y2='0' stroke='#ef4444' stroke-width='2'/><line x1='-5' y1='-10' x2='25' y2='-20' stroke='#ef4444' stroke-width='2'/><line x1='0' y1='12' x2='35' y2='20' stroke='#ef4444' stroke-width='2'/><line x1='-10' y1='12' x2='-30' y2='30' stroke='#ef4444' stroke-width='2'/><path d='M35,15 Q45,5 40,20' fill='none' stroke='#ef4444' stroke-width='1.5' stroke-dasharray='3 2'/><text x='50' y='10' fill='#ef4444' font-size='7' font-family='sans-serif'>kick!</text></g><g transform='translate(170,100)'><path d='M-15,-30 Q-25,-35 -20,-25' fill='none' stroke='#ef4444' stroke-width='1.5'/><text x='-30' y='-32' fill='#ef4444' font-size='7' font-family='sans-serif'>falling</text></g><g transform='translate(170,170)'><rect x='-100' y='-15' width='200' height='30' rx='6' fill='#1e293b' stroke='#ef4444' stroke-width='1.5'/><text x='-50' y='4' fill='#ef4444' font-size='9' text-anchor='middle' font-family='sans-serif'>short</text><text x='0' y='4' fill='#ef4444' font-size='9' text-anchor='middle' font-family='sans-serif'>slow</text><text x='50' y='4' fill='#ef4444' font-size='9' text-anchor='middle' font-family='sans-serif'>off-balance</text></g></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Power Sequence"
+      },
+      "quote": {
+        "en": "Back leg pushes. Front leg reaches. Arm extends. In that order."
+      },
+      "attribution": {
+        "en": "Lunge mechanics"
+      },
+      "body": {
+        "en": "The correct lunge is a chain reaction, and it starts from the ground up.\n\nStep 1: PUSH. Your back leg drives into the floor. The power comes from the calf and quad, pushing your entire body forward. Think of a sprinter leaving the blocks.\n\nStep 2: REACH. Your front foot lifts and extends forward, landing heel-first. It's not kicking -- it's reaching to receive the body that the back leg is launching.\n\nStep 3: EXTEND. Your arm drives the blade forward as your body travels. The arm finishes the action, not starts it.\n\nBack leg. Front leg. Arm. That's the sequence. Burn it in."
+      },
+      "bridge": {
+        "en": "Let's feel this in your body..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>THE POWER SEQUENCE</text><g transform='translate(60,90)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-5' fill='#2563eb' font-size='20' text-anchor='middle' font-weight='700' font-family='sans-serif'>1</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>PUSH</text><text x='0' y='42' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>back leg</text><text x='0' y='54' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>drives into floor</text></g><g transform='translate(170,90)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-5' fill='#2563eb' font-size='20' text-anchor='middle' font-weight='700' font-family='sans-serif'>2</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>REACH</text><text x='0' y='42' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>front leg</text><text x='0' y='54' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>extends forward</text></g><g transform='translate(280,90)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-5' fill='#f59e0b' font-size='20' text-anchor='middle' font-weight='700' font-family='sans-serif'>3</text><text x='0' y='10' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>EXTEND</text><text x='0' y='42' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>arm</text><text x='0' y='54' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>delivers blade</text></g><line x1='91' y1='90' x2='139' y2='90' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-ps)'/><line x1='201' y1='90' x2='249' y2='90' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-ps)'/><defs><marker id='arr-ps' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs><g transform='translate(170,185)'><path d='M-80,0 L80,0' stroke='#f59e0b' stroke-width='2' marker-end='url(#arr-ps2)'/><text x='0' y='-8' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>power flows forward</text></g><defs><marker id='arr-ps2' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8' fill='#f59e0b'/></marker></defs></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Feel the Floor"
+      },
+      "quote": {
+        "en": "Before you lunge, press your back foot into the ground. Feel the resistance. That's your launch pad."
+      },
+      "attribution": {
+        "en": "Floor connection drill"
+      },
+      "body": {
+        "en": "Stand in en garde. Don't lunge yet. Just press your back foot into the floor. Hard. Feel the ground pushing back against your heel and the ball of your foot.\n\nThat pressure is potential energy. Your lunge lives in that connection between your foot and the floor. The harder you push, the faster you launch.\n\nNow do it: press, then release into the lunge. Feel the difference from your old lunge? The power doesn't come from swinging your leg. It comes from the floor.\n\nDrill: twenty lunges. Before each one, consciously press the back foot down for one second. Then explode. Press-explode. Press-explode. Until it's automatic."
+      },
+      "bridge": {
+        "en": "Now let's talk about how far versus how fast..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>FEEL THE FLOOR</text><g transform='translate(170,105)'><rect x='-80' y='30' width='160' height='12' rx='2' fill='#1e293b' stroke='#334155' stroke-width='1'/><circle cx='-30' cy='25' r='8' fill='none' stroke='#f59e0b' stroke-width='2'/><path d='M-30,17 L-30,5' stroke='#f59e0b' stroke-width='2.5' marker-end='url(#arr-ff1)'/><path d='M-30,33 L-30,45' stroke='#2563eb' stroke-width='2.5' marker-end='url(#arr-ff2)'/><text x='-30' y='-10' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>YOU PUSH</text><text x='-30' y='58' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>FLOOR PUSHES BACK</text></g><g transform='translate(170,105)'><path d='M10,20 Q40,-20 70,-30' fill='none' stroke='#f59e0b' stroke-width='2' stroke-dasharray='5 3' marker-end='url(#arr-ff3)'/><text x='55' y='-35' fill='#f59e0b' font-size='8' text-anchor='middle' font-family='sans-serif'>LAUNCH</text></g><defs><marker id='arr-ff1' markerWidth='6' markerHeight='6' refX='3' refY='0' orient='auto'><path d='M0,6 L3,0 L6,6' fill='#f59e0b'/></marker><marker id='arr-ff2' markerWidth='6' markerHeight='6' refX='3' refY='6' orient='auto'><path d='M0,0 L3,6 L6,0' fill='#2563eb'/></marker><marker id='arr-ff3' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#f59e0b'/></marker></defs><g transform='translate(170,185)'><text x='-60' y='0' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>press</text><text x='-20' y='0' fill='#94a3b8' font-size='12' text-anchor='middle' font-family='sans-serif'>...</text><text x='20' y='0' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>EXPLODE</text><text x='70' y='0' fill='#64748b' font-size='9' text-anchor='middle' font-family='sans-serif'>x 20</text></g></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Distance vs. Speed"
+      },
+      "quote": {
+        "en": "A long lunge you don't need is wasted energy. A short lunge that falls short is a wasted touch."
+      },
+      "attribution": {
+        "en": "Lunge calibration"
+      },
+      "body": {
+        "en": "Your lunge has a range slider: max distance on one end, max speed on the other. You can't have both at 100%.\n\nA long lunge covers more distance but takes more time. Your body travels further, giving the opponent a longer window to react.\n\nA short, explosive lunge is faster but covers less ground. It arrives before they can respond, but only if you're close enough.\n\nThe skill is matching your lunge to the distance. Close range? Short and explosive -- pure speed. Further out? Longer extension -- accept the tradeoff. Read the distance, then choose your lunge. Don't use one size for every situation."
+      },
+      "bridge": {
+        "en": "You've launched. Now get back..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>the lunge tradeoff</text><g transform='translate(170,80)'><rect x='-120' y='-20' width='240' height='40' rx='6' fill='#1e293b'/><line x1='-110' y1='0' x2='110' y2='0' stroke='#334155' stroke-width='2'/><circle cx='-60' cy='0' r='8' fill='#2563eb'/><text x='-60' y='4' fill='#0f172a' font-size='7' text-anchor='middle' font-weight='700' font-family='sans-serif'>S</text><circle cx='60' cy='0' r='8' fill='#f59e0b'/><text x='60' y='4' fill='#0f172a' font-size='7' text-anchor='middle' font-weight='700' font-family='sans-serif'>L</text><text x='-110' y='-28' fill='#2563eb' font-size='9' font-weight='600' font-family='sans-serif'>MAX SPEED</text><text x='110' y='-28' fill='#f59e0b' font-size='9' text-anchor='end' font-weight='600' font-family='sans-serif'>MAX DISTANCE</text></g><g transform='translate(85,145)'><rect x='-45' y='-20' width='90' height='50' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='0' y='-5' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>SHORT + FAST</text><text x='0' y='10' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>close range</text><text x='0' y='22' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>pure speed</text></g><g transform='translate(255,145)'><rect x='-45' y='-20' width='90' height='50' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><text x='0' y='-5' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>LONG + FULL</text><text x='0' y='10' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>further out</text><text x='0' y='22' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>more extension</text></g><text x='170' y='205' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>read the distance, then choose your lunge</text></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Recovery"
+      },
+      "quote": {
+        "en": "A lunge without a recovery is a lunge with no escape plan."
+      },
+      "attribution": {
+        "en": "Defensive fundamentals"
+      },
+      "body": {
+        "en": "You lunged. You missed. Now what?\n\nThe recovery is the forgotten half of the lunge. It's how you get back to en garde before your opponent punishes you.\n\nPush off the front foot. Drive backward with the front leg while pulling the back leg underneath you. Land in en garde, balanced, ready. The whole thing should take less than a second.\n\nPractice the recovery as much as the lunge itself. A great lunge with no recovery is a one-way trip. You'll score sometimes, but when you miss, you're a sitting target. The fencer who recovers fast can afford to lunge boldly."
+      },
+      "bridge": {
+        "en": "But the biggest lunge killer isn't mechanics -- it's hesitation..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>LUNGE + RECOVER</text><g transform='translate(50,90)'><text x='0' y='-15' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>en garde</text><circle cx='0' cy='0' r='6' fill='#2563eb'/></g><g transform='translate(170,90)'><text x='0' y='-15' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>LUNGE</text><circle cx='0' cy='0' r='8' fill='#f59e0b'/></g><g transform='translate(290,90)'><text x='0' y='-15' fill='#2563eb' font-size='8' text-anchor='middle' font-family='sans-serif'>en garde</text><circle cx='0' cy='0' r='6' fill='#2563eb'/></g><path d='M60,90 L158,90' stroke='#f59e0b' stroke-width='2' marker-end='url(#arr-rc1)'/><path d='M180,90 L280,90' stroke='#2563eb' stroke-width='2' marker-end='url(#arr-rc2)'/><defs><marker id='arr-rc1' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#f59e0b'/></marker><marker id='arr-rc2' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#2563eb'/></marker></defs><text x='110' y='115' fill='#f59e0b' font-size='8' text-anchor='middle' font-family='sans-serif'>back leg drives</text><text x='235' y='115' fill='#2563eb' font-size='8' text-anchor='middle' font-family='sans-serif'>front leg pushes back</text><g transform='translate(170,160)'><rect x='-110' y='-15' width='220' height='40' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='-55' y='4' fill='#ef4444' font-size='9' text-anchor='middle' font-family='sans-serif'>miss + no recovery</text><text x='-55' y='18' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif'>= sitting target</text><line x1='0' y1='-8' x2='0' y2='18' stroke='#334155' stroke-width='1'/><text x='55' y='4' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>miss + fast recovery</text><text x='55' y='18' fill='#f59e0b' font-size='7' text-anchor='middle' font-family='sans-serif'>= bold fencing</text></g></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Commit or Don't"
+      },
+      "quote": {
+        "en": "A half-lunge is worse than no lunge at all. It gives you none of the reach and all of the risk."
+      },
+      "attribution": {
+        "en": "Commitment"
+      },
+      "body": {
+        "en": "The hesitation lunge: you start the lunge, doubt creeps in mid-flight, and you pull back. Your body ends up in no-man's land -- too extended to defend, too short to score.\n\nThis is the most dangerous place on the strip. You've committed enough to be vulnerable but not enough to be effective.\n\nThe fix is mental, not physical. When you decide to lunge, LUNGE. Full extension, full commitment. If the read is wrong, you'll recover and deal with it. But half-measures guarantee failure.\n\nTrain this: in drills, make every lunge at 100%. No soft lunges. No tentative lunges. Full send or stay in en garde."
+      },
+      "bridge": {
+        "en": "Now let's build the engine behind the explosion..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>COMMIT OR DON'T</text><g transform='translate(85,100)'><rect x='-55' y='-30' width='110' height='70' rx='6' fill='#1e293b' stroke='#ef4444' stroke-width='2'/><text x='0' y='-10' fill='#ef4444' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>HALF-LUNGE</text><text x='0' y='8' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>too short to score</text><text x='0' y='22' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>too extended to defend</text><text x='0' y='52' fill='#ef4444' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>WORST OUTCOME</text></g><g transform='translate(255,100)'><rect x='-55' y='-30' width='110' height='70' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-10' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>FULL SEND</text><text x='0' y='8' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>max reach</text><text x='0' y='22' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>fast recovery after</text><text x='0' y='52' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>DECISIVE</text></g><text x='170' y='195' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>100% or 0%. nothing in between.</text></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Build the Engine"
+      },
+      "quote": {
+        "en": "Technique opens the door. Strength kicks it down."
+      },
+      "attribution": {
+        "en": "Athletic training"
+      },
+      "body": {
+        "en": "Good mechanics with weak legs give you a correct but slow lunge. You need both form and power. Three exercises to build your lunge engine:\n\nWALL SITS: Back against the wall, thighs parallel to the floor. Hold for 60 seconds. This builds the isometric strength your en garde demands and your back leg needs to sustain.\n\nJUMP SQUATS: Squat down, explode upward. Ten reps, three sets. This trains the exact explosive push pattern your lunge uses.\n\nSPLIT JUMPS: Lunge position, jump and switch legs mid-air. This builds fast-twitch power and mimics the lunge-recovery cycle."
+      },
+      "bridge": {
+        "en": "One more technique to add to your arsenal..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Wall Sits"
+          },
+          "body": {
+            "en": "Back against wall, thighs parallel. Hold 60 seconds. Builds the isometric endurance for en garde and the back-leg base for lunging."
+          }
+        },
+        {
+          "title": {
+            "en": "Jump Squats"
+          },
+          "body": {
+            "en": "Squat down, explode up. 10 reps, 3 sets. Trains the same explosive push pattern your lunge needs."
+          }
+        },
+        {
+          "title": {
+            "en": "Split Jumps"
+          },
+          "body": {
+            "en": "Lunge position, jump and switch legs. 8 reps each side, 3 sets. Builds fast-twitch power and recovery speed."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>BUILD THE ENGINE</text><g transform='translate(65,90)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='16' text-anchor='middle' font-weight='700' font-family='sans-serif'>1</text><text x='0' y='10' fill='#94a3b8' font-size='6' text-anchor='middle' font-family='sans-serif'>WALL SIT</text><text x='0' y='40' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>60s hold</text><text x='0' y='52' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>isometric base</text></g><g transform='translate(170,90)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='16' text-anchor='middle' font-weight='700' font-family='sans-serif'>2</text><text x='0' y='10' fill='#94a3b8' font-size='6' text-anchor='middle' font-family='sans-serif'>JUMP SQUAT</text><text x='0' y='40' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>10 x 3</text><text x='0' y='52' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>explosive push</text></g><g transform='translate(275,90)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='16' text-anchor='middle' font-weight='700' font-family='sans-serif'>3</text><text x='0' y='10' fill='#f59e0b' font-size='6' text-anchor='middle' font-weight='600' font-family='sans-serif'>SPLIT JUMP</text><text x='0' y='40' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>8 x 3</text><text x='0' y='52' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>fast-twitch power</text></g><line x1='96' y1='90' x2='139' y2='90' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-be)'/><line x1='201' y1='90' x2='244' y2='90' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-be)'/><defs><marker id='arr-be' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs><g transform='translate(170,175)'><rect x='-90' y='-12' width='180' height='24' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='1'/><text x='0' y='4' fill='#f59e0b' font-size='9' text-anchor='middle' font-family='sans-serif'>technique + strength = speed</text></g></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Your Signature"
+      },
+      "quote": {
+        "en": "Make it fast. Make it long. Make it yours."
+      },
+      "attribution": {
+        "en": "Lunge mastery"
+      },
+      "body": {
+        "en": "The step-lunge is your extended reach. When direct lunge distance isn't enough, add a step: one advance to close the gap, then the full lunge to finish. The key is making the step and lunge feel like one continuous action, not two separate moves. Step flows into lunge. No pause. No telegraph.\n\nPractice it: step-lunge twenty times. Then pure lunge twenty times. Then mix them -- let your legs decide which one the distance requires. When your body picks the right lunge for the distance without your brain interfering, you've got it.\n\nYour lunge is your signature. It's the action that defines your fencing. Push from the back leg. Reach with the front. Extend the arm. Commit fully. Recover fast.\n\nNow go make it explosive."
+      },
+      "bridge": {
+        "en": "Speed comes from the back leg. Always. Now you know why."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><defs><linearGradient id='el-fin' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.15'/><stop offset='100%' stop-color='#f59e0b' stop-opacity='0.1'/></linearGradient></defs><rect width='340' height='220' rx='18' fill='url(#el-fin)'/><g transform='translate(150,90)'><circle cx='-20' cy='-25' r='10' fill='none' stroke='#f59e0b' stroke-width='2.5'/><line x1='-20' y1='-15' x2='-10' y2='12' stroke='#f59e0b' stroke-width='2.5'/><line x1='-25' y1='-5' x2='-45' y2='5' stroke='#f59e0b' stroke-width='2'/><line x1='-15' y1='-10' x2='45' y2='-28' stroke='#f59e0b' stroke-width='2.5'/><line x1='-15' y1='18' x2='-50' y2='38' stroke='#f59e0b' stroke-width='2.5'/><line x1='-5' y1='18' x2='30' y2='38' stroke='#f59e0b' stroke-width='2.5'/><circle cx='50' cy='-30' r='3' fill='#f59e0b'/></g><text x='170' y='35' fill='#f59e0b' font-size='14' text-anchor='middle' font-weight='700' font-family='sans-serif'>YOUR LUNGE</text><rect x='50' y='155' width='240' height='8' rx='2' fill='#1e293b' stroke='#334155' stroke-width='0.5'/><text x='100' y='185' fill='#2563eb' font-size='9' text-anchor='middle' font-family='sans-serif'>push</text><text x='140' y='185' fill='#2563eb' font-size='9' text-anchor='middle' font-family='sans-serif'>reach</text><text x='180' y='185' fill='#2563eb' font-size='9' text-anchor='middle' font-family='sans-serif'>extend</text><text x='220' y='185' fill='#f59e0b' font-size='9' text-anchor='middle' font-family='sans-serif'>commit</text><text x='260' y='185' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>recover</text><circle cx='100' cy='195' r='2' fill='#2563eb' opacity='0.4'/><circle cx='140' cy='195' r='2' fill='#2563eb' opacity='0.5'/><circle cx='180' cy='195' r='2' fill='#2563eb' opacity='0.6'/><circle cx='220' cy='195' r='2.5' fill='#f59e0b' opacity='0.7'/><circle cx='260' cy='195' r='3' fill='#f59e0b' opacity='0.9'/></svg>"
+    }
+  ]
+}

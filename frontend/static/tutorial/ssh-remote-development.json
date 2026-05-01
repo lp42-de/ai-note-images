@@ -1,0 +1,93 @@
+{
+  "slug": "ssh-remote-development",
+  "title": { "en": "SSH Remote Development: macOS ↔ A1 via iTerm" },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": { "en": "SSH Remote Development: macOS ↔ A1 via iTerm" },
+      "subheading": { "en": "Complete guide to SSH-based remote development from macOS to Oracle Cloud A1. Covers tunneling, clipboard sync, editor setup, session persistence, performance tuning, and security hardening — based on live research of real gotchas in the field." },
+      "bridge": { "en": "Let's start with 3 critical security issues to fix today." }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": { "en": "3 Critical Issues to Fix Today" },
+      "quote": { "en": "These are active security threats on A1 instances right now. Fix them before you do anything else." },
+      "body": { "en": "ISSUE 1: SSH keys unencrypted (no passphrase)\nThreat: Stolen laptop = instant GitHub/OCI push access\nFix: `ssh-keygen -p -f ~/.ssh/id_ed25519` twice (both keys)\n\nISSUE 2: No fail2ban + active brute-force\nThreat: 118.185.85.137 hammering port 22 every 30 seconds\nFix: `sudo dnf install fail2ban && sudo systemctl enable --now fail2ban`\n\nISSUE 3: Cloudflared token in ps output\nThreat: Any local user can read `/proc/<pid>/cmdline` and steal the tunnel token\nFix: Use `cloudflared service install <token>` (root-owned, mode 0600) instead of CLI args" },
+      "bridge": { "en": "Security locked down? Now let's tackle the gotchas." }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": { "en": "Gotchas Found (and Solutions)" },
+      "quote": { "en": "Real problems we hit during setup — and how to fix them." },
+      "body": { "en": "GOTCHA 1: Copy-paste shows old content\nRoot cause: tmux buffer or vim register intercepts\nFix: Enable iTerm checkbox (Settings → General → Selection). Add osc52 helper to ~/.bashrc\n\nGOTCHA 2: VSCode Remote SSH doesn't work\nRoot cause: Disk 74% full (need 1–3 GB), inotify max 128 (need 1024), Pylance x64-only\nFix: Use Helix (30 MB) or Neovim + LazyVim instead\n\nGOTCHA 3: Can't access A1 localhost from macOS\nRoot cause: No SSH tunneling set up\nFix: Use `ssh -L 5173:localhost:5173 a1` or add to ~/.ssh/config\n\nGOTCHA 4: SSH drops after sleep/WiFi switch\nRoot cause: TCP can't survive IP change\nFix: Use mosh (survives sleep/WiFi) + tmux (durable state) or autossh + tmux\n\nGOTCHA 5: Terminal lag\nRoot cause: NOT network (RTT 6–18ms east coast). Real bottleneck: N1 single-core (2× slower than M2) + disk 74% full\nFix: Accept the latency, optimize disk usage\n\nGOTCHA 6: Vite HMR doesn't work\nRoot cause: Default HMR tries public hostname\nFix: Add to vite.config.js: `hmr: { host: 'localhost', port: 24678, clientPort: 24678 }`" },
+      "bridge": { "en": "Now let's set up SSH tunneling properly." }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": { "en": "SSH Tunneling — Access A1 localhost from macOS" },
+      "quote": { "en": "SSH port forwarding lets your Mac access services running on A1 as if they were local." },
+      "body": { "en": "LOCAL FORWARDING (A1 service → macOS port):\n`ssh -L 5173:localhost:5173 opc@129.213.42.168`\nThis opens port 5173 on your mac → tunnels through SSH → reaches port 5173 on A1\n\nPERSISTENT TUNNELING via ~/.ssh/config:\nHost a1\n  HostName 129.213.42.168\n  ServerAliveInterval 30\n  ControlMaster auto\n  ControlPath ~/.ssh/cm-%r@%h:%p\n  LocalForward 5173 localhost:5173\n  LocalForward 24678 localhost:24678 (for Vite HMR)\n\nThen: `ssh a1` opens shell + tunnels, or `ssh -fN a1` for tunnels only (no shell)\n\nPERSISTENCE via autossh:\n`autossh -M 0 -fN -o ServerAliveInterval=30 -o ExitOnForwardFailure=yes -L 5173:localhost:5173 a1`\n\nEXPOSE VIA CADDY:\nRun Caddy on A1, point DNS to A1 LB, Caddy auto-TLS. Gives you HTTPS for free and works from any device." },
+      "bridge": { "en": "Tunneling working? Let's fix copy-paste sync." }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": { "en": "Copy-Paste Fix — Old Content Persists" },
+      "quote": { "en": "Your clipboard sync is broken. Here's why and how to fix it." },
+      "body": { "en": "ROOT CAUSES (check in order):\n• Using tmux paste buffer (`prefix + ]`) instead of Mac clipboard\n• Vim `y` goes to \"\" register, not `+` (system clipboard)\n• iTerm clipboard history (Cmd+Shift+H)\n• Bracketed paste mode stuck\n\nSTEP 1: Enable iTerm clipboard\nSettings → General → Selection → ✓ Applications may access clipboard\n\nSTEP 2: Add to A1 ~/.bashrc:\nosc52_copy() { local buf payload max=74994; buf=$(cat); payload=$(printf '%s' \"$buf\" | base64 | tr -d '\\n'); if [ -n \"$TMUX\" ]; then printf '\\ePtmux;\\e\\e]52;c;%s\\a\\e\\\\\\\\' \"$payload\" > /dev/tty; else printf '\\e]52;c;%s\\a' \"$payload\" > /dev/tty; fi; }\nalias pbcopy='osc52_copy'\n\nSTEP 3: Update A1 ~/.tmux.conf:\nset -s set-clipboard on\nset -g allow-passthrough on\nset -ga terminal-overrides \",xterm-256color:Ms=\\\\E]52;%p1%s;%p2%s\\\\7\"\n\nTEST: `echo \"test-$(date +%s)\" | pbcopy` then Cmd+V on macOS\nFor Vim: add `set clipboard^=unnamedplus`\nFor Neovim 0.10+: `vim.g.clipboard = 'osc52'`" },
+      "bridge": { "en": "Clipboard synced? Now pick your editor." }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": { "en": "Editor Setup — VSCode Alternatives" },
+      "quote": { "en": "VSCode Remote SSH fails on A1 due to resource constraints. Here are the alternatives ranked by fit." },
+      "body": { "en": "WHY VSCODE FAILS:\nDisk 74% full (only 7.8 GB free, VSCode needs 1–3 GB)\ninotify ceiling 128 (needs 1024)\nExtensions x64-only (Pylance, C#)\nMemory contention (5 Claude agents + 2 Vite servers = 3 GB already)\n\nRANKED ALTERNATIVES:\n1. Helix (30 MB) — ✅ BEST FIT\n   LSP built-in, zero plugins, ARM64 native\n   Install: curl -L https://github.com/helix-editor/helix/releases/latest/download/helix-*-aarch64-linux.tar.xz | tar xJ -C ~/bin --strip-components=1\n\n2. Neovim + LazyVim (650 MB) — ✅ CLOSEST TO VSCODE\n   Auto-LSP, familiar key bindings, extensible\n\n3. code-server web VSCode (400 MB) — ⚠️ ONLY IF BROWSER UI NEEDED\n   Full VSCode in browser, but slower\n\n4. Vim + LSP — ✅ WORKS BUT CONFIG-HEAVY\n\n5. VSCode Remote SSH (1–3 GB) — ⚠️ RECOVERABLE BUT NOT WORTH IT\n\nINSTALL LANGUAGE SERVERS:\nnpm i -g typescript typescript-language-server pyright bash-language-server @astrojs/language-server svelte-language-server" },
+      "bridge": { "en": "Editor chosen? Let's ensure sessions survive disconnects." }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": { "en": "Session Persistence — Survive Sleep, WiFi Switch" },
+      "quote": { "en": "Three-layer defense against losing your work when your network changes." },
+      "body": { "en": "LAYER 1 (best for keyboard): mosh (mobile shell)\nLocal echo hides latency, survives IP change (WiFi↔cellular), survives sleep\nRequires UDP 60000–61000 in OCI security list\nInstall: A1: `sudo dnf install mosh`, macOS: `brew install mosh`\nConnect: `mosh opc@129.213.42.168`\n\nLAYER 2 (makes any session durable): tmux\nOn A1: `tmux new -A -s main`\nOn reconnect: `tmux attach -t main`\nKeeps your panes and scrollback alive\n\nLAYER 3 (auto-reconnect): autossh\n`autossh -M 0 -fN -o ServerAliveInterval=30 a1`\nAutomatically reconnects if connection drops\n\nRECOMMENDED COMBO: mosh + tmux for everything interactive\nTmux config (.tmux.conf):\nset -s set-clipboard on\nset -g mouse on\nbind c new-window -c \"#{pane_current_path}\"" },
+      "bridge": { "en": "Sessions stable? Let's measure the actual network performance." }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": { "en": "Network Performance — RTT, HMR, Build Times" },
+      "quote": { "en": "The network isn't the bottleneck. Single-core ARM performance is." },
+      "body": { "en": "LATENCY FROM MACOS TO A1 (Ashburn):\nEast Coast: 6–18 ms ✅\nMidwest: 25–35 ms\nWest Coast: 65–80 ms ⚠️\nEurope: 80–95 ms\nAPAC: 150–220 ms\n\nREAL BOTTLENECK: N1 single-core perf (2× slower than M2/M3 per-core), not network\n\nTCP TUNING (A1 sysctl):\necho 'net.core.rmem_max = 16777216' | sudo tee -a /etc/sysctl.d/99-net.conf\n(repeat for wmem_max and tcp_congestion_control = bbr)\n\nSSH KEEP-ALIVE (critical):\nAdd to ~/.ssh/config:\nServerAliveInterval 30\nServerAliveCountMax 6\nTCPKeepAlive yes\n\nVITE HMR OVER SSH:\nAdd to vite.config.js: `hmr: { host: 'localhost', port: 24678, clientPort: 24678 }`\nWorks fine, no special tuning needed\n\nBUILD PERF (measured on A1):\nnpm ci cold: 60–120s\nnpm ci warm: 15–30s\nvite build cold: 30–90s\nBottleneck is N1 single-core, not network\n\nSSH COMPRESSION:\nOn fast links (4 Gbps): OFF (CPU cost > bandwidth)\nOn cellular (<10 Mbps): ON (real throughput win)" },
+      "bridge": { "en": "Performance understood. Now let's harden security." }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": { "en": "SSH Hardening Checklist" },
+      "quote": { "en": "Security tiered by urgency: TODAY, THIS WEEK, THIS MONTH." },
+      "body": { "en": "TODAY (15 min):\n• Passphrase-protect SSH keys: `ssh-keygen -p -f ~/.ssh/id_ed25519` twice\n• Run gitleaks: `gitleaks detect --source ~/work/ai-note --no-banner`\n• Move cloudflared: `sudo cloudflared service install <token>`\n\nTHIS WEEK (1–2 hr):\n• Install fail2ban\n• Harden sshd_config: Create /etc/ssh/sshd_config.d/99-hardening.conf\n  PermitRootLogin no\n  PasswordAuthentication no\n  MaxAuthTries 3\n  ClientAliveInterval 300\n  ClientAliveCountMax 2\n  X11Forwarding no\n  AllowTcpForwarding local\n  (restrictive crypto)\n• Install Tailscale (replaces bastion, adds mesh + SSO)\n• Restrict OCI Security List :22 to home IP + Tailscale CGNAT\n\nTHIS MONTH:\n• Hardware key (YubiKey 5, ed25519-sk)\n• Move secrets to AWS SSM\n• Pre-commit gitleaks hook" },
+      "bridge": { "en": "Security locked down. Here's your complete recommended stack." }
+    },
+    {
+      "id": 10,
+      "type": "summary",
+      "heading": { "en": "Recommended Stack" },
+      "body": { "en": "A complete, proven setup for SSH remote development from macOS to A1." },
+      "cards": [
+        { "title": { "en": "Transport" }, "body": { "en": "mosh + SSH (dual-purpose) — Mosh for interactive keyboard, SSH for file/port forwarding" } },
+        { "title": { "en": "Tunneling" }, "body": { "en": "autossh or SSH ControlMaster for persistence + connection reuse" } },
+        { "title": { "en": "Editor" }, "body": { "en": "Helix or Neovim + LazyVim (lightweight, LSP included, arm64 native)" } },
+        { "title": { "en": "Session" }, "body": { "en": "tmux (durable across disconnects)" } },
+        { "title": { "en": "Network" }, "body": { "en": "Tailscale (replaces bastion, adds mesh, SSO, survives IP change)" } },
+        { "title": { "en": "Reverse-proxy" }, "body": { "en": "Caddy on A1 (auto-TLS, path-based routing, HMR-friendly)" } },
+        { "title": { "en": "Secrets" }, "body": { "en": "AWS SSM Parameter Store + systemd-creds" } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "slug": "matilda",
+  "title": {
+    "en": "Matilda",
+    "zh": "玛蒂尔达",
+    "es": "Matilda"
+  },
+  "author": "Roald Dahl",
+  "coverImage": "/classic/matilda/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Genius",
+        "zh": "天才",
+        "es": "La genio"
+      },
+      "coverImage": "/classic/matilda/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/matilda/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so imagine this tiny girl, Matilda Wormwood, and she's basically a genius. Like, teaching herself to read at age three kind of genius. She's multiplying huge numbers in her head while other kids are still learning the alphabet. But here's the thing — her parents couldn't care less. They literally don't notice.",
+            "zh": "好，你想象一下这个小女孩，玛蒂尔达·沃姆伍德，她基本上就是个天才。就是那种三岁就自学阅读的天才。别的小孩还在学字母表的时候，她已经在心算大数乘法了。但问题是——她爸妈根本不在乎。他们真的完全没注意到。",
+            "es": "Bueno, imagínate a esta niña chiquita, Matilda Wormwood, y básicamente es un genio. Tipo, aprendió a leer sola a los tres años. Multiplica números enormes en su cabeza mientras otros niños todavía aprenden el abecedario. Pero el tema es que a sus papás les da igual. Literalmente ni se dan cuenta."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/matilda/art/ch1-s2.webp",
+          "text": {
+            "en": "Her dad, Mr. Wormwood, is this greasy used-car salesman who thinks he's brilliant. He sells junky cars by rolling back the odometers and filling the gearboxes with sawdust. He's SO proud of his scams. And he thinks Matilda is an annoying little bookworm who should be watching TV instead. The irony is physically painful.",
+            "zh": "她爸爸沃姆伍德先生是个油腻的二手车推销员，觉得自己特别聪明。他把里程表倒回去、在变速箱里塞锯末来卖破车。他对自己的骗术超级得意。还觉得玛蒂尔达是个烦人的小书虫，应该去看电视才对。这讽刺让人生理性疼痛。",
+            "es": "Su papá, el señor Wormwood, es un vendedor de autos usados bien grasiento que se cree brillante. Vende carros chatarra alterando el odómetro y llenando la caja de cambios con aserrín. Está SÚPER orgulloso de sus estafas. Y piensa que Matilda es una ratoncita de biblioteca molesta que debería estar viendo tele. La ironía duele físicamente."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/matilda/art/ch1-s3.webp",
+          "text": {
+            "en": "Her mom, Mrs. Wormwood, is just as bad. She spends her days at bingo and watching soap operas. When Matilda asks for a book, her mom literally says 'what's wrong with the telly?' Like ma'am, your daughter is a prodigy and you want her to watch game shows. THE PRIORITIES.",
+            "zh": "她妈妈沃姆伍德太太一样糟糕。整天打宾果、看肥皂剧。玛蒂尔达问她要本书看，她妈直接说\u201c电视有什么不好的？\u201d大姐，你女儿是个天才，你却要她看综艺节目。这都什么价值观啊。",
+            "es": "Su mamá, la señora Wormwood, es igual de mala. Se la pasa jugando bingo y viendo telenovelas. Cuando Matilda le pide un libro, su mamá literalmente dice '¿qué tiene de malo la tele?' O sea señora, su hija es un prodigio y usted quiere que vea concursos. LAS PRIORIDADES."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/matilda/art/ch1-s4.webp",
+          "text": {
+            "en": "But Matilda doesn't just sit there and take it. Oh no. She gets REVENGE. When her dad is extra mean, she puts superglue inside his hat. He can't get it off for days. The whole family is freaking out and Matilda is sitting there eating her cereal like nothing happened. This four-year-old is an absolute menace and I love her.",
+            "zh": "但玛蒂尔达可不会忍气吞声。才不会。她要报仇。她爸特别过分的时候，她在他帽子里涂了强力胶。好几天都摘不下来。全家人都急疯了，玛蒂尔达坐在那吃麦片，一脸若无其事。这个四岁小孩简直是个小恶魔，我太爱她了。",
+            "es": "Pero Matilda no se queda sentada aguantando. Para nada. Se VENGA. Cuando su papá es extra malo, le pone pegamento instantáneo dentro del sombrero. No se lo puede quitar por días. Toda la familia enloquece y Matilda está ahí sentada comiendo su cereal como si nada. Esta niña de cuatro años es una amenaza absoluta y la amo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/matilda/art/ch1-s5.webp",
+          "text": {
+            "en": "Another time, she borrows a friend's parrot and hides it in the chimney. At night the parrot starts talking and her parents think there's a ghost in the house. They're clutching each other, terrified, and Matilda is watching from the hallway trying not to laugh. Justice, honestly.",
+            "zh": "还有一次，她借了朋友的鹦鹉藏在烟囱里。到了晚上鹦鹉开始说话，她爸妈以为家里闹鬼了。他们抱在一起吓得要死，玛蒂尔达在走廊偷看，憋着不笑。正义，真的就是正义。",
+            "es": "Otra vez, le pide prestado un loro a un amigo y lo esconde en la chimenea. De noche el loro empieza a hablar y sus papás creen que hay un fantasma en la casa. Están abrazados, aterrados, y Matilda los observa desde el pasillo tratando de no reírse. Justicia, la verdad."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/matilda/art/ch1-s6.webp",
+          "text": {
+            "en": "She even puts her mom's blonde hair dye into her dad's hair tonic. He wakes up with PLATINUM BLONDE hair and absolutely loses it. Her brother Michael is horrified. Her mom is confused. And Matilda? Butter wouldn't melt in her mouth. She's five and she's already the smartest person in that house.",
+            "zh": "她甚至把她妈的金色染发剂倒进她爸的头发护理液里。他一觉醒来变成了铂金色头发，彻底崩溃了。她哥哥迈克尔吓傻了。她妈一脸懵。而玛蒂尔达？一脸人畜无害。她才五岁就已经是这个家里最聪明的人了。",
+            "es": "Hasta le pone el tinte rubio de su mamá en el tónico capilar de su papá. Se despierta con el pelo RUBIO PLATINO y enloquece totalmente. Su hermano Michael está horrorizado. Su mamá está confundida. ¿Y Matilda? No rompe un plato. Tiene cinco años y ya es la persona más inteligente de esa casa."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/matilda/art/ch1-s7.webp",
+          "text": {
+            "en": "The saddest part though? Every single day, while her family watches TV and ignores her, Matilda walks to the library alone. A tiny five-year-old girl walking through town by herself because nobody will take her. Nobody reads to her. Nobody tucks her in with a story. She has to build her own world entirely from scratch.",
+            "zh": "但最让人心酸的是什么？每一天，当全家人看电视无视她的时候，玛蒂尔达独自走去图书馆。一个小小的五岁女孩独自穿过城镇，因为没人愿意带她去。没人给她读故事。没人用故事哄她睡觉。她只能从零开始自己搭建自己的世界。",
+            "es": "Pero lo más triste es que cada día, mientras su familia ve tele y la ignora, Matilda camina sola a la biblioteca. Una niñita de cinco años caminando por el pueblo sola porque nadie la lleva. Nadie le lee cuentos. Nadie la arropa con una historia. Tiene que construir su propio mundo completamente desde cero."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/matilda/art/ch1-s8.webp",
+          "text": {
+            "en": "But here's what makes Matilda Matilda — she doesn't become bitter. She doesn't stop being curious. She just keeps reading and thinking and growing, all on her own. Her brain is like this incredible engine that nobody even knows is running. She's waiting for someone to actually SEE her. And that someone is coming. Just not yet.",
+            "zh": "但玛蒂尔达之所以是玛蒂尔达——她没有变得愤世嫉俗。她没有停止好奇。她只是一个人不断阅读、思考、成长。她的大脑像一台不可思议的引擎，而没人知道它在运转。她在等一个真正能看见她的人。那个人要来了。只是还没到。",
+            "es": "Pero lo que hace a Matilda ser Matilda es que no se amarga. No deja de ser curiosa. Simplemente sigue leyendo y pensando y creciendo, todo por su cuenta. Su cerebro es como un motor increíble que nadie sabe que está funcionando. Está esperando a alguien que realmente la VEA. Y ese alguien viene. Solo que todavía no."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Miss Honey",
+        "zh": "甜蜜小姐",
+        "es": "La señorita Honey"
+      },
+      "coverImage": "/classic/matilda/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/matilda/art/ch2-s1.webp",
+          "text": {
+            "en": "First day of school. Matilda walks into Miss Honey's classroom and honestly? It's like a door opens in her life. Miss Honey is everything Matilda's parents aren't — gentle, patient, actually interested in children. She's got this soft voice and kind eyes and she makes every kid feel like they matter.",
+            "zh": "上学第一天。玛蒂尔达走进甜蜜小姐的教室，说真的？就像她生命中打开了一扇门。甜蜜小姐和玛蒂尔达的父母完全相反——温柔、耐心、真心关注孩子。她声音柔和，眼神温暖，让每个孩子都觉得自己很重要。",
+            "es": "Primer día de clases. Matilda entra al salón de la señorita Honey y ¿sabes qué? Es como si se abriera una puerta en su vida. La señorita Honey es todo lo que los papás de Matilda no son — dulce, paciente, genuinamente interesada en los niños. Tiene una voz suave y ojos amables y hace que cada niño se sienta importante."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/matilda/art/ch2-s2.webp",
+          "text": {
+            "en": "Miss Honey asks the class basic questions. Simple math, easy words. And then Matilda just casually multiplies thirteen times three hundred and seventy-nine in her head. Miss Honey's jaw DROPS. She starts testing Matilda more and realizes this isn't just a smart kid — this is something extraordinary. Something she's never seen before.",
+            "zh": "甜蜜小姐问全班一些基础问题。简单的算术，容易的单词。然后玛蒂尔达随随便便就心算了十三乘以三百七十九。甜蜜小姐的下巴都要掉了。她开始进一步测试玛蒂尔达，发现这不只是个聪明的小孩——这是非同寻常的。是她从未见过的。",
+            "es": "La señorita Honey le hace preguntas básicas a la clase. Matemáticas simples, palabras fáciles. Y entonces Matilda multiplica trece por trescientos setenta y nueve en su cabeza así como si nada. A la señorita Honey se le CAE la mandíbula. Empieza a probar más a Matilda y se da cuenta de que no es solo una niña lista — es algo extraordinario. Algo que nunca ha visto."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/matilda/art/ch2-s3.webp",
+          "text": {
+            "en": "And then Matilda mentions she's already read Dickens. And Hemingway. And Steinbeck. She's FIVE. Miss Honey is sitting there processing the fact that her youngest student has read more books than most adults. You can see it in her face — a mixture of amazement and heartbreak, because why hasn't anyone nurtured this child?",
+            "zh": "然后玛蒂尔达说她已经读过狄更斯了。还有海明威。还有斯坦贝克。她才五岁。甜蜜小姐坐在那消化着这个事实——她最小的学生读过的书比大多数成年人都多。你能从她脸上看到——惊叹和心痛交织，因为为什么没有人好好培养这个孩子？",
+            "es": "Y entonces Matilda menciona que ya leyó a Dickens. Y a Hemingway. Y a Steinbeck. Tiene CINCO AÑOS. La señorita Honey está ahí sentada procesando el hecho de que su alumna más pequeña ha leído más libros que la mayoría de adultos. Se le nota en la cara — una mezcla de asombro y dolor, porque ¿por qué nadie ha cuidado a esta niña?"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/matilda/art/ch2-s4.webp",
+          "text": {
+            "en": "Miss Honey decides she needs to do something. She goes to the headmistress to ask if Matilda can be moved up several grades. This child doesn't belong in a beginners' class. She belongs somewhere she can actually be challenged. But the headmistress... well. We'll get to the headmistress. Miss Honey has no idea what she's walking into.",
+            "zh": "甜蜜小姐决定她必须做点什么。她去找校长，想让玛蒂尔达跳几级。这个孩子不属于初级班。她应该去一个真正能挑战她的地方。但校长嘛……嗯。我们等会儿说校长。甜蜜小姐完全不知道她即将面对什么。",
+            "es": "La señorita Honey decide que tiene que hacer algo. Va con la directora para pedir que Matilda adelante varios grados. Esta niña no pertenece a una clase de principiantes. Necesita estar donde la puedan desafiar. Pero la directora... bueno. Ya llegaremos a la directora. La señorita Honey no tiene idea de lo que le espera."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/matilda/art/ch2-s5.webp",
+          "text": {
+            "en": "Back in class, Miss Honey starts giving Matilda special work — real math, harder books, actual problems to solve. And Matilda just LIGHTS UP. It's like watching a plant that's been in a dark room finally get sunlight. She's so hungry to learn, so desperate for someone to care about what her brain can do.",
+            "zh": "回到教室，甜蜜小姐开始给玛蒂尔达布置特别的功课——真正的数学、更难的书、真正要解的题目。而玛蒂尔达简直在发光。就像一株一直待在暗室里的植物终于见到了阳光。她如此渴望学习，如此渴望有人关心她的大脑能做什么。",
+            "es": "De vuelta en clase, la señorita Honey empieza a darle a Matilda trabajo especial — matemáticas de verdad, libros más difíciles, problemas reales que resolver. Y Matilda simplemente BRILLA. Es como ver una planta que ha estado en un cuarto oscuro por fin recibir luz del sol. Tiene tanta hambre de aprender, tanta necesidad de que alguien se interese por lo que su cerebro puede hacer."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/matilda/art/ch2-s6.webp",
+          "text": {
+            "en": "Miss Honey even visits Matilda's parents to talk about their daughter's gifts. And Mr. Wormwood literally tells her that Matilda is a cheat and a liar. He calls Miss Honey names. He doesn't want to hear it. It's so frustrating you want to reach into the book and shake him. Miss Honey leaves heartbroken.",
+            "zh": "甜蜜小姐甚至去玛蒂尔达家拜访她的父母，想谈谈他们女儿的天赋。沃姆伍德先生直接说玛蒂尔达是个骗子和说谎精。他对甜蜜小姐出言不逊。他根本不想听。气得你恨不得伸手进书里去摇醒他。甜蜜小姐心碎地离开了。",
+            "es": "La señorita Honey hasta visita a los papás de Matilda para hablar sobre los dones de su hija. Y el señor Wormwood literalmente le dice que Matilda es una tramposa y mentirosa. La insulta. No quiere escuchar nada. Es tan frustrante que quieres meterte al libro y sacudirlo. La señorita Honey se va con el corazón roto."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/matilda/art/ch2-s7.webp",
+          "text": {
+            "en": "But something beautiful starts growing between Matilda and Miss Honey. It's not just teacher and student anymore. Miss Honey sees in Matilda something precious that nobody else can see. And Matilda sees in Miss Honey the kindness she's been starving for her whole life. They're both a little bit lost, a little bit lonely. And they're finding each other.",
+            "zh": "但玛蒂尔达和甜蜜小姐之间开始生长出某种美好的东西。不再只是老师和学生的关系了。甜蜜小姐在玛蒂尔达身上看到了别人看不到的珍贵。而玛蒂尔达在甜蜜小姐身上看到了她一生都在渴望的温暖。她们都有点迷失，都有点孤独。而她们正在找到彼此。",
+            "es": "Pero algo hermoso empieza a crecer entre Matilda y la señorita Honey. Ya no es solo maestra y alumna. La señorita Honey ve en Matilda algo precioso que nadie más puede ver. Y Matilda ve en la señorita Honey la bondad que ha anhelado toda su vida. Ambas están un poco perdidas, un poco solas. Y se están encontrando."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/matilda/art/ch2-s8.webp",
+          "text": {
+            "en": "The other kids in class love Matilda too. Lavender becomes her best friend immediately. They're all in awe of how smart she is but she never makes them feel dumb. That's the thing about Matilda — she's extraordinary but she's never arrogant about it. She just wants to belong somewhere. And Miss Honey's classroom is becoming that somewhere.",
+            "zh": "班里的其他孩子也喜欢玛蒂尔达。拉文德立刻成了她最好的朋友。他们都对她的聪明感到惊叹，但她从不让人觉得自己笨。这就是玛蒂尔达——她超乎寻常但从不傲慢。她只是想找到一个属于自己的地方。而甜蜜小姐的教室正在成为那个地方。",
+            "es": "Los otros niños de la clase también adoran a Matilda. Lavender se convierte en su mejor amiga inmediatamente. Todos están asombrados de lo inteligente que es pero ella nunca los hace sentir tontos. Eso es lo especial de Matilda — es extraordinaria pero nunca es arrogante. Solo quiere pertenecer a algún lugar. Y el salón de la señorita Honey se está convirtiendo en ese lugar."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/matilda/art/ch2-s9.webp",
+          "text": {
+            "en": "There's this one moment where Miss Honey looks at Matilda during reading time and Matilda is completely absorbed in her book, totally at peace, and Miss Honey thinks: this child deserves so much more than she's getting. It's quiet and small but it's the moment everything starts to change. Sometimes one person deciding to care is all it takes.",
+            "zh": "有这么一个瞬间，阅读时间甜蜜小姐看着玛蒂尔达，她完全沉浸在书里，特别安宁。甜蜜小姐心想：这个孩子值得比现在拥有的多得多。这个时刻安静而渺小，但一切从这里开始改变。有时候，只需要一个人决定去在乎。",
+            "es": "Hay un momento en que la señorita Honey mira a Matilda durante la hora de lectura y Matilda está completamente absorta en su libro, totalmente en paz, y la señorita Honey piensa: esta niña merece mucho más de lo que tiene. Es un momento silencioso y pequeño pero es cuando todo empieza a cambiar. A veces basta con que una persona decida importarle."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Trunchbull",
+        "zh": "特朗奇布尔",
+        "es": "La Trunchbull"
+      },
+      "coverImage": "/classic/matilda/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/matilda/art/ch3-s1.webp",
+          "text": {
+            "en": "Okay buckle up because the Trunchbull is literally the most terrifying school principal in all of literature and she's HILARIOUS. Agatha Trunchbull. Former Olympic hammer thrower. Built like a tank. She wears this military-looking outfit and stomps around the school like she's commanding an army of prisoners, not teaching children.",
+            "zh": "好系好安全带，因为特朗奇布尔绝对是文学史上最恐怖的校长，而且她超搞笑。阿加莎·特朗奇布尔。前奥运链球运动员。壮得像坦克。她穿着军装似的衣服在学校里走来走去，活像在指挥一群囚犯，而不是在教小孩。",
+            "es": "Agárrense porque la Trunchbull es literalmente la directora de escuela más aterradora de toda la literatura y es CHISTOSÍSIMA. Agatha Trunchbull. Ex lanzadora olímpica de martillo. Construida como un tanque. Usa un atuendo tipo militar y va pisoteando por la escuela como si comandara un ejército de prisioneros, no enseñara a niños."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/matilda/art/ch3-s2.webp",
+          "text": {
+            "en": "She has this thing called the Chokey. THE CHOKEY. It's a cupboard she locks kids in that's lined with nails and broken glass so you can't sit down or lean against anything. She puts CHILDREN in there. And the genius part? She makes her punishments so extreme that no parent would ever believe their kid. 'Mommy, the principal threw me out a window.' 'Don't be silly, dear.'",
+            "zh": "她有个东西叫禁闭柜。禁闭柜！一个小柜子，里面钉满钉子和碎玻璃，你既不能坐下也不能靠墙。她把小孩关在里面。而天才的地方是什么？她把惩罚搞得太极端了，没有家长会相信自己孩子说的话。\u201c妈妈，校长把我从窗户扔出去了。\u201d\u201c别胡说了亲爱的。\u201d",
+            "es": "Tiene una cosa llamada el Asfixiadero. EL ASFIXIADERO. Es un armario donde encierra a los niños, forrado con clavos y vidrios rotos para que no puedan sentarse ni recargarse. Mete NIÑOS ahí. ¿Y la parte genial? Hace sus castigos tan extremos que ningún padre le creería a su hijo. 'Mami, la directora me tiró por la ventana.' 'No seas tonto, cariño.'"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/matilda/art/ch3-s3.webp",
+          "text": {
+            "en": "She once grabbed a girl by her pigtails and THREW HER over the school fence like an Olympic hammer throw. Literally. Used the kid as a hammer. The girl landed in a field and was totally fine somehow because Roald Dahl's universe has cartoon physics. But still. This woman is UNHINGED.",
+            "zh": "她有一次抓住一个女孩的辫子，像奥运链球一样把她扔过了学校围栏。真的。把小孩当链球用。女孩落在田野里，不知怎么完全没事，因为罗尔德·达尔的宇宙有卡通物理学。但还是。这个女人完全疯了。",
+            "es": "Una vez agarró a una niña de las coletas y la LANZÓ por encima de la cerca de la escuela como un lanzamiento olímpico de martillo. Literalmente. Usó a la niña como martillo. La niña aterrizó en un campo y de alguna manera estaba perfectamente bien porque el universo de Roald Dahl tiene física de caricatura. Pero aun así. Esta mujer está DESQUICIADA."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/matilda/art/ch3-s4.webp",
+          "text": {
+            "en": "And then there's the Bruce Bogtrotter scene. Oh my GOD the Bruce Bogtrotter scene. So Bruce steals a slice of the Trunchbull's personal chocolate cake. And her punishment? She makes him eat the ENTIRE cake. In front of the whole school. We're talking an eighteen-inch chocolate cake. This woman's mind is truly criminal.",
+            "zh": "然后就是布鲁斯·博格特罗特的那场戏。天哪布鲁斯·博格特罗特那场戏。布鲁斯偷吃了特朗奇布尔的私人巧克力蛋糕一小块。她的惩罚呢？让他当着全校的面吃完整个蛋糕。整整一个十八英寸的巧克力蛋糕。这女人的脑子真的是犯罪级别的。",
+            "es": "Y luego está la escena de Bruce Bogtrotter. DIOS MÍO la escena de Bruce Bogtrotter. Bruce roba una rebanada del pastel de chocolate personal de la Trunchbull. ¿Y su castigo? Lo hace comerse TODO el pastel. Frente a toda la escuela. Hablamos de un pastel de chocolate de cuarenta y cinco centímetros. La mente de esta mujer es verdaderamente criminal."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/matilda/art/ch3-s5.webp",
+          "text": {
+            "en": "But here's the beautiful part — Bruce actually eats the whole thing. Every single crumb. The kids start cheering him on and he just keeps going, turning green but refusing to stop. The Trunchbull is FURIOUS because the punishment was supposed to break him but instead it turned him into a hero. She smashes the plate over his head. Classy.",
+            "zh": "但最精彩的是——布鲁斯真的把整个蛋糕吃完了。一口不剩。孩子们开始给他加油，他就一直吃，脸都绿了但就是不停。特朗奇布尔气疯了，因为这惩罚本来应该打垮他，结果却让他变成了英雄。她把盘子砸在他头上。真有风度。",
+            "es": "Pero lo hermoso es que Bruce realmente se come todo. Cada migaja. Los niños empiezan a animarlo y él sigue y sigue, poniéndose verde pero negándose a parar. La Trunchbull está FURIOSA porque el castigo debía quebrarlo pero en vez de eso lo convirtió en héroe. Le rompe el plato en la cabeza. Con mucha clase."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/matilda/art/ch3-s6.webp",
+          "text": {
+            "en": "The Trunchbull's philosophy is basically: children are insects. She says it out loud. She hates children with every fiber of her being. Why did she become a school principal? GREAT QUESTION. Probably because it gives her maximum access to the things she hates most. Some people just want to watch the world burn.",
+            "zh": "特朗奇布尔的哲学基本上就是：孩子是虫子。她大声说出来的。她用每一根神经纤维恨着小孩。那她为什么当校长？好问题。大概因为这样她就能最大限度地接触她最讨厌的东西。有些人就是想看世界燃烧。",
+            "es": "La filosofía de la Trunchbull es básicamente: los niños son insectos. Lo dice en voz alta. Odia a los niños con cada fibra de su ser. ¿Por qué se hizo directora de escuela? EXCELENTE PREGUNTA. Probablemente porque le da máximo acceso a lo que más odia. Algunas personas solo quieren ver el mundo arder."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/matilda/art/ch3-s7.webp",
+          "text": {
+            "en": "Every teacher is terrified of her too. She storms into classrooms whenever she wants, screaming about spelling errors and dirty fingernails. Miss Honey visibly shrinks when the Trunchbull appears. There's something about how scared Miss Honey is of her specifically that seems... personal. Like there's a history there. Keep that in mind.",
+            "zh": "每个老师也都怕她。她想冲进哪个教室就冲进哪个，对着拼写错误和脏指甲大叫大嚷。特朗奇布尔一出现，甜蜜小姐明显缩了起来。甜蜜小姐对她那种特别的恐惧好像......有点私人。像是有什么历史。记住这个。",
+            "es": "Todos los maestros también le tienen terror. Irrumpe en los salones cuando quiere, gritando sobre errores de ortografía y uñas sucias. La señorita Honey se encoge visiblemente cuando aparece la Trunchbull. Hay algo en lo mucho que la señorita Honey le teme específicamente que parece... personal. Como si hubiera una historia ahí. Tengan eso en mente."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/matilda/art/ch3-s8.webp",
+          "text": {
+            "en": "The kids have developed a whole survival system. They warn each other when the Trunchbull is coming. They have signals. They cover for each other. It's like a tiny resistance movement, these little five-year-olds organizing against a dictator. And Matilda watches all of this and you can see the gears turning in her genius brain.",
+            "zh": "孩子们已经发展出一套完整的生存系统。特朗奇布尔来的时候他们互相警告。有暗号。互相掩护。就像一个小型抵抗运动，这些五岁的小不点们在组织对抗一个独裁者。而玛蒂尔达看着这一切，你能看到她天才的大脑在飞速运转。",
+            "es": "Los niños han desarrollado todo un sistema de supervivencia. Se advierten unos a otros cuando viene la Trunchbull. Tienen señales. Se cubren entre ellos. Es como un pequeño movimiento de resistencia, estos niñitos de cinco años organizándose contra una dictadora. Y Matilda observa todo esto y puedes ver los engranajes girando en su cerebro genial."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/matilda/art/ch3-s9.webp",
+          "text": {
+            "en": "The Trunchbull gives this terrifying speech about how she used to be in the army and the classroom is her battlefield now. She picks up a boy by his ears. She lifts another kid by his hair. She doesn't flinch. Nobody stops her. It's comedy but it's also genuinely scary because this is about real powerlessness. Real adults who abuse their authority over children.",
+            "zh": "特朗奇布尔做了一段让人毛骨悚然的演讲，说她以前在军队待过，现在教室就是她的战场。她揪着一个男孩的耳朵把他提起来。她揪着另一个孩子的头发把他举起来。她眼都不眨。没人阻止她。这是喜剧但也真的很可怕，因为这是关于真正的无力感。关于真的滥用权力欺负孩子的大人。",
+            "es": "La Trunchbull da un discurso aterrador sobre cómo estuvo en el ejército y el salón de clases ahora es su campo de batalla. Levanta a un niño por las orejas. Levanta a otro por el pelo. No pestañea. Nadie la detiene. Es comedia pero también genuinamente aterrador porque trata sobre la verdadera impotencia. Sobre adultos reales que abusan de su autoridad sobre los niños."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/matilda/art/ch3-s10.webp",
+          "text": {
+            "en": "But Matilda isn't scared. Well, she is — she's five, she's not stupid. But she's also ANGRY. She looks at the Trunchbull and she doesn't see an unbeatable monster. She sees a bully. And Matilda Wormwood has been dealing with bullies her whole life. She just hasn't figured out her best weapon yet.",
+            "zh": "但玛蒂尔达不害怕。好吧，她是有点怕——她才五岁，她又不傻。但她更多的是愤怒。她看着特朗奇布尔，看到的不是一个无法战胜的怪物。她看到的是一个恶霸。而玛蒂尔达·沃姆伍德一辈子都在跟恶霸打交道。她只是还没找到她最强的武器。",
+            "es": "Pero Matilda no tiene miedo. Bueno, sí — tiene cinco años, no es tonta. Pero también está ENOJADA. Mira a la Trunchbull y no ve un monstruo invencible. Ve una abusona. Y Matilda Wormwood ha lidiado con abusones toda su vida. Solo que todavía no ha descubierto su mejor arma."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Library",
+        "zh": "图书馆",
+        "es": "La biblioteca"
+      },
+      "coverImage": "/classic/matilda/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/matilda/art/ch4-s1.webp",
+          "text": {
+            "en": "The library is Matilda's church. Seriously. While her family screams at the TV every evening, four-year-old Matilda slips out the front door and walks herself to the public library. Every single day. Rain or shine. She finds more love between book covers than she's ever felt in her own home.",
+            "zh": "图书馆是玛蒂尔达的教堂。真的。每天晚上全家人对着电视大喊大叫的时候，四岁的玛蒂尔达悄悄溜出前门，自己走去公共图书馆。风雨无阻。她在书本之间找到的爱比她在自己家里感受到的还多。",
+            "es": "La biblioteca es la iglesia de Matilda. En serio. Mientras su familia le grita a la tele cada noche, Matilda de cuatro años se escabulle por la puerta principal y camina sola a la biblioteca pública. Todos los días. Llueva o truene. Encuentra más amor entre las portadas de los libros que lo que ha sentido en su propia casa."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/matilda/art/ch4-s2.webp",
+          "text": {
+            "en": "Mrs. Phelps is the librarian, and she's the first adult who truly pays attention to Matilda. She watches this tiny girl come in day after day and start devouring the children's section. Within weeks, Matilda has read every single children's book in the library. EVERY ONE. Mrs. Phelps is shook.",
+            "zh": "菲尔普斯太太是图书管理员，她是第一个真正关注玛蒂尔达的大人。她看着这个小小的女孩日复一日地来，开始疯狂阅读儿童区的书。几周之内，玛蒂尔达读完了图书馆里每一本儿童读物。每一本。菲尔普斯太太震惊了。",
+            "es": "La señora Phelps es la bibliotecaria, y es la primera adulta que realmente le presta atención a Matilda. Ve a esta niñita venir día tras día y empezar a devorar la sección infantil. En semanas, Matilda ha leído cada libro infantil de la biblioteca. CADA UNO. La señora Phelps está en shock."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/matilda/art/ch4-s3.webp",
+          "text": {
+            "en": "So Matilda asks if she can try the adult books. She's four. Mrs. Phelps thinks about it for a second, then guides her to Dickens. Great Expectations. And Matilda sits in this big armchair that practically swallows her and starts reading. And she doesn't stop. She reads it cover to cover and comes back for more.",
+            "zh": "于是玛蒂尔达问能不能试试大人的书。她四岁。菲尔普斯太太想了一秒钟，然后带她去了狄更斯。《远大前程》。玛蒂尔达坐在一把几乎把她吞没的大扶手椅里开始读。她停不下来。从头读到尾，然后回来要更多。",
+            "es": "Entonces Matilda pregunta si puede probar los libros de adultos. Tiene cuatro años. La señora Phelps lo piensa un segundo, luego la guía a Dickens. Grandes esperanzas. Y Matilda se sienta en un sillón grande que prácticamente se la traga y empieza a leer. Y no para. Lo lee de principio a fin y regresa por más."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/matilda/art/ch4-s4.webp",
+          "text": {
+            "en": "She reads Nicholas Nickleby. Oliver Twist. Jane Eyre. Tess of the d'Urbervilles. She reads The Old Man and the Sea. The Sound and the Fury. She's working through the entire canon of English literature at age four and understanding it. Not just reading the words — actually getting it. Mrs. Phelps watches in stunned silence.",
+            "zh": "她读了《尼古拉斯·尼克尔贝》。《雾都孤儿》。《简·爱》。《德伯家的苔丝》。她读了《老人与海》。《喧哗与骚动》。她四岁就在通读整个英国文学经典，而且读得懂。不只是认字——是真的理解。菲尔普斯太太目瞪口呆地看着。",
+            "es": "Lee Nicholas Nickleby. Oliver Twist. Jane Eyre. Tess la de los d'Urberville. Lee El viejo y el mar. El sonido y la furia. Está recorriendo todo el canon de la literatura inglesa a los cuatro años y lo entiende. No solo lee las palabras — realmente lo comprende. La señora Phelps observa en silencio atónito."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/matilda/art/ch4-s5.webp",
+          "text": {
+            "en": "The library becomes Matilda's real home. She has her own special chair. Mrs. Phelps saves books for her. There's this warmth and quiet and safety that she never gets from her actual family. Books aren't just entertainment for Matilda — they're survival. They're proof that somewhere out there, there are people who think and feel the way she does.",
+            "zh": "图书馆成了玛蒂尔达真正的家。她有自己专属的椅子。菲尔普斯太太给她留书。这里有一种她在自己家里从来得不到的温暖、安宁和安全感。书对玛蒂尔达来说不只是娱乐——是生存。是证明世界上某处有人跟她一样思考、一样感受的证据。",
+            "es": "La biblioteca se convierte en el verdadero hogar de Matilda. Tiene su propia silla especial. La señora Phelps le guarda libros. Hay una calidez, quietud y seguridad que nunca recibe de su familia real. Los libros no son solo entretenimiento para Matilda — son supervivencia. Son prueba de que en algún lugar hay personas que piensan y sienten como ella."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/matilda/art/ch4-s6.webp",
+          "text": {
+            "en": "Mrs. Phelps asks Matilda what her parents think about all this reading. And Matilda just shrugs and says they don't know. They don't ask. They don't care. She says it so matter-of-factly that it hits even harder. No anger, no self-pity. Just quiet acceptance of the fact that she's on her own.",
+            "zh": "菲尔普斯太太问玛蒂尔达她父母怎么看她读这么多书。玛蒂尔达只是耸耸肩说他们不知道。不问。不在乎。她说得那么理所当然，反而更让人心痛。没有愤怒，没有自怜。只是平静地接受了自己要靠自己这个事实。",
+            "es": "La señora Phelps le pregunta a Matilda qué piensan sus papás de tanta lectura. Y Matilda solo se encoge de hombros y dice que no saben. No preguntan. No les importa. Lo dice tan tranquilamente que golpea aún más fuerte. Sin enojo, sin autocompasión. Solo aceptación silenciosa del hecho de que está sola."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/matilda/art/ch4-s7.webp",
+          "text": {
+            "en": "One afternoon Mrs. Phelps suggests Matilda start taking books home. She gets her a library card. It's such a small thing but Matilda holds that card like it's made of gold. It's the first thing any grown-up has given her because they noticed she was special. Not special in a weird way. Special in a wonderful way.",
+            "zh": "一天下午菲尔普斯太太建议玛蒂尔达开始把书借回家。她给她办了一张借书证。这么小的一件事，但玛蒂尔达握着那张卡就像它是金子做的。这是第一次有大人因为注意到她的与众不同而给她东西。不是那种奇怪的不同。是那种美好的不同。",
+            "es": "Una tarde la señora Phelps le sugiere a Matilda que empiece a llevar libros a casa. Le saca una credencial de biblioteca. Es algo tan pequeño pero Matilda sostiene esa credencial como si fuera de oro. Es la primera cosa que un adulto le ha dado porque notó que era especial. No especial de forma rara. Especial de forma maravillosa."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/matilda/art/ch4-s8.webp",
+          "text": {
+            "en": "Now Matilda reads in her room every night while the TV blares downstairs. She travels to Victorian England and Hemingway's Cuba and Hardy's Wessex without ever leaving her tiny bedroom. The contrast is devastating — her body is trapped in the ugliest possible home, but her mind is free. Books gave Matilda wings before she even knew she could fly.",
+            "zh": "现在玛蒂尔达每天晚上在房间里读书，楼下电视轰鸣。她去了维多利亚时代的英格兰、海明威的古巴、哈代的威塞克斯，却从未离开她的小卧室。这个对比太让人心碎了——她的身体被困在最丑陋的家里，但她的心灵是自由的。在她知道自己能飞之前，书就已经给了她翅膀。",
+            "es": "Ahora Matilda lee en su cuarto cada noche mientras la tele retumba abajo. Viaja a la Inglaterra victoriana y la Cuba de Hemingway y el Wessex de Hardy sin salir de su diminuto dormitorio. El contraste es devastador — su cuerpo está atrapado en la casa más fea posible, pero su mente es libre. Los libros le dieron alas a Matilda antes de que supiera que podía volar."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Power",
+        "zh": "超能力",
+        "es": "El poder"
+      },
+      "coverImage": "/classic/matilda/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/matilda/art/ch5-s1.webp",
+          "text": {
+            "en": "So the Trunchbull comes storming into Miss Honey's class one day, and she's on a RAMPAGE. She accuses a boy of something he didn't do. She's screaming, she's threatening the Chokey, and Matilda is sitting there watching this absolute injustice unfold. Her eyes are fixed on the Trunchbull's desk. And then... something happens.",
+            "zh": "有一天特朗奇布尔冲进甜蜜小姐的教室，她在大发雷霆。她指控一个男孩做了他没做的事。她又叫又嚷，威胁要用禁闭柜，玛蒂尔达坐在那看着这场彻头彻尾的不公正展开。她的眼睛死死盯着特朗奇布尔的讲台。然后……有什么事情发生了。",
+            "es": "Un día la Trunchbull entra como tormenta al salón de la señorita Honey, y está DESATADA. Acusa a un niño de algo que no hizo. Está gritando, amenazando con el Asfixiadero, y Matilda está ahí sentada viendo esta injusticia absoluta. Sus ojos están fijos en el escritorio de la Trunchbull. Y entonces... algo pasa."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/matilda/art/ch5-s2.webp",
+          "text": {
+            "en": "There's a glass of water on the teacher's desk. And Matilda stares at it. She stares SO hard, concentrating with everything she has, and the glass tips over. Just — tips. Water spills everywhere. The Trunchbull screams. Nobody touched it. Nobody was near it. Matilda's hands are trembling under her desk. She just moved something WITH HER MIND.",
+            "zh": "讲台上有一杯水。玛蒂尔达盯着它。她拼命地盯，用尽全部力气集中精神，然后杯子倒了。就这么——倒了。水洒得到处都是。特朗奇布尔尖叫。没人碰过它。没人靠近它。玛蒂尔达的手在桌子下面发抖。她刚刚用意念移动了东西。",
+            "es": "Hay un vaso de agua en el escritorio de la maestra. Y Matilda lo mira fijamente. Lo mira TAN intensamente, concentrándose con todo lo que tiene, y el vaso se vuelca. Simplemente — se vuelca. El agua se derrama por todos lados. La Trunchbull grita. Nadie lo tocó. Nadie estaba cerca. Las manos de Matilda tiemblan bajo su escritorio. Acaba de mover algo CON SU MENTE."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/matilda/art/ch5-s3.webp",
+          "text": {
+            "en": "After class, Matilda is freaking out. Did that really happen? Did she imagine it? She goes to Miss Honey because Miss Honey is the only person she trusts. And she tells her everything. Miss Honey listens carefully, doesn't laugh, doesn't dismiss it. She believes Matilda. That trust between them? It's everything.",
+            "zh": "下课后，玛蒂尔达快吓疯了。那真的发生了吗？是她想象的吗？她去找甜蜜小姐，因为甜蜜小姐是她唯一信任的人。她把一切都告诉了她。甜蜜小姐仔细听，没有笑，没有否定。她相信玛蒂尔达。她们之间的信任？就是一切。",
+            "es": "Después de clase, Matilda está enloqueciendo. ¿De verdad pasó eso? ¿Se lo imaginó? Va con la señorita Honey porque es la única persona en quien confía. Y le cuenta todo. La señorita Honey escucha atentamente, no se ríe, no lo descarta. Le cree a Matilda. ¿Esa confianza entre ellas? Lo es todo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/matilda/art/ch5-s4.webp",
+          "text": {
+            "en": "Matilda starts practicing at home. She puts a cigar on the kitchen table and stares at it until she can make it roll. Then she makes it float. FLOAT. This tiny girl sitting at the kitchen table, brow furrowed, making a cigar hover in midair while her family watches TV in the next room. She's discovering she has superpowers and nobody even knows.",
+            "zh": "玛蒂尔达开始在家练习。她把一支雪茄放在厨房桌上，盯着它直到能让它滚动。然后她让它漂浮。漂浮！这个小女孩坐在厨房桌前，眉头紧锁，让一支雪茄悬在半空中，而她全家在隔壁房间看电视。她正在发现自己有超能力，没人知道。",
+            "es": "Matilda empieza a practicar en casa. Pone un cigarro en la mesa de la cocina y lo mira fijamente hasta que logra hacerlo rodar. Luego lo hace flotar. FLOTAR. Esta niñita sentada en la mesa de la cocina, con el ceño fruncido, haciendo que un cigarro levite en el aire mientras su familia ve tele en el cuarto de al lado. Está descubriendo que tiene superpoderes y nadie lo sabe."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/matilda/art/ch5-s5.webp",
+          "text": {
+            "en": "Miss Honey has this theory — she thinks Matilda's brain is so powerful, so underused by her boring school work, that the excess energy has to go somewhere. It's literally spilling out of her as telekinesis. Her mind is too big for the container it's been put in. If she were properly challenged, the power might not even exist. How wild is that?",
+            "zh": "甜蜜小姐有个理论——她觉得玛蒂尔达的大脑太强大了，学校的无聊功课根本用不到，多余的能量必须找个出口。它字面意义上以意念移物的形式溢出来了。她的思维对于它被放进的容器来说太大了。如果她受到适当的挑战，这个能力可能根本不会存在。多疯狂？",
+            "es": "La señorita Honey tiene una teoría — cree que el cerebro de Matilda es tan poderoso, tan subutilizado por su aburrido trabajo escolar, que la energía sobrante tiene que ir a algún lado. Literalmente se derrama como telequinesis. Su mente es demasiado grande para el recipiente en que la han metido. Si la desafiaran apropiadamente, el poder quizás ni existiría. ¿Qué tan loco es eso?"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/matilda/art/ch5-s6.webp",
+          "text": {
+            "en": "Every day after school, Matilda practices. She gets stronger. She can move bigger objects, hold them longer, aim more precisely. She doesn't tell anyone except Miss Honey. They have this beautiful secret between them. And Matilda starts getting an idea. A wonderful, terrible, brilliant idea about exactly how to use this power.",
+            "zh": "每天放学后，玛蒂尔达都在练习。她越来越强。她能移动更大的物体，悬停更久，瞄得更准。除了甜蜜小姐她谁都没告诉。她们之间有一个美丽的秘密。而玛蒂尔达开始有了一个想法。一个美妙的、可怕的、绝妙的想法，关于到底该怎么用这个能力。",
+            "es": "Cada día después de clases, Matilda practica. Se hace más fuerte. Puede mover objetos más grandes, sostenerlos más tiempo, apuntar con más precisión. No le dice a nadie excepto a la señorita Honey. Tienen este hermoso secreto entre ellas. Y Matilda empieza a tener una idea. Una idea maravillosa, terrible, brillante sobre exactamente cómo usar este poder."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/matilda/art/ch5-s7.webp",
+          "text": {
+            "en": "There's something so perfect about the fact that it's anger at injustice that triggers the power. Not ego, not selfishness — pure righteous fury at someone being hurt unfairly. Matilda's superpower literally comes from caring about other people. If that's not the most Matilda thing ever, I don't know what is.",
+            "zh": "有一点太完美了——触发这个能力的是对不公正的愤怒。不是自大，不是自私——是纯粹的正义之怒，因为有人被不公平地伤害。玛蒂尔达的超能力字面意义上来自于关心别人。如果这不是最玛蒂尔达的事情，我不知道什么才是。",
+            "es": "Hay algo tan perfecto en el hecho de que es la rabia ante la injusticia lo que desencadena el poder. No el ego, no el egoísmo — pura furia justa porque alguien está siendo lastimado injustamente. El superpoder de Matilda literalmente viene de preocuparse por los demás. Si eso no es lo más Matilda del mundo, no sé qué es."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/matilda/art/ch5-s8.webp",
+          "text": {
+            "en": "And Matilda looks at Miss Honey, and Miss Honey looks at Matilda, and they both know what this power is for. It's not for showing off. It's not for pranks. It's for the one thing that has needed doing since page one of this book — someone needs to stop the Trunchbull. And Matilda Wormwood is going to be the one to do it.",
+            "zh": "玛蒂尔达看着甜蜜小姐，甜蜜小姐看着玛蒂尔达，她们都知道这个能力是用来做什么的。不是炫耀。不是恶作剧。是为了从这本书第一页就需要做的那件事——有人需要阻止特朗奇布尔。而玛蒂尔达·沃姆伍德要成为那个人。",
+            "es": "Y Matilda mira a la señorita Honey, y la señorita Honey mira a Matilda, y ambas saben para qué es este poder. No es para presumir. No es para bromas. Es para lo único que ha necesitado hacerse desde la página uno de este libro — alguien tiene que detener a la Trunchbull. Y Matilda Wormwood va a ser quien lo haga."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Chalk",
+        "zh": "粉笔",
+        "es": "La tiza"
+      },
+      "coverImage": "/classic/matilda/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/matilda/art/ch6-s1.webp",
+          "text": {
+            "en": "But first, we need to talk about Miss Honey's secret. Because it turns out the Trunchbull isn't just her boss — she's her AUNT. Miss Honey's real name is Jenny Honey. Her father was Magnus Honey, a doctor, and when her mother died, he asked his stepsister Agatha Trunchbull to move in and help raise Jenny. Big mistake. HUGE mistake.",
+            "zh": "但首先，我们需要说说甜蜜小姐的秘密。因为原来特朗奇布尔不只是她的上司——是她的姑姑。甜蜜小姐的真名叫珍妮·甜蜜。她父亲马格纳斯·甜蜜是个医生，母亲去世后，他请继妹阿加莎·特朗奇布尔搬来帮忙养育珍妮。大错特错。天大的错误。",
+            "es": "Pero primero, necesitamos hablar del secreto de la señorita Honey. Porque resulta que la Trunchbull no es solo su jefa — es su TÍA. El verdadero nombre de la señorita Honey es Jenny Honey. Su padre era Magnus Honey, un doctor, y cuando su madre murió, le pidió a su hermanastra Agatha Trunchbull que se mudara para ayudar a criar a Jenny. Gran error. ENORME error."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/matilda/art/ch6-s2.webp",
+          "text": {
+            "en": "The Trunchbull basically enslaved little Jenny. Made her cook, clean, do everything. Then Magnus mysteriously died. The Trunchbull said it was suicide. She took the house, took the money, took everything. Jenny was left with literally nothing. She now lives in this tiny, freezing cottage with no furniture, surviving on almost no salary because the Trunchbull controls her pay too.",
+            "zh": "特朗奇布尔基本上把小珍妮当奴隶使。让她做饭、打扫、什么都干。然后马格纳斯神秘地死了。特朗奇布尔说是自杀。她霸占了房子、霸占了钱、霸占了一切。珍妮什么都没剩。她现在住在一个没有家具的冰冷小屋里，靠微薄的薪水度日，因为特朗奇布尔连她的工资都控制着。",
+            "es": "La Trunchbull básicamente esclavizó a la pequeña Jenny. La hacía cocinar, limpiar, hacer todo. Luego Magnus murió misteriosamente. La Trunchbull dijo que fue suicidio. Se quedó con la casa, el dinero, todo. Jenny se quedó literalmente sin nada. Ahora vive en una casita diminuta y helada sin muebles, sobreviviendo con casi nada de salario porque la Trunchbull también controla su pago."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/matilda/art/ch6-s3.webp",
+          "text": {
+            "en": "When Matilda hears this story she is LIVID. Her eyes go dark and quiet the way they do right before she tips something over with her mind. She doesn't just feel sorry for Miss Honey — she recognizes the pattern. A cruel adult stealing a child's life. She's seen it in her own home. She's seen it at school. And she's done tolerating it.",
+            "zh": "玛蒂尔达听到这个故事后气炸了。她的眼睛变得又暗又静，就像她用意念推倒东西之前的样子。她不只是同情甜蜜小姐——她认出了这个模式。一个残忍的大人偷走孩子的人生。她在自己家里见过。在学校里也见过。她受够了。",
+            "es": "Cuando Matilda escucha esta historia está FURIOSA. Sus ojos se oscurecen y se quedan quietos como justo antes de volcar algo con la mente. No solo siente lástima por la señorita Honey — reconoce el patrón. Un adulto cruel robando la vida de una niña. Lo ha visto en su propia casa. Lo ha visto en la escuela. Y ya no lo va a tolerar."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/matilda/art/ch6-s4.webp",
+          "text": {
+            "en": "Matilda comes up with a plan. It's genius. She knows the Trunchbull is superstitious. She knows the Trunchbull is terrified of anything she can't punch or throw. So Matilda is going to give her something she absolutely cannot fight — the ghost of Magnus Honey. Miss Honey's dead father. Coming back for revenge.",
+            "zh": "玛蒂尔达想出了一个计划。天才级别的。她知道特朗奇布尔迷信。她知道特朗奇布尔害怕一切她打不了也扔不了的东西。所以玛蒂尔达要给她一个她绝对无法对抗的东西——马格纳斯·甜蜜的鬼魂。甜蜜小姐死去的父亲。回来复仇了。",
+            "es": "Matilda idea un plan. Es genial. Sabe que la Trunchbull es supersticiosa. Sabe que la Trunchbull le tiene terror a cualquier cosa que no pueda golpear o lanzar. Así que Matilda le va a dar algo que absolutamente no puede combatir — el fantasma de Magnus Honey. El padre muerto de la señorita Honey. Regresando por venganza."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/matilda/art/ch6-s5.webp",
+          "text": {
+            "en": "The day comes. The Trunchbull takes over Miss Honey's class for a lesson. She's being awful as usual, barking orders and terrorizing kids. And then the chalk lifts off the ledge. BY ITSELF. It rises into the air and starts writing on the blackboard. The entire class holds its breath. The Trunchbull freezes.",
+            "zh": "那一天来了。特朗奇布尔接管甜蜜小姐的班来上课。她像往常一样可怕，吼叫命令，恐吓孩子。然后粉笔从粉笔槽里飘了起来。自己飘的。它升到半空中，开始在黑板上写字。全班屏住呼吸。特朗奇布尔僵住了。",
+            "es": "Llega el día. La Trunchbull toma la clase de la señorita Honey para dar una lección. Está siendo horrible como siempre, ladrando órdenes y aterrorizando niños. Y entonces la tiza se levanta sola de la repisa. POR SÍ SOLA. Se eleva en el aire y empieza a escribir en el pizarrón. Toda la clase contiene la respiración. La Trunchbull se paraliza."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/matilda/art/ch6-s6.webp",
+          "text": {
+            "en": "The chalk writes: 'Agatha, this is Magnus. Agatha, this is Magnus.' The Trunchbull goes WHITE. Her face drains of every drop of color. She starts backing away from the board. Her mouth opens but nothing comes out. For the first time ever, the almighty Trunchbull is SCARED. The kids are watching with their mouths hanging open.",
+            "zh": "粉笔写道：\u201c阿加莎，我是马格纳斯。阿加莎，我是马格纳斯。\u201d特朗奇布尔的脸刷白了。每一滴血色都从她脸上消失了。她开始往后退。嘴巴张开了但什么声音都发不出来。有史以来第一次，不可一世的特朗奇布尔害怕了。孩子们张着嘴看着。",
+            "es": "La tiza escribe: 'Agatha, soy Magnus. Agatha, soy Magnus.' La Trunchbull se pone BLANCA. Cada gota de color se drena de su cara. Empieza a retroceder del pizarrón. Su boca se abre pero nada sale. Por primera vez, la todopoderosa Trunchbull está ASUSTADA. Los niños miran con la boca abierta."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/matilda/art/ch6-s7.webp",
+          "text": {
+            "en": "The chalk keeps writing: 'Give my Jenny back her house. Give my Jenny back her money. Then get out. If you don't, I will come and get you. I will come and get you like you got me. I am watching you.' Every word appears in shaky ghost-handwriting. The Trunchbull starts WHIMPERING. This massive, terrifying woman is whimpering like a puppy.",
+            "zh": "粉笔继续写：\u201c把房子还给我的珍妮。把钱还给我的珍妮。然后滚。如果你不照做，我会来找你。我会像你对付我那样对付你。我在看着你。\u201d每个字都以颤抖的鬼魂笔迹出现。特朗奇布尔开始呜咽。这个高大恐怖的女人像小狗一样呜咽。",
+            "es": "La tiza sigue escribiendo: 'Devuélvele a mi Jenny su casa. Devuélvele a mi Jenny su dinero. Luego vete. Si no lo haces, vendré por ti. Vendré por ti como tú viniste por mí. Te estoy vigilando.' Cada palabra aparece en letra fantasmal temblorosa. La Trunchbull empieza a GIMOTEAR. Esta mujer enorme y aterradora gimotea como un cachorro."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/matilda/art/ch6-s8.webp",
+          "text": {
+            "en": "Meanwhile, Matilda is sitting at her desk, eyes locked on the chalk, every ounce of concentration focused. Nobody is looking at her. Every eye is on the board. She's the puppet master and nobody knows. Miss Honey is watching the chalk write her father's name and tears are rolling down her face. Her whole story is being told by a floating piece of chalk.",
+            "zh": "与此同时，玛蒂尔达坐在课桌前，眼睛锁定粉笔，全部注意力集中。没人看她。所有人的目光都在黑板上。她是幕后操控者而无人知晓。甜蜜小姐看着粉笔写出她父亲的名字，泪流满面。她的整个故事正被一支漂浮的粉笔讲述出来。",
+            "es": "Mientras tanto, Matilda está sentada en su escritorio, ojos fijos en la tiza, cada gramo de concentración enfocado. Nadie la mira. Todos los ojos están en el pizarrón. Ella es la titiritera y nadie lo sabe. La señorita Honey ve la tiza escribir el nombre de su padre y las lágrimas ruedan por su cara. Toda su historia está siendo contada por un pedazo de tiza flotante."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/matilda/art/ch6-s9.webp",
+          "text": {
+            "en": "The Trunchbull lets out this horrible scream and FAINTS. Just collapses like a demolished building. The biggest, scariest person in the school, brought down by a piece of chalk and a five-year-old girl's mind. The kids erupt in chaos. Miss Honey is shaking. And Matilda quietly puts her hands in her lap, exhausted but smiling.",
+            "zh": "特朗奇布尔发出一声可怕的尖叫然后晕倒了。像一栋被拆除的建筑一样轰然倒塌。学校里最高大、最可怕的人，被一支粉笔和一个五岁女孩的意念击倒了。孩子们一片混乱。甜蜜小姐在发抖。而玛蒂尔达安静地把手放在膝盖上，精疲力尽但在微笑。",
+            "es": "La Trunchbull suelta un grito horrible y SE DESMAYA. Se desploma como un edificio demolido. La persona más grande y aterradora de la escuela, derribada por un pedazo de tiza y la mente de una niña de cinco años. Los niños estallan en caos. La señorita Honey tiembla. Y Matilda tranquilamente pone sus manos en su regazo, agotada pero sonriendo."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/matilda/art/ch6-s10.webp",
+          "text": {
+            "en": "The truth about the Trunchbull and Magnus pours out after that. The other teachers, the parents — everyone starts to piece it together. The Trunchbull killed Magnus. Stole his estate. Enslaved his daughter. And she got away with it for years because she was so terrifying that nobody dared question her. Until a five-year-old girl with telekinetic powers decided enough was enough.",
+            "zh": "在那之后，关于特朗奇布尔和马格纳斯的真相倾泻而出。其他老师、家长们——所有人开始把事情拼凑起来。特朗奇布尔杀了马格纳斯。偷了他的财产。奴役了他的女儿。她多年来逍遥法外，因为她太可怕了，没人敢质疑她。直到一个有意念移物能力的五岁女孩决定，够了。",
+            "es": "La verdad sobre la Trunchbull y Magnus sale a la luz después de eso. Los otros maestros, los padres — todos empiezan a armar el rompecabezas. La Trunchbull mató a Magnus. Robó su patrimonio. Esclavizó a su hija. Y se salió con la suya durante años porque era tan aterradora que nadie se atrevía a cuestionarla. Hasta que una niña de cinco años con poderes telequinéticos decidió que ya era suficiente."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Home",
+        "zh": "家",
+        "es": "Hogar"
+      },
+      "coverImage": "/classic/matilda/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/matilda/art/ch7-s1.webp",
+          "text": {
+            "en": "The Trunchbull disappears. Like, VANISHES. The next day she's just gone. Her house — which is really Miss Honey's house, her father's house — is empty. She left in the night like the coward she always was underneath the muscle. Nobody ever sees her again. Good riddance honestly.",
+            "zh": "特朗奇布尔消失了。就是字面意义上的消失。第二天她就不见了。她的房子——其实是甜蜜小姐的房子，她父亲的房子——空了。她像她肌肉底下一直都是的那个懦夫一样连夜逃走了。再也没人见过她。说实话大快人心。",
+            "es": "La Trunchbull desaparece. Tipo, SE ESFUMA. Al día siguiente simplemente no está. Su casa — que realmente es la casa de la señorita Honey, la casa de su padre — está vacía. Se fue en la noche como la cobarde que siempre fue debajo de los músculos. Nadie la vuelve a ver. Menos mal, la verdad."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/matilda/art/ch7-s2.webp",
+          "text": {
+            "en": "Miss Honey gets her house back. Her REAL house. The beautiful red-brick house where she grew up, with the garden and the rooms full of memories. She walks through the front door for the first time in years and just stands there, touching the walls, remembering being a little girl before everything went wrong. I'm getting emotional just telling you about it.",
+            "zh": "甜蜜小姐拿回了她的房子。她真正的房子。她长大的那栋漂亮的红砖房，有花园，有满屋子回忆的房间。她这么多年来第一次走进前门，就站在那里，抚摸着墙壁，回忆着一切变糟之前做小女孩的日子。我光是跟你说就要哭了。",
+            "es": "La señorita Honey recupera su casa. Su casa REAL. La hermosa casa de ladrillo rojo donde creció, con el jardín y los cuartos llenos de recuerdos. Camina por la puerta principal por primera vez en años y simplemente se queda ahí, tocando las paredes, recordando ser una niña antes de que todo saliera mal. Me estoy emocionando solo de contártelo."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/matilda/art/ch7-s3.webp",
+          "text": {
+            "en": "She also gets her father's money back. Everything the Trunchbull stole is returned. Miss Honey can finally eat real meals, buy actual furniture, live like a human being instead of surviving in that freezing little cottage. The school gets a new headmistress who is actually, you know, sane. Everything starts to heal.",
+            "zh": "她也拿回了父亲的钱。特朗奇布尔偷走的一切都归还了。甜蜜小姐终于可以吃像样的饭、买真正的家具、像个正常人一样生活，而不是在那个冰冷的小屋里苟延残喘。学校来了一个新校长，这个校长居然是，你知道的，正常的。一切开始愈合。",
+            "es": "También recupera el dinero de su padre. Todo lo que la Trunchbull robó es devuelto. La señorita Honey por fin puede comer comidas de verdad, comprar muebles reales, vivir como un ser humano en vez de sobrevivir en esa casita helada. La escuela tiene una nueva directora que es, ya sabes, normal. Todo empieza a sanar."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/matilda/art/ch7-s4.webp",
+          "text": {
+            "en": "But then — Mr. Wormwood's car scams finally catch up to him. The police are closing in. Matilda comes home and her parents are frantically packing. They're leaving the country. TODAY. Right now. And they expect Matilda to just get in the car and go. Leave school, leave everything, leave Miss Honey. No discussion.",
+            "zh": "但接着——沃姆伍德先生的汽车骗局终于东窗事发了。警察快追上来了。玛蒂尔达回到家，她的父母正在疯狂地打包。他们要离开这个国家。今天。马上。他们指望玛蒂尔达直接上车走人。离开学校，离开一切，离开甜蜜小姐。没有商量。",
+            "es": "Pero entonces — las estafas de autos del señor Wormwood finalmente lo alcanzan. La policía se acerca. Matilda llega a casa y sus papás están empacando frenéticamente. Se van del país. HOY. Ahora mismo. Y esperan que Matilda simplemente se suba al carro y se vaya. Dejar la escuela, dejar todo, dejar a la señorita Honey. Sin discusión."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/matilda/art/ch7-s5.webp",
+          "text": {
+            "en": "Matilda runs to Miss Honey. She shows up at her door out of breath, panicking, and says her parents are leaving. She asks if Miss Honey would be willing to adopt her. Let that sink in. A five-year-old asking a teacher to be her mother because her actual parents never wanted her. My heart is in pieces.",
+            "zh": "玛蒂尔达跑去找甜蜜小姐。她气喘吁吁地出现在门口，惊慌失措，说她父母要走了。她问甜蜜小姐愿不愿意收养她。想想这个。一个五岁的孩子请求老师做她的妈妈，因为她的亲生父母从来不想要她。我的心碎成了片。",
+            "es": "Matilda corre con la señorita Honey. Aparece en su puerta sin aliento, en pánico, y dice que sus papás se van. Le pregunta si estaría dispuesta a adoptarla. Deja que eso penetre. Una niña de cinco años pidiéndole a su maestra que sea su mamá porque sus padres reales nunca la quisieron. Mi corazón está en pedazos."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/matilda/art/ch7-s6.webp",
+          "text": {
+            "en": "Miss Honey doesn't hesitate for even one second. She says yes. YES. Of course yes. They go together to the Wormwood house where the car is packed and running. Miss Honey asks Mr. and Mrs. Wormwood if she can keep Matilda. And do you know what they say? They say fine. Like she's an old piece of furniture they don't want to ship.",
+            "zh": "甜蜜小姐一秒都没犹豫。她说好。好！当然好。她们一起去了沃姆伍德家，车已经打包好发动了。甜蜜小姐问沃姆伍德夫妇能不能留下玛蒂尔达。你知道他们怎么说的吗？他们说行。就像她是一件他们不想搬走的旧家具。",
+            "es": "La señorita Honey no duda ni un segundo. Dice que sí. SÍ. Por supuesto que sí. Van juntas a la casa de los Wormwood donde el carro está empacado y encendido. La señorita Honey les pregunta al señor y la señora Wormwood si puede quedarse con Matilda. ¿Y sabes qué dicen? Dicen que está bien. Como si fuera un mueble viejo que no quieren cargar."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/matilda/art/ch7-s7.webp",
+          "text": {
+            "en": "Mrs. Wormwood doesn't even hug her goodbye. Mr. Wormwood waves from the car like he's leaving a gas station. Michael barely looks back. They drive away and never come back and they don't even know what they're leaving behind. The most extraordinary child in the world and they couldn't be bothered. Their loss. Their incredible, irreversible loss.",
+            "zh": "沃姆伍德太太甚至没有抱一下作为道别。沃姆伍德先生从车里挥挥手，就像离开加油站一样。迈克尔几乎都没回头看。他们开车走了，再也没回来，他们甚至不知道自己留下了什么。世界上最非凡的孩子，他们却懒得在乎。他们的损失。他们无法挽回的巨大损失。",
+            "es": "La señora Wormwood ni siquiera la abraza para despedirse. El señor Wormwood saluda desde el carro como si saliera de una gasolinera. Michael apenas voltea. Se van y nunca regresan y ni siquiera saben lo que dejan atrás. La niña más extraordinaria del mundo y no les importó. Su pérdida. Su increíble e irreversible pérdida."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/matilda/art/ch7-s8.webp",
+          "text": {
+            "en": "Matilda stands in the driveway and watches the car disappear. She doesn't cry. She reaches up and takes Miss Honey's hand. And Miss Honey squeezes it. And that's it. That's the whole thing. Two people who were lonely and lost finding each other. A child who needed a mother. A woman who needed someone to love. They're home.",
+            "zh": "玛蒂尔达站在车道上看着车消失。她没有哭。她伸手握住了甜蜜小姐的手。甜蜜小姐握紧了。就是这样。就这么简单。两个孤独迷失的人找到了彼此。一个需要母亲的孩子。一个需要爱的人的女人。她们到家了。",
+            "es": "Matilda se queda en la entrada y ve el carro desaparecer. No llora. Estira la mano y toma la de la señorita Honey. Y la señorita Honey la aprieta. Y eso es todo. Eso es todo. Dos personas solitarias y perdidas encontrándose. Una niña que necesitaba una madre. Una mujer que necesitaba a alguien a quien amar. Están en casa."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/matilda/art/ch7-s9.webp",
+          "text": {
+            "en": "Oh and one more thing — remember Matilda's telekinesis? It goes away. Once she's moved up to advanced classes and her brain is properly challenged, the power just... fades. Miss Honey was right. The power was overflow — energy that had nowhere to go. Now that Matilda is learning and growing and loved, she doesn't need superpowers anymore. She's powerful enough just being herself.",
+            "zh": "哦还有一件事——还记得玛蒂尔达的意念移物吗？消失了。一旦她升入高级班，大脑得到了适当的挑战，能力就......消退了。甜蜜小姐说对了。能力是溢出来的——无处释放的能量。现在玛蒂尔达在学习、在成长、被爱着，她不再需要超能力了。做自己就已经足够强大。",
+            "es": "Ah y una cosa más — ¿recuerdan la telequinesis de Matilda? Se va. Una vez que la pasan a clases avanzadas y su cerebro es desafiado apropiadamente, el poder simplemente... se desvanece. La señorita Honey tenía razón. El poder era desbordamiento — energía sin adónde ir. Ahora que Matilda está aprendiendo, creciendo y es amada, ya no necesita superpoderes. Es suficientemente poderosa solo siendo ella misma."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/matilda/art/ch7-s10.webp",
+          "text": {
+            "en": "And that's Matilda. A book about a tiny girl who was smarter than every adult around her, braver than anyone gave her credit for, and kinder than anyone deserved. She beat the bullies, saved her teacher, and chose her own family. Roald Dahl wrote a lot of amazing books, but this one? This one says: the right people will find you. Even if the wrong ones found you first.",
+            "zh": "这就是《玛蒂尔达》。一本关于一个小女孩的书，她比身边的每个大人都聪明，比任何人以为的都勇敢，比任何人配得上的都善良。她打败了恶霸，拯救了她的老师，选择了自己的家人。罗尔德·达尔写了很多了不起的书，但这一本？这一本在说：对的人会找到你。即使错的人先找到了你。",
+            "es": "Y esa es Matilda. Un libro sobre una niña chiquita que era más inteligente que todos los adultos a su alrededor, más valiente de lo que nadie le reconocía, y más amable de lo que nadie merecía. Venció a los abusones, salvó a su maestra y eligió su propia familia. Roald Dahl escribió muchos libros increíbles, pero ¿este? Este dice: las personas correctas te encontrarán. Aunque las incorrectas te hayan encontrado primero."
+          }
+        }
+      ]
+    }
+  ]
+}

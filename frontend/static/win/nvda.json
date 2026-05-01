@@ -1,0 +1,809 @@
+{
+  "slug": "nvda",
+  "title": {
+    "en": "NVIDIA -- Buffett Score: 5.8/10"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "NVIDIA Corporation"
+      },
+      "subheading": {
+        "en": "Buffett Scorecard: 5.8 / 10 -- Grade: C-"
+      },
+      "stats": [
+        {
+          "value": "5.8",
+          "label": {
+            "en": "Buffett Score"
+          }
+        },
+        {
+          "value": "10/12",
+          "label": {
+            "en": "Financial Rules"
+          }
+        },
+        {
+          "value": "6.71",
+          "label": {
+            "en": "Moat Score"
+          }
+        },
+        {
+          "value": "$208",
+          "label": {
+            "en": "Share Price"
+          }
+        },
+        {
+          "value": "$5.1T",
+          "label": {
+            "en": "Market Cap"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "What NVIDIA Does -- ELI25"
+      },
+      "body": {
+        "en": "NVIDIA designs the chips that make artificial intelligence possible. Every time you use ChatGPT, every time a self-driving car processes its surroundings, every time a pharmaceutical company simulates a new drug molecule -- there is almost certainly an NVIDIA GPU doing the math. GPUs (Graphics Processing Units) were originally invented to render video game graphics, but it turns out the same parallel-processing architecture that draws millions of pixels simultaneously is also perfect for the matrix multiplications that power AI. NVIDIA figured this out before anyone else and built an entire ecosystem around it.\n\nThink of NVIDIA as the company that sells pickaxes in a gold rush. During the California Gold Rush of 1849, the people who got reliably rich were not the miners -- they were the merchants who sold shovels, picks, and denim jeans to the miners. In the AI gold rush, every major tech company -- Microsoft, Google, Amazon, Meta, Tesla, and hundreds of startups -- is racing to build AI products. They all need NVIDIA's chips to do it. A single H100 GPU costs $25,000-$40,000, and hyperscalers buy them by the tens of thousands. The newer Blackwell architecture chips cost even more and sell out before they are manufactured.\n\nThe key insight is that NVIDIA is not just a chip company. It is a platform company. NVIDIA's secret weapon is CUDA, a software platform that lets developers write code specifically for NVIDIA GPUs. Over 5 million developers and researchers worldwide have built their AI tools, models, and workflows on CUDA. This creates an enormous switching cost -- if you have spent years optimizing your AI models for NVIDIA hardware, switching to a competitor means rewriting millions of lines of code. It is like trying to move all your apps from iPhone to Android, except the apps are billion-dollar AI systems."
+      },
+      "metrics": [
+        {
+          "value": "$130.5B",
+          "label": {
+            "en": "FY2025 Revenue"
+          }
+        },
+        {
+          "value": "75%",
+          "label": {
+            "en": "Gross Margin"
+          }
+        },
+        {
+          "value": "5M+",
+          "label": {
+            "en": "CUDA Developers"
+          }
+        },
+        {
+          "value": "90%+",
+          "label": {
+            "en": "AI Training Market Share"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "chart",
+      "heading": {
+        "en": "Revenue by Business Line -- FY2025"
+      },
+      "body": {
+        "en": "NVIDIA's revenue tells the story of a company that has been completely transformed by AI. In FY2025 (ended January 2025), total revenue reached $130.5 billion -- up 114% from the prior year's $60.9 billion. But the composition is what matters most. Data Center revenue was $115.2 billion, representing 88.3% of total revenue and growing 142% year-over-year. This segment includes the H100, A100, and Blackwell GPU accelerators sold to hyperscalers (Microsoft Azure, Google Cloud, Amazon AWS, Meta) for AI training and inference, plus networking products (InfiniBand, NVLink, Spectrum-X) from the Mellanox acquisition.\n\nGaming revenue was $11.4 billion (8.7% of total), down from its historical dominance but still a substantial business. The GeForce RTX series drives this segment, though supply constraints diverted some chips toward data center demand in the back half of the year. Professional Visualization generated $1.9 billion (1.5%), serving architects, designers, and creative professionals with Quadro/RTX workstation GPUs. Automotive produced $1.7 billion (1.3%), growing 103% year-over-year as NVIDIA's DRIVE platform gained traction in autonomous vehicle and advanced driver assistance systems. OEM and Other contributed roughly $0.3 billion.\n\nThe concentration risk is stark. Five years ago, Gaming was NVIDIA's largest segment at over 50% of revenue. Today, Data Center is 88%+ and growing faster than everything else combined. This is a double-edged sword: it reflects NVIDIA's dominant position in the most important technology transition since the internet, but it also means the company's fortunes are tied almost entirely to one customer category (hyperscaler AI capex) and one product cycle (GPU accelerators for AI training). If AI spending decelerates, there is no other segment large enough to compensate.\n\n| Segment | FY2025 Revenue | % of Total | YoY Growth |\n|---------|---------------|------------|------------|\n| Data Center | $115.2B | 88.3% | +142% |\n| Gaming | $11.4B | 8.7% | +9% |\n| Professional Viz | $1.9B | 1.5% | +21% |\n| Automotive | $1.7B | 1.3% | +103% |\n| OEM & Other | ~$0.3B | 0.2% | -- |"
+      },
+      "metrics": [
+        {
+          "value": "$115.2B",
+          "label": {
+            "en": "Data Center"
+          }
+        },
+        {
+          "value": "$11.4B",
+          "label": {
+            "en": "Gaming"
+          }
+        },
+        {
+          "value": "$1.9B",
+          "label": {
+            "en": "Pro Visualization"
+          }
+        },
+        {
+          "value": "$1.7B",
+          "label": {
+            "en": "Automotive"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Where the Money Actually Comes From"
+      },
+      "body": {
+        "en": "NVIDIA made $130.5 billion in revenue last year. Eighty-eight percent of that -- $115.2 billion -- came from selling AI chips to companies like Microsoft, Google, Amazon, and Meta. A single H100 GPU costs $25,000-$40,000. They sold millions of them. The newer Blackwell B200 chips are even more expensive, and customers are placing orders years in advance. For every dollar of revenue, NVIDIA kept 56 cents as pure profit -- a net margin of 55.9%. That is like a restaurant keeping $56 of every $100 meal. Most companies would be thrilled with 15-20%.\n\nThe profit engine works because NVIDIA has virtually no competition at the high end of AI training chips. When Microsoft needs to train GPT-5 or Google needs to scale Gemini, they do not have a real alternative to NVIDIA's H100/Blackwell GPUs. AMD's MI300X exists but lacks the software ecosystem maturity. Custom ASICs like Google's TPUs are optimized for specific workloads but cannot match NVIDIA's general-purpose flexibility. This near-monopoly position allows NVIDIA to charge 75% gross margins on hardware -- margins that would be unthinkable for almost any other physical product. Apple's hardware gross margins are roughly 36%. Intel's are about 40%. NVIDIA's 75% reflects pricing power that approaches luxury-brand territory.\n\nThe financial model is also remarkably capital-light. NVIDIA is a fabless semiconductor company, meaning it designs chips but outsources manufacturing to TSMC in Taiwan. Total capital expenditure in FY2025 was just $3.2 billion on $130.5 billion in revenue -- a capex intensity of 2.5%. Compare this to Microsoft ($83 billion capex) or Google ($91 billion capex). NVIDIA gets to earn fat margins while someone else builds the factories. The risk, of course, is that TSMC is the single point of manufacturing failure, and Taiwan's geopolitical situation adds a layer of tail risk."
+      },
+      "metrics": [
+        {
+          "value": "55.9%",
+          "label": {
+            "en": "Net Margin"
+          }
+        },
+        {
+          "value": "75.0%",
+          "label": {
+            "en": "Gross Margin"
+          }
+        },
+        {
+          "value": "$72.9B",
+          "label": {
+            "en": "Net Income"
+          }
+        },
+        {
+          "value": "2.5%",
+          "label": {
+            "en": "Capex Intensity"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The CUDA Ecosystem -- NVIDIA's Real Moat"
+      },
+      "body": {
+        "en": "If you ask most people what makes NVIDIA dominant, they will say 'the best chips.' That is true, but it is not the whole story. The real moat is software -- specifically, CUDA (Compute Unified Device Architecture), a parallel computing platform NVIDIA launched in 2007 that allows developers to write code that runs on NVIDIA GPUs. CUDA is to NVIDIA what the App Store is to Apple: a software ecosystem so deeply entrenched that switching away means abandoning years of investment.\n\nOver 5 million developers and researchers worldwide have built their AI and machine learning workflows on CUDA. Every major AI framework -- PyTorch, TensorFlow, JAX -- was built CUDA-first. The ecosystem includes thousands of optimized libraries: cuDNN for deep learning, TensorRT for inference optimization, NCCL for multi-GPU communication, and cuBLAS for linear algebra. When a researcher at Stanford trains a new model, they write CUDA code. When a startup builds a self-driving car, they write CUDA code. When a bank builds a fraud detection system, they write CUDA code. This creates a self-reinforcing flywheel: more developers on CUDA means more optimized libraries, which makes CUDA more productive, which attracts more developers.\n\nSo why can developers not just switch to AMD? In theory, they can. AMD offers ROCm, its competing software platform. Intel offers oneAPI. But in practice, switching a large-scale AI training pipeline from CUDA to ROCm requires months of re-engineering, testing, and performance validation. Libraries that are highly optimized for NVIDIA hardware may not have AMD equivalents, or the AMD versions may be less mature. It is not that switching is impossible -- it is that switching is expensive, time-consuming, and risky. For an enterprise running production AI systems, 'it works on NVIDIA' is a powerful argument against change. This switching cost is the core of NVIDIA's moat, and it is why the company can charge 75% gross margins despite competitors offering hardware that is, on paper, approaching performance parity.\n\nThe existential question is whether hardware abstraction layers -- tools like Triton, OpenXLA, and MLIR that allow AI code to run on any hardware -- will eventually break the CUDA lock-in. If PyTorch runs equally well on AMD, Intel, and custom ASICs, NVIDIA's moat collapses from a software ecosystem advantage to a pure performance-per-dollar competition. At 75% gross margins, there is enormous room for competitors to undercut on price."
+      },
+      "metrics": [
+        {
+          "value": "5M+",
+          "label": {
+            "en": "CUDA Developers"
+          }
+        },
+        {
+          "value": "8/10",
+          "label": {
+            "en": "Switching Cost Score"
+          }
+        },
+        {
+          "value": "2007",
+          "label": {
+            "en": "CUDA Launch Year"
+          }
+        },
+        {
+          "value": "Widening",
+          "label": {
+            "en": "Ecosystem Trend"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "chart",
+      "heading": {
+        "en": "3-Year 10-K Trend \u2014 NVIDIA FY2022\u2013FY2024"
+      },
+      "body": {
+        "en": "NVIDIA demonstrated exceptional growth acceleration across the three-year period, with revenue more than doubling from FY2022 to FY2024. Gross margins recovered to 72.7% in FY2024, while operating margins rebounded to 54.1%. Free cash flow generation surged from $8.1B to $27.0B.\n\n| Metric | FY2022 | FY2023 | FY2024 |\n|--------|--------|--------|--------|\n| Revenue ($B) | $26.9 | $27.0 | $60.9 |\n| Revenue Growth % | \u2014 | 0.2% | 125.5% |\n| Gross Margin % | 64.9% | 56.9% | 72.7% |\n| Operating Margin % | 37.3% | 15.7% | 54.1% |\n| Net Margin % | 36.2% | 16.2% | 48.9% |\n| Diluted EPS | $0.39 | $0.17 | $1.19 |\n| Free Cash Flow ($B) | $8.1 | $3.8 | $27.0 |"
+      },
+      "metrics": [
+        {
+          "value": "72.7%",
+          "label": {
+            "en": "FY2024 Gross Margin"
+          }
+        },
+        {
+          "value": "$27.0B",
+          "label": {
+            "en": "FY2024 Free Cash Flow"
+          }
+        },
+        {
+          "value": "58.3%",
+          "label": {
+            "en": "Revenue CAGR (3yr)"
+          }
+        },
+        {
+          "value": "48.9%",
+          "label": {
+            "en": "FY2024 Net Margin"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Latest 10-Q Snapshot \u2014 Q3 FY2026"
+      },
+      "body": {
+        "en": "NVIDIA's Q3 fiscal 2026 results demonstrate continued dominance in AI infrastructure with record quarterly revenue of $57.0B, up 62% YoY. Diluted EPS surged 60% to $1.30, with operating margin expanding to 63.2%. Data Center segment revenue hit a record $51.2B, up 66% YoY."
+      },
+      "metrics": [
+        {
+          "value": "$57.0B",
+          "label": {
+            "en": "Revenue (vs $35.1B YoY)"
+          }
+        },
+        {
+          "value": "63.2%",
+          "label": {
+            "en": "Operating Margin"
+          }
+        },
+        {
+          "value": "$1.30",
+          "label": {
+            "en": "Diluted EPS"
+          }
+        },
+        {
+          "value": "$22.1B",
+          "label": {
+            "en": "Free Cash Flow"
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "chart",
+      "heading": {
+        "en": "Buffett's Balance Sheet Test -- 10/12 Rules Passed"
+      },
+      "body": {
+        "en": "NVIDIA passes 10 of 12 Buffett financial rules, with the two failures driven by accounting methodology and international tax structure rather than business quality. The company's balance sheet is the most fortress-like of the three companies analyzed: $43.2 billion in cash against $8.5 billion in total debt, an adjusted debt-to-equity ratio of just 0.41, and zero preferred stock. Retained earnings exploded 128% year-over-year from $29.8 billion to $68.0 billion, reflecting the extraordinary profitability of the AI boom.\n\nThe profitability metrics are staggering. Gross margin of 75.0% is the highest of any company in the analysis -- far above Microsoft's 68.8% or Apple's 46.9%. SG&A consumes just 3.6% of gross profit, making NVIDIA the leanest organization of the group. R&D at 13.2% of gross profit reflects meaningful investment in next-generation architectures (Blackwell, Rubin) while staying well under the 30% ceiling. Depreciation at 1.9% of gross profit confirms the capital-light fabless model.\n\nRule 5 (Treasury Stock) fails on a pure technicality. NVIDIA uses the constructive retirement method for share repurchases -- bought-back shares are immediately retired rather than held as treasury stock, so the balance sheet shows $0. In economic substance, NVIDIA is an aggressive buyer of its own stock: $33.7 billion repurchased in FY2025 alone with a $50+ billion authorization outstanding. Buffett's intent -- does management return capital via buybacks? -- is fully satisfied. If scored on intent, the effective score would be 11/12.\n\nRule 10 (Tax Rate) fails at 13.3%, below the 15% floor. NVIDIA's low effective tax rate is driven by significant income earned in low-tax jurisdictions -- primarily Israel (where Mellanox operations are headquartered) and other international locations offering semiconductor industry tax incentives. Buffett historically views unusually low tax rates with skepticism, as they may indicate tax-engineering vulnerability or future legislative risk. The rate is structural and unlikely to change absent major international tax reform.\n\n| # | Rule | Actual Value | Result |\n|---|------|-------------|--------|\n| 1 | Cash > Debt | $43.2B vs $8.5B | PASS |\n| 2 | Adj D/E < 0.80 | 0.41 | PASS |\n| 3 | No Preferred Stock | $0 | PASS |\n| 4 | Retained Earnings Growth | +128% YoY | PASS |\n| 5 | Treasury Stock / Buybacks | $0 (retirement method) | FAIL* |\n| 6 | Gross Margin > 40% | 75.0% | PASS |\n| 7 | SG&A / GP < 30% | 3.6% | PASS |\n| 8 | R&D / GP < 30% | 13.2% | PASS |\n| 9 | Depr / GP < 10% | 1.9% | PASS |\n| 10 | Tax Rate ~21% | 13.3% | FAIL |\n| 11 | Net Margin > 20% | 55.9% | PASS |\n| 12 | EPS Growth positive | +147% | PASS |"
+      },
+      "metrics": [
+        {
+          "value": "10/12",
+          "label": {
+            "en": "Rules Passed"
+          }
+        },
+        {
+          "value": "75.0%",
+          "label": {
+            "en": "Gross Margin"
+          }
+        },
+        {
+          "value": "0.41",
+          "label": {
+            "en": "Adj D/E"
+          }
+        },
+        {
+          "value": "55.9%",
+          "label": {
+            "en": "Net Margin"
+          }
+        },
+        {
+          "value": "+128%",
+          "label": {
+            "en": "Retained Earnings Growth"
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The Moat -- Deep but Narrow (6.71/10)"
+      },
+      "body": {
+        "en": "NVIDIA's moat scores 6.71/10 on the composite framework -- the lowest of the three companies analyzed, but still strong in absolute terms. The critical distinction is that NVIDIA's moat is extraordinarily deep in one domain (AI accelerators) but does not span multiple product categories or consumer touchpoints the way Microsoft's enterprise stack or Apple's consumer ecosystem does.\n\nSwitching costs score 8/10, anchored by the CUDA ecosystem. Over 5 million developers locked into NVIDIA's software platform, with major AI frameworks built CUDA-first. Migrating a production AI pipeline to AMD's ROCm requires months of re-engineering. Enterprise customers on DGX/HGX platforms face hardware-level switching costs layered on top of the software lock-in. Brand power scores 7/10 -- NVIDIA is the most recognized name in AI hardware and Jensen Huang has achieved a Steve Jobs-like public persona, but the brand is narrow. It is powerful within the tech/AI community but invisible to everyday consumers. Enterprise buyers choose NVIDIA for performance, not brand loyalty.\n\nNetwork effects score 6/10 -- the CUDA developer ecosystem creates a virtuous cycle (more developers means more libraries means more developers), but this is more accurately an ecosystem effect than a true network effect. The GPU itself does not become more valuable when someone else buys one. Cost advantages score only 5/10 because NVIDIA is fabless: it has design advantages but not manufacturing cost advantages. The 75% gross margin reflects pricing power, not low-cost production. Regulatory and structural barriers score 6/10 -- designing a competitive GPU requires billions in R&D and years of development, and NVIDIA's full-stack integration (chips + networking + software + systems) creates a platform barrier.\n\nThe moat trend is Widening, but with high cyclical risk. Blackwell architecture maintains a 1-2 generation lead over AMD. CUDA adoption is deepening as AI goes mainstream. But the primary moat killer looms: custom silicon (Google TPU v7, Amazon Trainium 3, Microsoft Maia 200) combined with hardware abstraction layers (Triton, OpenXLA) that could break the CUDA lock-in. If those abstraction layers mature, NVIDIA's competitive position shifts from 'the only real option' to 'the most expensive option' -- and at 75% gross margins, that is a dangerous place to be."
+      },
+      "metrics": [
+        {
+          "value": "8/10",
+          "label": {
+            "en": "Switching Costs"
+          }
+        },
+        {
+          "value": "7/10",
+          "label": {
+            "en": "Brand Power"
+          }
+        },
+        {
+          "value": "6/10",
+          "label": {
+            "en": "Network Effects"
+          }
+        },
+        {
+          "value": "5/10",
+          "label": {
+            "en": "Cost Advantages"
+          }
+        },
+        {
+          "value": "Widening",
+          "label": {
+            "en": "Moat Trend"
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Jensen Huang -- Visionary Risk (Management 7.0/10)"
+      },
+      "body": {
+        "en": "Jensen Huang co-founded NVIDIA at a Denny's restaurant in San Jose in 1993 and has served as CEO for 32+ years -- the longest-tenured CEO among major technology companies. He is 62 years old. His vision and execution have been extraordinary: he bet the company on CUDA in 2007 when GPUs were still 'just for gaming,' pivoted aggressively into data centers and AI training before anyone else saw the opportunity, and orchestrated the Mellanox acquisition in 2020 for $6.9 billion -- one of the most value-accretive deals in technology history. Mellanox's networking technology now generates $31+ billion in annual revenue, more than 10x the acquisition price in annual sales alone.\n\nCapital allocation scores 8/10. Beyond Mellanox, NVIDIA has returned massive capital through buybacks ($33.7 billion in FY2025 alone) while maintaining a fortress balance sheet. ROIC has surged from 11% at its 2023 trough to approximately 63% TTM, exceeding WACC by 5-10x. The fabless model keeps invested capital low while pricing power drives outsized returns. Huang's compensation of $49.9 million is relatively modest for a $5 trillion company CEO -- compare to Nadella's $96.5 million at Microsoft.\n\nBut here is the Buffett problem: there is no succession plan. Huang has publicly stated he does not believe in succession planning and wants to work 'until the last day of my life.' The organizational structure is extremely flat -- approximately 60 direct reports to Huang with no clear hierarchical layer below him, no designated second-in-command, and no publicly identified successor. Only 1 of 12 board members cites corporate governance experience. The board has historically been deferential to Huang.\n\nThis is the single worst governance fact among all three companies analyzed. Buffett has said that the most important quality in a business is that it can be run by a fool, because someday a fool will run it. NVIDIA is the exact opposite: it appears to require Jensen Huang specifically. A $5 trillion company with no backup plan for its 62-year-old founder-CEO is playing Russian roulette with shareholder value. Insiders seem to agree at the margin -- the sell-to-buy ratio is 15:0 over the trailing 18 months, with Huang himself selling $2.9 billion in shares since mid-2024. All sales are through pre-scheduled 10b5-1 plans, but the absence of a single open-market purchase during the biggest AI boom in history is notable."
+      },
+      "metrics": [
+        {
+          "value": "32+ years",
+          "label": {
+            "en": "CEO Tenure"
+          }
+        },
+        {
+          "value": "8/10",
+          "label": {
+            "en": "Capital Allocation"
+          }
+        },
+        {
+          "value": "None",
+          "label": {
+            "en": "Succession Plan"
+          }
+        },
+        {
+          "value": "15:0",
+          "label": {
+            "en": "Insider Sell:Buy"
+          }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "chart",
+      "heading": {
+        "en": "10-Year Track Record -- Consistency 9.2/10"
+      },
+      "body": {
+        "en": "NVIDIA's 10-year numbers are staggering. Revenue grew from $5.0 billion (FY2016) to $130.5 billion (FY2025) at a 43.7% compound annual growth rate -- by far the highest of any company in the analysis. Net income grew from $0.6 billion to $72.9 billion at a 70.0% CAGR. EPS compounded from $0.06 to $2.94 (split-adjusted for the 4:1 in 2021 and 10:1 in 2024). These are some of the most extraordinary growth figures in large-cap corporate history.\n\nBut the growth has not been smooth, and that is why NVIDIA scores 9.2/10 instead of a perfect 10. Revenue declined in FY2020 when the crypto mining GPU demand collapsed and data center spending paused. Net income plunged 55% in FY2023 as gaming demand cratered post-COVID and data center spending softened before the AI boom ignited. Both down years recovered sharply the following year -- but the dips reveal the semiconductor cyclicality that makes Buffett uncomfortable. Microsoft had zero revenue declines over the same period. Coca-Cola has not had a down EPS year in decades.\n\nThe $1 retained earnings test produces the most extraordinary result of the entire analysis. Retained earnings grew from $1.5 billion (FY2016) to $68.0 billion (FY2025), while market capitalization grew from $57.5 billion to $4,638 billion. Every dollar of retained earnings created $68.88 in market value -- the highest of any company analyzed, by a factor of 5x over the next-best (Google at $14.35). This demonstrates the extraordinary compounding power of reinvestment in a business with near-monopoly pricing power during an industry supercycle.\n\nROE averaged 39.4% over the decade -- the highest of the three companies -- with 9 of 10 years above 15%. Free cash flow was positive every single year with an 88.1% FCF-to-net-income conversion ratio. The financial quality is undeniable. The question for Buffett is whether the next decade can look anything like the last.\n\n| FY | Revenue ($B) | EPS (split-adj) | ROE (%) | FCF ($B) |\n|------|-------------|----------------|---------|----------|\n| 2016 | 5.0 | $0.06 | 13.7% | 1.1 |\n| 2018 | 9.7 | $0.19 | 40.8% | 2.9 |\n| 2020 | 10.9 | $0.11 | 22.9% | 4.3 |\n| 2022 | 26.9 | $0.40 | 36.7% | 8.1 |\n| 2023 | 27.0 | $0.18 | 19.8% | 3.8 |\n| 2024 | 60.9 | $1.19 | 69.2% | 27.0 |\n| 2025 | 130.5 | $2.94 | 91.9% | 60.9 |"
+      },
+      "metrics": [
+        {
+          "value": "43.7%",
+          "label": {
+            "en": "Revenue CAGR"
+          }
+        },
+        {
+          "value": "70.0%",
+          "label": {
+            "en": "EPS CAGR"
+          }
+        },
+        {
+          "value": "$68.88",
+          "label": {
+            "en": "Per $1 Retained"
+          }
+        },
+        {
+          "value": "39.4%",
+          "label": {
+            "en": "Avg ROE (10yr)"
+          }
+        },
+        {
+          "value": "9.2/10",
+          "label": {
+            "en": "Consistency Score"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "heading": {
+        "en": "The Hyperscaler Paradox -- Customers Building Their Own Chips"
+      },
+      "body": {
+        "en": "This is arguably the most important slide in the deck. NVIDIA's top four customers -- Microsoft, Google, Amazon, and Meta -- collectively represent an estimated 40-50% of NVIDIA's data center revenue. These same four companies are simultaneously building custom ASICs (Application-Specific Integrated Circuits) designed to replace NVIDIA GPUs for AI workloads. Google has TPUs (now on version 7, code-named Ironwood). Amazon has Trainium (version 3). Microsoft has Maia (version 200). Meta has MTIA. NVIDIA's revenue base is literally funding the R&D of its own competitors.\n\nThe dynamics are already playing out in the market. Custom silicon is projected to capture 15-25% of the AI chip market, growing at 45% CAGR in 2026 versus 16% for GPU shipments. The battleground is inference -- the process of running trained AI models to generate outputs (every ChatGPT response, every Google Search AI Overview). Training requires the general-purpose flexibility where NVIDIA excels, but inference can be optimized for specific models on cheaper, purpose-built chips. Since inference is two-thirds of all AI compute and growing, this structural shift matters enormously. NVIDIA is expected to retain 90%+ of AI training but potentially only 20-30% of inference by 2028.\n\nWhy are hyperscalers investing billions to build their own chips? Because NVIDIA's 75% gross margin is their cost. When Google runs inference on TPUs instead of NVIDIA GPUs, it saves 40-60% on compute costs for those workloads. At the scale hyperscalers operate -- hundreds of billions of dollars in AI infrastructure over the next decade -- even a 10-20% cost reduction justifies billions in custom chip R&D. The incentive structure is straightforward: NVIDIA's extraordinary profitability is a gravitational force pulling its largest customers toward in-house alternatives.\n\nThe bull case is that the total addressable market is growing so fast that NVIDIA can lose inference share to ASICs and still grow revenue, because training demand keeps expanding and new customers (sovereign AI, enterprise AI, edge AI) replace hyperscaler volume. The bear case is that CUDA erosion plus ASIC substitution compresses margins and reveals NVIDIA as a cyclical semiconductor company that temporarily had monopoly pricing -- and the 41x P/E unwinds violently."
+      },
+      "metrics": [
+        {
+          "value": "40-50%",
+          "label": {
+            "en": "Top 4 Customer Revenue Share"
+          }
+        },
+        {
+          "value": "45% CAGR",
+          "label": {
+            "en": "Custom ASIC Growth"
+          }
+        },
+        {
+          "value": "20-30%",
+          "label": {
+            "en": "Est. Inference Share by 2028"
+          }
+        },
+        {
+          "value": "75%",
+          "label": {
+            "en": "Gross Margin (Their Cost)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "heading": {
+        "en": "Four 50% Crashes in 25 Years"
+      },
+      "body": {
+        "en": "NVIDIA's stock has crashed 50% or more four times since 2001. This is not a bug -- it is a defining feature of semiconductor cyclicality and the single most important reason Buffett has never invested in the sector.\n\nCrash 1: The Dot-Com Bust (2001-2002). NVIDIA fell approximately 90% from peak to trough as the internet bubble burst, gaming PC demand collapsed, and the company faced an inventory correction. Recovery took over four years. Crash 2: The Financial Crisis (2008-2009). NVIDIA declined roughly 83% as global economic activity seized up, enterprise and consumer spending froze, and credit markets locked. Crash 3: The Crypto Bust (2018). NVIDIA dropped approximately 56% after cryptocurrency mining demand -- which had inflated GPU sales -- evaporated overnight. The company was left with excess inventory and had to issue guidance cuts. Crash 4: The Post-COVID Correction (2022). NVIDIA fell approximately 66% as gaming demand cratered after the pandemic pull-forward, data center spending softened ahead of the AI boom, and rising interest rates crushed growth stock valuations.\n\nThe pattern is consistent: NVIDIA sells into capital expenditure cycles, and when those cycles turn, revenue can contract 30-50% within two quarters. Each crash was followed by a recovery that ultimately exceeded the prior peak -- the long-term trajectory has been spectacular. But Buffett does not invest in roller coasters. He wants businesses where he can forecast earnings 10 years out with high confidence. With NVIDIA, he cannot forecast earnings three years out. The FY2023 earnings drop of 55% came just one year before the FY2024 earnings explosion of 580%. That kind of volatility is anathema to the Buffett framework.\n\nThe critical question is whether the AI supercycle makes NVIDIA different this time. Bears say we are in another demand bubble (like crypto in 2017-2018) that will correct. Bulls say AI infrastructure spending is structural and decades-long, more like the buildout of the internet than a speculative frenzy. The historical record suggests extreme caution: four crashes in 25 years means NVIDIA investors should expect another 50%+ drawdown at some point, even if the long-term thesis remains intact."
+      },
+      "metrics": [
+        {
+          "value": "~90%",
+          "label": {
+            "en": "2002 Drawdown"
+          }
+        },
+        {
+          "value": "~83%",
+          "label": {
+            "en": "2008 Drawdown"
+          }
+        },
+        {
+          "value": "~56%",
+          "label": {
+            "en": "2018 Drawdown"
+          }
+        },
+        {
+          "value": "~66%",
+          "label": {
+            "en": "2022 Drawdown"
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "content",
+      "heading": {
+        "en": "Valuation -- Would Buffett Pay This Price? (3.0/10)"
+      },
+      "body": {
+        "en": "NVIDIA scores 3.0/10 on valuation -- priced for perfection with minimal room for error. At $208 per share (41.0x trailing P/E), the stock trades at the highest absolute multiple of the three companies analyzed. The earnings yield of 2.44% is the lowest and sits far below the 10-year Treasury at 4.31%. You are accepting the risk of owning a cyclical semiconductor company for less current yield than a government bond. The price-to-book ratio of 32.2x means you are paying $32 for every $1 of net assets.\n\nThe owner earnings DCF tells a more nuanced story. NVIDIA's fabless model means owner earnings ($119.3 billion) closely approximate net income -- there is very little capital expenditure to subtract. Using aggressive but not unreasonable growth assumptions (32% for years 1-2, 20% for years 3-5, 12% for years 6-10), the DCF produces an intrinsic value of approximately $5.6 trillion -- yielding a slim 10% margin of safety above the $5.1 trillion market cap. This is the only company in the analysis with a positive margin of safety, but it depends entirely on sustaining 25%+ earnings growth for a decade. Any deceleration destroys the math.\n\nThe one bright spot is the PEG ratio of 1.28 -- the best of the three companies and the only valuation metric that partially justifies the premium. At 41x earnings with 32% forward growth, the growth-adjusted price is more reasonable than Alphabet's 31x on 8% growth. However, the 'cheap' forward P/E of 24.5x is a growth assumption masquerading as a valuation metric: if growth comes in at 20% instead of 32%, forward P/E jumps to 30x. If growth comes in at 10%, forward P/E is 40x+.\n\nCompared to Buffett's historic entry points, NVIDIA is 2.73x more expensive than Coca-Cola in 1988 (15x P/E) and 4.10x more expensive than Apple in 2016 (10x P/E). Buffett has shown willingness to pay up for quality -- he paid 15x for KO -- but he has never paid 40x for anything. The valuation demands that everything goes right for a decade. Buffett invests when the price already accounts for things going wrong."
+      },
+      "metrics": [
+        {
+          "value": "41.0x",
+          "label": {
+            "en": "P/E (Trailing)"
+          }
+        },
+        {
+          "value": "32.2x",
+          "label": {
+            "en": "P/B Ratio"
+          }
+        },
+        {
+          "value": "1.28",
+          "label": {
+            "en": "PEG Ratio"
+          }
+        },
+        {
+          "value": "+10%",
+          "label": {
+            "en": "DCF Margin of Safety"
+          }
+        },
+        {
+          "value": "2.44%",
+          "label": {
+            "en": "Earnings Yield"
+          }
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "content",
+      "heading": {
+        "en": "Risk Analysis -- The Riskiest in the Group (5.0/10)"
+      },
+      "body": {
+        "en": "NVIDIA scores 5.0/10 on the risk framework -- the riskiest of the three companies on the Buffett scorecard. Paradoxically, it also has the most fortress-like balance sheet: $62.6 billion in cash versus $8.5 billion in debt, with operating cash flow covering debt by 1,213%. There is zero bankruptcy risk under any scenario. The risks are not about survival -- they are about moat erosion, governance, and valuation.\n\nMoat erosion is rated Moderate-Severe. Custom ASICs are projected to capture 15-25% of the AI chip market at a 45% CAGR. NVIDIA's inference market share could decline from 90%+ today to 20-30% by 2028 as hyperscalers deploy their own silicon for production workloads. CUDA lock-in faces gradual erosion from hardware abstraction layers (Triton, OpenXLA, MLIR). AMD's ROCm is maturing. The 75% gross margin is a competitive target: every point NVIDIA loses to ASICs is pure profit destruction. US-China export controls add another dimension -- despite regulatory approval for H200 exports, NVIDIA has generated zero revenue from China-approved shipments. China was roughly 20% of revenue pre-controls, and Chinese customers are actively de-risking away from NVIDIA dependence.\n\nManagement risk is Moderate-Severe, driven almost entirely by the succession planning vacuum. A $5 trillion company with 60 direct reports to one person, no designated successor, no clear organizational hierarchy below the CEO, and a board with minimal governance expertise is playing with fire. The market impact of an unexpected Huang departure: 15-30% immediate decline, potentially more.\n\nValuation risk is Severe. A 20% earnings miss at current prices would push P/E to 51x, likely triggering a reprice to $60-70 per share -- a 66-71% decline. The 50% drop test is a Conditional Pass: at $104 (20.5x earnings), the financial profile is compelling, but Buffett would demand clarity on CUDA's durability before committing to a sector he has never owned. The historical record of four 50%+ crashes makes this not a hypothetical exercise -- it is a statistical expectation."
+      },
+      "metrics": [
+        {
+          "value": "5.0/10",
+          "label": {
+            "en": "Risk Score"
+          }
+        },
+        {
+          "value": "Mod-Severe",
+          "label": {
+            "en": "Moat Erosion"
+          }
+        },
+        {
+          "value": "Severe",
+          "label": {
+            "en": "Valuation Risk"
+          }
+        },
+        {
+          "value": "CONDITIONAL",
+          "label": {
+            "en": "50% Drop Test"
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "content",
+      "heading": {
+        "en": "Compared to Coca-Cola and Apple -- Better Numbers, Wrong Profile"
+      },
+      "body": {
+        "en": "On raw financial metrics, NVIDIA is arguably superior to both Coca-Cola and Apple -- the two benchmarks that define a Buffett-quality business. NVIDIA's 75% gross margin exceeds KO's 61.6% and AAPL's 46.9%. Its 55.9% net margin dwarfs KO's 27.4% and AAPL's 26.9%. Its 43.7% revenue CAGR makes KO's 3% and AAPL's 8% look pedestrian. Every dollar NVIDIA retained created $68.88 in market value versus KO's $13+ and AAPL's $20+. On pure financial quality, NVIDIA is in a class by itself.\n\nBut Buffett does not invest in financial quality alone. He invests in predictability, durability, and simplicity -- and this is where NVIDIA falls short. Coca-Cola sells a $2 beverage consumed 2.2 billion times daily. Demand does not fluctuate with technology cycles, economic conditions barely dent it, and Buffett can forecast KO's earnings 10 years out with near-certainty. Apple sells into a consumer upgrade cycle with 2.2 billion active devices creating recurring demand, and its Services revenue ($100B+ annual run rate) is a high-margin annuity. NVIDIA sells $25,000-$40,000 AI accelerators into a capital expenditure cycle driven by a handful of hyperscaler customers. Demand is inherently lumpy, cyclical, and concentrated.\n\nThe moat comparison is equally revealing. KO's moat is brand loyalty -- emotional, permanent, impossible to replicate. Consumers choose Coke over alternatives even at higher prices because they prefer it. AAPL's moat is ecosystem lock-in -- behavioral, durable, deepening with every device. NVIDIA's moat is technical leadership and CUDA switching costs -- functional, currently powerful, but potentially erodible by abstraction layers and custom ASICs. If a better brand of cola appeared tomorrow, KO drinkers would not switch. If AMD offered a GPU that was 20% cheaper with equivalent performance and mature software support, hyperscalers would switch.\n\nThe governance gap is the final differentiator. Apple under Tim Cook has no key-man risk, no dual-class structure, and executes the most disciplined capital return program in corporate history. KO has raised its dividend 63 consecutive years with institutional management depth. NVIDIA has a 62-year-old founder-CEO with no succession plan and a flat organization that appears to require him specifically. Buffett does not invest in irreplaceable people -- he invests in irreplaceable businesses."
+      },
+      "metrics": [
+        {
+          "value": "75% vs 62%",
+          "label": {
+            "en": "NVDA vs KO Gross Margin"
+          }
+        },
+        {
+          "value": "56% vs 27%",
+          "label": {
+            "en": "NVDA vs KO Net Margin"
+          }
+        },
+        {
+          "value": "$68.88 vs $13",
+          "label": {
+            "en": "Per $1 Retained (NVDA vs KO)"
+          }
+        },
+        {
+          "value": "Cyclical vs Stable",
+          "label": {
+            "en": "Predictability Gap"
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "chart",
+      "heading": {
+        "en": "Final Scorecard -- Weighted Scoring"
+      },
+      "body": {
+        "en": "NVIDIA's final Buffett score of 5.8/10 reflects a company with extraordinary financial metrics trapped in a profile that the Buffett framework systematically penalizes. The weighted scoring methodology applies 25% weight each to Financial Rules and Moat Durability, 15% each to Management and Historical Consistency, and 20% to Valuation. A risk modifier is then applied based on the adversary risk analysis.\n\nFinancial Rules score 8.33 (10/12, weighted 25%, contributing 2.08 points). NVIDIA passes the balance sheet test emphatically with $43.2B cash vs $8.5B debt, 75% gross margins, and 56% net margins. The two failures are a treasury stock accounting technicality and a below-threshold effective tax rate. Moat Durability scores 6.71 (weighted 25%, contributing 1.68 points). The CUDA ecosystem creates powerful switching costs (8/10), but the moat is narrow in scope and faces credible erosion from custom ASICs and hardware abstraction layers.\n\nManagement scores 7.0 (weighted 15%, contributing 1.05 points). The Mellanox acquisition and Jensen Huang's 32-year vision are extraordinary, but the complete absence of succession planning and key-man risk are serious governance deficits. Historical Consistency scores 9.2 (weighted 15%, contributing 1.38 points). The growth rates are breathtaking (43.7% revenue CAGR, 70% EPS CAGR), but two cyclical down years prevent a perfect score. Valuation scores 3.0 (weighted 20%, contributing 0.60 points). At 41x P/E and 32x P/B, the stock assumes a decade of hypergrowth with no margin of safety.\n\nThe pre-risk total is 6.79. The risk modifier of -1.0 (risk score 5.0/10, falling in the 4-5 band) brings the final score to 5.8/10, Grade C-.\n\n| Dimension | Raw Score | Weight | Contribution |\n|-----------|-----------|--------|-------------|\n| Financial Rules (10/12) | 8.33 | 25% | 2.08 |\n| Moat Durability | 6.71 | 25% | 1.68 |\n| Management & Capital Allocation | 7.00 | 15% | 1.05 |\n| Historical Consistency | 9.20 | 15% | 1.38 |\n| Valuation / Margin of Safety | 3.00 | 20% | 0.60 |\n| Pre-Risk Total | -- | -- | 6.79 |\n| Risk Modifier (5.0/10) | -- | -- | -1.00 |\n| FINAL SCORE | -- | -- | 5.8/10 |"
+      },
+      "metrics": [
+        {
+          "value": "5.8/10",
+          "label": {
+            "en": "Final Score"
+          }
+        },
+        {
+          "value": "C-",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "-1.0",
+          "label": {
+            "en": "Risk Modifier"
+          }
+        },
+        {
+          "value": "6.79",
+          "label": {
+            "en": "Pre-Risk Total"
+          }
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "summary",
+      "heading": {
+        "en": "The Verdict -- A Munger Stock, Not a Buffett Stock"
+      },
+      "body": {
+        "en": "Would Warren Buffett buy NVIDIA? No. And the reason reveals more about Buffett's framework than about NVIDIA's quality.\n\nNVIDIA possesses the most extraordinary financial metrics of any company in this analysis: 75% gross margins, 56% net margins, 128% retained earnings growth, and every dollar retained creating $68.88 in market value. The CUDA ecosystem has created genuine monopoly-like pricing power in AI accelerators. The Mellanox acquisition -- $6.9 billion generating $31+ billion in annual networking revenue -- is one of the most value-accretive deals in corporate history. On raw financial quality, NVIDIA rivals or exceeds Coca-Cola and Apple.\n\nBut NVIDIA fails the Buffett test on multiple dimensions that Buffett considers non-negotiable. Semiconductor cyclicality means four 50%+ stock crashes in 25 years -- earnings are unpredictable over any 3-5 year horizon. The complete absence of a succession plan for a 62-year-old founder-CEO running a $5 trillion company is the worst governance fact in the entire analysis. The hyperscaler customer-competitor paradox means NVIDIA's biggest customers are simultaneously building chips to replace NVIDIA's products. At 41x earnings and 32x book value, the stock demands sustained hypergrowth for a decade with zero margin of safety. Buffett bought Coca-Cola at 15x earnings and Apple at 10x. He has never paid 40x for anything.\n\nHere is the nuance: this is a Munger stock, not a Buffett stock. Charlie Munger evolved Buffett's framework from 'buy a fair business at a wonderful price' to 'buy a wonderful business at a fair price.' Munger would recognize NVIDIA's CUDA moat as a genuine competitive advantage worth paying up for, and he would appreciate Jensen Huang's founder-operator intensity. But even Munger demanded predictability and margin of safety. NVIDIA offers neither at current prices. What would it take for Buffett to reconsider? Three things: (1) a 40-50% price decline to 20-22x earnings, creating genuine margin of safety; (2) clear evidence that CUDA lock-in is durable over a 10+ year horizon despite custom ASIC competition; and (3) a credible succession plan that demonstrates NVIDIA can thrive without Jensen Huang. Until all three conditions are met, NVIDIA remains what it is: a spectacular growth investment that does not fit the Buffett framework."
+      },
+      "metrics": [
+        {
+          "value": "5.8/10",
+          "label": {
+            "en": "Buffett Score"
+          }
+        },
+        {
+          "value": "C-",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "No",
+          "label": {
+            "en": "Would Buffett Buy?"
+          }
+        },
+        {
+          "value": "Munger Stock",
+          "label": {
+            "en": "Classification"
+          }
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "type": "content",
+      "heading": {
+        "en": "3-Year Financial Explosion"
+      },
+      "body": {
+        "en": "From FY2022 to FY2024, NVIDIA experienced one of the most violent upward inflections in large-cap corporate history. In FY2022, NVIDIA was a $26.9 billion semiconductor company riding a pandemic gaming boom -- Data Center had just crossed $10.6 billion and gaming was still the largest segment at $12.5 billion. Then FY2023 delivered a gut punch: revenue stalled at $26.97 billion (essentially flat), gaming collapsed 27% to $9.1 billion as the post-COVID inventory glut hit, net income fell 55% to $4.37 billion, and gross margin compressed from 64.9% to 56.9%. To anyone watching in early 2023, this looked like a cyclical chipmaker hitting a down cycle.\n\nWhat happened next was the AI supercycle. ChatGPT launched in November 2022. Every hyperscaler on earth simultaneously concluded they needed to buy as many NVIDIA H100 GPUs as possible. FY2024 revenue exploded to $60.92 billion -- up 126% in a single year. Data Center alone reached $47.53 billion, more than NVIDIA's entire FY2022 company-wide revenue. Net income went from $4.37 billion to $29.76 billion -- a 581% surge in one fiscal year. Gross margin ripped from 56.9% to 72.7% as NVIDIA's pricing power became fully visible: the H100, selling for $25,000-$40,000 per unit, was backordered by every major cloud provider.\n\nThe EPS trajectory tells the story in three numbers: $0.39 (FY2022, split-adjusted), $0.17 (FY2023, down 55%), $1.19 (FY2024, up 600%). A shareholder who held through the FY2023 trough was rewarded with a 7x increase in earnings power in two years. This is the AI boom in its purest financial form -- not a speculative story, but arithmetic. By FY2025, the company would generate $130.5 billion in revenue and $72.9 billion in net income, making NVIDIA one of the most profitable companies in human history on an absolute dollar basis."
+      },
+      "metrics": [
+        {
+          "value": "$26.9B",
+          "label": {
+            "en": "FY2022 Revenue"
+          }
+        },
+        {
+          "value": "$27.0B",
+          "label": {
+            "en": "FY2023 Revenue (flat)"
+          }
+        },
+        {
+          "value": "$60.9B",
+          "label": {
+            "en": "FY2024 Revenue (+126%)"
+          }
+        },
+        {
+          "value": "$0.39",
+          "label": {
+            "en": "FY2022 EPS (split-adj)"
+          }
+        },
+        {
+          "value": "$0.17",
+          "label": {
+            "en": "FY2023 EPS (-55%)"
+          }
+        },
+        {
+          "value": "$1.19",
+          "label": {
+            "en": "FY2024 EPS (+600%)"
+          }
+        },
+        {
+          "value": "64.9%\u219256.9%\u219272.7%",
+          "label": {
+            "en": "Gross Margin FY22-24"
+          }
+        },
+        {
+          "value": "16.3%\u21927.2%\u219249.0%",
+          "label": {
+            "en": "Net Margin FY22-24"
+          }
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "chart",
+      "heading": {
+        "en": "10-K Summary & Latest Q"
+      },
+      "body": {
+        "en": "Three 10-Ks and one quarterly result tell the story of a company that went from commodity GPU maker to the infrastructure backbone of the AI era. The three-year 10-K summary shows explosive but uneven growth: FY2022 was a pandemic-era record, FY2023 was a painful reset, and FY2024 was the AI ignition point where NVIDIA printed more net income in a single fiscal year ($29.76B) than it had in its entire prior history combined.\n\nData Center is the only segment that matters now. It went from $10.6B (FY2022) to $15.0B (FY2023, +41%) to $47.5B (FY2024, +217%). The +217% single-year surge in FY2024 was driven by H100 Hopper GPU allocations to hyperscalers. Every dollar of that data center growth came at 70%+ gross margins. Gaming, by contrast, was $12.5B in FY2022 and has never recovered to that level -- it fell to $9.1B in FY2023 and only partially recovered to $10.5B in FY2024. This segment is now structurally subordinate; NVIDIA does not optimize GPU allocation for gaming when data center demand exceeds supply.\n\nThe latest quarter -- Q3 FY2026 (ended October 26, 2025) -- confirms the trajectory has not paused. Revenue was $57.0 billion for a single quarter, up 62% year-over-year. Data Center revenue hit $51.2 billion in Q3 alone -- more than NVIDIA's entire FY2024 annual revenue. Gross margin held at 73.4%. EPS came in at $1.30 per diluted share. The Blackwell architecture ramp is the driver: Blackwell GPU shipments began in Q2 FY2026 and scaled rapidly through Q3 and Q4. Q4 FY2026 guidance called for $65B in revenue, and NVIDIA subsequently reported Q4 FY2026 revenue of $68.1B with Data Center at $62.3B -- both records. The balance sheet remains a fortress: $43.2B in cash as of FY2025 year-end against $8.5B in total debt."
+      },
+      "metrics": [
+        {
+          "value": "$47.5B",
+          "label": {
+            "en": "FY2024 Data Center"
+          }
+        },
+        {
+          "value": "+217%",
+          "label": {
+            "en": "FY2024 DC Growth"
+          }
+        },
+        {
+          "value": "$57.0B",
+          "label": {
+            "en": "Q3 FY2026 Revenue"
+          }
+        },
+        {
+          "value": "$51.2B",
+          "label": {
+            "en": "Q3 FY2026 Data Center"
+          }
+        },
+        {
+          "value": "73.4%",
+          "label": {
+            "en": "Q3 FY2026 Gross Margin"
+          }
+        },
+        {
+          "value": "$1.30",
+          "label": {
+            "en": "Q3 FY2026 EPS"
+          }
+        },
+        {
+          "value": "$43.2B",
+          "label": {
+            "en": "Cash (FY2025 YE)"
+          }
+        },
+        {
+          "value": "$8.5B",
+          "label": {
+            "en": "Total Debt (FY2025 YE)"
+          }
+        }
+      ]
+    }
+  ]
+}

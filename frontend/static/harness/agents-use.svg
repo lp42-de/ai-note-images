@@ -1,0 +1,87 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="600" fill="#f8f9fa"/>
+
+  <!-- Title -->
+  <text x="600" y="40" font-size="32" font-weight="600" text-anchor="middle" fill="#1a3a52">
+    Agents: Independent Parallel Execution
+  </text>
+
+  <!-- Track 1 -->
+  <rect x="150" y="140" width="1000" height="80" fill="none" stroke="#0d9488" stroke-width="2" rx="4" stroke-dasharray="10,5"/>
+
+  <!-- Track 2 -->
+  <rect x="150" y="360" width="1000" height="80" fill="none" stroke="#0d9488" stroke-width="2" rx="4" stroke-dasharray="10,5"/>
+
+  <!-- Track labels -->
+  <text x="120" y="185" font-size="14" font-weight="600" fill="#1a3a52">Task 1</text>
+  <text x="120" y="405" font-size="14" font-weight="600" fill="#1a3a52">Task 2</text>
+
+  <!-- Agent 1 (running on Track 1) -->
+  <g>
+    <circle cx="280" cy="180" r="35" fill="#0d9488" opacity="0.9"/>
+    <text x="280" y="188" font-size="14" font-weight="600" text-anchor="middle" fill="white">Agent 1</text>
+
+    <!-- Trail showing movement -->
+    <circle cx="220" cy="180" r="35" fill="#0d9488" opacity="0.4"/>
+    <circle cx="160" cy="180" r="35" fill="#0d9488" opacity="0.2"/>
+  </g>
+
+  <!-- Agent 2 (running on Track 2) -->
+  <g>
+    <circle cx="400" cy="400" r="35" fill="#0d9488" opacity="0.9"/>
+    <text x="400" y="408" font-size="14" font-weight="600" text-anchor="middle" fill="white">Agent 2</text>
+
+    <!-- Trail showing movement -->
+    <circle cx="340" cy="400" r="35" fill="#0d9488" opacity="0.4"/>
+    <circle cx="280" cy="400" r="35" fill="#0d9488" opacity="0.2"/>
+  </g>
+
+  <!-- Agent 3 (running on Track 1) -->
+  <g>
+    <circle cx="550" cy="180" r="35" fill="#0d9488" opacity="0.9"/>
+    <text x="550" y="188" font-size="14" font-weight="600" text-anchor="middle" fill="white">Agent 3</text>
+
+    <!-- Trail -->
+    <circle cx="490" cy="180" r="35" fill="#0d9488" opacity="0.4"/>
+    <circle cx="430" cy="180" r="35" fill="#0d9488" opacity="0.2"/>
+  </g>
+
+  <!-- Finish lines -->
+  <line x1="1050" y1="140" x2="1050" y2="220" stroke="#d97706" stroke-width="3"/>
+  <line x1="1050" y1="360" x2="1050" y2="440" stroke="#d97706" stroke-width="3"/>
+
+  <!-- Finish line labels -->
+  <text x="1070" y="185" font-size="12" fill="#d97706" font-weight="600">Complete</text>
+  <text x="1070" y="405" font-size="12" fill="#d97706" font-weight="600">Complete</text>
+
+  <!-- Speed indicators -->
+  <g>
+    <path d="M 200 240 L 250 240" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#speedArrow)"/>
+    <path d="M 260 240 L 310 240" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#speedArrow)"/>
+    <path d="M 320 240 L 370 240" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#speedArrow)"/>
+    <text x="330" y="265" font-size="12" fill="#d97706" font-weight="600" text-anchor="middle">Fast</text>
+  </g>
+
+  <g>
+    <path d="M 320 460 L 360 460" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#speedArrow)"/>
+    <path d="M 375 460 L 415 460" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#speedArrow)"/>
+    <path d="M 430 460 L 470 460" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#speedArrow)"/>
+    <text x="450" y="485" font-size="12" fill="#d97706" font-weight="600" text-anchor="middle">Fast</text>
+  </g>
+
+  <!-- Defs -->
+  <defs>
+    <marker id="speedArrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Key points -->
+  <text x="600" y="520" font-size="13" font-weight="600" text-anchor="middle" fill="#1a3a52">
+    No coordination overhead · Each agent works independently
+  </text>
+  <text x="600" y="545" font-size="12" fill="#666" text-anchor="middle">
+    Best for: Simple tasks, map-reduce patterns, embarrassingly parallel work
+  </text>
+</svg>

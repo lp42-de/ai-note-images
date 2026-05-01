@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Pistemaster — Epee Fencing</title>
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Pistemaster — Epee Fencing" />
+<meta property="og:description" content="Read your opponent's tells, attack high/mid/low, parry and riposte, land the flunge. A tap-based epee fencing game with 4 grip styles." />
+<meta property="og:image" content="https://note.kevin-personal.com/projects/thumbs/pistemaster-square.jpg" />
+<meta property="og:image:secure_url" content="https://note.kevin-personal.com/projects/thumbs/pistemaster-square.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="1200" />
+<meta property="og:image:alt" content="Pistemaster — Epee Fencing" />
+<meta property="og:url" content="https://note.kevin-personal.com/projects/pistemaster.html" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Pistemaster — Epee Fencing" />
+<meta name="twitter:description" content="Read your opponent's tells, attack high/mid/low, parry and riposte, land the flunge. A tap-based epee fencing game with 4 grip styles." />
+<meta name="twitter:image" content="https://note.kevin-personal.com/projects/thumbs/pistemaster-square.jpg" />
+<meta itemprop="name" content="Pistemaster — Epee Fencing" />
+<meta itemprop="description" content="Read your opponent's tells, attack high/mid/low, parry and riposte, land the flunge. A tap-based epee fencing game with 4 grip styles." />
+<meta itemprop="image" content="https://note.kevin-personal.com/projects/thumbs/pistemaster-square.jpg" />
+<link rel="image_src" href="https://note.kevin-personal.com/projects/thumbs/pistemaster-square.jpg" />
+<meta name="description" content="Read your opponent's tells, attack high/mid/low, parry and riposte, land the flunge. A tap-based epee fencing game with 4 grip styles." />
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+}
+canvas { display: block; }
+#ui-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#start-screen, #game-over-screen {
+  pointer-events: all;
+  background: rgba(0,0,0,0.92);
+  padding: 36px 44px;
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+  max-width: 440px;
+}
+#start-screen h1 { font-size: 2.2em; margin-bottom: 6px; }
+#start-screen h2 { font-size: 1em; color: #888; margin-bottom: 16px; font-weight: normal; }
+#start-screen p, #game-over-screen p { font-size: 0.85em; color: #aaa; margin-bottom: 6px; line-height: 1.4; }
+.btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  font-size: 1.1em;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 16px;
+}
+.btn:hover { background: #2563eb; }
+.hidden { display: none !important; }
+.controls-hint { margin-top: 12px; }
+.controls-hint table { margin: 8px auto; border-collapse: collapse; text-align: left; }
+.controls-hint td { padding: 2px 8px; font-size: 0.8em; color: #bbb; }
+.controls-hint td:first-child { color: #3b82f6; font-weight: bold; }
+.grip-select { margin: 12px 0; }
+.grip-select label { display: block; color: #ccc; font-size: 0.85em; margin-bottom: 4px; }
+.grip-select select {
+  background: #222; color: #fff; border: 1px solid #555;
+  padding: 8px 12px; border-radius: 6px; font-size: 1em; width: 200px;
+}
+</style>
+</head>
+<body>
+<img src="https://note.kevin-personal.com/projects/thumbs/pistemaster-square.jpg" alt="thumbnail" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" />
+<canvas id="game"></canvas>
+
+<div id="ui-overlay">
+  <div id="start-screen">
+    <h1>Pistemaster</h1>
+    <h2>Epee Fencing</h2>
+    <p>Read your opponent's tells. Attack high, mid, or low. Parry and riposte. Land the flunge.</p>
+    <div class="controls-hint">
+      <table>
+        <tr><td>Swipe &uarr;</td><td>Attack mask (high)</td></tr>
+        <tr><td>Swipe &rarr;</td><td>Attack body (mid)</td></tr>
+        <tr><td>Swipe &darr;</td><td>Attack feet (low)</td></tr>
+        <tr><td>Hold + swipe &rarr;</td><td>Flunge!</td></tr>
+        <tr><td>Tap center</td><td>Parry</td></tr>
+        <tr><td>Tap left</td><td>Retreat / dodge</td></tr>
+        <tr><td>Tap right</td><td>Advance</td></tr>
+        <tr><td>A / D</td><td>Retreat / Advance</td></tr>
+        <tr><td>W / S / &rarr;</td><td>High / Low / Mid attack</td></tr>
+        <tr><td>Space</td><td>Parry</td></tr>
+      </table>
+    </div>
+    <div class="grip-select">
+      <label>Grip Style</label>
+      <select id="grip-select">
+        <option value="pistol" selected>Pistol (Belgian) — balanced</option>
+        <option value="french">French — long reach, weak parry</option>
+        <option value="visconti">Visconti — fastest attacks</option>
+        <option value="italian">Italian — strongest parry</option>
+      </select>
+    </div>
+    <button class="btn" id="start-btn">En Garde!</button>
+  </div>
+
+  <div id="game-over-screen" class="hidden">
+    <h1 id="bout-result"></h1>
+    <p id="bout-score"></p>
+    <p id="bout-stats"></p>
+    <button class="btn" id="restart-btn">Next Bout</button>
+  </div>
+</div>
+
+<script>
+const canvas = document.getElementById('game');
+const ctx = canvas.getContext('2d');
+
+// ── Responsive canvas ──
+const isMobile = /Mobi|Android/i.test(navigator.userAgent) || window.innerWidth < 600;
+const W = isMobile ? Math.min(window.innerWidth, 480) : 640;
+const H = isMobile ? Math.min(window.innerHeight - 20, 480) : 400;
+canvas.width = W;
+canvas.height = H;
+
+// ── Constants ──
+const PISTE_Y = H * 0.72;      // ground line
+const PISTE_LEFT = 40;
+const PISTE_RIGHT = W - 40;
+const PISTE_WIDTH = PISTE_RIGHT - PISTE_LEFT;
+
+// Fencer heights for 3 target zones
+const ZONE_HIGH = PISTE_Y - 120;  // mask
+const ZONE_MID = PISTE_Y - 75;    // body/chest
+const ZONE_LOW = PISTE_Y - 20;    // feet
+
+// Height variants (3 different fencer heights)
+const FENCER_HEIGHTS = [
+  { name: 'Short', scale: 0.85, reachMod: -15, speedMod: 1.1 },
+  { name: 'Medium', scale: 1.0, reachMod: 0, speedMod: 1.0 },
+  { name: 'Tall', scale: 1.15, reachMod: 15, speedMod: 0.9 },
+];
+
+const GRIP_STATS = {
+  pistol:  { name: 'Pistol', reach: 110, speed: 1.0, parry: 1.2, special: 'Parry-riposte combo' },
+  french:  { name: 'French', reach: 135, speed: 0.9, parry: 0.7, special: 'Flick attacks at range' },
+  visconti:{ name: 'Visconti', reach: 105, speed: 1.3, parry: 1.0, special: 'Fastest transitions' },
+  italian: { name: 'Italian', reach: 95, speed: 0.8, parry: 1.5, special: 'Blade binding' },
+};
+
+// Opponent tells: animation cues before attacking
+const TELLS = {
+  attack_high: { cue: 'Blade rises, arm extends', duration: 0.7, icon: '↑' },
+  attack_mid:  { cue: 'Weight shifts forward', duration: 0.6, icon: '→' },
+  attack_low:  { cue: 'Shoulder drops, blade lowers', duration: 0.7, icon: '↓' },
+  flunge:      { cue: 'Explosive crouch!', duration: 0.9, icon: '⚡' },
+  disengage:   { cue: 'Blade circles', duration: 0.5, icon: '↻' },
+  counter:     { cue: 'Slight retreat...', duration: 0.8, icon: '←' },
+};
+
+// ── Game State ──
+let game = null;
+
+function createFencer(x, facingRight, isPlayer, grip, height) {
+  const g = GRIP_STATS[grip];
+  const h = height || FENCER_HEIGHTS[1];
+  return {
+    x, y: PISTE_Y,
+    facingRight,
+    isPlayer,
+    grip, gripStats: g,
+    height: h,
+    // Combat state
+    state: 'idle',     // idle, advancing, retreating, attacking, parrying, hit, flunging, recovering
+    attackZone: null,  // 'high', 'mid', 'low'
+    stateTimer: 0,
+    animFrame: 0,
+    // Tell system (opponent only)
+    tell: null,
+    tellTimer: 0,
+    tellVisible: false,
+    // Stats
+    hp: 0,  // touches received
+    score: 0,
+    // Physics
+    vx: 0,
+    reach: g.reach + (h.reachMod || 0),
+    speed: 200 * g.speed * (h.speedMod || 1),
+    // Parry window
+    parryActive: false,
+    parryTimer: 0,
+    // Cooldowns
+    cooldown: 0,
+    hitFlash: 0,
+    // Combo
+    lastAction: null,
+    riposteWindow: false,
+    riposteTimer: 0,
+  };
+}
+
+function initGame() {
+  const grip = document.getElementById('grip-select').value;
+  const playerHeight = FENCER_HEIGHTS[1]; // medium
+  const oppHeight = FENCER_HEIGHTS[Math.floor(Math.random() * 3)];
+
+  game = {
+    state: 'playing',
+    time: 0,
+    dt: 0,
+    boutScore: [0, 0], // [player, opponent]
+    boutTarget: 5,
+    boutNum: 1,
+    player: createFencer(PISTE_LEFT + PISTE_WIDTH * 0.3, true, true, grip, playerHeight),
+    opponent: createFencer(PISTE_LEFT + PISTE_WIDTH * 0.7, false, false, 'pistol', oppHeight),
+    // AI state
+    aiTimer: 0,
+    aiDecisionInterval: 1.5, // seconds between AI decisions
+    aiDifficulty: 1, // 1-5, affects tell duration and reaction
+    // Effects
+    particles: [],
+    floatingTexts: [],
+    // UI
+    announcement: null,
+    announcementTimer: 0,
+    // Input tracking
+    touchStartX: 0,
+    touchStartY: 0,
+    touchStartTime: 0,
+    touchHeld: false,
+    keys: {},
+    // Stats
+    parries: 0,
+    touches: 0,
+    flunges: 0,
+  };
+
+  announce('EN GARDE!', 1.5);
+}
+
+// ── Announcements ──
+function announce(text, duration) {
+  if (!game) return;
+  game.announcement = text;
+  game.announcementTimer = duration || 1;
+}
+
+// ── Particles & Effects ──
+function addParticle(x, y, color, count) {
+  for (let i = 0; i < (count || 5); i++) {
+    game.particles.push({
+      x, y, vx: (Math.random() - 0.5) * 6, vy: (Math.random() - 0.5) * 4 - 2,
+      life: 1, color, size: 2 + Math.random() * 3,
+    });
+  }
+}
+function addFloatingText(x, y, text, color) {
+  game.floatingTexts.push({ x, y, text, color, life: 1.5, vy: -1.5 });
+}
+
+// ── Distance & Collision ──
+function distanceBetween() {
+  return Math.abs(game.player.x - game.opponent.x);
+}
+
+function bladeReaches(attacker, defender) {
+  const dist = Math.abs(attacker.x - defender.x);
+  return dist <= attacker.reach;
+}
+
+// ── Fencer Actions ──
+function startAttack(fencer, zone) {
+  if (fencer.cooldown > 0 || fencer.state === 'hit') return;
+  fencer.state = 'attacking';
+  fencer.attackZone = zone;
+  fencer.stateTimer = 0;
+  fencer.animFrame = 0;
+  fencer.cooldown = 0.4 / fencer.gripStats.speed;
+}
+
+function startFlunge(fencer) {
+  if (fencer.cooldown > 0 || fencer.state === 'hit') return;
+  fencer.state = 'flunging';
+  fencer.attackZone = 'mid';
+  fencer.stateTimer = 0;
+  fencer.animFrame = 0;
+  fencer.cooldown = 1.0;
+  if (fencer.isPlayer) game.flunges++;
+}
+
+function startParry(fencer) {
+  if (fencer.cooldown > 0 || fencer.state === 'hit') return;
+  fencer.state = 'parrying';
+  fencer.parryActive = true;
+  fencer.parryTimer = 0.25 * fencer.gripStats.parry; // parry window
+  fencer.stateTimer = 0;
+  fencer.cooldown = 0.3;
+}
+
+function startAdvance(fencer) {
+  if (fencer.state === 'hit') return;
+  fencer.state = 'advancing';
+  fencer.stateTimer = 0;
+}
+
+function startRetreat(fencer) {
+  if (fencer.state === 'hit') return;
+  fencer.state = 'retreating';
+  fencer.stateTimer = 0;
+}
+
+function applyHit(attacker, defender, zone) {
+  defender.state = 'hit';
+  defender.stateTimer = 0;
+  defender.hitFlash = 0.5;
+  attacker.state = 'idle';
+
+  const zoneNames = { high: 'MASK', mid: 'BODY', low: 'FEET' };
+  const zoneY = { high: ZONE_HIGH, mid: ZONE_MID, low: ZONE_LOW };
+
+  if (attacker.isPlayer) {
+    game.boutScore[0]++;
+    game.touches++;
+    announce('TOUCHÉ!', 1.5);
+    addParticle(defender.x, zoneY[zone], '#ff4444', 12);
+    addFloatingText(defender.x, zoneY[zone] - 20, `${zoneNames[zone]}!`, '#ff4444');
+  } else {
+    game.boutScore[1]++;
+    announce('TOUCHÉ...', 1.5);
+    addParticle(defender.x, zoneY[zone], '#4488ff', 12);
+    addFloatingText(defender.x, zoneY[zone] - 20, `${zoneNames[zone]}!`, '#ff6666');
+  }
+
+  // Check bout end
+  if (game.boutScore[0] >= game.boutTarget || game.boutScore[1] >= game.boutTarget) {
+    setTimeout(() => endBout(), 1500);
+  } else {
+    // Pause then reset to en-garde positions
+    game.state = 'resetting';
+    setTimeout(() => {
+      if (!game || game.state === 'over') return;
+      resetToEnGarde();
+      announce('EN GARDE!', 1.0);
+      setTimeout(() => {
+        if (game && game.state === 'resetting') game.state = 'playing';
+      }, 1000);
+    }, 1500);
+  }
+}
+
+function resetToEnGarde() {
+  const p = game.player;
+  const o = game.opponent;
+  // Reset positions to en-garde lines
+  p.x = PISTE_LEFT + PISTE_WIDTH * 0.3;
+  o.x = PISTE_LEFT + PISTE_WIDTH * 0.7;
+  // Reset states
+  p.state = 'idle'; p.stateTimer = 0; p.cooldown = 0;
+  p.parryActive = false; p.riposteWindow = false;
+  p.tell = null; p.tellVisible = false;
+  o.state = 'idle'; o.stateTimer = 0; o.cooldown = 0;
+  o.parryActive = false; o.riposteWindow = false;
+  o.tell = null; o.tellVisible = false;
+  // Reset AI timer
+  game.aiTimer = 1.5;
+}
+
+function endBout() {
+  game.state = 'over';
+  const won = game.boutScore[0] >= game.boutTarget;
+  document.getElementById('bout-result').textContent = won ? 'VICTORY!' : 'DEFEAT';
+  document.getElementById('bout-result').style.color = won ? '#4ade80' : '#f87171';
+  document.getElementById('bout-score').textContent = `Score: ${game.boutScore[0]} - ${game.boutScore[1]}`;
+  document.getElementById('bout-stats').textContent =
+    `Touches: ${game.touches} | Parries: ${game.parries} | Flunges: ${game.flunges}`;
+  document.getElementById('game-over-screen').classList.remove('hidden');
+}
+
+// ── AI System ──
+function updateAI(dt) {
+  const opp = game.opponent;
+  const player = game.player;
+  const dist = distanceBetween();
+
+  opp.cooldown = Math.max(0, opp.cooldown - dt);
+
+  // AI decision timer
+  game.aiTimer -= dt;
+  if (game.aiTimer > 0) return;
+  game.aiTimer = game.aiDecisionInterval * (0.7 + Math.random() * 0.6) / game.aiDifficulty;
+
+  if (opp.state === 'hit' || opp.cooldown > 0) return;
+
+  // If player is attacking, try to parry
+  if (player.state === 'attacking' || player.state === 'flunging') {
+    if (Math.random() < 0.3 + game.aiDifficulty * 0.1) {
+      startParry(opp);
+      return;
+    }
+    // Or retreat
+    if (Math.random() < 0.4) {
+      startRetreat(opp);
+      return;
+    }
+  }
+
+  // Distance-based decisions
+  if (dist > opp.reach * 1.5) {
+    // Too far — advance
+    startAdvance(opp);
+  } else if (dist <= opp.reach * 1.2) {
+    // In range — choose attack with tell
+    const attacks = ['attack_high', 'attack_mid', 'attack_low'];
+    // Occasionally flunge from distance
+    if (dist > opp.reach && Math.random() < 0.15) {
+      showTell(opp, 'flunge');
+    } else {
+      const choice = attacks[Math.floor(Math.random() * attacks.length)];
+      showTell(opp, choice);
+    }
+  } else {
+    // Medium range — mix of advance and attack
+    if (Math.random() < 0.6) {
+      startAdvance(opp);
+    } else {
+      const attacks = ['attack_high', 'attack_mid', 'attack_low'];
+      showTell(opp, attacks[Math.floor(Math.random() * attacks.length)]);
+    }
+  }
+}
+
+function showTell(fencer, action) {
+  const tell = TELLS[action];
+  if (!tell) return;
+  fencer.tell = action;
+  fencer.tellTimer = tell.duration / game.aiDifficulty;
+  fencer.tellVisible = true;
+}
+
+function executeTellAction(fencer) {
+  const action = fencer.tell;
+  fencer.tell = null;
+  fencer.tellVisible = false;
+
+  if (action === 'attack_high') startAttack(fencer, 'high');
+  else if (action === 'attack_mid') startAttack(fencer, 'mid');
+  else if (action === 'attack_low') startAttack(fencer, 'low');
+  else if (action === 'flunge') startFlunge(fencer);
+}
+
+// ── Update ──
+function update(dt) {
+  if (!game || game.state !== 'playing') return;
+  game.time += dt;
+  game.dt = dt;
+
+  const p = game.player;
+  const o = game.opponent;
+
+  // Update cooldowns
+  p.cooldown = Math.max(0, p.cooldown - dt);
+  o.cooldown = Math.max(0, o.cooldown - dt);
+
+  // Update hit flash
+  p.hitFlash = Math.max(0, p.hitFlash - dt);
+  o.hitFlash = Math.max(0, o.hitFlash - dt);
+
+  // Parry timers
+  if (p.parryActive) {
+    p.parryTimer -= dt;
+    if (p.parryTimer <= 0) {
+      p.parryActive = false;
+      p.riposteWindow = true;
+      p.riposteTimer = 0.4;
+    }
+  }
+  if (p.riposteWindow) {
+    p.riposteTimer -= dt;
+    if (p.riposteTimer <= 0) p.riposteWindow = false;
+  }
+  if (o.parryActive) {
+    o.parryTimer -= dt;
+    if (o.parryTimer <= 0) o.parryActive = false;
+  }
+
+  // Update fencer states
+  updateFencer(p, o, dt);
+  updateFencer(o, p, dt);
+
+  // Opponent tell timer
+  if (o.tellVisible) {
+    o.tellTimer -= dt;
+    if (o.tellTimer <= 0) {
+      executeTellAction(o);
+    }
+  }
+
+  // AI
+  updateAI(dt);
+
+  // Keyboard input
+  if (game.keys['ArrowRight'] || game.keys['d'] || game.keys['D']) {
+    startAdvance(p);
+  }
+  if (game.keys['ArrowLeft'] || game.keys['a'] || game.keys['A']) {
+    startRetreat(p);
+  }
+
+  // Update effects
+  for (const part of game.particles) {
+    part.x += part.vx; part.y += part.vy; part.vy += 0.15; part.life -= dt * 2;
+  }
+  game.particles = game.particles.filter(p => p.life > 0);
+  for (const ft of game.floatingTexts) {
+    ft.y += ft.vy; ft.life -= dt;
+  }
+  game.floatingTexts = game.floatingTexts.filter(ft => ft.life > 0);
+
+  // Announcement
+  if (game.announcementTimer > 0) game.announcementTimer -= dt;
+
+  // Clamp positions to piste
+  p.x = Math.max(PISTE_LEFT + 20, Math.min(PISTE_RIGHT - 20, p.x));
+  o.x = Math.max(PISTE_LEFT + 20, Math.min(PISTE_RIGHT - 20, o.x));
+
+  // Don't let them overlap
+  if (Math.abs(p.x - o.x) < 30) {
+    if (p.x < o.x) { p.x -= 2; o.x += 2; }
+    else { p.x += 2; o.x -= 2; }
+  }
+}
+
+function updateFencer(fencer, target, dt) {
+  fencer.animFrame += dt * 6;
+  fencer.stateTimer += dt;
+
+  switch (fencer.state) {
+    case 'advancing':
+      fencer.x += (fencer.facingRight ? 1 : -1) * fencer.speed * dt;
+      if (fencer.stateTimer > 0.3) fencer.state = 'idle';
+      break;
+
+    case 'retreating':
+      fencer.x += (fencer.facingRight ? -1 : 1) * fencer.speed * 0.8 * dt;
+      if (fencer.stateTimer > 0.3) fencer.state = 'idle';
+      break;
+
+    case 'attacking':
+      // Lunge forward during attack
+      if (fencer.stateTimer < 0.15) {
+        fencer.x += (fencer.facingRight ? 1 : -1) * fencer.speed * 1.5 * dt;
+      }
+      // Check hit at frame 2 (peak extension)
+      if (fencer.stateTimer > 0.1 && fencer.stateTimer < 0.2) {
+        if (bladeReaches(fencer, target)) {
+          if (target.parryActive) {
+            // Parried!
+            fencer.state = 'recovering';
+            fencer.stateTimer = 0;
+            addParticle((fencer.x + target.x) / 2, ZONE_MID, '#ffdd00', 8);
+            addFloatingText((fencer.x + target.x) / 2, ZONE_MID - 30, 'PARRY!', '#ffdd00');
+            if (target.isPlayer) game.parries++;
+            announce('PARRY!', 0.8);
+            // Give riposte window
+            target.riposteWindow = true;
+            target.riposteTimer = 0.5;
+          } else {
+            applyHit(fencer, target, fencer.attackZone);
+          }
+        }
+      }
+      if (fencer.stateTimer > 0.4) {
+        fencer.state = 'recovering';
+        fencer.stateTimer = 0;
+      }
+      break;
+
+    case 'flunging':
+      // Explosive forward movement
+      fencer.x += (fencer.facingRight ? 1 : -1) * fencer.speed * 3 * dt;
+      if (fencer.stateTimer > 0.15 && fencer.stateTimer < 0.3) {
+        if (bladeReaches(fencer, target)) {
+          if (target.parryActive) {
+            fencer.state = 'recovering';
+            fencer.stateTimer = 0;
+            addParticle((fencer.x + target.x) / 2, ZONE_MID, '#ffdd00', 12);
+            addFloatingText((fencer.x + target.x) / 2, ZONE_MID - 30, 'PARRY!', '#ffdd00');
+            if (target.isPlayer) game.parries++;
+          } else {
+            applyHit(fencer, target, 'mid');
+          }
+        }
+      }
+      if (fencer.stateTimer > 0.5) {
+        fencer.state = 'recovering';
+        fencer.stateTimer = 0;
+        fencer.cooldown = 0.8; // big recovery after flunge
+      }
+      break;
+
+    case 'parrying':
+      if (fencer.stateTimer > 0.4) fencer.state = 'idle';
+      break;
+
+    case 'hit':
+      fencer.x += (fencer.facingRight ? -1 : 1) * 80 * dt; // recoil
+      if (fencer.stateTimer > 0.8) fencer.state = 'idle';
+      break;
+
+    case 'recovering':
+      // Slide back toward en-garde
+      if (fencer.stateTimer > 0.5) fencer.state = 'idle';
+      break;
+  }
+}
+
+// ── Drawing ──
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+
+  // Background — gymnasium
+  const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
+  bgGrad.addColorStop(0, '#1a1a2e');
+  bgGrad.addColorStop(0.5, '#16213e');
+  bgGrad.addColorStop(1, '#0f3460');
+  ctx.fillStyle = bgGrad;
+  ctx.fillRect(0, 0, W, H);
+
+  // Gymnasium wall details
+  ctx.strokeStyle = 'rgba(255,255,255,0.05)';
+  ctx.lineWidth = 1;
+  for (let x = 0; x < W; x += 60) {
+    ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, PISTE_Y - 10); ctx.stroke();
+  }
+
+  if (!game) { drawPiste(); return; }
+
+  drawPiste();
+
+  // Draw tell indicator above opponent
+  if (game.opponent.tellVisible && game.opponent.tell) {
+    drawTell(game.opponent);
+  }
+
+  // Draw fencers
+  drawFencer(game.player);
+  drawFencer(game.opponent);
+
+  // Draw particles
+  for (const p of game.particles) {
+    ctx.globalAlpha = p.life;
+    ctx.fillStyle = p.color;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+
+  // Draw floating texts
+  for (const ft of game.floatingTexts) {
+    ctx.globalAlpha = Math.min(1, ft.life);
+    ctx.fillStyle = ft.color;
+    ctx.font = 'bold 16px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(ft.text, ft.x, ft.y);
+  }
+  ctx.globalAlpha = 1;
+
+  // HUD
+  drawHUD();
+
+  // Announcement
+  if (game.announcementTimer > 0 && game.announcement) {
+    ctx.fillStyle = 'rgba(0,0,0,0.5)';
+    ctx.fillRect(0, H / 2 - 30, W, 60);
+    ctx.fillStyle = '#fff';
+    ctx.font = 'bold 32px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(game.announcement, W / 2, H / 2 + 10);
+  }
+}
+
+function drawPiste() {
+  // Piste strip (metallic grey)
+  const pisteGrad = ctx.createLinearGradient(0, PISTE_Y - 4, 0, PISTE_Y + 20);
+  pisteGrad.addColorStop(0, '#888');
+  pisteGrad.addColorStop(0.3, '#999');
+  pisteGrad.addColorStop(1, '#666');
+  ctx.fillStyle = pisteGrad;
+  ctx.fillRect(PISTE_LEFT, PISTE_Y - 4, PISTE_WIDTH, 24);
+
+  // Piste border
+  ctx.strokeStyle = '#aaa';
+  ctx.lineWidth = 2;
+  ctx.strokeRect(PISTE_LEFT, PISTE_Y - 4, PISTE_WIDTH, 24);
+
+  // Center line
+  ctx.strokeStyle = '#ddd';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(W / 2, PISTE_Y - 4);
+  ctx.lineTo(W / 2, PISTE_Y + 20);
+  ctx.stroke();
+
+  // En-garde lines
+  ctx.strokeStyle = 'rgba(255,255,255,0.4)';
+  ctx.lineWidth = 1;
+  ctx.setLineDash([4, 4]);
+  const enGardeL = PISTE_LEFT + PISTE_WIDTH * 0.3;
+  const enGardeR = PISTE_LEFT + PISTE_WIDTH * 0.7;
+  ctx.beginPath();
+  ctx.moveTo(enGardeL, PISTE_Y - 4); ctx.lineTo(enGardeL, PISTE_Y + 20);
+  ctx.moveTo(enGardeR, PISTE_Y - 4); ctx.lineTo(enGardeR, PISTE_Y + 20);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  // Warning zones (last 2m = hatched)
+  ctx.fillStyle = 'rgba(255,50,50,0.15)';
+  ctx.fillRect(PISTE_LEFT, PISTE_Y - 4, 40, 24);
+  ctx.fillRect(PISTE_RIGHT - 40, PISTE_Y - 4, 40, 24);
+
+  // Floor below piste
+  ctx.fillStyle = '#1a1520';
+  ctx.fillRect(0, PISTE_Y + 20, W, H - PISTE_Y - 20);
+}
+
+function drawFencer(fencer) {
+  const x = fencer.x;
+  const scale = fencer.height.scale;
+  const dir = fencer.facingRight ? 1 : -1;
+  const color = fencer.isPlayer ? '#3b82f6' : '#ef4444';
+  const white = '#e8e0d8';
+
+  ctx.save();
+  ctx.translate(x, PISTE_Y);
+  if (!fencer.facingRight) ctx.scale(-1, 1);
+
+  // Hit flash
+  if (fencer.hitFlash > 0 && Math.sin(fencer.hitFlash * 30) > 0) {
+    ctx.globalAlpha = 0.5;
+  }
+
+  // Legs
+  const legSwing = fencer.state === 'idle' ? 0 :
+    fencer.state === 'attacking' || fencer.state === 'flunging' ? 20 :
+    Math.sin(fencer.animFrame * 3) * 8;
+
+  ctx.strokeStyle = white;
+  ctx.lineWidth = 4 * scale;
+  // Back leg
+  ctx.beginPath();
+  ctx.moveTo(-4 * scale, -15 * scale);
+  ctx.lineTo(-8 * scale - legSwing * 0.3, 0);
+  ctx.stroke();
+  // Front leg (lunging extends further)
+  ctx.beginPath();
+  ctx.moveTo(4 * scale, -15 * scale);
+  ctx.lineTo(8 * scale + legSwing * 0.5, 0);
+  ctx.stroke();
+
+  // Body (torso)
+  ctx.fillStyle = white;
+  ctx.beginPath();
+  ctx.ellipse(0, -40 * scale, 10 * scale, 22 * scale, 0, 0, Math.PI * 2);
+  ctx.fill();
+  // Accent stripe
+  ctx.fillStyle = color;
+  ctx.fillRect(-2 * scale, -55 * scale, 4 * scale, 30 * scale);
+
+  // Mask
+  ctx.fillStyle = '#ccc';
+  ctx.beginPath();
+  ctx.arc(2 * scale, -65 * scale, 9 * scale, 0, Math.PI * 2);
+  ctx.fill();
+  // Mesh
+  ctx.strokeStyle = '#999';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.arc(2 * scale, -65 * scale, 9 * scale, -0.3, 1.2);
+  ctx.stroke();
+  ctx.beginPath();
+  for (let i = 0; i < 3; i++) {
+    const my = -68 * scale + i * 4 * scale;
+    ctx.moveTo(-4 * scale, my);
+    ctx.lineTo(8 * scale, my);
+  }
+  ctx.stroke();
+
+  // Arm + epee
+  const armAngle = fencer.state === 'attacking' ? -0.3 :
+    fencer.state === 'flunging' ? -0.2 :
+    fencer.state === 'parrying' ? 0.5 :
+    0.1;
+  const armExtension = fencer.state === 'attacking' || fencer.state === 'flunging' ? 1.3 : 0.8;
+
+  ctx.save();
+  ctx.translate(6 * scale, -50 * scale);
+  ctx.rotate(armAngle);
+
+  // Arm
+  ctx.strokeStyle = white;
+  ctx.lineWidth = 3.5 * scale;
+  ctx.beginPath();
+  ctx.moveTo(0, 0);
+  ctx.lineTo(25 * scale * armExtension, 0);
+  ctx.stroke();
+
+  // Glove
+  ctx.fillStyle = white;
+  ctx.beginPath();
+  ctx.arc(25 * scale * armExtension, 0, 3 * scale, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Epee blade
+  ctx.strokeStyle = '#c0c0c0';
+  ctx.lineWidth = 1.5;
+  const bladeLen = (fencer.reach * 0.5) * armExtension;
+  ctx.beginPath();
+  ctx.moveTo(28 * scale * armExtension, 0);
+  ctx.lineTo(28 * scale * armExtension + bladeLen, armAngle * -15);
+  ctx.stroke();
+
+  // Guard (bell guard)
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.arc(27 * scale * armExtension, 0, 4 * scale, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Blade tip
+  ctx.fillStyle = '#fff';
+  ctx.beginPath();
+  ctx.arc(28 * scale * armExtension + bladeLen, armAngle * -15, 2, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.restore();
+
+  // Attack zone indicator (when attacking)
+  if (fencer.state === 'attacking' && fencer.stateTimer < 0.3) {
+    const zoneY = { high: -75 * scale, mid: -40 * scale, low: -10 * scale };
+    const zy = zoneY[fencer.attackZone] || -40 * scale;
+    ctx.fillStyle = color + '44';
+    ctx.beginPath();
+    ctx.arc(fencer.reach * 0.6, zy + 10, 8, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  ctx.globalAlpha = 1;
+  ctx.restore();
+
+  // Parry visual
+  if (fencer.parryActive) {
+    ctx.strokeStyle = '#ffdd00';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(x + dir * 20, PISTE_Y - 45 * scale, 15, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+
+  // Riposte window indicator
+  if (fencer.riposteWindow && fencer.isPlayer) {
+    ctx.fillStyle = '#4ade80';
+    ctx.font = 'bold 11px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('RIPOSTE!', x, PISTE_Y - 85 * scale);
+  }
+}
+
+function drawTell(opp) {
+  const tell = TELLS[opp.tell];
+  if (!tell) return;
+
+  const x = opp.x;
+  const y = PISTE_Y - 100 * opp.height.scale;
+
+  // Pulsing warning
+  const pulse = 0.6 + Math.sin(game.time * 8) * 0.4;
+
+  // Background bubble
+  ctx.fillStyle = `rgba(255, 100, 50, ${0.3 * pulse})`;
+  ctx.beginPath();
+  ctx.arc(x, y, 22, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Icon
+  ctx.fillStyle = `rgba(255, 200, 100, ${pulse})`;
+  ctx.font = 'bold 20px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText(tell.icon, x, y + 7);
+
+  // Timer bar
+  const fullDur = TELLS[opp.tell].duration / game.aiDifficulty;
+  const frac = opp.tellTimer / fullDur;
+  ctx.fillStyle = 'rgba(255,100,50,0.6)';
+  ctx.fillRect(x - 20, y + 16, 40 * frac, 3);
+}
+
+function drawHUD() {
+  // Score display (fencing scoreboard style)
+  const scoreW = 200;
+  const scoreH = 36;
+  const scoreX = (W - scoreW) / 2;
+  const scoreY = 8;
+
+  ctx.fillStyle = 'rgba(0,0,0,0.7)';
+  ctx.fillRect(scoreX, scoreY, scoreW, scoreH);
+  ctx.strokeStyle = '#555';
+  ctx.lineWidth = 1;
+  ctx.strokeRect(scoreX, scoreY, scoreW, scoreH);
+
+  // Left score (player = blue)
+  ctx.fillStyle = '#3b82f6';
+  ctx.fillRect(scoreX, scoreY, scoreW / 2, scoreH);
+  ctx.fillStyle = '#fff';
+  ctx.font = 'bold 22px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText(game.boutScore[0], scoreX + scoreW / 4, scoreY + 26);
+
+  // Right score (opponent = red)
+  ctx.fillStyle = '#ef4444';
+  ctx.fillRect(scoreX + scoreW / 2, scoreY, scoreW / 2, scoreH);
+  ctx.fillStyle = '#fff';
+  ctx.fillText(game.boutScore[1], scoreX + 3 * scoreW / 4, scoreY + 26);
+
+  // Divider
+  ctx.fillStyle = '#000';
+  ctx.fillRect(scoreX + scoreW / 2 - 1, scoreY, 2, scoreH);
+
+  // "First to 5" label
+  ctx.fillStyle = '#888';
+  ctx.font = '10px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText(`First to ${game.boutTarget}`, W / 2, scoreY + scoreH + 14);
+
+  // Grip info (bottom-left)
+  ctx.fillStyle = '#555';
+  ctx.font = '11px sans-serif';
+  ctx.textAlign = 'left';
+  ctx.fillText(`Grip: ${game.player.gripStats.name}`, 10, H - 10);
+
+  // Opponent height (bottom-right)
+  ctx.textAlign = 'right';
+  ctx.fillText(`Opp: ${game.opponent.height.name}`, W - 10, H - 10);
+
+  // Distance indicator
+  const dist = distanceBetween();
+  const inRange = dist <= game.player.reach;
+  ctx.fillStyle = inRange ? 'rgba(74,222,128,0.7)' : 'rgba(255,255,255,0.3)';
+  ctx.font = '10px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText(inRange ? 'IN RANGE' : 'OUT OF RANGE', W / 2, H - 10);
+}
+
+// ── Input ──
+document.addEventListener('keydown', e => {
+  if (!game || game.state !== 'playing') return;
+  game.keys[e.key] = true;
+  const p = game.player;
+
+  if (e.key === 'w' || e.key === 'W' || e.key === 'ArrowUp') {
+    e.preventDefault();
+    startAttack(p, 'high');
+  }
+  if (e.key === 's' || e.key === 'S' || e.key === 'ArrowDown') {
+    e.preventDefault();
+    startAttack(p, 'low');
+  }
+  if (e.key === 'ArrowRight') {
+    e.preventDefault();
+    startAttack(p, 'mid');
+  }
+  if (e.key === ' ') {
+    e.preventDefault();
+    startParry(p);
+  }
+  if (e.key === 'f' || e.key === 'F') {
+    e.preventDefault();
+    startFlunge(p);
+  }
+});
+document.addEventListener('keyup', e => {
+  if (game) game.keys[e.key] = false;
+});
+
+// ── Touch / swipe controls ──
+canvas.addEventListener('touchstart', e => {
+  e.preventDefault();
+  if (!game || game.state !== 'playing') return;
+  const t = e.touches[0];
+  game.touchStartX = t.clientX;
+  game.touchStartY = t.clientY;
+  game.touchStartTime = Date.now();
+  game.touchHeld = false;
+}, { passive: false });
+
+canvas.addEventListener('touchend', e => {
+  e.preventDefault();
+  if (!game || game.state !== 'playing') return;
+  const t = e.changedTouches[0];
+  const dx = t.clientX - game.touchStartX;
+  const dy = t.clientY - game.touchStartY;
+  const dist = Math.sqrt(dx * dx + dy * dy);
+  const elapsed = Date.now() - game.touchStartTime;
+  const p = game.player;
+
+  if (dist < 20) {
+    // Tap — check position
+    const rect = canvas.getBoundingClientRect();
+    const tapX = (t.clientX - rect.left) / rect.width;
+
+    if (tapX < 0.3) {
+      startRetreat(p);
+    } else if (tapX > 0.7) {
+      startAdvance(p);
+    } else {
+      startParry(p);
+    }
+  } else {
+    // Swipe
+    const angle = Math.atan2(dy, dx);
+    const isLongPress = elapsed > 300;
+
+    if (angle > -0.7 && angle < 0.7) {
+      // Swipe right = mid attack or flunge
+      if (isLongPress || dist > 150) {
+        startFlunge(p);
+      } else {
+        startAttack(p, 'mid');
+      }
+    } else if (angle < -0.7 && angle > -2.4) {
+      // Swipe up = high attack
+      startAttack(p, 'high');
+    } else if (angle > 0.7 && angle < 2.4) {
+      // Swipe down = low attack
+      startAttack(p, 'low');
+    } else {
+      // Swipe left = retreat
+      startRetreat(p);
+    }
+  }
+}, { passive: false });
+
+// ── Game Loop ──
+let lastTime = 0;
+function gameLoop(time) {
+  const dt = Math.min((time - lastTime) / 1000, 0.05);
+  lastTime = time;
+
+  update(dt);
+  draw();
+  requestAnimationFrame(gameLoop);
+}
+
+// ── Start ──
+document.getElementById('start-btn').addEventListener('click', () => {
+  document.getElementById('start-screen').classList.add('hidden');
+  initGame();
+});
+document.getElementById('restart-btn').addEventListener('click', () => {
+  document.getElementById('game-over-screen').classList.add('hidden');
+  initGame();
+});
+
+draw(); // initial draw
+requestAnimationFrame(gameLoop);
+</script>
+</body>
+</html>

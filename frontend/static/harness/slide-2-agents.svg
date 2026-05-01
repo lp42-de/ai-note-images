@@ -1,0 +1,63 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f8f9fa; }
+      .box { fill: #e0e7ff; stroke: #4f46e5; stroke-width: 2; }
+      .agent { fill: #4f46e5; }
+      .arrow { stroke: #4f46e5; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .label { font-family: -apple-system, sans-serif; font-size: 16px; fill: #1a3a52; }
+      .title { font-family: -apple-system, sans-serif; font-size: 24px; font-weight: bold; fill: #1a3a52; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#4f46e5" />
+    </marker>
+  </defs>
+
+  <rect width="1200" height="600" class="bg"/>
+
+  <text x="600" y="50" text-anchor="middle" class="title">Agents: Solo Specialists</text>
+
+  <!-- Task X -->
+  <rect x="100" y="150" width="120" height="80" class="box" rx="8"/>
+  <text x="160" y="195" text-anchor="middle" class="label" font-weight="bold">Task X</text>
+
+  <!-- Arrow to Agent A -->
+  <path d="M 220 190 L 300 190" class="arrow"/>
+
+  <!-- Agent A -->
+  <circle cx="350" cy="190" r="40" class="agent"/>
+  <text x="350" y="200" text-anchor="middle" fill="white" font-weight="bold" font-size="14">Agent A</text>
+
+  <!-- Arrow to Result A -->
+  <path d="M 390 190 L 470 190" class="arrow"/>
+
+  <!-- Result A -->
+  <rect x="470" y="160" width="120" height="60" class="box" rx="8"/>
+  <text x="530" y="195" text-anchor="middle" class="label" font-weight="bold">Result A</text>
+
+  <!-- Task Y -->
+  <rect x="100" y="350" width="120" height="80" class="box" rx="8"/>
+  <text x="160" y="395" text-anchor="middle" class="label" font-weight="bold">Task Y</text>
+
+  <!-- Arrow to Agent B -->
+  <path d="M 220 390 L 300 390" class="arrow"/>
+
+  <!-- Agent B -->
+  <circle cx="350" cy="390" r="40" class="agent"/>
+  <text x="350" y="400" text-anchor="middle" fill="white" font-weight="bold" font-size="14">Agent B</text>
+
+  <!-- Arrow to Result B -->
+  <path d="M 390 390 L 470 390" class="arrow"/>
+
+  <!-- Result B -->
+  <rect x="470" y="360" width="120" height="60" class="box" rx="8"/>
+  <text x="530" y="395" text-anchor="middle" class="label" font-weight="bold">Result B</text>
+
+  <!-- Key info -->
+  <rect x="700" y="200" width="450" height="200" fill="none" stroke="#4f46e5" stroke-width="2" rx="8"/>
+  <text x="925" y="240" text-anchor="middle" class="label" font-weight="bold" font-size="18">Fast. Independent.</text>
+  <text x="925" y="275" text-anchor="middle" class="label" font-size="14">No coordination needed.</text>
+  <text x="925" y="310" text-anchor="middle" class="label" font-size="14">Agents don't talk to</text>
+  <text x="925" y="335" text-anchor="middle" class="label" font-size="14">each other.</text>
+  <text x="925" y="370" text-anchor="middle" class="label" font-size="14" fill="#d97706" font-weight="bold">Problem: What if they need to?</text>
+</svg>

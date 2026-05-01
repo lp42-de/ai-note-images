@@ -1,0 +1,233 @@
+{
+  "slug": "lime",
+  "title": { "en": "Lime: The Last Scooter Standing" },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "image": "/prep/img/lime-01-cover.webp",
+      "heading": { "en": "Lime" },
+      "subheading": { "en": "The Last Scooter Standing" },
+      "bridge": { "en": "The only micro-mobility operator that survived the shakeout — and learned to make money doing it." },
+      "stats": [
+        { "value": "2017", "label": { "en": "Founded" } },
+        { "value": "$810M", "label": { "en": "2024 Gross Bookings" } },
+        { "value": "250+", "label": { "en": "Cities" } },
+        { "value": "2026", "label": { "en": "IPO Target" } }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "image": "/prep/img/lime-02-thesis.webp",
+      "heading": { "en": "The Thesis" },
+      "quote": { "en": "Lime is the first micro-mobility operator to prove the unit economics work at global scale — and it now stands alone." },
+      "attribution": "Lime FY2024 results, April 2025",
+      "body": { "en": "When micro-mobility mania peaked in 2018, more than 200 operators competed for city permits. By 2024, Bird had filed for bankruptcy, Spin had changed hands three times before dissolving, and Lime had posted $686 million in net revenue with $140 million in adjusted EBITDA — free-cash-flow positive for the second consecutive year.\n\nThe thesis is not that scooters are cool. It is that Lime solved three problems every competitor failed at: hardware durability, regulatory relationship management, and the unit economics of field operations. Gen4 vehicles last three years instead of three months. Wayne Ting's team wins 90% of competitive city permits. Swappable battery packs cut field-labor cost per ride to fractions of what Bird ever achieved.\n\nThe result is a company that looks, by every metric that matters — revenue growth, EBITDA margin, fleet efficiency — like a scaled infrastructure business preparing for a public offering." }
+    },
+    {
+      "id": 3,
+      "type": "timeline",
+      "image": "/prep/img/lime-03-timeline.webp",
+      "heading": { "en": "How Lime Got Here" },
+      "subheading": { "en": "Seven years from a bike-share pilot to IPO candidacy" },
+      "items": [
+        { "year": "Jan 2017", "text": { "en": "Brad Bao and Toby Sun found Neutron Holdings (LimeBike) in San Francisco, raising $12M Series A." }, "color": "#2D6A4F" },
+        { "year": "Jul 2018", "text": { "en": "Series C at $1.1B valuation — Lime enters the scooter market, drops 'Bike' from the name." }, "color": "#2D6A4F" },
+        { "year": "Jan 2019", "text": { "en": "Series D at $2.4B peak valuation. 120+ cities. Competition with Bird, Spin, and dozens of copycats." }, "color": "#1B4332" },
+        { "year": "May 2020", "text": { "en": "COVID triggers a down-round. Uber leads $170M at $510M valuation — a 79% haircut. Wayne Ting named CEO." }, "color": "#B5451B" },
+        { "year": "Nov 2021", "text": { "en": "$523M convertible note raise. IPO telegraphed for 2022. Market turns before the S-1 is filed." }, "color": "#B5451B" },
+        { "year": "Dec 2023", "text": { "en": "Bird files Chapter 11. Lime announces its first full profitable year (FY2022 adj. EBITDA: $15M)." }, "color": "#2D6A4F" },
+        { "year": "2024", "text": { "en": "$686M revenue, $140M EBITDA, 200M+ rides. Goldman Sachs and JPMorgan engaged for 2026 IPO." }, "color": "#2D6A4F" }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "chart",
+      "image": "/prep/img/lime-04-market.webp",
+      "heading": { "en": "The Market Opportunity" },
+      "subheading": { "en": "McKinsey pegs the global micro-mobility value pool at $340B by 2030" },
+      "body": { "en": "The total addressable market spans private ownership, bike-share, and shared scooters — but the operator-served segment that Lime competes in is the fastest-growing slice. McKinsey's 2024 analysis identifies Europe ($140B) and China ($80B) as the largest pools, with North America at $35B and growing.\n\nThe shared scooter and e-bike sub-segment — Lime's actual market — is estimated at $2–10B today, scaling toward $50B+ by 2030 on a 12–15% CAGR. Industry consolidation has already begun: the number of meaningful global operators fell from roughly 200 in 2018 to fewer than 20 today.\n\nThe addressable market is not just rides. Municipal data contracts, transit integration fees, and corporate mobility programs represent an emerging second revenue stream that pure-play operators are only beginning to monetize." },
+      "metrics": [
+        { "value": "$340B", "label": { "en": "Global TAM by 2030 (McKinsey)" } },
+        { "value": "12–15%", "label": { "en": "Market CAGR consensus" } },
+        { "value": "$35B", "label": { "en": "North America pool by 2030" } },
+        { "value": "<20", "label": { "en": "Meaningful global operators (down from 200)" } }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "image": "/prep/img/lime-05-model.webp",
+      "heading": { "en": "How Lime Makes Money" },
+      "quote": { "en": "A $1.00 unlock and $0.15–$0.52 per minute. But the real leverage is in subscriptions and city contracts." },
+      "attribution": "Lime pricing schedule, 2025",
+      "body": { "en": "Three revenue streams feed Lime's P&L. The largest — per-ride fees — charges $1.00 to unlock a vehicle and $0.15 to $0.52 per minute depending on city. A median 12-minute urban trip generates roughly $3–4 in gross revenue before city fees and operating costs.\n\nThe second stream is LimePrime, a $5.99-per-month subscription that caps ride costs at $2.85 for trips under 20 minutes, with $0.28 per minute beyond that. Subscribers ride more frequently and churn less. Lime does not disclose subscriber counts, but the recurring revenue base is a meaningful stabilizer against weather and event seasonality.\n\nThe third stream is increasingly consequential: municipal contracts. Cities paying for guaranteed service coverage, transit agency integrations (GBFS feeds), and data-sharing agreements provide revenue that is decoupled from individual rides. Approximately 16.4% of Lime's revenue — roughly $0.18 per trip — flows back to city governments as permit fees and revenue share, a structural cost that is effectively a barrier to entry for smaller operators." }
+    },
+    {
+      "id": 6,
+      "type": "chart",
+      "image": "/prep/img/lime-06-scorecard.webp",
+      "heading": { "en": "FY2024 Scorecard" },
+      "subheading": { "en": "Six rides per second. Free cash flow positive. The numbers that matter." },
+      "body": { "en": "Lime's 2024 results, announced February 2025, represented the company's fourth consecutive year of revenue growth above 30% — a rate that most hardware-plus-operations businesses cannot sustain past year two. The EBITDA margin exceeded 20%, and free cash flow was positive for the second consecutive year, removing the existential concern that plagued every scooter company before it." },
+      "metrics": [
+        { "value": "$686M", "label": { "en": "Net Revenue (+32% YoY)" } },
+        { "value": "$810M", "label": { "en": "Gross Bookings (+31% YoY)" } },
+        { "value": "$140M", "label": { "en": "Adj. EBITDA (+49% YoY)" } },
+        { "value": "200M+", "label": { "en": "Rides in 2024 (+30% YoY)" } },
+        { "value": "270K+", "label": { "en": "Vehicles in fleet (+20% YoY)" } },
+        { "value": "24M+", "label": { "en": "Unique riders in 2024" } }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "chart",
+      "image": "/prep/img/lime-07-profitability.webp",
+      "heading": { "en": "The Profitability Arc" },
+      "subheading": { "en": "From $510M down-round in 2020 to sustained EBITDA three years later" },
+      "body": { "en": "Lime's financial trajectory since the COVID down-round is the core argument for a successful IPO. The company went from a 79% valuation haircut in May 2020 to its first EBITDA-positive quarter by November of that year — eight months of operational reinvention under new CEO Wayne Ting. FY2022 was the first full profitable year in micro-mobility history for any major operator." },
+      "metrics": [
+        { "value": "$466M", "label": { "en": "2022 Gross Bookings | $15M EBITDA" } },
+        { "value": "$616M", "label": { "en": "2023 Gross Bookings | $94M EBITDA" } },
+        { "value": "$810M", "label": { "en": "2024 Gross Bookings | $140M EBITDA" } }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "chart",
+      "image": "/prep/img/lime-08-funding.webp",
+      "heading": { "en": "The Funding History" },
+      "subheading": { "en": "$1.76B raised across 11 rounds — including a brutal 2020 down-round" },
+      "body": { "en": "Lime's cap table includes Alphabet/GV, Andreessen Horowitz, Uber (approximately 29% stake from the 2020 round), Bain Capital Ventures, Fidelity, GIC Singapore, IVP, Coatue, and Abu Dhabi Growth Fund. Uber's holding is strategic: its in-app Lime integration gives Lime distribution that no competitor can replicate organically." },
+      "metrics": [
+        { "value": "$12M", "label": { "en": "Series A — Mar 2017 | ~$50M val." } },
+        { "value": "$335M", "label": { "en": "Series C — Jul 2018 | $1.1B val. (unicorn)" } },
+        { "value": "$310M", "label": { "en": "Series D — Jan 2019 | $2.4B val. (peak)" } },
+        { "value": "$170M", "label": { "en": "Down Round — May 2020 | $510M val. (-79%)" } },
+        { "value": "$523M", "label": { "en": "Convertible Debt — Nov 2021" } }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "image": "/prep/img/lime-09-competitors.webp",
+      "heading": { "en": "A Competitor Graveyard" },
+      "quote": { "en": "Bird filed Chapter 11 in December 2023. Spin dissolved. Lime now has no material North American scooter rival." },
+      "attribution": "Bird Chapter 11 filing, December 2023",
+      "body": { "en": "The competitive landscape that terrified Lime investors in 2019 — Bird at a $2.3B SPAC valuation, Spin backed by Ford, a hundred startups flooding city streets — no longer exists in its prior form.\n\nBird went public via SPAC in November 2021 at $2.3B, was delisted in September 2023, and filed for Chapter 11 in December 2023. Third Lane Mobility acquired its assets for approximately $145M in a credit bid. Spin, acquired by Ford and later sold to TIER, ended up inside the Bird bankruptcy. Lyft's bike-share network — Citi Bike, Divvy, Capital Bikeshare — is under-invested and signals low strategic priority within Lyft's quarterly reporting.\n\nIn Europe, meaningful competition remains: Voi posted €133M in 2024 revenue and its first profitable year, while the merged Dott-TIER entity (now simply Dott) claims €250M in combined revenue and 400+ cities. Bolt operates 130+ European fleets as part of its ride-hailing super-app. But none of these competitors has Lime's combination of North American dominance, global scale, sustained profitability, and a Goldman Sachs-managed IPO pipeline." }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "image": "/prep/img/lime-10-economics.webp",
+      "heading": { "en": "The Unit Economics Unlock" },
+      "quote": { "en": "Gen1 scooters lasted months. Gen4 vehicles last three years. That is the entire profitability story." },
+      "attribution": "Lime hardware lifecycle analysis, 2024",
+      "body": { "en": "Micro-mobility's original sin was hardware. Bird and first-generation operators deployed cheap vehicles — $400–600 per unit — that were destroyed by weather, theft, and routine abuse within three to six months. The math never worked: a scooter generating $8–11 per day in revenue, depreciating in 150 days, cannot cover its capital cost before it becomes landfill.\n\nLime's Gen4 platform, developed in-house and manufactured at scale, costs approximately $1,000–1,200 per vehicle and targets a 2.5-to-3-year operational lifespan. The swappable battery is the operational lever: field crews swap packs in minutes without hauling vehicles back to warehouses, cutting labor cost per ride by 30–40% versus hub-and-spoke charging models.\n\nAt 270,000+ vehicles generating roughly $6.86 in net revenue per day (blended across all markets), the fleet produces approximately $1.85M per day in net revenue. Vehicle cost per day of life is under $1.50 at current depreciation schedules. Contribution margin on variable costs exceeds 80% at scale." }
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "image": "/prep/img/lime-11-operations.webp",
+      "heading": { "en": "How the Operations Work" },
+      "quote": { "en": "The Logistics Partner model replaced the gig-worker juicer. Small business operators now run the charging and deployment layer." },
+      "attribution": "Lime operations briefing, 2024",
+      "body": { "en": "Lime no longer relies on the 1099 gig-worker 'Juicer' model that Bird popularized — independent contractors picking up scooters at night and returning them charged in the morning. That model created inconsistent service coverage, regulatory liability, and unpredictable labor costs.\n\nThe replacement is the Logistics Partner model: small-business operators hold contracts with Lime to handle charging, deployment, retrieval, and light maintenance within defined zones. They hire their own teams, hold their own insurance, and are compensated per-task rather than per-vehicle. Lime retains control of the hardware, the software stack, and city relationships.\n\nGen4.1 scooter hardware adds enforcement muscle: 4G LTE connectivity, geofencing that updates in one second (90% faster than prior generations), remote lock capability, and Bluetooth-based parking compliance detection. Lime self-reports that fewer than 1% of US vehicles experience theft or vandalism in a given week — a number that, if accurate, reflects both the IoT enforcement layer and the shift away from gig-economy chaos." }
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "image": "/prep/img/lime-12-regulatory.webp",
+      "heading": { "en": "The Regulatory Fault Line" },
+      "quote": { "en": "Paris put 15,000 scooters on a boat in September 2023. Eighty-nine percent of voters said yes." },
+      "attribution": "Paris dockless scooter referendum, April 2023",
+      "body": { "en": "The existential risk in micro-mobility is not competition. It is a city vote.\n\nParis, one of Lime's largest European markets, held a referendum on dockless e-scooters in April 2023. On a 7.5% turnout, 89% of participating residents voted to ban them. By September 2023, all 15,000 scooters — Lime, Tier, and Dott combined — were off Paris streets. The city that pioneered the shared scooter in 2018 became its first major casualty.\n\nThe London front is different but equally live. A 2025 investigation found that 12% of 50 randomly tested Lime e-bikes failed safety checks. London hospital staff described Lime-related fractures as a daily occurrence. Litigation is active, and TfL has signaled heightened scrutiny of renewal conditions.\n\nAgainst these risks, Lime's permit win rate stands at 90% across competitive tender processes in 2024. The company's track record — equity zone requirements, data-sharing, parking compliance — is a genuine regulatory moat versus smaller or less-capitalized operators. But the moat is political, not structural, and political sentiment can shift." }
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "image": "/prep/img/lime-13-management.webp",
+      "heading": { "en": "Management" },
+      "quote": { "en": "Wayne Ting turned a 79% valuation collapse into four consecutive years of 30%+ revenue growth." },
+      "attribution": "Wayne Ting, CEO, Lime",
+      "body": { "en": "Wayne Ting assumed the CEO role in May 2020 at the lowest point in Lime's history: a down-round at $510M, a global pandemic grounding ride demand to near-zero, and a balance sheet that required immediate surgery. His trajectory before Lime — economic policy at the Obama White House, McKinsey, Bain Capital Ventures, and four years at Uber as Chief of Staff to CEO Dara Khosrowshahi and then as General Manager for Northern California — reflects an operator background, not a product one.\n\nThe restructuring Ting executed in 2020 — fleet reduction, Logistics Partner model rollout, Gen4 hardware acceleration, city relationship rebuilding — is the reason Lime's financials look the way they do today. Brad Bao, co-founder and former CEO, remains Chairman.\n\nUber's approximately 29% stake is both a distribution asset and a governance question. Lime's in-app presence within Uber positions it as the default scooter choice for Uber's 150M+ active platform users — an advantage that cost Lime its equity in the 2020 rescue round but has compounded in value ever since." }
+    },
+    {
+      "id": 14,
+      "type": "chart",
+      "image": "/prep/img/lime-14-bull.webp",
+      "heading": { "en": "Bull Case" },
+      "subheading": { "en": "Four reasons Lime could be worth multiples of its 2020 valuation" },
+      "body": { "en": "The bull case rests on a convergence of operational proof, competitive absence, and structural tailwinds that no other micro-mobility company has assembled simultaneously." },
+      "cards": [
+        {
+          "title": { "en": "Profitability That Compounds" },
+          "body": { "en": "Two consecutive FCF-positive years at 30%+ revenue growth. EBITDA margin above 20%. The financial profile justifies infrastructure, not transportation, comparables at IPO." }
+        },
+        {
+          "title": { "en": "North America Is Lime's Alone" },
+          "body": { "en": "Bird bankrupt. Spin dissolved. No credible North American scooter rival. Lime can grow revenue per city without fighting for market share." }
+        },
+        {
+          "title": { "en": "Uber Distribution Is Structural" },
+          "body": { "en": "Lime's in-app integration with Uber's 150M+ active users is a distribution moat no startup can replicate. The 2020 equity cost was steep; the 2025 payoff is material." }
+        },
+        {
+          "title": { "en": "Gen4 Hardware Changes the Math" },
+          "body": { "en": "3-year vehicle lifespan vs. 3-6 months for Gen1. Swappable batteries cut field-labor cost 30-40%. The entire profitability story is a hardware story — and competitors are a generation behind." }
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "chart",
+      "image": "/prep/img/lime-15-bear.webp",
+      "heading": { "en": "Bear Case" },
+      "subheading": { "en": "Four reasons the scooter story could still end badly" },
+      "body": { "en": "The bear case is not that Lime loses to competitors. It is that the category itself is more fragile than any single operator can control." },
+      "cards": [
+        {
+          "title": { "en": "Cities Can Vote It Out" },
+          "body": { "en": "Paris removed 15,000 scooters on a single referendum. Any major city can replicate this. Lime's permit moat is political, not structural — and public sentiment on sidewalk clutter is not permanently stable." }
+        },
+        {
+          "title": { "en": "No Switching Cost for Riders" },
+          "body": { "en": "The product is fungible. A rider switches to Voi or a city bike in 30 seconds. Lime's lock-in is purely geographic dominance and network density — both of which erode if a well-funded competitor enters." }
+        },
+        {
+          "title": { "en": "Robotaxis in the Last-Mile Lane" },
+          "body": { "en": "Waymo, Tesla Full Self-Driving, and a dozen robotaxi programs are targeting exactly the 1–3 mile urban trip that scooters serve. The 5–10 year window is Lime's runway; the 10-year view is contested." }
+        },
+        {
+          "title": { "en": "Safety Liability Is Unquantified" },
+          "body": { "en": "London's 2025 e-bike safety investigation found 12% of tested Lime bikes unsafe. Active litigation, regulatory scrutiny, and the reputational cost of injury headlines represent tail risk that does not appear in EBITDA." }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "summary",
+      "image": "/prep/img/lime-16-verdict.webp",
+      "heading": { "en": "The Verdict" },
+      "quote": { "en": "Lime is the only micro-mobility company that has earned the right to an IPO discussion. The question is what multiple a proven-profitable scooter operator deserves." },
+      "attribution": "AI Note Prep, April 2026",
+      "body": { "en": "Lime enters its 2026 IPO window with a profile that no prior micro-mobility company has assembled: two consecutive FCF-positive years, four consecutive years of 30%+ revenue growth, a dead competitor landscape in North America, and underwriters Goldman Sachs and JPMorgan managing the offering.\n\nThe key debate is valuation framing. At $810M in 2024 gross bookings and $140M in EBITDA, Lime at 10x EBITDA implies a $1.4B valuation — still below its 2019 peak of $2.4B. At 15x, it's $2.1B. At infrastructure or SaaS multiples reflecting recurring revenue growth, the number goes higher. The comp set is contested: is Lime a transportation company (low multiples) or a subscription-infrastructure platform (high multiples)?\n\nThe risks are real — Paris-style bans, the London safety litigation, the 5-10 year robotaxi horizon, and the absence of a switching cost. But the risks that killed Bird — hardware economics, burn rate, competitive intensity — have been solved. Lime is the last scooter standing, and that is worth something." },
+      "cards": [
+        {
+          "title": { "en": "Rating" },
+          "body": { "en": "Cautious Positive — Watch for IPO pricing range and S-1 unit economics disclosure." }
+        },
+        {
+          "title": { "en": "Key Debate" },
+          "body": { "en": "Transportation multiple (low) vs. infrastructure/subscription multiple (high). The S-1 framing will determine the answer." }
+        },
+        {
+          "title": { "en": "Catalysts" },
+          "body": { "en": "S-1 filing, 2025 full-year results, London safety resolution, major permit wins in 2026." }
+        }
+      ]
+    }
+  ]
+}

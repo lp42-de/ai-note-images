@@ -1,0 +1,220 @@
+{
+  "slug": "macbook-pricing-analysis",
+  "title": {
+    "en": "MacBook Pricing Analysis"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "MacBook Pricing Analysis"
+      },
+      "subheading": {
+        "en": "Why the M5 is discounted weeks after launch, Apple's pricing logic decoded, and a full time series of launch and resale prices across Air and Pro from 2018 through 2026."
+      },
+      "stats": [
+        {
+          "value": "$150",
+          "label": { "en": "M5 Air discount within 5 weeks of launch — fastest ever" },
+          "color": "#dc2626"
+        },
+        {
+          "value": "9%",
+          "label": { "en": "YoY Mac shipment growth in Q1 2026 (6.2M units)" },
+          "color": "#059669"
+        },
+        {
+          "value": "8 yrs",
+          "label": { "en": "Of pricing data analyzed: Intel era through M5 (2018-2026)" },
+          "color": "#1e3a8a"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "chart",
+      "heading": {
+        "en": "M5 Discount Timeline: Fastest in Apple Silicon History"
+      },
+      "image": "/consumer/img/discount-speed.webp",
+      "body": {
+        "en": "The M5 MacBook Air launched in early March 2026. Within one week, Amazon listed $50 off nearly the entire M5 lineup. By March 17, the 1TB M5 MacBook Pro hit an all-time low of $1,499. By March 29, Amazon offered up to $200 off M5 Pro/Max MacBook Pro models. By April 10 — roughly five weeks after launch — the 13-inch M5 MacBook Air dropped to $949, a $150 discount and record low.\n\nThis is meaningfully faster than prior generations. The M4 MacBook Air (March 2025) took roughly two to three months to see $100+ discounts. The M3 followed a similar cadence. The M2 Air saw its first meaningful Amazon discount ($50-100 off) within about one month. The M1 Air took two to three months for $50-100 discounts to materialize.\n\nThe acceleration is clear: each generation sees discounts arrive sooner and deeper. The M5 set a new record by reaching $150 off in just five weeks — territory that previously took seasonal sales events like Black Friday or Prime Day."
+      }
+    },
+    {
+      "id": 3,
+      "type": "chart",
+      "heading": {
+        "en": "M5 Discount Amounts (April 2026)"
+      },
+      "body": {
+        "en": "Current retailer discounts on M5 MacBooks, primarily on Amazon. Apple Store prices remain at full MSRP. These discounts represent the state as of early April 2026, roughly five to six weeks after the Air launch and four to five months after the Pro launch."
+      },
+      "metrics": [
+        {
+          "value": "$949",
+          "label": { "en": "Air 13\" — $150 off (14%)" }
+        },
+        {
+          "value": "$1,150",
+          "label": { "en": "Air 15\" — $149 off (11%)" }
+        },
+        {
+          "value": "$1,499",
+          "label": { "en": "Pro 14\" M5 — $200 off (12%)" }
+        },
+        {
+          "value": "$2,899",
+          "label": { "en": "Pro 16\" M5 Pro — $200 off (6%)" }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Six Reasons the M5 Is Discounted So Fast"
+      },
+      "body": {
+        "en": "First, Apple executed a stealth price increase. MSRPs rose $100-200 across the board while base storage doubled (Air: $999/256GB to $1,099/512GB). Retailers can now cut $150 and land near old effective prices, while Apple's wholesale margin is preserved.\n\nSecond, tariff uncertainty. With 2026 tariff concerns affecting electronics, retailers are front-running potential cost increases by moving inventory fast. IDC noted Q1 2026 PC market growth was \"fueled by concerns over rising component costs.\"\n\nThird, an upcoming MacBook Pro redesign with M6 Pro/Max chips — the first new chassis since 2021. Awareness of a pending redesign softens demand for the current form factor.\n\nFourth, the incoming MacBook Neo. Apple is developing a budget MacBook powered by the A18 Pro chip, expected well under $1,000 with a 12.9-inch screen. This repositions the Air as mid-tier rather than entry-level, putting downward pressure on Air pricing.\n\nFifth, memory supply tension. Suppliers favor more lucrative AI data center contracts over consumer hardware, incentivizing faster sell-through of existing inventory.\n\nSixth, Apple's packed 2026 product roadmap — over 20 new products planned. Clearing M5 inventory early supports this cadence. Despite aggressive discounting, Q1 2026 Mac shipments hit 6.2 million units, up 9% year-over-year, outpacing overall PC market growth of 2.5%."
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Apple's Pricing Philosophy"
+      },
+      "body": {
+        "en": "Apple employs a Good/Better/Best tiering strategy across the MacBook lineup. The MacBook Air 13-inch ($1,099) serves as the accessible entry point driving volume. The Air 15-inch and Pro 14-inch base ($1,299-$1,599) occupy the mid-tier. The Pro 14/16-inch with Pro/Max/Ultra chips ($1,999-$3,499+) serve the professional tier.\n\nApple prices on perceived value, not cost-plus. M-series chips likely cost Apple significantly less than Intel processors, yet Apple maintained or raised prices — capturing the performance improvement as margin rather than passing savings to consumers.\n\nThe real margin engine is upgrades. RAM and storage upgrades carry estimated 60-80% gross margins. The base model is priced to attract; the configurator is priced to extract. Average selling price consistently exceeds the base price by a wide margin.\n\nApple uses retailer discounts as a shadow pricing tier. Amazon provides $50-200 discounts while Apple.com stays at full MSRP. This serves price-sensitive buyers without degrading Apple's premium brand positioning. The pattern is predictable: months 0-1 full price, months 2-4 see $50-100 off, months 5-8 see $100-150 off, and months 9-12+ see $150-250 off as new model rumors emerge.\n\nInflation-adjusted, MacBooks are cheaper than ever. $999 in 2017 equals roughly $1,200 in 2025 dollars. The M4 Air at $1,099 represents a real-terms price decline."
+      }
+    },
+    {
+      "id": 6,
+      "type": "chart",
+      "heading": {
+        "en": "Launch Prices: All Models (2018-2026)"
+      },
+      "image": "/consumer/img/all-models-launch-prices.webp",
+      "body": {
+        "en": "Four distinct pricing bands have emerged across the Apple Silicon era. The Air 13-inch oscillates between $999 and $1,199. The Air 15-inch holds flat at $1,299 since its 2023 debut. The Pro 14-inch (Pro chip) held at $1,999 for four generations before the M5 Pro bumped it to $2,199. The Pro 16-inch has been locked at $2,499 across all Apple Silicon generations — the most price-stable MacBook in the lineup."
+      }
+    },
+    {
+      "id": 7,
+      "type": "chart",
+      "heading": {
+        "en": "Launch Prices: MacBook Air 13-inch"
+      },
+      "image": "/consumer/img/air13-launch-prices.webp",
+      "body": {
+        "en": "The Air 13-inch has oscillated between $999 and $1,199. Apple used the M1 transition (2020) to aggressively cut from $1,199 to $999, then raised back to $1,199 with the M2 redesign (2022), before settling at $1,099 from M3 onward. The M5 held at $1,099 but doubled base storage to 512GB. Base RAM doubled from 8GB to 16GB with M4 (2025) at no price increase — the single largest spec-per-dollar improvement in the series."
+      }
+    },
+    {
+      "id": 8,
+      "type": "chart",
+      "heading": {
+        "en": "Launch Prices: MacBook Pro 14-inch"
+      },
+      "image": "/consumer/img/pro14-launch-prices.webp",
+      "body": {
+        "en": "The 13-inch Pro was replaced by the 14-inch with the October 2021 redesign. Two pricing tiers emerged: the Pro chip tier held flat at $1,999 from M1 Pro through M4 Pro before the M5 Pro raised it to $2,199 (offset by doubled storage). October 2023 introduced a $1,599 base-chip tier, making the 14-inch accessible at a lower price for the first time.\n\nIntel-era reference: the 13-inch MacBook Pro with Touch Bar (4-port) was $1,799 from 2018-2020. The M1 dropped the entry 13-inch to $1,299."
+      }
+    },
+    {
+      "id": 9,
+      "type": "chart",
+      "heading": {
+        "en": "Launch Prices: MacBook Pro 16-inch"
+      },
+      "image": "/consumer/img/pro16-launch-prices.webp",
+      "body": {
+        "en": "The 16-inch is the most price-stable MacBook at $2,499 across four generations of Apple Silicon. No base-chip (non-Pro) option has ever been offered for the 16-inch. The only price movement was a $100 increase from the Intel era ($2,399) to M1 Pro ($2,499), justified by the new chassis, mini-LED display, and port restoration."
+      }
+    },
+    {
+      "id": 10,
+      "type": "chart",
+      "heading": {
+        "en": "Resale Value Retention: Air vs Pro"
+      },
+      "image": "/consumer/img/resale-retention.webp",
+      "body": {
+        "en": "Pro models consistently retain 5-10 percentage points more value than Air models at every time interval. The 16-inch holds 1-3% better than the 14-inch — modest but consistent. The M1 generation held value best because the ARM transition created exceptional demand. Rule of thumb: ~25% loss in year 1, ~15% in year 2, ~10% in year 3.\n\nIntel Macs fell off a cliff after M1 launched — dropping to 25-30% of original MSRP regardless of age, hitting a depreciation floor by 2023-2024."
+      }
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "heading": {
+        "en": "Resale Time Series: Detailed Estimates"
+      },
+      "body": {
+        "en": "MacBook Air 13-inch (base config): The M1 ($999 MSRP) traded at ~$750 after 1 year, ~$600 after 2, ~$475 after 3. The M2 ($1,199 MSRP) tracked slightly worse in percentage terms — ~$850 at 1 year (71%), ~$680 at 2 years (57%) — partly because Apple kept selling the M1 Air at $999, depressing M2 resale. The M3 ($1,099 MSRP) held at ~$825 after 1 year (75%).\n\nMacBook Pro 14-inch (Pro chip config): The M1 Pro ($1,999 MSRP) held exceptionally — ~$1,600 at 1 year (80%), ~$1,300 at 2 years (65%), ~$1,050 at 3 years (53%). It was the return of MagSafe, HDMI, SD slot, and the new chassis, driving very high demand. The M2 Pro saw slightly faster depreciation because the M3 Pro followed only ~10 months later, flooding the resale market.\n\nMacBook Pro 16-inch (Pro chip): The M1 Pro 16-inch ($2,499) held best of all at ~$2,050 after 1 year (82%), ~$1,700 at 2 years (68%), ~$1,375 at 3 years (55%). The Max chip models ($3,499 MSRP) retained 80-83% at 1 year.\n\nHigher storage and RAM configurations retain slightly better percentages. However, maxed-out configs ($6,000+) lose disproportionately — retaining only 50-55% at 2 years because the upgrade premium collapses on resale. Apple Trade-In values run 15-25% below private-party resale (Swappa, eBay)."
+      }
+    },
+    {
+      "id": 12,
+      "type": "chart",
+      "heading": {
+        "en": "Air vs Pro Pricing Gap Evolution"
+      },
+      "image": "/consumer/img/air-pro-gap.webp",
+      "body": {
+        "en": "The Air-to-Pro gap has widened deliberately over the Apple Silicon era. In the Intel era (2018-2020), the gap between Air ($999-$1,199) and Pro 13-inch ($1,299-$1,799) was $300-$600, but the differentiation was muddled — buyers regularly asked which one was worth it.\n\nThe M1 era (2020-2021) produced the narrowest useful gap: $999 Air vs $1,299 Pro 13-inch, only $300 apart with nearly identical performance. The only real difference was a fan for sustained loads.\n\nFrom M2 onward, Apple restructured the lineup. The Air ($1,099-$1,299) now competes against the 14-inch Pro starting at $1,599 (with genuinely different Pro chip). The $500 gap comes with clear differentiation: ProMotion display, better sustained performance, more ports, better speakers. With the M5, the gap widened further to $600 as the Pro base moved to $1,699.\n\nThis is intentional. Apple learned that a narrow gap with unclear differentiation caused cannibalization and buyer's remorse. The current structure pushes each product into a well-defined lane."
+      }
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "heading": {
+        "en": "Size Premium: 13/14 vs 15/16 Inch"
+      },
+      "body": {
+        "en": "The size premium on the Pro line is substantial and has remained stable. The 16-inch Pro base ($2,499) commands a $900 premium over the 14-inch base ($1,599) in the M4 generation — a 56% increase. Critically, this premium bundles a chip tier upgrade: the 16-inch base ships with the Pro chip, while the 14-inch base starts with the standard M-series chip. Apple uses this bundling to justify the large price jump and push average selling price higher.\n\nThe Air size premium is much simpler: $200 (18%) for the 15-inch ($1,299) over the 13-inch ($1,099). This is purely a screen real estate upgrade with no chip or port differentiation.\n\nIn the Intel era, the size premium was even larger: the 2019 Intel MacBook Pro 16-inch ($2,399) was 85% more expensive than the 13-inch ($1,299). The Apple Silicon era narrowed this gap by raising the smaller model's floor.\n\nOn resale, the 16-inch holds about 1-3 percentage points better than the 14-inch — modest but consistent. In dollar terms the gap is more visible: a 16-inch M1 Pro at three years still fetches ~$300 more than the 14-inch equivalent."
+      },
+      "stats": [
+        {
+          "value": "$200",
+          "label": { "en": "Air size premium (18%)" },
+          "color": "#2563eb"
+        },
+        {
+          "value": "$900",
+          "label": { "en": "Pro size premium (56%)" },
+          "color": "#7c3aed"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "summary",
+      "heading": {
+        "en": "Analyst Outlook and Key Takeaways"
+      },
+      "body": {
+        "en": "Analyst consensus points to flat nominal pricing for the foreseeable future. Morgan Stanley notes Mac average selling price has actually risen over time through configuration upgrades, even as base prices hold steady. Ming-Chi Kuo suggests Apple may introduce a lower-cost MacBook if ARM-based Windows competition intensifies. Mark Gurman reports Apple has considered a sub-$1,000 MacBook multiple times without committing.\n\nThe MacBook Neo (A18 Pro chip, ~$999, 12.9-inch screen) represents the biggest structural shift. If it ships, the Air becomes a mid-tier product for the first time — a repositioning that could put additional downward pressure on Air resale values.\n\nThe M6 Pro/Max MacBook Pro redesign (first new chassis since 2021) is the other key catalyst. Based on the 2021 precedent, a chassis redesign can justify a price bump and dramatically accelerates depreciation of the outgoing design.\n\nFor buyers: the M5 at current retailer discounts ($949 Air, $1,499 Pro 14-inch) represents strong value. Discounts should deepen to $200+ during Black Friday and Prime Day 2026. The risk is that the M6 redesign or MacBook Neo announcement could trigger faster-than-normal resale depreciation on M5 models."
+      },
+      "stats": [
+        {
+          "value": "$1,099",
+          "label": { "en": "Air base — likely holds through M6" },
+          "color": "#059669"
+        },
+        {
+          "value": "$2,499",
+          "label": { "en": "Pro 16\" — flat across 4 gens" },
+          "color": "#1e3a8a"
+        },
+        {
+          "value": "<$1K",
+          "label": { "en": "MacBook Neo — redefines entry tier" },
+          "color": "#dc2626"
+        }
+      ]
+    }
+  ]
+}

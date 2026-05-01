@@ -1,0 +1,172 @@
+{
+  "slug": "needs-vs-wants-showdown",
+  "title": {
+    "en": "Needs vs. Wants Showdown"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Needs vs. Wants Showdown"
+      },
+      "subheading": {
+        "en": "That thing you \"need\"? Let's run it through the 48-hour test."
+      },
+      "bridge": {
+        "en": "Let's start with some uncomfortable honesty..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#f0fdf4'/><g transform='translate(170,90)'><rect x='-70' y='-45' width='65' height='65' rx='10' fill='#16a34a' opacity='0.12' stroke='#16a34a' stroke-width='1.5'/><text x='-37' y='-10' text-anchor='middle' font-size='9' fill='#16a34a' font-family='sans-serif' font-weight='700'>NEED</text><text x='-37' y='6' text-anchor='middle' font-size='7' fill='#16a34a' font-family='sans-serif' opacity='0.6'>survival</text><rect x='5' y='-45' width='65' height='65' rx='10' fill='#16a34a' opacity='0.06' stroke='#16a34a' stroke-width='1.5' stroke-dasharray='4,3'/><text x='37' y='-10' text-anchor='middle' font-size='9' fill='#16a34a' font-family='sans-serif' font-weight='700'>WANT</text><text x='37' y='6' text-anchor='middle' font-size='7' fill='#16a34a' font-family='sans-serif' opacity='0.6'>desire</text><text y='45' text-anchor='middle' font-size='18' fill='#16a34a' opacity='0.3'>VS</text></g><g fill='#16a34a' opacity='0.15'><circle cx='50' cy='45' r='3'/><circle cx='290' cy='50' r='3'/><circle cx='55' cy='190' r='2.5'/><circle cx='285' cy='185' r='2.5'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Your Brain Is Lying to You"
+      },
+      "body": {
+        "en": "That feeling when you see something and think 'I NEED this'? That's not need. That's dopamine -- the brain chemical that makes wanting feel like an emergency.\n\nYour brain doesn't distinguish between 'I need water to survive' and 'I need those sneakers RIGHT NOW.' It fires the same urgency signal for both. Marketers know this. That's why sales have countdown timers. That's why limited editions exist. They're hijacking your dopamine system to make a want feel like a need.\n\nThe first step to winning the needs vs. wants game: recognize when your brain is playing tricks on you."
+      },
+      "bridge": {
+        "en": "So what actually counts as a need? Let's define the terms..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR BRAIN ON SHOPPING</text><g transform='translate(170,90)'><circle r='45' fill='#16a34a' opacity='0.06'/><circle r='30' fill='#16a34a' opacity='0.08'/><text y='-8' text-anchor='middle' font-size='9' fill='#16a34a' font-family='sans-serif' font-weight='700'>DOPAMINE</text><text y='8' text-anchor='middle' font-size='8' fill='#374151' font-family='sans-serif'>\"I NEED this!\"</text><text y='22' text-anchor='middle' font-size='7' fill='#6b7280' font-family='sans-serif' font-style='italic'>(no you don't)</text></g><g transform='translate(50,150)'><rect width='240' height='35' rx='6' fill='#16a34a' opacity='0.08'/><text x='120' y='14' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>Countdown timers. Limited editions. Flash sales.</text><text x='120' y='28' text-anchor='middle' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='600'>All designed to hijack your urgency signal.</text></g><text x='170' y='210' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Step one: notice when your brain is playing tricks.</text></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Needs vs. Wants: The Real Definitions"
+      },
+      "body": {
+        "en": "A need is something required for survival or basic wellbeing: food, shelter, clothing, transportation to school or work, basic hygiene, healthcare. Without it, your life or health is genuinely at risk.\n\nA want is something that makes life more enjoyable but you can live without: the brand-name version, eating out instead of cooking, the latest phone when your current one works, streaming subscriptions, concert tickets.\n\nHere's the key: there's no shame in wanting things. Wants are great. The problem is when you confuse them with needs -- because that's when spending spirals out of control."
+      },
+      "bridge": {
+        "en": "But some things aren't so clear-cut..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE REAL DEFINITIONS</text><g transform='translate(40,42)'><rect width='125' height='100' rx='8' fill='#16a34a' opacity='0.1'/><text x='62' y='20' text-anchor='middle' fill='#16a34a' font-size='9' font-family='sans-serif' font-weight='700'>NEEDS</text><line x1='15' y1='28' x2='110' y2='28' stroke='#16a34a' stroke-width='0.5' opacity='0.3'/><g fill='#374151' font-size='7.5' font-family='sans-serif'><text x='15' y='44'>Food</text><text x='15' y='58'>Shelter</text><text x='15' y='72'>Basic clothing</text><text x='15' y='86'>Healthcare</text></g></g><g transform='translate(175,42)'><rect width='125' height='100' rx='8' fill='#16a34a' opacity='0.05'/><text x='62' y='20' text-anchor='middle' fill='#16a34a' font-size='9' font-family='sans-serif' font-weight='700'>WANTS</text><line x1='15' y1='28' x2='110' y2='28' stroke='#16a34a' stroke-width='0.5' opacity='0.3'/><g fill='#374151' font-size='7.5' font-family='sans-serif'><text x='15' y='44'>Brand-name version</text><text x='15' y='58'>Eating out</text><text x='15' y='72'>Latest phone</text><text x='15' y='86'>Subscriptions</text></g></g><g transform='translate(50,155)'><rect width='240' height='35' rx='6' fill='#16a34a' opacity='0.06'/><text x='120' y='14' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>No shame in wanting things.</text><text x='120' y='28' text-anchor='middle' fill='#16a34a' font-size='8.5' font-family='sans-serif' font-weight='600'>The problem is confusing them with needs.</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Gray Zone: Context Matters"
+      },
+      "body": {
+        "en": "Is a phone a need or a want? It depends. A basic phone for safety and communication? Need. The latest iPhone with the best camera? Want.\n\nIs WiFi a need? If you need it for school assignments, yes. If you're streaming Netflix for 6 hours, that's a want. Is a car a need? Depends on where you live and whether there's public transit.\n\nThe gray zone is where most spending happens -- and where most people get tricked. The hack: ask yourself 'what's the cheapest version that solves the actual need?' Everything above that price is the want portion. A $20 backpack solves the need. The $120 brand-name version? $20 need, $100 want."
+      },
+      "bridge": {
+        "en": "And there's one force that pushes more wants into the 'need' column than anything else..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE GRAY ZONE</text><g transform='translate(50,42)'><rect width='240' height='35' rx='6' fill='#16a34a' opacity='0.12'/><text x='10' y='14' fill='#16a34a' font-size='7' font-family='sans-serif' font-weight='700'>NEED</text><text x='230' y='14' fill='#16a34a' font-size='7' font-family='sans-serif' font-weight='700' text-anchor='end'>WANT</text><rect x='70' y='20' width='100' height='10' rx='5' fill='#16a34a' opacity='0.2'/><text x='120' y='28' text-anchor='middle' fill='#16a34a' font-size='6' font-family='sans-serif'>gray zone</text></g><g transform='translate(50,90)'><g><rect width='115' height='30' rx='5' fill='#16a34a' opacity='0.06'/><text x='10' y='12' fill='#374151' font-size='7' font-family='sans-serif'>Basic phone</text><text x='10' y='24' fill='#16a34a' font-size='7' font-family='sans-serif' font-weight='600'>NEED</text></g><g transform='translate(125,0)'><rect width='115' height='30' rx='5' fill='#16a34a' opacity='0.06'/><text x='10' y='12' fill='#374151' font-size='7' font-family='sans-serif'>Latest iPhone</text><text x='10' y='24' fill='#16a34a' font-size='7' font-family='sans-serif' font-weight='600'>WANT</text></g><g transform='translate(0,38)'><rect width='115' height='30' rx='5' fill='#16a34a' opacity='0.06'/><text x='10' y='12' fill='#374151' font-size='7' font-family='sans-serif'>WiFi for homework</text><text x='10' y='24' fill='#16a34a' font-size='7' font-family='sans-serif' font-weight='600'>NEED</text></g><g transform='translate(125,38)'><rect width='115' height='30' rx='5' fill='#16a34a' opacity='0.06'/><text x='10' y='12' fill='#374151' font-size='7' font-family='sans-serif'>6hrs Netflix</text><text x='10' y='24' fill='#16a34a' font-size='7' font-family='sans-serif' font-weight='600'>WANT</text></g></g><g transform='translate(50,172)'><rect width='240' height='28' rx='6' fill='#16a34a' opacity='0.08'/><text x='120' y='18' text-anchor='middle' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='600'>$20 backpack = need. Extra $100 for the brand = want.</text></g><text x='170' y='218' fill='#6b7280' font-size='7.5' text-anchor='middle' font-family='sans-serif'>\"What's the cheapest version that solves the actual need?\"</text></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Peer Pressure Spending"
+      },
+      "body": {
+        "en": "'Everyone has one.' 'You're the only one without it.' 'Don't you want to fit in?'\n\nPeer pressure turns wants into fake needs faster than any ad campaign. When everyone around you has the latest shoes, your brain starts treating them like oxygen -- like you literally can't survive without them.\n\nBut here's the math nobody does: if you spend $200 to impress people who won't remember your shoes in two weeks, you just traded real money for temporary approval. That's the worst trade in history. The people who actually matter to you don't care what brand you're wearing. And the ones who do? Those aren't your people."
+      },
+      "bridge": {
+        "en": "And peer pressure has a new, more powerful delivery system..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>PEER PRESSURE SPENDING</text><g transform='translate(170,85)'><circle r='25' fill='#16a34a' opacity='0.08'/><text y='4' text-anchor='middle' font-size='8' fill='#16a34a' font-family='sans-serif' font-weight='600'>YOU</text><g fill='#374151' font-size='7' font-family='sans-serif' opacity='0.5'><text x='-60' y='-30' text-anchor='middle'>\"Everyone has one\"</text><text x='65' y='-25' text-anchor='middle'>\"You need it\"</text><text x='-55' y='35' text-anchor='middle'>\"Don't be weird\"</text><text x='60' y='40' text-anchor='middle'>\"Just get it\"</text></g><g stroke='#16a34a' stroke-width='1' opacity='0.2'><line x1='-30' y1='-20' x2='-25' y2='-15'/><line x1='35' y1='-15' x2='25' y2='-10'/><line x1='-28' y1='22' x2='-22' y2='17'/><line x1='32' y1='25' x2='25' y2='18'/></g></g><g transform='translate(45,135)'><rect width='250' height='45' rx='8' fill='#16a34a' opacity='0.06'/><text x='125' y='17' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>$200 for shoes they won't remember in 2 weeks?</text><text x='125' y='35' text-anchor='middle' fill='#16a34a' font-size='8.5' font-family='sans-serif' font-weight='600'>Real money for temporary approval = worst trade ever.</text></g><text x='170' y='207' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>People who matter don't care what brand you wear.</text></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Social Media: The Want Generator"
+      },
+      "body": {
+        "en": "Your feed isn't showing you products. It's showing you a lifestyle -- and making you feel like you're missing out without it.\n\nThat influencer's 'morning routine' with the $40 water bottle, the $80 skincare, the $200 outfit? That's an ad. The 'haul' video? Ad. The 'things I can't live without'? Ad. They're getting paid or getting free stuff to make you feel like you need what they have.\n\nSocial media has turned every scroll into a shopping trigger. The algorithm literally learns what makes you want to buy and shows you more of it. You're not browsing -- you're being sold to. Every single scroll."
+      },
+      "bridge": {
+        "en": "So how do you fight back against all of this? One simple rule..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR FEED IS A STORE</text><g transform='translate(120,42)'><rect width='100' height='120' rx='12' fill='#16a34a' opacity='0.06' stroke='#16a34a' stroke-width='1'/><rect x='8' y='8' width='84' height='55' rx='4' fill='#16a34a' opacity='0.08'/><text x='50' y='30' text-anchor='middle' fill='#16a34a' font-size='7' font-family='sans-serif'>\"Morning routine\"</text><text x='50' y='45' text-anchor='middle' fill='#16a34a' font-size='6' font-family='sans-serif' opacity='0.6'>$40 + $80 + $200</text><rect x='8' y='68' width='84' height='20' rx='3' fill='#16a34a' opacity='0.1'/><text x='50' y='82' text-anchor='middle' fill='#16a34a' font-size='7' font-family='sans-serif' font-weight='600'>It's an ad.</text><rect x='8' y='93' width='84' height='20' rx='3' fill='#16a34a' opacity='0.1'/><text x='50' y='107' text-anchor='middle' fill='#16a34a' font-size='7' font-family='sans-serif' font-weight='600'>That's also an ad.</text></g><g transform='translate(45,175)'><rect width='250' height='28' rx='6' fill='#16a34a' opacity='0.08'/><text x='125' y='18' text-anchor='middle' fill='#16a34a' font-size='8.5' font-family='sans-serif' font-weight='600'>You're not browsing. You're being sold to.</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The 48-Hour Rule"
+      },
+      "body": {
+        "en": "This one rule will save you more money than any budget app: wait 48 hours before buying anything non-essential.\n\nSee something you 'need'? Don't buy it. Screenshot it. Close the tab. Walk away. Set a reminder for 48 hours later. If you still want it after two days, maybe it's real. If you forgot about it? That was dopamine talking, not you.\n\nStudies show that the urge to impulse buy drops by over 50% after just 24 hours. By 48 hours, most people can't even remember what they wanted. That's how fake the 'need' was. The 48-hour rule turns impulse into intention."
+      },
+      "bridge": {
+        "en": "And when you do decide to buy, there's a calculation that changes everything..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE 48-HOUR RULE</text><g transform='translate(50,42)'><g><rect width='55' height='50' rx='8' fill='#16a34a' opacity='0.1'/><text x='27' y='20' text-anchor='middle' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700'>SEE IT</text><text x='27' y='36' text-anchor='middle' fill='#374151' font-size='7' font-family='sans-serif'>\"I need this!\"</text></g><text x='70' y='30' fill='#16a34a' font-size='12'>&#x2192;</text><g transform='translate(80,0)'><rect width='55' height='50' rx='8' fill='#16a34a' opacity='0.1'/><text x='27' y='20' text-anchor='middle' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700'>WAIT</text><text x='27' y='36' text-anchor='middle' fill='#374151' font-size='7' font-family='sans-serif'>48 hours</text></g><text x='150' y='30' fill='#16a34a' font-size='12'>&#x2192;</text><g transform='translate(160,0)'><rect width='75' height='50' rx='8' fill='#16a34a' opacity='0.1'/><text x='37' y='20' text-anchor='middle' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700'>DECIDE</text><text x='37' y='36' text-anchor='middle' fill='#374151' font-size='7' font-family='sans-serif'>Still want it?</text></g></g><g transform='translate(50,108)'><rect width='240' height='55' rx='8' fill='#16a34a' opacity='0.06'/><text x='120' y='18' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>After 24 hours: impulse drops 50%</text><text x='120' y='34' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>After 48 hours: most people forget entirely</text><text x='120' y='48' text-anchor='middle' fill='#16a34a' font-size='8.5' font-family='sans-serif' font-weight='600'>That's how fake the \"need\" was.</text></g><text x='170' y='195' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Impulse &#x2192; Intention. That's the upgrade.</text></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Cost-Per-Use Calculation"
+      },
+      "body": {
+        "en": "Here's a math trick that will change how you see every purchase.\n\nA $200 jacket you wear 100 times = $2 per wear. A $50 jacket you wear 3 times and forget about = $17 per wear. The 'expensive' jacket was actually cheaper.\n\nThis is cost-per-use, and it flips everything. Those $150 boots you'll wear every day for 2 years? $0.21 per wear -- amazing deal. Those $30 trendy shoes you'll wear twice? $15 per wear -- terrible deal.\n\nBefore you buy, ask: how many times will I actually use this? Divide the price by that number. Suddenly 'cheap' impulse buys look expensive, and quality investments look smart."
+      },
+      "bridge": {
+        "en": "One more tool for your toolkit -- a 3-question checkout that takes 10 seconds..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>COST PER USE</text><g transform='translate(40,42)'><rect width='125' height='80' rx='8' fill='#16a34a' opacity='0.08'/><text x='62' y='18' text-anchor='middle' fill='#16a34a' font-size='8' font-family='sans-serif' font-weight='700'>$200 JACKET</text><text x='62' y='34' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>Worn 100 times</text><line x1='20' y1='42' x2='105' y2='42' stroke='#16a34a' stroke-width='0.5' opacity='0.3'/><text x='62' y='58' text-anchor='middle' fill='#16a34a' font-size='14' font-family='sans-serif' font-weight='700'>$2/wear</text><text x='62' y='72' text-anchor='middle' fill='#16a34a' font-size='7' font-family='sans-serif'>GREAT DEAL</text></g><g transform='translate(175,42)'><rect width='125' height='80' rx='8' fill='#dc2626' opacity='0.06'/><text x='62' y='18' text-anchor='middle' fill='#dc2626' font-size='8' font-family='sans-serif' font-weight='700'>$50 JACKET</text><text x='62' y='34' text-anchor='middle' fill='#374151' font-size='8' font-family='sans-serif'>Worn 3 times</text><line x1='20' y1='42' x2='105' y2='42' stroke='#dc2626' stroke-width='0.5' opacity='0.3'/><text x='62' y='58' text-anchor='middle' fill='#dc2626' font-size='14' font-family='sans-serif' font-weight='700'>$17/wear</text><text x='62' y='72' text-anchor='middle' fill='#dc2626' font-size='7' font-family='sans-serif'>TERRIBLE DEAL</text></g><g transform='translate(50,140)'><rect width='240' height='40' rx='6' fill='#16a34a' opacity='0.06'/><text x='120' y='16' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>Price &#xF7; times you'll use it = real cost</text><text x='120' y='32' text-anchor='middle' fill='#16a34a' font-size='8.5' font-family='sans-serif' font-weight='600'>\"Cheap\" impulse buys are secretly expensive.</text></g><text x='170' y='207' fill='#6b7280' font-size='7.5' text-anchor='middle' font-family='sans-serif'>How many times will you actually use it?</text></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The 3-Question Checkout"
+      },
+      "body": {
+        "en": "Before anything goes in your cart, run it through three questions. Takes 10 seconds.\n\n1. Do I need it? Not 'do I want it' -- do I actually need it for survival or basic function? If no, that's fine. Just be honest that it's a want.\n\n2. Can I afford it? Not 'is there money in my account' -- can I buy this AND still cover my needs and savings? If buying it means skipping lunch next week, you can't afford it.\n\n3. Will I use it in 30 days? If you can't picture yourself using it within a month, it's going to collect dust. Save your money for something you'll actually use.\n\nThree yeses = buy with confidence. Anything else = walk away."
+      },
+      "bridge": {
+        "en": "Now let's make this a habit you actually stick with..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>3-QUESTION CHECKOUT</text><g transform='translate(55,42)'><rect width='230' height='45' rx='8' fill='#16a34a' opacity='0.08'/><circle cx='22' cy='22' r='12' fill='#16a34a' opacity='0.15'/><text x='22' y='27' text-anchor='middle' fill='#16a34a' font-size='10' font-family='sans-serif' font-weight='700'>1</text><text x='45' y='18' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Do I need it?</text><text x='45' y='34' fill='#6b7280' font-size='7.5' font-family='sans-serif'>Survival or basic function?</text></g><g transform='translate(55,95)'><rect width='230' height='45' rx='8' fill='#16a34a' opacity='0.08'/><circle cx='22' cy='22' r='12' fill='#16a34a' opacity='0.15'/><text x='22' y='27' text-anchor='middle' fill='#16a34a' font-size='10' font-family='sans-serif' font-weight='700'>2</text><text x='45' y='18' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Can I afford it?</text><text x='45' y='34' fill='#6b7280' font-size='7.5' font-family='sans-serif'>After needs + savings covered?</text></g><g transform='translate(55,148)'><rect width='230' height='45' rx='8' fill='#16a34a' opacity='0.08'/><circle cx='22' cy='22' r='12' fill='#16a34a' opacity='0.15'/><text x='22' y='27' text-anchor='middle' fill='#16a34a' font-size='10' font-family='sans-serif' font-weight='700'>3</text><text x='45' y='18' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Will I use it in 30 days?</text><text x='45' y='34' fill='#6b7280' font-size='7.5' font-family='sans-serif'>Or will it collect dust?</text></g><text x='170' y='215' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Three yeses = buy with confidence.</text></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Buy What You Choose"
+      },
+      "body": {
+        "en": "Here's the habit that makes all of this stick: the screenshot method.\n\nSee something you want? Don't add to cart. Screenshot it. Put it in a folder called 'Maybe.' Set a reminder for 48 hours. When the reminder goes off, run it through the 3-question checkout. If it passes, buy it guilt-free. If it doesn't, delete the screenshot and move on.\n\nThis tiny pause is the difference between impulse and intention. Between spending that happens TO you and spending that happens FOR you. You are not someone who buys what their impulse chooses. You are someone who buys what YOU choose -- deliberately, confidently, and on your own terms."
+      },
+      "quote": {
+        "en": "The things you own end up owning you."
+      },
+      "attribution": {
+        "en": "Chuck Palahniuk"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><g transform='translate(170,65)'><circle r='40' fill='#16a34a' opacity='0.04'/><circle r='25' fill='#16a34a' opacity='0.06'/><circle r='12' fill='#16a34a' opacity='0.1'/><rect x='-8' y='-10' width='16' height='20' rx='3' fill='none' stroke='#16a34a' stroke-width='1.5' opacity='0.5'/><polyline points='-4,2 -1,6 5,-2' fill='none' stroke='#16a34a' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='0.6'/></g><g transform='translate(50,120)'><rect width='240' height='55' rx='8' fill='#16a34a' opacity='0.08'/><text x='120' y='18' text-anchor='middle' fill='#16a34a' font-size='10' font-family='sans-serif' font-weight='700'>Screenshot. Wait. Decide.</text><text x='120' y='36' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>You buy what you choose --</text><text x='120' y='50' text-anchor='middle' fill='#374151' font-size='8.5' font-family='sans-serif'>not what your impulse chooses for you.</text></g><circle cx='170' cy='200' r='3' fill='#16a34a' opacity='0.3'/></svg>"
+      }
+    }
+  ]
+}

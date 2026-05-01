@@ -1,0 +1,49 @@
+{
+  "projects": [
+    {
+      "slug": "admirals-of-fortune",
+      "title": "Admirals of Fortune",
+      "description": "Naval trading RPG meets Battleship. Trade between ports, invest in towns, recruit sailors, build a fleet, and fight on a tactical grid.",
+      "projectUrl": "/projects/admirals-of-fortune.html",
+      "imageUrl": "/projects/thumbs/admirals-of-fortune.svg",
+      "publishedAt": "2026-04-17",
+      "tags": ["game"]
+    },
+    {
+      "slug": "pistemaster",
+      "title": "Pistemaster",
+      "description": "Read your opponent's tells, attack high/mid/low, parry and riposte, land the flunge. A tap-based epee fencing game with 4 grip styles.",
+      "projectUrl": "/projects/pistemaster.html",
+      "imageUrl": "/projects/thumbs/pistemaster-square.jpg",
+      "publishedAt": "2026-04-16",
+      "tags": ["game"]
+    },
+    {
+      "slug": "pigeon-dodge",
+      "title": "Pigeon Dodge",
+      "description": "Run through cobblestone streets, dodge charging pigeons, lead them to street performers for bonus points, and grab snacks from food vendors.",
+      "projectUrl": "/projects/pigeon-dodge.html",
+      "imageUrl": "/projects/thumbs/pigeon-dodge.png",
+      "publishedAt": "2026-04-16",
+      "tags": ["game"]
+    },
+    {
+      "slug": "flappy-bird",
+      "title": "Flappy Bird",
+      "description": "Tap to flap and dodge the pipes. A browser-based clone of the classic mobile game.",
+      "projectUrl": "/projects/flappy-bird.html",
+      "imageUrl": "/projects/thumbs/flappy-bird.png",
+      "publishedAt": "2026-04-13",
+      "tags": ["game"]
+    },
+    {
+      "slug": "geometry-dash",
+      "title": "Geometry Dash",
+      "description": "Jump over spikes and obstacles in this auto-scrolling side-scroller. One tap, one chance — how far can you get?",
+      "projectUrl": "/projects/geometry-dash.html",
+      "imageUrl": "/projects/thumbs/geometry-dash.png",
+      "publishedAt": "2026-04-13",
+      "tags": ["game"]
+    }
+  ]
+}

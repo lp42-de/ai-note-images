@@ -1,0 +1,542 @@
+{
+  "slug": "anne-of-green-gables",
+  "title": {
+    "en": "Anne of Green Gables",
+    "zh": "绿山墙的安妮",
+    "es": "Ana de las Tejas Verdes"
+  },
+  "author": "L.M. Montgomery",
+  "coverImage": "/classic/anne-of-green-gables/cover.webp",
+  "languages": ["en", "zh", "es"],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Anne Arrives at Green Gables",
+        "zh": "安妮来到绿山墙",
+        "es": "Anne llega a Green Gables"
+      },
+      "coverImage": "/classic/anne-of-green-gables/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-of-green-gables/art/ch1-s1.webp",
+          "text": {
+            "en": "Picture this — an old bachelor farmer named Matthew goes to the train station to pick up the orphan boy he and his sister Marilla ordered to help on the farm. But when he gets there? There's no boy. Just this scrawny, red-haired girl sitting on a pile of shingles, clutching a worn carpetbag. Waiting.",
+            "zh": "想象一下——一个叫马修的老农夫去火车站接他和姐姐玛丽拉领养的孤儿男孩来农场帮忙。结果到了那儿呢？根本没有男孩。只有一个瘦瘦小小的红头发女孩坐在一堆木瓦上，紧抱着一个旧旅行包。就那么等着。",
+            "es": "Imagínate esto: un viejo granjero soltero llamado Matthew va a la estación de tren a recoger al huérfano que él y su hermana Marilla pidieron para ayudar en la granja. Pero cuando llega, ¿qué encuentra? Ningún chico. Solo una flaquita pelirroja sentada sobre unas tejas, aferrada a un maletín gastado. Esperando."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-of-green-gables/art/ch1-s2.webp",
+          "text": {
+            "en": "And this girl? She doesn't stop talking. FROM THE MOMENT she opens her mouth. She's telling Matthew about the trees and how they look like brides in white, naming the roads, spinning these wild stories — and Matthew, this painfully shy man who's terrified of women, just... listens. And kind of falls under her spell.",
+            "zh": "然后这个女孩呢？话匣子一打开就关不上了。她跟马修讲树木看起来像穿白纱的新娘，给路起名字，编各种天马行空的故事——而马修这个怕女人怕得要命的害羞老头，就那么……听着。然后不知不觉就被她迷住了。",
+            "es": "¿Y esta chica? No para de hablar. DESDE EL MOMENTO en que abre la boca. Le cuenta a Matthew que los árboles parecen novias vestidas de blanco, le pone nombres a los caminos, inventa historias increíbles. Y Matthew, este hombre tímido que le tiene pavor a las mujeres, simplemente... escucha. Y queda completamente hechizado."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-of-green-gables/art/ch1-s3.webp",
+          "text": {
+            "en": "Anne tells him she's been dreaming about belonging somewhere her whole life. Not Green Gables specifically — she didn't even know it existed until yesterday. But a REAL home. A place where someone actually wants her. And your heart just breaks a little.",
+            "zh": "安妮跟他说，她一辈子都在梦想着能属于某个地方。不是绿山墙——她昨天才知道这地方的存在。但是一个真正的家。一个真的有人想要她的地方。听到这里，你的心会微微裂开一道缝。",
+            "es": "Anne le cuenta que toda su vida ha soñado con pertenecer a algún lugar. No a Green Gables específicamente — ni siquiera sabía que existía hasta ayer. Pero un HOGAR de verdad. Un lugar donde alguien la quisiera. Y se te rompe un poquito el corazón."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-of-green-gables/art/ch1-s4.webp",
+          "text": {
+            "en": "When they get to Green Gables, Marilla takes one look at this girl and says \"There's been a mistake. We asked for a BOY.\" And Anne just... crumbles. All that hope, all that excitement about finally having a home — gone in one sentence.",
+            "zh": "到了绿山墙，玛丽拉看了这女孩一眼就说：“搞错了。我们要的是男孩。”安妮就那么……碎了。所有的希望，终于有个家的兴奋——一句话全没了。",
+            "es": "Cuando llegan a Green Gables, Marilla mira a esta chica y dice: \"Ha habido un error. Pedimos un CHICO.\" Y Anne simplemente... se derrumba. Toda esa esperanza, toda esa emoción de por fin tener un hogar — desaparecida en una sola frase."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-of-green-gables/art/ch1-s5.webp",
+          "text": {
+            "en": "Anne bursts into tears — full-on sobbing — and says \"Nobody ever wanted me.\" And honestly? I had to put the book down for a second. Because she's not being dramatic. She literally means it. Every single home she's been in just used her.",
+            "zh": "安妮放声大哭——真的是崩溃了——说“从来没有人想要过我。”说真的？我看到这里必须把书放下缓一缓。因为她不是在演。她说的是事实。每一个收留过她的家都只是在利用她。",
+            "es": "Anne rompe en llanto — llanto de verdad — y dice \"Nadie me ha querido nunca.\" ¿Y sabes qué? Tuve que soltar el libro un momento. Porque no está exagerando. Lo dice en serio. Cada hogar en el que estuvo solo la usó."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-of-green-gables/art/ch1-s6.webp",
+          "text": {
+            "en": "But here's the thing about Anne — even in her absolute worst moment, she's still HER. Through the tears she says that at least she had the beautiful drive from the station, and nobody can take that from her. This girl finds beauty in everything, even heartbreak.",
+            "zh": "但安妮就是安妮——哪怕在最崩溃的时刻，她还是她。她含着泪说，至少从车站过来的路上风景很美，谁也夺不走这份回忆。这个女孩在任何地方都能找到美好，哪怕是心碎的时候。",
+            "es": "Pero esto es lo increíble de Anne — incluso en su peor momento, sigue siendo ELLA. Entre lágrimas dice que al menos tuvo ese hermoso paseo desde la estación, y que nadie puede quitarle eso. Esta chica encuentra belleza en todo, hasta en el dolor."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Marilla's Decision",
+        "zh": "玛丽拉的决定",
+        "es": "La decisión de Marilla"
+      },
+      "coverImage": "/classic/anne-of-green-gables/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-of-green-gables/art/ch2-s1.webp",
+          "text": {
+            "en": "Marilla is dead set on sending Anne back. Completely decided. She tells Anne she'll take her to Mrs. Spencer to sort out the mistake. But first she asks Anne about her past. And oh my god.",
+            "zh": "玛丽拉铁了心要把安妮送回去。完全决定了。她跟安妮说会带她去斯宾塞太太那里把搞错的事情解决掉。但在那之前她问了安妮的过去。天呐。",
+            "es": "Marilla está decidida a devolver a Anne. Completamente decidida. Le dice que la llevará donde la señora Spencer para arreglar el error. Pero primero le pregunta sobre su pasado. Y Dios mío."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-of-green-gables/art/ch2-s2.webp",
+          "text": {
+            "en": "Anne's parents died of fever when she was three months old. THREE MONTHS. Then she lived with the Thomases — eight kids, a drunk father — basically raised their children for them. Then the Hammonds. Another huge family where she was just free labor. Then the orphanage.",
+            "zh": "安妮的父母在她三个月大的时候就因为热病去世了。三个月！然后她住在托马斯家——八个孩子，一个酒鬼爸爸——基本上就是在给人家带孩子。接着是哈蒙德家。又一大家子，她就是免费劳动力。然后是孤儿院。",
+            "es": "Los padres de Anne murieron de fiebre cuando ella tenía tres meses. TRES MESES. Después vivió con los Thomas — ocho hijos, un padre alcohólico — básicamente crió a sus niños por ellos. Luego los Hammond. Otra familia enorme donde era mano de obra gratis. Y después el orfanato."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-of-green-gables/art/ch2-s3.webp",
+          "text": {
+            "en": "Through all of this, Anne survived by using her imagination. She'd name the trees, talk to her reflection in a glass door and pretend it was a friend, invent whole worlds in her head. Imagination wasn't escapism for Anne — it was survival.",
+            "zh": "这些年，安妮靠想象力活了下来。她给树起名字，对着玻璃门里的倒影说话假装那是朋友，在脑海里创造出整个世界。对安妮来说，想象力不是逃避现实——那是活下去的方式。",
+            "es": "A través de todo esto, Anne sobrevivió usando su imaginación. Le ponía nombres a los árboles, hablaba con su reflejo en una puerta de cristal fingiendo que era una amiga, inventaba mundos enteros en su cabeza. Para Anne, la imaginación no era escapismo — era supervivencia."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-of-green-gables/art/ch2-s4.webp",
+          "text": {
+            "en": "Marilla takes Anne to visit Mrs. Spencer, and the only other option is Mrs. Blewett — this sharp-faced, mean-looking woman who clearly just wants Anne for labor. Anne is TERRIFIED. You can see it in her eyes.",
+            "zh": "玛丽拉带安妮去斯宾塞太太家，发现唯一的选择是布鲁伊特太太——一个尖嘴薄面、一看就很刻薄的女人，明摆着只是想找个免费的干活的。安妮吓坏了。你能从她眼睛里看出来。",
+            "es": "Marilla lleva a Anne a ver a la señora Spencer, y la única otra opción es la señora Blewett — una mujer de cara afilada y aspecto cruel que claramente solo quiere a Anne para trabajar. Anne está ATERRADA. Se le ve en los ojos."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-of-green-gables/art/ch2-s5.webp",
+          "text": {
+            "en": "And this is the moment. Marilla looks at this scared little girl, and something shifts. She can't do it. She can't hand Anne over to that woman. She says \"I'll keep her.\" Three words that change everything.",
+            "zh": "就是这一刻。玛丽拉看着这个害怕的小女孩，心里什么东西动了。她做不到。她没办法把安妮交给那个女人。她说：“我留下她。”三个字改变了一切。",
+            "es": "Y este es el momento. Marilla mira a esta niña asustada, y algo cambia dentro de ella. No puede hacerlo. No puede entregar a Anne a esa mujer. Dice: \"Me la quedo.\" Tres palabras que lo cambian todo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-of-green-gables/art/ch2-s6.webp",
+          "text": {
+            "en": "Anne stares at Marilla and whispers \"Did you really say that? Or is this just another beautiful dream?\" When Marilla confirms it, Anne starts crying all over again — but this time they're happy tears. Finally. FINALLY someone chose her.",
+            "zh": "安妮盯着玛丽拉小声说：“你真的说了吗？还是这又是一个美梦？”玛丽拉确认之后，安妮又哭了——但这一次是喜悦的泪水。终于。终于有人选择了她。",
+            "es": "Anne mira fijamente a Marilla y susurra: \"¿De verdad dijiste eso? ¿O es solo otro sueño bonito?\" Cuando Marilla lo confirma, Anne vuelve a llorar — pero esta vez son lágrimas de felicidad. Por fin. POR FIN alguien la eligió."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/anne-of-green-gables/art/ch2-s7.webp",
+          "text": {
+            "en": "Here's what gets me: Marilla acts all practical about it, like she's just being sensible. But you KNOW she already loves this weird, wild, imaginative little girl. She just doesn't know how to show it yet.",
+            "zh": "最打动我的是：玛丽拉装出一副很务实的样子，好像她只是做了个理性的决定。但你知道的——她已经爱上了这个古灵精怪、充满想象力的小女孩。只是还不知道怎么表达而已。",
+            "es": "Lo que más me llega es esto: Marilla actúa como si fuera pura lógica, como si solo estuviera siendo práctica. Pero tú SABES que ya quiere a esta niña rara, salvaje e imaginativa. Solo que todavía no sabe cómo demostrarlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "A Bosom Friend",
+        "zh": "知心好友",
+        "es": "Una amiga del alma"
+      },
+      "coverImage": "/classic/anne-of-green-gables/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-of-green-gables/art/ch3-s1.webp",
+          "text": {
+            "en": "Anne is DESPERATE for a friend. She's made friends with her reflection and a bookcase echo, but she wants a REAL human friend. A \"kindred spirit,\" as she calls it. And then she meets Diana Barry. Dark-haired, sweet-faced Diana who lives next door.",
+            "zh": "安妮太想要一个朋友了。她跟镜子里的自己和书柜的回声交过朋友了，但她想要一个真正的人类朋友。用她的话说，一个“知己”。然后她遇到了黛安娜·巴里。黑头发、甜甜的脸蛋，就住在隔壁。",
+            "es": "Anne NECESITA una amiga. Ha hecho amistad con su reflejo y con el eco de una estantería, pero quiere una amiga HUMANA de verdad. Un \"alma gemela,\" como ella dice. Y entonces conoce a Diana Barry. Diana de pelo oscuro, cara dulce, que vive al lado."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-of-green-gables/art/ch3-s2.webp",
+          "text": {
+            "en": "Anne asks Diana point-blank: \"Will you be my bosom friend?\" Diana says yes — probably because nobody has EVER asked her something so intense and sincere — and Anne makes them swear an oath of eternal friendship. An OATH. With a brook as witness. These two are immediately ride-or-die.",
+            "zh": "安妮直接问黛安娜：“你愿意做我的知心朋友吗？”黛安娜说好——大概因为从来没人这么认真热烈地问过她——然后安妮让她们对着小溪发了永恒友谊的誓。发誓！让小溪做见证！这两个人立刻变成了生死之交。",
+            "es": "Anne le pregunta a Diana sin rodeos: \"¿Quieres ser mi amiga del alma?\" Diana dice que sí — probablemente porque NADIE le había pedido algo tan intenso y sincero — y Anne las hace jurar amistad eterna. Un JURAMENTO. Con un arroyo como testigo. Estas dos son inseparables desde el primer momento."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-of-green-gables/art/ch3-s3.webp",
+          "text": {
+            "en": "They're perfect for each other. Diana is steady where Anne is wild. Diana listens patiently when Anne goes on her flights of fancy. And Diana never, ever makes Anne feel weird for being herself. That's rare. That's everything.",
+            "zh": "她们简直是天生一对好朋友。安妮疯的时候黛安娜稳得住。安妮天马行空的时候黛安娜耐心地听。黛安娜从来、从来不会因为安妮做自己而让她觉得奇怪。这太难得了。这就是一切。",
+            "es": "Son perfectas la una para la otra. Diana es estable donde Anne es salvaje. Diana escucha con paciencia cuando Anne se va volando con su imaginación. Y Diana nunca, jamás, hace que Anne se sienta rara por ser ella misma. Eso es difícil de encontrar. Eso lo es todo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-of-green-gables/art/ch3-s4.webp",
+          "text": {
+            "en": "They build this whole world together — naming places, having picnics by the brook, telling each other secrets under the stars. Anne calls things like \"The White Way of Delight\" and \"The Lake of Shining Waters\" and Diana just rolls with it. Every. Single. Time.",
+            "zh": "她们一起建造了一个完整的世界——给地方起名字，在小溪边野餐，在星空下分享秘密。安妮把路叫“欢喜白路”，把湖叫“闪光之湖”，黛安娜每次都跟着她的节奏走。每一次都是。",
+            "es": "Construyen todo un mundo juntas — poniéndole nombres a los lugares, haciendo picnics junto al arroyo, contándose secretos bajo las estrellas. Anne nombra cosas como \"El Camino Blanco de la Alegría\" y \"El Lago de Aguas Brillantes\" y Diana simplemente le sigue la corriente. Cada. Una. De. Las. Veces."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-of-green-gables/art/ch3-s5.webp",
+          "text": {
+            "en": "After years of being the unwanted orphan, Anne finally has someone her own age who actually CHOSE her. Not because they had to. Not for labor. Just because they liked her. This friendship is the purest thing in the entire book, and I will protect it with my life.",
+            "zh": "在当了那么多年没人要的孤儿之后，安妮终于有了一个同龄人真正选择了她。不是因为被迫的。不是为了让她干活。只是因为喜欢她。这段友情是整本书里最纯粹的东西，我愿意用生命去守护它。",
+            "es": "Después de años de ser la huérfana que nadie quería, Anne por fin tiene a alguien de su edad que la ELIGIÓ. No por obligación. No para que trabaje. Solo porque le cae bien. Esta amistad es lo más puro de todo el libro, y yo la protegeré con mi vida."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Slate Incident",
+        "zh": "石板事件",
+        "es": "El incidente de la pizarra"
+      },
+      "coverImage": "/classic/anne-of-green-gables/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-of-green-gables/art/ch4-s1.webp",
+          "text": {
+            "en": "So there's this boy. Gilbert Blythe. Objectively the cutest, smartest boy in Avonlea. All the girls are obsessed with him. But Gilbert makes ONE fatal mistake that will haunt him for literally years.",
+            "zh": "学校里有一个男孩。吉尔伯特·布莱斯。客观来说是整个埃文利最帅最聪明的男孩。所有女孩都为他着迷。但吉尔伯特犯了一个致命的错误——这个错误会困扰他好几年。",
+            "es": "Hay un chico. Gilbert Blythe. Objetivamente el más guapo e inteligente de Avonlea. Todas las chicas están obsesionadas con él. Pero Gilbert comete UN error fatal que lo perseguirá literalmente durante años."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-of-green-gables/art/ch4-s2.webp",
+          "text": {
+            "en": "He tries to get Anne's attention — she's IGNORING him, which literally never happens to Gilbert Blythe — so he leans over, grabs her braid, and whispers \"Carrots! Carrots!\" Because of her red hair. THE ONE THING she's most sensitive about.",
+            "zh": "他想引起安妮的注意——她在无视他，这种事吉尔伯特·布莱斯从来没遇到过——所以他探过身去，抓住她的辫子，小声说：“胡萝卜！胡萝卜！”因为她的红头发。她最敏感的那一件事。",
+            "es": "Intenta llamar la atención de Anne — ella lo está IGNORANDO, algo que literalmente nunca le pasa a Gilbert Blythe — así que se inclina, le agarra la trenza y susurra \"¡Zanahoria! ¡Zanahoria!\" Por su pelo rojo. LA ÚNICA COSA con la que es más sensible."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-of-green-gables/art/ch4-s3.webp",
+          "text": {
+            "en": "Anne stands up and SMASHES her writing slate over his head. Cracks it clean in two. In front of the entire class. The room goes dead silent. Even the teacher is shook. It is iconic. It is legendary. It is the moment that launched a thousand memes.",
+            "zh": "安妮站起来直接把石板砸在了他头上。啪——裂成两半。当着全班同学的面。整个教室死一般的安静。连老师都惊了。这一幕太经典了。太传奇了。绝对是整本书最名场面的瞬间。",
+            "es": "Anne se levanta y le ROMPE la pizarra en la cabeza. La parte en dos. Frente a toda la clase. El salón queda en silencio absoluto. Hasta el profesor está en shock. Es icónico. Es legendario. Es el momento que lanzó mil memes."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-of-green-gables/art/ch4-s4.webp",
+          "text": {
+            "en": "Gilbert actually tries to apologize! He tells the teacher it was his fault. But Anne? Anne is DONE. She will never, NEVER forgive Gilbert Blythe. And she means it. This grudge is going to outlast empires.",
+            "zh": "吉尔伯特居然还想道歉！他跟老师说是自己的错。但安妮呢？安妮已经不想理他了。她永远、永远不会原谅吉尔伯特·布莱斯。她是认真的。这个恩怨比任何王朝都持久。",
+            "es": "¡Gilbert hasta intenta disculparse! Le dice al profesor que fue su culpa. ¿Pero Anne? Anne TERMINÓ con él. Nunca, NUNCA perdonará a Gilbert Blythe. Y lo dice en serio. Este rencor va a durar más que los imperios."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-of-green-gables/art/ch4-s5.webp",
+          "text": {
+            "en": "Here's what's secretly hilarious — Gilbert is clearly FASCINATED by her. He's never met anyone who doesn't care what he thinks. And Anne, who notices every beautiful thing in the world, refuses to notice that Gilbert is actually pretty great.",
+            "zh": "但暗地里超好笑的是——吉尔伯特明显被她迷住了。他从来没遇到过一个不在乎他想法的人。而安妮，这个能发现世上一切美好的女孩，偏偏拒绝发现吉尔伯特其实人挺好的。",
+            "es": "Lo secretamente gracioso es que Gilbert está claramente FASCINADO con ella. Nunca conoció a alguien a quien no le importara su opinión. Y Anne, que nota cada cosa bella del mundo, se niega a notar que Gilbert en realidad es bastante genial."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-of-green-gables/art/ch4-s6.webp",
+          "text": {
+            "en": "Their rivalry becomes legendary. Always tied for first in class, always competing. Gilbert keeps trying to make peace, and Anne keeps shutting him down with ice-cold dignity. It's the slowest burn in all of literature and I am HERE for it.",
+            "zh": "他们的竞争成了传说。考试永远并列第一，永远在较劲。吉尔伯特一直想和好，安妮每次都用高冷的姿态拒绝。这是文学史上最慢热的一段关系，而我百分之百磕到了。",
+            "es": "Su rivalidad se vuelve legendaria. Siempre empatados en primer lugar, siempre compitiendo. Gilbert sigue intentando hacer las paces, y Anne lo rechaza con dignidad gélida cada vez. Es el slow burn más largo de toda la literatura y yo ESTOY AQUÍ PARA ESTO."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Raspberry Cordial Disaster",
+        "zh": "覆盆子甜酒事件",
+        "es": "El desastre del cordial de frambuesa"
+      },
+      "coverImage": "/classic/anne-of-green-gables/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-of-green-gables/art/ch5-s1.webp",
+          "text": {
+            "en": "Okay this is one of the FUNNIEST scenes in any book ever. Anne invites Diana over for tea — very fancy, very grown-up — and offers her some raspberry cordial to drink. Diana loves it. Has like three tumblers full.",
+            "zh": "好，这是所有书里最搞笑的场景之一。安妮请黛安娜来喝下午茶——特别正式，特别大人的感觉——然后给她倒了覆盆子甜酒。黛安娜超喜欢。一口气喝了三大杯。",
+            "es": "Esto es una de las escenas MÁS GRACIOSAS de cualquier libro jamás. Anne invita a Diana a tomar el té — muy elegante, muy de adultas — y le ofrece un poco de cordial de frambuesa. A Diana le encanta. Se toma como tres vasos llenos."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-of-green-gables/art/ch5-s2.webp",
+          "text": {
+            "en": "Here's the problem. Anne grabbed the wrong bottle. It wasn't raspberry cordial. It was Marilla's CURRANT WINE. Anne literally got her best friend drunk. Diana stumbles home completely hammered and I should not be laughing this hard.",
+            "zh": "问题来了。安妮拿错瓶子了。那不是覆盆子甜酒。那是玛丽拉的醋栗酒。安妮把她最好的朋友灌醉了。黛安娜晃晃悠悠地回家了，醉得不行。我不应该笑成这样的。",
+            "es": "El problema: Anne agarró la botella equivocada. No era cordial de frambuesa. Era el VINO DE GROSELLA de Marilla. Anne literalmente emborrachó a su mejor amiga. Diana se va a su casa tambaleándose y no debería estar riéndome tanto."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-of-green-gables/art/ch5-s3.webp",
+          "text": {
+            "en": "Mrs. Barry is FURIOUS. She decides Anne is a terrible influence and BANS Diana from ever speaking to Anne again. Anne is completely devastated. Her bosom friend, ripped away over an honest mistake!",
+            "zh": "巴里太太气疯了。她认定安妮是坏影响，禁止黛安娜再跟安妮说话。安妮彻底崩溃了。她的知心好友，就因为一个无心之过就被夺走了！",
+            "es": "La señora Barry está FURIOSA. Decide que Anne es una terrible influencia y le PROHÍBE a Diana volver a hablarle. Anne está completamente destrozada. ¡Su amiga del alma, arrebatada por un error inocente!"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-of-green-gables/art/ch5-s4.webp",
+          "text": {
+            "en": "Anne goes to Mrs. Barry and gives this incredible dramatic speech about how she never MEANT to intoxicate Diana and she is SO deeply sorry. But Mrs. Barry doesn't budge. The ban stands. Anne tells Marilla her life is \"a perfect graveyard of buried hopes.\"",
+            "zh": "安妮去找巴里太太，发表了一段超级戏剧性的演讲，说她绝对不是故意把黛安娜灌醉的，她真的真的非常抱歉。但巴里太太纹丝不动。禁令依旧。安妮跟玛丽拉说她的人生是“一座埋葬希望的完美坟场”。",
+            "es": "Anne va donde la señora Barry y da un discurso dramático increíble sobre cómo ella NUNCA tuvo la intención de intoxicar a Diana y cuánto lo siente. Pero la señora Barry no cede. La prohibición se mantiene. Anne le dice a Marilla que su vida es \"un perfecto cementerio de esperanzas enterradas.\""
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-of-green-gables/art/ch5-s5.webp",
+          "text": {
+            "en": "Eventually Anne saves Diana's little sister Minnie May from a terrible croup attack in the middle of the night. She knows exactly what to do because she raised so many babies in her old life. Mrs. Barry finally forgives everything.",
+            "zh": "后来安妮在半夜救了黛安娜的小妹妹明妮·梅——小女孩得了严重的哮吼症。安妮以前带过那么多孩子，完全知道该怎么处理。巴里太太终于原谅了一切。",
+            "es": "Al final Anne salva a la hermanita de Diana, Minnie May, de un terrible ataque de crup en medio de la noche. Sabe exactamente qué hacer porque crio a tantos bebés en su vida anterior. La señora Barry por fin perdona todo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-of-green-gables/art/ch5-s6.webp",
+          "text": {
+            "en": "It's such a perfectly Anne disaster. She didn't do anything WRONG — she just grabbed the wrong bottle. But that's Anne. Everything she does turns into an adventure, whether she wants it to or not. And the raspberry cordial story becomes LEGENDARY in Avonlea.",
+            "zh": "这就是安妮式的完美灾难。她没做错任何事——只是拿错了瓶子。但安妮就是这样。她做什么都会变成一场冒险，不管她想不想。而覆盆子甜酒事件成了整个埃文利的传说。",
+            "es": "Es un desastre perfectamente Anne. No hizo nada MAL — solo agarró la botella equivocada. Pero así es Anne. Todo lo que hace se convierte en una aventura, quiera o no. Y la historia del cordial de frambuesa se vuelve LEGENDARIA en Avonlea."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Puffed Sleeves",
+        "zh": "泡泡袖",
+        "es": "Las mangas abullonadas"
+      },
+      "coverImage": "/classic/anne-of-green-gables/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-of-green-gables/art/ch6-s1.webp",
+          "text": {
+            "en": "You need to understand — Anne's ONE great fashion dream is to own a dress with puffed sleeves. ALL the other girls have them. But Marilla thinks puffed sleeves are \"ridiculous\" and only makes Anne plain, sensible dresses. It kills Anne.",
+            "zh": "你要知道——安妮人生中唯一的时尚梦想就是拥有一件泡泡袖连衣裙。其他女孩都有。但玛丽拉觉得泡泡袖“荒唐透顶”，只给安妮做朴素实用的衣服。安妮快难过死了。",
+            "es": "Tienes que entender — el ÚNICO gran sueño de moda de Anne es tener un vestido con mangas abullonadas. TODAS las demás chicas los tienen. Pero Marilla piensa que las mangas abullonadas son \"ridículas\" y solo le hace vestidos simples y prácticos. A Anne la mata."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-of-green-gables/art/ch6-s2.webp",
+          "text": {
+            "en": "Matthew notices Anne looks different from the other girls. Not just the clothes — she doesn't have the same confidence. And it bugs him. This man, who is terrified of speaking to any woman except Marilla, decides HE is going to get Anne a dress. With puffed sleeves.",
+            "zh": "马修注意到安妮看起来跟其他女孩不一样。不只是衣服的问题——她没有同样的自信。这让他心里过不去。这个除了玛丽拉以外跟任何女人说话都害怕的男人，决定自己去给安妮买一件裙子。带泡泡袖的。",
+            "es": "Matthew nota que Anne se ve diferente a las otras chicas. No solo la ropa — no tiene la misma confianza. Y eso le molesta. Este hombre, que le tiene terror a hablar con cualquier mujer excepto Marilla, decide que ÉL va a conseguirle un vestido a Anne. Con mangas abullonadas."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-of-green-gables/art/ch6-s3.webp",
+          "text": {
+            "en": "The scene of Matthew trying to buy a girl's dress is INCREDIBLE. He goes to the store, panics when the shopkeeper is a woman, and accidentally buys twenty pounds of brown sugar and a garden rake. He literally cannot form the words \"I'd like a dress.\"",
+            "zh": "马修去买女孩裙子那段简直绝了。他去了商店，看到店员是个女的就慌了，结果不小心买了二十磅红糖和一把花园耙子。他真的说不出“我想买条裙子”这几个字。",
+            "es": "La escena de Matthew tratando de comprar un vestido de niña es INCREÍBLE. Va a la tienda, entra en pánico cuando la vendedora es mujer, y termina comprando veinte libras de azúcar morena y un rastrillo. Literalmente no puede decir las palabras \"quisiera un vestido.\""
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-of-green-gables/art/ch6-s4.webp",
+          "text": {
+            "en": "He gets help from his friend Mrs. Lynde, who sews the most beautiful dress — brown gloria cloth with puffed sleeves \"as fashionable as could be.\" Matthew wraps it up for Christmas morning.",
+            "zh": "他请好友林德太太帮忙，林德太太缝了一件最漂亮的裙子——棕色光面布料，泡泡袖“时髦到了极点”。马修把它包好，留到圣诞节早上。",
+            "es": "Consigue ayuda de su amiga la señora Lynde, quien cose el vestido más hermoso — tela gloria marrón con mangas abullonadas \"tan de moda como era posible.\" Matthew lo envuelve para la mañana de Navidad."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-of-green-gables/art/ch6-s5.webp",
+          "text": {
+            "en": "When Anne opens it Christmas morning, she can't speak. She holds it up with shaking hands and there are actual tears in her eyes. \"Oh, Matthew,\" she whispers. It's the first truly beautiful thing anyone has ever given her.",
+            "zh": "圣诞节早上安妮打开礼物时，她说不出话来。她用颤抖的双手举起裙子，眼里真的有泪。“噢，马修，”她轻声说。这是有人送给她的第一件真正美丽的东西。",
+            "es": "Cuando Anne lo abre en la mañana de Navidad, no puede hablar. Lo sostiene con las manos temblorosas y tiene lágrimas reales en los ojos. \"Oh, Matthew,\" susurra. Es la primera cosa verdaderamente hermosa que alguien le ha regalado."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-of-green-gables/art/ch6-s6.webp",
+          "text": {
+            "en": "This is about so much more than a dress. It's Matthew saying \"I see you. I see what you want. And you deserve beautiful things.\" After a lifetime of hand-me-downs and being grateful for scraps, someone CHOSE to give Anne something purely to make her happy.",
+            "zh": "这远远不只是一件裙子的事。这是马修在说：“我看见你了。我知道你想要什么。你值得拥有美好的东西。”在穿了一辈子别人的旧衣服、对任何施舍都感恩戴德之后，终于有人选择送给安妮一样东西，纯粹只是为了让她开心。",
+            "es": "Esto es mucho más que un vestido. Es Matthew diciendo \"Te veo. Veo lo que quieres. Y mereces cosas bonitas.\" Después de toda una vida usando ropa de otros y agradeciendo migajas, alguien ELIGIÓ darle algo a Anne puramente para hacerla feliz."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Queen's Class",
+        "zh": "女王学院",
+        "es": "La Academia Queen's"
+      },
+      "coverImage": "/classic/anne-of-green-gables/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-of-green-gables/art/ch7-s1.webp",
+          "text": {
+            "en": "Anne decides she's going to take the entrance exam for Queen's Academy — teacher training college. And of course, Gilbert Blythe is going for it too. The academic rivalry that's been simmering for years is about to go nuclear. GAME ON.",
+            "zh": "安妮决定参加女王学院的入学考试——就是师范学校。当然吉尔伯特·布莱斯也要考。酝酿了好几年的学霸之战即将全面升级。开战。",
+            "es": "Anne decide presentar el examen de ingreso a la Academia Queen's — formación de maestros. Y por supuesto, Gilbert Blythe también va a intentarlo. La rivalidad académica que ha estado a fuego lento durante años está a punto de explotar. QUE EMPIECE EL JUEGO."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-of-green-gables/art/ch7-s2.webp",
+          "text": {
+            "en": "Anne is TERRIFIED of failing. Not for herself — she can't bear the thought of disappointing Matthew and Marilla. After everything they gave her, she wants to make them proud. She studies until her eyes blur.",
+            "zh": "安妮怕极了会考不上。不是为了自己——她受不了让马修和玛丽拉失望的念头。他们给了她这么多，她想让他们骄傲。她学习学到眼睛模糊。",
+            "es": "Anne está ATERRADA de fracasar. No por ella — no soporta la idea de decepcionar a Matthew y Marilla. Después de todo lo que le dieron, quiere que estén orgullosos. Estudia hasta que se le nubla la vista."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-of-green-gables/art/ch7-s3.webp",
+          "text": {
+            "en": "The results come in and — Anne ties with Gilbert for the highest score in ALL of Prince Edward Island. TIED. FOR FIRST. Marilla actually cries, which for Marilla is basically the equivalent of setting off fireworks.",
+            "zh": "成绩出来了——安妮和吉尔伯特并列整个爱德华王子岛的最高分。并列。第一名。玛丽拉居然哭了，这对玛丽拉来说基本等于放了一场大烟花。",
+            "es": "Llegan los resultados y — Anne empata con Gilbert con la puntuación más alta de TODA la Isla del Príncipe Eduardo. EMPATADOS. EN PRIMER LUGAR. Marilla hasta llora, que para Marilla es básicamente el equivalente a lanzar fuegos artificiales."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-of-green-gables/art/ch7-s4.webp",
+          "text": {
+            "en": "Anne goes off to Queen's and it's her first time truly away from Green Gables. She misses home desperately — the apple trees, the brook, Marilla's stern face hiding a warm heart. She even — though she'd NEVER admit it — notices when Gilbert isn't around.",
+            "zh": "安妮去了女王学院，这是她第一次真正离开绿山墙。她疯狂想家——想那些苹果树、小溪、玛丽拉严肃面孔下藏着的温暖的心。她甚至——虽然她打死也不会承认——会注意到吉尔伯特不在身边。",
+            "es": "Anne se va a Queen's y es la primera vez que está verdaderamente lejos de Green Gables. Extraña su hogar desesperadamente — los manzanos, el arroyo, la cara severa de Marilla escondiendo un corazón cálido. Hasta — aunque NUNCA lo admitiría — nota cuando Gilbert no está cerca."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-of-green-gables/art/ch7-s5.webp",
+          "text": {
+            "en": "Here's the beautiful thing: Anne started as this unwanted orphan with nothing, and through sheer determination and being unapologetically HERSELF, she made it. Top of her class. A future ahead. She proved every person who ever dismissed her wrong.",
+            "zh": "最美的是：安妮从一个无人问津、一无所有的孤儿开始，凭着纯粹的努力和毫不掩饰的自我，她做到了。年级第一。未来一片光明。她用事实证明了每一个曾经看不起她的人都错了。",
+            "es": "Lo hermoso es esto: Anne empezó como una huérfana no deseada sin nada, y con pura determinación y siendo ella misma sin pedir perdón, LO LOGRÓ. Primera de su clase. Un futuro por delante. Les demostró a todos los que alguna vez la subestimaron que estaban equivocados."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-of-green-gables/art/ch7-s6.webp",
+          "text": {
+            "en": "But as she gets closer to finishing, she realizes something. All her achievements, all her prizes — they don't mean much without the people she loves. Green Gables. Marilla. Matthew. Diana. That's what really matters. And you can feel the story getting ready to break your heart.",
+            "zh": "但快毕业的时候，她意识到了一件事。所有的成就、所有的奖——没有她爱的人，这些都不算什么。绿山墙。玛丽拉。马修。黛安娜。这些才是真正重要的。你能感觉到，故事正准备让你心碎。",
+            "es": "Pero al acercarse al final, se da cuenta de algo. Todos sus logros, todos sus premios — no significan mucho sin las personas que ama. Green Gables. Marilla. Matthew. Diana. Eso es lo que de verdad importa. Y puedes sentir que la historia se prepara para romperte el corazón."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "The Bend in the Road",
+        "zh": "路的转弯处",
+        "es": "El recodo del camino"
+      },
+      "coverImage": "/classic/anne-of-green-gables/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-of-green-gables/art/ch8-s1.webp",
+          "text": {
+            "en": "Matthew dies. I'm sorry, I have to just say it because it hits like a freight train. He has a heart attack after reading bad news about the bank, and he's gone. Just like that. The gentlest man in all of Avonlea.",
+            "zh": "马修去世了。对不起我必须直说因为这段真的像被卡车撞了一样。他看了一个银行坏消息之后心脏病发作，人就没了。就这么突然。整个埃文利最温柔的人。",
+            "es": "Matthew muere. Lo siento, tengo que decirlo así de directo porque te golpea como un tren. Le da un ataque al corazón después de leer malas noticias del banco, y se fue. Así de simple. El hombre más gentil de todo Avonlea."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-of-green-gables/art/ch8-s2.webp",
+          "text": {
+            "en": "Anne finds him. She holds him. And this man who never found the right words for anything whispers one last thing: \"My girl — my girl that I'm proud of.\" I am WRECKED. This quiet, gentle soul loved Anne more than anything in the world.",
+            "zh": "安妮发现了他。她抱着他。这个一辈子都找不到合适言辞的男人，最后轻声说了一句话：“我的女孩——我为你骄傲的女孩。”我直接哭崩了。这个安静温柔的灵魂，爱安妮胜过世上一切。",
+            "es": "Anne lo encuentra. Lo sostiene. Y este hombre que nunca encontraba las palabras correctas susurra una última cosa: \"Mi niña — mi niña de la que estoy orgulloso.\" ESTOY DESTROZADA. Esta alma callada y gentil amó a Anne más que a nada en el mundo."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-of-green-gables/art/ch8-s3.webp",
+          "text": {
+            "en": "And it gets worse. Marilla is going blind, and she might have to sell Green Gables. Anne's home — the first place that ever wanted her, the place that made her who she is — could be lost forever.",
+            "zh": "更糟的是。玛丽拉的视力越来越差，可能不得不卖掉绿山墙。安妮的家——第一个接纳她的地方，塑造了她的地方——可能会永远失去。",
+            "es": "Y se pone peor. Marilla se está quedando ciega y tal vez tenga que vender Green Gables. El hogar de Anne — el primer lugar que la quiso, el lugar que la hizo quien es — podría perderse para siempre."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-of-green-gables/art/ch8-s4.webp",
+          "text": {
+            "en": "And this is where Anne makes the biggest decision of her life. She gives up her scholarship. Gives up university. She's going to stay at Green Gables, teach at the local school, and take care of Marilla. Everyone tells her she's throwing away her future.",
+            "zh": "就在这时安妮做了人生中最重大的决定。她放弃了奖学金。放弃了大学。她要留在绿山墙，在当地学校教书，照顾玛丽拉。所有人都说她在浪费自己的前途。",
+            "es": "Y aquí es donde Anne toma la decisión más grande de su vida. Renuncia a su beca. Renuncia a la universidad. Se va a quedar en Green Gables, enseñar en la escuela local, y cuidar a Marilla. Todos le dicen que está tirando su futuro."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-of-green-gables/art/ch8-s5.webp",
+          "text": {
+            "en": "But Anne doesn't see it that way. She says: \"When I left Queen's, my future seemed to stretch out before me like a straight road. Now there's a bend in it. I don't know what lies around the bend, but I'm going to believe that the best does.\"",
+            "zh": "但安妮不这么看。她说：“离开女王学院的时候，我的未来像一条笔直的路延伸在面前。现在路转弯了。我不知道转弯后面是什么，但我愿意相信，那里有最好的东西在等着我。”",
+            "es": "Pero Anne no lo ve así. Dice: \"Cuando dejé Queen's, mi futuro parecía extenderse ante mí como un camino recto. Ahora hay un recodo. No sé qué hay después de la curva, pero voy a creer que lo mejor está ahí.\""
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-of-green-gables/art/ch8-s6.webp",
+          "text": {
+            "en": "And then — Gilbert Blythe gives up his teaching position at the Avonlea school so Anne can have it. So she won't have to travel far from Marilla. He takes a distant school instead. For her. Without being asked.",
+            "zh": "然后——吉尔伯特·布莱斯放弃了他在埃文利学校的教职，让给安妮。这样她就不用离玛丽拉太远。他自己去了一个很远的学校。为了她。没有人请他这么做。",
+            "es": "Y entonces — Gilbert Blythe renuncia a su puesto de maestro en la escuela de Avonlea para que Anne pueda tenerlo. Para que no tenga que viajar lejos de Marilla. Él toma una escuela lejana. Por ella. Sin que nadie se lo pidiera."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/anne-of-green-gables/art/ch8-s7.webp",
+          "text": {
+            "en": "Anne finally speaks to him. After YEARS of this grudge, she extends her hand and says thank you. They walk home together in the moonlight, talking and laughing. And you just KNOW this is the beginning of something beautiful. The bend in the road? It was always leading here.",
+            "zh": "安妮终于跟他说话了。在这么多年的恩怨之后，她伸出手说了谢谢。他们在月光下一起走回家，一路说说笑笑。你就是知道，这是某个美好故事的开始。路的转弯处？一直通向这里。",
+            "es": "Anne por fin le habla. Después de AÑOS de rencor, le extiende la mano y le dice gracias. Caminan juntos a casa bajo la luz de la luna, hablando y riendo. Y simplemente SABES que este es el comienzo de algo hermoso. ¿El recodo del camino? Siempre llevaba aquí."
+          }
+        }
+      ]
+    }
+  ]
+}

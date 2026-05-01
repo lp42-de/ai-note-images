@@ -1,0 +1,131 @@
+{
+  "slug": "to-kill-a-mockingbird",
+  "title": {
+    "en": "To Kill a Mockingbird",
+    "zh": "杀死一只知更鸟",
+    "es": "Matar a un ruiseñor"
+  },
+  "author": "Harper Lee",
+  "coverImage": "/classic/to-kill-a-mockingbird/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Scout’s World",
+        "zh": "斯库特的世界",
+        "es": "El mundo de Scout"
+      },
+      "coverImage": "/classic/to-kill-a-mockingbird/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/to-kill-a-mockingbird/art/ch1-s1.webp",
+          "text": {
+            "en": "Scout Finch is six years old, lives in a tiny Alabama town in the 1930s, and has zero filter. She says exactly what she thinks, fights boys who insult her, and wears overalls instead of dresses. She is my HERO.",
+            "zh": "斯库特·芬奇六岁，住在三十年代阿拉巴马的一个小镇，说话完全没有过滤器。想什么说什么，打侥辱她的男孩，穿工装裤不穿裙子。她是我的英雄。",
+            "es": "Scout Finch tiene seis años, vive en un pequeño pueblo de Alabama en los años 30, y tiene cero filtro. Dice exactamente lo que piensa, pelea con chicos que la insultan, y usa overol en vez de vestidos. Es mi HÉROE."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/to-kill-a-mockingbird/art/ch1-s2.webp",
+          "text": {
+            "en": "Her father Atticus is a lawyer — calm, principled, and the most respected man in town. He teaches Scout and her brother Jem one rule above all others: ‘You never really understand a person until you climb into their skin and walk around in it.’ That line should be tattooed on the world.",
+            "zh": "她父亲阿蒂克斯是律师——平静、有原则、是镇上最受尊敦的人。他教斯库特和哥哥杰姆一条最重要的规则：‘你永远无法真正理解一个人，除非你穿上他的鞋子走一走。’这句话应该刻在全世界每个人的心里。",
+            "es": "Su padre Atticus es abogado — calmado, con principios, y el hombre más respetado del pueblo. Les enseña a Scout y su hermano Jem una regla por encima de todas: ‘Nunca entiendes realmente a una persona hasta que te metes en su piel y caminas en ella.’ Esa frase debería estar tatuada en el mundo."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/to-kill-a-mockingbird/art/ch1-s3.webp",
+          "text": {
+            "en": "Then Atticus takes a case that turns the town upside down: he agrees to defend Tom Robinson, a Black man falsely accused of assaulting a white woman. In 1930s Alabama, this is basically a death sentence — for Atticus’s reputation. But he does it anyway. Because it’s right.",
+            "zh": "然后阿蒂克斯接了一个案子，把整个镇子翻了个底朝天：他同意为汤姆·鲁宾逊辩护，一个被诬告侵犯白人女性的黑人。在三十年代的阿拉巴马，这基本上是对阿蒂克斯名誉的死刑。但他还是做了。因为这是对的。",
+            "es": "Entonces Atticus toma un caso que pone al pueblo de cabeza: acepta defender a Tom Robinson, un hombre negro falsamente acusado de agredir a una mujer blanca. En Alabama de los años 30, esto es básicamente una sentencia de muerte — para la reputación de Atticus. Pero lo hace de todos modos. Porque es lo correcto."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Trial",
+        "zh": "审判",
+        "es": "El juicio"
+      },
+      "coverImage": "/classic/to-kill-a-mockingbird/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/to-kill-a-mockingbird/art/ch2-s1.webp",
+          "text": {
+            "en": "The trial is devastating. Atticus PROVES Tom is innocent. The evidence is overwhelming — the woman’s injuries are on the wrong side, Tom’s arm is disabled, the real abuser is her father. Everyone in that courtroom knows the truth. And the jury convicts him anyway.",
+            "zh": "审判让人崩溃。阿蒂克斯证明了汤姆是无辜的。证据确凿——伤口在错误的一边，汤姆的手臂有残疾，真正的施暴者是她父亲。法庭里每个人都知道真相。但陪审团还是判了他有罪。",
+            "es": "El juicio es devastador. Atticus PRUEBA que Tom es inocente. La evidencia es abrumadora — las heridas están del lado equivocado, el brazo de Tom está discapacitado, el verdadero abusador es el padre de ella. Todos en esa sala saben la verdad. Y el jurado lo condena de todos modos."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/to-kill-a-mockingbird/art/ch2-s2.webp",
+          "text": {
+            "en": "Scout watches from the balcony. She’s too young to fully understand racism, but she understands injustice. She can SEE that something is deeply, terribly wrong. And she watches her father stand up anyway, knowing he’ll lose, because some things are worth fighting for even when you can’t win.",
+            "zh": "斯库特在楼座上看着这一切。她太小了不能完全理解种族主义，但她理解不公。她能看到有什么东西深深地、可怕地错了。她看着父亲还是站了起来，明知会输，因为有些事情即使赢不了也值得去战。",
+            "es": "Scout mira desde el balcón. Es muy joven para entender completamente el racismo, pero entiende la injusticia. Puede VER que algo está profunda y terriblemente mal. Y mira a su padre ponerse de pie de todas formas, sabiendo que perderá, porque algunas cosas valen la pena luchar aunque no puedas ganar."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/to-kill-a-mockingbird/art/ch2-s3.webp",
+          "text": {
+            "en": "Tom Robinson is later killed ‘trying to escape.’ Atticus tells his children: ‘The one thing that doesn’t abide by majority rule is a person’s conscience.’ This book doesn’t give you easy answers. It shows you the world as it is and asks: what kind of person will YOU be?",
+            "zh": "汤姆·鲁宾逊后来在‘越狱’时被打死了。阿蒂克斯告诉孩子们：‘一个人的良心是不受多数规则约束的。’这本书不会给你简单的答案。它把世界的真相摆在你面前，然后问：你要做什么样的人？",
+            "es": "Tom Robinson luego es asesinado ‘intentando escapar.’ Atticus les dice a sus hijos: ‘Lo único que no se rige por la regla de la mayoría es la conciencia de una persona.’ Este libro no te da respuestas fáciles. Te muestra el mundo como es y pregunta: ¿qué tipo de persona serás TÚ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Boo Radley",
+        "zh": "布·拉德利",
+        "es": "Boo Radley"
+      },
+      "coverImage": "/classic/to-kill-a-mockingbird/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/to-kill-a-mockingbird/art/ch3-s1.webp",
+          "text": {
+            "en": "There’s a parallel story running through the whole book: Boo Radley. The mysterious neighbor who never comes outside. The kids are terrified of him. They make up horror stories. But Boo has been quietly leaving gifts for Scout and Jem in a tree hollow. Small acts of love from someone the world forgot.",
+            "zh": "还有一条贯穿全书的暗线：布·拉德利。从不出门的神秘邻居。孩子们害怕他，编了各种恐怖故事。但布一直在树洞里给斯库特和杰姆留礼物。一个被世界遗忘的人的小小的爱。",
+            "es": "Hay una historia paralela a lo largo del libro: Boo Radley. El vecino misterioso que nunca sale. Los niños le tienen terror. Inventan historias de horror. Pero Boo ha estado dejando regalos silenciosamente para Scout y Jem en el hueco de un árbol. Pequeños actos de amor de alguien que el mundo olvidó."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/to-kill-a-mockingbird/art/ch3-s2.webp",
+          "text": {
+            "en": "At the end, when a man attacks Scout and Jem in the dark, Boo saves them. He carries the injured Jem home in his arms. Scout finally meets him — this pale, fragile man — and she takes his hand. She walks him home. And standing on his porch, she finally sees the world through his eyes.",
+            "zh": "最后，当一个人在黑暗中袭击斯库特和杰姆时，布救了他们。他抱着受伤的杰姆回家。斯库特终于见到了他——这个苍白、脆弱的男人——她拉起他的手。她送他回家。站在他的门廊上，她终于透过他的眼睛看到了这个世界。",
+            "es": "Al final, cuando un hombre ataca a Scout y Jem en la oscuridad, Boo los salva. Lleva al herido Jem a casa en sus brazos. Scout finalmente lo conoce — este hombre pálido y frágil — y le toma la mano. Lo acompaña a casa. Y parada en su porche, finalmente ve el mundo a través de sus ojos."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/to-kill-a-mockingbird/art/ch3-s3.webp",
+          "text": {
+            "en": "Atticus was right. You never really understand someone until you stand in their shoes. The mockingbird of the title? It’s Tom Robinson. It’s Boo Radley. It’s every innocent person destroyed by a world that refuses to see them. And this book makes you SEE them. That’s why it matters. That’s why it will always matter.",
+            "zh": "阿蒂克斯是对的。你永远无法真正理解一个人，除非你穿上他的鞋子。书名里的知更鸟？是汤姆·鲁宾逊。是布·拉德利。是每一个被世界拒绝看见的无辜的人。这本书让你看见他们。这就是它重要的原因。永远重要。",
+            "es": "Atticus tenía razón. Nunca entiendes realmente a alguien hasta que estás en sus zapatos. ¿El ruiseñor del título? Es Tom Robinson. Es Boo Radley. Es cada persona inocente destruida por un mundo que se niega a verlos. Y este libro te hace VERLOS. Por eso importa. Por eso siempre importará."
+          }
+        }
+      ]
+    }
+  ]
+}

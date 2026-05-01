@@ -1,0 +1,546 @@
+{
+  "slug": "oliver-twist",
+  "title": {
+    "en": "Oliver Twist",
+    "zh": "雾都孤儿",
+    "es": "Oliver Twist"
+  },
+  "author": "Charles Dickens",
+  "coverImage": "/classic/oliver-twist/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Workhouse",
+        "zh": "济贫院",
+        "es": "El hospicio"
+      },
+      "coverImage": "/classic/oliver-twist/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/oliver-twist/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so this book opens with the most heartbreaking thing ever. A young woman stumbles into a workhouse — basically Victorian England's version of the worst homeless shelter you can imagine — and gives birth to a baby boy. She kisses him once, and then she dies. Just like that. No name. No family. Nobody even knows who she was.",
+            "zh": "好吧这本书的开头简直让人心碎到不行。一个年轻女人跌跌撞撞走进一个济贫院——基本上就是维多利亚时代英国最糟糕的那种收容所——然后生下了一个男孩。她亲了他一下，然后就死了。就这么突然。没有名字，没有家人，没人知道她是谁。",
+            "es": "Bueno, este libro empieza con lo más desgarrador que te puedas imaginar. Una mujer joven llega tambaleándose a un hospicio — básicamente la versión victoriana del peor refugio que puedas imaginar — y da a luz a un niño. Lo besa una vez, y se muere. Así sin más. Sin nombre. Sin familia. Nadie sabe siquiera quién era."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/oliver-twist/art/ch1-s2.webp",
+          "text": {
+            "en": "So this baby — Oliver — grows up in the workhouse, and it's AWFUL. The kids are literally starving. They get this watery gruel three times a day and that's it. They're so hungry they're scared one of them might actually start eating another kid. I'm not exaggerating, that's actually in the book.",
+            "zh": "所以这个宝宝——奥利弗——在济贫院长大，环境真的太惨了。孩子们简直是在挨饿。每天三顿就喝那种稀得跟水一样的粥，没了。他们饿到害怕其中一个人会真的开始吃别的小孩。我没夸张，书里真的是这么写的。",
+            "es": "Entonces este bebé — Oliver — crece en el hospicio, y es HORRIBLE. Los niños literalmente se mueren de hambre. Les dan una papilla aguada tres veces al día y ya. Están tan hambrientos que les da miedo que uno de ellos termine comiéndose a otro. No exagero, eso sale literalmente en el libro."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/oliver-twist/art/ch1-s3.webp",
+          "text": {
+            "en": "And then THE SCENE happens. The kids draw straws and Oliver loses, so he has to go up and ask for more food. Picture this tiny, terrified nine-year-old walking up to this huge man with a ladle and saying — \"Please, sir, I want some more.\" Five words. Five words that literally changed English literature forever.",
+            "zh": "然后那个名场面来了。孩子们抽签，奥利弗抽到了，所以他得上前去要更多的食物。想象一下，一个瘦小的、吓得发抖的九岁男孩走向一个拿着大勺子的壮汉，说——“先生，求您，我还想再要一点。”就这么几个字。几个字改变了整个英国文学史。",
+            "es": "Y entonces pasa LA ESCENA. Los niños sortean y Oliver pierde, así que tiene que ir a pedir más comida. Imagínate a este niñito aterrorizado de nueve años caminando hacia un hombre enorme con un cucharón y diciendo — \"Por favor, señor, quiero un poco más.\" Cinco palabras. Cinco palabras que cambiaron la literatura inglesa para siempre."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/oliver-twist/art/ch1-s4.webp",
+          "text": {
+            "en": "The reaction? You'd think he asked to burn down the building. The man with the ladle literally goes pale. The board of directors is SUMMONED. They act like Oliver just committed a crime. \"That boy will be hung,\" one of them says. Over a bowl of porridge. Over a child being hungry. That's the world Dickens is showing you — where asking for food is an act of rebellion.",
+            "zh": "反应呢？你以为他要放火烧楼了。拿勺子的那个人脸都白了。董事会被紧急召集。他们搞得好像奥利弗犯了什么大罪。“那个男孩迟早要被绞死，”其中一个人说。就因为一碗粥。就因为一个孩子饿了。这就是狄更斯让你看到的世界——连要饭都算造反。",
+            "es": "¿La reacción? Pensarías que pidió quemar el edificio. El hombre del cucharón literalmente se pone pálido. La junta directiva es CONVOCADA. Actúan como si Oliver hubiera cometido un crimen. \"Ese muchacho terminará en la horca,\" dice uno de ellos. Por un plato de avena. Por un niño con hambre. Ese es el mundo que Dickens te muestra — donde pedir comida es un acto de rebeldía."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/oliver-twist/art/ch1-s5.webp",
+          "text": {
+            "en": "So they decide to get rid of Oliver. They literally put up a sign offering five pounds to anyone who'll take him as an apprentice. Five pounds for a human child. And the thing is? Dickens writes all of this with this razor-sharp sarcasm, like he's barely containing his rage at how society treats its most vulnerable people. You can feel him seething on every page.",
+            "zh": "于是他们决定甩掉奥利弗。真的贴出了告示，出五英镑把他送给愿意收他当学徒的人。五英镑买一个活生生的小孩。关键是？狄更斯用那种超级犀利的讽刺笔调写这些，就像他快要压不住对这个社会如何对待弱势群体的愤怒了。你能感受到他每一页都在燃烧。",
+            "es": "Así que deciden deshacerse de Oliver. Literalmente ponen un letrero ofreciendo cinco libras a quien lo tome como aprendiz. Cinco libras por un niño humano. ¿Y sabes qué? Dickens escribe todo esto con un sarcasmo afilado como navaja, como si apenas pudiera contener su rabia por cómo la sociedad trata a los más vulnerables. Puedes sentirlo hirviendo en cada página."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/oliver-twist/art/ch1-s6.webp",
+          "text": {
+            "en": "Here's the thing that gets me though. Through ALL of this — the starvation, the cruelty, being treated like he's worthless — Oliver stays kind. He doesn't become bitter or mean. He just keeps being this gentle, sweet kid who doesn't understand why the world is so harsh to him. And that's what makes it so devastating. He deserves so much better.",
+            "zh": "但最让我受不了的是——经历了这一切，挨饿、被虐待、被当成垃圾——奥利弗依然善良。他没有变得尖酸刻薄。他就是一直做那个温柔的、单纯的孩子，不明白这个世界为什么对他这么残忍。这才是最让人心碎的地方。他值得比这好太多太多。",
+            "es": "Pero lo que a mí me destroza es esto — a pesar de TODO — el hambre, la crueldad, ser tratado como si no valiera nada — Oliver sigue siendo bueno. No se vuelve amargado ni cruel. Simplemente sigue siendo este niño dulce y gentil que no entiende por qué el mundo es tan duro con él. Y eso es lo que lo hace tan devastador. Se merece mucho más."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Undertaker's Boy",
+        "zh": "棺材铺的学徒",
+        "es": "El chico del sepulturero"
+      },
+      "coverImage": "/classic/oliver-twist/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/oliver-twist/art/ch2-s1.webp",
+          "text": {
+            "en": "So Oliver gets sold — yes, SOLD — to an undertaker named Mr. Sowerberry. An undertaker. They're literally putting an orphan child in a coffin shop. Dickens is not subtle about the symbolism here. And at first it seems like maybe it'll be okay? Mrs. Sowerberry gives him leftover scraps the dog didn't want. That's his welcome dinner. Dog leftovers.",
+            "zh": "然后奥利弗被卖了——对，是卖了——给一个叫索尔伯里的殡葬师。殡葬师啊。他们真的把一个孤儿送到了棺材铺。狄更斯这个象征意义一点都不含蓄。一开始好像还行？索尔伯里太太给他吃了狗都不要的剩菜。这就是他的欢迎晚餐。狗的剩饭。",
+            "es": "Entonces Oliver es vendido — sí, VENDIDO — a un sepulturero llamado Sr. Sowerberry. Un sepulturero. Literalmente están metiendo a un huérfano en una funeraria. Dickens no es nada sutil con el simbolismo. Y al principio parece que quizás estará bien, ¿no? La Sra. Sowerberry le da las sobras que el perro no quiso. Esa es su cena de bienvenida. Sobras del perro."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/oliver-twist/art/ch2-s2.webp",
+          "text": {
+            "en": "But here's the truly messed up part — Sowerberry realizes Oliver has this angelic sad face, right? So he makes Oliver a MUTE at children's funerals. A professional mourner. He literally uses this orphan's genuine grief and sadness as a business tool. Oliver walks in front of tiny coffins looking devastated and Sowerberry thinks it's great for business.",
+            "zh": "但更离谱的来了——索尔伯里发现奥利弗有一张天使般的悲伤脸，对吧？所以他让奥利弗在儿童葬礼上当“哑巴”。专业的哀悼者。他真的把这个孤儿发自内心的悲伤当成了赚钱工具。奥利弗走在小棺材前面一脸悲痛，索尔伯里觉得这对生意太好了。",
+            "es": "Pero aquí viene lo verdaderamente enfermo — Sowerberry se da cuenta de que Oliver tiene esta carita angelical y triste, ¿verdad? Así que lo convierte en MUDO en funerales de niños. Un doliente profesional. Literalmente usa la tristeza genuina de este huérfano como herramienta de negocio. Oliver camina delante de ataúdes diminutos con cara devastada y Sowerberry piensa que es genial para el negocio."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/oliver-twist/art/ch2-s3.webp",
+          "text": {
+            "en": "There's this other apprentice, Noah Claypole, who's bigger and older and a total bully. He picks on Oliver constantly. And one day Noah crosses the line — he starts talking trash about Oliver's mother. Calling her names. And something inside Oliver just SNAPS.",
+            "zh": "店里还有另一个学徒叫诺亚·克莱波尔，比奥利弗大，块头也大，是个十足的恶霸。他天天欺负奥利弗。有一天诺亚越线了——他开始说奥利弗妈妈的坏话。各种难听的话。然后奥利弗内心的某根弦突然就——断了。",
+            "es": "Hay otro aprendiz, Noah Claypole, que es más grande y mayor y un abusador total. Molesta a Oliver todo el tiempo. Y un día Noah cruza la línea — empieza a hablar mal de la madre de Oliver. Insultándola. Y algo dentro de Oliver simplemente ESTALLA."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/oliver-twist/art/ch2-s4.webp",
+          "text": {
+            "en": "This tiny kid who's never fought back once in his entire life just LAUNCHES at Noah. I mean full-on tackles him. And honestly? It's kind of amazing. For one moment, Oliver Twist stops being a victim and just becomes this furious kid defending his dead mother's honor. It's the first time he stands up for himself and it's so satisfying to read.",
+            "zh": "这个从来没有反抗过一次的小不点直接朝诺亚冲过去了。真的是整个人扑上去。说实话？看着还挺爽的。就那么一刻，奥利弗不再是受害者了，变成了一个愤怒地为死去的妈妈捍卫尊严的孩子。这是他第一次站起来为自己反击，读到这里真的太解气了。",
+            "es": "Este niñito que nunca se ha defendido ni una vez en toda su vida simplemente SE LANZA contra Noah. O sea, lo taclea con todo. ¿Y sabes qué? Es increíble. Por un momento, Oliver Twist deja de ser una víctima y se convierte en este niño furioso defendiendo el honor de su madre muerta. Es la primera vez que se defiende y se siente TAN bien leerlo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/oliver-twist/art/ch2-s5.webp",
+          "text": {
+            "en": "Of course, because the world is unfair, Oliver gets punished. Beaten. Locked in a cellar. Mrs. Sowerberry screams that he's a murderer. Noah acts like he nearly died. And the workhouse people show up and basically say \"We told you, he's a bad one.\" Nobody asks what Noah said. Nobody cares.",
+            "zh": "当然了，因为这个世界就是不公平，奥利弗被惩罚了。被打了。被关在地下室里。索尔伯里太太尖叫说他是杀人犯。诺亚表演得像自己差点死了。济贫院的人跑来说“我们早说了，这孩子就是坏种。”没人问诺亚说了什么。没人在乎。",
+            "es": "Por supuesto, porque el mundo es injusto, Oliver es castigado. Golpeado. Encerrado en un sótano. La Sra. Sowerberry grita que es un asesino. Noah actúa como si casi hubiera muerto. Y la gente del hospicio aparece y básicamente dice \"Se los dijimos, es un caso perdido.\" Nadie pregunta qué dijo Noah. A nadie le importa."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/oliver-twist/art/ch2-s6.webp",
+          "text": {
+            "en": "That night, Oliver does the bravest thing he's ever done. He waits until everyone's asleep, unbolts the door, and runs. Just runs. A nine-year-old kid with nothing — no money, no food, no plan — heading toward London. Because anywhere has to be better than here. And honestly? You're cheering for him so hard.",
+            "zh": "那天晚上，奥利弗做了他这辈子最勇敢的事。他等所有人都睡了，拉开门闩，跑了。就那么跑了。一个九岁的孩子，什么都没有——没钱、没吃的、没计划——朝伦敦的方向跑去。因为去哪儿都比这里好。说真的？你会拼命为他加油。",
+            "es": "Esa noche, Oliver hace lo más valiente que ha hecho en su vida. Espera a que todos estén dormidos, descorre el cerrojo de la puerta y huye. Simplemente corre. Un niño de nueve años sin nada — sin dinero, sin comida, sin plan — rumbo a Londres. Porque cualquier lugar tiene que ser mejor que este. ¿Y sabes qué? Estás animándolo con toda tu alma."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Fagin's Den",
+        "zh": "费金的贼窝",
+        "es": "La guarida de Fagin"
+      },
+      "coverImage": "/classic/oliver-twist/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/oliver-twist/art/ch3-s1.webp",
+          "text": {
+            "en": "So Oliver walks for SEVEN DAYS to reach London. Seven days, sleeping in ditches, begging for scraps. His feet are bleeding. He's barely alive. And then on the outskirts of the city, he meets this kid — this confident, swaggering boy around his age, wearing a man's coat with the sleeves rolled up and a top hat tilted at a cocky angle. This is the Artful Dodger.",
+            "zh": "奥利弗走了整整七天才到伦敦。七天啊，睡水沟里，到处求人给点吃的。脚都磨出血了。几乎半死不活。然后在城市边缘，他遇到了一个孩子——一个自信满满、大摇大摆的同龄男孩，穿着大人的外套袖子卷起来，歪戴着一顶高帽子。这就是机灵鬼道奇。",
+            "es": "Oliver camina SIETE DÍAS para llegar a Londres. Siete días, durmiendo en zanjas, mendigando sobras. Los pies le sangran. Apenas está vivo. Y entonces en las afueras de la ciudad conoce a este chico — un niño seguro de sí mismo, pavoneándose, de su edad, con un abrigo de adulto con las mangas enrolladas y un sombrero de copa ladeado con aire chulesco. Este es el Artful Dodger."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/oliver-twist/art/ch3-s2.webp",
+          "text": {
+            "en": "They arrive at this crumbling, filthy room, and there's an old man hunched over a fire, cooking sausages on a fork. His face is wrinkled and villainous and his matted red hair hangs down like a curtain. Surrounding him are half a dozen boys, all smoking pipes and drinking gin like little grown-ups. This is Fagin. And this is his gang of child pickpockets.",
+            "zh": "他们到了一个破烂肮脏的房间，一个老头弓着腰在火边用叉子烤香肠。他的脸皱巴巴的一脸奸相，乱糟糟的红发像帘子一样垂下来。周围是五六个男孩，全都在抽烟斗、喝杜松子酒，活像一群小大人。这就是费金。这就是他的童子扒手团伙。",
+            "es": "Llegan a una habitación destartalada y asquerosa, y hay un viejo encorvado sobre el fuego, cocinando salchichas en un tenedor. Su cara es arrugada y villana, y su pelo rojo enmarañado le cuelga como una cortina. A su alrededor hay media docena de chicos, todos fumando pipa y tomando ginebra como pequeños adultos. Este es Fagin. Y esta es su banda de carteristas infantiles."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/oliver-twist/art/ch3-s3.webp",
+          "text": {
+            "en": "And here's what's so creepy about Fagin — he's NICE to Oliver. Warm, even. \"We are very glad to see you, Oliver. Very glad indeed.\" He gives him sausages and a bed. After everything Oliver's been through, this is the first person who's been genuinely kind to him. Or at least that's what Oliver thinks. You know better.",
+            "zh": "最让人毛骨悚然的是——费金对奥利弗很好。甚至很温暖。“我们非常高兴见到你，奥利弗。真的非常高兴。”给他香肠吃，给他床睡。经历了那么多之后，这是第一个对他真正友善的人。至少奥利弗是这么以为的。但你比他清楚。",
+            "es": "Y aquí está lo escalofriante de Fagin — es AMABLE con Oliver. Cálido, incluso. \"Estamos muy contentos de verte, Oliver. Muy contentos.\" Le da salchichas y una cama. Después de todo lo que Oliver ha pasado, esta es la primera persona que ha sido genuinamente amable con él. O al menos eso cree Oliver. Tú sabes más que él."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/oliver-twist/art/ch3-s4.webp",
+          "text": {
+            "en": "The next morning, Oliver watches Fagin pull out a box of stolen treasures — watches, jewels, brooches — and lovingly sort through them with this disturbing, greedy glow in his eyes. When Fagin realizes Oliver is watching, his whole face changes. He grabs a bread knife. For one terrifying second you think he's going to kill this child. But then he laughs it off. \"Clever boy,\" he says. And you realize — Oliver is in real danger.",
+            "zh": "第二天早上，奥利弗看到费金拿出一个箱子，里面全是赃物——怀表、珠宝、胸针——他满脸贪婪地一件件摩挲着。当费金发现奥利弗在看，他整张脸变了。他抓起一把面包刀。有那么恐怖的一秒你以为他要杀了这个孩子。但他笑了笑。“聪明的孩子，”他说。然后你意识到——奥利弗真的身处险境了。",
+            "es": "A la mañana siguiente, Oliver ve a Fagin sacar una caja de tesoros robados — relojes, joyas, broches — y revisarlos amorosamente con un brillo perturbador y codicioso en los ojos. Cuando Fagin se da cuenta de que Oliver está mirando, toda su cara cambia. Agarra un cuchillo de pan. Por un segundo aterrador crees que va a matar a este niño. Pero luego se ríe. \"Chico listo,\" dice. Y te das cuenta — Oliver está en peligro real."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/oliver-twist/art/ch3-s5.webp",
+          "text": {
+            "en": "After days cooped up in Fagin's den, Oliver finally goes out with the Dodger and another boy called Charley Bates. He thinks they're going to work — like, actual jobs. Sweet, naive Oliver. They wander through packed London streets and suddenly the Dodger stops near an old gentleman browsing at a bookstall.",
+            "zh": "在费金窝里待了好几天后，奥利弗终于跟道奇和另一个叫查理·贝茨的男孩出门了。他以为他们是去工作——真正的工作那种。天真可爱的奥利弗。他们穿过拥挤的伦敦街头，突然道奇在一个正翻书的老先生旁边停了下来。",
+            "es": "Después de días encerrado en la guarida de Fagin, Oliver por fin sale con el Dodger y otro chico llamado Charley Bates. Piensa que van a trabajar — o sea, trabajos de verdad. Dulce e ingenuo Oliver. Deambulan por las calles abarrotadas de Londres y de repente el Dodger se detiene cerca de un anciano que hojea libros en un puesto."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/oliver-twist/art/ch3-s6.webp",
+          "text": {
+            "en": "Oliver watches in horror as the Dodger's hand slides into the old man's pocket and pulls out a silk handkerchief. Charley Bates stifles a laugh. And suddenly Oliver GETS IT. The games. The training. Fagin's kindness. It all clicks in the worst possible second. These boys are pickpockets. And he's supposed to be one too.",
+            "zh": "奥利弗惊恐地看着道奇的手伸进老先生的口袋，抽出了一条丝绸手帕。查理·贝茨憋着笑。然后奥利弗突然明白了。那些游戏。那些训练。费金的好意。在最糟糕的一刻全串起来了。这些男孩是扒手。而他也应该成为其中一个。",
+            "es": "Oliver observa horrorizado cómo la mano del Dodger se desliza en el bolsillo del anciano y saca un pañuelo de seda. Charley Bates reprime una risa. Y de repente Oliver LO ENTIENDE. Los juegos. El entrenamiento. La amabilidad de Fagin. Todo encaja en el peor segundo posible. Estos chicos son carteristas. Y se supone que él también debe serlo."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/oliver-twist/art/ch3-s7.webp",
+          "text": {
+            "en": "Oliver panics and runs. And what does the old gentleman see? A scared kid running away from him. \"Stop thief!\" someone yells, and suddenly the entire street is chasing Oliver. Not the Dodger. Not Charley. Oliver. The innocent one. The whole crowd is after this starving little kid and it's the most unfair thing ever.",
+            "zh": "奥利弗吓坏了，转身就跑。那老先生看到了什么？一个吓得要命的孩子在跑。“抓小偷！”有人喊，突然整条街都在追奥利弗。不是道奇。不是查理。是奥利弗。那个无辜的。整条街的人都在追这个快饿死的小孩，这简直是世界上最不公平的事。",
+            "es": "Oliver entra en pánico y corre. ¿Y qué ve el anciano? Un niño asustado huyendo de él. \"¡Al ladrón!\" grita alguien, y de repente toda la calle persigue a Oliver. No al Dodger. No a Charley. A Oliver. Al inocente. Toda la multitud detrás de este niñito hambriento y es lo más injusto del mundo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Snatched Back",
+        "zh": "再入虎口",
+        "es": "De vuelta al infierno"
+      },
+      "coverImage": "/classic/oliver-twist/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/oliver-twist/art/ch4-s1.webp",
+          "text": {
+            "en": "So things are actually going WELL for once. Mr. Brownlow gives Oliver new clothes, new books, treats him like a real person. Oliver is so happy he barely knows what to do with himself. He's never been loved before and he keeps thinking it's all a dream. But this is Dickens, so obviously happiness can't last.",
+            "zh": "事情居然开始好转了。布朗洛先生给奥利弗买新衣服、新书，把他当成一个真正的人来对待。奥利弗开心到不知所措。他从来没有被爱过，总觉得这一切是在做梦。但这是狄更斯的书，所以幸福显然不可能持久。",
+            "es": "Así que por una vez las cosas van BIEN. El Sr. Brownlow le da a Oliver ropa nueva, libros nuevos, lo trata como una persona real. Oliver está tan feliz que apenas sabe qué hacer consigo mismo. Nunca ha sido querido y sigue pensando que todo es un sueño. Pero esto es Dickens, así que obviamente la felicidad no puede durar."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/oliver-twist/art/ch4-s2.webp",
+          "text": {
+            "en": "Fagin is FURIOUS that Oliver is gone. Not because he cares about Oliver — but because Oliver knows where his hideout is and could talk to the police. He teams up with this terrifying man named Bill Sikes. Bill is... okay, imagine the scariest person you've ever seen, then make him worse. He's a violent, brutal criminal with a dog as mean as he is.",
+            "zh": "费金气疯了因为奥利弗跑了。不是因为他在乎奥利弗——而是因为奥利弗知道他窝点在哪里，可能会告诉警察。他和一个叫比尔·赛克斯的恐怖男人联手了。比尔……这么说吧，想象你见过的最可怕的人，然后再可怕十倍。他是一个暴力凶残的罪犯，连他的狗都跟他一样凶。",
+            "es": "Fagin está FURIOSO porque Oliver se fue. No porque le importe Oliver — sino porque Oliver sabe dónde está su escondite y podría hablar con la policía. Se alía con este hombre aterrador llamado Bill Sikes. Bill es... a ver, imagina la persona más aterradora que hayas visto, y hazla peor. Es un criminal violento y brutal con un perro tan malvado como él."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/oliver-twist/art/ch4-s3.webp",
+          "text": {
+            "en": "And then there's Nancy. Nancy is Bill's girlfriend and one of the most heartbreaking characters in the whole book. She grew up in Fagin's gang too — she was a child thief just like the boys. Now she's trapped in this horrible life with a man who beats her, and she KNOWS how wrong it all is but she can't see a way out.",
+            "zh": "然后是南希。南希是比尔的女朋友，也是整本书里最让人心碎的角色之一。她也是在费金的团伙里长大的——小时候也是小偷。现在她被困在这种可怕的生活里，跟一个打她的男人在一起。她知道这一切都是错的，但她看不到出路。",
+            "es": "Y luego está Nancy. Nancy es la novia de Bill y uno de los personajes más desgarradores de todo el libro. Ella también creció en la banda de Fagin — fue una niña ladrona igual que los chicos. Ahora está atrapada en esta vida horrible con un hombre que la golpea, y SABE lo mal que está todo pero no ve una salida."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/oliver-twist/art/ch4-s4.webp",
+          "text": {
+            "en": "Mr. Brownlow sends Oliver on an errand — just return some books to the bookseller. A simple task. Oliver is SO excited to prove he's trustworthy. He practically skips out the door. And then Nancy and Sikes grab him on the street. Nancy is crying the whole time, calling him \"dear\" even as she's kidnapping him. She hates what she's doing but she's too scared of Bill to stop.",
+            "zh": "布朗洛先生让奥利弗跑个腿——把几本书还给书商。很简单的事。奥利弗超级兴奋想证明自己值得信任。他几乎是蹦蹦跳跳出门的。然后南希和赛克斯在街上抓住了他。南希整个过程都在哭，一边绑架他一边叫他“亲爱的”。她恨自己在做的事，但她太怕比尔了不敢停。",
+            "es": "El Sr. Brownlow manda a Oliver a hacer un recado — solo devolver unos libros al librero. Una tarea simple. Oliver está TAN emocionado de demostrar que es de confianza. Prácticamente sale saltando por la puerta. Y entonces Nancy y Sikes lo agarran en la calle. Nancy está llorando todo el tiempo, llamándolo \"cariño\" mientras lo secuestra. Odia lo que está haciendo pero le tiene demasiado miedo a Bill para detenerse."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/oliver-twist/art/ch4-s5.webp",
+          "text": {
+            "en": "They drag Oliver back to Fagin's den and rip off his nice new clothes. Fagin takes the money Mr. Brownlow gave him. Everything good is stripped away. And the worst part? Oliver knows that Mr. Brownlow will think he stole the books and the money and ran away. That the one person who trusted him will now believe he's a thief. That thought destroys him more than anything.",
+            "zh": "他们把奥利弗拖回费金的窝里，把他漂亮的新衣服撕掉。费金拿走了布朗洛先生给他的钱。所有好的东西都被剥夺了。最糟糕的是？奥利弗知道布朗洛先生会以为他偷了书和钱跑了。那个唯一信任他的人现在会认为他是小偷。这个念头比什么都更能击垮他。",
+            "es": "Lo arrastran de vuelta a la guarida de Fagin y le arrancan su linda ropa nueva. Fagin se queda con el dinero que el Sr. Brownlow le dio. Todo lo bueno es arrancado. ¿Y lo peor? Oliver sabe que el Sr. Brownlow va a pensar que robó los libros y el dinero y huyó. Que la única persona que confió en él ahora creerá que es un ladrón. Ese pensamiento lo destruye más que cualquier otra cosa."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/oliver-twist/art/ch4-s6.webp",
+          "text": {
+            "en": "Oliver tries to run. He screams for help. But Fagin beats him with a club and the other boys hold him down. And then Nancy — this is the moment you start loving Nancy — she throws herself between Fagin and Oliver. \"You've got the boy, what more do you want?\" she screams. \"I won't stand for it!\" She's shaking with fury, and everyone in the room goes silent. Even Bill Sikes looks surprised.",
+            "zh": "奥利弗想跑。他大喊救命。但费金用棍子打他，其他男孩把他按住。然后南希——就是这一刻你开始爱上南希——她冲到费金和奥利弗之间。“你已经把人抓回来了还想怎样？”她尖叫。“我不允许这样！”她气得浑身发抖，房间里所有人都安静了。连比尔·赛克斯都一脸惊讶。",
+            "es": "Oliver intenta huir. Grita pidiendo ayuda. Pero Fagin lo golpea con un garrote y los otros chicos lo sujetan. Y entonces Nancy — este es el momento en que empiezas a amar a Nancy — se lanza entre Fagin y Oliver. \"¡Ya tienen al chico, qué más quieren!\" grita. \"¡No lo voy a permitir!\" Está temblando de furia, y todos en la habitación se quedan en silencio. Hasta Bill Sikes se ve sorprendido."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Burglary",
+        "zh": "入室行窃",
+        "es": "El robo"
+      },
+      "coverImage": "/classic/oliver-twist/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/oliver-twist/art/ch5-s1.webp",
+          "text": {
+            "en": "Fagin and Sikes have a plan. They need a small child to climb through a tiny window during a burglary of a house out in the country. Guess who that small child is going to be? Oliver is literally being used as a tool — shoved through a window in the middle of the night to unlock a door for criminals. He's terrified. He begs them not to make him do it.",
+            "zh": "费金和赛克斯有个计划。他们需要一个小孩子从一个小窗户爬进去，去乡下的一栋房子行窃。猜猜那个小孩子会是谁？奥利弗真的被当成了工具——深更半夜被塞进窗户里去给罪犯开门。他吓坏了。他求他们不要逼他做这件事。",
+            "es": "Fagin y Sikes tienen un plan. Necesitan un niño pequeño que pueda trepar por una ventana diminuta durante un robo a una casa en el campo. ¿Adivina quién va a ser ese niño? Oliver es literalmente usado como una herramienta — metido por una ventana en medio de la noche para abrir la puerta a los criminales. Está aterrorizado. Les suplica que no lo obliguen."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/oliver-twist/art/ch5-s2.webp",
+          "text": {
+            "en": "Sikes holds a pistol to Oliver's head. \"If you speak a word when you're inside, I'll shoot you dead.\" He means it. You know he means it. Oliver is shoved through the window into pitch darkness, his heart hammering so hard you can practically hear it through the pages.",
+            "zh": "赛克斯把手枪顶在奥利弗头上。“进去以后你敢吱一声，我就毙了你。”他是认真的。你知道他是认真的。奥利弗被塞进窗户，进入一片漆黑，他的心跳得太厉害了，你几乎能隔着书页听到。",
+            "es": "Sikes le apunta con una pistola a la cabeza. \"Si dices una sola palabra cuando estés adentro, te mato.\" Lo dice en serio. Sabes que lo dice en serio. Oliver es empujado por la ventana hacia la oscuridad total, su corazón latiendo tan fuerte que casi puedes escucharlo a través de las páginas."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/oliver-twist/art/ch5-s3.webp",
+          "text": {
+            "en": "But Oliver makes a decision. The SECOND he's inside, he's going to scream and wake up the household. He'd rather die than be a thief. And he does — he starts to cry out — but before he can finish, the servants are already awake. There's a flash. A bang. Oliver is shot. A bullet tears through his arm and he crumples to the floor.",
+            "zh": "但奥利弗做了一个决定。他进去的那一秒，就要大喊叫醒全家人。他宁死也不要当小偷。他做到了——他开始喊——但还没喊完，仆人们已经醒了。一道闪光。一声巨响。奥利弗被打中了。一颗子弹穿过他的手臂，他瘫倒在地。",
+            "es": "Pero Oliver toma una decisión. En el SEGUNDO en que esté adentro, va a gritar y despertar a toda la casa. Prefiere morir antes que ser ladrón. Y lo hace — empieza a gritar — pero antes de que termine, los sirvientes ya están despiertos. Un destello. Un estallido. Oliver recibe un balazo. Una bala le atraviesa el brazo y se desploma en el suelo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/oliver-twist/art/ch5-s4.webp",
+          "text": {
+            "en": "Sikes grabs Oliver — who's bleeding everywhere — and drags him back through the window. They run through the freezing night, Sikes carrying this wounded child under his arm like a package. At some point, Sikes realizes the chase is too close. So he dumps Oliver in a ditch. Just leaves him there, shot and bleeding and unconscious, in the middle of nowhere.",
+            "zh": "赛克斯抓起浑身是血的奥利弗，把他拖出窗户。他们在冰冷的夜里奔跑，赛克斯把这个受伤的孩子夹在胳膊下面像个包裹。跑到某个地方，赛克斯发现追兵太近了。所以他把奥利弗丢在了水沟里。就那么把他扔在那里，中了枪，流着血，昏迷不醒，前不着村后不着店。",
+            "es": "Sikes agarra a Oliver — que sangra por todos lados — y lo arrastra de vuelta por la ventana. Corren en la noche helada, Sikes cargando a este niño herido bajo el brazo como un paquete. En algún momento, Sikes se da cuenta de que la persecución está demasiado cerca. Así que tira a Oliver en una zanja. Lo deja ahí, baleado, sangrando e inconsciente, en medio de la nada."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/oliver-twist/art/ch5-s5.webp",
+          "text": {
+            "en": "When morning comes, Oliver somehow drags himself to the only door he can find — and it's the SAME HOUSE they tried to rob. He collapses on the doorstep. And here's where Dickens does something beautiful. The people inside — Mrs. Maylie and her niece Rose — they don't see a criminal. They see a wounded child. They take him in and save his life.",
+            "zh": "天亮了，奥利弗不知怎么挣扎着爬到他能找到的唯一一扇门前——居然就是他们昨晚想抢的那栋房子。他倒在门口台阶上。狄更斯在这里做了一件很美的事。里面的人——梅利太太和她的侄女罗丝——她们看到的不是罪犯，而是一个受伤的孩子。她们收留了他，救了他的命。",
+            "es": "Cuando llega la mañana, Oliver de alguna manera se arrastra hasta la única puerta que puede encontrar — y es la MISMA CASA que intentaron robar. Se desploma en el umbral. Y aquí es donde Dickens hace algo hermoso. Las personas adentro — la Sra. Maylie y su sobrina Rose — no ven a un criminal. Ven a un niño herido. Lo acogen y le salvan la vida."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/oliver-twist/art/ch5-s6.webp",
+          "text": {
+            "en": "Rose Maylie is maybe the kindest person in this whole book. She fights the servants who want to turn Oliver over to the police. She nurses him back to health. She BELIEVES him when he tells his story. And for the second time, Oliver gets a glimpse of what a real family could feel like. But you're reading with one eye closed because you know Fagin is still out there.",
+            "zh": "罗丝·梅利可能是整本书里最善良的人。她和想把奥利弗交给警察的仆人们争辩。她照顾他恢复健康。当奥利弗讲述自己的故事时，她相信了他。奥利弗第二次体会到了真正的家是什么感觉。但你读的时候心一直悬着，因为你知道费金还在外面。",
+            "es": "Rose Maylie es quizás la persona más bondadosa de todo este libro. Pelea con los sirvientes que quieren entregar a Oliver a la policía. Lo cuida hasta que se recupera. Le CREE cuando cuenta su historia. Y por segunda vez, Oliver vislumbra lo que podría ser una familia real. Pero lees con un ojo cerrado porque sabes que Fagin todavía anda suelto."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "Nancy's Secret",
+        "zh": "南希的秘密",
+        "es": "El secreto de Nancy"
+      },
+      "coverImage": "/classic/oliver-twist/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/oliver-twist/art/ch6-s1.webp",
+          "text": {
+            "en": "Okay this is where the book gets REALLY intense. Nancy overhears Fagin and a creepy man named Monks plotting something about Oliver. Monks keeps saying Oliver needs to be destroyed — not killed exactly, but corrupted, turned into a criminal forever. And it's clearly personal. Monks HATES this kid and you don't know why yet.",
+            "zh": "好了这里开始书变得真的超紧张。南希偷听到费金和一个叫蒙克斯的诡异男人在密谋关于奥利弗的事。蒙克斯一直说必须毁掉奥利弗——不是杀他，而是让他堕落，永远变成罪犯。而且这显然是私人恩怨。蒙克斯恨透了这个孩子，你还不知道为什么。",
+            "es": "Bueno, aquí es donde el libro se pone REALMENTE intenso. Nancy escucha a Fagin y a un hombre siniestro llamado Monks tramando algo sobre Oliver. Monks sigue diciendo que Oliver debe ser destruido — no asesinado exactamente, sino corrompido, convertido en criminal para siempre. Y es claramente personal. Monks ODIA a este niño y no sabes por qué todavía."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/oliver-twist/art/ch6-s2.webp",
+          "text": {
+            "en": "Nancy makes the most dangerous decision of her life. She drugs Bill Sikes's drink — her own boyfriend, the most violent man in London — waits until he passes out, and sneaks out into the night. She walks across the entire city to find Rose Maylie. She's risking everything. If Bill finds out, she's dead. She knows that. She goes anyway.",
+            "zh": "南希做出了她人生中最危险的决定。她在比尔·赛克斯的酒里下了药——她自己的男朋友，伦敦最暴力的人——等他昏过去后偷偷溜出门。她走过整个城市去找罗丝·梅利。她在拿命去赌。如果比尔发现了，她死定了。她知道。但她还是去了。",
+            "es": "Nancy toma la decisión más peligrosa de su vida. Le pone droga en la bebida a Bill Sikes — su propio novio, el hombre más violento de Londres — espera hasta que se desmaya, y sale a escondidas en la noche. Camina por toda la ciudad para encontrar a Rose Maylie. Está arriesgando todo. Si Bill se entera, está muerta. Lo sabe. Va de todas formas."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/oliver-twist/art/ch6-s3.webp",
+          "text": {
+            "en": "The meeting on London Bridge at midnight is one of the most famous scenes in all of English literature. Nancy tells Rose everything — about Monks, about the plot against Oliver, about where they meet. Rose begs Nancy to leave her life behind, to let them protect her. And Nancy says no. She can't abandon Bill, even though he'll probably kill her. She loves him. It's devastating.",
+            "zh": "午夜伦敦桥上的会面是整个英国文学最著名的场景之一。南希把一切都告诉了罗丝——关于蒙克斯，关于针对奥利弗的阴谋，关于他们的碰头地点。罗丝恳求南希离开那种生活，让她们保护她。南希说不。她不能抛下比尔，即使他可能会杀了她。她爱他。这让人心碎。",
+            "es": "El encuentro en el Puente de Londres a medianoche es una de las escenas más famosas de toda la literatura inglesa. Nancy le cuenta todo a Rose — sobre Monks, sobre la conspiración contra Oliver, sobre dónde se reúnen. Rose le suplica a Nancy que deje esa vida, que la dejen protegerla. Y Nancy dice que no. No puede abandonar a Bill, aunque probablemente la mate. Lo ama. Es devastador."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/oliver-twist/art/ch6-s4.webp",
+          "text": {
+            "en": "Here's what kills me about Nancy. She's not some angel. She helped kidnap Oliver. She's been a thief since childhood. But she draws a line. She looks at this innocent kid and says \"Not him. Not this.\" She risks her life to save a boy she barely knows because she sees in him the childhood that was stolen from her. That's real courage.",
+            "zh": "南希最让我受不了的地方是——她不是什么天使。她参与了绑架奥利弗。她从小就是小偷。但她有底线。她看着这个无辜的孩子说“不能是他。不能这样。”她拿命去救一个她几乎不认识的男孩，因为她在他身上看到了自己被偷走的童年。这才是真正的勇气。",
+            "es": "Lo que me mata de Nancy es esto. No es ningún ángel. Ayudó a secuestrar a Oliver. Ha sido ladrona desde niña. Pero traza una línea. Mira a este niño inocente y dice \"A él no. Esto no.\" Arriesga su vida para salvar a un chico que apenas conoce porque ve en él la infancia que le robaron. Eso es verdadero coraje."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/oliver-twist/art/ch6-s5.webp",
+          "text": {
+            "en": "But Fagin has spies everywhere. One of his boys followed Nancy. He saw the whole meeting. He heard everything. And when Fagin learns that Nancy betrayed them, his eyes go cold. He doesn't go to Nancy himself — he's too smart for that. Instead, he goes to Bill Sikes and tells him. He knows exactly what Bill will do.",
+            "zh": "但费金到处都有眼线。他的一个手下跟踪了南希。他看到了整个会面。听到了一切。当费金得知南希背叛了他们，他的眼神变得冰冷。他没有自己去找南希——他太狡猾了。他去找了比尔·赛克斯，告诉了他。他完全知道比尔会做什么。",
+            "es": "Pero Fagin tiene espías en todas partes. Uno de sus chicos siguió a Nancy. Vio toda la reunión. Escuchó todo. Y cuando Fagin se entera de que Nancy los traicionó, sus ojos se vuelven fríos. No va a buscar a Nancy él mismo — es demasiado astuto para eso. En cambio, va con Bill Sikes y se lo cuenta. Sabe exactamente lo que Bill hará."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/oliver-twist/art/ch6-s6.webp",
+          "text": {
+            "en": "And this is Fagin at his absolute worst. He manipulates Bill into a murderous rage and then steps back to watch. He never gets his own hands dirty. He uses people — children, women, anyone — and throws them away when they're no longer useful. Nancy was one of his kids once. He raised her. And now he's sent her boyfriend to kill her without a second thought.",
+            "zh": "这就是费金最阴险的时刻。他把比尔激怒到杀意上头，然后退后一步坐山观虎斗。他自己的手永远不沾血。他利用人——孩子、女人、任何人——等没用了就扔掉。南希曾经也是他的孩子之一。他把她养大的。现在他派她的男朋友去杀她，眼都不眨一下。",
+            "es": "Y este es Fagin en su peor momento. Manipula a Bill hasta llevarlo a una furia asesina y luego se hace a un lado para mirar. Nunca se ensucia las manos. Usa a la gente — niños, mujeres, a quien sea — y los desecha cuando ya no son útiles. Nancy fue una de sus niñas alguna vez. Él la crió. Y ahora ha mandado a su novio a matarla sin pensarlo dos veces."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Bill Sikes",
+        "zh": "比尔·赛克斯",
+        "es": "Bill Sikes"
+      },
+      "coverImage": "/classic/oliver-twist/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/oliver-twist/art/ch7-s1.webp",
+          "text": {
+            "en": "I need to warn you — this chapter is the darkest part of the book. Bill Sikes storms home in a blind rage. Nancy sees his face and knows immediately. She falls to her knees. She begs. She holds up Rose Maylie's handkerchief — proof that she could have escaped, that good people offered to save her — and she chose to come back to HIM. She chose love over safety.",
+            "zh": "我得先提醒你——这一章是整本书最黑暗的部分。比尔·赛克斯怒火冲天地冲回家。南希看到他的脸就什么都明白了。她跪下了。她求饶。她举起罗丝·梅利的手帕——证明她本可以逃走的，好心人要救她的——但她选择了回到他身边。她选择了爱，而不是安全。",
+            "es": "Necesito advertirte — este capítulo es la parte más oscura del libro. Bill Sikes llega a casa en una furia ciega. Nancy ve su cara y lo sabe inmediatamente. Cae de rodillas. Suplica. Levanta el pañuelo de Rose Maylie — prueba de que podría haber escapado, de que gente buena le ofreció salvarla — y eligió volver con ÉL. Eligió el amor sobre la seguridad."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/oliver-twist/art/ch7-s2.webp",
+          "text": {
+            "en": "Bill kills Nancy. I won't describe it because Dickens barely can. He writes it in this halting, horrified way, like even HE can't believe he's telling this story. The room goes still. Bull's-eye, Sikes's dog, cowers in the corner, streaked with blood. And Bill just stands there, staring at what he's done. It's one of the most disturbing scenes in Victorian literature.",
+            "zh": "比尔杀了南希。我不会描述细节，因为连狄更斯都几乎写不下去。他用那种断断续续的、恐惧的笔调写着，好像连他自己都不敢相信他在讲这个故事。房间一片死寂。公牛眼——赛克斯的狗——蜷缩在角落，身上溅满了血。比尔就那么站着，盯着他做的一切。这是维多利亚文学中最令人不安的场景之一。",
+            "es": "Bill mata a Nancy. No voy a describirlo porque Dickens apenas puede. Lo escribe de esta manera entrecortada y horrorizada, como si ni ÉL pudiera creer que está contando esta historia. La habitación queda en silencio. Bull's-eye, el perro de Sikes, se encoge en la esquina, manchado de sangre. Y Bill simplemente se queda ahí, mirando lo que ha hecho. Es una de las escenas más perturbadoras de la literatura victoriana."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/oliver-twist/art/ch7-s3.webp",
+          "text": {
+            "en": "What follows is incredible writing. Sikes tries to run but he can't escape what he's done. Everywhere he goes, he sees Nancy's eyes. He joins a firefighting crew to distract himself — doesn't work. He hears people whispering about the murder at every inn. He can't eat. He can't sleep. His dog follows him with those bloody paws and he keeps trying to drown it because it's a witness to what he did.",
+            "zh": "接下来的描写太厉害了。赛克斯想逃但逃不掉自己做的事。不管走到哪里，他都看到南希的眼睛。他加入一个救火队想分散注意力——没用。每到一个旅店都听到人们在窃窃私语讨论这桩谋杀。他吃不下。睡不着。他的狗带着血爪跟着他，他一直想淹死它，因为它是他罪行的证人。",
+            "es": "Lo que sigue es una escritura increíble. Sikes intenta huir pero no puede escapar de lo que hizo. A donde sea que vaya, ve los ojos de Nancy. Se une a una brigada de bomberos para distraerse — no funciona. Escucha a la gente susurrando sobre el asesinato en cada posada. No puede comer. No puede dormir. Su perro lo sigue con esas patas ensangrentadas y sigue intentando ahogarlo porque es testigo de lo que hizo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/oliver-twist/art/ch7-s4.webp",
+          "text": {
+            "en": "The whole city is hunting Sikes now. He flees back to London, to Jacob's Island — this rotten, crumbling slum surrounded by a stinking ditch. A crowd gathers below. Torches and fury. Sikes climbs to the roof, planning to lower himself down the other side with a rope. The crowd roars. The dog barks. And in this moment of pure terror, something breaks inside him.",
+            "zh": "整个城市都在追捕赛克斯。他逃回伦敦，逃到雅各布岛——一个破烂的、摇摇欲坠的贫民窟，被一条恶臭的沟渠包围。人群聚集在下面。火把和怒火。赛克斯爬上屋顶，打算用绳子从另一边下去。人群怒吼。狗在叫。在这个纯粹恐惧的时刻，他内心深处什么东西断裂了。",
+            "es": "Toda la ciudad está cazando a Sikes ahora. Huye de vuelta a Londres, a la Isla de Jacob — este barrio podrido y derrumbándose rodeado por una zanja apestosa. Una multitud se reúne abajo. Antorchas y furia. Sikes sube al tejado, planeando descolgarse por el otro lado con una cuerda. La multitud ruge. El perro ladra. Y en este momento de puro terror, algo se quiebra dentro de él."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/oliver-twist/art/ch7-s5.webp",
+          "text": {
+            "en": "He looks down and sees Nancy's eyes in the crowd. Of course they're not really there — but HE sees them. He staggers. The rope loops around his neck as he falls. Bill Sikes dies on that rooftop, hanged by his own rope, killed by his own guilt. Even the dog leaps after him and dies. Dickens doesn't let anyone connected to this violence survive.",
+            "zh": "他往下看，在人群中看到了南希的眼睛。当然不是真的——但他看到了。他踉跄了。绳子在他坠落时套住了他的脖子。比尔·赛克斯就在那个屋顶上死了，被自己的绳子吊死，被自己的罪疚杀死。连那条狗都跳下去摔死了。狄更斯不让任何与这场暴力有关的存在活下来。",
+            "es": "Mira hacia abajo y ve los ojos de Nancy en la multitud. Por supuesto que no están realmente ahí — pero ÉL los ve. Se tambalea. La cuerda se le enreda en el cuello mientras cae. Bill Sikes muere en ese tejado, ahorcado por su propia cuerda, asesinado por su propia culpa. Hasta el perro salta tras él y muere. Dickens no deja que nadie conectado a esta violencia sobreviva."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/oliver-twist/art/ch7-s6.webp",
+          "text": {
+            "en": "And you know what? Even though Sikes is a monster, Dickens makes you feel the horror of what guilt does to a person. Not sympathy exactly — but understanding. That's what makes Dickens a genius. Nobody in this book is just a villain. They're all trapped by the systems that made them. Except maybe Fagin. Fagin chose. And his time is coming.",
+            "zh": "你知道吗？虽然赛克斯是个恶魔，但狄更斯让你感受到罪疚对一个人的摧残。不完全是同情——但是理解。这就是狄更斯的天才之处。这本书里没有人只是一个坏人。他们都被塑造他们的制度困住了。除了费金。费金是自己选择的。他的报应快来了。",
+            "es": "¿Y sabes qué? Aunque Sikes es un monstruo, Dickens te hace sentir el horror de lo que la culpa le hace a una persona. No simpatía exactamente — pero comprensión. Eso es lo que hace a Dickens un genio. Nadie en este libro es solo un villano. Todos están atrapados por los sistemas que los crearon. Excepto quizás Fagin. Fagin eligió. Y su hora está llegando."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "Oliver's True Identity",
+        "zh": "奥利弗的真实身世",
+        "es": "La verdadera identidad de Oliver"
+      },
+      "coverImage": "/classic/oliver-twist/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/oliver-twist/art/ch8-s1.webp",
+          "text": {
+            "en": "Remember Monks — that creepy guy plotting with Fagin? Turns out he's Oliver's HALF-BROTHER. I KNOW. His real name is Edward Leeford, and he and Oliver share the same father. Their father left a will saying Oliver should inherit everything — but ONLY if Oliver never stained his name with crime. That's why Monks wanted him turned into a thief. To steal his inheritance.",
+            "zh": "还记得蒙克斯吗——那个跟费金密谋的诡异男人？原来他是奥利弗的同父异母哥哥。我知道对吧！他真名叫爱德华·利福德，和奥利弗是同一个父亲。他们的父亲留了遗嘱说奥利弗应该继承一切——但只有在奥利弗从未以犯罪玷污自己的名声的情况下。这就是蒙克斯想把他变成小偷的原因。为了偷走他的遗产。",
+            "es": "¿Recuerdas a Monks — ese tipo siniestro que conspiraba con Fagin? Resulta que es el MEDIO HERMANO de Oliver. LO SÉ. Su verdadero nombre es Edward Leeford, y él y Oliver comparten el mismo padre. Su padre dejó un testamento diciendo que Oliver debería heredar todo — pero SOLO si Oliver nunca manchaba su nombre con el crimen. Por eso Monks quería convertirlo en ladrón. Para robar su herencia."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/oliver-twist/art/ch8-s2.webp",
+          "text": {
+            "en": "So Monks DESTROYED the will. He threw the evidence into a river. He paid Fagin to corrupt Oliver. He did everything he could to make sure this innocent kid would be dragged into a life of crime and lose his birthright forever. All because of jealousy and greed. He literally tried to erase his own brother from existence.",
+            "zh": "蒙克斯销毁了遗嘱。他把证据扔进了河里。他花钱让费金去腐蚀奥利弗。他做了一切能做的来确保这个无辜的孩子被拖入犯罪生涯，永远失去他的继承权。都是因为嫉妒和贪婪。他真的试图从世上抹除自己的亲弟弟。",
+            "es": "Así que Monks DESTRUYÓ el testamento. Tiró la evidencia a un río. Le pagó a Fagin para corromper a Oliver. Hizo todo lo posible para asegurarse de que este niño inocente fuera arrastrado a una vida de crimen y perdiera su herencia para siempre. Todo por celos y codicia. Literalmente intentó borrar a su propio hermano de la existencia."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/oliver-twist/art/ch8-s3.webp",
+          "text": {
+            "en": "And remember the portrait on Mr. Brownlow's wall — the woman's face Oliver couldn't stop staring at? That was his mother. Mr. Brownlow was a friend of Oliver's father. He'd been looking at Oliver's face this whole time seeing the resemblance and not quite putting it together. When the truth comes out, Brownlow literally weeps. He's been searching for this child without even knowing it.",
+            "zh": "还记得布朗洛先生墙上的那幅画吗——奥利弗一直盯着看的那张女人的脸？那是他的母亲。布朗洛先生是奥利弗父亲的朋友。他一直看着奥利弗的脸，感觉似曾相识却又说不上来。当真相揭开时，布朗洛真的哭了。他一直在寻找这个孩子，自己却不知道。",
+            "es": "¿Y recuerdas el retrato en la pared del Sr. Brownlow — el rostro de mujer que Oliver no podía dejar de mirar? Era su madre. El Sr. Brownlow era amigo del padre de Oliver. Había estado mirando la cara de Oliver todo este tiempo viendo el parecido sin poder conectar las piezas. Cuando la verdad sale a la luz, Brownlow literalmente llora. Ha estado buscando a este niño sin siquiera saberlo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/oliver-twist/art/ch8-s4.webp",
+          "text": {
+            "en": "But wait — there's MORE. Rose Maylie? The kind young woman who saved Oliver after the burglary? She's Oliver's AUNT. His mother's younger sister. They've been family this whole time and didn't know it. When Rose finds out, she breaks down completely. This poor girl thought she was a nameless orphan too. Now she has a nephew and a history and people who love her.",
+            "zh": "等等——还有更多。罗丝·梅利？那个在入室行窃后救了奥利弗的善良姑娘？她是奥利弗的姨妈。他妈妈的妹妹。他们一直都是一家人却不知道。当罗丝发现真相时，她完全崩溃了。这个可怜的女孩以为自己也是个无名的孤儿。现在她有了侄子、有了来历、有了爱她的人。",
+            "es": "Pero espera — hay MÁS. ¿Rose Maylie? ¿La joven bondadosa que salvó a Oliver después del robo? Es la TÍA de Oliver. La hermana menor de su madre. Han sido familia todo este tiempo y no lo sabían. Cuando Rose se entera, se derrumba completamente. Esta pobre chica pensaba que era una huérfana sin nombre también. Ahora tiene un sobrino, una historia y personas que la aman."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/oliver-twist/art/ch8-s5.webp",
+          "text": {
+            "en": "Fagin is caught and thrown in prison. His trial is swift. The night before his execution, Oliver visits him in his cell — because Oliver is THAT kind of person. Even after everything Fagin did to him, he goes. Fagin is a wreck, babbling and clawing at the walls. It's terrifying and pitiful at the same time. Oliver prays for him. He actually prays for the man who tried to destroy his life.",
+            "zh": "费金被抓了，进了监狱。审判很快。行刑前夜，奥利弗去牢房看了他——因为奥利弗就是这样的人。经历了费金对他做的一切，他还是去了。费金已经崩溃了，语无伦次地胡言乱语，抓着墙壁。既恐怖又可悲。奥利弗为他祈祷。他真的为那个试图毁掉他人生的人祈祷。",
+            "es": "Fagin es capturado y encerrado en prisión. Su juicio es rápido. La noche antes de su ejecución, Oliver lo visita en su celda — porque Oliver es ESE tipo de persona. Después de todo lo que Fagin le hizo, va. Fagin es un desastre, balbuceando y arañando las paredes. Es aterrador y lastimoso al mismo tiempo. Oliver reza por él. De verdad reza por el hombre que intentó destruir su vida."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/oliver-twist/art/ch8-s6.webp",
+          "text": {
+            "en": "Mr. Brownlow adopts Oliver. Officially, legally, forever. Oliver gets a home, an education, a family. After everything — the workhouse, the coffin shop, Fagin, Sikes, being shot, being kidnapped, being used by every adult he ever met — Oliver Twist gets to be a child. A loved child. And honestly? When I finished this book I just sat there for like ten minutes. Because Dickens wrote this in 1837 and somehow it still hits like it was written today.",
+            "zh": "布朗洛先生收养了奥利弗。正式的、合法的、永远的。奥利弗有了家、有了教育、有了家人。经历了这一切——济贫院、棺材铺、费金、赛克斯、被枪击、被绑架、被他遇到的每一个大人利用——奥利弗·特维斯特终于可以做一个孩子了。一个被爱的孩子。说真的？我读完这本书就那么坐了大概十分钟。因为狄更斯1837年写的这本书，不知怎么的读起来还是像今天写的一样震撼。",
+            "es": "El Sr. Brownlow adopta a Oliver. Oficial, legal y para siempre. Oliver consigue un hogar, una educación, una familia. Después de todo — el hospicio, la funeraria, Fagin, Sikes, recibir un balazo, ser secuestrado, ser usado por cada adulto que conoció — Oliver Twist puede ser un niño. Un niño amado. ¿Y sabes qué? Cuando terminé este libro me quedé sentada como diez minutos sin hacer nada. Porque Dickens escribió esto en 1837 y de alguna manera todavía te golpea como si fuera de hoy."
+          }
+        }
+      ]
+    }
+  ]
+}

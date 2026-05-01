@@ -1,0 +1,220 @@
+{
+  "slug": "bank-account-boss",
+  "title": {
+    "en": "Bank Account Boss"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Bank Account Boss"
+      },
+      "subheading": {
+        "en": "Checking, savings, debit cards -- what you actually need and what's a rip-off."
+      },
+      "bridge": {
+        "en": "Let's start with the question nobody wants to ask..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#f0fdf4'/><g transform='translate(170,100)'><rect x='-70' y='-55' width='140' height='85' rx='14' fill='#16a34a' opacity='0.12' stroke='#16a34a' stroke-width='2'/><rect x='-55' y='-42' width='110' height='14' rx='4' fill='#16a34a' opacity='0.2'/><rect x='-55' y='-22' width='75' height='8' rx='3' fill='#16a34a' opacity='0.15'/><rect x='-55' y='-8' width='50' height='8' rx='3' fill='#16a34a' opacity='0.1'/><circle cx='40' cy='-5' r='14' fill='#16a34a' opacity='0.2' stroke='#16a34a' stroke-width='1.5'/><text x='40' y='0' fill='#16a34a' font-size='12' text-anchor='middle' font-family='sans-serif' font-weight='700'>$</text><g transform='translate(-50,50)'><rect width='35' height='22' rx='5' fill='#bbf7d0' stroke='#16a34a' stroke-width='1'/><text x='17' y='15' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>CHECK</text></g><g transform='translate(5,50)'><rect width='35' height='22' rx='5' fill='#dcfce7' stroke='#16a34a' stroke-width='1'/><text x='17' y='15' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>SAVE</text></g><g transform='translate(60,50)'><rect width='35' height='22' rx='5' fill='#f0fdf4' stroke='#16a34a' stroke-width='1'/><text x='17' y='15' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>DEBIT</text></g></g><g fill='#16a34a' opacity='0.15'><circle cx='50' cy='40' r='4'/><circle cx='290' cy='50' r='3'/><circle cx='55' cy='190' r='5'/><circle cx='285' cy='185' r='4'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why You Need a Bank Account"
+      },
+      "quote": {
+        "en": "Cash under your mattress doesn't grow. It just sits there, slowly losing value."
+      },
+      "attribution": {
+        "en": "Basic economics principle"
+      },
+      "body": {
+        "en": "Here's a scenario: you've been saving cash in a shoebox, an envelope, or maybe literally under your mattress. Feels safe, right? Here's what's actually happening.\n\nFirst, inflation is eating it. That $100 you stashed last year? It buys about $96 worth of stuff now. Every year, cash just sitting around loses purchasing power.\n\nSecond, it can be lost or stolen. No insurance. No backup. If it's gone, it's gone.\n\nThird, you can't build a financial history. Banks track your deposits, your savings habits, your account management. That history matters when you eventually need an apartment, a car loan, or a credit card.\n\nA bank account isn't just a place to keep money. It's the foundation of your entire financial life. And the earlier you start, the more adult-you will thank you."
+      },
+      "bridge": {
+        "en": "But which kind of account do you actually need?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>CASH UNDER THE MATTRESS vs. BANK</text><g transform='translate(30,45)'><rect width='130' height='140' rx='10' fill='#fef2f2' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='4,3'/><text x='65' y='22' fill='#dc2626' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>MATTRESS CASH</text><text x='65' y='42' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Loses value to inflation</text><text x='65' y='58' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Can be lost or stolen</text><text x='65' y='74' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>No financial history</text><text x='65' y='90' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>No interest earned</text><text x='65' y='118' fill='#dc2626' font-size='20' text-anchor='middle' font-family='sans-serif'>&#x274C;</text></g><g transform='translate(180,45)'><rect width='130' height='140' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/><text x='65' y='22' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>BANK ACCOUNT</text><text x='65' y='42' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>FDIC insured to $250K</text><text x='65' y='58' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Earns interest</text><text x='65' y='74' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Builds financial history</text><text x='65' y='90' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Protected + trackable</text><text x='65' y='118' fill='#16a34a' font-size='20' text-anchor='middle' font-family='sans-serif'>&#x2705;</text></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Checking vs. Savings"
+      },
+      "quote": {
+        "en": "Checking is your wallet. Savings is your vault. You need both."
+      },
+      "attribution": {
+        "en": "Banking basics"
+      },
+      "body": {
+        "en": "These two accounts do completely different jobs, and mixing them up is how people accidentally drain their savings.\n\nChecking account: This is your everyday spending account. Money flows in and out constantly. You use it to pay for things, receive your paycheck, and handle daily transactions. It usually comes with a debit card. Think of it as your active wallet.\n\nSavings account: This is your \"don't touch it\" account. Money goes in, earns a little interest, and stays there. Most savings accounts limit how often you can withdraw (usually 6 times per month). That's not a bug -- it's a feature. It makes you think twice before pulling money out.\n\nThe move? Have both. Your paycheck (or allowance, or birthday money) goes into checking. Then you immediately transfer your savings portion out. Out of sight, harder to spend."
+      },
+      "bridge": {
+        "en": "Now the big question: bank or credit union?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>CHECKING vs. SAVINGS</text><g transform='translate(30,45)'><rect width='130' height='145' rx='10' fill='#16a34a' opacity='0.08'/><text x='65' y='22' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>CHECKING</text><text x='65' y='42' fill='#16a34a' font-size='22' text-anchor='middle' font-family='sans-serif'>&#x1F4B3;</text><text x='65' y='62' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Your everyday wallet</text><text x='65' y='78' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Money flows in and out</text><text x='65' y='94' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Comes with debit card</text><text x='65' y='110' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Unlimited transactions</text><text x='65' y='132' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Little or no interest</text></g><g transform='translate(180,45)'><rect width='130' height='145' rx='10' fill='#16a34a' opacity='0.15'/><text x='65' y='22' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>SAVINGS</text><text x='65' y='42' fill='#16a34a' font-size='22' text-anchor='middle' font-family='sans-serif'>&#x1F512;</text><text x='65' y='62' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Your vault</text><text x='65' y='78' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Money goes in, stays put</text><text x='65' y='94' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Earns interest</text><text x='65' y='110' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Limited withdrawals</text><text x='65' y='132' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>That limit protects you</text></g><line x1='165' y1='55' x2='175' y2='55' stroke='#16a34a' stroke-width='2'/><text x='170' y='200' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>The move: have both. Pay yourself first into savings.</text></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Bank vs. Credit Union"
+      },
+      "quote": {
+        "en": "Banks have shareholders. Credit unions have YOU as the shareholder."
+      },
+      "attribution": {
+        "en": "Credit union principle"
+      },
+      "body": {
+        "en": "Both are safe places for your money (FDIC-insured for banks, NCUA-insured for credit unions -- both up to $250,000). But they work differently.\n\nBanks are for-profit companies. They make money from fees, interest on loans, and investments. Big banks (Chase, Bank of America, Wells Fargo) have tons of ATMs and polished apps. But they also tend to charge more fees and pay less interest on your savings.\n\nCredit unions are nonprofit, member-owned organizations. You're literally a part-owner when you join. They typically offer lower fees, better interest rates on savings, and more forgiving loan terms. The trade-off? Fewer branches, sometimes clunkier apps.\n\nFor a teen opening their first account, either works. But if your family already belongs to a credit union, that's often the easiest path. Many credit unions have special student accounts with zero fees and no minimum balance."
+      },
+      "bridge": {
+        "en": "Whichever you pick, watch out for these sneaky fees..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='28' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>BANK vs. CREDIT UNION</text><g transform='translate(30,42)'><rect width='130' height='140' rx='10' fill='#16a34a' opacity='0.06' stroke='#16a34a' stroke-width='1'/><text x='65' y='20' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>BANK</text><text x='65' y='40' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>For-profit company</text><text x='65' y='56' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>FDIC insured ($250K)</text><text x='65' y='76' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>+ Tons of ATMs</text><text x='65' y='90' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>+ Polished apps</text><text x='65' y='108' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>- More fees</text><text x='65' y='122' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>- Lower savings interest</text></g><g transform='translate(180,42)'><rect width='130' height='140' rx='10' fill='#16a34a' opacity='0.12' stroke='#16a34a' stroke-width='1.5'/><text x='65' y='20' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>CREDIT UNION</text><text x='65' y='40' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Nonprofit, you're an owner</text><text x='65' y='56' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>NCUA insured ($250K)</text><text x='65' y='76' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>+ Lower fees</text><text x='65' y='90' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>+ Better savings rates</text><text x='65' y='108' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>- Fewer branches</text><text x='65' y='122' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>- Sometimes basic apps</text></g><text x='170' y='200' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Both safe. Both work. Check for student/teen accounts.</text></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Fees That Quietly Drain You"
+      },
+      "quote": {
+        "en": "Banks make $6.1 billion a year from overdraft fees alone. Don't contribute to that number."
+      },
+      "attribution": {
+        "en": "CFPB data"
+      },
+      "body": {
+        "en": "Banks love fees. Especially the ones you don't notice until they've already hit. Here are the big ones to watch:\n\nOverdraft fees: You spend more than what's in your account and the bank covers it -- then charges you $35 for the favor. Some banks charge this MULTIPLE times per day. One bad day could cost you $100+ in fees alone.\n\nMonthly maintenance fees: Some accounts charge $5-$15/month just for... existing. That's up to $180/year for literally nothing. Always look for accounts with no monthly fee, or ones that waive it for students.\n\nATM fees: Use an out-of-network ATM and you could pay $3-$5 PER transaction. Your bank charges you, AND the ATM owner charges you. Double hit.\n\nThe fix: Choose a student or teen account (usually fee-free), set up low-balance alerts, opt OUT of overdraft protection (yes, out -- it's better to have a transaction declined than to pay $35), and only use in-network ATMs."
+      },
+      "bridge": {
+        "en": "Okay, so how do you actually open an account?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>FEES THAT ADD UP FAST</text><g transform='translate(25,38)'><rect width='90' height='75' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1'/><text x='45' y='18' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>OVERDRAFT</text><text x='45' y='35' fill='#dc2626' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$35</text><text x='45' y='50' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>per incident</text><text x='45' y='65' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>can hit multiple/day</text></g><g transform='translate(125,38)'><rect width='90' height='75' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1'/><text x='45' y='18' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>MONTHLY FEE</text><text x='45' y='35' fill='#dc2626' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$15</text><text x='45' y='50' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>per month</text><text x='45' y='65' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>= $180/year for nothing</text></g><g transform='translate(225,38)'><rect width='90' height='75' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1'/><text x='45' y='18' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>ATM FEE</text><text x='45' y='35' fill='#dc2626' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$5</text><text x='45' y='50' fill='#dc2626' font-size='7' text-anchor='middle' font-family='sans-serif'>per transaction</text><text x='45' y='65' fill='#dc2626' font-size='6' text-anchor='middle' font-family='sans-serif'>double hit: bank + ATM</text></g><g transform='translate(25,130)'><rect width='290' height='65' rx='8' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/><text x='145' y='18' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE FIX</text><text x='145' y='34' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>1. Choose a student/teen account (fee-free)</text><text x='145' y='46' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>2. Set up low-balance alerts</text><text x='145' y='58' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>3. Opt OUT of overdraft | 4. Use in-network ATMs only</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Opening Your First Account"
+      },
+      "quote": {
+        "en": "You don't need to be 18 to have a bank account. You just need a parent who'll co-sign."
+      },
+      "attribution": {
+        "en": "Banking regulation"
+      },
+      "body": {
+        "en": "Opening a bank account is way less intimidating than it sounds. Here's exactly what you need:\n\nIf you're under 18, you'll need a parent or guardian to open a joint account or custodial account with you. They'll need to come with you (or be on the phone/video call for online banks).\n\nWhat to bring: Your ID (school ID, state ID, passport, or birth certificate), your Social Security number, a parent's ID and SSN, and some cash or a check to make your first deposit (some accounts require as little as $5).\n\nWhere to look: Ask your school -- many partner with local banks or credit unions for student accounts. Check if your parent's bank offers teen accounts. Look into online banks like Copper, Step, or Greenlight that are designed specifically for teens.\n\nPro tip: Before you sign up, ask these three questions: Is there a monthly fee? Is there a minimum balance? What happens if I overdraft?"
+      },
+      "bridge": {
+        "en": "Once you have your account, you'll get a debit card. Here's what you need to know about it..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>WHAT YOU NEED TO OPEN AN ACCOUNT</text><g transform='translate(35,40)'><rect width='270' height='30' rx='6' fill='#16a34a' opacity='0.1'/><text x='20' y='20' fill='#16a34a' font-size='9' font-family='sans-serif' font-weight='600'>1.</text><text x='35' y='20' fill='#16a34a' font-size='9' font-family='sans-serif'>Your ID (school, state, passport, or birth cert)</text></g><g transform='translate(35,76)'><rect width='270' height='30' rx='6' fill='#16a34a' opacity='0.08'/><text x='20' y='20' fill='#16a34a' font-size='9' font-family='sans-serif' font-weight='600'>2.</text><text x='35' y='20' fill='#16a34a' font-size='9' font-family='sans-serif'>Your Social Security number</text></g><g transform='translate(35,112)'><rect width='270' height='30' rx='6' fill='#16a34a' opacity='0.1'/><text x='20' y='20' fill='#16a34a' font-size='9' font-family='sans-serif' font-weight='600'>3.</text><text x='35' y='20' fill='#16a34a' font-size='9' font-family='sans-serif'>Parent/guardian + their ID and SSN</text></g><g transform='translate(35,148)'><rect width='270' height='30' rx='6' fill='#16a34a' opacity='0.08'/><text x='20' y='20' fill='#16a34a' font-size='9' font-family='sans-serif' font-weight='600'>4.</text><text x='35' y='20' fill='#16a34a' font-size='9' font-family='sans-serif'>First deposit (as low as $5)</text></g><g transform='translate(35,188)'><text x='135' y='12' fill='#15803d' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Ask: Monthly fee? Minimum balance? Overdraft policy?</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Debit Card 101"
+      },
+      "quote": {
+        "en": "A debit card is not a credit card. It spends YOUR money, not the bank's."
+      },
+      "attribution": {
+        "en": "Key distinction"
+      },
+      "body": {
+        "en": "This is the single most important thing to understand about your debit card: when you swipe it, the money comes directly out of your checking account. Right now. Not later. Not at the end of the month. Immediately.\n\nCredit cards let you borrow money and pay it back later. Debit cards spend money you already have. Big difference.\n\nWhy this matters: You cannot spend more than what's in your account (unless you have overdraft, which you should turn off). There's no bill at the end of the month. No interest charges. No debt.\n\nDebit card safety rules: Never share your PIN with anyone -- not friends, not your crush, nobody. Always cover the keypad when entering your PIN. If your card is lost or stolen, report it immediately. Check your account at least once a week for transactions you don't recognize.\n\nOne more thing: your debit card number is NOT the same as your account number. If someone asks for your account number, that's different from what's on your card."
+      },
+      "bridge": {
+        "en": "Speaking of safety, let's talk about banking on your phone..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>DEBIT vs. CREDIT: THE KEY DIFFERENCE</text><g transform='translate(30,40)'><rect width='130' height='80' rx='10' fill='#16a34a' opacity='0.1' stroke='#16a34a' stroke-width='1.5'/><text x='65' y='22' fill='#16a34a' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>DEBIT CARD</text><text x='65' y='40' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Spends YOUR money</text><text x='65' y='54' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Deducted immediately</text><text x='65' y='68' fill='#15803d' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>No debt possible</text></g><g transform='translate(180,40)'><rect width='130' height='80' rx='10' fill='#fef2f2' stroke='#dc2626' stroke-width='1' stroke-dasharray='4,3'/><text x='65' y='22' fill='#dc2626' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>CREDIT CARD</text><text x='65' y='40' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Borrows the bank's money</text><text x='65' y='54' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Pay back later + interest</text><text x='65' y='68' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Debt risk if not careful</text></g><g transform='translate(30,135)'><rect width='280' height='60' rx='8' fill='#f0fdf4' stroke='#16a34a' stroke-width='1'/><text x='140' y='17' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>DEBIT CARD SAFETY</text><text x='140' y='33' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>Never share your PIN | Cover the keypad</text><text x='140' y='47' fill='#16a34a' font-size='7' text-anchor='middle' font-family='sans-serif'>Report lost cards ASAP | Check account weekly</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Mobile Banking Safety"
+      },
+      "quote": {
+        "en": "Banking on your phone is safe -- if you treat it like a safe."
+      },
+      "attribution": {
+        "en": "Digital security principle"
+      },
+      "body": {
+        "en": "Your banking app is basically your wallet, your checkbook, and your bank branch all in one. That's incredibly convenient and incredibly important to protect.\n\nNever bank on public WiFi. Coffee shop WiFi, airport WiFi, school WiFi -- any network you don't control can potentially be monitored. Use your cell data or a VPN instead.\n\nEnable every notification. Transaction alerts, low-balance warnings, login alerts. You want to know the SECOND anything happens in your account. If someone uses your card at a gas station in a city you've never been to, you want that alert immediately.\n\nUse Face ID, fingerprint, or a strong PIN for your banking app. Not the same PIN as your debit card. Not your birthday. Not 1234.\n\nNever screenshot your account info or card number. Screenshots live in your camera roll, get backed up to the cloud, and can be seen by anyone who picks up your phone.\n\nLog out of your banking app on shared devices. Always."
+      },
+      "bridge": {
+        "en": "Now let's talk about getting your money into your account faster..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MOBILE BANKING SAFETY CHECKLIST</text><g transform='translate(40,40)'><rect width='260' height='28' rx='6' fill='#16a34a' opacity='0.1'/><text x='15' y='18' fill='#16a34a' font-size='14' font-family='sans-serif'>&#x2705;</text><text x='35' y='19' fill='#16a34a' font-size='9' font-family='sans-serif'>Use cell data, not public WiFi</text></g><g transform='translate(40,74)'><rect width='260' height='28' rx='6' fill='#16a34a' opacity='0.08'/><text x='15' y='18' fill='#16a34a' font-size='14' font-family='sans-serif'>&#x2705;</text><text x='35' y='19' fill='#16a34a' font-size='9' font-family='sans-serif'>Turn on ALL notifications</text></g><g transform='translate(40,108)'><rect width='260' height='28' rx='6' fill='#16a34a' opacity='0.1'/><text x='15' y='18' fill='#16a34a' font-size='14' font-family='sans-serif'>&#x2705;</text><text x='35' y='19' fill='#16a34a' font-size='9' font-family='sans-serif'>Face ID / fingerprint / strong PIN</text></g><g transform='translate(40,142)'><rect width='260' height='28' rx='6' fill='#16a34a' opacity='0.08'/><text x='15' y='18' fill='#dc2626' font-size='14' font-family='sans-serif'>&#x274C;</text><text x='35' y='19' fill='#dc2626' font-size='9' font-family='sans-serif'>Never screenshot account/card info</text></g><g transform='translate(40,176)'><rect width='260' height='28' rx='6' fill='#16a34a' opacity='0.1'/><text x='15' y='18' fill='#dc2626' font-size='14' font-family='sans-serif'>&#x274C;</text><text x='35' y='19' fill='#dc2626' font-size='9' font-family='sans-serif'>Never bank on shared devices without logging out</text></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Direct Deposit + High-Yield Savings"
+      },
+      "quote": {
+        "en": "Your money should be earning money while you sleep."
+      },
+      "attribution": {
+        "en": "Wealth-building principle"
+      },
+      "body": {
+        "en": "Two power moves that separate people who are good with money from everyone else:\n\nDirect deposit: If you have a job, ask your employer to deposit your paycheck directly into your bank account. You get paid 1-2 days faster than a paper check, there's no risk of losing a check, and you never have to make a trip to the bank. Most employers will split your deposit -- you can send 80% to checking and 20% straight to savings automatically.\n\nHigh-yield savings accounts: A regular savings account at a big bank pays about 0.01% interest. That's literally one cent per year on $100. A high-yield savings account (usually at an online bank) pays 4-5% -- that's $4-5 on the same $100. It's the same FDIC insurance, same safety, just way more interest.\n\nPopular options: Marcus (by Goldman Sachs), Ally Bank, Capital One 360, Discover. Many have no fees and no minimums. Your money just sits there, growing.\n\nThe combo move: Direct deposit into checking, auto-transfer to high-yield savings. Set it and forget it."
+      },
+      "bridge": {
+        "en": "You're ready to be the boss of your bank account. Here's who you are now..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><text x='170' y='25' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE COMBO MOVE</text><g transform='translate(40,40)'><rect width='120' height='55' rx='8' fill='#16a34a' opacity='0.15' stroke='#16a34a' stroke-width='1.5'/><text x='60' y='20' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>PAYCHECK</text><text x='60' y='38' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif'>Direct Deposit</text><text x='60' y='50' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif'>Get paid 1-2 days faster</text></g><line x1='160' y1='67' x2='180' y2='52' stroke='#16a34a' stroke-width='2' marker-end='url(#bab1)'/><line x1='160' y1='67' x2='180' y2='82' stroke='#16a34a' stroke-width='2' marker-end='url(#bab1)'/><g transform='translate(180,30)'><rect width='120' height='40' rx='8' fill='#16a34a' opacity='0.08'/><text x='60' y='16' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Checking (80%)</text><text x='60' y='32' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Daily spending</text></g><g transform='translate(180,75)'><rect width='120' height='40' rx='8' fill='#16a34a' opacity='0.15' stroke='#16a34a' stroke-width='1'/><text x='60' y='16' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>HY Savings (20%)</text><text x='60' y='32' fill='#15803d' font-size='7' text-anchor='middle' font-family='sans-serif'>Earns 4-5% APY</text></g><g transform='translate(30,130)'><rect width='280' height='65' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1'/><text x='140' y='18' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>REGULAR vs. HIGH-YIELD SAVINGS</text><text x='70' y='38' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>Big bank: 0.01%</text><text x='70' y='52' fill='#dc2626' font-size='8' text-anchor='middle' font-family='sans-serif'>= $0.01/yr on $100</text><text x='210' y='38' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Online bank: 4-5%</text><text x='210' y='52' fill='#16a34a' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>= $4-5/yr on $100</text></g><defs><marker id='bab1' viewBox='0 0 6 6' refX='6' refY='3' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#16a34a'/></marker></defs></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You're the Boss Now"
+      },
+      "quote": {
+        "en": "You have a bank account that works FOR you, not against you."
+      },
+      "attribution": {
+        "en": "Your new standard"
+      },
+      "body": {
+        "en": "Let's zoom out on what you just learned.\n\nYou know why a bank account matters more than cash in a drawer. You know the difference between checking and savings -- and why you need both. You know which fees are rip-offs and how to avoid every single one. You know how to open your first account and what to bring. You know your debit card is YOUR money, not borrowed money. You know how to protect your banking on your phone. And you know how to make your money earn money while you do literally nothing.\n\nThat's not just financial literacy. That's financial confidence.\n\nMost adults learned this stuff the hard way -- through overdraft fees, bad accounts, and money that sat in zero-interest limbo for years. You're starting ahead of them.\n\nYou're not just someone with a bank account. You're someone who understands exactly how it works, what it costs, and how to make it work harder. That's what being the boss of your money looks like."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f0fdf4'/><g transform='translate(170,100)'><circle r='70' fill='none' stroke='#16a34a' stroke-width='2' opacity='0.1'/><circle r='55' fill='none' stroke='#16a34a' stroke-width='2' opacity='0.15'/><circle r='40' fill='none' stroke='#16a34a' stroke-width='2' opacity='0.2'/><circle r='25' fill='#16a34a' opacity='0.12'/><text y='5' fill='#16a34a' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>BOSS</text></g><text x='170' y='195' fill='#16a34a' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Your money works for you now.</text></svg>"
+      }
+    }
+  ]
+}

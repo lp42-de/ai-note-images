@@ -1,0 +1,212 @@
+{
+  "decks": [
+    {
+      "slug": "tiktok-algorithm",
+      "coverImage": "/academics/tiktok-algorithm-cover.webp",
+      "title": {
+        "en": "How TikTok Reads Your Mind"
+      },
+      "description": {
+        "en": "On the algorithm that knows you better than your best friend — and how to take back control."
+      },
+      "publishedAt": "2026-03-08T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "spotify-algorithm",
+      "coverImage": "/academics/spotify-algorithm-cover.webp",
+      "title": {
+        "en": "Why Spotify Knows Your Vibe"
+      },
+      "description": {
+        "en": "Your Discover Weekly isn't magic — it's a machine that reads your skips, saves, and 2am replays to predict your mood better than your group chat."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "facial-recognition-bias",
+      "coverImage": "/academics/facial-recognition-bias-cover.webp",
+      "title": {
+        "en": "Your Face Is Not Your Password"
+      },
+      "description": {
+        "en": "AI misidentifies Black women 33% of the time but almost never fails on white men. Your phone's unlock button has a bias problem."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "compound-interest",
+      "coverImage": "/academics/compound-interest-cover.webp",
+      "title": {
+        "en": "The $1 That Becomes $1,000"
+      },
+      "description": {
+        "en": "If you invest $5/day starting at 16, you'll have more money at 60 than someone who starts at 25 with $10/day. The math isn't fair — it's exponential."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "monty-hall-problem",
+      "coverImage": "/academics/monty-hall-problem-cover.webp",
+      "title": {
+        "en": "The Monty Hall Trap"
+      },
+      "description": {
+        "en": "You pick a door. The host opens another. Should you switch? Every instinct you have is wrong, and math can prove it."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "pricing-psychology",
+      "coverImage": "/academics/pricing-psychology-cover.webp",
+      "title": {
+        "en": "Why Brands Charge That Much"
+      },
+      "description": {
+        "en": "A $5 white t-shirt and a $450 white t-shirt are made in the same factory. Here's the math of why you'll pay 90x more for one of them."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "ai-art-generators",
+      "coverImage": "/academics/ai-art-generators-cover.webp",
+      "title": {
+        "en": "How AI Art Steals Your Style"
+      },
+      "description": {
+        "en": "When Midjourney makes a picture \"in the style of\" your favorite artist, it literally learned by eating their work without asking. Here's how diffusion models digest images."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "birthday-paradox",
+      "coverImage": "/academics/birthday-paradox-cover.webp",
+      "title": {
+        "en": "The Birthday Paradox Bet"
+      },
+      "description": {
+        "en": "In a room of 23 people, there's a 50% chance two share a birthday. Your brain says impossible — the math says bet on it."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "phone-battery-science",
+      "coverImage": "/academics/phone-battery-science-cover.webp",
+      "title": {
+        "en": "Why Your Phone Dies at 20%"
+      },
+      "description": {
+        "en": "Your phone's battery percentage is a lie. The \"20%\" warning is a design choice, not a physics fact, and cold weather doesn't \"drain\" your battery — it hides it."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "cryptography-basics",
+      "coverImage": "/academics/cryptography-basics-cover.webp",
+      "title": {
+        "en": "Texts That Can't Be Hacked"
+      },
+      "description": {
+        "en": "Every iMessage you send is scrambled into gibberish that only the recipient can unscramble. The lock? A math problem so hard that every computer on Earth working together couldn't crack it."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "going-viral-math",
+      "coverImage": "/academics/going-viral-math-cover.webp",
+      "title": {
+        "en": "The Science of Going Viral"
+      },
+      "description": {
+        "en": "A video with 100 views and a 15% share rate will outperform one with 10,000 views and a 1% share rate. Virality isn't luck — it's exponential growth, and you can model it."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "ice-is-slippery",
+      "coverImage": "/academics/ice-is-slippery-cover.webp",
+      "title": {
+        "en": "Why Ice Is Slippery (Nobody Knows)"
+      },
+      "description": {
+        "en": "Scientists have studied ice for 150 years and still argue about why it's slippery. The answer you learned in school — \"pressure melting\" — is wrong."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "prisoners-dilemma",
+      "coverImage": "/academics/prisoners-dilemma-cover.webp",
+      "title": {
+        "en": "Would You Betray Your Best Friend?"
+      },
+      "description": {
+        "en": "Game theory says the smartest move is to betray your partner. But the SMARTEST-smartest move? Cooperate — if you'll play more than once. Math explains loyalty."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    }
+  ]
+}

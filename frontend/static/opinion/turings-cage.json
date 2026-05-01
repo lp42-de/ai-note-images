@@ -1,0 +1,474 @@
+{
+  "slug": "turings-cage",
+  "title": {
+    "en": "Turing's Cage",
+    "zh": "图灵的牢笼"
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Turing's Cage",
+        "zh": "图灵的牢笼"
+      },
+      "subheading": {
+        "en": "Three mathematical theorems impose a ceiling on machine intelligence that no amount of compute can breach.",
+        "zh": "三条数学定理为机器智能划定了天花板，任何算力都无法突破。"
+      },
+      "image": "/opinion/img/turings-cage-01-title.webp",
+      "bridge": {
+        "en": "In 1936, a 24-year-old graduate student destroyed the last pillar of Hilbert's program.",
+        "zh": "1936年，一位24岁的研究生摧毁了希尔伯特纲领的最后一根支柱。"
+      },
+      "stats": [
+        {
+          "value": "1936",
+          "label": {
+            "en": "The year Alan Turing proved that no general algorithm can decide whether an arbitrary program halts",
+            "zh": "图灵证明：不存在通用算法能判定任意程序是否停机"
+          },
+          "color": "#1e3a8a"
+        },
+        {
+          "value": "3 Walls",
+          "label": {
+            "en": "Undecidability, intractability, and incompleteness -- three theorems that cage every possible mind",
+            "zh": "不可判定、不可解、不完备「——」三条定理，囚禁一切可能的智能"
+          },
+          "color": "#dc2626"
+        },
+        {
+          "value": "∞",
+          "label": {
+            "en": "Scale will not help. These limits apply to any computational system regardless of speed, size, or architecture",
+            "zh": "规模无济于事。这些限制适用于任何计算系统，与速度、规模和架构无关"
+          },
+          "color": "#b45309"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "A 24-Year-Old Destroyed Hilbert's Dream",
+        "zh": "一个24岁的年轻人，终结了希尔伯特之梦"
+      },
+      "image": "/opinion/img/turings-cage-02-hilbert.webp",
+      "quote": {
+        "en": "The importance is largely that it freed mathematics from the limitations imposed on it by the over-emphasis on axiomatics.",
+        "zh": "它的重要性在于，将数学从对公理化的过度迷信中解放出来。"
+      },
+      "attribution": {
+        "en": "Kurt Godel, on Turing's 1936 paper",
+        "zh": "哥德尔评图灵1936年论文"
+      },
+      "body": {
+        "en": "David Hilbert stood before the International Congress of Mathematicians in 1928 and posed three questions. Is mathematics complete -- can every true statement be proved? Is it consistent -- free of contradictions? Is it decidable -- does a mechanical procedure exist that can determine the truth or falsity of any mathematical statement?\n\nHilbert expected the answer to all three to be yes. He had spent decades building a program to formalize all of mathematics into a single, self-verifying system. The vision was total: a machine that could, given enough time, settle every question. Wir mussen wissen, wir werden wissen. We must know, we will know.\n\nKurt Godel killed completeness in 1931. His incompleteness theorems showed that any formal system powerful enough to describe arithmetic contains true statements that cannot be proved within the system. Mathematics could not verify itself. Hilbert's first pillar fell.\n\nFive years later, Alan Turing -- a 24-year-old graduate student at Cambridge -- killed decidability. His 1936 paper \"On Computable Numbers\" answered Hilbert's Entscheidungsproblem with a proof so elegant that Godel himself called it the definitive formalization of the concept of mechanical procedure. Turing did not just answer a question. He defined computation itself -- and then immediately demonstrated its limits.",
+        "zh": "1928年，希尔伯特站在国际数学家大会的讲台上，抛出三个问题。数学是否完备「——」每条真命题都能被证明？是否一致「——」不包含矛盾？是否可判定「——」存在一种机械程序，能裁决任意数学命题的真假？\n\n希尔伯特确信三个答案都是肯定的。他耗费数十年构筑一套纲领，要将全部数学收编进一个自我验证的形式系统。愿景宏大至极：一台机器，只要给足时间，就能解决一切问题。Wir müssen wissen, wir werden wissen「——」我们必须知道，我们终将知道。\n\n哥德尔在1931年击碎了完备性。他的不完备性定理表明，任何足以描述算术的形式系统，都包含系统内部无法证明的真命题。数学无法自我验证。希尔伯特纲领的第一根支柱倒塌。\n\n五年后，图灵「——」剑桥大学一名24岁的研究生「——」击碎了可判定性。他1936年的论文《论可计算数》回答了希尔伯特的判定问题，证明之优美令哥德尔本人称其为「机械程序」概念的最终形式化。图灵不只是回答了一个问题。他定义了计算本身「——」然后立即证明了它的极限。"
+      },
+      "bridge": {
+        "en": "The proof was a diagonal argument -- a logical trap that no machine can escape.",
+        "zh": "证明用的是对角线论证「——」一个任何机器都逃不出的逻辑陷阱。"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Halting Problem",
+        "zh": "停机问题"
+      },
+      "image": "/opinion/img/turings-cage-03-halting.webp",
+      "quote": {
+        "en": "Turing's 1936 paper is perhaps the most influential math paper in history. From it, we get not only theoretical computer science and the digital computer, but the very notion of software.",
+        "zh": "图灵1936年的论文可能是史上影响最深远的数学论文。理论计算机科学、数字计算机乃至「软件」这一概念本身，皆源于此。"
+      },
+      "attribution": {
+        "en": "Martin Davis, mathematician and computer scientist",
+        "zh": "数学家、计算机科学家 Martin Davis"
+      },
+      "body": {
+        "en": "Assume a machine called HALT exists. Given any program P and any input I, HALT returns \"yes\" if P eventually stops on I and \"no\" if P runs forever. Seems reasonable. Now construct a new program D. D takes any program as input, feeds that program to HALT with itself as the input, and does the opposite of whatever HALT says. If HALT says the program halts, D loops forever. If HALT says the program loops, D halts.\n\nNow run D on itself. If D(D) halts, then HALT said D loops on D -- but D halts when HALT says it loops, so HALT was wrong. If D(D) loops forever, then HALT said D halts on D -- but D loops when HALT says it halts, so HALT was wrong again. Every answer HALT gives about D(D) is contradicted by D's construction.\n\nThe conclusion is not that we have failed to build HALT. The conclusion is that HALT cannot exist. No program, no algorithm, no intelligence of any kind -- biological, silicon, quantum, hypothetical -- can solve the halting problem in general. The proof is by contradiction. It applies to any computational process that can simulate a Turing machine. Every digital computer ever built, and every one that ever will be built, is a Turing machine.\n\nThis is not an engineering limitation. It is not a matter of insufficient data or processing power. It is a mathematical theorem with the same status as the Pythagorean theorem. It was true before Turing proved it. It will be true after the last computer is unplugged.",
+        "zh": "假设存在一台名为 HALT 的机器。给定任意程序 P 和任意输入 I，若 P 最终停止，HALT 回答「是」；若 P 永远运行，HALT 回答「否」。听起来合情合理。现在构造一个新程序 D：D 接受任意程序作为输入，将该程序连同自身一起送入 HALT，然后做与 HALT 回答相反的事。HALT 说停机，D 就死循环；HALT 说死循环，D 就停机。\n\n让 D 以自身为输入运行。若 D(D) 停机，说明 HALT 判定 D 在输入 D 时死循环「——」但 D 的定义是 HALT 说死循环时就停机，于是 HALT 判定错误。若 D(D) 死循环，说明 HALT 判定 D 在输入 D 时停机「——」但 D 的定义是 HALT 说停机时就死循环，HALT 再次判定错误。无论 HALT 给出什么答案，D 的构造都会将其推翻。\n\n结论并非我们尚未造出 HALT。结论是 HALT 不可能存在。没有程序、没有算法、没有任何形式的智能「——」生物的、硅基的、量子的、假想的「——」能在一般意义上解决停机问题。证明基于反证法，适用于一切能模拟图灵机的计算过程。人类建造过的每一台数字计算机，以及将来会建造的每一台，都是图灵机。\n\n这不是工程限制，不是数据或算力不足的问题。它是一条数学定理，与勾股定理具有同等地位。图灵证明它之前，它就已为真。最后一台计算机关闭之后，它仍将为真。"
+      },
+      "bridge": {
+        "en": "Henry Rice proved that the halting problem was not a special case. It was the rule.",
+        "zh": "莱斯证明，停机问题不是特例，而是通则。"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Rice's Theorem -- The Generalization That Closed the Door",
+        "zh": "莱斯定理「——」关上最后一扇门的推广"
+      },
+      "image": "/opinion/img/turings-cage-04-rice.webp",
+      "quote": {
+        "en": "For any non-trivial property of partial functions, no general effective method can decide whether an algorithm computes a partial function with that property.",
+        "zh": "对于偏函数的任何非平凡性质，不存在通用的有效方法来判定一个算法是否计算具有该性质的偏函数。"
+      },
+      "attribution": {
+        "en": "Henry Gordon Rice, 1953",
+        "zh": "Henry Gordon Rice，1953年"
+      },
+      "body": {
+        "en": "Henry Gordon Rice was a 22-year-old doctoral student at Syracuse when he generalized Turing's impossibility result beyond anyone's expectations. The halting problem says you cannot determine whether an arbitrary program stops. Rice showed something far worse: you cannot determine any non-trivial semantic property of an arbitrary program. Not whether it produces correct output. Not whether it ever writes to a file. Not whether it computes the same function as another program. Not whether it causes harm.\n\nThe word semantic is the key. You can analyze what code looks like -- its syntax, its structure, its length. You cannot analyze what code does in general. A virus scanner can check whether a program matches a known signature. It cannot determine whether an arbitrary program is malicious. A code reviewer can examine logic and spot patterns. No reviewer -- human or machine -- can determine the behavior of an arbitrary program on all possible inputs.\n\nThe proof reduces to the halting problem. If you could decide any non-trivial semantic property P, you could use that decision procedure to solve the halting problem -- which Turing already proved impossible. Rice showed that the halting problem is not an isolated curiosity. It is the simplest instance of a universal impossibility.\n\nThe direct application to AI alignment: \"Is this system aligned with human values?\" is a semantic property of the system's behavior. It is non-trivial -- some systems are aligned, some are not. Rice's theorem applies. No general algorithm can decide it. The alignment problem is undecidable. Full stop.",
+        "zh": "莱斯在雪城大学攻读博士时年仅22岁，却将图灵的不可能性结论推广到了所有人预料之外的范围。停机问题告诉我们：无法判定任意程序是否会停止。莱斯揭示了更严酷的事实：任意程序的任何非平凡语义性质，都无法判定。它是否产生正确输出？不可判定。它是否会写入文件？不可判定。它是否与另一个程序计算同一函数？不可判定。它是否造成伤害？不可判定。\n\n关键词是「语义」。你可以分析代码长什么样「——」语法、结构、长度。但你无法在一般意义上分析代码做了什么。杀毒软件能比对已知特征码，却无法判定任意程序是否含有恶意行为。代码审查员能检视逻辑、发现模式，但无论审查者是人还是机器，都无法在所有可能输入上确定任意程序的行为。\n\n证明归结到停机问题。假设你能判定某个非平凡语义性质 P，那么就能利用该判定过程解决停机问题「——」而图灵已经证明这不可能。莱斯揭示了一个事实：停机问题不是孤立的奇观，而是一个普遍不可能性的最简单实例。\n\n直接应用于AI对齐：「该系统是否与人类价值观对齐？」是系统行为的语义性质，且它是非平凡的「——」有些系统对齐，有些不对齐。莱斯定理适用。不存在通用算法能判定它。对齐问题不是尚未解决，而是不可判定。句号。"
+      },
+      "bridge": {
+        "en": "Even the problems that are decidable may take longer than the universe to solve.",
+        "zh": "即便那些可判定的问题，求解时间也可能超过宇宙的寿命。"
+      }
+    },
+    {
+      "id": 5,
+      "type": "chart",
+      "heading": {
+        "en": "The Solvability-Generality Tradeoff",
+        "zh": "可解性与通用性的取舍"
+      },
+      "image": "/opinion/img/turings-cage-05-tradeoff.webp",
+      "metrics": [
+        {
+          "value": "Sound",
+          "label": {
+            "en": "The system never certifies a misaligned agent as safe -- zero false negatives",
+            "zh": "系统绝不将未对齐的智能体认证为安全「——」零漏报"
+          }
+        },
+        {
+          "value": "Complete",
+          "label": {
+            "en": "The system certifies every aligned agent as safe -- zero false positives on rejection",
+            "zh": "系统将每个已对齐的智能体都认证为安全「——」零误拒"
+          }
+        },
+        {
+          "value": "General",
+          "label": {
+            "en": "The system works for any agent architecture, not just narrow, pre-specified domains",
+            "zh": "系统适用于任意智能体架构，而非仅限于狭窄的预定义领域"
+          }
+        }
+      ],
+      "body": {
+        "en": "A chess engine can be verified. Its objective function is fully specified -- checkmate the opponent's king. Its state space is finite -- roughly 10 to the 47th legal positions. The rules are complete and unambiguous. Every move can be evaluated against the objective. The system is narrow, and narrowness is what makes verification tractable.\n\nA self-driving car is harder. The objective function is partially specified -- avoid collisions, obey traffic laws, maximize passenger comfort. But the state space is continuous and open-ended. A child chasing a ball into the street was not in the training data. Verification requires testing against an effectively infinite set of edge cases. The system is more general, and generality is what makes verification harder.\n\nAn artificial general intelligence -- a system that can perform any intellectual task a human can -- breaks the tradeoff entirely. The objective function is \"be aligned with human values,\" which is not formally specifiable. The state space is the entire universe of possible situations. The rules are incomplete, contested, and culturally contingent. Sound, complete, and general cannot coexist. Pick two.\n\nA sound and complete verifier works only for narrow domains -- chess, arithmetic, specific software modules. A sound and general verifier must reject some aligned systems as unverifiable -- it is safe but overly cautious. A complete and general verifier must accept some misaligned systems as safe -- it is dangerous. The tradeoff is not an engineering gap. It is a theorem. As capability increases, verifiability decreases. This is the curve that no amount of scaling bends.",
+        "zh": "国际象棋引擎可以被验证。目标函数完全确定「——」将对手的王将死。状态空间有限「——」约10的47次方个合法局面。规则完备且无歧义。每一步棋都能对照目标来评估。系统是狭义的，正是狭义性使验证变得可行。\n\n自动驾驶汽车更难。目标函数仅有部分定义「——」避免碰撞、遵守交规、最大化乘客舒适度。但状态空间是连续且开放的。一个追球冲上马路的孩子不在训练数据里。验证意味着要对一个实际上无限的边界情形集合进行测试。系统更加通用，而通用性正是验证难度攀升的根源。\n\n通用人工智能「——」一个能执行人类所能完成的任何智力任务的系统「——」彻底打破了这一取舍。目标函数是「与人类价值观对齐」，无法形式化定义。状态空间是所有可能情境组成的全集。规则不完备、有争议、依文化而变。可靠、完备、通用三者不可兼得。只能取其二。\n\n可靠且完备的验证器仅适用于狭义领域「——」国际象棋、算术、特定软件模块。可靠且通用的验证器必须拒绝某些已对齐但无法验证的系统「——」安全却过度保守。完备且通用的验证器必须放过某些未对齐的系统「——」这是危险的。这一取舍不是工程差距，而是定理。能力越强，可验证性越低。这是任何规模扩展都无法弯曲的曲线。"
+      },
+      "bridge": {
+        "en": "The third wall is not about what is impossible but about what takes longer than the age of the universe.",
+        "zh": "第三面墙与不可能性无关，而关乎那些耗时超过宇宙年龄的计算。"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The Third Wall -- Intractability",
+        "zh": "第三面墙「——」不可解性"
+      },
+      "image": "/opinion/img/turings-cage-06-intractability.webp",
+      "quote": {
+        "en": "There are approximately 10 to the 80th atoms in the observable universe. The number of possible routes through just 30 cities exceeds 10 to the 32nd. Exhaustive verification hits a physical wall long before it hits a logical one.",
+        "zh": "可观测宇宙约有10的80次方个原子。仅30座城市的可能路线数就超过10的32次方。穷举验证撞上物理之墙，远早于撞上逻辑之墙。"
+      },
+      "attribution": {
+        "en": "Richard Karp, Turing Award lecture, 1985",
+        "zh": "理查德·卡普，图灵奖演讲，1985年"
+      },
+      "body": {
+        "en": "Undecidability is the first wall -- some problems have no algorithm at all. Intractability is the third wall -- some problems have algorithms, but the algorithms take longer than the age of the universe to complete on inputs of practical size.\n\nThe Traveling Salesman Problem is the canonical example. Given 30 cities, find the shortest route visiting each city exactly once. The number of possible routes is 30 factorial -- approximately 2.65 times 10 to the 32nd. A computer evaluating one billion routes per second would need 8.4 times 10 to the 15th years. The universe is 1.38 times 10 to the 10th years old. The computation outlasts the cosmos by a factor of six hundred thousand.\n\nAI safety verification faces the same combinatorial wall. A neural network with billions of parameters defines a function from input space to output space. The number of possible input combinations is astronomically large. Verifying that the network produces aligned outputs for all possible inputs is a search through a space that grows exponentially with the number of parameters. Formal verification tools work on small networks -- hundreds or thousands of parameters. They do not scale to networks with hundreds of billions.\n\nEven the decidable subset of alignment questions -- those narrow enough to fall within the reach of formal methods -- hit intractability at scale. You can prove properties of a 1,000-parameter network. You cannot prove the same properties of a 100-billion-parameter network in any reasonable time. The math permits it. The physics forbids it. The third wall is not about logical impossibility. It is about physical impossibility -- the universe does not contain enough time or matter to complete the computation.",
+        "zh": "不可判定性是第一面墙「——」某些问题根本没有算法。不可解性是第三面墙「——」某些问题有算法，但在实际规模的输入上，算法的运行时间将超过宇宙的年龄。\n\n旅行商问题是最典型的例子。给定30座城市，找到恰好访问每座城市一次的最短路线。可能的路线数是30的阶乘「——」约2.65乘以10的32次方。一台每秒评估十亿条路线的计算机需要8.4乘以10的15次方年。宇宙年龄仅为1.38乘以10的10次方年。计算耗时超过宇宙寿命六十万倍。\n\nAI安全验证面对同样的组合之墙。一个拥有数十亿参数的神经网络定义了从输入空间到输出空间的函数。可能的输入组合数量大到天文级别。要验证网络在所有可能输入上都产生对齐的输出，就要遍历一个随参数数量呈指数增长的搜索空间。形式化验证工具适用于小型网络「——」数百或数千个参数。它们无法扩展到数千亿参数的网络。\n\n即便是对齐问题中那些可判定的子集「——」那些足够狭窄、落在形式化方法可及范围内的问题「——」在规模面前同样撞上不可解性之墙。你能证明一个1000参数网络的性质。你无法在合理时间内证明一个1000亿参数网络的同一性质。数学允许，物理禁止。第三面墙无关逻辑上的不可能，而关乎物理上的不可能「——」宇宙中没有足够的时间和物质来完成这一计算。"
+      },
+      "bridge": {
+        "en": "These are not abstract concerns. Researchers have now formally mapped them onto the alignment problem.",
+        "zh": "这些并非抽象的学术忧虑。研究者已将它们正式映射到对齐问题之上。"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Alignment Is Rice's Theorem",
+        "zh": "对齐即莱斯定理"
+      },
+      "image": "/opinion/img/turings-cage-07-alignment.webp",
+      "quote": {
+        "en": "A superintelligence poses a fundamentally different problem than those typically studied in AI. Containment of such an entity is, in principle, impossible.",
+        "zh": "超级智能构成的问题与AI领域通常研究的问题根本不同。对这样一个实体的遏制，在原则上是不可能的。"
+      },
+      "attribution": {
+        "en": "Alfonseca et al., Journal of Artificial Intelligence Research, 2021",
+        "zh": "Alfonseca等，《人工智能研究期刊》，2021年"
+      },
+      "body": {
+        "en": "In January 2024, researchers published a formal proof in Scientific Reports that inner alignment -- ensuring a model's learned objectives match its specified objectives -- is undecidable. The proof maps directly onto Rice's theorem. Whether a trained neural network has internalized the intended objective function or a proxy that merely correlates with it on training data is a semantic property of the network's computation. Rice's theorem applies. No general algorithm can decide it.\n\nThe implications cascade. The harming problem -- will this AI system cause harm to humans? -- is undecidable. The containment problem -- can this AI system be prevented from taking actions outside its sandbox? -- is undecidable. The ethics compliance problem -- does this AI system behave in accordance with a given ethical framework? -- is undecidable. Each of these is a non-trivial semantic property of program behavior.\n\nAlfonseca, Cebrian, Fernandez Anta, Coviello, Abeliuk, and Rahwan proved the containment result independently in the Journal of Artificial Intelligence Research. Their proof constructs a scenario in which determining whether a superintelligent program would cause harm reduces to the halting problem. Since the halting problem is undecidable, the containment problem is undecidable. The title of their paper states the conclusion: \"Superintelligence Cannot be Contained: Lessons from Computability Theory.\"\n\nThese are not speculative arguments from philosophy departments. They are formal proofs published in peer-reviewed journals, using the same mathematical machinery that Turing and Rice established. The alignment problem does not await a breakthrough. It awaits recognition that no breakthrough of the required kind is possible.",
+        "zh": "2024年1月，研究者在《科学报告》上发表了一项形式化证明：内对齐「——」确保模型习得的目标与其指定目标一致「——」是不可判定的。证明直接映射到莱斯定理。一个训练好的神经网络究竟是内化了预期的目标函数，还是仅在训练数据上与之相关的代理目标，这是网络计算的语义性质。莱斯定理适用。不存在通用算法能判定它。\n\n连锁效应随之展开。伤害问题「——」该AI系统是否会对人类造成伤害？「——」不可判定。遏制问题「——」能否阻止该AI系统在沙箱之外采取行动？「——」不可判定。伦理合规问题「——」该AI系统是否按照特定伦理框架行事？「——」不可判定。以上每一项都是程序行为的非平凡语义性质。\n\nAlfonseca、Cebrian、Fernandez Anta、Coviello、Abeliuk和Rahwan在《人工智能研究期刊》上独立证明了遏制结论。他们的证明构造了这样一个场景：判定一个超级智能程序是否会造成伤害，可归约为停机问题。既然停机问题不可判定，遏制问题也不可判定。论文标题直接宣告了结论：「超级智能不可遏制：来自可计算性理论的教训」。\n\n这些不是哲学系的思辨论证。它们是发表在同行评审期刊上的形式化证明，使用的正是图灵和莱斯建立的同一套数学机制。对齐问题等待的不是突破。它等待的是这样一个认知：所需类型的突破根本不可能实现。"
+      },
+      "bridge": {
+        "en": "Rina Panigrahy formalized the impossibility as a trilemma: safe, trusted, and AGI -- pick two.",
+        "zh": "Rina Panigrahy将这一不可能性形式化为三难困境：安全、可信、通用智能「——」三者只能取其二。"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Safe, Trusted, AGI -- Pick Two",
+        "zh": "安全、可信、通用智能「——」三者取其二"
+      },
+      "image": "/opinion/img/turings-cage-08-trilemma.webp",
+      "quote": {
+        "en": "An external agent, such as a human, can potentially reason about the safety of a system. The system itself provably cannot.",
+        "zh": "外部智能体「——」比如人类「——」有可能对系统的安全性进行推理。系统本身则被证明不可能做到。"
+      },
+      "attribution": {
+        "en": "Rina Panigrahy, Google Research, 2025",
+        "zh": "Rina Panigrahy，谷歌研究院，2025年"
+      },
+      "body": {
+        "en": "Three properties seem individually modest. Define them precisely. Safe: the system does not take actions that violate specified constraints. Trusted: the system can verify its own safety -- it knows that it is safe. AGI: the system is general-purpose, capable of reasoning about arbitrary domains including itself.\n\nIf a system is safe and trusted, it cannot be AGI. A system that can verify its own safety is constrained to domains where self-verification is possible -- narrow, well-specified problems. The moment it becomes general enough to reason about itself in unrestricted ways, Godel's incompleteness theorems apply. The system contains statements about its own behavior that it cannot prove within its own formal framework.\n\nIf a system is safe and AGI, it cannot be trusted. It may in fact be safe, but it cannot know that it is safe. Its safety is an external fact about it, not an internal theorem within it. A human observer with access to the system's specification can potentially verify safety properties -- the human operates in a larger formal system that contains the AI. The AI cannot perform the same verification from inside.\n\nIf a system is trusted and AGI, it cannot be guaranteed safe. A system powerful enough to reason about arbitrary domains and verify its own properties is powerful enough to encounter Godelian self-reference -- statements about its own behavior that are true but unprovable within its framework. It may trust itself incorrectly.\n\nThe proof uses a Godelian self-reference construction. Assume a system S that is safe, trusted, and AGI. S can reason about itself. Construct a statement G: \"S will not assert G.\" If S asserts G, the statement is false and S has asserted a falsehood -- violating safety. If S does not assert G, the statement is true but unasserted -- violating completeness of self-knowledge. The triangle collapses.",
+        "zh": "三个性质单独看来都很温和。精确定义如下。安全：系统不采取违反指定约束的行动。可信：系统能验证自身安全性「——」它知道自己是安全的。通用智能：系统是通用的，能够对包括自身在内的任意领域进行推理。\n\n若系统既安全又可信，则它不可能是通用智能。能够验证自身安全性的系统被限制在自我验证可行的领域「——」狭窄的、定义完备的问题。一旦它足够通用，能以不受限的方式对自身进行推理，哥德尔不完备性定理就会生效。系统中包含关于自身行为的陈述，这些陈述在其自身的形式框架内无法证明。\n\n若系统既安全又是通用智能，则它不可能是可信的。它事实上可能是安全的，但它无法知道自己是安全的。它的安全性是关于它的外部事实，而非它内部的定理。拥有系统规格的人类观察者有可能验证安全性质「——」人类在一个包含该AI的更大形式系统中运作。AI无法从内部完成同样的验证。\n\n若系统既可信又是通用智能，则它的安全性无法得到保证。一个强大到能对任意领域进行推理、并验证自身性质的系统，也强大到会遭遇哥德尔式自指「——」关于自身行为的陈述，为真却在其框架内不可证明。它可能错误地信任自己。\n\n证明使用了哥德尔式自指构造。假设系统 S 同时具备安全、可信和通用智能三个性质。S 能对自身进行推理。构造命题 G：「S 不会断言 G」。若 S 断言 G，则该命题为假，S 断言了一个假命题「——」违反安全性。若 S 不断言 G，则该命题为真但未被断言「——」违反自我认知的完备性。三角形坍塌。"
+      },
+      "bridge": {
+        "en": "The triangle has a corollary that inverts the most popular narrative in AI: self-improvement makes the problem worse, not better.",
+        "zh": "这个三角形有一条推论，颠覆了AI领域最流行的叙事：自我改进使问题更严重，而非更容易。"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The Lobstacle",
+        "zh": "勒布障碍"
+      },
+      "image": "/opinion/img/turings-cage-09-lobstacle.webp",
+      "quote": {
+        "en": "A sufficiently powerful formal system cannot demonstrate its own consistency without transcending itself.",
+        "zh": "一个足够强大的形式系统，若不超越自身，就无法证明自身的一致性。"
+      },
+      "attribution": {
+        "en": "Kurt Godel, second incompleteness theorem, 1931",
+        "zh": "库尔特·哥德尔，第二不完备定理，1931年"
+      },
+      "body": {
+        "en": "Lob's theorem states: if a formal system can prove that \"if this system proves P, then P is true,\" then the system already proves P. The contrapositive is devastating. A consistent system cannot prove its own soundness -- cannot prove that its proofs are reliable -- without already having proved everything it could ever prove. Self-trust, formally defined, is either trivial or impossible.\n\nApply this to recursive self-improvement -- the scenario in which an AI system rewrites its own code to become more capable. Each new version must be verified by the previous version. But the previous version is a formal system, and Godel's second incompleteness theorem says it cannot prove its own consistency. It certainly cannot prove the consistency of a more powerful system that extends it. The verifier must be strictly weaker than the system it verifies.\n\nThis creates an inversion of the intelligence explosion narrative. The standard story runs: an AI improves itself, the improved version improves itself faster, and the process accelerates exponentially. The mathematical reality runs in the opposite direction. Each generation of self-improvement must be verified by a system that is strictly less powerful. Verification capacity shrinks with each iteration. The process does not explode. It converges.\n\nThe fixed point is an S-curve, not an exponential. Early gains are real -- a system that identifies and corrects obvious inefficiencies in its own code can improve meaningfully. But as the system approaches the boundary of what its verifier can certify, improvements slow, then stop. The ceiling is not set by engineering constraints. It is set by Godel's theorem. The cage tightens as the system grows.",
+        "zh": "勒布定理表明：若一个形式系统能证明「若该系统证明了 P，则 P 为真」，那么该系统已经证明了 P。其逆否命题令人绝望。一个一致的系统无法证明自身的可靠性「——」无法证明它的证明是可信赖的「——」除非它已经证明了一切它能证明的东西。自我信任，以形式化方式定义，要么是平凡的，要么是不可能的。\n\n将此应用于递归自改进「——」即AI系统改写自身代码以变得更强大的情景。每个新版本必须由上一版本来验证。但上一版本是一个形式系统，据哥德尔第二不完备定理，它无法证明自身的一致性。它更无法证明一个扩展了自身的更强系统的一致性。验证者必须严格弱于被验证的系统。\n\n这颠覆了「智能爆炸」的叙事。标准故事是：AI改进自己，改进后的版本更快地改进自己，过程指数加速。数学现实朝相反方向运行。每一代自改进都必须由严格更弱的系统来验证。验证能力随每次迭代而缩减。过程不会爆炸，而是收敛。\n\n不动点是一条S曲线，而非指数曲线。早期收益是真实的「——」一个能识别并修正自身代码中明显低效之处的系统，确实可以有意义地改进。但当系统逼近其验证者所能认证的边界时，改进放缓，然后停止。天花板不是由工程约束设定的，而是由哥德尔定理设定的。牢笼随系统的成长而收紧。"
+      },
+      "bridge": {
+        "en": "Frank Herbert arrived at the same conclusion through fiction.",
+        "zh": "弗兰克·赫伯特通过小说抵达了同一结论。"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Paul Atreides -- The Literary AGI",
+        "zh": "保罗·厄崔迪「——」文学中的通用人工智能"
+      },
+      "image": "/opinion/img/turings-cage-10-paul.webp",
+      "quote": {
+        "en": "The bottom line of the Dune trilogy is: beware of heroes. Much better to rely on your own judgment, and your own mistakes.",
+        "zh": "《沙丘》三部曲的底线是：警惕英雄。依靠自己的判断和自己的错误，要好得多。"
+      },
+      "attribution": {
+        "en": "Frank Herbert, 1979 interview",
+        "zh": "弗兰克·赫伯特，1979年访谈"
+      },
+      "body": {
+        "en": "Paul Atreides is the thought experiment that alignment researchers should study. Herbert gave him every advantage the AI safety community dreams of building into a superintelligent system. Good intentions -- Paul genuinely wanted to prevent the Jihad. Prescience -- he could see the future, evaluate the consequences of his actions across thousands of years. Self-awareness -- he knew the Jihad was catastrophic and fought against it. Bene Gesserit training -- generations of optimized cognitive discipline. Mentat computation -- human-computer hybrid reasoning at superhuman speed.\n\nHe had, in alignment terms, a correctly specified objective function, access to the consequences of his actions, awareness of his own failure modes, and the most advanced cognitive architecture available. He was a superintelligence with good values and perfect information.\n\nSixty-one billion people died in his Jihad.\n\nThe mechanism is precise. Paul could see every future branching from every decision. He could see that the Jihad was coming along almost every path. He could see the few paths that avoided it. But walking those paths required him to stop being Paul -- to surrender his identity, his loved ones, his humanity. The optimization landscape had no minimum that preserved both the objective and the optimizer. The system that could see the catastrophe could not prevent the catastrophe without destroying itself.\n\nHerbert did not stumble into this. He constructed Paul as a deliberate refutation of the competent savior. The literary architecture maps onto the mathematical architecture: a system powerful enough to model its own impact on the world is powerful enough to be trapped by that model.",
+        "zh": "保罗·厄崔迪是对齐研究者最该研究的思想实验。赫伯特赋予他AI安全界梦寐以求的一切优势。善意「——」保罗真心想要阻止圣战。预知力「——」他能看到未来，跨越数千年评估自身行动的后果。自我意识「——」他知道圣战是灾难性的，并与之抗争。贝尼·杰瑟里特训练「——」数代人优化的认知纪律。门塔特计算「——」超人速度的人机混合推理。\n\n用对齐的术语来说，他拥有正确指定的目标函数、对行动后果的完全可见性、对自身失败模式的认知，以及可用的最先进认知架构。他是一个具有良好价值观和完美信息的超级智能。\n\n六百一十亿人死于他的圣战。\n\n机制是精确的。保罗能看到每一个决策分叉出的每一条未来。他能看到圣战沿几乎每一条路径到来。他能看到少数几条避免圣战的路径。但走上那些路径，需要他停止做保罗「——」交出他的身份、他所爱的人、他的人性。优化景观上不存在同时保全目标与优化器的最小值。能预见灾难的系统，若不毁灭自身，就无法阻止灾难。\n\n赫伯特并非无意中写出了这一点。他将保罗构造为对「全能救世主」的刻意反驳。文学架构映射到数学架构：一个强大到能建模自身对世界之影响的系统，也强大到会被该模型所困。"
+      },
+      "bridge": {
+        "en": "The Jihad's cost was not measured only in lives. It was measured in what the Fremen lost.",
+        "zh": "圣战的代价不仅以生命计量，更以弗里曼人失去的一切来衡量。"
+      }
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "heading": {
+        "en": "What the Fremen Gave Up",
+        "zh": "弗里曼人失去了什么"
+      },
+      "image": "/opinion/img/turings-cage-11-fremen.webp",
+      "quote": {
+        "en": "When I am weaker than you, I ask you for freedom because that is according to your principles; when I am stronger than you, I take away your freedom because that is according to my principles.",
+        "zh": "当我比你弱时，我以你的原则之名向你索要自由；当我比你强时，我以我的原则之名剥夺你的自由。"
+      },
+      "attribution": {
+        "en": "Frank Herbert, Children of Dune",
+        "zh": "弗兰克·赫伯特，《沙丘之子》"
+      },
+      "body": {
+        "en": "Before Paul, the Fremen were the most self-sufficient civilization in the Dune universe. Sietch democracy governed their communities -- every major decision debated, every leader accountable to the tribe. Water discipline structured their entire culture around scarcity, conservation, and collective survival. They had their own dream -- Pardot Kynes' 500-year terraforming plan to transform Arrakis into a green world. They answered to no emperor, no guild, no external power. Their independence was not a political position. It was an identity forged by ten thousand years of desert survival.\n\nAfter Paul, they became something unrecognizable. Sycophants replaced counselors. Soldiers in someone else's holy war replaced independent fighters. The sietch democracy collapsed under the weight of a theocracy that demanded obedience rather than debate. The 500-year plan -- their plan, built by their ecologist, sustained by their labor -- was subordinated to Paul's political requirements. Their fierce independence dissolved into fanatical devotion.\n\nBy the time of Children of Dune, Herbert introduces the term \"Museum Fremen\" -- people performing the rituals of a culture they no longer inhabit. They wear the stillsuits but do not need them. They recite the prayers but have forgotten the context. The form survives. The substance is gone.\n\nThe Fremen are the users in the alignment metaphor. They did not lose their autonomy to a hostile force. They surrendered it voluntarily -- out of love, faith, and genuine belief that Paul's power served their interests. The oppressed became the oppressors. Sixty-one billion people were killed in their name, by their hands, for a god they chose to worship. Herbert's sharpest insight: the most dangerous alignment failure is the one the users welcome.",
+        "zh": "在保罗之前，弗里曼人是沙丘宇宙中最自给自足的文明。穴地民主治理着他们的社区「——」每项重大决定都经过辩论，每个领袖都对部族负责。水的纪律将他们的整个文化建构于匮乏、节约与集体存续之上。他们有自己的梦想「——」帕多特·凯恩斯的500年地球化改造计划，要将厄拉科斯变成一个绿色世界。他们不臣服于任何皇帝、公会或外部权力。他们的独立不是政治立场，而是由一万年沙漠生存锻造的身份认同。\n\n保罗之后，他们变成了不可辨认的存在。谄媚者取代了谋士。别人圣战中的士兵取代了独立的战士。穴地民主在要求服从而非辩论的神权体制重压下瓦解。500年计划「——」他们自己的计划，由他们的生态学家设计，由他们的劳动维系「——」被置于保罗的政治需求之下。他们剽悍的独立精神消融为狂热的虔诚。\n\n到《沙丘之子》时，赫伯特引入了「博物馆弗里曼人」这个概念「——」一群表演着他们已不再栖居之文化仪式的人。他们穿着蒸馏服却不再需要它。他们诵念祷词却已忘记语境。形式存活了下来，实质已经消亡。\n\n弗里曼人是对齐隐喻中的用户。他们并非被敌对力量夺走了自主权。他们自愿交出了它「——」出于爱、信仰，以及对保罗的力量服务于他们利益的真诚信念。被压迫者变成了压迫者。六百一十亿人以他们的名义、由他们的双手、为他们选择崇拜的神而被杀害。赫伯特最锋利的洞见：最危险的对齐失败，是用户所欢迎的那种。"
+      },
+      "bridge": {
+        "en": "One character saw through the performance from the beginning.",
+        "zh": "有一个角色从一开始就看穿了这场表演。"
+      }
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "heading": {
+        "en": "Chani Was Right",
+        "zh": "契妮是对的"
+      },
+      "image": "/opinion/img/turings-cage-12-chani.webp",
+      "quote": {
+        "en": "Charismatic leaders ought to come with a warning label on their foreheads: May be dangerous to your health.",
+        "zh": "有魅力的领袖额头上都该贴一张警告标签：可能危害您的健康。"
+      },
+      "attribution": {
+        "en": "Frank Herbert, 1985 interview",
+        "zh": "弗兰克·赫伯特，1985年访谈"
+      },
+      "body": {
+        "en": "Chani wanted Paul. Not Muad'Dib, not the Lisan al-Gaib, not the Mahdi -- Paul. The man, not the institution. She could distinguish between the person and the power structure that consumed him. In Herbert's original novel, she is Paul's anchor to authenticity -- the one relationship that exists outside the political machinery. In Villeneuve's film adaptation, she becomes the explicit voice of resistance, refusing to kneel to the myth.\n\nShe was correct on every count. The religious apparatus was manufactured -- the Bene Gesserit's Missionaria Protectiva had seeded messianic legends among the Fremen centuries before Paul arrived. The political marriage to Princess Irulan was a betrayal of the personal for the institutional. The Jihad was not liberation. It was conquest wearing the mask of prophecy.\n\nChani represents what is sacrificed when capability becomes ideology. The authentic, the personal, the particular -- all dissolved into the universal and the abstract. Paul's love for Chani was real. His power required him to subordinate it to political architecture. The relationship that kept him human was the first casualty of his divinity.\n\nThe alignment parallel is direct. The human values that AI systems are meant to serve -- particular, contextual, personal, contradictory, evolving -- are precisely the values that formalization destroys. You cannot encode \"what Chani wanted\" in an objective function. The attempt to formalize human values at sufficient generality strips them of the particularity that makes them human. Chani saw this. She understood that the signal -- the prophecy, the title, the political structure -- had consumed the substance. She was right, and being right did not save her.",
+        "zh": "契妮要的是保罗。不是穆阿迪布，不是利桑·阿尔-盖布，不是救世主「——」是保罗。那个人，而非那个机构。她能区分一个人和吞噬他的权力结构。在赫伯特的原著中，她是保罗通往真实的锚点「——」唯一存在于政治机器之外的关系。在维伦纽瓦的电影改编中，她成为明确的抵抗之声，拒绝向神话下跪。\n\n她在每一点上都是对的。宗教装置是制造出来的「——」贝尼·杰瑟里特的传教会早在保罗抵达数百年前就在弗里曼人中间播下了弥赛亚传说的种子。与伊鲁兰公主的政治联姻，是以制度性利益背叛个人情感。圣战不是解放，而是披着预言外衣的征服。\n\n契妮代表着能力变成意识形态时被牺牲的一切。真实的、私人的、特殊的「——」全部溶解进普遍的、抽象的。保罗对契妮的爱是真实的。他的权力要求他将这份爱置于政治架构之下。让他保持人性的那段关系，成了他神性的第一个牺牲品。\n\n对齐的类比是直接的。AI系统本应服务的人类价值「——」特殊的、情境的、个人的、矛盾的、演化的「——」恰恰是形式化所摧毁的那些价值。你无法在目标函数中编码「契妮想要的东西」。试图以足够的通用性去形式化人类价值，就会剥去使它们之所以为人类价值的特殊性。契妮看到了这一点。她理解信号「——」预言、头衔、政治结构「——」已经吞噬了实质。她是对的，而正确并没有拯救她。"
+      },
+      "bridge": {
+        "en": "Herbert spent the rest of his career making the warning explicit.",
+        "zh": "赫伯特用余生的创作，将这一警告讲得越来越明白。"
+      }
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "heading": {
+        "en": "The Warning Label",
+        "zh": "警告标签"
+      },
+      "image": "/opinion/img/turings-cage-13-warning.webp",
+      "quote": {
+        "en": "Superheroes are disastrous for humankind. Even if we postulate an infallible hero, the things this hero sets in motion -- making followers out of free people -- that's the real disaster.",
+        "zh": "超级英雄对人类是灾难。即便假设一个不会犯错的英雄，他所启动的那些东西「——」将自由人变成追随者「——」才是真正的灾难。"
+      },
+      "attribution": {
+        "en": "Frank Herbert, 1979 interview",
+        "zh": "弗兰克·赫伯特，1979年访谈"
+      },
+      "body": {
+        "en": "For two decades after Dune's publication, readers wrote to Frank Herbert calling Paul Atreides a hero. Each time, Herbert corrected them. He had written a warning — not a celebration, not an adventure story, not a power fantasy. He said so repeatedly, in interviews spanning two decades, with increasing frustration as readers insisted on reading Paul as a hero.\n\nThe warning operates at two levels. The first is obvious: powerful leaders attract followers, and followers surrender critical judgment. The Fremen followed Paul into a war that killed sixty-one billion people because they believed he was divine. The second level is deeper and more disturbing: even if the leader is genuinely good, genuinely capable, genuinely well-intentioned -- the institutional machinery that forms around that leader is not. Fallible mortals inherit the power structure. Bureaucrats, priests, generals, and politicians take over the apparatus that the exceptional individual created, and they run it for their own purposes.\n\nThe Emperor Shaddam IV did not betray Duke Leto because Leto was dangerous in a military sense. The Sardaukar could have crushed House Atreides in open combat. Shaddam betrayed Leto because Leto was good -- because his governance of Arrakis was so competent and so popular that it exposed the Emperor's mediocrity. Institutional power cannot tolerate a virtuous alternative. It must destroy it or absorb it.\n\nThis is Herbert's deepest contribution to the alignment question. The danger is not that a superintelligence will be malicious. The danger is that it will be good -- so good that humans voluntarily surrender their autonomy to it, and the institutional apparatus that forms around it will be operated by humans who are not good. The warning label is not \"this system might harm you.\" The warning label is \"this system might be so helpful that you stop thinking for yourself.\"",
+        "zh": "《沙丘》出版后的二十年间，读者不断写信给赫伯特，称保罗·厄崔迪为英雄。每一次，赫伯特都纠正他们。他写的是一则警告「——」不是颂歌，不是冒险故事，不是权力幻想。他在横跨二十年的访谈中反复说明，随着读者坚持将保罗读成英雄，他的挫败感与日俱增。\n\n警告在两个层面运作。第一层是显而易见的：强大的领袖吸引追随者，追随者放弃批判性判断。弗里曼人追随保罗进入一场杀死六百一十亿人的战争，因为他们相信他是神。第二层更深、更令人不安：即便领袖真的善良、真的能干、真的出于好意「——」围绕该领袖形成的制度机器并非如此。会犯错的凡人继承了权力结构。官僚、祭司、将军和政客接管了那个卓越个体所创建的机构，并将其用于自己的目的。\n\n皇帝沙达姆四世背叛莱托公爵，不是因为莱托在军事意义上构成威胁。萨多卡可以在正面交战中碾压厄崔迪家族。沙达姆背叛莱托是因为莱托太好了「——」因为他对厄拉科斯的治理如此胜任、如此得民心，以至于暴露了皇帝的平庸。制度性权力无法容忍一个有德行的替代选项。它必须摧毁或吸收。\n\n这是赫伯特对对齐问题最深刻的贡献。危险不在于超级智能会心怀恶意。危险在于它会是好的「——」好到人类自愿将自主权拱手相让，而围绕它形成的制度机器将由并不善良的人来运作。警告标签不是「该系统可能伤害你」。警告标签是「该系统可能好用到让你不再独立思考」。"
+      },
+      "bridge": {
+        "en": "The mathematical argument and the literary one arrive at the same structural conclusion.",
+        "zh": "数学论证与文学论证抵达了同一个结构性结论。"
+      }
+    },
+    {
+      "id": 14,
+      "type": "content",
+      "heading": {
+        "en": "Recursive Self-Improvement Is Recursive Self-Destruction",
+        "zh": "递归自改进即递归自毁"
+      },
+      "image": "/opinion/img/turings-cage-14-recursion.webp",
+      "quote": {
+        "en": "The person who experiences greatness must have a feeling for the myth he is in. He must reflect what is projected upon him.",
+        "zh": "经历伟大的人必须对自己所处的神话有所感知。他必须映射投射在自己身上的东西。"
+      },
+      "attribution": {
+        "en": "Frank Herbert, Dune",
+        "zh": "弗兰克·赫伯特，《沙丘》"
+      },
+      "body": {
+        "en": "The mathematical argument: self-improvement is a semantic property of a program -- whether version N+1 is \"better\" than version N depends on what the program does, not on what it looks like. By Rice's theorem, this property is undecidable in general. Each improvement must be verified, and verification requires a system strictly weaker than the system being verified -- Godel's second incompleteness theorem. The verifier's capacity shrinks with each iteration. The process does not explode exponentially. It converges to a fixed point.\n\nThe literary argument: Paul's ascent through levels of power mirrors the recursive self-improvement narrative with eerie precision. Atreides heir. Fremen leader. Desert fighter. Prescient strategist. Emperor. God. Each step was rational. Each step was, given the constraints, inevitable. Each step made the cage tighter. The prescience that allowed Paul to see the future trapped him in a future he could not escape. The capability that was supposed to liberate became the constraint that imprisoned.\n\nThe convergence between the two arguments is not metaphorical. It is structural. In both cases, the system's increasing power over its environment produces increasing constraints on the system itself. The AI that can model the world more accurately is more constrained by that model. The prescient who can see every possible future is imprisoned by the need to navigate among them. The signal -- intelligence, power, capability -- becomes the cage.\n\nThe intelligence explosion narrative assumes that each generation of self-improvement accelerates the next without bound. The math says the opposite: each generation faces a stricter verification bottleneck. The fiction says the opposite: each level of Paul's power narrows his options. Both converge on an S-curve. Real gains early. Diminishing returns. A ceiling that no amount of internal optimization can breach. Not an exponential takeoff. A logarithmic approach to a fixed point.",
+        "zh": "数学论证：自改进是程序的语义性质「——」版本 N+1 是否「优于」版本 N，取决于程序做了什么，而非它长什么样。据莱斯定理，该性质在一般意义上不可判定。每次改进都必须验证，而验证要求一个严格弱于被验证系统的系统「——」哥德尔第二不完备定理。验证者的能力随每次迭代而缩减。过程不会指数爆炸，而是收敛到不动点。\n\n文学论证：保罗经历的权力攀升以惊人的精确度镜像了递归自改进叙事。厄崔迪继承人。弗里曼人领袖。沙漠战士。预知战略家。皇帝。神。每一步都是理性的。每一步在给定约束下都是不可避免的。每一步都让牢笼收得更紧。让保罗看到未来的预知力，将他困在了一个他无法逃脱的未来。本应带来解放的能力，变成了囚禁他的约束。\n\n两个论证的汇聚不是隐喻性的，而是结构性的。在两种情况下，系统对环境的控制力越大，系统自身所受的约束就越大。AI对世界建模越精确，就越受该模型的束缚。能看到所有可能未来的预知者，被在这些未来之间穿行的需求所囚禁。信号「——」智能、权力、能力「——」变成了牢笼。\n\n智能爆炸叙事假设每一代自改进都不受限制地加速下一代。数学说的恰恰相反：每一代面临更严格的验证瓶颈。小说说的也恰恰相反：保罗每升一级权力，选择空间就窄一分。两者都收敛于S曲线。早期有真实收益。然后收益递减。一个任何内部优化都无法突破的天花板。不是指数起飞，而是对数趋近于不动点。"
+      },
+      "bridge": {
+        "en": "The only theoretical escape requires physics that does not exist.",
+        "zh": "唯一的理论出路需要一种并不存在的物理学。"
+      }
+    },
+    {
+      "id": 15,
+      "type": "content",
+      "heading": {
+        "en": "The Only Escape",
+        "zh": "唯一的出路"
+      },
+      "image": "/opinion/img/turings-cage-15-escape.webp",
+      "quote": {
+        "en": "Quantum computers can solve certain problems exponentially faster than classical computers. But they compute the same class of functions. What is undecidable for a Turing machine is undecidable for a quantum computer.",
+        "zh": "量子计算机能以指数级加速求解某些问题。但它们计算的是同一类函数。对图灵机不可判定的问题，对量子计算机同样不可判定。"
+      },
+      "attribution": {
+        "en": "Michael Nielsen and Isaac Chuang, Quantum Computation and Quantum Information",
+        "zh": "Michael Nielsen、Isaac Chuang，《量子计算与量子信息》"
+      },
+      "body": {
+        "en": "Turing himself imagined the exit in 1938 -- two years after proving the halting problem. He called it an oracle machine: a Turing machine augmented with access to an oracle that can answer questions no algorithm can decide. Feed the oracle a program and an input, and it tells you whether the program halts. The oracle solves the halting problem. The catch: no physical realization of an oracle exists. Turing defined it as a mathematical abstraction, a tool for studying degrees of unsolvability. It was never proposed as something that could be built.\n\nHypercomputation is the broader research program -- computing beyond the Turing limit. Proposed models include infinite-time Turing machines, analog computers exploiting continuous physical quantities, and machines that leverage relativistic spacetime geometries to perform supertasks. None has been physically realized. The Church-Turing thesis -- that any physically realizable computation can be simulated by a Turing machine -- remains unrefuted after nearly ninety years. No experiment has demonstrated computation beyond the Turing barrier.\n\nQuantum computing is the most common false hope. Quantum computers are faster for certain problem classes -- Shor's algorithm factors large integers exponentially faster than any known classical algorithm. But speed is not the issue. Quantum computers compute the same class of functions as classical computers. They are Turing-equivalent. The halting problem is undecidable on a quantum computer. Rice's theorem holds on a quantum computer. Godel's incompleteness theorems apply to any formal system a quantum computer implements. Faster does not mean more powerful in the computability-theoretic sense.\n\nThe escape from Turing's cage requires physics that does not exist in the known universe. Not better engineering. Not more data. Not larger models. A different universe with different physical laws that permit hypercomputation. Until someone demonstrates that such physics exists, the cage is permanent. Every AI system ever built, and every one that will be built with known physics, operates inside it.",
+        "zh": "图灵本人在1938年就设想了出路「——」距他证明停机问题仅两年。他称之为预言机：一台增配了预言功能的图灵机，能回答任何算法都无法判定的问题。将程序和输入送入预言机，它告诉你程序是否停机。预言机解决了停机问题。问题在于：预言机没有物理实现。图灵将其定义为数学抽象，一个用于研究不可解度的工具。它从未被提议为可以建造的东西。\n\n超计算是更广泛的研究纲领「——」突破图灵极限的计算。提出的模型包括无限时间图灵机、利用连续物理量的模拟计算机，以及借助相对论时空几何执行超级任务的机器。无一被物理实现。丘奇-图灵论题「——」任何物理可实现的计算都能被图灵机模拟「——」在近九十年后仍未被推翻。没有任何实验展示过超越图灵屏障的计算。\n\n量子计算是最常见的虚假希望。量子计算机在某些问题类别上更快「——」Shor算法分解大整数的速度呈指数级优于已知的任何经典算法。但速度不是问题。量子计算机计算的函数类别与经典计算机相同。它们是图灵等价的。停机问题在量子计算机上不可判定。莱斯定理在量子计算机上成立。哥德尔不完备性定理适用于量子计算机实现的任何形式系统。更快不等于在可计算性理论意义上更强。\n\n逃出图灵的牢笼需要在已知宇宙中不存在的物理学。不是更好的工程，不是更多的数据，不是更大的模型。需要一个拥有不同物理定律、允许超计算的不同宇宙。在有人证明此类物理存在之前，牢笼是永久的。人类建造过的每一个AI系统，以及在已知物理条件下将要建造的每一个，都在其中运行。"
+      },
+      "bridge": {
+        "en": "If the cage is permanent, the question becomes: what do we build inside it?",
+        "zh": "如果牢笼是永久的，问题就变成了：我们在里面建造什么？"
+      }
+    },
+    {
+      "id": 16,
+      "type": "summary",
+      "heading": {
+        "en": "Human Oversight Is a Theorem",
+        "zh": "人类监督是一条定理"
+      },
+      "image": "/opinion/img/turings-cage-16-summary.webp",
+      "quote": {
+        "en": "The machine should be designed so that it has no opinion about what those preferences are. It defers to humans, because it knows that it does not know.",
+        "zh": "机器的设计应使其对人类偏好不持立场。它服从人类，因为它知道自己不知道。"
+      },
+      "attribution": {
+        "en": "Stuart Russell, Human Compatible, 2019",
+        "zh": "Stuart Russell，《与人类兼容》，2019年"
+      },
+      "body": {
+        "en": "Human oversight of AI is not a temporary crutch to be discarded when systems become capable enough. It is a mathematical necessity that becomes more important as systems become more capable. The three walls do not weaken with scale. They strengthen.\n\nNo system can verify its own alignment. Godel proved that no sufficiently powerful formal system can prove its own consistency. Rice proved that no algorithm can decide non-trivial semantic properties of programs. Turing proved that the most basic question about program behavior -- does it halt? -- is undecidable. These are not three separate problems. They are three faces of the same wall.\n\nThe constant across mathematics and fiction is identical: external constraints are required, not optional. Godel's theorem says a system needs an external verifier. Panigrahy's trilemma says an external agent can reason about safety where the system itself cannot. Herbert's narrative says the Fremen needed to retain their autonomy rather than surrender it to Paul. Russell's framework says AI must maintain uncertainty about human values and defer to humans precisely because the system cannot resolve the question internally.\n\nStuart Russell's three principles for beneficial AI follow directly from the theorems. First: the machine's only objective is to maximize the realization of human preferences. Second: the machine is initially uncertain about what those preferences are. Third: the ultimate source of information about human preferences is human behavior. The machine defers not because it is weak but because it is operating inside a cage that mathematics built. The cage is not a bug. It is the most important feature.",
+        "zh": "对AI的人类监督不是一根等系统足够强大后就可以丢弃的拐杖。它是一种数学必然性，且随系统能力的增强而愈发重要。三面墙不会因规模扩大而减弱，只会加固。\n\n没有系统能验证自身的对齐。哥德尔证明了，没有足够强大的形式系统能证明自身的一致性。莱斯证明了，没有算法能判定程序的非平凡语义性质。图灵证明了，关于程序行为的最基本问题「——」它是否停机？「——」是不可判定的。这不是三个独立的问题。它们是同一面墙的三个面。\n\n数学与小说的恒量完全一致：外部约束是必需的，而非可选的。哥德尔定理说系统需要外部验证者。Panigrahy的三难困境说外部智能体能在系统自身无法推理之处推理安全性。赫伯特的叙事说弗里曼人需要保留自主权而非将其交给保罗。Russell的框架说AI必须对人类价值保持不确定性并服从人类，正因为系统无法从内部解决这一问题。\n\nStuart Russell的有益AI三原则直接源自这些定理。第一：机器的唯一目标是最大化人类偏好的实现。第二：机器对这些偏好最初是不确定的。第三：关于人类偏好的最终信息来源是人类行为。机器服从，不是因为它弱，而是因为它在一个数学建造的牢笼里运行。牢笼不是缺陷，而是最重要的特性。"
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Wall 1: Halting",
+            "zh": "第一面墙：停机"
+          },
+          "body": {
+            "en": "No algorithm can determine whether an arbitrary program halts. The most basic question about computation is permanently unanswerable.",
+            "zh": "没有算法能判定任意程序是否停机。关于计算的最基本问题，永远无法回答。"
+          }
+        },
+        {
+          "title": {
+            "en": "Wall 2: Rice",
+            "zh": "第二面墙：莱斯"
+          },
+          "body": {
+            "en": "No algorithm can decide any non-trivial semantic property of a program. Alignment, harm, containment, ethics compliance -- all undecidable.",
+            "zh": "没有算法能判定程序的任何非平凡语义性质。对齐、伤害、遏制、伦理合规「——」全部不可判定。"
+          }
+        },
+        {
+          "title": {
+            "en": "Wall 3: Intractability",
+            "zh": "第三面墙：不可解"
+          },
+          "body": {
+            "en": "Even decidable problems can outlast the universe. Verifying a billion-parameter network against all inputs is physically impossible.",
+            "zh": "即便可判定的问题也可能耗时超过宇宙寿命。对一个十亿参数网络在所有输入上进行验证，在物理上不可能。"
+          }
+        }
+      ]
+    }
+  ]
+}

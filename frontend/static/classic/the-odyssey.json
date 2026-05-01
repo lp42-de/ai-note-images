@@ -1,0 +1,75 @@
+{
+  "slug": "the-odyssey",
+  "title": {
+    "en": "The Odyssey",
+    "zh": "奥德赛",
+    "es": "La Odisea"
+  },
+  "author": "Homer",
+  "coverImage": "/classic/the-odyssey/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Wanderer",
+        "zh": "漂泊者",
+        "es": "El errante"
+      },
+      "coverImage": "/classic/the-odyssey/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-odyssey/art/ch1-s1.webp",
+          "text": {
+            "en": "Odysseus just wants to go HOME. He won the Trojan War, he’s done, he’s ready to see his wife and kid. But the gods have other plans. His journey home will take TEN YEARS, and every monster imaginable stands in his way.",
+            "zh": "奥德修斯只想回家。特洛伊战争赢了，他只想见到嫁子和儿子。但神们另有计划。他的回家之路要走十年，而且每一个能想到的怪物都挡在路上。",
+            "es": "Odiseo solo quiere ir a CASA. Ganó la Guerra de Troya, terminó, está listo para ver a su esposa e hijo. Pero los dioses tienen otros planes. Su viaje a casa tomará DIEZ AÑOS, y cada monstruo imaginable está en su camino."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-odyssey/art/ch1-s2.webp",
+          "text": {
+            "en": "Cyclops, sirens, sea monsters, a witch who turns men into pigs, the land of the dead — the Odyssey invented the adventure playbook. Every hero’s journey since exists because Homer wrote this 2,800 years ago. And Odysseus survives all of it through cleverness, not strength.",
+            "zh": "独眼巨人、海妖、海怪、把人变成猪的女巫、亡灵之地——奥德赛发明了冒险故事的所有套路　2800年前荷马写了这个故事，后世所有英雄之旅都因它而存在。奥德修斯靠智慧而不是武力活了下来。",
+            "es": "Cíclopes, sirenas, monstruos marinos, una bruja que convierte hombres en cerdos, la tierra de los muertos — la Odisea inventó el manual de aventuras. Cada viaje del héroe desde entonces existe porque Homero escribió esto hace 2,800 años. Y Odiseo sobrevive todo con astucia, no fuerza."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Penelope Waits",
+        "zh": "佩内洛佩的等待",
+        "es": "Penélope espera"
+      },
+      "coverImage": "/classic/the-odyssey/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-odyssey/art/ch2-s1.webp",
+          "text": {
+            "en": "Back home, Penelope has been waiting TWENTY YEARS. Suitors have invaded her house, eating her food, pressuring her to remarry. She outwits them all — weaving a shroud by day and unraveling it by night, buying time. She’s just as clever as Odysseus.",
+            "zh": "在家里，佩内洛佩已经等了二十年。求婚者入侵了她的家，吃她的食物，逼她再嫁。她智斗所有人——白天织布晚上拆，拖延时间。她和奥德修斯一样聪明。",
+            "es": "En casa, Penélope ha esperado VEINTE AÑOS. Pretendientes han invadido su casa, comen su comida, la presionan para que se vuelva a casar. Los supera a todos — tejiendo un sudario de día y destejéndolo de noche, ganando tiempo. Es tan astuta como Odiseo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-odyssey/art/ch2-s2.webp",
+          "text": {
+            "en": "Odysseus finally returns disguised as a beggar. He reveals himself, slaughters the suitors, and reunites with Penelope. But she tests HIM first — because twenty years of cleverness don’t just turn off. Their reunion is earned. Every single year of it.",
+            "zh": "奥德修斯终于伪装成乞丐回来了。他亮明身份，屠杀了求婚者，和佩内洛佩团聚。但她先考验了他——因为二十年的智慧不会说关就关。他们的团聚是挣来的。每一年都没有白等。",
+            "es": "Odiseo finalmente regresa disfrazado de mendigo. Revela su identidad, mata a los pretendientes y se reúne con Penélope. Pero ella lo pone a prueba primero — porque veinte años de astucia no se apagan así. Su reunión es ganada. Cada año de ella."
+          }
+        }
+      ]
+    }
+  ]
+}

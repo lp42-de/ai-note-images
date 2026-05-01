@@ -1,0 +1,743 @@
+{
+  "slug": "amzn",
+  "title": {
+    "en": "Amazon (AMZN) -- Buffett Score: 4.9/10"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Amazon.com, Inc. (AMZN)"
+      },
+      "subheading": {
+        "en": "Buffett Scorecard: 4.9 / 10 -- Grade C\nA wonderful company at the wrong price. Exceptional moat and management -- disqualified by 37x P/E with zero margin of safety."
+      },
+      "stats": [
+        {
+          "value": "4.9/10",
+          "label": {
+            "en": "Buffett Score"
+          }
+        },
+        {
+          "value": "C",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "$264",
+          "label": {
+            "en": "Share Price"
+          }
+        },
+        {
+          "value": "$2.9T",
+          "label": {
+            "en": "Market Cap"
+          }
+        },
+        {
+          "value": "7/12",
+          "label": {
+            "en": "Financial Rules"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "What Amazon Does -- ELI25"
+      },
+      "body": {
+        "en": "Most people think Amazon is an online store. They're half right -- and that half is almost irrelevant to understanding the investment.\n\nAmazon actually runs three businesses that feed each other, but only two of them make meaningful profit.\n\n**Business 1: Online Retail ($530B revenue, ~$30B profit)**\nYou order something, it arrives at your door in two days. Simple in concept, extraordinarily complex in execution. Amazon has built 200+ fulfillment centers, deployed 1 million+ robots, and operates its own airline and delivery fleet. The retail margins are razor-thin -- roughly 5-6% in North America, 3% internationally. After paying hundreds of thousands of warehouse workers, running the delivery fleet, and processing returns, Amazon keeps a few cents per dollar. This is by design.\n\nHidden inside retail is a $56B advertising business. Every seller who wants to appear at the top of Amazon's search results pays Amazon. This advertising runs at 50-60% margins and is essentially what makes the retail segment profitable at all.\n\n**Business 2: AWS Cloud Computing ($108B revenue, $40B profit)**\nNetflix, Airbnb, the CIA, and over 300,000 other companies rent Amazon's servers instead of buying their own. AWS has 37% operating margins -- 6x higher than retail. It produces 58% of Amazon's operating profit on only 17% of revenue. When you buy Amazon stock, you are primarily buying AWS.\n\n**Business 3: Prime Membership ($42B revenue, negative profit)**\n200 million Americans pay $139-199/year. Amazon actually loses money on Prime when you count fulfillment costs -- but Prime members spend 2.5-3x more than non-members. Prime is the lock that keeps customers inside the ecosystem where advertising and AWS get their power.\n\nThe punchline: without AWS, Amazon would be a giant retailer worth maybe $150-200B at 15-20x retail earnings. With AWS, it is a $2.9T company. You are not buying a retailer. You are buying a cloud computing utility and an advertising monopoly that happen to be attached to the world's largest online store."
+      },
+      "metrics": [
+        {
+          "value": "$717B",
+          "label": {
+            "en": "FY2025 Revenue"
+          }
+        },
+        {
+          "value": "$108B",
+          "label": {
+            "en": "AWS Revenue"
+          }
+        },
+        {
+          "value": "$56B+",
+          "label": {
+            "en": "Advertising Revenue"
+          }
+        },
+        {
+          "value": "200M+",
+          "label": {
+            "en": "Prime Members (US)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "chart",
+      "heading": {
+        "en": "Revenue by Segment -- The AWS Reality"
+      },
+      "body": {
+        "en": "Amazon breaks its business into three segments. The numbers tell a striking story about where the real money comes from.\n\n**AWS: 17% of revenue, 58% of profit**\nAWS generated $107.6B in revenue in FY2024, growing 19% year-over-year. Operating margin: 37%. Operating income: $39.8B. AWS is the reason Amazon commands a technology valuation instead of a retail valuation. Every percentage point of AWS growth directly expands the company's most important profit engine.\n\n**North America Retail: 61% of revenue, 35% of profit**\n$387.7B in FY2024 revenue, 6.2% operating margin, $24.2B operating income. This segment is also home to Amazon's advertising business -- approximately $54B in ad revenue in FY2024, growing 15%+ annually. Without advertising embedded here, North America retail would operate near breakeven. The advertising business is the hidden reason this segment is profitable at all.\n\n**International: 22% of revenue, 7% of profit**\n$142.6B in FY2024, 3.2% operating margin, $4.5B operating income. A recovery story: International was deeply unprofitable as recently as 2022 (-$7.7B operating income). It turned profitable in 2024 for the first time sustainably. Key markets: UK, Germany, Japan, India.\n\n| Segment | FY2024 Revenue | Operating Income | Margin | % of Total Profit |\n|---------|---------------|-----------------|--------|------------------|\n| AWS | $107.6B | $39.8B | 37.0% | 58% |\n| North America | $387.7B | $24.2B | 6.2% | 35% |\n| International | $142.6B | $4.5B | 3.2% | 7% |\n| **Total** | **$638.0B** | **$68.6B** | **10.7%** | **100%** |\n\nIf you value AWS alone at comparable cloud company multiples (25-30x operating income), AWS is worth $1.0-1.2T. You get the entire $530B retail business plus $56B advertising for approximately $1.7-1.9T -- which looks cheap until you remember the $200B annual capex commitment."
+      },
+      "metrics": [
+        {
+          "value": "37.0%",
+          "label": {
+            "en": "AWS Operating Margin"
+          }
+        },
+        {
+          "value": "58%",
+          "label": {
+            "en": "AWS Share of Profits"
+          }
+        },
+        {
+          "value": "19%",
+          "label": {
+            "en": "AWS Revenue Growth (FY24)"
+          }
+        },
+        {
+          "value": "$244B",
+          "label": {
+            "en": "AWS Order Backlog"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "3-Year Financial Transformation"
+      },
+      "body": {
+        "en": "The most important thing to understand about Amazon's financials is the dramatic margin transformation from FY2022 to FY2025. This is not a mature compounder -- it is a business that was deliberately suppressed for two decades and is now unleashing its earnings power.\n\n**The Margin Explosion**\nIn FY2022, Amazon's operating margin was 2.4%. By FY2024, it hit 10.7%. By FY2025, it reached 11.2%. In three years, Amazon expanded operating margins by nearly 900 basis points -- the most dramatic margin recovery in mega-cap corporate history.\n\nWhat drove this?\n1. **AWS mix shift**: AWS grew faster than retail. More AWS = higher blended margins.\n2. **Fulfillment cost leverage**: Amazon regionalized its network, cutting transportation costs. Unit growth outpaced shipping cost growth for the first time.\n3. **Advertising growth**: $47-56B in advertising revenue at 50-60% margins flows through at near-zero incremental cost.\n4. **Headcount discipline**: Jassy cut 27,000 employees in 2023, then held headcount flat while revenue grew 11%.\n5. **Rivian reversal**: FY2022 included a $12.7B write-down on the Rivian investment. It never recurred.\n\n| Metric | FY2022 | FY2023 | FY2024 | FY2025 |\n|--------|--------|--------|--------|--------|\n| Revenue | $514B | $575B | $638B | $717B |\n| Gross Margin | 43.8% | 46.6% | 48.8% | 50.3% |\n| Operating Margin | 2.4% | 6.4% | 10.7% | 11.2% |\n| Net Income | -$2.7B | $30.4B | $59.2B | $77.7B |\n| Operating Cash Flow | $46.8B | $84.9B | $115.9B | $139.5B |\n| Free Cash Flow | -$11.6B | $36.8B | $38.2B | $11.2B |\n\nThe FY2025 FCF collapse back to $11.2B is not operational deterioration -- it reflects $131.8B in capex (a 59% surge for AI/AWS infrastructure). Operating cash flow grew 20% to $139.5B. Amazon chose to invest everything it generated rather than return it to shareholders."
+      },
+      "metrics": [
+        {
+          "value": "11.2%",
+          "label": {
+            "en": "FY2025 Operating Margin"
+          }
+        },
+        {
+          "value": "$77.7B",
+          "label": {
+            "en": "FY2025 Net Income"
+          }
+        },
+        {
+          "value": "$139.5B",
+          "label": {
+            "en": "Operating Cash Flow"
+          }
+        },
+        {
+          "value": "+900 bps",
+          "label": {
+            "en": "Margin Expansion (3yr)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "chart",
+      "heading": {
+        "en": "3-Year 10-K Trend \u2014 Amazon FY2022\u2013FY2024"
+      },
+      "body": {
+        "en": "Amazon demonstrated remarkable profitability recovery over three years. Revenue grew from $469.8B (FY2022) to $637.96B (FY2024), a 35.8% cumulative increase, while operating income surged from -$1.5B to $68.6B. Gross margins expanded from 40.4% to 48.85%, while net margins improved from -0.3% to 9.3%.\n\n| Metric | FY2022 | FY2023 | FY2024 |\n|--------|--------|--------|--------|\n| Revenue ($B) | 469.8 | 574.8 | 637.96 |\n| Revenue Growth % | -0.8% | 22.4% | 11.0% |\n| Gross Margin % | 40.4% | 46.98% | 48.85% |\n| Operating Margin % | -0.3% | 6.4% | 10.8% |\n| Net Margin % | -0.3% | 5.3% | 9.3% |\n| Diluted EPS | -0.27 | 2.90 | 5.53 |\n| Free Cash Flow ($B) | -16.9 | 36.8 | 38.2 |"
+      },
+      "metrics": [
+        {
+          "value": "48.85%",
+          "label": {
+            "en": "FY2024 Gross Margin"
+          }
+        },
+        {
+          "value": "$38.2B",
+          "label": {
+            "en": "FY2024 Free Cash Flow"
+          }
+        },
+        {
+          "value": "10.8%",
+          "label": {
+            "en": "Revenue CAGR (3yr)"
+          }
+        },
+        {
+          "value": "9.3%",
+          "label": {
+            "en": "FY2024 Net Margin"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Latest 10-Q Snapshot \u2014 Q1 2025"
+      },
+      "body": {
+        "en": "Amazon delivered strong Q1 2025 results with revenue reaching $155.7B, up 9% YoY. Operating income grew 20.2% to $18.4B, expanding operating margin to 11.8%. Net income nearly doubled to $17.13B. AWS segment revenue grew 17% to $29.3B, driving profitability gains."
+      },
+      "metrics": [
+        {
+          "value": "$155.7B",
+          "label": {
+            "en": "Revenue (vs $143.3B YoY)"
+          }
+        },
+        {
+          "value": "11.8%",
+          "label": {
+            "en": "Operating Margin"
+          }
+        },
+        {
+          "value": "$1.59",
+          "label": {
+            "en": "Diluted EPS"
+          }
+        },
+        {
+          "value": "$25.9B",
+          "label": {
+            "en": "Free Cash Flow (TTM)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "chart",
+      "heading": {
+        "en": "Buffett's 12-Rule Screen -- 7/12 Rules Passed"
+      },
+      "body": {
+        "en": "Warren Buffett uses a 12-rule financial statement screen to identify companies with durable competitive advantages. Amazon passes 7 of 12 -- the weakest score of the three big-tech names analyzed (MSFT: 10/12, GOOGL: 12/12). The failures are structural, not signs of deterioration.\n\n**The 5 structural failures:**\n1. **Cash < Debt (Rule 1)**: $123B cash vs. $153B total debt (including $85B in finance leases for data centers and warehouses). Using financial debt only ($68.4B), Amazon actually passes. The lease inclusion is a borderline call.\n2. **D/E ratio 0.97 (Rule 2)**: $407B in total liabilities against $419B equity. Driven by $88B in operating leases -- this is the cost of running the world's largest fulfillment network and AWS infrastructure. Excluding leases, the ratio is well under 0.80.\n3. **R&D burden 30.1% (Rule 8)**: Barely fails. Amazon's \"Technology & Infrastructure\" line ($108.5B) is not traditional R&D -- it includes running all of AWS. It crossed the 30% threshold by 0.1 percentage points.\n4. **Depreciation 18.2% of GP (Rule 9)**: $65.8B in D&A on $360.5B gross profit. The cost of Amazon's massive physical infrastructure -- AWS server farms, fulfillment robots, delivery fleet.\n5. **Net margin 10.8% (Rule 11)**: Fails the >20% threshold. But Amazon's 10.8% net margin in FY2025 is a historic high. It was below 5% as recently as 2022. The 20% threshold suits capital-light businesses like KO and AAPL, not diversified cloud-retail conglomerates.\n\n| # | Rule | Threshold | AMZN Value | Result |\n|---|------|-----------|------------|--------|\n| 1 | Cash > Debt | Cash > Total Debt | $123B vs $153B | **FAIL** |\n| 2 | Adj D/E < 0.80 | Liab / Equity | 0.97 | **FAIL** |\n| 3 | No Preferred Stock | Preferred = $0 | $0 | **PASS** |\n| 4 | Retained Earnings Growth | Growing YoY | +44.9% | **PASS** |\n| 5 | Treasury Stock / Buybacks | Active buybacks | $7.8B | **PASS** |\n| 6 | Gross Margin > 40% | GP / Revenue | 50.3% | **PASS** |\n| 7 | SG&A / GP < 30% | SG&A / GP | 16.2% | **PASS** |\n| 8 | R&D / GP < 30% | R&D / GP | 30.1% | **FAIL** |\n| 9 | Depr / GP < 10% | D&A / GP | 18.2% | **FAIL** |\n| 10 | Tax Rate ~21% | Effective rate | 19.6% | **PASS** |\n| 11 | Net Margin > 20% | NI / Revenue | 10.8% | **FAIL** |\n| 12 | EPS Growth positive | YoY increase | +29.7% | **PASS** |"
+      },
+      "metrics": [
+        {
+          "value": "7/12",
+          "label": {
+            "en": "Rules Passed"
+          }
+        },
+        {
+          "value": "50.3%",
+          "label": {
+            "en": "Gross Margin"
+          }
+        },
+        {
+          "value": "10.8%",
+          "label": {
+            "en": "Net Margin"
+          }
+        },
+        {
+          "value": "+29.7%",
+          "label": {
+            "en": "EPS Growth (FY25)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Moat -- Three Toll Bridges"
+      },
+      "body": {
+        "en": "Amazon's moat scores 7.4/10 -- wide and defensible, but with meaningful narrowing risk over the next decade.\n\n**The core insight**: Amazon does not have one moat. It has three toll bridges operating simultaneously.\n\n**Toll Bridge 1 -- AWS: A toll on enterprise computing (9/10 cost advantage, 8/10 switching costs)**\nOnce a company's data lives in AWS, the egress fees, proprietary service dependencies (Lambda, DynamoDB, SageMaker), DevOps retraining costs, and migration risk make leaving extraordinarily painful. AWS has a $244B order backlog growing at 40% annually. 28% cloud market share, with more S&P 500 companies on AWS as primary provider than Azure and GCP combined. The switching cost rivals Apple's ecosystem lock-in -- for enterprises, not consumers.\n\n**Toll Bridge 2 -- Advertising: A toll on e-commerce attention (near-pure margin)**\nEvery seller who wants to reach Amazon's 200M+ Prime members must pay Amazon for visibility. The Amazon search bar is the most valuable commercial real estate on the internet -- more product searches begin on Amazon than on Google. This $56B+ business has 50-60% margins and requires zero incremental infrastructure. It taxes a marketplace Amazon already built.\n\n**Toll Bridge 3 -- Prime: A toll on consumer convenience (200M+ captive customers)**\nPrime locks customers into a 2.5-3x spending rate vs. non-members. The bundle (fast shipping, Prime Video, Music, pharmacy discounts, Whole Foods) creates switching friction even though cancellation is technically one click.\n\n**The moat killer: AI-agent-mediated commerce**\nIf AI shopping agents (Perplexity Comet, OpenAI Operator, Google Shopping AI) become the primary purchase interface, Amazon's brand and marketplace flywheel are bypassed. The agent optimizes on price and delivery speed -- not Prime loyalty or Buy Box placement. Amazon's $56B advertising business collapses if agents skip ads. Traffic to US online retail from AI browsers/agents is already up 4,700% YoY. Amazon's defense (Rufus, Buy For Me, selective agent access) is not yet decisive.\n\n**Moat trend: Stable, narrowing risk 2027-2030.** AWS widens. Advertising is at risk. Prime flywheel is at risk."
+      },
+      "metrics": [
+        {
+          "value": "7.4/10",
+          "label": {
+            "en": "Moat Score"
+          }
+        },
+        {
+          "value": "9/10",
+          "label": {
+            "en": "Cost Advantage"
+          }
+        },
+        {
+          "value": "8/10",
+          "label": {
+            "en": "AWS Switching Costs"
+          }
+        },
+        {
+          "value": "Stable",
+          "label": {
+            "en": "Moat Trend"
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Management Under Jassy -- 7.0/10"
+      },
+      "body": {
+        "en": "Andy Jassy has been CEO since July 2021, but his Amazon tenure is 28 years. He founded and ran AWS for 15 years before becoming CEO -- making him the person most responsible for Amazon's most important business.\n\n**Capital allocation: 7/10**\nAmazon's ROIC of ~14% exceeds its WACC of 7.5-10% by 400-650 basis points -- value is being created. The $200B capex plan for 2026 is the defining management decision of the Jassy era. It is the largest capital expenditure plan in corporate history outside of state-owned enterprises. Management is specific about the rationale: \"We're not investing $200B on a hunch. Most of this will be monetized over 2027-2028 with customer commitments backing a substantial portion.\" The AWS $244B order backlog lends credibility to this claim.\n\nNotably absent: buybacks. Amazon has spent approximately $6B total on buybacks since a $10B program was authorized in 2022 -- $0 in each of 2023, 2024, and 2025. Every dollar of operating cash flow goes back into the business. Buffett prizes capital return; Amazon prioritizes reinvestment. ROIC > WACC justifies this philosophically, but it is a fundamental difference from KO and AAPL.\n\n**Candor: 8/10**\nJassy's shareholder letters are operationally specific and transparent. He directly addresses the capex magnitude, provides monetization timelines, and doesn't sugarcoat competition. This is unusual honesty for a CEO making a bet this large.\n\n**Red flag: Bezos selling**\nJeff Bezos (9% stake, $200B+) sold $5.7B in 2025 and plans to sell another $4.8B by May 2026. $10B+ leaving the founding owner's hands in a two-year window while the company makes its largest capital allocation bet is a mild negative signal, even accounting for routine 10b5-1 plan selling.\n\n**Bench strength**: Jassy is surrounded by 20-year veterans in retail (Herrington) and cloud (Garman). Recent departures in AI (Rohit Prasad), devices (Dave Limp), and grocery are concerning -- these are growth areas where institutional knowledge matters."
+      },
+      "metrics": [
+        {
+          "value": "7.0/10",
+          "label": {
+            "en": "Management Score"
+          }
+        },
+        {
+          "value": "$200B",
+          "label": {
+            "en": "2026 Capex Plan"
+          }
+        },
+        {
+          "value": "~14%",
+          "label": {
+            "en": "ROIC"
+          }
+        },
+        {
+          "value": "$0",
+          "label": {
+            "en": "Buybacks FY2023-25"
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "chart",
+      "heading": {
+        "en": "10-Year Track Record -- Consistency Score 7.8/10"
+      },
+      "body": {
+        "en": "Amazon is not a classic Buffett consistency story -- it is a story of deliberate reinvestment that suppressed earnings for two decades before unleashing them. The consistency score of 7.8/10 reflects both the extraordinary underlying trajectory and the inevitable volatility that comes from managing for long-term market dominance rather than quarterly earnings smoothness.\n\n**Revenue: 10/10 consistency**\nRevenue grew every single year for the past decade, never declined, and compounded at 20.3% annually from $136B (FY2016) to $717B (FY2025). Amazon has never posted a revenue decline in its public history.\n\n**EPS: 7/10 consistency**\nEPS grew 7 of 9 years at a 45.5% CAGR -- from $0.25 (FY2016) to $7.17 (FY2025). The notable failure: FY2022 EPS turned negative (-$0.27) due to the $12.7B Rivian investment write-down. Strip out the write-down, and FY2022 operational earnings were positive. But GAAP is GAAP, and Buffett scores on GAAP.\n\n**The retained earnings compounding test: 10/10**\nEvery $1 of retained earnings created $8.64 in market value over the past decade. This is among the best results in mega-cap history, rivaling Apple ($13.34). The market has validated Amazon's reinvestment decisions at the highest possible rate. This single metric is the most important data point for a Buffett-style assessment of management quality.\n\n**Free cash flow: 7/10 consistency**\nFCF was positive in 7 of 10 years. Negative in 2021 and 2022 (logistics overbuilding), then surging to $38B in 2023-2024, then collapsing again to $11.2B in 2025 as AI capex surged.\n\n| FY | Revenue | EPS | ROE | FCF |\n|------|---------|-----|-----|-----|\n| 2016 | $136B | $0.25 | 12.3% | $10.5B |\n| 2018 | $233B | $1.01 | 23.1% | $19.4B |\n| 2020 | $386B | $2.09 | 22.8% | $31.0B |\n| 2022 | $514B | -$0.27 | -1.9% | -$11.6B |\n| 2024 | $638B | $5.53 | 20.7% | $38.2B |\n| 2025 | $717B | $7.17 | 18.9% | $11.2B |"
+      },
+      "metrics": [
+        {
+          "value": "20.3%",
+          "label": {
+            "en": "Revenue CAGR (10yr)"
+          }
+        },
+        {
+          "value": "45.5%",
+          "label": {
+            "en": "EPS CAGR (10yr)"
+          }
+        },
+        {
+          "value": "$8.64",
+          "label": {
+            "en": "$1 Retained = $8.64 Value"
+          }
+        },
+        {
+          "value": "7.8/10",
+          "label": {
+            "en": "Consistency Score"
+          }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "heading": {
+        "en": "The $200B Capex Bet"
+      },
+      "body": {
+        "en": "Amazon's announced ~$200B in 2026 capital expenditures is the largest single-year corporate capex plan in history outside of state-owned enterprises. This is the defining variable for Amazon's investment case over the next 3-5 years.\n\n**What is being built?**\n- 70-75% ($140-150B): AWS data centers, AI accelerators (Trainium chips for AI training, Inferentia for inference), networking equipment, and power infrastructure. This is the AI/cloud bet.\n- 20-25% ($40-50B): Fulfillment centers, delivery stations, transportation fleet. Maintenance + incremental retail capacity.\n- ~5% ($10B): Corporate, technology infrastructure, other.\n\n**Why now?**\nAWS already has a $244B order backlog growing at 40% annually. Management states most of the 2026 spend will be \"monetized over 2027-2028 with customer commitments backing a substantial portion.\" The demand signal is real -- this is not speculative overbuilding.\n\n**Historical precedent: AWS capex in 2010-2020 earned 25-40% ROIC as data centers matured.** Each $1 of AWS capex historically produced $0.30-0.40 in annual operating income within 2-3 years of deployment.\n\n**The bear case**: AI demand decelerates. Amazon sits on $300B+ in cumulative capex (FY2024-2026) with 30-year depreciation lives but 5-7 year technology-relevant lives. Depreciation drag suppresses earnings for years. A Buffett investor would note that this is exactly the kind of binary, hard-to-predict outcome that his framework is designed to avoid.\n\n**The bull case**: AWS revenue doubles to $200B+ by FY2028 at sustained 35% operating margins = $70B in AWS operating income alone. At that scale, the capex was the most value-creative capital allocation decision in history.\n\n**FCF impact**: FCF collapsed from $38.2B (2024) to $11.2B (2025) as capex surged by $50.7B. Operating cash flow grew 20% to $139.5B. This is deliberate reinvestment, not deterioration. But it means Amazon shareholders receive no near-term cash return while absorbing enormous execution risk."
+      },
+      "metrics": [
+        {
+          "value": "$200B",
+          "label": {
+            "en": "2026 Capex Plan"
+          }
+        },
+        {
+          "value": "$244B",
+          "label": {
+            "en": "AWS Order Backlog"
+          }
+        },
+        {
+          "value": "70-75%",
+          "label": {
+            "en": "AWS/AI Share of Capex"
+          }
+        },
+        {
+          "value": "$11.2B",
+          "label": {
+            "en": "FY2025 Free Cash Flow"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "heading": {
+        "en": "Risk Profile -- 5.0/10"
+      },
+      "body": {
+        "en": "Amazon carries above-average risk under Buffett's framework. The risk score of 5.0/10 triggers a -1.0 modifier on the final scorecard.\n\n**Risk 1: $200B capex binary outcome**\nThe single largest risk is simple: Amazon is spending more on AI infrastructure than it generates in free cash flow. If AI workload demand falls short of the committed order backlog, Amazon faces years of depreciation drag on underutilized assets. FCF already collapsed from $38.2B to $11.2B in one year. This is not a slow-burning risk -- the capex commitment is locked in for 2026.\n\n**Risk 2: AI shopping agent disruption**\nAI agents that comparison-shop across all retailers threaten Amazon's advertising business ($56B, 50-60% margins) and marketplace flywheel simultaneously. Traffic from AI browsers/agents is up 4,700% YoY. Amazon's $56B advertising business -- its highest-margin revenue stream -- could be structurally impaired if sellers stop paying for Buy Box placement that agents ignore. This is the moat-narrowing scenario from Step 3.\n\n**Risk 3: FTC antitrust trial (October 2026)**\nThe FTC alleges Amazon monopolizes the \"online superstore\" and \"marketplace services\" markets. Potential remedies could include marketplace structural changes or Buy Box algorithm restrictions. Amazon settled Prime-related FTC claims for $2.5B in September 2025. EU Digital Markets Act imposes gatekeeper obligations on the marketplace. Legal overhang is multi-year.\n\n**Risk 4: Management leadership gaps**\nKey departures in AI (Rohit Prasad), devices (Dave Limp), and grocery -- precisely the growth areas that need experienced leadership during the capex supercycle. Bezos selling $10B+ in 2025-2026 while the company makes its largest bet. CFO transition in 2025.\n\n**Risk 5: Azure gaining cloud share**\nAzure grew 34% in FY2025 vs. AWS at 19-24%. Microsoft's enterprise relationship advantage (Teams, Office, Active Directory) is enabling Azure to displace AWS as the primary cloud for hybrid workloads. AWS's market share has drifted from ~34% to ~28% over 5 years."
+      },
+      "metrics": [
+        {
+          "value": "5.0/10",
+          "label": {
+            "en": "Risk Score"
+          }
+        },
+        {
+          "value": "-1.0",
+          "label": {
+            "en": "Risk Modifier Applied"
+          }
+        },
+        {
+          "value": "Oct 2026",
+          "label": {
+            "en": "FTC Trial Date"
+          }
+        },
+        {
+          "value": "$10B+",
+          "label": {
+            "en": "Bezos Shares Sold (25-26)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "heading": {
+        "en": "Valuation -- 2.0/10"
+      },
+      "body": {
+        "en": "Valuation is where Amazon's Buffett case collapses. The business quality is genuinely strong. The price offers zero margin of safety.\n\n**Owner Earnings DCF**\nBuffett calculates \"owner earnings\" by taking net income, adding back depreciation, and subtracting maintenance capex.\n\n- Net Income (FY2025): $77.7B\n- + Depreciation: $65.8B\n- - Maintenance Capex (60% of $131.8B): -$79.1B\n- = Owner Earnings: $64.4B\n\nAt a 10% discount rate, 15% growth years 1-5, 10% years 6-10, 3% terminal growth: **Intrinsic Value = $1,954B ($179.83/share)**. At $264/share, the margin of safety is **-46.9%**. Amazon is priced approximately 47% above base-case intrinsic value.\n\nEven using the most generous maintenance capex assumption (30% maintenance instead of 60%), intrinsic value is $290/share -- a 9% margin of safety that barely clears the bar on a very optimistic assumption.\n\n**Earnings Yield vs. Risk-Free Rate**\n- Amazon earnings yield: 2.71% (EPS $7.17 / price $264)\n- 10-year Treasury: 4.31%\n- Spread: -1.60%\n\nYou earn 63 cents in Amazon earnings for every dollar you could earn risk-free in Treasuries. Buffett's framework demands equity yield > bond yield. Amazon fails this test decisively.\n\n**P/E vs. Buffett's Entry Points**\n- Amazon today: 36.9x trailing P/E\n- Coca-Cola (Buffett bought, 1988): ~15x\n- Apple (Buffett bought, 2016): ~10x\n\nAmazon trades at 2.5x KO's entry multiple and 3.7x AAPL's. Buffett's genius was buying wonderful companies at ordinary prices. Amazon is a wonderful company at a wonderful-company price.\n\n**The entry point**: At $130-150/share (a 40-50% drawdown), Amazon becomes compelling. AWS alone at 20x operating income provides a valuation floor, and the quality scores justify a premium retail/advertising multiple on top."
+      },
+      "metrics": [
+        {
+          "value": "$179",
+          "label": {
+            "en": "Intrinsic Value / Share"
+          }
+        },
+        {
+          "value": "-46.9%",
+          "label": {
+            "en": "Margin of Safety"
+          }
+        },
+        {
+          "value": "36.9x",
+          "label": {
+            "en": "Trailing P/E"
+          }
+        },
+        {
+          "value": "2.71%",
+          "label": {
+            "en": "Earnings Yield vs 4.31% T-Bill"
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "chart",
+      "heading": {
+        "en": "Final Buffett Scorecard -- 4.9/10"
+      },
+      "body": {
+        "en": "The composite Buffett Score synthesizes all dimensions against the KO/AAPL benchmark of 10/10.\n\n| Dimension | Raw Score | Weight | Weighted |\n|-----------|:---------:|:------:|:--------:|\n| Financial Rules (7/12) | 5.8/10 | 25% | 1.46 |\n| Moat Durability | 7.4/10 | 25% | 1.85 |\n| Management | 7.0/10 | 15% | 1.05 |\n| Consistency | 7.8/10 | 15% | 1.17 |\n| Valuation | 2.0/10 | 20% | 0.40 |\n| **Subtotal** | | | **5.93** |\n| Risk Modifier (5/10 risk) | | | **-1.0** |\n| **BUFFETT SCORE** | | | **4.9 / 10** |\n\n**Grade: C -- Pass under Buffett's framework**\n\nThe most revealing aspect of this scorecard is the 5+ point gap between quality and valuation. Amazon scores 7+ on every quality dimension (moat, management, consistency) but 2.0 on valuation. This is the defining tension:\n- Moat: 7.4 (Wide moat, three toll bridges)\n- Management: 7.0 (Jassy is capable; the $200B bet is defensible)\n- Consistency: 7.8 (Revenue never declined; retained earnings compounding exceptional)\n- Valuation: 2.0 (37x P/E, -47% margin of safety, earnings yield below T-Bills)\n\n**The Benchmark Context**\n| Ticker | Score | Note |\n|--------|:-----:|------|\n| KO | 10.0 | Bought 1988 at 15x P/E, held 38 years |\n| AAPL | 10.0 | Bought 2016 at 10x P/E, became 50% of portfolio |\n| AMZN | 4.9 | 7+ quality scores, disqualified by valuation |\n\n**Key insight**: Amazon is not a bad company. It may be one of the best businesses ever created. But at $264/share, the market has already priced it as such -- and Buffett's genius has always been buying wonderful companies *before* the market recognized them as wonderful."
+      },
+      "metrics": [
+        {
+          "value": "4.9/10",
+          "label": {
+            "en": "Buffett Score"
+          }
+        },
+        {
+          "value": "C",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "2.0/10",
+          "label": {
+            "en": "Valuation Score (kills it)"
+          }
+        },
+        {
+          "value": "7.4/10",
+          "label": {
+            "en": "Moat Score (would buy it)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "content",
+      "heading": {
+        "en": "Buffett vs. Munger -- Would Charlie Buy?"
+      },
+      "body": {
+        "en": "Amazon exposes the philosophical divide between Buffett and Munger -- and illustrates why understanding both is necessary to evaluate modern businesses.\n\n**Warren Buffett's likely verdict: No**\nBuffett's framework is built on predictability. He pays for earnings he can see and quantify with high confidence. At 37x earnings, with $200B in capex creating multi-year earnings uncertainty, with earnings yield below T-Bills, and with a business model that violates half his financial rules -- this is not his investment. The price demands heroic growth assumptions that Buffett's conservative temperament resists.\n\nBuffett's actual comment on Amazon: He has repeatedly said he \"watched Amazon with admiration\" but failed to buy it because he couldn't predict the outcomes with enough confidence. He called it a \"miracle\" but not a Buffett investment. He did not buy it in 2016 when it traded at lower multiples, and he would not buy it at 37x today.\n\n**Charlie Munger's likely verdict: Interested, but not at this price**\nMunger evolved beyond strict Graham-style value investing toward paying fair prices for extraordinary businesses. His philosophy: \"A great company at a fair price beats a fair company at a great price.\" He would appreciate Amazon's flywheel economics, the quasi-monopoly of AWS, the advertising toll bridge, and the exceptional retained earnings compounding ($8.64 per $1 retained).\n\nMunger's probable verdict: *\"I'd want to own it, but not at this price. Come back when the market has one of its periodic fits of despair.\"*\n\nMunger also explicitly called Amazon \"remarkable\" and noted Bezos created something \"as close to a miracle in business as we've seen in a long time.\" But Munger died believing the best time to buy Amazon was 20 years earlier.\n\n**The bottom line**: Amazon is a Munger stock at a Munger price. It is not a Buffett stock at any realistic near-term price."
+      },
+      "metrics": [
+        {
+          "value": "No",
+          "label": {
+            "en": "Buffett Would Buy?"
+          }
+        },
+        {
+          "value": "Interested",
+          "label": {
+            "en": "Munger Would Buy?"
+          }
+        },
+        {
+          "value": "$130-150",
+          "label": {
+            "en": "Price Buffett Gets Interested"
+          }
+        },
+        {
+          "value": "40-50%",
+          "label": {
+            "en": "Drawdown Needed"
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "content",
+      "heading": {
+        "en": "The Retained Earnings Test -- Amazon's Best Number"
+      },
+      "body": {
+        "en": "If one number captures why Amazon is a remarkable business despite failing Buffett's purchase criteria, it is this: **every $1 of retained earnings created $8.64 in market value over the past decade**.\n\nThis is the Buffett retained earnings test, and Amazon's score is extraordinary -- one of the best in mega-cap history.\n\n**How the test works**\nBuffett believes great management compounds retained earnings at high rates. If you measure retained earnings at the start of a period and market cap growth over that period, you can assess how effectively management deployed capital.\n\n- Retained earnings grew by approximately $237B from FY2016 to FY2025\n- Market capitalization grew by approximately $2.05T over the same period\n- $2.05T / $237B = **$8.64 of market value created per $1 retained**\n\nFor context:\n- Microsoft: $13.34 per $1 retained (exceptional -- buoyed by Azure re-rating)\n- Amazon: $8.64 per $1 retained (exceptional)\n- Coca-Cola (bought 1988): approximately $3-4 per $1 retained over the holding period\n- Buffett's minimum threshold: above $1 is acceptable; above $3 is excellent\n\n**What this means**\nFor every dollar Amazon chose not to pay out as a dividend and instead reinvested in its business -- into AWS servers, into fulfillment robots, into Prime Video content -- the market rewarded shareholders with $8.64 in wealth creation. This is precisely what Buffett looks for: management that can earn high returns on retained capital.\n\nThe catch: past compounding rates rarely persist at scale. Amazon was a smaller company in 2016. Compounding $77B in net income at the same rate as $30B is structurally harder. The $200B capex cycle is both the bet on sustaining this rate and the biggest risk to it."
+      },
+      "metrics": [
+        {
+          "value": "$8.64",
+          "label": {
+            "en": "$1 Retained Creates in Market Value"
+          }
+        },
+        {
+          "value": "$237B",
+          "label": {
+            "en": "Retained Earnings Accumulated"
+          }
+        },
+        {
+          "value": "$2.05T",
+          "label": {
+            "en": "Market Cap Created"
+          }
+        },
+        {
+          "value": "Exceptional",
+          "label": {
+            "en": "Buffett Rating for This Metric"
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "content",
+      "heading": {
+        "en": "Who Should Own This Stock?"
+      },
+      "body": {
+        "en": "The final Buffett Score of 4.9/10 is a pass. But \"don't buy\" is not the same as \"this is a bad company\" or \"this will be a bad investment.\" The right question is: who should own Amazon at $264?\n\n**Buffett-style value investors: Wait**\nAt $264, you are paying for perfection. The margin of safety is -47%. The earnings yield is below T-Bills. The $200B capex creates binary outcomes that Buffett's framework explicitly avoids. Add to watchlist at $130-150. That is where AWS alone provides a valuation floor and the quality metrics justify a premium.\n\n**Growth investors with 10+ year horizon: Hold or buy**\nIf you believe:\n(a) AWS sustains 20%+ growth through 2028 on AI demand\n(b) The $200B capex earns historical AWS ROIC of 25-40%\n(c) Advertising is not structurally impaired by AI agents\n...then Amazon's $200B in AI infrastructure becomes the most value-creative capital allocation decision in history. At that outcome, $264 looks cheap in 2030.\n\n**Tolerance test**: Can you hold through a 30-50% drawdown? The capex cycle and macro sensitivity make this realistic. If yes, long-term conviction at current prices is defensible. If no, wait for a better entry.\n\n**Traders / short-term holders: Not recommended**\nNear-term FCF is suppressed ($11.2B in 2025). EPS compression is likely as depreciation on $200B+ in 2026 capex flows through the income statement. Earnings yield is below T-Bills. No dividend, no buybacks. The near-term return profile is weak even if the long-term thesis is correct.\n\n**The Buffett benchmark summary**:\n| Ticker | Score | Grade | Buffett Action |\n|--------|:-----:|:-----:|---------------|\n| MSFT | 7.5 | B | Watchlist \u2014 best big-tech Buffett fit |\n| GOOGL | 6.7 | C+ | Watchlist \u2014 valuation improving |\n| NVDA | 5.8 | C- | Pass \u2014 cyclicality disqualifies |\n| AMZN | 4.9 | C | Pass \u2014 exceptional business, wrong price |"
+      },
+      "metrics": [
+        {
+          "value": "Pass",
+          "label": {
+            "en": "Buffett Verdict at $264"
+          }
+        },
+        {
+          "value": "$130-150",
+          "label": {
+            "en": "Buffett Entry Point"
+          }
+        },
+        {
+          "value": "10yr+",
+          "label": {
+            "en": "Minimum Horizon for Growth Investor"
+          }
+        },
+        {
+          "value": "30-50%",
+          "label": {
+            "en": "Drawdown Tolerance Required"
+          }
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "title",
+      "heading": {
+        "en": "Amazon (AMZN) -- Final Verdict"
+      },
+      "subheading": {
+        "en": "Buffett Score: 4.9/10 (Grade C)\n\nExceptional moat (7.4). Capable management (7.0). Strong consistency (7.8). Disqualified by valuation (2.0/10) and $200B capex binary risk.\n\nThe best businesses in the world are only great investments at the right price. At $264/share and 37x earnings, Amazon has priced in the miracle. Buffett waits for the market to stop believing in miracles."
+      },
+      "stats": [
+        {
+          "value": "4.9/10",
+          "label": {
+            "en": "Buffett Score"
+          }
+        },
+        {
+          "value": "C",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "No",
+          "label": {
+            "en": "Would Buffett Buy?"
+          }
+        },
+        {
+          "value": "$130-150",
+          "label": {
+            "en": "Entry Point to Watch"
+          }
+        },
+        {
+          "value": "AWS",
+          "label": {
+            "en": "The One Business That Matters"
+          }
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "type": "content",
+      "heading": {
+        "en": "3-Year Financial Transformation"
+      },
+      "body": {
+        "en": "From FY2022 to FY2024, Amazon executed one of the most dramatic profitability recoveries in mega-cap corporate history. Three structural forces drove it.\n\n**AWS mix shift pulled blended margins upward.** AWS grew from $80.1B (FY2022) to $107.6B (FY2024) -- a 34% cumulative increase -- while maintaining 37% operating margins, six times higher than retail. Each percentage point of AWS in the revenue mix added roughly 30 basis points to Amazon's consolidated operating margin.\n\n**Advertising became a structural profit engine.** Amazon's advertising services grew from $38B (FY2022) to $56B (FY2024), compounding at 21% annually. At 50-60% operating margins and near-zero incremental infrastructure cost, advertising is the hidden reason North America retail is profitable at all. Without it, retail margins compress to near zero.\n\n**Fulfillment cost leverage finally arrived.** After massively overbuilding logistics capacity in 2021-2022 (which triggered -$11.6B FCF in FY2022), Amazon regionalized its fulfillment network in 2023. Unit growth outpaced shipping cost growth for the first time. North America retail operating margin expanded from 0.2% (FY2022) to 6.2% (FY2024).\n\nThe result: gross margin expanded 500 basis points from 43.8% to 48.8%, operating margin expanded 830 basis points from 2.4% to 10.7%, and net income swung from -$2.7B to +$59.2B in two years. EPS went from -$0.27 to $5.53. This three-year arc is not a cyclical bounce -- it is structural margin unleashing from a business that deliberately suppressed earnings to fund market share. The question for investors is whether FY2025-2026 capex ($131.8B and ~$200B respectively) represents the next cycle of deliberate suppression before an even larger earnings step-up, or a capex overreach in a softening AI demand environment."
+      },
+      "metrics": [
+        {
+          "value": "$514B \u2192 $638B",
+          "label": {
+            "en": "Revenue (FY22 \u2192 FY24)"
+          }
+        },
+        {
+          "value": "43.8% \u2192 48.8%",
+          "label": {
+            "en": "Gross Margin (FY22 \u2192 FY24)"
+          }
+        },
+        {
+          "value": "-0.5% \u2192 9.3%",
+          "label": {
+            "en": "Net Margin (FY22 \u2192 FY24)"
+          }
+        },
+        {
+          "value": "-$0.27 \u2192 $5.53",
+          "label": {
+            "en": "EPS Diluted (FY22 \u2192 FY24)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "chart",
+      "heading": {
+        "en": "10-K Summary & Latest Q"
+      },
+      "body": {
+        "en": "The three 10-K filings establish a clean upward trajectory, and the Q1 2025 10-Q confirms the momentum continued into the new fiscal year -- even as the capex supercycle began. FY2022 through FY2024 shows the transformation: Revenue from $514B to $638B, Operating Margin from 2.4% to 10.7%, Free Cash Flow from -$11.6B to $38.2B. Every segment improved: AWS margin stayed 37%, Retail margin expanded from near-zero to 6.2%, and International finally turned profitable.\n\nQ1 2025 10-Q (Quarter Ended March 31, 2025): Amazon reported quarterly revenue of $155.7B, up 9% year-over-year. AWS continued to accelerate, delivering $29.3B in revenue -- up 17% YoY -- with operating income of $11.5B and operating margin of 39.5%. Total operating income hit $18.4B (up 64% YoY), and net income reached $17.1B ($1.59 diluted EPS, up 64% from $0.98 in Q1 2024). Operating cash flow for the trailing twelve months reached $113.9B.\n\nThe profitability transformation documented in the three 10-Ks is accelerating into 2025. Q1 2025 AWS margin expanded to 39.5% -- above FY2024's full-year 37% -- suggesting capacity additions are being absorbed faster than depreciation headwinds. North America retail operating margin held at 7.6%, with advertising services growing 19% YoY to $13.9B. International reached 3.1% operating margin, its fourth consecutive profitable quarter. The balance sheet remains strong: $99B cash, $70B debt, equity of $390B."
+      },
+      "metrics": [
+        {
+          "value": "$155.7B",
+          "label": {
+            "en": "Q1 2025 Revenue"
+          }
+        },
+        {
+          "value": "$29.3B",
+          "label": {
+            "en": "Q1 2025 AWS Revenue (+17% YoY)"
+          }
+        },
+        {
+          "value": "39.5%",
+          "label": {
+            "en": "Q1 2025 AWS Operating Margin"
+          }
+        },
+        {
+          "value": "$1.59",
+          "label": {
+            "en": "Q1 2025 EPS Diluted (+64% YoY)"
+          }
+        }
+      ]
+    }
+  ]
+}

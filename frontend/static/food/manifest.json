@@ -1,0 +1,62 @@
+{
+  "posts": [
+    {
+      "slug": "desborre-madrid",
+      "title": "The Grandmother's Table",
+      "subtitle": "A Michelin evening at Desborre, Madrid",
+      "location": "Madrid, Spain",
+      "date": "2026-04-11",
+      "coverImage": "/food/desborre-madrid-cover.webp",
+      "sections": [
+        {
+          "image": "/food/IMG_6207.webp",
+          "caption": "CODO's bougainvillea-draped facade on a Madrid spring night",
+          "heading": "A City That Eats Late",
+          "body": "Madrid doesn't really start dinner until the rest of Europe is thinking about dessert. At 9:30 on a warm April evening, the streets around Calle de las Huertas are just waking up — couples drifting between tapas bars, the smell of olive oil and charcoal leaking from every other doorway. We'd walked past CODO's absurd, Instagram-famous flower wall, its bougainvillea so thick it looked like the building was trying to disappear into a garden. Beautiful, sure, but we had somewhere else to be."
+        },
+        {
+          "image": "/food/IMG_4518.webp",
+          "caption": "The Michelin 2026 plaque at the entrance — understated, like the restaurant itself",
+          "heading": "Finding Desborre",
+          "body": "Desborre doesn't announce itself. A small Michelin plaque by the door, a narrow entrance, a few steps up into a room that feels more like a friend's kitchen than a dining room. The marble counters, the warm lighting, the open plan — everything signals that this is a place more interested in feeding you well than impressing you. Chef Lucía Grávalos built this menu around her grandmother Ana Mari's cooking. Not as a gimmick. As a philosophy. Every dish here is an argument that the most sophisticated food comes from the simplest intentions."
+        },
+        {
+          "image": "/food/IMG_4515.webp",
+          "caption": "Bread ritual, jamón croquetas on driftwood, and the little gem that started the conversation",
+          "heading": "The Opening Moves",
+          "body": "Three oils arrive in a long ceramic dish — pure olive, herb-infused, and something greener and grassier that I couldn't quite place. The bread is warm and crusty and exists mainly as a vehicle for these oils, which is exactly right. Then a croqueta lands on what looks like a piece of driftwood, draped with a single translucent slice of jamón ibérico. The outside shatters. The inside is molten, creamy, savory in a way that makes you close your eyes for a second. A grilled little gem lettuce arrives next, charred just enough to bring out its sweetness, dressed with herbs and a vinaigrette that tastes like a garden smells in July. It shouldn't be this interesting. It's lettuce. But something about the char, the freshness, the restraint — this is a kitchen that knows when to stop."
+        },
+        {
+          "image": "/food/IMG_6206.webp",
+          "caption": "The marble counter — every plate placed with intention",
+          "body": "From our seats at the counter, you can watch the whole choreography. Plates assembled with tweezers and spoons, sauces poured tableside, the quiet focus of a team that clearly rehearses this nightly. The marble surface collects dishes like a still life in progress — endive with microgreens, bread with its crust glowing under the warm light, the oil dish still half-full because you keep going back to it."
+        },
+        {
+          "image": "/food/IMG_4522.webp",
+          "caption": "Broccolini in herb pesto, the molcajete reveal, and the leaf-wrapped course with its tableside pour",
+          "heading": "The Green Heart",
+          "body": "The middle courses lean hard into vegetables, and this is where Desborre quietly becomes extraordinary. A speckled ceramic bowl holds broccolini over an herb sauce so vivid it looks lit from within — tarragon, maybe parsley, definitely something unexpected holding it all together. The stems are tender but not soft, with a bite that says they were pulled from heat at exactly the right moment. Then comes the theater: a stone mortar arrives at the table, its contents hidden under a bright green lid of herbs. A server pours a warm broth from a metal pitcher, and the whole thing blooms — steam, aroma, the green cap dissolving into the liquid below. It's the kind of moment that makes you forget you're eating dinner and remember you're having an experience. Another course arrives wrapped in leaves, and again a sauce is poured tableside — this time a deep, earthy brown that pools around the parcel like a moat. You unwrap it and find something delicate inside, the leaf having infused everything with a subtle, almost tea-like bitterness."
+        },
+        {
+          "image": "/food/IMG_4524.webp",
+          "caption": "Custard with herb oil, the caviar-topped potato in its volcanic bowl, and another leaf-wrapped surprise",
+          "heading": "The Quiet Courses",
+          "body": "A pale custard arrives in a cream-colored bowl, barely set, trembling when the plate touches the counter. A few drops of green herb oil, a scattering of microgreens — that's it. It tastes like the idea of simplicity: clean, rich, the egg and cream speaking without interruption. Then something lands in a bowl that looks carved from volcanic rock — rough white exterior, a small dimple in the center holding what appears to be a potato quenelle topped with caviar and a dusting of something warm and red. It's the most visually striking plate of the night, the kind of thing that makes you pause before eating because you want to remember what it looked like. The flavor is exactly what you'd hope — earthy, briny, the caviar popping against the smooth potato, the spice adding just enough heat to keep you paying attention."
+        },
+        {
+          "image": "/food/IMG_4527.webp",
+          "caption": "The final espresso — an ornate cup, a quiet moment, petit fours on a silver tray",
+          "heading": "The Last Sip",
+          "body": "Dinner at Desborre ends the way the best meals do: slowly, reluctantly, with a cup of espresso served in a hand-painted ceramic cup that probably has its own story. Petit fours arrive on a small silver tray — a final, gentle insistence that you stay a little longer. The coffee is dark and correct, and for a moment the restaurant feels very still. This is the thing about Desborre that's hardest to describe: it's not trying to give you a memorable night. It's trying to give you a good one. The memorable part just happens on its own."
+        },
+        {
+          "image": "/food/IMG_6208.webp",
+          "caption": "Chocolatería San Ginés — because a Michelin dinner isn't a reason to skip churros",
+          "heading": "The Epilogue",
+          "body": "We walked out into the Madrid night, still warm, still buzzing. And then — because no meal in Madrid is ever truly the last meal of the night — we joined the line at Chocolatería San Ginés. It was long. It was worth it. There's something perfect about following a Michelin tasting menu with a plate of churros dunked in thick hot chocolate at a place that's been doing exactly one thing since 1894. Madrid understands that food isn't a hierarchy. The croqueta at Desborre and the churro at San Ginés are both, in their own way, exactly right."
+        }
+      ],
+      "publishedAt": "2026-04-11"
+    }
+  ]
+}

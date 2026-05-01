@@ -1,0 +1,75 @@
+{
+  "slug": "romance-of-three-kingdoms",
+  "title": {
+    "en": "Romance of the Three Kingdoms",
+    "zh": "三国演义",
+    "es": "Romance de los Tres Reinos"
+  },
+  "author": "Luo Guanzhong",
+  "coverImage": "/classic/romance-of-three-kingdoms/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Oath in the Peach Garden",
+        "zh": "桃园三结义",
+        "es": "El juramento del jardín de duraznos"
+      },
+      "coverImage": "/classic/romance-of-three-kingdoms/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/romance-of-three-kingdoms/art/ch1-s1.webp",
+          "text": {
+            "en": "Three strangers meet in a peach garden and swear brotherhood: Liu Bei the idealist, Guan Yu the warrior, Zhang Fei the hothead. They vow to live and die together. This oath becomes the most famous brotherhood in all of Chinese literature.",
+            "zh": "三个陌生人在桃园相遇结义：理想主义者刘备、武圣关羽、急性子张飞。他们立誓同生共死。这个誓言成为中国文学史上最著名的兄弟情。",
+            "es": "Tres desconocidos se encuentran en un jardín de duraznos y juran hermandad: Liu Bei el idealista, Guan Yu el guerrero, Zhang Fei el impulsivo. Juran vivir y morir juntos. Este juramento se convierte en la hermandad más famosa de toda la literatura china."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/romance-of-three-kingdoms/art/ch1-s2.webp",
+          "text": {
+            "en": "The story spans decades of war as three kingdoms fight for control of China. Zhuge Liang, the genius strategist, uses empty forts and borrowed arrows. Cao Cao, the cunning villain, says ‘I’d rather betray the world than let the world betray me.’ Every character is iconic.",
+            "zh": "故事跨越数十年战争，三个国家争夺天下。诸葛亮用空城计和草船借箭。曹操说‘宁可我负天下人，休教天下人负我’。每个角色都是传奇。",
+            "es": "La historia abarca décadas de guerra mientras tres reinos luchan por el control de China. Zhuge Liang, el genio estratégico, usa fortalezas vacías y flechas prestadas. Cao Cao, el villano astuto, dice ‘prefiero traicionar al mundo antes que dejar que el mundo me traicione.’ Cada personaje es icónico."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Brotherhood and Betrayal",
+        "zh": "兄弟与背叛",
+        "es": "Hermandad y traición"
+      },
+      "coverImage": "/classic/romance-of-three-kingdoms/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/romance-of-three-kingdoms/art/ch2-s1.webp",
+          "text": {
+            "en": "Guan Yu is captured and executed. When Liu Bei hears, he launches a war of vengeance that destroys his own kingdom. Zhang Fei is killed by his own men. The brotherhood that started in a peach garden ends in blood and ruin. Loyalty is the highest virtue — and the deepest tragedy.",
+            "zh": "关羽被俨杀了。刘备听说后发动复仇之战，反而毁了自己的国家。张飞被自己的人杀了。桃园开始的兄弟情以鲜血和毁灭结束。忠义是最高的美德——也是最深的悲剧。",
+            "es": "Guan Yu es capturado y ejecutado. Cuando Liu Bei se entera, lanza una guerra de venganza que destruye su propio reino. Zhang Fei es asesinado por sus propios hombres. La hermandad que empezó en un jardín de duraznos termina en sangre y ruina. La lealtad es la virtud más alta — y la tragedia más profunda."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/romance-of-three-kingdoms/art/ch2-s2.webp",
+          "text": {
+            "en": "In the end, all three kingdoms fall. Nobody wins. Hugo wrote that history is a nightmare. But Romance of the Three Kingdoms says something deeper: even when everything falls apart, the bonds between brothers, the loyalty of friends — THAT is what endures. That is what we remember.",
+            "zh": "最终三个国家都灭了。没有人赢。但三国演义说了一个更深的道理：即使一切崩溃，兄弟之间的纽带、朋友之间的忠诚——那才是永恒的。那才是我们记住的。",
+            "es": "Al final, los tres reinos caen. Nadie gana. Pero Romance de los Tres Reinos dice algo más profundo: incluso cuando todo se derrumba, los lazos entre hermanos, la lealtad de los amigos — ESO es lo que perdura. Eso es lo que recordamos."
+          }
+        }
+      ]
+    }
+  ]
+}

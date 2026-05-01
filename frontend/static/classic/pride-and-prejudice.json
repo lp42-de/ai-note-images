@@ -1,0 +1,270 @@
+{
+  "slug": "pride-and-prejudice",
+  "title": {
+    "en": "Pride and Prejudice",
+    "zh": "傲慢与偏见",
+    "es": "Orgullo y Prejuicio"
+  },
+  "author": "Jane Austen",
+  "coverImage": "/classic/pride-and-prejudice/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "A Truth Universally Acknowledged",
+        "zh": "世人皆知的真理",
+        "es": "Una verdad universalmente reconocida"
+      },
+      "coverImage": "/classic/pride-and-prejudice/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pride-and-prejudice/art/ch1-s1.webp",
+          "text": {
+            "en": "It is a truth universally acknowledged that a single man in possession of a good fortune must be in want of a wife. That’s the ICONIC opening line. And the whole book is basically Austen going ‘oh really? Let’s see about that.’",
+            "zh": "这是一个举世公认的真理：凡有钱的单身汉，总需要一位太太。这是文学史上最经典的开场白。然后整本书基本上就是奥斯汀在说‘真的吗？我们走着瞧。’",
+            "es": "Es una verdad universalmente reconocida que un hombre soltero con buena fortuna necesita una esposa. Esa es la línea de apertura ICÓNICA. Y todo el libro es básicamente Austen diciendo ‘¿ah sí? Ya veremos.’"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pride-and-prejudice/art/ch1-s2.webp",
+          "text": {
+            "en": "The Bennet family has five daughters and zero sons, which in 1813 England means they’re basically screwed when Mr. Bennet dies because the estate goes to some random male cousin. Mrs. Bennet’s ONE mission in life: marry these girls off. Preferably to rich men. ASAP.",
+            "zh": "贝尼特家有五个女儿没有儿子，在1813年的英国这意味着贝尼特先生一死家产就归了某个不相干的表侄。贝尼特太太毕生的使命：把女儿们嫁出去。最好嫁给有钱人。越快越好。",
+            "es": "La familia Bennet tiene cinco hijas y cero hijos, que en la Inglaterra de 1813 significa que están básicamente perdidos cuando el señor Bennet muera porque la propiedad va a un primo lejano. La misión de la señora Bennet: casar a estas chicas. Preferiblemente con hombres ricos. YA."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pride-and-prejudice/art/ch1-s3.webp",
+          "text": {
+            "en": "Enter Mr. Bingley — rich, friendly, basically a golden retriever in a tailcoat. He moves into the neighborhood and Mrs. Bennet practically explodes with excitement. He and Jane, the eldest Bennet, have instant chemistry. They’re both too nice and too polite and it’s adorable.",
+            "zh": "然后彬格莱先生来了——有钱、友善、基本上就是一只穿燕尾服的金毛寻回犬。他搬到附近，贝尼特太太兴奋得快爆炸了。他和大女儿简一见如故。两个人都太善良太客气了，可爱死了。",
+            "es": "Entra el señor Bingley — rico, amigable, básicamente un golden retriever con frac. Se muda al vecindario y la señora Bennet prácticamente explota de emoción. Él y Jane, la mayor de las Bennet, tienen química instantánea. Ambos son demasiado amables y demasiado educados y es adorable."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pride-and-prejudice/art/ch1-s4.webp",
+          "text": {
+            "en": "And then there’s his friend. Mr. Darcy. Tall, handsome, OBSCENELY rich — and the rudest man Elizabeth Bennet has ever met. At the first dance, he literally says she’s ‘not handsome enough to tempt me.’ SHE OVERHEARS THIS. And thus begins the greatest enemies-to-lovers arc in all of literature.",
+            "zh": "然后是他的朋友。达西先生。又高又帅、富得流油——也是伊丽莎白·贝尼特见过的最无礼的人。第一次舞会上，他当着她的面说她‘还不够漂亮到让我动心’。她听到了。于是文学史上最伟大的死对头变真爱的故事开始了。",
+            "es": "Y luego está su amigo. El señor Darcy. Alto, guapo, OBSCENAMENTE rico — y el hombre más grosero que Elizabeth Bennet ha conocido. En el primer baile, literalmente dice que ella ‘no es lo suficientemente bonita para tentarme.’ ELLA ESCUCHA ESTO. Y así comienza el mejor arco de enemigos-a-amantes de toda la literatura."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pride-and-prejudice/art/ch1-s5.webp",
+          "text": {
+            "en": "Elizabeth — Lizzy — is the second Bennet sister, and she is EVERYTHING. Smart, witty, quick with a comeback, refuses to be impressed by money or status. She looks at Darcy and thinks ‘I would rather die than dance with you.’ And Darcy? He can’t stop staring at her. The fool is already falling.",
+            "zh": "伊丽莎白——丽莆——是贝尼特家的二女儿，她是我的一切。聪明、风趣、反应快，拒绝被金钱或地位所吐服。她看达西的眼神就是‘我宁死也不和你跳舞’。而达西呢？穿帮地盯着她看。这个傻瓜已经开始陷进去了。",
+            "es": "Elizabeth — Lizzy — es la segunda hermana Bennet, y lo es TODO. Inteligente, ingeniosa, rápida con las respuestas, se niega a dejarse impresionar por el dinero o el estatus. Mira a Darcy y piensa ‘prefiero morir antes que bailar contigo.’ ¿Y Darcy? No puede dejar de mirarla. El tonto ya se está enamorando."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Worst Proposal in History",
+        "zh": "史上最糟糕的求婚",
+        "es": "La peor propuesta de la historia"
+      },
+      "coverImage": "/classic/pride-and-prejudice/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pride-and-prejudice/art/ch2-s1.webp",
+          "text": {
+            "en": "So Darcy’s been fighting his feelings for MONTHS. Elizabeth is beneath his social status. Her family is embarrassing. Her mother is loud. Her younger sisters are disasters. But he can’t help it. He’s completely, hopelessly in love with her.",
+            "zh": "达西和自己的感情斗争了好几个月。伊丽莎白的社会地位比他低。她家人令人尴尬。她妈太吵了。她幼妹们就是灵车现场。但他没办法。他完全、彻底、无可救药地爱上了她。",
+            "es": "Darcy ha estado luchando contra sus sentimientos durante MESES. Elizabeth está por debajo de su estatus social. Su familia es vergonzosa. Su madre es escandalosa. Sus hermanas menores son desastrosas. Pero no puede evitarlo. Está completa y desesperadamente enamorado."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pride-and-prejudice/art/ch2-s2.webp",
+          "text": {
+            "en": "He shows up at her house and delivers what he thinks is a romantic proposal. It goes something like: ‘Against my better judgment, despite your inferior family, despite EVERYTHING that should prevent this — I love you.’ Sir. SIR. That is not how you propose.",
+            "zh": "他出现在她家，发表了他认为很浪漫的求婚。大概是这样的：‘违背我的理智，不顾你家的低下，不顾一切本应阻止我的事——我爱你。’先生。先生。求婚不是这样的。",
+            "es": "Aparece en su casa y hace lo que él cree es una propuesta romántica. Algo como: ‘Contra mi buen juicio, a pesar de tu familia inferior, a pesar de TODO lo que debería impedirlo — te amo.’ Señor. SEÑOR. Así no se propone matrimonio."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pride-and-prejudice/art/ch2-s3.webp",
+          "text": {
+            "en": "Elizabeth DESTROYS him. She rejects him with the fury of a thousand suns. She tells him he’s the LAST man she’d ever marry. She accuses him of ruining Jane and Bingley’s relationship and of mistreating Wickham. Every word is a dagger and she does not miss.",
+            "zh": "伊丽莎白把他摧毁了。她用一千个太阳的怒火拒绝了他。她说他是她最不可能嫁的人。她指控他破坏了简和彬格莱的感情，虔待了威克姆。每一句话都是一把刀，而且刀刀命中。",
+            "es": "Elizabeth lo DESTRUYE. Lo rechaza con la furia de mil soles. Le dice que es el ÚLTIMO hombre con quien se casaría. Lo acusa de arruinar la relación de Jane y Bingley y de maltratar a Wickham. Cada palabra es una daga y no falla ni una."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pride-and-prejudice/art/ch2-s4.webp",
+          "text": {
+            "en": "Darcy is SHATTERED. But instead of getting angry, he writes her a letter. THE letter. Pages long. He explains everything — why he separated Jane and Bingley (he thought Jane didn’t really love Bingley), what Wickham actually did (tried to elope with Darcy’s 15-year-old sister for her money). The letter changes everything.",
+            "zh": "达西崩溃了。但他没有发火，而是给她写了一封信。那封信。好几页纸。他解释了一切——为什么拆散简和彬格莱（他觉得简不是真心爱彬格莱），威克姆究竟做了什么（试图拐跑达西15岁的妹妹图她的钱）。这封信改变了一切。",
+            "es": "Darcy está DESTROZADO. Pero en vez de enojarse, le escribe una carta. LA carta. Páginas y páginas. Explica todo — por qué separó a Jane y Bingley (creía que Jane no lo amaba realmente), lo que Wickham realmente hizo (intentó fugarse con la hermana de 15 años de Darcy por su dinero). La carta lo cambia todo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pride-and-prejudice/art/ch2-s5.webp",
+          "text": {
+            "en": "Elizabeth reads the letter and realizes: she was WRONG. About Wickham. About Darcy. About everything. She was so proud of her judgment that she never questioned it. ‘Till this moment, I never knew myself.’ That line hits like a truck. Because we’ve ALL been there — so sure we were right, until we weren’t.",
+            "zh": "伊丽莎白读完信意识到：她错了。关于威克姆。关于达西。关于一切。她对自己的判断力太骄傲了，从未质疑过。‘直到这一刻，我才真正认识了自己。’这句话像卡车一样撞过来。因为我们都经历过——如此确信自己是对的，直到发现不是。",
+            "es": "Elizabeth lee la carta y se da cuenta: estaba EQUIVOCADA. Sobre Wickham. Sobre Darcy. Sobre todo. Estaba tan orgullosa de su juicio que nunca lo cuestionó. ‘Hasta este momento, nunca me conocí a mí misma.’ Esa frase golpea como un camión. Porque TODOS hemos estado ahí — tan seguros de tener razón, hasta que no."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Pemberley",
+        "zh": "彭伯里",
+        "es": "Pemberley"
+      },
+      "coverImage": "/classic/pride-and-prejudice/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pride-and-prejudice/art/ch3-s1.webp",
+          "text": {
+            "en": "Elizabeth visits Darcy’s estate, Pemberley, thinking he’s away. And it is STUNNING. But what really gets her isn’t the house — it’s his housekeeper talking about how kind he is, how generous, how beloved by everyone who actually knows him. This is a completely different Darcy than the one she thought she knew.",
+            "zh": "伊丽莎白参观达西的庄园彭伯里，以为他不在家。那里美得惊人。但真正打动她的不是房子——而是管家婆说他有多善良、多慷慨、所有真正认识他的人都多爱他。这是一个完全不同的达西。",
+            "es": "Elizabeth visita la finca de Darcy, Pemberley, pensando que él no está. Y es IMPRESIONANTE. Pero lo que realmente la impacta no es la casa — es su ama de llaves hablando de lo amable, generoso y querido que es por todos los que realmente lo conocen. Este es un Darcy completamente diferente."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pride-and-prejudice/art/ch3-s2.webp",
+          "text": {
+            "en": "Then Darcy shows up unexpectedly. And he’s... different. Gentle. Warm. He meets her aunt and uncle — people he would have snubbed before — and treats them with genuine kindness. He’s changing. Not for show. For real. Because her rejection made him look in the mirror.",
+            "zh": "然后达西意外出现了。而他……变了。温柔。温暖。他见了她的姨父姨母——以前他会不屑一顾的人——而且真诚地善待他们。他在改变。不是装的。是真的。因为她的拒绝让他照了镜子。",
+            "es": "Entonces Darcy aparece inesperadamente. Y es... diferente. Gentil. Cálido. Conoce a sus tíos — personas que habría desairado antes — y los trata con genuina amabilidad. Está cambiando. No de fachada. De verdad. Porque su rechazo lo hizo mirarse al espejo."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pride-and-prejudice/art/ch3-s3.webp",
+          "text": {
+            "en": "Elizabeth starts to see HIM. Really see him. Not the arrogant man at the dance — the man who takes care of everyone around him without asking for credit. The man who was too proud to show his heart. And she realizes her feelings are shifting in a direction she never expected.",
+            "zh": "伊丽莎白开始真正看见他了。不是舞会上那个傲慢的人——而是那个默默照顾身边每个人不求回报的人。那个太骄傲以至于不肯展示自己内心的人。她意识到自己的感情正在往一个意想不到的方向转变。",
+            "es": "Elizabeth empieza a VERLO. Realmente verlo. No al hombre arrogante del baile — al hombre que cuida a todos sin pedir crédito. El hombre demasiado orgulloso para mostrar su corazón. Y se da cuenta de que sus sentimientos están cambiando en una dirección inesperada."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pride-and-prejudice/art/ch3-s4.webp",
+          "text": {
+            "en": "This is what makes the love story so good — they BOTH have to change. Darcy has to learn humility. Elizabeth has to learn she’s not always right. They don’t just fall in love. They GROW into people worthy of each other. That’s not a fairy tale. That’s real.",
+            "zh": "这就是这个爱情故事如此精彩的原因——他们俩都必须改变。达西必须学会谦逊。伊丽莎白必须学会自己不总是对的。他们不是简单地相爱。他们成长为了配得上彼此的人。这不是童话。这是真实的。",
+            "es": "Esto es lo que hace la historia de amor tan buena — AMBOS tienen que cambiar. Darcy tiene que aprender humildad. Elizabeth tiene que aprender que no siempre tiene razón. No solo se enamoran. CRECEN hasta ser personas dignas el uno del otro. Eso no es un cuento de hadas. Eso es real."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Lydia Crisis",
+        "zh": "莉迪亚危机",
+        "es": "La crisis de Lydia"
+      },
+      "coverImage": "/classic/pride-and-prejudice/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pride-and-prejudice/art/ch4-s1.webp",
+          "text": {
+            "en": "Everything is going well until Elizabeth’s youngest sister Lydia — sixteen, boy-crazy, zero impulse control — runs away with Wickham. The man Darcy warned about. They’re not married. In 1813, this is a CATASTROPHE. The entire family’s reputation is destroyed.",
+            "zh": "一切都很顺利，直到伊丽莎白的小妹莉迪亚——十六岁、花痴、零自控力——和威克姆私奔了。就是达西警告过的那个人。他们还没结婚。在1813年，这是灭顶之灾。整个家族的名誉毁了。",
+            "es": "Todo va bien hasta que Lydia, la hermana menor de Elizabeth — dieciséis años, loca por los chicos, cero control de impulsos — se fuga con Wickham. El hombre sobre el que Darcy advirtió. No están casados. En 1813, esto es una CATÁSTROFE. La reputación de toda la familia queda destruida."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pride-and-prejudice/art/ch4-s2.webp",
+          "text": {
+            "en": "Elizabeth is devastated. Not just because of the scandal — but because she knows this means she can NEVER be with Darcy now. His family would never allow it. She’s lost him before she even had him. And the irony is crushing — she only realized she loved him after it became impossible.",
+            "zh": "伊丽莎白崩溃了。不只是因为丑闻——而是因为她知道这意味着她再也不可能和达西在一起了。他的家族不会允许的。她还没得到他就已经失去了。讽刺的是——她是在变得不可能之后才意识到自己爱他的。",
+            "es": "Elizabeth está devastada. No solo por el escándalo — sino porque sabe que esto significa que NUNCA podrá estar con Darcy. Su familia nunca lo permitiría. Lo perdió antes de tenerlo. Y la ironía es aplastante — solo se dio cuenta de que lo amaba cuando se volvió imposible."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pride-and-prejudice/art/ch4-s3.webp",
+          "text": {
+            "en": "But Darcy — quietly, secretly, asking for NOTHING in return — finds Wickham, pays off his debts, and basically forces him to marry Lydia. He saves the Bennet family. He does it for Elizabeth. And he doesn’t tell anyone. She only finds out by accident.",
+            "zh": "但达西——悄悄地、秘密地、不求任何回报——找到了威克姆，替他还了债，基本上迫使他娶了莉迪亚。他救了贝尼特家。他为了伊丽莎白做的。而且他没告诉任何人。她是偶然发现的。",
+            "es": "Pero Darcy — en silencio, en secreto, sin pedir NADA a cambio — encuentra a Wickham, paga sus deudas y básicamente lo obliga a casarse con Lydia. Salva a la familia Bennet. Lo hace por Elizabeth. Y no se lo dice a nadie. Ella se entera por accidente."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pride-and-prejudice/art/ch4-s4.webp",
+          "text": {
+            "en": "THAT is love. Not the grand gesture at a party. Not a dramatic speech. It’s solving someone’s worst problem and not even taking credit. Darcy went from ‘your family is beneath me’ to ‘I will quietly save your family because you matter more than my pride.’ Character development of the CENTURY.",
+            "zh": "这才是爱。不是派对上的盛大姿态。不是戴剧性的演说。而是解决了某人最大的难题还不居功。达西从‘你家不配’变成了‘我会默默救你的家人，因为你比我的骄傲重要’。世纪级的角色成长。",
+            "es": "ESO es amor. No el gran gesto en una fiesta. No un discurso dramático. Es resolver el peor problema de alguien sin siquiera tomar crédito. Darcy pasó de ‘tu familia está por debajo de mí’ a ‘salvaré a tu familia en silencio porque tú importas más que mi orgullo.’ Desarrollo de personaje del SIGLO."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Second Proposal",
+        "zh": "第二次求婚",
+        "es": "La segunda propuesta"
+      },
+      "coverImage": "/classic/pride-and-prejudice/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pride-and-prejudice/art/ch5-s1.webp",
+          "text": {
+            "en": "Darcy comes back. They take a walk together. And this time, his proposal is everything the first one wasn’t. No pride. No conditions. Just honesty: ‘My feelings have not changed. But one word from you will silence me forever.’ He’s terrified. And it’s perfect.",
+            "zh": "达西回来了。他们一起散步。这一次他的求婚和第一次完全不同。没有傲慢。没有条件。只有诚实：‘我的感情没有变。但你一句话就能让我永远沉默。’他很害怕。而这很完美。",
+            "es": "Darcy vuelve. Caminan juntos. Y esta vez, su propuesta es todo lo que la primera no fue. Sin orgullo. Sin condiciones. Solo honestidad: ‘Mis sentimientos no han cambiado. Pero una palabra tuya me silenciará para siempre.’ Está aterrado. Y es perfecto."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pride-and-prejudice/art/ch5-s2.webp",
+          "text": {
+            "en": "Elizabeth says yes. And the way she does it is SO Lizzy — she can’t just say ‘I love you too.’ She has to tease him first, make him squirm a little, because that’s who they ARE together. Their love language is banter and it always will be.",
+            "zh": "伊丽莎白答应了。而她的方式太伊丽莎白了——她不能直接说‘我也爱你’。她得先打趣他一下，让他紧张一会儿，因为这就是他们在一起的样子。他们的爱情语言是互相斗嘴，永远都是。",
+            "es": "Elizabeth dice que sí. Y la forma en que lo hace es TAN Lizzy — no puede solo decir ‘yo también te amo.’ Tiene que burlarse de él primero, hacerlo sufrir un poco, porque así son ELLOS juntos. Su lenguaje del amor es el juego verbal y siempre lo será."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pride-and-prejudice/art/ch5-s3.webp",
+          "text": {
+            "en": "Jane and Bingley also get engaged — because Darcy went to Bingley and admitted he was wrong to separate them. Two couples, two happy endings. But the best part? Mr. Bennet’s reaction when Lizzy tells him she’s marrying Darcy: ‘Are you sure? He’s the man you HATED.’ Comedy gold.",
+            "zh": "简和彬格莱也订婚了——因为达西去找彬格莱承认自己错了。两对情侣，两个幸福结局。但最精彩的是贝尼特先生听说丽莆要嫁达西时的反应：‘你确定？他不是你最讨厌的人吗？’喜剧天花板。",
+            "es": "Jane y Bingley también se comprometen — porque Darcy fue a Bingley y admitió que estuvo mal separarlos. Dos parejas, dos finales felices. ¿Pero la mejor parte? La reacción del señor Bennet cuando Lizzy le dice que se casa con Darcy: ‘¿Estás segura? Es el hombre que ODIABAS.’ Comedia pura."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pride-and-prejudice/art/ch5-s4.webp",
+          "text": {
+            "en": "Pride and Prejudice invented every enemies-to-lovers romance that came after it. Every Darcy in every movie, every slow burn in every book — they’re all standing on Austen’s shoulders. But what makes this book immortal is the truth at its core: love requires you to change. Both of you. And that’s the hardest, most beautiful thing in the world.",
+            "zh": "傲慢与偏见发明了此后所有的死对头变真爱故事。每部电影里的达西、每本书里的慢热——都站在奥斯汀的肩膀上。但让这本书不朽的是它的核心真理：爱需要你改变。你们俩都要。而这是世界上最难、也最美的事。",
+            "es": "Orgullo y Prejuicio inventó cada romance de enemigos-a-amantes que vino después. Cada Darcy en cada película, cada slow burn en cada libro — todos están sobre los hombros de Austen. Pero lo que hace este libro inmortal es la verdad en su centro: el amor requiere que cambies. Los dos. Y esa es la cosa más difícil y hermosa del mundo."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "slug": "parry-like-you-mean-it",
+  "title": {
+    "en": "Parry Like You Mean It"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Parry Like You Mean It"
+      },
+      "subheading": {
+        "en": "Smaller parry. Faster riposte. That's the whole secret."
+      },
+      "bridge": {
+        "en": "Your parry is probably too big. Let's fix that..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#0f172a'/><defs><linearGradient id='plm-g1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.3'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#plm-g1)'/><g transform='translate(140,110)'><line x1='0' y1='-40' x2='0' y2='40' stroke='#2563eb' stroke-width='3'/><circle cx='0' cy='-44' r='4' fill='#2563eb'/><line x1='40' y1='30' x2='-5' y2='-10' stroke='#ef4444' stroke-width='2' stroke-dasharray='5 3' opacity='0.6'/><circle cx='42' cy='32' r='3' fill='#ef4444' opacity='0.6'/></g><g transform='translate(200,110)'><line x1='0' y1='-40' x2='0' y2='40' stroke='#f59e0b' stroke-width='3'/><circle cx='0' cy='-44' r='4' fill='#f59e0b'/><path d='M-3,5 L3,5' stroke='#f59e0b' stroke-width='3' stroke-linecap='round'/></g><path d='M145,100 Q170,95 195,100' fill='none' stroke='#f59e0b' stroke-width='1.5' stroke-dasharray='4 3'/><text x='170' y='80' fill='#f59e0b' font-size='8' text-anchor='middle' font-family='sans-serif'>deflect</text><text x='170' y='185' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>SMALL MOVEMENT. BIG RESULT.</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why Big Parries Lose Bouts"
+      },
+      "quote": {
+        "en": "Every inch your blade travels is time your opponent gets to adjust."
+      },
+      "attribution": {
+        "en": "Economy of motion"
+      },
+      "body": {
+        "en": "Watch a beginner parry. Their arm swings wide, blade sweeping across their body like they're swatting a fly. The incoming attack gets deflected -- sometimes. But the riposte? It arrives a full second later because the blade has to travel all the way back.\n\nA big parry does three things wrong. It takes too long to complete. It opens you up on the opposite side. And it puts your blade far from the riposte path.\n\nThe touch goes like this: they attack, you parry big, your blade is out wide, you wind up for the riposte, and by the time you launch it, they've already recovered and are ready. Your defense worked. Your counter-attack didn't."
+      },
+      "bridge": {
+        "en": "The fix is embarrassingly simple..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#ef4444' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>THE BIG PARRY PROBLEM</text><g transform='translate(100,110)'><line x1='0' y1='-35' x2='0' y2='35' stroke='#64748b' stroke-width='2' opacity='0.3'/><circle cx='0' cy='-39' r='3' fill='#64748b' opacity='0.3'/><path d='M0,0 Q-50,-10 -60,5' stroke='#ef4444' stroke-width='2.5' marker-end='url(#arr-bp)'/><text x='-35' y='25' fill='#ef4444' font-size='8' text-anchor='middle' font-family='sans-serif'>huge sweep</text></g><g transform='translate(100,110)'><line x1='-60' y1='5' x2='-60' y2='-30' stroke='#ef4444' stroke-width='2' opacity='0.4'/><text x='-65' y='-35' fill='#ef4444' font-size='7' font-family='sans-serif'>blade far away</text></g><path d='M150,80 L200,80' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-bp2)'/><g transform='translate(250,110)'><line x1='0' y1='-35' x2='0' y2='35' stroke='#f59e0b' stroke-width='2.5'/><circle cx='0' cy='-39' r='3' fill='#f59e0b'/><path d='M0,0 Q-8,-3 -10,2' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='50' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>small deflection</text></g><defs><marker id='arr-bp' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#ef4444'/></marker><marker id='arr-bp2' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs><text x='170' y='195' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>smaller parry = faster riposte = more touches</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Economy of Motion"
+      },
+      "quote": {
+        "en": "Move the blade two inches, not two feet. That's enough."
+      },
+      "attribution": {
+        "en": "Efficiency principle"
+      },
+      "body": {
+        "en": "The best parry is the smallest movement that deflects the incoming blade. Not a block. Not a sweep. A redirection.\n\nThink of it like steering a car. You don't yank the wheel to make a lane change. A small turn is all it takes. Your parry is the same: a slight lateral movement of your blade that moves their point off your target.\n\nThe forte of your blade (the strong part near the guard) contacts the foible of their blade (the weak part near the tip). Strong against weak. You barely move. Their blade goes wide.\n\nTwo inches of movement. That's the entire parry. Everything beyond two inches is wasted motion."
+      },
+      "bridge": {
+        "en": "Let's map the four parries you actually need..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>TWO INCHES. THAT'S IT.</text><g transform='translate(170,110)'><line x1='0' y1='-50' x2='0' y2='50' stroke='#2563eb' stroke-width='2.5'/><circle cx='0' cy='-54' r='4' fill='#2563eb'/><rect x='-2' y='15' width='4' height='20' rx='1' fill='#2563eb' opacity='0.4'/><text x='15' y='28' fill='#2563eb' font-size='7' font-family='sans-serif'>forte</text><rect x='-1.5' y='-45' width='3' height='20' rx='1' fill='#94a3b8' opacity='0.3'/><text x='15' y='-32' fill='#94a3b8' font-size='7' font-family='sans-serif'>foible</text></g><g transform='translate(170,110)'><path d='M-5,20 L-20,22' stroke='#f59e0b' stroke-width='2' marker-end='url(#arr-em)'/><path d='M5,20 L20,22' stroke='#f59e0b' stroke-width='2' marker-end='url(#arr-em)'/><text x='0' y='60' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>2 inches each way</text></g><g transform='translate(70,110)'><line x1='30' y1='-40' x2='5' y2='10' stroke='#ef4444' stroke-width='1.5' stroke-dasharray='4 3'/><circle cx='32' cy='-42' r='3' fill='#ef4444' opacity='0.5'/><text x='35' y='-48' fill='#ef4444' font-size='7' font-family='sans-serif'>attack</text><rect x='3' y='5' width='3' height='15' rx='1' fill='#ef4444' opacity='0.3'/><text x='-5' y='5' fill='#ef4444' font-size='7' text-anchor='end' font-family='sans-serif'>foible</text></g><defs><marker id='arr-em' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#f59e0b'/></marker></defs><text x='170' y='200' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>forte meets foible = strong beats weak</text></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Four Parries"
+      },
+      "quote": {
+        "en": "Four directions. Four shields. Know them all, master two."
+      },
+      "attribution": {
+        "en": "Defensive toolkit"
+      },
+      "body": {
+        "en": "PARRY 4 (Quarte): Blade moves inward, protecting the inside line. Your guard shifts left (for a right-hander). Use it when they attack toward your chest on the inside.\n\nPARRY 6 (Sixte): Blade moves outward, protecting the outside line. Guard shifts right. The most common parry in foil and epee. Their attack comes to the outside -- sixte catches it.\n\nPARRY 7 (Septime): Blade drops low, protecting the low inside. For attacks aimed at your belly or flank on the inside.\n\nPARRY 8 (Octave): Blade drops low-outside. Covers the low outside line. Less common but devastating when they don't expect it.\n\nMost bouts are won with parry 4 and parry 6. Master those first."
+      },
+      "bridge": {
+        "en": "Knowing where to parry is half the battle. Feeling it is the other half..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>THE FOUR PARRIES</text><g transform='translate(170,115)'><line x1='-80' y1='0' x2='80' y2='0' stroke='#334155' stroke-width='1'/><line x1='0' y1='-60' x2='0' y2='60' stroke='#334155' stroke-width='1'/><g transform='translate(-40,-30)'><rect x='-32' y='-18' width='64' height='36' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-2' fill='#2563eb' font-size='12' text-anchor='middle' font-weight='700' font-family='sans-serif'>4</text><text x='0' y='11' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>quarte</text></g><g transform='translate(40,-30)'><rect x='-32' y='-18' width='64' height='36' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-2' fill='#f59e0b' font-size='12' text-anchor='middle' font-weight='700' font-family='sans-serif'>6</text><text x='0' y='11' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>sixte</text></g><g transform='translate(-40,30)'><rect x='-32' y='-18' width='64' height='36' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='0' y='-2' fill='#2563eb' font-size='12' text-anchor='middle' font-weight='700' font-family='sans-serif'>7</text><text x='0' y='11' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>septime</text></g><g transform='translate(40,30)'><rect x='-32' y='-18' width='64' height='36' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='0' y='-2' fill='#2563eb' font-size='12' text-anchor='middle' font-weight='700' font-family='sans-serif'>8</text><text x='0' y='11' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>octave</text></g><text x='-40' y='-55' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>inside</text><text x='40' y='-55' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>outside</text><text x='-75' y='-28' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>high</text><text x='-75' y='32' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>low</text></g></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Feel the Contact"
+      },
+      "quote": {
+        "en": "Don't listen for the parry. Feel it. The blade tells your hand everything."
+      },
+      "attribution": {
+        "en": "Blade sensitivity"
+      },
+      "body": {
+        "en": "A good parry isn't visual. It's tactile. You feel the incoming blade make contact with your forte, and that sensation is your cue to riposte.\n\nThe contact point matters. Your forte (strong third near the guard) against their foible (weak third near the tip). This leverage ratio means a tiny movement from you produces a large deflection of their blade. If you parry with your foible against their forte, the physics reverse -- they push through your defense.\n\nDrill: have a partner attack slowly. Close your eyes. Find the parry by feel alone. When your forte catches their blade, you'll feel the resistance change. That click of metal is your green light."
+      },
+      "bridge": {
+        "en": "You've caught the blade. What happens next is what matters most..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>FORTE VS. FOIBLE</text><g transform='translate(170,110)'><line x1='-80' y1='20' x2='0' y2='-10' stroke='#2563eb' stroke-width='3'/><circle cx='-84' cy='22' r='6' fill='#2563eb' opacity='0.4'/><rect x='-30' y='-2' width='30' height='8' rx='2' fill='#2563eb' opacity='0.5'/><text x='-15' y='20' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>YOUR FORTE</text></g><g transform='translate(170,110)'><line x1='80' y1='-30' x2='10' y2='-5' stroke='#ef4444' stroke-width='2' stroke-dasharray='5 3'/><circle cx='82' cy='-32' r='3' fill='#ef4444'/><rect x='10' y='-10' width='25' height='6' rx='2' fill='#ef4444' opacity='0.4'/><text x='22' y='-15' fill='#ef4444' font-size='8' text-anchor='middle' font-family='sans-serif'>THEIR FOIBLE</text></g><g transform='translate(170,110)'><circle cx='5' cy='-8' r='8' fill='#f59e0b' opacity='0.2'/><circle cx='5' cy='-8' r='4' fill='#f59e0b' opacity='0.4'/><text x='5' y='40' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>CONTACT</text></g><text x='170' y='190' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>strong against weak = small move, big deflection</text></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The Immediate Riposte"
+      },
+      "quote": {
+        "en": "Parry-riposte is one word, not two. There is no pause between them."
+      },
+      "attribution": {
+        "en": "Riposte timing"
+      },
+      "body": {
+        "en": "This is where most fencers lose the touch. They parry successfully -- great, blade caught -- then they pause. They admire the parry. They reset their hand. They think about where to aim.\n\nBy the time the riposte launches, the attacker has recovered. The window is gone.\n\nThe riposte must be immediate. The instant your blade catches theirs, your hand reverses direction and drives the point forward. No pause. No wind-up. Parry flows into riposte like one continuous action.\n\nThink of it as a bounce. Their blade hits your forte, your blade bounces straight back at them. Catch-and-throw. One motion."
+      },
+      "bridge": {
+        "en": "But what if they expect your riposte..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>NO PAUSE</text><g transform='translate(85,100)'><rect x='-55' y='-30' width='110' height='70' rx='6' fill='#1e293b' stroke='#ef4444' stroke-width='2'/><text x='0' y='-12' fill='#ef4444' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>PARRY</text><rect x='-20' y='-2' width='40' height='4' rx='2' fill='#334155'/><text x='0' y='18' fill='#ef4444' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>RIPOSTE</text><text x='0' y='32' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif'>pause = window closes</text></g><g transform='translate(255,100)'><rect x='-55' y='-30' width='110' height='70' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='5' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='700' font-family='sans-serif'>PARRY-RIPOSTE</text><text x='0' y='22' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>one action</text><text x='0' y='32' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>catch and throw</text></g><path d='M145,100 L195,100' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-nr)'/><defs><marker id='arr-nr' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs><g transform='translate(170,175)'><path d='M-40,0 Q-20,-15 0,0 Q20,15 40,0' fill='none' stroke='#f59e0b' stroke-width='2'/><text x='-30' y='-12' fill='#2563eb' font-size='7' font-family='sans-serif'>catch</text><text x='30' y='18' fill='#f59e0b' font-size='7' font-family='sans-serif'>throw</text></g></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Counter-Parry Trap"
+      },
+      "quote": {
+        "en": "Parry their attack. Then parry their riposte. Now YOU riposte into the opening."
+      },
+      "attribution": {
+        "en": "Counter-parry"
+      },
+      "body": {
+        "en": "Advanced technique: the counter-parry. Your opponent attacks, you parry and riposte. But they're good -- they parry YOUR riposte. Now what?\n\nYou parry their parry-riposte. Then riposte again.\n\nThis is the counter-parry trap: parry-riposte, they parry-riposte, you counter-parry-riposte. Each exchange is a test of who can maintain blade control longer.\n\nThe fencer with smaller, tighter parries wins this exchange every time. Big parries run out of room. Small parries can chain together endlessly. Economy of motion isn't just about one parry. It's about surviving three, four, five exchanges and still being in position."
+      },
+      "bridge": {
+        "en": "All of this demands trust in a tiny movement..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>THE COUNTER-PARRY CHAIN</text><g transform='translate(170,80)'><rect x='-110' y='-18' width='70' height='36' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='-75' y='-2' fill='#2563eb' font-size='8' text-anchor='middle' font-family='sans-serif'>they</text><text x='-75' y='10' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>attack</text></g><g transform='translate(170,80)'><rect x='-30' y='-18' width='70' height='36' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><text x='5' y='-2' fill='#f59e0b' font-size='8' text-anchor='middle' font-family='sans-serif'>you</text><text x='5' y='10' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>parry-riposte</text></g><g transform='translate(170,80)'><rect x='50' y='-18' width='70' height='36' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='85' y='-2' fill='#2563eb' font-size='8' text-anchor='middle' font-family='sans-serif'>they</text><text x='85' y='10' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>parry-riposte</text></g><path d='M-36,80 L-34,80' stroke='#334155' stroke-width='1'/><path d='M44,80 L46,80' stroke='#334155' stroke-width='1'/><g transform='translate(170,145)'><rect x='-60' y='-20' width='120' height='40' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-2' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>YOU: COUNTER-</text><text x='0' y='12' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>PARRY-RIPOSTE</text></g><path d='M170,100 L170,122' stroke='#f59e0b' stroke-width='1.5' marker-end='url(#arr-cp)'/><defs><marker id='arr-cp' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#f59e0b'/></marker></defs><text x='170' y='205' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>small parries chain longer than big ones</text></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Trust the Small Movement"
+      },
+      "quote": {
+        "en": "Under pressure, your body wants to make the parry bigger. Resist."
+      },
+      "attribution": {
+        "en": "Pressure training"
+      },
+      "body": {
+        "en": "Here's the hard part. You know the parry should be small. You've drilled it small. Then the bout gets tight, the score is close, and an attack comes fast -- your arm flies wide. The panic parry.\n\nYour survival instinct wants a bigger movement because bigger feels safer. But bigger is slower, and slower means you get hit on the riposte exchange.\n\nThe fix is repetition under stress. Not calm drills -- stressful ones. Have your partner attack at full speed. Hold the small parry. Feel the fear. Parry small anyway. Do it fifty times until your hands trust the two-inch movement more than the big sweep.\n\nTrust is trained, not wished for."
+      },
+      "bridge": {
+        "en": "Time to drill this into your hands..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>TRUST UNDER PRESSURE</text><g transform='translate(170,95)'><rect x='-110' y='-30' width='100' height='70' rx='6' fill='#1e293b' stroke='#ef4444' stroke-width='1.5'/><text x='-60' y='-10' fill='#ef4444' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>INSTINCT</text><text x='-60' y='5' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>big = safe?</text><text x='-60' y='25' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif'>WRONG</text></g><g transform='translate(170,95)'><rect x='10' y='-30' width='100' height='70' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='60' y='-10' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>TRAINING</text><text x='60' y='5' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>small = fast</text><text x='60' y='25' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>CORRECT</text></g><g transform='translate(170,175)'><rect x='-100' y='-12' width='200' height='24' rx='6' fill='#1e293b'/><rect x='-100' y='-12' width='40' height='24' rx='6' fill='#2563eb' opacity='0.2'/><rect x='-60' y='-12' width='40' height='24' fill='#2563eb' opacity='0.3'/><rect x='-20' y='-12' width='40' height='24' fill='#2563eb' opacity='0.4'/><rect x='20' y='-12' width='40' height='24' fill='#f59e0b' opacity='0.3'/><rect x='60' y='-12' width='40' height='24' rx='6' fill='#f59e0b' opacity='0.4'/><text x='0' y='4' fill='#e2e8f0' font-size='8' text-anchor='middle' font-family='sans-serif'>50 reps at full speed = trust</text></g></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Parry Drills"
+      },
+      "quote": {
+        "en": "Train the parry-riposte as one movement. Never separate them."
+      },
+      "attribution": {
+        "en": "Drill design"
+      },
+      "body": {
+        "en": "Drill 1: WALL TARGET. Stand in en garde facing a wall. Practice parry 4 and parry 6 in the air -- small movements, two inches each way. Focus on keeping your hand centered and the motion tight. Twenty reps each side.\n\nDrill 2: PARTNER REACTION. Your partner attacks at medium speed. Parry and riposte in one motion. They score the quality: was there a pause? If yes, repeat. No pause between parry and riposte means you're getting it.\n\nDrill 3: EYES CLOSED. Partner attacks slowly. Find the parry by feel. The instant you feel blade contact, riposte. This builds the tactile reflex that works when you're too stressed to think."
+      },
+      "bridge": {
+        "en": "One more mistake to fix, then you're ready..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Wall Target"
+          },
+          "body": {
+            "en": "Solo drill. Parry 4 and 6 in the air, two inches each way. Twenty reps per side. Train the size of the movement."
+          }
+        },
+        {
+          "title": {
+            "en": "Partner Reaction"
+          },
+          "body": {
+            "en": "Partner attacks at medium speed. Parry-riposte as one action. Zero pause. They judge quality."
+          }
+        },
+        {
+          "title": {
+            "en": "Eyes Closed"
+          },
+          "body": {
+            "en": "Partner attacks slowly. Find the parry by feel. Riposte the instant you feel blade contact. Builds tactile reflex."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>PARRY DRILLS</text><g transform='translate(65,85)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='18' text-anchor='middle' font-weight='700' font-family='sans-serif'>1</text><text x='0' y='10' fill='#94a3b8' font-size='6' text-anchor='middle' font-family='sans-serif'>WALL</text></g><g transform='translate(170,85)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='18' text-anchor='middle' font-weight='700' font-family='sans-serif'>2</text><text x='0' y='10' fill='#94a3b8' font-size='6' text-anchor='middle' font-family='sans-serif'>PARTNER</text></g><g transform='translate(275,85)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='18' text-anchor='middle' font-weight='700' font-family='sans-serif'>3</text><text x='0' y='10' fill='#f59e0b' font-size='6' text-anchor='middle' font-weight='600' font-family='sans-serif'>EYES CLOSED</text></g><line x1='96' y1='85' x2='139' y2='85' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-pd)'/><line x1='201' y1='85' x2='244' y2='85' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-pd)'/><defs><marker id='arr-pd' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs><g transform='translate(170,155)'><rect x='-110' y='-15' width='220' height='35' rx='6' fill='#1e293b'/><text x='-55' y='5' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>size</text><text x='0' y='5' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>timing</text><text x='55' y='5' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>feel</text></g><text x='170' y='210' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>always train parry + riposte together</text></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Are a Fencer Who Defends"
+      },
+      "quote": {
+        "en": "The blade that catches is the blade that scores. Parry like you mean it."
+      },
+      "attribution": {
+        "en": "Defensive identity"
+      },
+      "body": {
+        "en": "The biggest mistake in the parry-riposte isn't the size of the parry or the speed of the riposte. It's treating them as two separate actions.\n\nParry. Pause. Riposte. Three beats. Too slow.\n\nParry-riposte. Two syllables. One action. Catch the blade, redirect it, and your point is already on the way. The pause is the enemy. Kill the pause.\n\nSmaller parry. Faster riposte. Forte against foible. One continuous motion. That's the whole secret.\n\nYou don't need ten perfect parries. You need two that you trust completely. Build them. Drill them. Trust them under pressure. Then go fence like someone who catches every blade that comes their way."
+      },
+      "bridge": {
+        "en": "Smaller parry. Faster riposte. Go prove it."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><defs><linearGradient id='plm-fin' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.15'/><stop offset='100%' stop-color='#f59e0b' stop-opacity='0.1'/></linearGradient></defs><rect width='340' height='220' rx='18' fill='url(#plm-fin)'/><g transform='translate(170,85)'><line x1='0' y1='-40' x2='0' y2='35' stroke='#f59e0b' stroke-width='3'/><circle cx='0' cy='-44' r='4' fill='#f59e0b'/><path d='M-3,10 L3,10' stroke='#f59e0b' stroke-width='3' stroke-linecap='round'/><path d='M5,10 Q20,0 30,-20' stroke='#f59e0b' stroke-width='2' stroke-dasharray='4 3' marker-end='url(#arr-fin)'/></g><defs><marker id='arr-fin' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#f59e0b'/></marker></defs><text x='170' y='30' fill='#f59e0b' font-size='13' text-anchor='middle' font-weight='700' font-family='sans-serif'>CATCH. THROW.</text><rect x='50' y='148' width='240' height='8' rx='2' fill='#1e293b' stroke='#334155' stroke-width='0.5'/><text x='100' y='178' fill='#2563eb' font-size='9' text-anchor='middle' font-family='sans-serif'>small</text><text x='145' y='178' fill='#2563eb' font-size='9' text-anchor='middle' font-family='sans-serif'>feel</text><text x='190' y='178' fill='#2563eb' font-size='9' text-anchor='middle' font-family='sans-serif'>catch</text><text x='240' y='178' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>riposte</text><circle cx='100' cy='188' r='2' fill='#2563eb' opacity='0.4'/><circle cx='145' cy='188' r='2' fill='#2563eb' opacity='0.5'/><circle cx='190' cy='188' r='2.5' fill='#2563eb' opacity='0.6'/><circle cx='240' cy='188' r='3' fill='#f59e0b' opacity='0.8'/></svg>"
+    }
+  ]
+}

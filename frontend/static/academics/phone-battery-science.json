@@ -1,0 +1,223 @@
+{
+  "slug": "phone-battery-science",
+  "title": {
+    "en": "Why Your Phone Dies at 20%"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Why Your Phone Dies at 20%"
+      },
+      "subheading": {
+        "en": "Your phone's battery percentage is a lie. The \"20%\" warning is a design choice, not a physics fact."
+      },
+      "bridge": {
+        "en": "Let's start with the number you trust the most..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#f8f7ff'/><g transform='translate(170,105)'><rect x='-55' y='-70' width='110' height='140' rx='14' fill='none' stroke='#7c3aed' stroke-width='3'/><rect x='-20' y='-76' width='40' height='8' rx='3' fill='#7c3aed'/><rect x='-45' y='-20' width='90' height='80' rx='6' fill='#ec4899' opacity='0.2'/><rect x='-45' y='20' width='90' height='40' rx='6' fill='#ec4899' opacity='0.6'/><text x='0' y='0' fill='#7c3aed' font-size='28' text-anchor='middle' font-family='sans-serif' font-weight='800'>20%</text><text x='0' y='50' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>LOW BATTERY</text></g><g fill='#7c3aed' opacity='0.15'><circle cx='55' cy='45' r='6'/><circle cx='285' cy='55' r='4'/><circle cx='65' cy='185' r='5'/><circle cx='275' cy='180' r='7'/></g><text x='170' y='218' fill='#6b7280' font-size='9' text-anchor='middle' font-family='sans-serif'>...or is it?</text></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The 20% Lie"
+      },
+      "quote": {
+        "en": "Your phone doesn't die at 20%. It's just been told to start panicking."
+      },
+      "attribution": {
+        "en": "Battery engineering reality"
+      },
+      "body": {
+        "en": "When your phone screams \"20% battery remaining,\" it's not reporting a physics fact. It's executing a software decision.\n\nHere's what's actually happening: your phone's battery management system deliberately keeps a reserve buffer. That \"0%\" on your screen isn't truly empty -- it's the point where the software decides to shut down to protect the battery from damage. And \"100%\" isn't truly full either.\n\nThe percentage you see is a curated window into roughly 80-90% of your battery's actual capacity. Apple, Samsung, Google -- they all do this. The number on your screen is a translation, not a measurement."
+      },
+      "bridge": {
+        "en": "So what's actually inside your phone doing the work?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>WHAT YOUR PHONE SHOWS vs. REALITY</text><g transform='translate(40,50)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' font-weight='600'>Your screen says:</text><rect x='0' y='10' width='260' height='24' rx='6' fill='#e5e7eb'/><rect x='0' y='10' width='52' height='24' rx='6' fill='#ec4899'/><text x='26' y='26' fill='white' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>20%</text><text x='256' y='26' fill='#6b7280' font-size='9' text-anchor='end' font-family='sans-serif'>100%</text></g><g transform='translate(40,110)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' font-weight='600'>Actual battery:</text><rect x='0' y='10' width='260' height='24' rx='6' fill='#e5e7eb'/><rect x='0' y='10' width='26' height='24' rx='6' fill='#7c3aed' opacity='0.3'/><rect x='26' y='10' width='208' height='24' rx='6' fill='#7c3aed' opacity='0.15'/><rect x='234' y='10' width='26' height='24' rx='6' fill='#7c3aed' opacity='0.3'/><text x='13' y='26' fill='#7c3aed' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>BUFFER</text><text x='130' y='26' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif'>Usable range</text><text x='247' y='26' fill='#7c3aed' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>BUFFER</text></g><g transform='translate(40,160)'><circle cx='8' cy='0' r='4' fill='#ec4899'/><text x='18' y='4' fill='#374151' font-size='9' font-family='sans-serif'>0% on screen = not truly empty</text></g><g transform='translate(40,180)'><circle cx='8' cy='0' r='4' fill='#7c3aed'/><text x='18' y='4' fill='#374151' font-size='9' font-family='sans-serif'>100% on screen = not truly full</text></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Inside Your Battery: An Ion Shuttle"
+      },
+      "quote": {
+        "en": "A lithium-ion battery is just a tiny ferry service for charged atoms."
+      },
+      "attribution": {
+        "en": "Electrochemistry 101"
+      },
+      "body": {
+        "en": "Your phone battery has three main parts: an anode (negative side, usually graphite), a cathode (positive side, usually cobalt oxide), and an electrolyte liquid in between.\n\nWhen you use your phone, lithium ions physically travel from the anode through the electrolyte to the cathode. That movement IS the electricity. When you charge, the ions shuttle back the other way.\n\nThink of it like this: imagine billions of tiny charged balls rolling downhill from one side to the other. Using your phone = balls rolling right. Charging = pushing them back left. The electrolyte is the road. The ions are the traffic. Your battery dies when all the balls are on one side and none are left to roll."
+      },
+      "bridge": {
+        "en": "Now here's what happens when those ions get cold..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE ION SHUTTLE</text><g transform='translate(170,120)'><rect x='-140' y='-60' width='100' height='100' rx='10' fill='#7c3aed' opacity='0.15' stroke='#7c3aed' stroke-width='2'/><text x='-90' y='-42' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>ANODE (−)</text><text x='-90' y='-28' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Graphite</text><rect x='40' y='-60' width='100' height='100' rx='10' fill='#ec4899' opacity='0.15' stroke='#ec4899' stroke-width='2'/><text x='90' y='-42' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>CATHODE (+)</text><text x='90' y='-28' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Cobalt oxide</text><rect x='-25' y='-55' width='50' height='90' rx='4' fill='#7c3aed' opacity='0.05' stroke='#7c3aed' stroke-width='1' stroke-dasharray='4,3'/><text x='0' y='-38' fill='#7c3aed' font-size='7' text-anchor='middle' font-family='sans-serif'>ELECTROLYTE</text><g fill='#7c3aed'><circle cx='-10' cy='-15' r='5' opacity='0.7'/><circle cx='5' cy='-5' r='5' opacity='0.5'/><circle cx='-5' cy='10' r='5' opacity='0.6'/><circle cx='10' cy='20' r='5' opacity='0.4'/></g><text x='0' y='-2' fill='white' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='700'>Li+</text><line x1='-30' y1='0' x2='30' y2='0' stroke='#ec4899' stroke-width='2' marker-end='url(#arr)' opacity='0.6'/><text x='0' y='55' fill='#6b7280' font-size='9' text-anchor='middle' font-family='sans-serif'>Ions flow from anode to cathode = power</text></g><defs><marker id='arr' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#ec4899' opacity='0.6'/></marker></defs></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Cold Weather Doesn't Kill Your Battery"
+      },
+      "quote": {
+        "en": "The charge isn't gone. It's hiding."
+      },
+      "attribution": {
+        "en": "Lithium-ion thermal behavior"
+      },
+      "body": {
+        "en": "Ever notice your phone dropping from 40% to 10% the moment you step outside in winter? Everyone says cold \"drains\" your battery. That's wrong.\n\nHere's what actually happens: cold temperatures make the electrolyte more viscous -- thicker, like honey in a fridge. The lithium ions can't shuttle as fast. When ions move slower, the voltage drops. Your phone reads that lower voltage and thinks the battery is more depleted than it is.\n\nThe charge is still there. The ions are still there. They're just moving in slow motion. Bring your phone back inside, warm it up, and watch the percentage magically climb back up. Nothing was \"drained.\" The battery was just too cold to report its charge accurately."
+      },
+      "bridge": {
+        "en": "Speaking of myths, let's tackle the biggest one..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>COLD vs. WARM BATTERY</text><g transform='translate(85,130)'><rect x='-55' y='-70' width='110' height='100' rx='10' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='0' y='-52' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>COLD</text><g fill='#7c3aed' opacity='0.3'><circle cx='-20' cy='-25' r='4'/><circle cx='10' cy='-20' r='4'/><circle cx='-5' cy='-5' r='4'/><circle cx='20' cy='0' r='4'/><circle cx='-15' cy='10' r='4'/></g><text x='0' y='-33' fill='#6b7280' font-size='16'>&#x2744;</text><text x='0' y='18' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Ions: SLOW</text></g><g transform='translate(255,130)'><rect x='-55' y='-70' width='110' height='100' rx='10' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1.5'/><text x='0' y='-52' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>WARM</text><g fill='#ec4899' opacity='0.6'><circle cx='-25' cy='-25' r='4'/><circle cx='15' cy='-30' r='4'/><circle cx='-10' cy='-10' r='4'/><circle cx='25' cy='-5' r='4'/><circle cx='0' cy='5' r='4'/><circle cx='-20' cy='10' r='4'/></g><text x='0' y='-33' fill='#6b7280' font-size='16'>&#x2600;</text><text x='0' y='18' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Ions: FAST</text></g><g transform='translate(130,120)'><line x1='0' y1='0' x2='40' y2='0' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4,3'/><text x='20' y='-8' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Warm up</text></g><g transform='translate(55,190)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif'>Phone says 10%</text></g><g transform='translate(215,190)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif'>Same phone says 40%</text></g><text x='170' y='210' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Same charge. Different reading.</text></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Overnight Charging Myth"
+      },
+      "quote": {
+        "en": "Your phone is smarter than the internet thinks."
+      },
+      "attribution": {
+        "en": "Modern battery management"
+      },
+      "body": {
+        "en": "\"Don't charge your phone overnight -- you'll overcharge it!\" You've heard this a million times. It was true in 2005. It's not true now.\n\nEvery modern smartphone has a battery management chip that does exactly what it sounds like: manages the battery. When your phone hits 100%, the chip stops charging. Period. Your phone sits there plugged in, running off wall power, and the battery just... chills.\n\nSome phones go even further. iPhones learn your wake-up time and hold at 80% overnight, only topping up to 100% right before your alarm. Samsung and Pixel offer similar features. The engineers already solved this problem. The internet just hasn't caught up."
+      },
+      "bridge": {
+        "en": "But wait -- what about battery memory?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>OVERNIGHT CHARGING: MYTH vs. REALITY</text><g transform='translate(170,80)'><rect x='-130' y='-30' width='260' height='55' rx='10' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1.5' stroke-dasharray='6,3'/><text x='-120' y='-10' fill='#ec4899' font-size='10' font-family='sans-serif' font-weight='600'>MYTH:</text><text x='-55' y='-10' fill='#374151' font-size='9' font-family='sans-serif'>Charging overnight overcharges battery</text><text x='0' y='10' fill='#ec4899' font-size='18' text-anchor='middle' font-family='sans-serif'>&#x2717;</text></g><g transform='translate(170,155)'><rect x='-130' y='-30' width='260' height='55' rx='10' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='-120' y='-10' fill='#7c3aed' font-size='10' font-family='sans-serif' font-weight='600'>REALITY:</text><text x='-50' y='-10' fill='#374151' font-size='9' font-family='sans-serif'>Chip stops charging at 100%</text><text x='0' y='10' fill='#7c3aed' font-size='18' text-anchor='middle' font-family='sans-serif'>&#x2713;</text></g><g transform='translate(60,195)'><text x='0' y='0' fill='#6b7280' font-size='8' font-family='sans-serif'>Modern phones: hold at 80%, top up before alarm</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Battery Memory Is Dead"
+      },
+      "quote": {
+        "en": "You're solving a problem from 1995 with a battery from 2026."
+      },
+      "attribution": {
+        "en": "The nickel-cadmium legacy"
+      },
+      "body": {
+        "en": "\"You need to fully drain your battery before charging or it'll lose capacity.\" This advice is not just outdated -- it's actively harmful for your phone.\n\nBattery memory was a real thing with nickel-cadmium (NiCd) batteries. If you repeatedly charged them from 50% to 100%, they'd \"forget\" the bottom 50% existed. So the advice to fully drain first made sense.\n\nBut your phone doesn't use NiCd. It uses lithium-ion. And lithium-ion batteries have zero memory effect. In fact, draining them to 0% is one of the worst things you can do. Deep discharges stress the chemical structure and accelerate degradation. The advice that saved your 1998 Nokia will actively damage your 2026 iPhone."
+      },
+      "bridge": {
+        "en": "So how do charge cycles really work?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>BATTERY MEMORY: THEN vs. NOW</text><g transform='translate(85,120)'><rect x='-60' y='-65' width='120' height='120' rx='10' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1.5'/><text x='0' y='-48' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>NiCd (1990s)</text><rect x='-40' y='-32' width='80' height='20' rx='4' fill='#e5e7eb'/><rect x='-40' y='-32' width='40' height='20' rx='4' fill='#ec4899' opacity='0.5'/><text x='0' y='-18' fill='white' font-size='8' text-anchor='middle' font-family='sans-serif'>50%</text><text x='0' y='0' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Charged 50-100% repeatedly</text><rect x='-40' y='12' width='80' height='20' rx='4' fill='#e5e7eb'/><rect x='0' y='12' width='40' height='20' rx='4' fill='#ec4899' opacity='0.5'/><text x='20' y='26' fill='white' font-size='8' text-anchor='middle' font-family='sans-serif'>50%</text><text x='0' y='44' fill='#ec4899' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Lost bottom half!</text></g><g transform='translate(255,120)'><rect x='-60' y='-65' width='120' height='120' rx='10' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='0' y='-48' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>Li-ion (2026)</text><rect x='-40' y='-32' width='80' height='20' rx='4' fill='#e5e7eb'/><rect x='-40' y='-32' width='40' height='20' rx='4' fill='#7c3aed' opacity='0.5'/><text x='0' y='-18' fill='white' font-size='8' text-anchor='middle' font-family='sans-serif'>50%</text><text x='0' y='0' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Charged 50-100% repeatedly</text><rect x='-40' y='12' width='80' height='20' rx='4' fill='#e5e7eb'/><rect x='-40' y='12' width='80' height='20' rx='4' fill='#7c3aed' opacity='0.4'/><text x='0' y='26' fill='white' font-size='8' text-anchor='middle' font-family='sans-serif'>100%</text><text x='0' y='44' fill='#7c3aed' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Full capacity retained</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "What Counts as One Charge Cycle"
+      },
+      "quote": {
+        "en": "It's not about how many times you plug in. It's about how much total energy flows through."
+      },
+      "attribution": {
+        "en": "Charge cycle mechanics"
+      },
+      "body": {
+        "en": "People think one charge cycle = one time plugging in. That's not how it works.\n\nOne charge cycle = using 100% of your battery's capacity in total. So if you use 50% today, charge to full, then use 50% tomorrow -- that's one cycle. Use 25% four times with charges in between? Still one cycle.\n\nMost lithium-ion batteries are rated for 500-1000 cycles before they drop to about 80% of original capacity. At one cycle per day, that's roughly 2-3 years -- which is suspiciously close to how long most people keep their phones.\n\nPlugging in multiple times per day doesn't \"use up\" extra cycles. Frequent small top-ups are actually gentler than full drain-and-charge marathons."
+      },
+      "bridge": {
+        "en": "But why do batteries die at all? What's wearing out?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>WHAT = 1 CHARGE CYCLE?</text><g transform='translate(40,55)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' font-weight='600'>Scenario A: One full drain</text><rect x='0' y='10' width='260' height='18' rx='4' fill='#e5e7eb'/><rect x='0' y='10' width='260' height='18' rx='4' fill='#7c3aed' opacity='0.6'/><text x='130' y='23' fill='white' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>100% used = 1 CYCLE</text></g><g transform='translate(40,105)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' font-weight='600'>Scenario B: Two half-drains</text><rect x='0' y='10' width='260' height='18' rx='4' fill='#e5e7eb'/><rect x='0' y='10' width='130' height='18' rx='4' fill='#ec4899' opacity='0.5'/><text x='65' y='23' fill='white' font-size='8' text-anchor='middle' font-family='sans-serif'>50%</text><rect x='0' y='34' width='260' height='18' rx='4' fill='#e5e7eb'/><rect x='0' y='34' width='130' height='18' rx='4' fill='#ec4899' opacity='0.5'/><text x='65' y='47' fill='white' font-size='8' text-anchor='middle' font-family='sans-serif'>50%</text><text x='200' y='35' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='600'>= 1 CYCLE</text></g><g transform='translate(40,175)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' font-weight='600'>Scenario C: Four quarter-drains</text><g><rect x='0' y='10' width='60' height='14' rx='3' fill='#7c3aed' opacity='0.4'/><text x='30' y='21' fill='white' font-size='7' text-anchor='middle' font-family='sans-serif'>25%</text><rect x='66' y='10' width='60' height='14' rx='3' fill='#7c3aed' opacity='0.4'/><text x='96' y='21' fill='white' font-size='7' text-anchor='middle' font-family='sans-serif'>25%</text><rect x='132' y='10' width='60' height='14' rx='3' fill='#7c3aed' opacity='0.4'/><text x='162' y='21' fill='white' font-size='7' text-anchor='middle' font-family='sans-serif'>25%</text><rect x='198' y='10' width='60' height='14' rx='3' fill='#7c3aed' opacity='0.4'/><text x='228' y='21' fill='white' font-size='7' text-anchor='middle' font-family='sans-serif'>25%</text></g><text x='200' y='38' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='600'>= STILL 1 CYCLE</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Why Batteries Get Worse Over Time"
+      },
+      "quote": {
+        "en": "Every charge cycle leaves microscopic scars."
+      },
+      "attribution": {
+        "en": "Solid electrolyte interphase (SEI) growth"
+      },
+      "body": {
+        "en": "Remember those lithium ions shuttling back and forth? Every trip, a few of them get permanently stuck. They react with the electrolyte and form a thin layer called the SEI -- the solid electrolyte interphase. This layer is actually useful at first (it protects the anode), but it keeps growing thicker with every cycle.\n\nThicker SEI = fewer free lithium ions = less capacity.\n\nAt the same time, the cathode's crystal structure slowly cracks from ions repeatedly squeezing in and out. The anode's graphite layers swell and contract. After hundreds of cycles, your battery is physically, chemically different from when it was new.\n\nThis is why your 2-year-old phone dies by 3pm. The battery hasn't forgotten how to work. It's covered in microscopic scars."
+      },
+      "bridge": {
+        "en": "So what actually helps?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>BATTERY DEGRADATION OVER TIME</text><g transform='translate(50,60)'><line x1='0' y1='120' x2='240' y2='120' stroke='#d1d5db' stroke-width='1'/><line x1='0' y1='0' x2='0' y2='120' stroke='#d1d5db' stroke-width='1'/><text x='-5' y='5' fill='#6b7280' font-size='8' text-anchor='end' font-family='sans-serif'>100%</text><text x='-5' y='50' fill='#6b7280' font-size='8' text-anchor='end' font-family='sans-serif'>80%</text><text x='-5' y='125' fill='#6b7280' font-size='8' text-anchor='end' font-family='sans-serif'>Cycles</text><line x1='0' y1='45' x2='240' y2='45' stroke='#ec4899' stroke-width='1' stroke-dasharray='4,3' opacity='0.5'/><text x='245' y='48' fill='#ec4899' font-size='7' font-family='sans-serif'>Replacement threshold</text><path d='M0,5 Q60,8 120,30 T240,90' stroke='#7c3aed' stroke-width='2.5' fill='none'/><text x='60' y='140' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>0</text><text x='120' y='140' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>500</text><text x='200' y='140' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>1000</text></g><g transform='translate(60,195)'><circle cx='0' cy='0' r='3' fill='#7c3aed'/><text x='8' y='4' fill='#374151' font-size='8' font-family='sans-serif'>Capacity drops as SEI layer grows + cathode cracks</text></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Tips That Actually Work"
+      },
+      "quote": {
+        "en": "The 20-80 rule isn't superstition. It's chemistry."
+      },
+      "attribution": {
+        "en": "Battery longevity best practices"
+      },
+      "body": {
+        "en": "Forget everything the internet told you. Here's what the chemistry actually supports:\n\nKeep it between 20% and 80%. The extremes (near-empty and completely full) put the most chemical stress on the electrodes. Living in the middle extends battery life significantly.\n\nAvoid heat. Heat is the number one battery killer -- way worse than charge cycles. A phone in a hot car or under a pillow while charging degrades faster than one that's used heavily but kept cool. Direct sunlight on a charging phone is basically battery torture.\n\nDon't fear the plug. Frequent small charges are better than deep discharges. Topping up from 50% to 80% at lunch is ideal behavior, not damage.\n\nFast charging is a tradeoff. It generates more heat and pushes ions harder, which means slightly faster degradation. Use it when you need it, but default to normal charging overnight."
+      },
+      "bridge": {
+        "en": "One last thing about fast charging..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>WHAT ACTUALLY HELPS</text><g transform='translate(40,50)'><g transform='translate(0,0)'><rect width='125' height='70' rx='8' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='62' y='20' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>20%-80%</text><text x='62' y='36' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Stay in the sweet spot</text><text x='62' y='50' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Less stress on electrodes</text><text x='62' y='62' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif'>&#x2713;</text></g><g transform='translate(135,0)'><rect width='125' height='70' rx='8' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1.5'/><text x='62' y='20' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>AVOID HEAT</text><text x='62' y='36' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>No hot cars, no pillows</text><text x='62' y='50' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Heat &gt; cycles for damage</text><text x='62' y='62' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif'>&#x2713;</text></g><g transform='translate(0,80)'><rect width='125' height='70' rx='8' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='62' y='20' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>TOP UP OFTEN</text><text x='62' y='36' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Small charges are gentle</text><text x='62' y='50' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>50% to 80% is perfect</text><text x='62' y='62' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif'>&#x2713;</text></g><g transform='translate(135,80)'><rect width='125' height='70' rx='8' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1.5'/><text x='62' y='20' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>SKIP FAST</text><text x='62' y='36' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>When you can, charge slow</text><text x='62' y='50' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Less heat, less stress</text><text x='62' y='62' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif'>&#x2713;</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Just Got Smarter Than the Internet"
+      },
+      "quote": {
+        "en": "Now you know more about your phone battery than 99% of the people giving advice about it."
+      },
+      "attribution": {
+        "en": "Your edge"
+      },
+      "body": {
+        "en": "Let's recap what you now know that most people don't:\n\nThe 20% warning is software, not physics. Your phone has hidden buffers on both ends. Cold weather hides your charge -- it doesn't drain it. Overnight charging is fine because modern chips handle it. Battery memory died with your parents' flip phones. A charge cycle is 100% total usage, not one plug-in. Batteries degrade because ions get permanently stuck.\n\nAnd the golden rule: keep it cool, keep it between 20-80%, and stop stressing about plugging in too much.\n\nNext time someone tells you to drain your battery to zero, you'll know they're giving you advice from 1998. And next time your phone hits 20%, you'll know: that's not your battery dying. That's your phone's software being dramatic."
+      },
+      "bridge": {
+        "en": ""
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f8f7ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MYTHS BUSTED</text><g transform='translate(40,50)'><g transform='translate(0,0)'><text x='0' y='0' fill='#ec4899' font-size='12' font-family='sans-serif'>&#x2717;</text><text x='18' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' text-decoration='line-through'>Cold drains your battery</text></g><g transform='translate(0,22)'><text x='0' y='0' fill='#ec4899' font-size='12' font-family='sans-serif'>&#x2717;</text><text x='18' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' text-decoration='line-through'>Overnight charging is bad</text></g><g transform='translate(0,44)'><text x='0' y='0' fill='#ec4899' font-size='12' font-family='sans-serif'>&#x2717;</text><text x='18' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' text-decoration='line-through'>Drain to 0% before charging</text></g><g transform='translate(0,66)'><text x='0' y='0' fill='#ec4899' font-size='12' font-family='sans-serif'>&#x2717;</text><text x='18' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' text-decoration='line-through'>Each plug-in = one cycle</text></g></g><g transform='translate(40,128)'><g transform='translate(0,0)'><text x='0' y='0' fill='#7c3aed' font-size='12' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>20-80% sweet spot</text></g><g transform='translate(0,22)'><text x='0' y='0' fill='#7c3aed' font-size='12' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Heat is the real enemy</text></g><g transform='translate(0,44)'><text x='0' y='0' fill='#7c3aed' font-size='12' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Small top-ups are ideal</text></g><g transform='translate(0,66)'><text x='0' y='0' fill='#7c3aed' font-size='12' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Your phone is smarter than the internet</text></g></g></svg>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "sherlock-holmes",
+  "title": {
+    "en": "The Adventures of Sherlock Holmes",
+    "zh": "福尔摩斯探案集",
+    "es": "Las aventuras de Sherlock Holmes"
+  },
+  "author": "Arthur Conan Doyle",
+  "coverImage": "/classic/sherlock-holmes/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Science of Deduction",
+        "zh": "推理的科学",
+        "es": "La ciencia de la deducción"
+      },
+      "coverImage": "/classic/sherlock-holmes/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/sherlock-holmes/art/ch1-s1.webp",
+          "text": {
+            "en": "221B Baker Street. Sherlock Holmes — brilliant, arrogant, plays violin at 3am, shoots bullet holes in the wall when bored, and can tell your entire life story from the mud on your shoes. Dr. Watson — his roommate, his chronicler, the only person who puts up with him. They are the greatest duo in fiction.",
+            "zh": "贝克街221B。夏洛克·福尔摩斯——天才、傲慢、凌晨3点拉小提琴、无聊时往墙上开枪，能从你鞋子上的泥看出你的人生。华生医生——他的室友、记录者、唯一能忍受他的人。他们是整个文学史上最伟大的搞档。",
+            "es": "221B Baker Street. Sherlock Holmes — brillante, arrogante, toca el violín a las 3am, dispara agujeros en la pared cuando se aburre, y puede contarte toda tu vida por el lodo en tus zapatos. Dr. Watson — su compañero, su cronísta, la única persona que lo tolera. Son el mejor dúo de la ficción."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/sherlock-holmes/art/ch1-s2.webp",
+          "text": {
+            "en": "A Scandal in Bohemia. A king hires Holmes to retrieve a compromising photograph from Irene Adler. Holmes disguises himself, stages a fake fire, and executes a perfect plan. Except Irene outsmarts him. She’s the only person who EVER beats Sherlock Holmes. He keeps her photograph forever. She is THE Woman.",
+            "zh": "波西米亚丑闻。一个国王雇福尔摩斯从艾琳·艾德勒手里拿回一张照片。福尔摩斯伪装、制造假火灾、执行了完美计划。但艾琳比他更聪明。她是唯一一个赢过福尔摩斯的人。他永远保留了她的照片。她是那个女人。",
+            "es": "Escándalo en Bohemia. Un rey contrata a Holmes para recuperar una fotografía comprometedora de Irene Adler. Holmes se disfraza, simula un incendio, ejecuta un plan perfecto. Excepto que Irene lo supera. Es la única persona que ALGUNA VEZ vence a Sherlock Holmes. Él guarda su fotografía para siempre. Ella es LA Mujer."
+          }
+        }
+      ]
+    }
+  ]
+}

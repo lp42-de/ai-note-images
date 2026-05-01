@@ -1,0 +1,291 @@
+{
+  "slug": "the-confidence-ladder",
+  "title": {
+    "en": "The Confidence Ladder"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "The Confidence Ladder"
+      },
+      "subheading": {
+        "en": "Confidence isn't a switch you flip. It's a staircase you climb."
+      },
+      "bridge": {
+        "en": "I used to think confident people were born that way. Then I met someone who changed my mind..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><defs><linearGradient id='cl-bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#fdf8f0'/><stop offset='100%' stop-color='#f5efe3'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#cl-bg)'/><g transform='translate(170,115)'><line x1='-60' y1='60' x2='-60' y2='-60' stroke='#1e3a5f' stroke-width='2' opacity='0.3'/><g stroke='#1e3a5f' stroke-width='2' opacity='0.5'><line x1='-60' y1='50' x2='-30' y2='50'/><line x1='-30' y1='50' x2='-30' y2='30'/><line x1='-30' y1='30' x2='0' y2='30'/><line x1='0' y1='30' x2='0' y2='10'/><line x1='0' y1='10' x2='30' y2='10'/><line x1='30' y1='10' x2='30' y2='-10'/><line x1='30' y1='-10' x2='60' y2='-10'/><line x1='60' y1='-10' x2='60' y2='-30'/></g><circle cx='60' cy='-38' r='8' fill='none' stroke='#b45309' stroke-width='2'/><line x1='60' y1='-30' x2='60' y2='-18' stroke='#b45309' stroke-width='1.5'/><circle cx='68' cy='-50' r='3' fill='#b45309' opacity='0.5'/><circle cx='72' cy='-56' r='2' fill='#b45309' opacity='0.3'/><circle cx='64' cy='-56' r='1.5' fill='#b45309' opacity='0.3'/></g><text x='170' y='205' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>one rung at a time</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Confidence Is a Skill"
+      },
+      "quote": {
+        "en": "Confidence is not a fixed trait. It is the outcome of the thoughts we think and the actions we take."
+      },
+      "attribution": {
+        "en": "Katty Kay & Claire Shipman"
+      },
+      "body": {
+        "en": "Let's get this out of the way: confidence is not a personality type. It's not something you're born with, like brown eyes or curly hair. It's a skill. And like every skill, it's built through practice.\n\nWhen you see someone walk into a room like they own it, you're not seeing a genetic gift. You're seeing the result of a thousand small moments where they did something scary and survived. They raised their hand when they weren't sure. They introduced themselves to a stranger. They failed publicly and came back the next day. That's all confidence is -- evidence that you've been brave before, stacked up until you believe you can be brave again."
+      },
+      "bridge": {
+        "en": "But where do you start? Let me introduce you to the three zones..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><rect x='-90' y='-20' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.08'/><text x='-50' y='0' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>personality</text><text x='-50' y='14' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>born with it</text><line x1='-50' y1='-25' x2='-50' y2='35' stroke='#b45309' stroke-width='2' opacity='0.4'/><line x1='-55' y1='-20' x2='-45' y2='-20' stroke='#b45309' stroke-width='2' opacity='0.4'/><line x1='-55' y1='30' x2='-45' y2='30' stroke='#b45309' stroke-width='2' opacity='0.4'/><rect x='10' y='-20' width='80' height='50' rx='8' fill='#b45309' opacity='0.15'/><text x='50' y='0' text-anchor='middle' font-size='9' fill='#b45309' font-family='Georgia' font-weight='bold'>skill</text><text x='50' y='14' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>built through practice</text><circle cx='50' cy='-30' r='4' fill='#b45309' opacity='0.4'/></g><text x='170' y='175' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>evidence of bravery, stacked up over time</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Three Zones"
+      },
+      "quote": {
+        "en": "Life begins at the end of your comfort zone."
+      },
+      "attribution": {
+        "en": "Neale Donald Walsch"
+      },
+      "body": {
+        "en": "Everything you do falls into one of three zones.\n\nThe Comfort Zone: where things feel easy. You know the answer, you know the people, there's no risk. It's safe here, but nothing grows.\n\nThe Stretch Zone: where things feel uncomfortable but manageable. You're not sure you can do it, but you're willing to try. This is where confidence is built -- one small challenge at a time.\n\nThe Panic Zone: where things feel overwhelming. Your brain shuts down. You freeze. Nothing useful happens here.\n\nThe secret is to stay in the Stretch Zone. Not too comfortable, not too terrified. Just enough discomfort to grow."
+      },
+      "bridge": {
+        "en": "But here's the thing -- girls face a unique obstacle in that stretch zone..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,105)'><circle cx='0' cy='0' r='70' fill='#1e3a5f' opacity='0.06'/><text x='0' y='62' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>panic zone</text><circle cx='0' cy='0' r='50' fill='#b45309' opacity='0.1'/><text x='0' y='42' text-anchor='middle' font-size='8' fill='#b45309' font-family='Georgia' opacity='0.6'>stretch zone</text><circle cx='0' cy='0' r='28' fill='#1e3a5f' opacity='0.08'/><text x='0' y='4' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>comfort</text><circle cx='35' cy='-35' r='5' fill='#b45309' opacity='0.5'/><path d='M28,-28 Q15,-15 25,-38' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='3,2' opacity='0.5'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Perfectionism Trap"
+      },
+      "quote": {
+        "en": "Perfectionism is not about striving for excellence. It's about fear of failure."
+      },
+      "attribution": {
+        "en": "Brene Brown"
+      },
+      "body": {
+        "en": "Research tells us something important: girls are more likely than boys to freeze when they're not sure they'll succeed. Not because they're less capable -- because they've been trained to be perfect.\n\nA study from the University of Warwick found that girls need to feel 100% confident before they try something new, while boys will jump in at 50%. That gap isn't about talent. It's about permission. Girls learn early that mistakes are embarrassing. Boys learn that mistakes are just part of trying.\n\nSo here's the reframe: you don't need to be ready. You need to be willing. Willingness at 60% confidence beats waiting for 100%. Because 100% never comes."
+      },
+      "bridge": {
+        "en": "The antidote to perfectionism is micro-challenges. Here's how they work..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><rect x='-100' y='-30' width='90' height='60' rx='8' fill='#1e3a5f' opacity='0.08'/><text x='-55' y='-10' text-anchor='middle' font-size='18' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>100%</text><text x='-55' y='8' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>wait until ready</text><text x='-55' y='20' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>never start</text><rect x='10' y='-30' width='90' height='60' rx='8' fill='#b45309' opacity='0.15'/><text x='55' y='-10' text-anchor='middle' font-size='18' fill='#b45309' font-family='Georgia' font-weight='bold'>60%</text><text x='55' y='8' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.7'>willing to try</text><text x='55' y='20' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>start now</text></g><text x='170' y='175' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>willing beats ready, every time</text></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Micro-Challenges"
+      },
+      "quote": {
+        "en": "A journey of a thousand miles begins with a single step."
+      },
+      "attribution": {
+        "en": "Lao Tzu"
+      },
+      "body": {
+        "en": "A micro-challenge is a tiny act of bravery you can do today. Not next month. Today.\n\nThe rules are simple: it should feel slightly uncomfortable, take less than two minutes, and have low stakes. That's it. You're not signing up for a TED Talk. You're asking a question in class. You're not running for student council. You're saying hi to someone new at lunch.\n\nWhy micro-challenges work: each one gives your brain proof that discomfort doesn't equal danger. After ten micro-challenges, your comfort zone has expanded. After fifty, you won't recognize the person you were before. The ladder doesn't require big leaps. It requires small, steady steps."
+      },
+      "bridge": {
+        "en": "Let me walk you up the first five rungs..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,100)'><g fill='#b45309' opacity='0.15'><rect x='-80' y='30' width='25' height='25' rx='4'/><rect x='-50' y='30' width='25' height='25' rx='4'/><rect x='-20' y='30' width='25' height='25' rx='4'/><rect x='10' y='30' width='25' height='25' rx='4'/><rect x='40' y='30' width='25' height='25' rx='4'/></g><g fill='#b45309' opacity='0.25'><rect x='-80' y='2' width='25' height='25' rx='4'/><rect x='-50' y='2' width='25' height='25' rx='4'/><rect x='-20' y='2' width='25' height='25' rx='4'/><rect x='10' y='2' width='25' height='25' rx='4'/></g><g fill='#b45309' opacity='0.4'><rect x='-80' y='-26' width='25' height='25' rx='4'/><rect x='-50' y='-26' width='25' height='25' rx='4'/><rect x='-20' y='-26' width='25' height='25' rx='4'/></g><g fill='#b45309' opacity='0.6'><rect x='-80' y='-54' width='25' height='25' rx='4'/><rect x='-50' y='-54' width='25' height='25' rx='4'/></g><rect x='-80' y='-80' width='25' height='23' rx='4' fill='#b45309' opacity='0.8'/><circle cx='-68' cy='-88' r='5' fill='#b45309' opacity='0.5'/></g><text x='170' y='195' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>small steps, stacked over time</text></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Rungs 1 and 2"
+      },
+      "quote": {
+        "en": "You don't have to be great to start, but you have to start to be great."
+      },
+      "attribution": {
+        "en": "Zig Ziglar"
+      },
+      "body": {
+        "en": "Rung 1: Speak up once in class. Not a speech. Not the perfect answer. Just one comment, one question, one 'I agree with that.' The goal isn't to be brilliant. The goal is to hear your own voice in a room full of people and survive it. Because you will.\n\nRung 2: Introduce yourself to someone new. Walk up, make eye contact, say your name. 'Hi, I'm Maya. I don't think we've met.' That's seven words. Seven words that prove to your brain: I can initiate. I can connect. I don't have to wait to be chosen.\n\nThese two rungs build the foundation for everything else. Don't skip them."
+      },
+      "bridge": {
+        "en": "Ready for a little more stretch?"
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Rung 1: Speak Up"
+          },
+          "body": {
+            "en": "One comment in class this week. A question, an agreement, a thought. Say it before you overthink it. The bar is: did I speak? Yes? You climbed."
+          }
+        },
+        {
+          "title": {
+            "en": "Rung 2: Introduce Yourself"
+          },
+          "body": {
+            "en": "Walk up to one new person. Say your name. Make eye contact. Smile. Seven words, two seconds of bravery, one permanent expansion of your comfort zone."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,100)'><line x1='-50' y1='50' x2='-50' y2='-50' stroke='#1e3a5f' stroke-width='2' opacity='0.3'/><line x1='-50' y1='30' x2='-10' y2='30' stroke='#1e3a5f' stroke-width='2.5' opacity='0.6'/><line x1='-10' y1='30' x2='-10' y2='0' stroke='#1e3a5f' stroke-width='2.5' opacity='0.6'/><line x1='-10' y1='0' x2='30' y2='0' stroke='#b45309' stroke-width='2.5' opacity='0.7'/><line x1='30' y1='0' x2='30' y2='-30' stroke='#1e3a5f' stroke-width='1.5' opacity='0.2' stroke-dasharray='4,4'/><text x='-30' y='48' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>rung 1</text><text x='10' y='18' font-size='8' fill='#b45309' font-family='Georgia' font-weight='bold'>rung 2</text><circle cx='-30' cy='22' r='6' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.5'/><circle cx='10' cy='-8' r='6' fill='none' stroke='#b45309' stroke-width='1.5'/></g></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Rungs 3, 4, and 5"
+      },
+      "quote": {
+        "en": "Do the thing you think you cannot do."
+      },
+      "attribution": {
+        "en": "Eleanor Roosevelt"
+      },
+      "body": {
+        "en": "Rung 3: Volunteer for a small role. Not the lead. The secretary who takes notes. The person who sets up the chairs. The one who reports back to the group. Small roles teach you what leadership feels like without the spotlight pressure.\n\nRung 4: Share an idea in a group. Not just agreeing with someone else -- an original thought. 'What if we tried it this way?' Six words that change how people see you. And how you see yourself.\n\nRung 5: Present to a small audience. Five people, three minutes. Use the Hook-Body-Landing structure. Your heart will pound. Your voice might shake. And when it's over, you'll realize: that was the hardest part. And I did it."
+      },
+      "bridge": {
+        "en": "But what happens when you slip? Because you will..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Rung 3: Small Role"
+          },
+          "body": {
+            "en": "Volunteer for a supporting role. Note-taker, time-keeper, setup crew. Feel what responsibility feels like without the high stakes."
+          }
+        },
+        {
+          "title": {
+            "en": "Rung 4: Share an Idea"
+          },
+          "body": {
+            "en": "Offer one original thought in a group: 'What if we tried...' This is where you shift from participant to contributor."
+          }
+        },
+        {
+          "title": {
+            "en": "Rung 5: Present"
+          },
+          "body": {
+            "en": "Five people, three minutes. Use Hook-Body-Landing. The nerves are the proof that you're stretching. That's the whole point."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,110)'><line x1='-70' y1='50' x2='-70' y2='-70' stroke='#1e3a5f' stroke-width='2' opacity='0.25'/><g stroke='#1e3a5f' stroke-width='2' opacity='0.25'><line x1='-70' y1='40' x2='-40' y2='40'/><line x1='-40' y1='40' x2='-40' y2='20'/><line x1='-40' y1='20' x2='-10' y2='20'/><line x1='-10' y1='20' x2='-10' y2='0'/></g><g stroke='#b45309' stroke-width='2.5' opacity='0.6'><line x1='-10' y1='0' x2='20' y2='0'/><line x1='20' y1='0' x2='20' y2='-20'/><line x1='20' y1='-20' x2='50' y2='-20'/><line x1='50' y1='-20' x2='50' y2='-40'/><line x1='50' y1='-40' x2='80' y2='-40'/><line x1='80' y1='-40' x2='80' y2='-60'/></g><text x='5' y='15' font-size='7' fill='#b45309' font-family='Georgia'>3</text><text x='35' y='-5' font-size='7' fill='#b45309' font-family='Georgia'>4</text><text x='65' y='-25' font-size='7' fill='#b45309' font-family='Georgia'>5</text><circle cx='80' cy='-68' r='6' fill='none' stroke='#b45309' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "When You Fall"
+      },
+      "quote": {
+        "en": "Failure is not the opposite of success. It's part of it."
+      },
+      "attribution": {
+        "en": "Arianna Huffington"
+      },
+      "body": {
+        "en": "You will fall. I'm not saying that to scare you -- I'm saying it because pretending otherwise would be a lie.\n\nYou'll raise your hand and say the wrong answer. You'll introduce yourself and get a blank stare. You'll present and forget your second point. And in that moment, your brain will scream: See? I told you this was a bad idea.\n\nBut here's what your brain doesn't tell you: every confident person you admire has fallen off this ladder. Multiple times. The difference isn't that they stopped falling. It's that they learned something crucial: falling off rung three doesn't put you back at rung one. You still have rungs one and two. Those are yours forever. You just climb back up to three and try again."
+      },
+      "bridge": {
+        "en": "Climbing is easier when you can see how far you've come..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,100)'><line x1='-50' y1='50' x2='-50' y2='-50' stroke='#1e3a5f' stroke-width='2' opacity='0.25'/><g stroke='#1e3a5f' stroke-width='2' opacity='0.4'><line x1='-50' y1='40' x2='-20' y2='40'/><line x1='-20' y1='40' x2='-20' y2='20'/><line x1='-20' y1='20' x2='10' y2='20'/><line x1='10' y1='20' x2='10' y2='0'/></g><line x1='10' y1='0' x2='40' y2='0' stroke='#b45309' stroke-width='2' stroke-dasharray='4,3' opacity='0.5'/><circle cx='25' cy='30' r='6' fill='none' stroke='#b45309' stroke-width='2' opacity='0.6'/><path d='M25,10 Q30,15 25,24' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='3,2' opacity='0.5'/><path d='M25,30 Q20,20 10,5' fill='none' stroke='#b45309' stroke-width='1.5' opacity='0.4'/><circle cx='10' cy='0' r='3' fill='#b45309' opacity='0.5'/><text x='50' y='35' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>fall here</text><text x='50' y='8' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>climb back</text></g><text x='170' y='190' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>falling doesn't erase your progress</text></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Your Confidence Journal"
+      },
+      "quote": {
+        "en": "What gets measured gets managed."
+      },
+      "attribution": {
+        "en": "Peter Drucker"
+      },
+      "body": {
+        "en": "Confidence is invisible when it's growing. You don't feel it happening. That's why you need to write it down.\n\nStart a confidence journal. Every evening, answer three questions: What did I do today that was slightly brave? How did it feel? Would I do it again?\n\nYou'll notice something after a week: the list gets longer. Things that felt scary on Monday feel normal by Friday. Things that felt impossible last month are now boring. That's the ladder in action. The journal makes the invisible visible.\n\nDon't judge your entries. 'I asked for ketchup at the counter' counts. Every micro-challenge counts. The point isn't to impress yourself. It's to track the pattern of a person who keeps climbing."
+      },
+      "bridge": {
+        "en": "Let me leave you with one last thought..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Evening Questions"
+          },
+          "body": {
+            "en": "1) What did I do today that was slightly brave? 2) How did it feel? 3) Would I do it again? Three questions, two minutes, real evidence of growth."
+          }
+        },
+        {
+          "title": {
+            "en": "Weekly Review"
+          },
+          "body": {
+            "en": "Every Sunday, look back at your week. Count the micro-challenges. Notice which ones don't feel scary anymore. That's your comfort zone expanding."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><rect x='-55' y='-40' width='110' height='80' rx='8' fill='#1e3a5f' opacity='0.06'/><rect x='-50' y='-35' width='100' height='70' rx='6' fill='none' stroke='#b45309' stroke-width='1.5' opacity='0.4'/><line x1='-35' y1='-18' x2='35' y2='-18' stroke='#1e3a5f' stroke-width='0.8' opacity='0.2'/><line x1='-35' y1='-6' x2='35' y2='-6' stroke='#1e3a5f' stroke-width='0.8' opacity='0.2'/><line x1='-35' y1='6' x2='35' y2='6' stroke='#1e3a5f' stroke-width='0.8' opacity='0.2'/><line x1='-35' y1='18' x2='35' y2='18' stroke='#1e3a5f' stroke-width='0.8' opacity='0.2'/><circle cx='-38' cy='-24' r='3' fill='#b45309' opacity='0.4'/><circle cx='-38' cy='-12' r='3' fill='#b45309' opacity='0.4'/><circle cx='-38' cy='0' r='3' fill='#b45309' opacity='0.4'/><text x='-28' y='-21' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>asked a question</text><text x='-28' y='-9' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>said hi to someone</text><text x='-28' y='3' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>volunteered in group</text></g><text x='170' y='180' text-anchor='middle' font-size='8' fill='#b45309' font-family='Georgia' opacity='0.5'>track the pattern of someone who climbs</text></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Every Rung Is Yours Forever"
+      },
+      "quote": {
+        "en": "She wasn't looking for a knight. She was looking for a sword."
+      },
+      "attribution": {
+        "en": "Atticus"
+      },
+      "body": {
+        "en": "Here's the beautiful truth about the confidence ladder: you never lose the rungs you've climbed.\n\nOnce you've spoken up in class, you know you can do it again. Once you've introduced yourself to a stranger, that skill lives inside you. Once you've presented to a group, no one can take that away. Every rung is permanent. Every micro-challenge is a deposit in a bank account that only grows.\n\nYou are not the girl who sits quietly hoping someone notices. You are someone who climbs. One rung at a time. Some days the rungs are small. Some days they're enormous. But the direction is always up.\n\nThis week's challenge: pick your current rung. Which one feels like a stretch -- not a panic, a stretch? Do that thing once. Write it down. And tomorrow, do it again. The ladder is waiting. Start climbing."
+      },
+      "bridge": {
+        "en": "The only person who can stop you from climbing is you. Don't let her."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "This Week's Challenge"
+          },
+          "body": {
+            "en": "Identify your current rung. What feels like a stretch but not a panic? Do that thing once this week. Write it down. Then do it again."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Ladder So Far"
+          },
+          "body": {
+            "en": "List every brave thing you've already done. Every hand raised, every introduction, every small role. That's your ladder. You're higher than you think."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Identity"
+          },
+          "body": {
+            "en": "I am someone who climbs. I don't need to be ready. I just need to be willing. Every rung I've climbed is mine forever."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='55' fill='none' stroke='#b45309' stroke-width='2' opacity='0.25'/><circle cx='0' cy='0' r='40' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='0' cy='0' r='22' fill='#b45309' opacity='0.12'/><line x1='-8' y1='10' x2='-8' y2='-15' stroke='#1e3a5f' stroke-width='2'/><line x1='8' y1='10' x2='8' y2='-15' stroke='#1e3a5f' stroke-width='2'/><line x1='-8' y1='5' x2='8' y2='5' stroke='#1e3a5f' stroke-width='1.5'/><line x1='-8' y1='-2' x2='8' y2='-2' stroke='#1e3a5f' stroke-width='1.5'/><line x1='-8' y1='-9' x2='8' y2='-9' stroke='#1e3a5f' stroke-width='1.5'/><circle cx='0' cy='-20' r='5' fill='none' stroke='#b45309' stroke-width='1.5'/><g fill='#b45309' opacity='0.35'><circle cx='0' cy='-58' r='2.5'/><circle cx='40' cy='-40' r='2'/><circle cx='-40' cy='-40' r='2'/><circle cx='55' cy='5' r='2'/><circle cx='-55' cy='5' r='2'/><circle cx='40' cy='40' r='2'/><circle cx='-40' cy='40' r='2'/><circle cx='0' cy='58' r='2.5'/></g></g><text x='170' y='195' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>every rung is yours forever</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "count-of-monte-cristo",
+  "title": {
+    "en": "The Count of Monte Cristo",
+    "zh": "基督山伯爵",
+    "es": "El Conde de Montecristo"
+  },
+  "author": "Alexandre Dumas",
+  "coverImage": "/classic/count-of-monte-cristo/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Betrayal",
+        "zh": "背叛",
+        "es": "La traición"
+      },
+      "coverImage": "/classic/count-of-monte-cristo/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/count-of-monte-cristo/art/ch1-s1.webp",
+          "text": {
+            "en": "Edmond Dantès has EVERYTHING. He’s 19, about to be promoted to captain, and engaged to the most beautiful girl in Marseille — Mercédès. Life is literally perfect. Which in book terms means something horrible is about to happen.",
+            "zh": "爱德蒙·唐泰斯拥有一切。19岁，即将升为船长，还和马赛最美的女孩梅尔塞德斯订了婚。人生完美。而在书里这意味着可怕的事情即将发生。",
+            "es": "Edmond Dantès lo tiene TODO. Tiene 19, está a punto de ser promovido a capitán, y comprometido con la chica más hermosa de Marsella — Mercédès. La vida es literalmente perfecta. Lo cual en términos de libros significa que algo horrible está por pasar."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/count-of-monte-cristo/art/ch1-s2.webp",
+          "text": {
+            "en": "Three men conspire against him: Fernand (who wants Mercédès), Danglars (who wants his job), and Villefort (a judge protecting his own secrets). They frame Edmond as a political traitor. On his WEDDING DAY he’s arrested and thrown into a dungeon. No trial. No explanation.",
+            "zh": "三个人密谋陷害他：费尔南（想要梅尔塞德斯）、唐格拉尔（想要他的职位）和维尔福（一个保护自己秘密的法官）。他们讬陷爱德蒙为政治叛徒。在他婚礼当天被捕，关进地牢。没有审判。没有解释。",
+            "es": "Tres hombres conspiran contra él: Fernand (quiere a Mercédès), Danglars (quiere su puesto), y Villefort (un juez protegiendo sus secretos). Lo acusan falsamente de traidor político. En el DÍA DE SU BODA lo arrestan y lo meten en un calabozo. Sin juicio. Sin explicación."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/count-of-monte-cristo/art/ch1-s3.webp",
+          "text": {
+            "en": "He’s locked in the Château d’If — a fortress prison on a tiny island. No light. No hope. He screams, he begs, he tries to starve himself. For FOURTEEN YEARS. The boy who had everything becomes a man who has nothing. And slowly, rage replaces hope.",
+            "zh": "他被关在伊夫堡——一座小岛上的堡垒监狱。没有光。没有希望。他尖叫、哀求、试图绝食。整整十四年。那个拥有一切的男孩变成了一无所有的人。慢慢地，愤怒取代了希望。",
+            "es": "Lo encierran en el Castillo de If — una prisión fortaleza en una isla diminuta. Sin luz. Sin esperanza. Grita, suplica, intenta dejarse morir de hambre. Por CATORCE AÑOS. El chico que lo tenía todo se convierte en un hombre que no tiene nada. Y lentamente, la rabia reemplaza la esperanza."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Transformation",
+        "zh": "蜥变",
+        "es": "La transformación"
+      },
+      "coverImage": "/classic/count-of-monte-cristo/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/count-of-monte-cristo/art/ch2-s1.webp",
+          "text": {
+            "en": "In prison, Edmond meets Abbé Faria — a brilliant old priest in the next cell. Through a tunnel they dig between their cells, Faria teaches Edmond everything: languages, science, history, philosophy, swordsmanship. He transforms a sailor into a genius.",
+            "zh": "在监狱里爱德蒙遇到了法利亚神父——隔壁牌房里一个天才老神父。通过挑通的地道，法利亚教了爱德蒙一切：语言、科学、历史、哲学、剑术。他把一个水手变成了天才。",
+            "es": "En prisión, Edmond conoce al Abad Faria — un brillante viejo sacerdote en la celda de al lado. A través de un túnel que cavan entre celdas, Faria le enseña todo: idiomas, ciencia, historia, filosofía, esgrima. Transforma a un marinero en un genio."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/count-of-monte-cristo/art/ch2-s2.webp",
+          "text": {
+            "en": "Faria also tells him about a massive hidden treasure on the island of Monte Cristo. Then Faria dies. Edmond’s only friend, gone. But Faria gives him one last gift: a way out. Edmond sews himself into Faria’s body bag and gets THROWN INTO THE SEA. He cuts himself free and swims to freedom.",
+            "zh": "法利亚还告诉他基督山岛上藏着一笔巨大的宝藏。然后法利亚死了。爱德蒙唯一的朋友没了。但法利亚给了他最后一个礼物：一条出路。爱德蒙把自己缝进裹尸袋被扔进大海。他割开袋子游向自由。",
+            "es": "Faria también le cuenta sobre un tesoro enorme escondido en la isla de Montecristo. Luego Faria muere. El único amigo de Edmond, ido. Pero Faria le da un último regalo: una salida. Edmond se cose dentro del saco mortuorio y lo LANZAN AL MAR. Se libera y nada hacia la libertad."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/count-of-monte-cristo/art/ch2-s3.webp",
+          "text": {
+            "en": "He finds the treasure. It’s real. It’s ENORMOUS. Edmond Dantès is dead. In his place rises the Count of Monte Cristo — wealthy beyond imagination, educated, ruthless, and burning with one purpose: revenge on the three men who stole his life.",
+            "zh": "他找到了宝藏。是真的。多得难以想象。爱德蒙·唐泰斯死了。取而代之的是基督山伯爵——富可敌国、学识渊博、心狠手辣，带着一个目的燃烧：向偷走他人生的三个人复仇。",
+            "es": "Encuentra el tesoro. Es real. Es ENORME. Edmond Dantès está muerto. En su lugar surge el Conde de Montecristo — rico más allá de la imaginación, educado, despiadado, y ardiendo con un propósito: venganza contra los tres hombres que le robaron la vida."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Revenge",
+        "zh": "复仇",
+        "es": "La venganza"
+      },
+      "coverImage": "/classic/count-of-monte-cristo/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/count-of-monte-cristo/art/ch3-s1.webp",
+          "text": {
+            "en": "The Count returns to Paris as a mysterious aristocrat. Nobody recognizes the imprisoned sailor in this elegant, terrifying man. He infiltrates high society and methodically destroys each enemy: Fernand’s honor, Danglars’s fortune, Villefort’s family. It’s surgical. It’s patient. It’s devastating.",
+            "zh": "伯爵以神秘贵族的身份回到巴黎。没人认出这个优雅而可怕的男人是当年那个被囚禁的水手。他打入上流社会，有条不紊地摧毁每一个敌人：费尔南的名誉、唐格拉尔的财产、维尔福的家庭。精准。耐心。毁灭性的。",
+            "es": "El Conde regresa a París como un aristócrata misterioso. Nadie reconoce al marinero encarcelado en este hombre elegante y aterrador. Se infiltra en la alta sociedad y destruye metódicamente a cada enemigo: el honor de Fernand, la fortuna de Danglars, la familia de Villefort. Es quirúrgico. Es paciente. Es devastador."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/count-of-monte-cristo/art/ch3-s2.webp",
+          "text": {
+            "en": "But revenge has a cost. Innocent people get caught in the crossfire. A child dies. The Count begins to wonder: has he become worse than the men he’s punishing? Is justice just another word for cruelty when you take it into your own hands?",
+            "zh": "但复仇是有代价的。无辜的人被波及。一个孩子死了。伯爵开始怀疑：他是不是变得比他惩罚的人更可怕？当你自己动手的时候，正义是不是只是残忍的另一个名字？",
+            "es": "Pero la venganza tiene un costo. Personas inocentes quedan atrapadas. Un niño muere. El Conde empieza a preguntarse: ¿se ha convertido en algo peor que los hombres que castiga? ¿La justicia es solo otra palabra para crueldad cuando la tomas en tus propias manos?"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/count-of-monte-cristo/art/ch3-s3.webp",
+          "text": {
+            "en": "In the end, he finds something beyond revenge: mercy. He spares Danglars. He finds love again with Haïdée. And he sails away, leaving Paris behind, having learned the hardest lesson: ‘All human wisdom is contained in two words — wait and hope.’",
+            "zh": "最终他找到了超越复仇的东西：慈悲。他放过了唐格拉尔。他和海蒂重新找到了爱。他扬帆离开，将巴黎抛在身后，学到了最难的一课：‘人类所有的智慧都浓缩在两个词里——等待与希望。’",
+            "es": "Al final encuentra algo más allá de la venganza: misericordia. Perdona a Danglars. Encuentra amor de nuevo con Haïdée. Y zarpa, dejando París atrás, habiendo aprendido la lección más difícil: ‘Toda la sabiduría humana se resume en dos palabras: esperar y tener esperanza.’"
+          }
+        }
+      ]
+    }
+  ]
+}

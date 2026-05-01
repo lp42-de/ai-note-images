@@ -1,0 +1,71 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="600" fill="#f8f9fa"/>
+
+  <!-- Title -->
+  <text x="600" y="40" font-size="32" font-weight="600" text-anchor="middle" fill="#1a3a52">
+    Specialist Agents Network
+  </text>
+
+  <!-- Connection lines -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#0d9488" opacity="0.6"/>
+    </marker>
+  </defs>
+
+  <!-- Horizontal connections -->
+  <line x1="220" y1="300" x2="380" y2="300" stroke="#0d9488" stroke-width="1.5" opacity="0.5"/>
+  <line x1="820" y1="300" x2="980" y2="300" stroke="#0d9488" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Top triangle connections -->
+  <line x1="280" y1="250" x2="520" y2="180" stroke="#0d9488" stroke-width="1.5" opacity="0.5"/>
+  <line x1="680" y1="180" x2="920" y2="250" stroke="#0d9488" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Bottom triangle connections -->
+  <line x1="280" y1="350" x2="520" y2="420" stroke="#0d9488" stroke-width="1.5" opacity="0.5"/>
+  <line x1="680" y1="420" x2="920" y2="350" stroke="#0d9488" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Center cross connections -->
+  <line x1="520" y1="300" x2="680" y2="300" stroke="#0d9488" stroke-width="1.5" opacity="0.5"/>
+  <line x1="600" y1="180" x2="600" y2="420" stroke="#0d9488" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Specialist 1: Tunneling (Left) -->
+  <circle cx="200" cy="300" r="40" fill="#0d9488" opacity="0.9"/>
+  <text x="200" y="295" font-size="18" text-anchor="middle" fill="white">⚡</text>
+  <text x="200" y="350" font-size="12" font-weight="600" text-anchor="middle" fill="#1a3a52">Tunneling</text>
+
+  <!-- Specialist 2: Clipboard (Top-Left) -->
+  <circle cx="600" cy="140" r="40" fill="#0d9488" opacity="0.9"/>
+  <text x="600" y="135" font-size="18" text-anchor="middle" fill="white">📋</text>
+  <text x="600" y="190" font-size="12" font-weight="600" text-anchor="middle" fill="#1a3a52">Planning</text>
+
+  <!-- Specialist 3: Editor (Top-Right) -->
+  <circle cx="1000" cy="300" r="40" fill="#0d9488" opacity="0.9"/>
+  <text x="1000" y="295" font-size="18" text-anchor="middle" fill="white">✏️</text>
+  <text x="1000" y="350" font-size="12" font-weight="600" text-anchor="middle" fill="#1a3a52">Editor</text>
+
+  <!-- Specialist 4: Persistence (Bottom-Right) -->
+  <circle cx="600" cy="460" r="40" fill="#0d9488" opacity="0.9"/>
+  <text x="600" y="455" font-size="18" text-anchor="middle" fill="white">💾</text>
+  <text x="600" y="510" font-size="12" font-weight="600" text-anchor="middle" fill="#1a3a52">Persistence</text>
+
+  <!-- Specialist 5: Performance (Bottom-Left) -->
+  <circle cx="400" cy="300" r="40" fill="#0d9488" opacity="0.9"/>
+  <text x="400" y="295" font-size="18" text-anchor="middle" fill="white">⚙️</text>
+  <text x="400" y="350" font-size="12" font-weight="600" text-anchor="middle" fill="#1a3a52">Performance</text>
+
+  <!-- Specialist 6: Security (Center) -->
+  <circle cx="600" cy="300" r="40" fill="#d97706" opacity="0.9"/>
+  <text x="600" y="295" font-size="18" text-anchor="middle" fill="white">🔒</text>
+  <text x="600" y="350" font-size="12" font-weight="600" text-anchor="middle" fill="#1a3a52">Security</text>
+
+  <!-- Knowledge flow labels -->
+  <text x="150" y="285" font-size="10" fill="#666" font-style="italic">async tasks</text>
+  <text x="520" y="150" font-size="10" fill="#666" font-style="italic">coordination</text>
+  <text x="900" y="285" font-size="10" fill="#666" font-style="italic">code review</text>
+  <text x="650" y="430" font-size="10" fill="#666" font-style="italic">state</text>
+
+  <!-- Footer -->
+  <text x="600" y="570" font-size="14" fill="#666" text-anchor="middle">Each specialist focuses on a specific domain with rich communication channels</text>
+</svg>

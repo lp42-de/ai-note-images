@@ -1,0 +1,75 @@
+{
+  "slug": "macbeth",
+  "title": {
+    "en": "Macbeth",
+    "zh": "麦克白",
+    "es": "Macbeth"
+  },
+  "author": "William Shakespeare",
+  "coverImage": "/classic/macbeth/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Prophecy",
+        "zh": "预言",
+        "es": "La profecía"
+      },
+      "coverImage": "/classic/macbeth/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/macbeth/art/ch1-s1.webp",
+          "text": {
+            "en": "Three witches on a heath tell the warrior Macbeth: you will be king. His wife Lady Macbeth hears this and becomes OBSESSED. She pushes him to murder King Duncan in his sleep. The scene where he sees the bloody dagger floating before him? Pure psychological horror.",
+            "zh": "荒野上三个女巫告诉武将麦克白：你会成为国王。他妻子麦克白夫人听到后变得疑迷。她逼他在邦肯国王睡觉时杀了他。他看到血淋淋的匕首漂浮在眼前的那场戏？纯粹的心理恐怖。",
+            "es": "Tres brujas en un páramo le dicen al guerrero Macbeth: serás rey. Su esposa Lady Macbeth se entera y se OBSESIONA. Lo empuja a asesinar al Rey Duncan mientras duerme. ¿La escena donde ve la daga sangrienta flotando ante él? Puro terror psicológico."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/macbeth/art/ch1-s2.webp",
+          "text": {
+            "en": "Lady Macbeth is the scariest character Shakespeare ever created. She calls on dark spirits to fill her with cruelty. But after the murder, guilt eats her alive. She sleepwalks, trying to wash invisible blood from her hands. ‘Out, damned spot!’ Power came at the cost of her sanity.",
+            "zh": "麦克白夫人是莎士比亚创造过的最可怕的角色。她召唤黑暗精灵用残忍填满自己。但谋杀之后内疚将她生吞活剥。她梦游，试图洗掉手上看不见的血。权力的代价是她的理智。",
+            "es": "Lady Macbeth es el personaje más aterrador que Shakespeare creó. Invoca espíritus oscuros para llenarse de crueldad. Pero después del asesinato, la culpa la devora. Camina dormida intentando lavar sangre invisible de sus manos. ‘¡Fuera, maldita mancha!’ El poder costó su cordura."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Blood Will Have Blood",
+        "zh": "血债血偿",
+        "es": "La sangre pedirá sangre"
+      },
+      "coverImage": "/classic/macbeth/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/macbeth/art/ch2-s1.webp",
+          "text": {
+            "en": "Macbeth kills more and more to protect his throne. He sees ghosts at dinner. He becomes a tyrant. The witches told him no man born of woman can kill him. He thinks he’s invincible. He’s wrong. Macduff was ‘from his mother’s womb untimely ripped’ — a C-section. Loophole.",
+            "zh": "麦克白为了保住王位杀了越来越多的人。宜会上看见鬼魂。变成暴君。女巫说没有女人生的人能杀他。他觉得自己无敌。他错了。麦克德夫是剥腹产生的——漏洞。",
+            "es": "Macbeth mata más y más para proteger su trono. Ve fantasmas en la cena. Se convierte en tirano. Las brujas le dijeron que ningún hombre nacido de mujer puede matarlo. Se cree invencible. Está equivocado. Macduff fue ‘arrancado del vientre de su madre’ — cesárea. Tecnicismo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/macbeth/art/ch2-s2.webp",
+          "text": {
+            "en": "Macbeth dies fighting. Lady Macbeth dies offstage, consumed by madness. A story about two people who had everything and destroyed it all for power they didn’t need. Shakespeare’s darkest warning: ambition without conscience is self-destruction.",
+            "zh": "麦克白战死。麦克白夫人在幕后死去，被疯狂吞噬。两个拥有一切的人为了不需要的权力摧毁了一切。莎士比亚最黑暗的警告：没有良心的野心是自毁。",
+            "es": "Macbeth muere peleando. Lady Macbeth muere fuera de escena, consumida por la locura. Una historia sobre dos personas que lo tenían todo y lo destruyeron por un poder que no necesitaban. La advertencia más oscura de Shakespeare: ambición sin conciencia es autodestrucción."
+          }
+        }
+      ]
+    }
+  ]
+}

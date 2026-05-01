@@ -1,0 +1,281 @@
+{
+  "slug": "keep-your-cool",
+  "title": {
+    "en": "Keep Your Cool"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Keep Your Cool"
+      },
+      "subheading": {
+        "en": "The person who stays calm in a hard moment owns it."
+      },
+      "bridge": {
+        "en": "I once watched someone lose an argument they were winning -- not because they were wrong, but because they lost their composure..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><defs><linearGradient id='kc-bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#fdf8f0'/><stop offset='100%' stop-color='#f5efe3'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#kc-bg)'/><g transform='translate(170,100)'><circle cx='0' cy='0' r='35' fill='none' stroke='#1e3a5f' stroke-width='2' opacity='0.3'/><circle cx='0' cy='0' r='22' fill='none' stroke='#b45309' stroke-width='2' opacity='0.5'/><circle cx='0' cy='0' r='10' fill='#b45309' opacity='0.12'/><circle cx='0' cy='-2' r='3' fill='#1e3a5f' opacity='0.4'/><g stroke='#b45309' stroke-width='1' opacity='0.3'><path d='M-35,0 Q-50,-15 -40,-30' fill='none'/><path d='M35,0 Q50,-15 40,-30' fill='none'/><path d='M0,-35 Q-10,-50 5,-45' fill='none'/><path d='M-25,25 Q-40,35 -35,20' fill='none'/><path d='M25,25 Q40,35 35,20' fill='none'/></g></g><text x='170' y='195' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>calm is a superpower</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Composure Is the Ultimate Power Move"
+      },
+      "quote": {
+        "en": "Anyone can hold the helm when the sea is calm."
+      },
+      "attribution": {
+        "en": "Publilius Syrus"
+      },
+      "body": {
+        "en": "Think about the most impressive person you know. Not the loudest. Not the angriest. The one who stays steady when everything around them is falling apart.\n\nComposure is power because it's rare. When everyone else is reacting, the person who pauses, thinks, and responds with intention becomes the anchor in the room. People turn to them. People trust them. Not because they have all the answers -- but because they're not controlled by the moment.\n\nEvery time you lose your temper, you hand your power to whoever provoked you. Every time you stay calm, you keep it. Composure isn't about being cold. It's about choosing your response instead of letting your emotions choose it for you."
+      },
+      "bridge": {
+        "en": "But why is staying calm so hard? Let's look at what's happening in your brain..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='-45' cy='0' r='28' fill='#b45309' opacity='0.08'/><text x='-45' y='-5' text-anchor='middle' font-size='8' fill='#b45309' font-family='Georgia' opacity='0.5'>react</text><text x='-45' y='8' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.3'>lose power</text><circle cx='45' cy='0' r='28' fill='#b45309' opacity='0.2'/><text x='45' y='-5' text-anchor='middle' font-size='8' fill='#b45309' font-family='Georgia' font-weight='bold'>respond</text><text x='45' y='8' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>keep power</text><path d='M-17,0 L17,0' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.3'/><text x='0' y='4' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>vs</text></g><text x='170' y='170' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>choose your response, keep your power</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Amygdala Hijack"
+      },
+      "quote": {
+        "en": "Between stimulus and response there is a space. In that space is our power to choose."
+      },
+      "attribution": {
+        "en": "Viktor Frankl"
+      },
+      "body": {
+        "en": "Here's what happens when someone says something that makes your blood boil: your amygdala -- the alarm center of your brain -- fires before your prefrontal cortex can think. It's a survival response. Your body floods with adrenaline. Your heart pounds. Your vision narrows. You're ready to fight or flee.\n\nThis is called an amygdala hijack, and it's why smart people say dumb things in heated moments. Your thinking brain literally goes offline for a few seconds.\n\nThe good news? That hijack only lasts about six seconds. If you can survive those six seconds without speaking, your thinking brain comes back online. Six seconds. That's the gap between reacting and responding. That's where composure lives."
+      },
+      "bridge": {
+        "en": "So how do you survive those six seconds? There's a simple cycle..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='45' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.2'/><ellipse cx='-15' cy='-5' rx='20' ry='16' fill='#b45309' opacity='0.15'/><text x='-15' y='-2' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>amygdala</text><text x='-15' y='8' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.5'>ALARM!</text><ellipse cx='20' cy='-5' rx='22' ry='16' fill='#1e3a5f' opacity='0.08'/><text x='20' y='-2' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>prefrontal</text><text x='20' y='8' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.3'>offline...</text><path d='M-15,12 Q-15,30 20,12' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='3,3' opacity='0.4'/><text x='0' y='45' text-anchor='middle' font-size='9' fill='#b45309' font-family='Georgia' font-weight='bold'>6 seconds</text><text x='0' y='58' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>survive this gap</text></g></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Pause, Breathe, Reframe"
+      },
+      "quote": {
+        "en": "When you react, you let others control you. When you respond, you are in control."
+      },
+      "attribution": {
+        "en": "Bohdi Sanders"
+      },
+      "body": {
+        "en": "Three steps. That's all it takes to get through the hijack.\n\nPause: stop talking. Stop typing. If you're about to fire back, don't. Silence is not weakness. Silence is you taking control.\n\nBreathe: one slow breath in through your nose, out through your mouth. This activates your parasympathetic nervous system -- the part that says 'we're safe.' Your heart rate drops. Your hands steady.\n\nReframe: ask yourself one question: 'What do I want to happen next?' Not 'How do I win this?' but 'What outcome actually serves me?' That question shifts you from emotional reaction to strategic response. Pause, breathe, reframe. Practice it until it's automatic."
+      },
+      "bridge": {
+        "en": "Now let's apply this to the hardest scenario: personal attacks..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Pause"
+          },
+          "body": {
+            "en": "Stop. Don't speak, don't type, don't gesture. Silence for three seconds. This is you reclaiming the moment."
+          }
+        },
+        {
+          "title": {
+            "en": "Breathe"
+          },
+          "body": {
+            "en": "One slow breath. In through the nose, out through the mouth. Your nervous system resets. Your thinking brain comes back."
+          }
+        },
+        {
+          "title": {
+            "en": "Reframe"
+          },
+          "body": {
+            "en": "Ask: 'What do I want to happen next?' This shifts you from reacting to strategizing. The answer is always clearer than the anger."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,45)'><rect x='-130' y='10' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.9'/><text x='-90' y='32' text-anchor='middle' font-size='11' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>PAUSE</text><text x='-90' y='47' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>stop talking</text><rect x='-40' y='10' width='80' height='50' rx='8' fill='#b45309' opacity='0.9'/><text x='0' y='32' text-anchor='middle' font-size='11' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>BREATHE</text><text x='0' y='47' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>reset system</text><rect x='50' y='10' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.9'/><text x='90' y='32' text-anchor='middle' font-size='11' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>REFRAME</text><text x='90' y='47' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>choose response</text><line x1='-50' y1='35' x2='-40' y2='35' stroke='#b45309' stroke-width='2' stroke-linecap='round'/><line x1='40' y1='35' x2='50' y2='35' stroke='#b45309' stroke-width='2' stroke-linecap='round'/></g><text x='170' y='155' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>three steps to take back control</text></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "When It Gets Personal"
+      },
+      "quote": {
+        "en": "No one can make you feel inferior without your consent."
+      },
+      "attribution": {
+        "en": "Eleanor Roosevelt"
+      },
+      "body": {
+        "en": "Someone attacks you personally. They question your intelligence, your character, your motives. Every fiber of your being wants to fire back. Don't.\n\nHere's why: the moment you match their energy, you've lost the audience. Everyone watching will remember the fight, not who started it. But if you stay calm while they escalate, you look like the adult in the room.\n\nTry these responses: 'I hear you. I disagree, and here's why.' Or: 'I'd rather focus on the issue than make this personal.' Or simply: 'That's not what we're discussing.' Each of these does the same thing -- it acknowledges the attack without absorbing it, and redirects to substance. You don't need to defend your character in the moment. Your composure defends it for you."
+      },
+      "bridge": {
+        "en": "Personal attacks are one thing. But staying composed in a fast-moving debate is another skill entirely..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><path d='M-60,-15 L-40,0 L-60,15' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><path d='M-50,-10 L-30,0 L-50,10' fill='none' stroke='#b45309' stroke-width='1.5' opacity='0.3'/><path d='M-40,-5 L-20,0 L-40,5' fill='none' stroke='#b45309' stroke-width='1' opacity='0.2'/><circle cx='20' cy='0' r='18' fill='none' stroke='#1e3a5f' stroke-width='2'/><circle cx='20' cy='0' r='10' fill='#b45309' opacity='0.08'/><circle cx='20' cy='-2' r='3' fill='#1e3a5f' opacity='0.3'/><text x='-50' y='35' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>attack</text><text x='20' y='35' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>calm</text><path d='M38,0 L55,0' fill='none' stroke='#1e3a5f' stroke-width='1.5' stroke-dasharray='3,3' opacity='0.3'/><text x='72' y='4' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>redirect</text></g><text x='170' y='170' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>composure defends your character for you</text></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Composure in Debates"
+      },
+      "quote": {
+        "en": "Speak when you are angry and you will make the best speech you will ever regret."
+      },
+      "attribution": {
+        "en": "Ambrose Bierce"
+      },
+      "body": {
+        "en": "Debates and arguments test your composure like nothing else. The other person is trying to win, the clock is ticking, and your pride is on the line.\n\nHere's the framework: when someone pushes hard, lower your voice instead of raising it. A calm, quiet response in a heated moment is devastatingly effective. It forces the other person to lean in. It makes the audience pay attention. And it signals: I'm not threatened by you.\n\nIf you feel yourself heating up, slow your speech by 30%. Take a two-second pause before responding. Say 'Let me think about that for a moment' -- even if you already know your answer. These micro-delays give your thinking brain time to catch up with your emotions. The goal isn't to suppress your feelings. It's to delay your reaction by just long enough to choose a better one."
+      },
+      "bridge": {
+        "en": "There's one technique that makes composure almost effortless..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><path d='M-80,-20 Q-60,-40 -40,-10 Q-20,20 0,-25 Q20,15 40,-15 Q60,-35 80,-5' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><text x='-80' y='15' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>them</text><path d='M-80,10 L-40,8 L0,6 L40,4 L80,2' fill='none' stroke='#1e3a5f' stroke-width='2.5' stroke-linecap='round'/><text x='-80' y='30' font-size='7' fill='#1e3a5f' font-family='Georgia' font-weight='bold'>you</text></g><text x='170' y='170' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>lower your voice, raise your impact</text></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Broken Record"
+      },
+      "quote": {
+        "en": "Repetition is the mother of learning."
+      },
+      "attribution": {
+        "en": "communication principle"
+      },
+      "body": {
+        "en": "The broken record technique is one of the most powerful composure tools you'll ever learn. It works like this: when someone is trying to bait you, derail you, or wear you down, you calmly repeat your point. Word for word if necessary.\n\n'I understand your concern, and I still believe we should keep the art program.' They push back. 'I hear you, and I still believe we should keep the art program.' They escalate. 'I appreciate your perspective, and my position hasn't changed.'\n\nThis does three things: it keeps you centered, it frustrates the person trying to provoke you, and it signals to everyone watching that you can't be rattled. You're not ignoring them. You're acknowledging them and holding your ground. That combination is almost impossible to argue against."
+      },
+      "bridge": {
+        "en": "Now let's talk about something nobody addresses: what to do when emotions hit physically..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,70)'><rect x='-100' y='0' width='200' height='28' rx='6' fill='#b45309' opacity='0.12'/><text x='-90' y='18' font-size='7' fill='#b45309' font-family='Georgia'>\"I still believe we should keep art.\"</text><rect x='-100' y='33' width='200' height='28' rx='6' fill='#b45309' opacity='0.18'/><text x='-90' y='51' font-size='7' fill='#b45309' font-family='Georgia'>\"I hear you. My position hasn't changed.\"</text><rect x='-100' y='66' width='200' height='28' rx='6' fill='#b45309' opacity='0.25'/><text x='-90' y='84' font-size='7' fill='#b45309' font-family='Georgia' font-weight='bold'>\"I appreciate that. I still believe it.\"</text><path d='M105,14 L115,14' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/><path d='M105,47 L115,47' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/><path d='M105,80 L115,80' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/><text x='120' y='50' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>repeat</text></g></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "When You Feel Tears Coming"
+      },
+      "quote": {
+        "en": "Crying is not a sign of weakness. But learning to manage it is a sign of strength."
+      },
+      "attribution": {
+        "en": "emotional intelligence wisdom"
+      },
+      "body": {
+        "en": "Nobody talks about this, but it's real: sometimes in a heated moment, you feel tears coming. Not because you're sad -- because you're angry, frustrated, or overwhelmed. And crying when you want to look strong feels like the worst possible outcome.\n\nHere's what to do: look up. Physically tilt your chin up slightly. This engages different facial muscles and can interrupt the crying reflex. Take a slow sip of water if you have it. Press your tongue to the roof of your mouth. These physical resets give you a few seconds to regain control.\n\nAnd if the tears come anyway? Say: 'I care about this topic, and I need a moment.' Then take that moment. Step out for sixty seconds. Come back. Nobody will think less of you for caring. They will think more of you for coming back."
+      },
+      "bridge": {
+        "en": "Let's put all of this into practice with some real scenarios..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><circle cx='0' cy='-10' r='22' fill='none' stroke='#1e3a5f' stroke-width='2' opacity='0.5'/><circle cx='-7' cy='-14' r='2' fill='#1e3a5f' opacity='0.3'/><circle cx='7' cy='-14' r='2' fill='#1e3a5f' opacity='0.3'/><path d='M-6,-6 Q0,-2 6,-6' fill='none' stroke='#1e3a5f' stroke-width='1' opacity='0.3'/><path d='M0,-32 L0,-42' stroke='#b45309' stroke-width='2' stroke-linecap='round' opacity='0.5'/><path d='M-4,-40 L0,-46 L4,-40' fill='none' stroke='#b45309' stroke-width='1.5' opacity='0.5'/><text x='0' y='-50' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>look up</text><rect x='-30' y='20' width='20' height='25' rx='3' fill='#1e3a5f' opacity='0.1'/><rect x='-28' y='22' width='16' height='10' rx='2' fill='#b45309' opacity='0.15'/><text x='-20' y='55' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>sip water</text><text x='25' y='30' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>tongue to</text><text x='25' y='40' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>roof of mouth</text></g></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Practice Scenarios"
+      },
+      "quote": {
+        "en": "The more you sweat in practice, the less you bleed in battle."
+      },
+      "attribution": {
+        "en": "Richard Marcinko"
+      },
+      "body": {
+        "en": "Composure is a muscle. You build it by rehearsing hard moments before they happen.\n\nScenario 1 -- Unfair criticism: Your teacher says your work 'shows no effort.' Pause. Breathe. 'I'd appreciate specific feedback so I can improve. What would you change?'\n\nScenario 2 -- Being interrupted: Someone cuts you off mid-sentence in a meeting. Wait for them to finish. Then: 'I'd like to finish my thought.' No anger. Just clarity.\n\nScenario 3 -- Heated group discussion: Two classmates are arguing and dragging you in. 'I see both sides. Here's what I think we should focus on.' You become the bridge, not another fire.\n\nVisualize each scenario. Practice your response out loud. When the real moment comes, your body will remember."
+      },
+      "bridge": {
+        "en": "These skills aren't just for emergencies. They compound over time..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Unfair Criticism"
+          },
+          "body": {
+            "en": "Don't defend. Don't attack. Ask for specifics: 'What would you change?' This shifts from judgment to problem-solving."
+          }
+        },
+        {
+          "title": {
+            "en": "Being Interrupted"
+          },
+          "body": {
+            "en": "Wait. Then: 'I'd like to finish my thought.' Six words. No anger. Just claim your space back."
+          }
+        },
+        {
+          "title": {
+            "en": "Heated Discussion"
+          },
+          "body": {
+            "en": "Be the bridge: 'I see both sides. Here's what I think matters most.' The calm voice in chaos becomes the leader."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><rect x='40' y='20' width='260' height='165' rx='10' fill='#1e3a5f' opacity='0.06'/><rect x='45' y='25' width='250' height='155' rx='8' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='6,4' opacity='0.5'/><text x='170' y='48' text-anchor='middle' font-size='10' fill='#1e3a5f' font-family='Georgia' font-weight='bold'>SCENARIO CARDS</text><line x1='80' y1='55' x2='260' y2='55' stroke='#1e3a5f' stroke-width='0.5' opacity='0.3'/><g transform='translate(170,95)'><rect x='-80' y='-20' width='50' height='35' rx='5' fill='#b45309' opacity='0.15'/><text x='-55' y='-2' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>unfair</text><text x='-55' y='8' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>criticism</text><rect x='-22' y='-20' width='50' height='35' rx='5' fill='#1e3a5f' opacity='0.1'/><text x='3' y='-2' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia'>being</text><text x='3' y='8' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia'>interrupted</text><rect x='35' y='-20' width='50' height='35' rx='5' fill='#b45309' opacity='0.15'/><text x='60' y='-2' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>heated</text><text x='60' y='8' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia'>discussion</text></g><text x='170' y='195' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>rehearse the hard moments now</text></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Are the Calm in the Storm"
+      },
+      "quote": {
+        "en": "Calmness is the cradle of power."
+      },
+      "attribution": {
+        "en": "Josiah Gilbert Holland"
+      },
+      "body": {
+        "en": "Composure isn't a personality trait. It's a trainable skill. Every time you pause instead of reacting, every time you breathe through the hijack, every time you choose your words instead of letting them choose you -- you're building the muscle.\n\nThe people who keep their cool in hard moments aren't superhuman. They've just practiced more. They've rehearsed the pause. They've trained the breath. They've lived through enough six-second hijacks to know that the other side is always calmer.\n\nYou are not someone who loses control. You are someone who chooses her response. When the room is chaos, you are the steady point. When the argument gets personal, you are the one who stays on the issue. When the pressure mounts, you are the one who breathes.\n\nThis week's challenge: the next time you feel your temperature rising, practice the Pause-Breathe-Reframe cycle. Just once. That's your first rep. The calm version of you is already in there. Let her out."
+      },
+      "bridge": {
+        "en": "Stay calm. Stay clear. Stay you."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "This Week's Challenge"
+          },
+          "body": {
+            "en": "The next time you feel anger or frustration rising, practice Pause-Breathe-Reframe. Don't speak for six seconds. Then choose your response."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Composure Journal"
+          },
+          "body": {
+            "en": "After each hard moment, write: What triggered me? Did I pause? What did I say? What would I say differently? Track your growth."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Identity"
+          },
+          "body": {
+            "en": "I am the calm in the storm. I choose my response. I don't give my power away. My composure is my strength."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='55' fill='none' stroke='#b45309' stroke-width='2' opacity='0.25'/><circle cx='0' cy='0' r='40' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='0' cy='0' r='22' fill='#b45309' opacity='0.12'/><circle cx='0' cy='-3' r='8' fill='none' stroke='#1e3a5f' stroke-width='2'/><line x1='0' y1='5' x2='0' y2='15' stroke='#1e3a5f' stroke-width='2'/><g stroke='#b45309' stroke-width='1' opacity='0.25'><path d='M-55,0 Q-65,-20 -50,-35' fill='none'/><path d='M55,0 Q65,-20 50,-35' fill='none'/><path d='M0,-55 Q-15,-65 -30,-55' fill='none'/><path d='M0,55 Q15,65 30,55' fill='none'/><path d='M-40,40 Q-55,45 -50,30' fill='none'/><path d='M40,40 Q55,45 50,30' fill='none'/></g><g fill='#b45309' opacity='0.35'><circle cx='0' cy='-58' r='2.5'/><circle cx='40' cy='-40' r='2'/><circle cx='-40' cy='-40' r='2'/><circle cx='55' cy='5' r='2'/><circle cx='-55' cy='5' r='2'/><circle cx='40' cy='40' r='2'/><circle cx='-40' cy='40' r='2'/><circle cx='0' cy='58' r='2.5'/></g></g><text x='170' y='195' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>stay calm, stay clear, stay you</text></svg>"
+    }
+  ]
+}

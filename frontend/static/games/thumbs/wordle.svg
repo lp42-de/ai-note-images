@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#121213" rx="16"/>
+  <!-- Wordle grid -->
+  <g transform="translate(170,30)">
+    <rect x="0" y="0" width="52" height="52" rx="4" fill="#538d4e"/><text x="26" y="36" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">P</text>
+    <rect x="62" y="0" width="52" height="52" rx="4" fill="#538d4e"/><text x="88" y="36" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">L</text>
+    <rect x="124" y="0" width="52" height="52" rx="4" fill="#b59f3b"/><text x="150" y="36" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">A</text>
+    <rect x="186" y="0" width="52" height="52" rx="4" fill="#538d4e"/><text x="212" y="36" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">Y</text>
+    <rect x="248" y="0" width="52" height="52" rx="4" fill="#3a3a3c"/><text x="274" y="36" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">S</text>
+    <rect x="0" y="62" width="52" height="52" rx="4" fill="#3a3a3c"/><text x="26" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">G</text>
+    <rect x="62" y="62" width="52" height="52" rx="4" fill="#b59f3b"/><text x="88" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">A</text>
+    <rect x="124" y="62" width="52" height="52" rx="4" fill="#3a3a3c"/><text x="150" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">M</text>
+    <rect x="186" y="62" width="52" height="52" rx="4" fill="#538d4e"/><text x="212" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">E</text>
+    <rect x="248" y="62" width="52" height="52" rx="4" fill="#3a3a3c"/><text x="274" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="white">S</text>
+    <rect x="0" y="124" width="52" height="52" rx="4" stroke="#3a3a3c" stroke-width="2" fill="none"/>
+    <rect x="62" y="124" width="52" height="52" rx="4" stroke="#3a3a3c" stroke-width="2" fill="none"/>
+    <rect x="124" y="124" width="52" height="52" rx="4" stroke="#3a3a3c" stroke-width="2" fill="none"/>
+    <rect x="186" y="124" width="52" height="52" rx="4" stroke="#3a3a3c" stroke-width="2" fill="none"/>
+    <rect x="248" y="124" width="52" height="52" rx="4" stroke="#3a3a3c" stroke-width="2" fill="none"/>
+  </g>
+  <text x="320" y="290" text-anchor="middle" font-family="system-ui,sans-serif" font-size="38" font-weight="800" fill="white" letter-spacing="6">WORDLE</text>
+  <text x="320" y="320" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#818384">Guess the word in 6 tries</text>
+</svg>

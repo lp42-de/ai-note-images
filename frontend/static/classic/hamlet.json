@@ -1,0 +1,95 @@
+{
+  "slug": "hamlet",
+  "title": {
+    "en": "Hamlet",
+    "zh": "哈姆雷特",
+    "es": "Hamlet"
+  },
+  "author": "William Shakespeare",
+  "coverImage": "/classic/hamlet/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Ghost",
+        "zh": "鬼魂",
+        "es": "El fantasma"
+      },
+      "coverImage": "/classic/hamlet/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hamlet/art/ch1-s1.webp",
+          "text": {
+            "en": "Prince Hamlet’s dad just died. His mom married his uncle Claudius like TWO MONTHS later. Hamlet is disgusted. Then his dead father’s GHOST shows up and says: your uncle murdered me. Poured poison in my ear while I slept. Avenge me. And Hamlet’s world collapses.",
+            "zh": "哈姆雷特王子的父亲刚死。他妈两个月后就嫁给了叔叔克劳狄斯。哈姆雷特恶心透了。然后他死去父亲的鬼魂出现了，说：你叔叔杀了我。趁我睡觉的时候往我耳朵里灘了毒药。替我报仇。哈姆雷特的世界崩了。",
+            "es": "El padre del Príncipe Hamlet acaba de morir. Su mamá se casó con su tío Claudio como DOS MESES después. Hamlet está asqueado. Entonces el FANTASMA de su padre muerto aparece y dice: tu tío me asesinó. Me vertió veneno en el oído mientras dormía. Véngame. Y el mundo de Hamlet colapsa."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hamlet/art/ch1-s2.webp",
+          "text": {
+            "en": "But Hamlet doesn’t just grab a sword and do it. He THINKS. Too much. He questions everything: Is the ghost real? Is revenge right? Is life even worth living? ‘To be or not to be’ — that’s not just a quote. It’s a teenager asking if existence has meaning. And 400 years later, we’re still asking.",
+            "zh": "但哈姆雷特没有直接拔剑行动。他在想。想太多了。他质疑一切：鬼魂是真的吗？复仇是对的吗？活着有意义吗？生存还是毁灭——这不只是一句台词。这是一个少年在问存在有没有意义。400年后我们还在问。",
+            "es": "Pero Hamlet no agarra una espada y lo hace. PIENSA. Demasiado. Lo cuestiona todo: ¿El fantasma es real? ¿La venganza está bien? ¿Vale la pena vivir? ‘Ser o no ser’ — no es solo una cita. Es un adolescente preguntando si la existencia tiene sentido. Y 400 años después, seguimos preguntando."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Mousetrap",
+        "zh": "捕鼠器",
+        "es": "La ratonera"
+      },
+      "coverImage": "/classic/hamlet/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hamlet/art/ch2-s1.webp",
+          "text": {
+            "en": "Hamlet stages a play that reenacts his father’s murder to see if Claudius reacts. He does — BOLTS from the room. Now Hamlet KNOWS. But still he hesitates. He accidentally kills Polonius instead. Ophelia, the girl he loved, goes mad from grief and drowns. Everything Hamlet touches dies.",
+            "zh": "哈姆雷特排了一出重演父亲谋杀的戏来试探克劳狄斯的反应。克劳狄斯反应了——直接从座位上弹起来跑了。现在哈姆雷特确定了。但他还是犹豫。他意外杀了波洛涅斯。他爱过的女孩奥菲利娅因悲伤发疯满水而死。哈姆雷特碰过的一切都死了。",
+            "es": "Hamlet monta una obra que recrea el asesinato de su padre para ver si Claudio reacciona. Lo hace — SALE CORRIENDO. Ahora Hamlet SABE. Pero aún duda. Mata accidentalmente a Polonio. Ofelia, la chica que amaba, enloquece de dolor y se ahoga. Todo lo que Hamlet toca muere."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The End of All Things",
+        "zh": "万物的终结",
+        "es": "El fin de todo"
+      },
+      "coverImage": "/classic/hamlet/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/hamlet/art/ch3-s1.webp",
+          "text": {
+            "en": "The final scene is a BLOODBATH. Poison sword, poison wine, wrong people drinking the wrong cups. The queen dies. Laertes dies. Hamlet finally — FINALLY — kills Claudius. Then dies himself. The prince who thought too much runs out of time to think at all.",
+            "zh": "最后一场是血洗。毒剑、毒酒、喝错杯的人。王后死了。雷欧提斯死了。哈姆雷特终于——终于——杀了克劳狄斯。然后自己也死了。这个想太多的王子用尽了思考的时间。",
+            "es": "La escena final es un BAÑO DE SANGRE. Espada envenenada, vino envenenado, personas equivocadas bebiendo copas equivocadas. La reina muere. Laertes muere. Hamlet finalmente — FINALMENTE — mata a Claudio. Luego muere él mismo. El príncipe que pensó demasiado se queda sin tiempo para pensar."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/hamlet/art/ch3-s2.webp",
+          "text": {
+            "en": "His last words: ‘The rest is silence.’ Four words that contain everything. Hamlet is the first modern character — the first person in fiction who feels like a REAL person. Confused, angry, funny, brilliant, self-destructive. He’s every teenager who ever overthought everything. He’s us.",
+            "zh": "他最后的话：余下的只有沉默。四个字包含了一切。哈姆雷特是第一个现代角色——第一个让人觉得像真人的文学角色。困惑、愤怒、有趣、天才、自毁。他是每一个想太多的少年。他是我们。",
+            "es": "Sus últimas palabras: ‘Lo demás es silencio.’ Cuatro palabras que lo contienen todo. Hamlet es el primer personaje moderno — la primera persona en la ficción que se siente como una persona REAL. Confundido, furioso, gracioso, brillante, autodestructivo. Es cada adolescente que pensó demasiado. Es nosotros."
+          }
+        }
+      ]
+    }
+  ]
+}

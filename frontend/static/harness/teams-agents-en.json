@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "title": "Teams vs Agents",
+    "subtitle": "When to coordinate, when to parallelize",
+    "slug": "teams-vs-agents",
+    "target_audience": "Software engineers",
+    "deck_type": "harness",
+    "language": "en",
+    "total_slides": 12,
+    "estimated_read_time": "8 minutes"
+  },
+  "cover": {
+    "heading": "Teams vs Agents",
+    "subheading": "When to coordinate, when to parallelize",
+    "image": "teams-agents-cover.webp"
+  },
+  "slides": [
+    {
+      "id": 1,
+      "type": "content",
+      "heading": "Coordination Chaos",
+      "body": "You're planning a birthday party. One person handles invites. Another picks the venue. Someone books the DJ. Nobody knows what the others are doing. The DJ arrives at the wrong address. Half the invites never get sent.",
+      "bridge": "This is what happens without structure. But what if you could design it differently?",
+      "image": "slide-1-chaos.svg",
+      "notes": "Solo Sprinter metaphor — chaos, dropped pieces"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": "Agents: Solo Specialists",
+      "body": "An agent is like a solo specialist. Give it a task, it runs independently, it reports back. Fast. Simple. No coordination overhead.\n\nExample: 'Research X' runs in parallel with 'Research Y.' Both finish. You get the results.",
+      "bridge": "Speed and simplicity. But there's a catch.",
+      "image": "slide-2-agents.svg",
+      "notes": "Task pipeline diagram — input → agent → output, no feedback"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": "The Agent Ceiling",
+      "body": "Agents work great for independent work. But what if Agent A's findings should inform Agent B's research? What if they need to iterate together? What if one agent discovers something that changes the whole direction?\n\nWith agents: Radio silence. They don't know what each other found.",
+      "bridge": "That's where teams change everything.",
+      "image": "slide-3-isolation.svg",
+      "notes": "Two researchers back-to-back, no communication"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": "Teams: Coordinated Collaboration",
+      "body": "A team is agents who can talk to each other. Share findings. Adjust direction together. One agent discovers something, sends it to the other: 'I found X, investigate Y.' That agent picks it up.\n\nTeams have a shared task list. Anyone can create tasks. Anyone can pick them up.",
+      "bridge": "It sounds simple. But the implications are huge.",
+      "image": "slide-4-teams.svg",
+      "notes": "Relay team or orchestra metaphor — agents facing each other, bidirectional communication"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": "Specialization Payoff",
+      "body": "Real example: oci-remote-research team had 6 specialists—tunneling, clipboard, editor, persistence, perf, security.\n\nEach went deep on one thing. But because they were on a team, they could share findings. The security specialist found critical issues that informed the editor specialist's recommendations.",
+      "bridge": "Depth without isolation.",
+      "image": "slide-5-specialists.svg",
+      "notes": "Network of specialists with knowledge flow arrows"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": "How Teams Coordinate",
+      "body": "Three moves:\n\n1. SendMessage: One agent says 'I found X. Can you investigate Y?' The other wakes up, reads it, responds.\n\n2. Shared Task List: Anyone creates 'Task #4: Research security.' Anyone claims it. Anyone marks it done.\n\n3. Async Work: Agents work in parallel. You don't wait. They coordinate in the background.",
+      "bridge": "It's structured and asynchronous. The best of both worlds.",
+      "image": "slide-6-coordination.svg",
+      "notes": "Kanban board with agents pulling tasks, communication arrows"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": "When to Use Agents",
+      "body": "Agents shine when work is independent. You need 2-3 researchers working on unrelated topics. Speed over coordination. Simple setup.\n\nExample: 'Research Linux commands' in parallel with 'Research Vim shortcuts.' Neither finding informs the other. Fire and forget.",
+      "bridge": "But there's a different pattern for tangled problems.",
+      "image": "slide-7-agents-use.svg",
+      "notes": "Two parallel runners, independent, fast"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": "When to Use Teams",
+      "body": "Teams shine when work is interdependent. Findings from one agent inform the next. Specialists with different expertise (security, perf, UX, architecture) who need to coordinate. Iterative work—refine, share, adjust, repeat.",
+      "bridge": "The tradeoff? Teams require more setup. A bit more overhead. Worth it when collaboration matters.",
+      "image": "slide-8-teams-use.svg",
+      "notes": "Interconnected web of specialists, flowing knowledge"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": "The Setup Cost",
+      "body": "Creating a team: one extra step. You get:\n\n• Persistent state (team config on disk)\n• Shared task list (everyone sees the work)\n• Message inbox (teammates stay in sync)\n• Async flow (nobody waits)\n\nAgents: simpler. Teams: more powerful. The complexity is worth it for coordinated work.",
+      "bridge": "Here's the real power: you get to choose based on the problem.",
+      "image": "slide-9-tradeoff.svg",
+      "notes": "Simple vs complex, two paths branching"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": "Decision Framework",
+      "body": "Ask three questions:\n\n1. Independence: Can the work units run in isolation?\n2. Communication: Do they need to share findings?\n3. Iteration: Will results from one inform changes in another?\n\nYes to #2 or #3? Teams. No to all? Agents.",
+      "bridge": "Apply this pattern to any parallel work—projects, teams, systems.",
+      "image": "slide-10-framework.svg",
+      "notes": "Decision tree or flowchart"
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "heading": "Scale Beyond Code",
+      "body": "This pattern applies everywhere. A startup with specialists (product, eng, marketing) who need to coordinate? That's a team pattern. A company with independent departments that rarely talk? That's an agent pattern.\n\nUnderstanding the tradeoff is how you design systems—whether in code or in org structure.",
+      "bridge": "The structure should fit the problem.",
+      "image": "slide-11-scale.svg",
+      "notes": "Expanding circles or pyramid—Claude Code → team dynamics → org design"
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "heading": "Quick Reference",
+      "body": "Agents: Fast, simple, independent work. No coordination overhead.\n\nTeams: Coordinated, specialized, iterative. Shared state and messaging. Better for interdependent work.\n\nPick based on: Can the work run in isolation? If yes, agents. If no, teams.",
+      "bridge": "Now you can make that choice with confidence.",
+      "image": "slide-12-reference.svg",
+      "notes": "Side-by-side comparison table visualization"
+    }
+  ],
+  "metadata_extended": {
+    "author": "Claude Code",
+    "created": "2026-04-29",
+    "harness_category": "Tools & Techniques",
+    "tags": ["claude-code", "teams", "agents", "parallelism", "coordination", "design-patterns"],
+    "difficulty": "intermediate",
+    "time_to_understand": "8 minutes",
+    "practical_value": "high"
+  }
+}

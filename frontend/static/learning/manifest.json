@@ -1,0 +1,72 @@
+{
+  "decks": [
+    {
+      "slug": "gravity-time-swap",
+      "coverImage": "/learning/gravity-time-swap-cover.webp",
+      "title": {
+        "en": "Time Is the Opposite of Gravity",
+        "es": "El Tiempo Es lo Opuesto de la Gravedad",
+        "pt": "O Tempo É o Oposto da Gravidade",
+        "fr": "Le Temps Est l'Opposé de la Gravité",
+        "de": "Die Zeit Ist das Gegenteil der Gravitation",
+        "ru": "Время — противоположность гравитации",
+        "zh": "时间是引力的反面",
+        "ko": "시간은 중력의 반대이다",
+        "ja": "時間は重力の反対である",
+        "hi": "समय गुरुत्व का विपरीत है",
+        "sw": "Wakati Ni Kinyume cha Graviti",
+        "am": "ጊዜ የስበት ተቃራኒ ነው",
+        "yo": "Àkókò Ni Ìlòdì Sí Walẹ̀"
+      },
+      "description": {
+        "en": "On the two movements of reality — one pulling everything together, the other driving everything apart.",
+        "es": "Sobre los dos movimientos de la realidad — uno que atrae todo, el otro que lo separa todo.",
+        "pt": "Sobre os dois movimentos da realidade — um que puxa tudo junto, o outro que afasta tudo.",
+        "fr": "Sur les deux mouvements de la réalité — l'un rassemblant tout, l'autre éloignant tout.",
+        "de": "Über die zwei Bewegungen der Wirklichkeit — eine, die alles zusammenzieht, die andere, die alles auseinandertreibt.",
+        "ru": "О двух движениях реальности — одно стягивает всё воедино, другое разводит всё в стороны.",
+        "zh": "论现实的两种运动——一种将万物拉拢，另一种将万物推开。",
+        "ko": "현실의 두 가지 운동에 대하여 — 하나는 모든 것을 끌어모으고, 다른 하나는 모든 것을 밀어낸다.",
+        "ja": "現実の二つの運動について——一つはすべてを引き寄せ、もう一つはすべてを引き離す。",
+        "hi": "वास्तविकता की दो गतियों पर — एक सब कुछ एक साथ खींचती है, दूसरी सब कुछ अलग करती है।",
+        "sw": "Kuhusu mienendo miwili ya uhalisia — moja inayovuta kila kitu pamoja, nyingine inayosukuma kila kitu mbali.",
+        "am": "ስለ እውነታው ሁለት እንቅስቃሴዎች — አንዱ ሁሉንም ነገር አንድ ላይ ይስባል፣ ሌላው ሁሉንም ነገር ያራርቃል።",
+        "yo": "Lórí àwọn ìgbésẹ̀ méjì ti ohun gidi — ọ̀kan ń fa gbogbo nǹkan jọ, èkejì ń lé gbogbo nǹkan yàtọ̀."
+      },
+      "publishedAt": "2026-03-05T00:00:00Z",
+      "slideCount": 11,
+      "languages": [
+        "en",
+        "ru",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "zh",
+        "ko",
+        "ja",
+        "hi",
+        "sw",
+        "am",
+        "yo"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "vim-basics",
+      "coverImage": "/learning/vim-basics-cover.webp",
+      "title": {
+        "en": "Vim: Edit Files Anywhere"
+      },
+      "description": {
+        "en": "A practical guide to Vim — the text editor that lives on every server. Learn to open, edit, search, and save files from a terminal."
+      },
+      "publishedAt": "2026-04-29T00:00:00Z",
+      "slideCount": 12,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    }
+  ]
+}

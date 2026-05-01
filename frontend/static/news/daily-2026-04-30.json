@@ -1,0 +1,551 @@
+{
+  "slug": "daily-2026-04-30",
+  "title": {
+    "en": "2026-04-30"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Trump Dismisses Iran's Peace Proposal as 'Empty Rhetoric' while Maintaining Blockade"
+      },
+      "body": {
+        "en": "President Trump today rejected Tehran's offer to reopen the Strait of Hormuz in exchange for lifting naval blockades, characterizing the proposal as a tactical delay. The administration reaffirmed its 'maximum pressure' campaign, stating that only a comprehensive dismantling of Iran's nuclear infrastructure would lead to sanctions relief. Meanwhile, the U.S. Navy reported a minor skirmish in the Persian Gulf after an Iranian patrol boat approached a commercial tanker under American escort."
+      },
+      "leftFraming": {
+        "en": "Critics of the administration warned that the outright rejection of a diplomatic opening risks a catastrophic escalation into full-scale war. Progressive leaders argued that the President's preference for military posturing over negotiation is causing unnecessary economic hardship for American consumers and endangering regional stability."
+      },
+      "rightFraming": {
+        "en": "Supporters praised the President's resolve, arguing that Iran's proposal was a transparent attempt to bypass the effectiveness of the blockade. Conservative commentators noted that the administration's strength has forced Tehran to the table, but cautioned that any deal must be far more stringent than the 2015 agreement."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/trump-rejects-iran-hormuz-offer-maintains-blockade-2026-04-30/",
+          "bias": "central"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/apr/30/trump-iran-peace-proposal-hormuz-blockade/",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/trump-tehran-peace-offer-empty-words-pressure-continues/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Clashes Erupt Outside Supreme Court as Birthright Citizenship Arguments Conclude"
+      },
+      "body": {
+        "en": "The Supreme Court concluded two days of oral arguments today on the constitutionality of birthright citizenship, with the conservative majority appearing skeptical of automatic citizenship for children of undocumented immigrants. Outside the court, police intervened as rival groups of protesters clashed over the 14th Amendment's interpretation. Legal experts suggest the ruling, expected in June, could fundamentally reshape American immigration law and social policy."
+      },
+      "leftFraming": {
+        "en": "Civil rights advocates described the potential end of birthright citizenship as an assault on the core identity of the United States as a nation of immigrants. They condemned the violent rhetoric of anti-immigrant groups and warned that a negative ruling would create a disenfranchised class of residents, undermining democratic stability."
+      },
+      "rightFraming": {
+        "en": "Immigration hardliners celebrated the conclusion of the hearings, arguing that the court is finally addressing a long-standing loophole that incentivizes illegal entry. They emphasized that citizenship should be a privilege earned through lawful process, not a byproduct of violating national borders, and praised the administration for its legal courage."
+      },
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/supreme-court-birthright-citizenship-protests-2026-04-30/",
+          "bias": "central"
+        },
+        {
+          "name": "MSNBC",
+          "url": "https://www.msnbc.com/supreme-court/clashes-outside-court-birthright-citizenship-arguments-end-2026-04-30/",
+          "bias": "left"
+        },
+        {
+          "name": "National Review",
+          "url": "https://www.nationalreview.com/2026/04/the-end-of-birthright-citizenship-is-within-reach/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "King Charles III and NYC Mayor Announce Joint Urban Climate Resilience Initiative"
+      },
+      "body": {
+        "en": "King Charles III traveled to New York City on the final leg of his U.S. state visit, joining Mayor Eric Adams to launch a partnership focused on protecting coastal cities from rising sea levels. The initiative aims to share engineering expertise between London and New York, emphasizing the role of sustainable urban planning in mitigating climate-related disasters."
+      },
+      "leftFraming": {
+        "en": "Environmentalists welcomed the collaboration, noting that the King's focus on climate change provides a necessary counterpoint to the federal government's withdrawal from international environmental agreements. They urged the leaders to ensure the initiative prioritizes vulnerable low-income communities that are most at risk from flooding."
+      },
+      "rightFraming": {
+        "en": "While acknowledging the importance of infrastructure, some conservative skeptics questioned the cost and feasibility of the green projects proposed by the partnership. They argued that NYC should focus on basic services and public safety rather than embarking on ambitious, climate-focused engineering projects with a foreign monarch."
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/04/30/nyregion/king-charles-nyc-visit-climate-partnership/",
+          "bias": "central"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/uk-68932456-king-charles-nyc-climate-visit/",
+          "bias": "central"
+        },
+        {
+          "name": "The Daily Wire",
+          "url": "https://www.dailywire.com/news/king-charles-nyc-mayor-launch-expensive-green-initiative/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Sam Altman Denies Breach of Mission in Musk vs. OpenAI Trial"
+      },
+      "body": {
+        "en": "OpenAI CEO Sam Altman took the stand today in San Francisco, refuting Elon Musk's allegations that the company abandoned its non-profit roots. Altman argued that the transition to a 'capped-profit' model was essential to secure the billions in capital required for AGI safety research. He maintained that OpenAI remains committed to its mission of ensuring AI benefits all of humanity."
+      },
+      "leftFraming": {
+        "en": "Public interest groups remained skeptical of Altman's testimony, arguing that the lack of transparency in OpenAI's decision-making process proves that corporate interests have taken precedence. They called for a legal framework that prevents private companies from defining what 'public benefit' means for transformative technologies like AI."
+      },
+      "rightFraming": {
+        "en": "Industry analysts noted that Altman's defense highlights the practical realities of competing in the global AI race. They argued that without the ability to attract top talent and massive investment, OpenAI would have lost its lead to less safety-conscious competitors, potentially creating a greater risk to the public."
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-04-30/altman-testifies-openai-trial-defends-business-model/",
+          "bias": "central"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/sam-altman-openai-trial-testimony-elon-musk/",
+          "bias": "left"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/altman-takes-stand-in-legal-battle-for-ai-future-2026-04-30/",
+          "bias": "central"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "DOJ Alleges Comey Coordinated with Foreign Entities in Expanded Indictment"
+      },
+      "body": {
+        "en": "In a supplemental filing today, the Department of Justice alleged that former FBI Director James Comey shared sensitive information with foreign intelligence services following his 2017 dismissal. The new charges significantly broaden the scope of the case, portraying Comey as a threat to national security. Legal teams for the former director have dismissed the allegations as 'pure fiction' and a politically motivated smear."
+      },
+      "leftFraming": {
+        "en": "Civil liberties advocates and Democratic lawmakers denounced the new allegations as a 'third-world' tactic to silence political dissent and punish a prominent critic. They warned that the administration is using the DOJ as a weapon to dismantle the reputations of law enforcement officials who stood up for the rule of law."
+      },
+      "rightFraming": {
+        "en": "Supporters of the indictment argued that the new evidence confirms their suspicions of a 'deep state' conspiracy to undermine the presidency from within. They called for a thorough investigation into all of Comey's post-FBI activities, suggesting that his actions may have compromised vital American intelligence operations abroad."
+      },
+      "sources": [
+        {
+          "name": "USA Today",
+          "url": "https://www.usatoday.com/story/news/politics/2026/04/30/comey-indictment-expanded-foreign-coordination-allegations/",
+          "bias": "central"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/04/30/politics/comey-expanded-charges-doj-analysis/",
+          "bias": "left"
+        },
+        {
+          "name": "Breitbart News",
+          "url": "https://www.breitbart.com/politics/2026/04/30/doj-filing-comey-betrayed-nation-to-foreign-spies/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU Defense Ministers Agree on Framework for 'European Rapid Response Force'"
+      },
+      "body": {
+        "en": "Following high-level talks in Brussels, EU defense ministers have agreed to establish a 10,000-strong Rapid Response Force by 2028. The move is a direct application of Article 42.7, following recent maritime provocations in the Mediterranean. The force is intended to provide the EU with the capability to respond to regional crises independently of NATO, marking a significant step toward European strategic autonomy."
+      },
+      "leftFraming": {
+        "en": "Proponents of a unified Europe hailed the agreement as the birth of a 'European Army' that can project stability and defend the continent's interests without being tied to U.S. foreign policy. They emphasized that a collective defense force will ultimately lead to greater regional security and a more balanced global order."
+      },
+      "rightFraming": {
+        "en": "Skeptics in several member states warned that the new force could undermine NATO's supremacy and lead to wasteful duplication of military resources. They argued that individual nations should retain full control over their troops and cautioned against a 'power grab' by Brussels that erodes national sovereignty over defense."
+      },
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/eu-defense-ministers-agree-on-rapid-response-force-framework/a-20260430/",
+          "bias": "central"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/04/30/eu-defense-a-new-milestone-for-strategic-autonomy_6753120.html",
+          "bias": "left"
+        },
+        {
+          "name": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/04/30/eu-army-fears-ministers-sign-off-on-new-strike-force/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Spain and Portugal Restore Power as Probe Focuses on Mediterranean Cyber-Interference"
+      },
+      "body": {
+        "en": "Electricity has been fully restored across the Iberian Peninsula after a massive blackout yesterday, but authorities are now investigating a possible cyberattack. Initial findings suggest the outage was triggered by a sophisticated intrusion into the regional grid's load-balancing software, occurring simultaneously with a spike in regional military tensions. Defense analysts suggest the disruption may have been a 'warning shot' from actors linked to the Iran conflict."
+      },
+      "leftFraming": {
+        "en": "Cybersecurity experts emphasized that the vulnerability of the European energy grid is a consequence of chronic underinvestment in digital infrastructure. They called for a massive public effort to harden critical systems against hybrid warfare, arguing that climate change and geopolitical instability make these networks prime targets for sabotage."
+      },
+      "rightFraming": {
+        "en": "National security commentators argued that the suspected cyber-interference is a direct result of Europe's failure to deter hostile actors in the Mediterranean. They demanded a forceful response and more robust offensive cyber-capabilities, suggesting that Spain and Portugal were targeted due to their recent stance on the regional naval blockade."
+      },
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/04/30/iberian-power-restored-cyber-sabotage-suspected/",
+          "bias": "central"
+        },
+        {
+          "name": "El Pa\u00eds",
+          "url": "https://elpais.com/tecnologia/2026-04-30/el-gobierno-investiga-un-ciberataque-detras-del-gran-apagao-en-la-peninsula.html",
+          "bias": "left"
+        },
+        {
+          "name": "ABC Espa\u00f1a",
+          "url": "https://www.abc.es/espana/abci-sospechas-de-sabotaje-en-el-apagon-que-dejo-a-oscuras-a-millones-20260430.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Five More Nations Join EU Probe into Meta's Child Safety Protocols"
+      },
+      "body": {
+        "en": "The European Commission's investigation into Meta under the Digital Services Act (DSA) expanded today as France, Italy, Spain, Poland, and Sweden joined the formal probe. The inquiry now covers 12 member states, focusing on whether Instagram and Facebook's algorithms intentionally exploit psychological vulnerabilities in minors. Meta continues to deny the allegations, stating its tools are designed to provide a safe experience for young users."
+      },
+      "leftFraming": {
+        "en": "Child protection advocates praised the expanded probe as a necessary step toward holding Big Tech accountable for a growing youth mental health crisis. They argued that the era of self-regulation is over and that the EU must impose record-breaking fines to force fundamental changes in how these platforms operate."
+      },
+      "rightFraming": {
+        "en": "Tech industry analysts warned that a heavy-handed regulatory approach could backfire by driving users to less-regulated platforms based outside of Europe. They suggested that the focus should be on digital literacy and parental control tools rather than attempting to micromanage the complex algorithms that power the modern social web."
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/meta-dsa-investigation-expands-five-more-nations-2026-04-30/",
+          "bias": "central"
+        },
+        {
+          "name": "The Independent",
+          "url": "https://www.independent.co.uk/tech/meta-eu-child-safety-probe-france-italy-join-2026-04-30/",
+          "bias": "left"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/meta-jugendschutz-weitere-eu-laender-schliessen-sich-verfahren-an/20260430.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU Parliament Debates Non-Binding Resolution to Suspend Israel Trade Deal"
+      },
+      "body": {
+        "en": "The European Parliament held a heated debate today on a non-binding resolution calling for the suspension of the EU-Israel Association Agreement. While the resolution is unlikely to pass given opposition from major centrist and right-wing blocs, the session highlighted a growing divide within European institutions over the humanitarian situation in the Middle East. Protesters continued to gather outside the parliament building for a third day."
+      },
+      "leftFraming": {
+        "en": "Progressive MEPs argued that maintaining trade privileges while civilian casualties mount in Lebanon and Gaza constitutes a failure of European values. They demanded that the EU use its economic leverage to enforce international law and ensure that human rights clauses in trade agreements are more than just symbolic."
+      },
+      "rightFraming": {
+        "en": "Conservative and centrist lawmakers argued that suspending the agreement would be a strategic mistake that isolates a vital security partner and weakens the EU's role as a mediator. They emphasized the importance of economic and intelligence cooperation with Israel, particularly as regional threats from Iran-backed groups intensify."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/30/eu-parliament-debate-israel-trade-agreement-protests-continue/",
+          "bias": "central"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/apr/30/eu-parliament-israel-trade-deal-resolution-debate/",
+          "bias": "left"
+        },
+        {
+          "name": "The Spectator",
+          "url": "https://www.spectator.co.uk/article/why-the-eu-shouldnt-suspend-the-israel-trade-deal/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "New Study Shows Alpine Glaciers Melting Twice as Fast as 2024 Predictions"
+      },
+      "body": {
+        "en": "A comprehensive study released today by the Swiss Federal Institute of Technology (ETH Zurich) reveals that Alpine glaciers lost a record-breaking 6% of their total volume in the last 12 months. The rate of melting is double what was predicted in similar climate models just two years ago. Researchers attribute the acceleration to a combination of record-low winter snowfall and an exceptionally early and intense spring heatwave."
+      },
+      "leftFraming": {
+        "en": "Climate activists used the report to demand an immediate 'climate emergency' declaration at the EU level, arguing that the rapid disappearance of the Alps' glaciers threatens the water security of millions of Europeans. They called for an end to all new fossil fuel infrastructure and a total ban on internal combustion engine vehicles by 2030."
+      },
+      "rightFraming": {
+        "en": "Economic analysts noted the report's significance but cautioned against 'policy panic' that could destroy the European tourism and winter sports industries. They advocated for a focus on adaptation technologies, such as advanced snow-making and water management systems, alongside a gradual transition to nuclear and renewable energy."
+      },
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/green/2026/04/30/alpine-glacier-melt-doubles-2024-predictions-eth-zurich-study/",
+          "bias": "central"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/environment/article/2026/04/30/climate-alpine-glaciers-disappearing-at-unprecedented-rate_6753450.html",
+          "bias": "left"
+        },
+        {
+          "name": "The Times",
+          "url": "https://www.thetimes.co.uk/article/alps-melting-crisis-water-security-fears-2026-report/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Iran Holds Massive Naval Parade in Strait of Hormuz, Signaling Readiness for Escalation"
+      },
+      "body": {
+        "en": "Just 24 hours after offering a peace proposal, Iran's Islamic Revolutionary Guard Corps (IRGC) held a large-scale naval parade in the Strait of Hormuz today. The display featured hundreds of fast attack boats, drones, and new anti-ship missiles. Iranian state media described the parade as a 'message of deterrence' to the United States and its allies, contradicting earlier diplomatic overtures and raising fears of renewed conflict in the vital waterway."
+      },
+      "leftFraming": {
+        "en": "Anti-war groups warned that the IRGC's show of force was a predictable response to the U.S. rejection of Tehran's peace offer. They argued that the 'maximum pressure' campaign is empowering hardliners in Iran, making a diplomatic solution increasingly difficult and putting the lives of countless sailors and civilians at risk."
+      },
+      "rightFraming": {
+        "en": "Military analysts noted that the parade confirms Iran's peace offer was a 'smokescreen' designed to buy time for tactical repositioning. They argued that the U.S. must increase its naval presence in the region to ensure that the Strait remains open and to signal that any attempt to block global trade will be met with overwhelming force."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/world-middle-east-20260430-iran-naval-parade-hormuz/",
+          "bias": "central"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/20260430/iran-shows-off-naval-power-hormuz-parade/",
+          "bias": "left"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/irgc-naval-parade-a-direct-challenge-to-us-blockade-analysis-20260430/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Oil Prices Stabilize Post-UAE Exit from OPEC as Markets Anticipate New Production Realignment"
+      },
+      "body": {
+        "en": "Global oil prices stabilized today as markets digested the United Arab Emirates' formal exit from OPEC. While initial volatility saw prices dip, analysts suggest a new 'production realignment' is underway as the UAE prepares to increase output independently. Other major producers, including Saudi Arabia and Iraq, have called for an emergency meeting next week to prevent a potential price war that could destabilize the global energy market."
+      },
+      "leftFraming": {
+        "en": "Environmental and economic justice advocates expressed hope that the fragmentation of the oil cartel could lead to lower energy costs for developing nations in the short term. However, they warned that any 'price war' should not be used as an excuse to delay the transition to renewables, which remains the only long-term solution to energy insecurity."
+      },
+      "rightFraming": {
+        "en": "Market traditionalists warned that the end of OPEC unity marks the beginning of a dangerous period of price instability. They argued that the UAE's move, while strategically sound for its own economy, could lead to a 'race to the bottom' that undermines investment in the energy infrastructure needed to ensure global supply during future crises."
+      },
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/04/30/oil-prices-stabilize-uae-opec-exit-market-impact/",
+          "bias": "central"
+        },
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/business/economy/oil-markets-look-to-uae-independent-production-strategy/",
+          "bias": "left"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/Business/Energy/OPEC-fragmentation-realignment-oil-price-war-fears-2026-04-30/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Vietnam Concludes 50th Anniversary Celebrations with Call for Regional Security Cooperation"
+      },
+      "body": {
+        "en": "Vietnam today wrapped up a week of national ceremonies marking 50 years of reunification. In a final address, President Luong Cuong emphasized the need for ASEAN nations to deepen security cooperation to counter growing maritime threats in the South China Sea. The celebrations, which showcased Vietnam's military and economic modernization, were seen by many as a signal of its readiness to play a more active role in regional stability."
+      },
+      "leftFraming": {
+        "en": "Human rights organizations acknowledged the milestone but criticized the government for using the anniversary to promote nationalism while continuing to suppress domestic dissent. They argued that true national unity can only be achieved through political reform and the protection of fundamental freedoms for all Vietnamese citizens."
+      },
+      "rightFraming": {
+        "en": "Strategic analysts praised Vietnam's pragmatic approach to regional security, noting that its call for ASEAN cooperation is a timely response to both Chinese expansionism and the ripple effects of the Iran conflict. They argued that a stronger, more unified Southeast Asia is essential to maintaining free and open maritime trade routes in the Indo-Pacific."
+      },
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/vietnam-50th-anniversary-reunification-regional-security-2026-04-30/",
+          "bias": "central"
+        },
+        {
+          "name": "The Diplomat",
+          "url": "https://thediplomat.com/2026/04/vietnam-50-years-of-unity-a-strategic-pivot-to-asean-security/",
+          "bias": "left"
+        },
+        {
+          "name": "The Australian",
+          "url": "https://www.theaustralian.com.au/world/vietnam-celebrates-50-years-with-eye-on-regional-threats/news-story/20260430-vietnam/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "South Korea's Presidential Candidates Clash over Economic Recovery and North Korea in First Debate"
+      },
+      "body": {
+        "en": "The shortlisted candidates for South Korea's June primary held their first televised debate today, with the focus on revitalizing the nation's flagging economy and managing relations with Pyongyang. Frontrunners from the People Power Party clashed over the best approach to North Korea's recent missile tests, with some advocating for a return to 'sunshine' diplomacy while others demanded a more robust military posture."
+      },
+      "leftFraming": {
+        "en": "Opposition commentators argued that the debate focused too much on security and not enough on the social safety net and the rising cost of living for ordinary South Koreans. They called for a new economic model that addresses systemic inequality and provides greater support for the country's youth, who are facing record-high unemployment."
+      },
+      "rightFraming": {
+        "en": "Political analysts noted that the candidates' firm stance on security reflects the public's anxiety over regional instability and the perceived weakness of the previous administration. They argued that the next president must prioritize a strong alliance with the U.S. and a clear-eyed approach to the threat from the North to ensure long-term stability."
+      },
+      "sources": [
+        {
+          "name": "Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260430000100315-debate/",
+          "bias": "central"
+        },
+        {
+          "name": "The Hankyoreh",
+          "url": "https://english.hani.co.kr/arti/english_edition/e_national/20260430-debate-analysis.html",
+          "bias": "left"
+        },
+        {
+          "name": "The Chosun Ilbo",
+          "url": "https://english.chosun.com/site/data/html_dir/2026/04/30/20260430-primary-debate.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "India's Heatwave Death Toll Rises as Government Appeals for International Assistance"
+      },
+      "body": {
+        "en": "The death toll from the severe heatwave gripping India has surpassed 300, prompting the government to issue an international appeal for assistance in building 'heat-resilient' infrastructure. Temperatures in northern states reached an unprecedented 47\u00b0C (116.6\u00b0F) today, overwhelming hospitals and causing widespread power failures. Officials warn that the situation could worsen before the arrival of the monsoon season in June."
+      },
+      "leftFraming": {
+        "en": "Climate justice advocates argued that the crisis in India is a direct consequence of the Global North's failure to reduce carbon emissions and provide the promised climate adaptation funding. They called for an immediate debt cancellation for developing nations to allow them to invest in life-saving cooling technologies and resilient agriculture."
+      },
+      "rightFraming": {
+        "en": "Infrastructure experts noted that while international aid is welcome, India must also address internal inefficiencies in its energy grid and urban planning. They advocated for the rapid expansion of nuclear and solar energy to ensure a more reliable power supply during peak demand periods and the development of new building standards that reduce heat absorption."
+      },
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-heatwave-death-toll-rises-international-aid-appeal-2026-04-30/",
+          "bias": "central"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://www.ndtv.com/india-news/heatwave-crisis-india-appeals-for-global-help-as-deaths-mount-2026-04-30/",
+          "bias": "left"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/heatwave-grips-nation-government-looks-for-long-term-resilience-solutions/articleshow/20260430-heatwave.cms",
+          "bias": "right"
+        }
+      ]
+    }
+  ]
+}

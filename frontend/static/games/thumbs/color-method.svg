@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#fafafa" rx="16"/>
+  <!-- Big overlapping color circles -->
+  <circle cx="250" cy="140" r="90" fill="#ef4444" opacity="0.7"/>
+  <circle cx="330" cy="140" r="90" fill="#3b82f6" opacity="0.7"/>
+  <circle cx="290" cy="210" r="90" fill="#eab308" opacity="0.7"/>
+  <!-- Crosshair target -->
+  <g transform="translate(480,130)" stroke="#333" stroke-width="2" fill="none">
+    <circle cx="0" cy="0" r="30"/>
+    <circle cx="0" cy="0" r="18"/>
+    <circle cx="0" cy="0" r="6" fill="#333"/>
+    <line x1="-38" y1="0" x2="38" y2="0"/>
+    <line x1="0" y1="-38" x2="0" y2="38"/>
+  </g>
+  <text x="320" y="310" text-anchor="middle" font-family="system-ui,sans-serif" font-size="32" font-weight="800" fill="#333">Color Method</text>
+  <text x="320" y="340" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#888">How good is your eye for color?</text>
+</svg>

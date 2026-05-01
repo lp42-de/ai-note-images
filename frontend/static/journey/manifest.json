@@ -1,0 +1,159 @@
+{
+  "decks": [
+    {
+      "slug": "summer-nostalgia",
+      "title": {
+        "en": "Summer Nostalgia",
+        "ru": "Летняя ностальгия",
+        "es": "Nostalgia de verano",
+        "pt": "Nostalgia de verão",
+        "fr": "Nostalgie d'été",
+        "zh": "夏日余温",
+        "ko": "여름의 잔상",
+        "ja": "夏の面影",
+        "hi": "वो गर्मियों वाला एहसास",
+        "de": "Sommersehnsucht",
+        "sw": "Kumbukumbu za Kiangazi",
+        "am": "የበጋ ናፍቆት",
+        "yo": "Iranti Ìgbà Oru"
+      },
+      "description": {
+        "en": "A parent-daughter journey through misty villages, ocean cliffs, rice paddies, and quiet afternoons — chasing the last warmth of summer.",
+        "zh": "一段父女旅程，穿过云雾缭绕的村庄、海边礁石、稻田小径和宁静的午后——追逐夏天最后的余温。",
+        "ko": "안개 마을, 바다 절벽, 논길, 그리고 고요한 오후를 함께한 부녀 여행 — 여름의 마지막 온기를 쫓아서.",
+        "ja": "霧の村、海の岩場、棚田、静かな午後を巡る親子の旅——夏の最後の温もりを追いかけて。",
+        "hi": "धुंध भरे गांव, समुद्री चट्टानें, धान के खेत और शांत दोपहरें — गर्मियों की आखिरी गर्माहट को समेटती एक पिता-बेटी की यात्रा।",
+        "ru": "Путешествие отца и дочери через туманные деревни, морские скалы, рисовые поля и тихие вечера — за последним теплом лета.",
+        "es": "Un viaje de padre e hija por aldeas entre la niebla, acantilados, arrozales y tardes tranquilas — persiguiendo la última calidez del verano.",
+        "pt": "Uma jornada de pai e filha por vilas envoltas em névoa, penhascos, arrozais e tardes tranquilas — atrás do último calor do verão.",
+        "fr": "Un voyage père-fille à travers des villages brumeux, des falaises, des rizières et des après-midi paisibles — à la poursuite des dernières chaleurs de l'été.",
+        "de": "Eine Vater-Tochter-Reise durch neblige Dörfer, Meeresklippen, Reisfelder und stille Nachmittage — der letzten Sommerwärme hinterher.",
+        "sw": "Safari ya baba na binti kupitia vijiji vya ukungu, miamba ya bahari, mashamba ya mpunga na alasiri tulivu — tukifuatia joto la mwisho la kiangazi.",
+        "am": "በጭጋግ በተሸፈኑ መንደሮች፣ በባህር ገደሎች፣ በሩዝ እርሻዎች እና በጸጥታ ከሰዓት በኋላዎች ውስጥ የአባትና ሴት ልጅ ጉዞ — የበጋውን የመጨረሻ ሙቀት እየፈለጉ።",
+        "yo": "Ìrìnàjò bàbá àti ọmọbìnrin nipasẹ̀ àwọn abúlé kúrukùru, àpáta òkun, oko irẹsì àti ọ̀sán ìdákẹ́rọ́rọ́ — lépa ìgbóná ìkẹyìn ìgbà oru."
+      },
+      "coverImage": "/journey/summer-nostalgia-cover.webp",
+      "publishedAt": "2026-03-08",
+      "slideCount": 9,
+      "languages": [
+        "en",
+        "ru",
+        "es",
+        "pt",
+        "fr",
+        "zh",
+        "ko",
+        "ja",
+        "hi",
+        "de",
+        "sw",
+        "am",
+        "yo"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "amanohashidate-walk",
+      "title": {
+        "en": "Heaven's Bridge in the Rain",
+        "ru": "Небесный мост под дождём",
+        "es": "El puente del cielo bajo la lluvia",
+        "pt": "A ponte do céu na chuva",
+        "ko": "빗속의 하늘다리",
+        "ja": "雨の天橋立",
+        "hi": "बारिश में स्वर्ग का पुल",
+        "fr": "Le pont du ciel sous la pluie",
+        "de": "Himmelsbrücke im Regen",
+        "zh": "雨中的天桥立",
+        "sw": "Daraja la Mbinguni Mvuani",
+        "am": "በዝናብ ውስጥ ያለው የሰማይ ድልድይ",
+        "yo": "Afara Orun Ninu Ojo"
+      },
+      "description": {
+        "en": "A solitary walk across the sandbar the gods forgot to erase",
+        "ru": "Одинокая прогулка по косе, которую боги забыли стереть",
+        "es": "Un paseo solitario por la barra de arena que los dioses olvidaron borrar",
+        "pt": "Uma caminhada solitária pelo banco de areia que os deuses esqueceram de apagar",
+        "ko": "신들이 지우는 것을 잊은 모래톱을 홀로 걷다",
+        "ja": "神々が消し忘れた砂州を、僕はひとりで歩く",
+        "hi": "उस रेतीली पट्टी पर अकेले चलना जिसे देवताओं ने मिटाना भूल गए",
+        "fr": "Une marche solitaire sur le banc de sable que les dieux ont oublié d'effacer",
+        "de": "Ein einsamer Spaziergang über die Sandbank, die die Götter vergaßen zu tilgen",
+        "zh": "独自走过那片神明忘记抹去的沙洲",
+        "sw": "Kutembea peke yangu kwenye ufuo wa mchanga ambao miungu ilisahau kufuta",
+        "am": "አማልክት ሊደመስሱት የረሱትን የአሸዋ ዳርቻ ብቸኛ የእግር ጉዞ",
+        "yo": "Irin-ajo adugbo lori iyanrin ti awon orisa gbagbe lati pa re"
+      },
+      "coverImage": "/journey/amanohashidate-walk-cover.webp",
+      "publishedAt": "2026-04-14",
+      "slideCount": 12,
+      "languages": [
+        "am",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "sw",
+        "yo",
+        "zh"
+      ],
+      "artComplete": true,
+      "requireFamily": true
+    },
+    {
+      "slug": "china-guizhou",
+      "title": {
+        "en": "Fog and Terraces"
+      },
+      "description": {
+        "en": "A journey through Guizhou and Shanghai — karst mountains, Miao villages, and a thousand lights"
+      },
+      "coverImage": "/journey/china-guizhou-cover.webp",
+      "publishedAt": "2026-04-13",
+      "slideCount": 22,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "osaka-journey",
+      "title": {
+        "en": "Green Light, Red Bridge"
+      },
+      "description": {
+        "en": "Awaji Island, Kibune, and the spaces between"
+      },
+      "coverImage": "/journey/osaka-journey-cover.webp",
+      "publishedAt": "2026-04-13",
+      "slideCount": 21,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true,
+      "requireFamily": true
+    },
+    {
+      "slug": "little",
+      "title": {
+        "en": "Little"
+      },
+      "description": {
+        "en": "All the big things"
+      },
+      "coverImage": "/journey/little-cover.webp",
+      "publishedAt": "2026-04-13",
+      "slideCount": 18,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true,
+      "requireFamily": true
+    }
+  ]
+}

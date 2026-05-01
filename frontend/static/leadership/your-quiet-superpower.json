@@ -1,0 +1,273 @@
+{
+  "slug": "your-quiet-superpower",
+  "title": {
+    "en": "Your Quiet Superpower"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Your Quiet Superpower"
+      },
+      "subheading": {
+        "en": "The room doesn't need another loud voice. It needs yours."
+      },
+      "bridge": {
+        "en": "I spent years thinking something was wrong with me because I didn't love the spotlight..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><defs><linearGradient id='qs-bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#fdf8f0'/><stop offset='100%' stop-color='#f5efe3'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#qs-bg)'/><g transform='translate(170,100)'><circle cx='0' cy='0' r='40' fill='none' stroke='#1e3a5f' stroke-width='1.5' opacity='0.2'/><circle cx='0' cy='0' r='25' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='0' cy='-5' r='10' fill='none' stroke='#1e3a5f' stroke-width='2'/><line x1='0' y1='5' x2='0' y2='18' stroke='#1e3a5f' stroke-width='2'/><g fill='#b45309' opacity='0.3'><circle cx='-28' cy='-28' r='2'/><circle cx='28' cy='-28' r='2'/><circle cx='-35' cy='10' r='1.5'/><circle cx='35' cy='10' r='1.5'/><circle cx='0' cy='42' r='2'/></g><path d='M-18,8 Q-30,-5 -20,-20' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.3'/><path d='M18,8 Q30,-5 20,-20' fill='none' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.3'/></g><text x='170' y='195' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>quiet is not empty</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The Introvert Leadership Myth"
+      },
+      "quote": {
+        "en": "There's zero correlation between being the best talker and having the best ideas."
+      },
+      "attribution": {
+        "en": "Susan Cain"
+      },
+      "body": {
+        "en": "Somewhere along the way, we decided that leadership looks like standing on a stage, commanding attention, filling every silence. We made extroversion the default setting for success.\n\nSusan Cain's research in 'Quiet' shattered that myth. She found that introverts make up 30-50% of the population -- and they're overrepresented among top performers in writing, science, leadership, and creative work. The reason? Introverts think before they speak. They observe before they act. They listen before they lead.\n\nThe world doesn't need more noise. It needs more people who think deeply, prepare thoroughly, and speak when they have something worth saying. That might be you."
+      },
+      "bridge": {
+        "en": "And if you need proof, look at who's already leading quietly..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><rect x='-90' y='-25' width='80' height='55' rx='8' fill='#1e3a5f' opacity='0.08'/><text x='-50' y='-5' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>myth</text><text x='-50' y='10' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>loud = leader</text><rect x='10' y='-25' width='80' height='55' rx='8' fill='#b45309' opacity='0.15'/><text x='50' y='-5' text-anchor='middle' font-size='9' fill='#b45309' font-family='Georgia' font-weight='bold'>reality</text><text x='50' y='10' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>depth = impact</text><text x='50' y='22' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>30-50% introverts</text></g><text x='170' y='175' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>think deeply, speak when it matters</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Quiet Leaders Who Changed the World"
+      },
+      "quote": {
+        "en": "In a gentle way, you can shake the world."
+      },
+      "attribution": {
+        "en": "Mahatma Gandhi"
+      },
+      "body": {
+        "en": "Rosa Parks didn't give a roaring speech on the bus. She simply refused to move. That quiet act of defiance changed a nation.\n\nEleanor Roosevelt was painfully shy as a child. She became one of the most influential first ladies in history -- not through speeches, but through writing, one-on-one conversations, and relentless advocacy behind the scenes.\n\nBill Gates, Warren Buffett, J.K. Rowling -- all self-described introverts. They didn't lead by dominating rooms. They led by thinking harder, preparing deeper, and building things that spoke for themselves.\n\nQuiet leadership isn't a consolation prize. It's a different kind of power. And the world is full of evidence that it works."
+      },
+      "bridge": {
+        "en": "So what is the introvert's actual superpower? It starts with listening..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='-55' cy='0' r='18' fill='#1e3a5f' opacity='0.08'/><text x='-55' y='4' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>Rosa</text><text x='-55' y='12' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>Parks</text><circle cx='0' cy='0' r='18' fill='#b45309' opacity='0.12'/><text x='0' y='4' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.7'>Eleanor</text><text x='0' y='12' text-anchor='middle' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.5'>Roosevelt</text><circle cx='55' cy='0' r='18' fill='#1e3a5f' opacity='0.08'/><text x='55' y='4' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>Bill</text><text x='55' y='12' text-anchor='middle' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.4'>Gates</text><line x1='-37' y1='0' x2='-18' y2='0' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.3'/><line x1='18' y1='0' x2='37' y2='0' stroke='#b45309' stroke-width='1' stroke-dasharray='3,3' opacity='0.3'/></g><text x='170' y='165' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>quiet action, lasting impact</text></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Listening Is a Superpower"
+      },
+      "quote": {
+        "en": "Most people do not listen with the intent to understand; they listen with the intent to reply."
+      },
+      "attribution": {
+        "en": "Stephen Covey"
+      },
+      "body": {
+        "en": "In a world where everyone is fighting to talk, the person who actually listens has a massive advantage.\n\nWhen you listen -- really listen -- you pick up things others miss. The unspoken tension between two teammates. The idea that someone started but didn't finish. The real concern hiding behind a polite objection.\n\nIntroverts are natural listeners because they're already comfortable in silence. They don't feel the need to fill every pause. And here's the leadership secret: the person who understands the room best is the person who controls it. Not through volume, but through insight. When you finally do speak, people lean in -- because they know you've been paying attention."
+      },
+      "bridge": {
+        "en": "Listening is one edge. But there's another that introverts own completely..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='40' fill='none' stroke='#1e3a5f' stroke-width='1' opacity='0.2'/><circle cx='0' cy='-5' r='10' fill='none' stroke='#b45309' stroke-width='2'/><path d='M-14,-8 Q-20,-5 -18,2' fill='none' stroke='#b45309' stroke-width='1.5' opacity='0.5'/><path d='M14,-8 Q20,-5 18,2' fill='none' stroke='#b45309' stroke-width='1.5' opacity='0.5'/><g opacity='0.3'><path d='M-40,20 Q-20,5 -15,0' fill='none' stroke='#1e3a5f' stroke-width='1' stroke-dasharray='3,3'/><path d='M40,20 Q20,5 15,0' fill='none' stroke='#1e3a5f' stroke-width='1' stroke-dasharray='3,3'/><path d='M-35,-30 Q-15,-15 -10,-8' fill='none' stroke='#1e3a5f' stroke-width='1' stroke-dasharray='3,3'/><path d='M35,-30 Q15,-15 10,-8' fill='none' stroke='#1e3a5f' stroke-width='1' stroke-dasharray='3,3'/><path d='M0,40 Q0,20 0,10' fill='none' stroke='#1e3a5f' stroke-width='1' stroke-dasharray='3,3'/></g></g><text x='170' y='175' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>listen first, lead after</text></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Preparation Beats Improvisation"
+      },
+      "quote": {
+        "en": "Give me six hours to chop down a tree and I will spend the first four sharpening the axe."
+      },
+      "attribution": {
+        "en": "Abraham Lincoln"
+      },
+      "body": {
+        "en": "Extroverts often think on their feet. Introverts think before their feet hit the ground. Both work -- but preparation gives you an edge that improvisation can't match.\n\nWhen you walk into a meeting having already thought through the agenda, anticipated objections, and drafted your key points, you're operating at a different level. You're not reacting. You're steering.\n\nThis is why introverts often dominate in debates, essays, and strategy sessions. The work happens before the room fills up. And the person who did the most thinking before the meeting often has the most influence during it. Preparation isn't a crutch. It's a weapon. Use it."
+      },
+      "bridge": {
+        "en": "Preparation shines in big groups. But introverts have another secret weapon..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><rect x='-100' y='-25' width='90' height='55' rx='8' fill='#1e3a5f' opacity='0.08'/><text x='-55' y='-5' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>improvise</text><text x='-55' y='10' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.3'>think on feet</text><text x='-55' y='22' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.3'>react</text><rect x='10' y='-25' width='90' height='55' rx='8' fill='#b45309' opacity='0.15'/><text x='55' y='-5' text-anchor='middle' font-size='9' fill='#b45309' font-family='Georgia' font-weight='bold'>prepare</text><text x='55' y='10' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>think before</text><text x='55' y='22' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.5'>steer</text></g><text x='170' y='175' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>the work before the room is the real work</text></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The One-on-One Advantage"
+      },
+      "quote": {
+        "en": "The deepest connections happen in the quietest conversations."
+      },
+      "attribution": {
+        "en": "leadership wisdom"
+      },
+      "body": {
+        "en": "Extroverts thrive in groups. Introverts thrive in depth. And depth is where real influence lives.\n\nThink about it: the friendships that shaped you weren't built in crowds. They were built in long conversations, late nights, one-on-one walks where you actually said what you meant.\n\nIntroverts naturally gravitate toward deeper, smaller connections. That's not a weakness -- it's a leadership style. The best mentors meet with people individually. The best managers check in one-on-one. The best networkers don't work the room -- they find one person and have a real conversation. One genuine connection is worth fifty surface-level handshakes."
+      },
+      "bridge": {
+        "en": "And there's another channel where introverts dominate..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='-20' cy='0' r='12' fill='none' stroke='#b45309' stroke-width='2'/><circle cx='20' cy='0' r='12' fill='none' stroke='#b45309' stroke-width='2'/><path d='M-8,0 Q0,-8 8,0' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='3,3' opacity='0.5'/><path d='M-8,0 Q0,8 8,0' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='3,3' opacity='0.5'/><g opacity='0.2'><circle cx='-60' cy='-25' r='6' fill='#1e3a5f'/><circle cx='-50' cy='25' r='6' fill='#1e3a5f'/><circle cx='60' cy='-25' r='6' fill='#1e3a5f'/><circle cx='50' cy='25' r='6' fill='#1e3a5f'/><circle cx='-70' cy='5' r='5' fill='#1e3a5f'/><circle cx='70' cy='5' r='5' fill='#1e3a5f'/></g></g><text x='170' y='170' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>depth over breadth</text></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Your Writing Voice"
+      },
+      "quote": {
+        "en": "Writing is the painting of the voice."
+      },
+      "attribution": {
+        "en": "Voltaire"
+      },
+      "body": {
+        "en": "Many introverts struggle to speak up in real-time but write with stunning clarity. If that's you, lean into it. Writing is a leadership superpower that most people underestimate.\n\nThe follow-up email that captures what the meeting decided? That's power. The group chat message that reframes the whole conversation? That's influence. The essay that changes someone's mind? That's leadership in print.\n\nYou don't need to be the loudest voice in the room if you're the clearest voice in the thread. Some of history's most influential leaders led through writing -- letters, speeches drafted in solitude, memos that shifted organizations. Your writing voice is your speaking voice on your best day, with time to think."
+      },
+      "bridge": {
+        "en": "But all this thinking and writing takes energy. Let's talk about managing it..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><rect x='-50' y='-30' width='100' height='65' rx='8' fill='#1e3a5f' opacity='0.05'/><line x1='-35' y1='-15' x2='35' y2='-15' stroke='#1e3a5f' stroke-width='0.8' opacity='0.2'/><line x1='-35' y1='-3' x2='35' y2='-3' stroke='#1e3a5f' stroke-width='0.8' opacity='0.2'/><line x1='-35' y1='9' x2='25' y2='9' stroke='#b45309' stroke-width='1.2' opacity='0.4'/><line x1='-35' y1='21' x2='30' y2='21' stroke='#1e3a5f' stroke-width='0.8' opacity='0.2'/><path d='M40,-5 L48,-20 L50,10 Z' fill='#b45309' opacity='0.3'/><line x1='48' y1='-20' x2='55' y2='-30' stroke='#b45309' stroke-width='1.5' opacity='0.4'/></g><text x='170' y='175' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>your clearest voice is your written one</text></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Energy Management"
+      },
+      "quote": {
+        "en": "Solitude matters, and for some people it is the air that they breathe."
+      },
+      "attribution": {
+        "en": "Susan Cain"
+      },
+      "body": {
+        "en": "Extroverts recharge around people. Introverts recharge alone. This isn't a flaw -- it's biology. And managing your energy is one of the smartest leadership moves you can make.\n\nIf you know you have a big presentation on Thursday, protect your Wednesday evening. Don't stack three social events before a morning meeting. Give yourself ten minutes of quiet before a group session.\n\nThe goal isn't to avoid people. It's to show up as your best self when it counts. Olympic athletes don't train 24/7 -- they rest strategically. Your quiet time isn't laziness. It's preparation. The leaders who burn brightest are the ones who know when to dim the lights and recharge."
+      },
+      "bridge": {
+        "en": "Your observation skills have been recharging too. Let's put them to work..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Before Big Events"
+          },
+          "body": {
+            "en": "Protect your energy the day before. Cancel unnecessary plans. Go to bed early. Arrive rested and sharp, not drained and anxious."
+          }
+        },
+        {
+          "title": {
+            "en": "Between Meetings"
+          },
+          "body": {
+            "en": "Take 10 minutes alone between sessions. Walk, breathe, sit quietly. This small reset prevents the drain that makes introverts shut down."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><rect x='-80' y='-25' width='160' height='15' rx='7' fill='#1e3a5f' opacity='0.1'/><rect x='-80' y='-25' width='100' height='15' rx='7' fill='#b45309' opacity='0.3'/><text x='-75' y='-15' font-size='6' fill='#fdf8f0' font-family='Georgia'>energy level</text><rect x='-80' y='0' width='160' height='15' rx='7' fill='#1e3a5f' opacity='0.1'/><rect x='-80' y='0' width='40' height='15' rx='7' fill='#b45309' opacity='0.15'/><text x='-75' y='10' font-size='6' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>after 3 meetings</text><rect x='-80' y='25' width='160' height='15' rx='7' fill='#1e3a5f' opacity='0.1'/><rect x='-80' y='25' width='120' height='15' rx='7' fill='#b45309' opacity='0.4'/><text x='-75' y='35' font-size='6' fill='#fdf8f0' font-family='Georgia'>after recharge</text></g><text x='170' y='170' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>rest is strategy, not weakness</text></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The Introvert's Meeting Toolkit"
+      },
+      "quote": {
+        "en": "Speak only if it improves upon the silence."
+      },
+      "attribution": {
+        "en": "Mahatma Gandhi"
+      },
+      "body": {
+        "en": "Meetings can feel like an extrovert's playground. But with the right toolkit, introverts can own them.\n\nPrepare one strong point. You don't need to talk ten times. You need one observation that makes everyone pause and think. Quality over quantity.\n\nSpeak early. The longer you wait, the harder it gets. Say something in the first five minutes -- even 'I agree with that point' -- and the pressure drops.\n\nUse the chat or follow-up. If speaking up feels impossible in the moment, send your thought immediately after in writing. 'I wanted to add to what we discussed...' Your idea still lands.\n\nAsk questions. 'What if we looked at it this way?' is quieter than a declaration but just as powerful. Questions steer conversations without needing a megaphone."
+      },
+      "bridge": {
+        "en": "You have the tools. Now let me leave you with the most important part..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Prepare One Point"
+          },
+          "body": {
+            "en": "Before the meeting, write down one observation or idea. Deliver it clearly. One great point beats ten filler comments."
+          }
+        },
+        {
+          "title": {
+            "en": "Speak Early"
+          },
+          "body": {
+            "en": "Say something in the first five minutes. Even agreement. Once your voice is in the room, the second comment feels natural."
+          }
+        },
+        {
+          "title": {
+            "en": "Follow Up in Writing"
+          },
+          "body": {
+            "en": "Send your thoughts after the meeting. 'I wanted to add...' Your written voice carries the same weight as a spoken one."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,55)'><rect x='-100' y='0' width='200' height='110' rx='10' fill='#1e3a5f' opacity='0.05'/><rect x='-90' y='10' width='180' height='22' rx='5' fill='#b45309' opacity='0.12'/><text x='-80' y='25' font-size='7' fill='#b45309' font-family='Georgia'>1. Prepare one strong point</text><rect x='-90' y='37' width='180' height='22' rx='5' fill='#1e3a5f' opacity='0.08'/><text x='-80' y='52' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.7'>2. Speak in the first 5 minutes</text><rect x='-90' y='64' width='180' height='22' rx='5' fill='#b45309' opacity='0.12'/><text x='-80' y='79' font-size='7' fill='#b45309' font-family='Georgia'>3. Follow up in writing</text><rect x='-90' y='91' width='180' height='15' rx='5' fill='#1e3a5f' opacity='0.05'/><text x='-80' y='103' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>4. Ask questions to steer</text></g></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Your Quiet Is Your Power"
+      },
+      "quote": {
+        "en": "Don't think of introversion as something that needs to be cured."
+      },
+      "attribution": {
+        "en": "Susan Cain"
+      },
+      "body": {
+        "en": "You are not broken. You are not 'too quiet.' You are not missing the leadership gene. You have a different kind of power, and the world desperately needs it.\n\nYou listen when others broadcast. You prepare when others wing it. You connect deeply when others connect widely. You write with clarity when others stumble through speeches. You observe what everyone else misses.\n\nThat's not a limitation. That's a superpower. And the sooner you stop apologizing for it and start leveraging it, the sooner people will see what you've always known: the quiet ones are paying attention. And the ones paying attention are the ones who lead.\n\nThis week's challenge: use one introvert strength intentionally. Prepare one brilliant point for a meeting. Send one follow-up email that captures the whole discussion. Have one deep one-on-one conversation. Lead quietly. Lead powerfully. Lead like you."
+      },
+      "bridge": {
+        "en": "The room has been waiting for your voice. Not louder. Just yours."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "This Week's Challenge"
+          },
+          "body": {
+            "en": "Pick one introvert strength: listening, preparing, writing, or connecting one-on-one. Use it intentionally this week. Notice the impact."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Strengths Inventory"
+          },
+          "body": {
+            "en": "List three moments when your quiet approach gave you an advantage. A conversation you understood better. A problem you solved through thinking. That's your evidence."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Identity"
+          },
+          "body": {
+            "en": "My quiet is my power. I listen when others talk. I prepare when others improvise. I don't need to be louder. I need to be me."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='55' fill='none' stroke='#b45309' stroke-width='2' opacity='0.25'/><circle cx='0' cy='0' r='40' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='0' cy='0' r='22' fill='#b45309' opacity='0.12'/><circle cx='0' cy='-5' r='8' fill='none' stroke='#1e3a5f' stroke-width='2'/><line x1='0' y1='3' x2='0' y2='14' stroke='#1e3a5f' stroke-width='2'/><path d='M-10,8 Q-18,0 -15,-8' fill='none' stroke='#1e3a5f' stroke-width='1.2' opacity='0.5'/><path d='M10,8 Q18,0 15,-8' fill='none' stroke='#1e3a5f' stroke-width='1.2' opacity='0.5'/><g fill='#b45309' opacity='0.35'><circle cx='0' cy='-58' r='2.5'/><circle cx='40' cy='-40' r='2'/><circle cx='-40' cy='-40' r='2'/><circle cx='55' cy='5' r='2'/><circle cx='-55' cy='5' r='2'/><circle cx='40' cy='40' r='2'/><circle cx='-40' cy='40' r='2'/><circle cx='0' cy='58' r='2.5'/></g></g><text x='170' y='195' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>your quiet is your power</text></svg>"
+    }
+  ]
+}

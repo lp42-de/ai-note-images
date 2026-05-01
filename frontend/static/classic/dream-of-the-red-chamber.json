@@ -1,0 +1,843 @@
+{
+  "slug": "dream-of-the-red-chamber",
+  "title": {
+    "en": "Dream of the Red Chamber",
+    "zh": "红楼梦",
+    "es": "Sueno en el Pabellon Rojo"
+  },
+  "author": "Cao Xueqin",
+  "coverImage": "/classic/dream-of-the-red-chamber/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Stone and the Flower",
+        "zh": "石头与绛珠草",
+        "es": "La piedra y la flor"
+      },
+      "coverImage": "/classic/dream-of-the-red-chamber/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so this story starts in HEAVEN. There's a goddess named Nuwa who's repairing the sky with magical stones, and she has one stone left over. Just one. And this stone is alive and sentient and absolutely devastated that it wasn't chosen. It sits there on a cliff for centuries, feeling rejected.",
+            "zh": "这个故事的开头直接在天上。女娲娘娘炼石补天，炼了好多石头，结果剩了一块没用上。就一块。而且这块石头是有灵性的，它知道自己被剩下了，在悬崖上待了几千年，心里超级不是滋味。",
+            "es": "Esta historia empieza en el CIELO. Hay una diosa llamada Nuwa que esta reparando el cielo con piedras magicas, y le sobra una. Solo una. Y esta piedra esta viva, tiene conciencia, y esta absolutamente destrozada porque no fue elegida. Se queda ahi en un acantilado durante siglos, sintiendose rechazada."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s2.webp",
+          "text": {
+            "en": "A monk and a Taoist priest take pity on this sad little stone. They shrink it down into a beautiful jade pendant and send it to the human world to experience life. Because apparently the best cure for cosmic rejection is... being born into a ridiculously wealthy family? Sure, why not.",
+            "zh": "一僧一道看这块石头太可怜了，就把它变小成了一块通灵宝玉，送到人间去历劫。因为治愈宇宙级别的被嫌弃，最好的方式就是……投胎到一个超级有钱的家族？好吧行叭。",
+            "es": "Un monje y un sacerdote taoista se apiadan de esta piedrita triste. La encogen hasta convertirla en un hermoso colgante de jade y la envian al mundo humano para experimentar la vida. Porque aparentemente la mejor cura para el rechazo cosmico es... nacer en una familia ridiculamente rica. Claro, por que no."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s3.webp",
+          "text": {
+            "en": "But wait, there's ANOTHER origin story happening at the same time. In heaven there's this celestial attendant who waters a crimson pearl flower every day. The flower absorbs his care and transforms into a fairy. She owes him a debt of tears — literally tears — and she vows to repay him with a lifetime of crying.",
+            "zh": "等等，还有另一条前世线！天上有个神瑛侍者，每天用甘露浇灌一棵绛珠仙草。这棵草吸收了他的滋养，修炼成了仙子。她欠他的恩情要用眼泪来还——真的是眼泪——她发誓要用一辈子的泪水来报答他。",
+            "es": "Pero espera, hay OTRA historia de origen al mismo tiempo. En el cielo hay un asistente celestial que riega una flor de perla carmesi todos los dias. La flor absorbe su cuidado y se transforma en un hada. Ella le debe una deuda de lagrimas — literalmente lagrimas — y jura pagarle con toda una vida de llanto."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s4.webp",
+          "text": {
+            "en": "The stone becomes a boy named Jia Baoyu — born with a jade pendant literally IN HIS MOUTH. His family freaks out. They think he's blessed. He grows up in the Jia family mansion, one of the four most powerful clans in the capital. Everyone expects greatness from him.",
+            "zh": "那块石头投胎成了一个叫贾宝玉的男孩——出生的时候嘴里含着一块玉。全家都震惊了，觉得他是天选之子。他在贾府长大，贾家是京城四大家族之一。所有人都觉得他以后必成大器。",
+            "es": "La piedra se convierte en un chico llamado Jia Baoyu — que nace con un colgante de jade literalmente EN LA BOCA. Su familia enloquece. Creen que es un bendecido. Crece en la mansion de la familia Jia, uno de los cuatro clanes mas poderosos de la capital. Todos esperan grandeza de el."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s5.webp",
+          "text": {
+            "en": "And the crimson pearl flower? She becomes Lin Daiyu — a frail, brilliant, impossibly sensitive girl. She's destined to cry for Baoyu. Not metaphorically. She will literally spend her entire life weeping because of him. This is not a spoiler. This is the PREMISE.",
+            "zh": "那棵绛珠仙草呢？她变成了林黛玉——一个体弱多病、才华横溢、敏感到极致的女孩。她命中注定要为宝玉流泪。不是比喻。她真的会用一辈子为他哭。这不是剧透，这是设定。",
+            "es": "Y la flor de perla carmesi? Se convierte en Lin Daiyu — una chica fragil, brillante, imposiblemente sensible. Esta destinada a llorar por Baoyu. No metaforicamente. Literalmente pasara toda su vida llorando por el. Esto no es spoiler. Esta es la PREMISA."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s6.webp",
+          "text": {
+            "en": "Baoyu visits the Land of Illusion in a dream, where a fairy shows him a register of the Twelve Beauties of Jinling — the most important women in his life. Their fates are written in riddle-poems. Every single one ends in tragedy. He's literally reading the spoilers and doesn't even realize it.",
+            "zh": "宝玉在梦里去了太虚幻境，一个仙子给他看了金陵十二钗的簿册——就是他生命中最重要的那些女子。她们的命运用判词写好了。每一个的结局都是悲剧。他在看自己人生的剧透，自己还不知道。",
+            "es": "Baoyu visita la Tierra de la Ilusion en un sueno, donde un hada le muestra un registro de las Doce Bellezas de Jinling — las mujeres mas importantes de su vida. Sus destinos estan escritos en poemas-acertijo. Cada uno termina en tragedia. Literalmente esta leyendo los spoilers y ni se da cuenta."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s7.webp",
+          "text": {
+            "en": "The fairy tries to wake him up to the emptiness of desire, the illusion of worldly attachments. Does it work? Absolutely not. Baoyu wakes up and immediately goes back to being a lovesick, poetry-writing, flower-collecting dreamer. The universe literally told him everything is temporary and he said 'cool, anyway —'",
+            "zh": "仙子想点醒他，让他看透情欲和红尘。有用吗？完全没用。宝玉醒过来继续多情、写诗、收集花瓣、做他的白日梦。宇宙都告诉他一切都是虚幻了，他说'哦好的，那我继续——'",
+            "es": "El hada intenta despertarlo a la vacuidad del deseo, la ilusion de los apegos mundanos. Funciona? Absolutamente no. Baoyu se despierta e inmediatamente vuelve a ser un sonador enamoradizo que escribe poesia y colecciona flores. El universo literalmente le dijo que todo es temporal y el dijo 'que bien, bueno —'"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s8.webp",
+          "text": {
+            "en": "The Jia family is one of four great clans — the Jia, Wang, Xue, and Shi families — all intermarried and politically entangled. Together they basically run the capital. It's like four Mafia families who go to the same dinner parties. And the whole novel takes place inside this web of wealth and obligation.",
+            "zh": "贾家是四大家族之一——贾、王、薛、史，互相联姻，政治上盘根错节。他们基本控制了整个京城。就像四个黑手党家族一起吃饭的感觉。整本小说就发生在这个由财富和人情编织的大网里。",
+            "es": "La familia Jia es uno de los cuatro grandes clanes — los Jia, Wang, Xue y Shi — todos entrelazados por matrimonio y enredados politicamente. Juntos basicamente dirigen la capital. Es como cuatro familias de la mafia que van a las mismas cenas. Y toda la novela transcurre dentro de esta red de riqueza y obligacion."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s9.webp",
+          "text": {
+            "en": "The opening poem says it all: 'Truth becomes fiction when the fiction's true; real becomes not-real where the unreal's real.' This novel messes with reality on PURPOSE. Is the jade real? Is the love real? Is ANY of this real? Cao Xueqin wants you uncomfortable with how much fiction feels like truth.",
+            "zh": "开篇诗说得明明白白：'假作真时真亦假，无为有处有还无。'这本小说故意在模糊现实。玉是真的吗？爱是真的吗？这一切是真的吗？曹雪芹就是要让你不安——因为虚构的东西怎么能这么像真的？",
+            "es": "El poema de apertura lo dice todo: 'La verdad se vuelve ficcion cuando la ficcion es verdadera; lo real se vuelve irreal donde lo irreal es real.' Esta novela juega con la realidad A PROPOSITO. Es real el jade? Es real el amor? Es ALGO de esto real? Cao Xueqin quiere que te incomode lo mucho que la ficcion se siente como verdad."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch1-s10.webp",
+          "text": {
+            "en": "Here's what makes this story different from every other classic: it knows from the very first page that everything beautiful will be destroyed. The entire novel is a love letter to things that don't last. And somehow that makes every moment inside it feel more precious, not less.",
+            "zh": "这个故事跟所有其他名著不一样的地方在于：从第一页开始它就知道所有美好的东西都会被毁掉。整本小说就是写给那些留不住的东西的情书。但奇怪的是，这反而让书里的每一刻都更加珍贵。",
+            "es": "Esto es lo que hace esta historia diferente de todos los otros clasicos: desde la primera pagina sabe que todo lo hermoso sera destruido. Toda la novela es una carta de amor a las cosas que no duran. Y de alguna manera eso hace que cada momento dentro de ella se sienta mas precioso, no menos."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Daiyu Arrives",
+        "zh": "黛玉进贾府",
+        "es": "Daiyu llega"
+      },
+      "coverImage": "/classic/dream-of-the-red-chamber/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s1.webp",
+          "text": {
+            "en": "Lin Daiyu's mother dies, and her father sends her to live with her grandmother at the Jia mansion. She's maybe six or seven years old. She shows up at this insanely grand estate — hundreds of servants, buildings everywhere — and she's just this tiny orphan trying not to say the wrong thing.",
+            "zh": "林黛玉的妈妈去世了，她爸把她送到外婆家贾府住。她大概六七岁。她来到这个超级豪华的大宅院——几百个仆人、到处都是楼阁——她就是一个小小的孤女，小心翼翼地生怕说错话。",
+            "es": "La mama de Lin Daiyu muere, y su padre la envia a vivir con su abuela a la mansion Jia. Tiene como seis o siete anos. Llega a esta propiedad increiblemente lujosa — cientos de sirvientes, edificios por todas partes — y ella es solo esta pequena huerfana tratando de no decir nada incorrecto."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s2.webp",
+          "text": {
+            "en": "Grandmother Jia bursts into tears the moment she sees Daiyu because she looks exactly like her dead daughter. She hugs her and won't let go. Everyone is crying. It's the most dramatic family reunion you can imagine. Daiyu immediately becomes grandma's favorite — which is going to cause problems.",
+            "zh": "贾母一看到黛玉就哭了，因为她长得太像她去世的女儿了。她抱着黛玉不撒手。所有人都在哭。这是你能想象的最戏剧化的家庭团聚。黛玉马上成了外婆的心头肉——这以后会惹出不少事。",
+            "es": "La abuela Jia rompe en lagrimas en el momento que ve a Daiyu porque se parece exactamente a su hija muerta. La abraza y no la suelta. Todos estan llorando. Es la reunion familiar mas dramatica que puedas imaginar. Daiyu inmediatamente se convierte en la favorita de la abuela — lo que va a causar problemas."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s3.webp",
+          "text": {
+            "en": "Then she meets Baoyu. And you know that feeling when you see someone and you just KNOW? Like your soul recognizes them? That's exactly what happens. Baoyu stares at her and says, 'I feel like I've met her before.' He literally has. In heaven. But he doesn't remember.",
+            "zh": "然后她见到了宝玉。你知道那种一见到一个人就感觉认识的感觉吗？像是灵魂深处的认同？就是这种。宝玉看着她说：'这个妹妹我见过的。'他确实见过。在天上。但他不记得了。",
+            "es": "Entonces conoce a Baoyu. Y sabes esa sensacion cuando ves a alguien y simplemente lo SABES? Como si tu alma los reconociera? Eso es exactamente lo que pasa. Baoyu la mira fijamente y dice: 'Siento que la he visto antes.' Literalmente si la vio. En el cielo. Pero no lo recuerda."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s4.webp",
+          "text": {
+            "en": "Baoyu asks if she has jade. She says no. He IMMEDIATELY throws his jade pendant on the ground and starts crying, saying if she doesn't have one, his must be fake too. His whole family panics. This boy just yeeted a divine artifact because a girl he met five minutes ago doesn't have one.",
+            "zh": "宝玉问她有没有玉。她说没有。他立刻把自己的通灵宝玉摔在地上，哭着说如果她没有，那他的也是假的。全家人都慌了。这个男孩认识了一个女孩五分钟就把天赐的宝玉给摔了。",
+            "es": "Baoyu le pregunta si tiene jade. Ella dice que no. El INMEDIATAMENTE tira su colgante de jade al suelo y empieza a llorar, diciendo que si ella no tiene uno, el suyo debe ser falso tambien. Toda su familia entra en panico. Este chico acaba de lanzar un artefacto divino porque una chica que conocio hace cinco minutos no tiene uno."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s5.webp",
+          "text": {
+            "en": "Daiyu is mortified. She blames herself — she didn't mean to cause a scene. She lies awake that night crying quietly. This is going to become a pattern. Daiyu cries a LOT. But here's the thing — every tear is earned. She feels things so deeply it's almost unbearable to watch.",
+            "zh": "黛玉超级尴尬。她怪自己——她不是故意惹事的。那天晚上她躺在床上偷偷哭。这以后会成为一个固定模式。黛玉真的很爱哭。但关键是——她的每一滴泪都是真情实感。她感受事物太深了，看着都让人心疼。",
+            "es": "Daiyu esta mortificada. Se culpa a si misma — no queria causar una escena. Se queda despierta esa noche llorando en silencio. Esto se va a convertir en un patron. Daiyu llora MUCHO. Pero aqui esta la cosa — cada lagrima es ganada. Siente las cosas tan profundamente que es casi insoportable de ver."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s6.webp",
+          "text": {
+            "en": "The Jia mansion is a WORLD. There's the elder generation running things, aunts scheming for power, cousins everywhere, and an army of maids and servants with their own dramas. Wang Xifeng — Baoyu's cousin-in-law — runs the household like a CEO. She's glamorous, ruthless, and terrifyingly smart.",
+            "zh": "贾府就是一个小世界。老一辈在掌权，各种姑妈在暗中争斗，到处都是表哥表姐，还有一大群丫鬟和仆人各有各的drama。王熙凤——宝玉的嫂子——管家管得像CEO一样。她光鲜亮丽、心狠手辣、聪明得让人害怕。",
+            "es": "La mansion Jia es un MUNDO. Esta la generacion mayor dirigiendo todo, tias conspirando por poder, primos por todas partes, y un ejercito de criadas y sirvientes con sus propios dramas. Wang Xifeng — la prima politica de Baoyu — dirige la casa como una CEO. Es glamorosa, despiadada e increiblemente inteligente."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s7.webp",
+          "text": {
+            "en": "Daiyu doesn't fit in and she knows it. She's an outsider living on charity, no matter how much grandma loves her. She's too proud to complain and too sensitive not to notice every small slight. She writes poetry to cope. Her poems are heartbreakingly beautiful.",
+            "zh": "黛玉格格不入，她自己知道。不管外婆多疼她，她都是寄人篱下的外人。她太骄傲了不会去抱怨，又太敏感了不会忽略任何一个小冷眼。她写诗来排解。她的诗美得让人心碎。",
+            "es": "Daiyu no encaja y lo sabe. Es una forastera viviendo de caridad, sin importar cuanto la ame la abuela. Es demasiado orgullosa para quejarse y demasiado sensible para no notar cada pequeno desprecio. Escribe poesia para sobrellevarlo. Sus poemas son desgarradoramente hermosos."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s8.webp",
+          "text": {
+            "en": "Baoyu and Daiyu spend every day together. They read the same books, argue about poetry, sulk at each other, make up, and do it all again. It's the most authentic depiction of falling in love as a teenager ever written. They never say 'I love you.' They don't need to.",
+            "zh": "宝玉和黛玉每天都在一起。看一样的书，为诗词争论，互相生闷气，又和好，然后再来一遍。这是文学史上最真实的青春恋爱描写。他们从来没说过'我爱你'。不需要。",
+            "es": "Baoyu y Daiyu pasan cada dia juntos. Leen los mismos libros, discuten sobre poesia, se enojan mutuamente, se reconcilian, y lo hacen todo de nuevo. Es la representacion mas autentica de enamorarse siendo adolescente jamas escrita. Nunca dicen 'te amo.' No necesitan hacerlo."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s9.webp",
+          "text": {
+            "en": "But even in these early days, there's a shadow. Baoyu is the family's golden boy — he's supposed to study for the imperial exams, pursue a career, bring honor to the clan. He couldn't care less. He'd rather hang out with the girls in the garden. And that rebellion? It's going to cost him everything.",
+            "zh": "但即使在这些早期的日子里，也有阴影。宝玉是家里的金凤凰——他应该读书考科举、光宗耀祖。但他完全不在意。他宁可跟姐姐妹妹们在花园里玩。这种叛逆？以后会让他付出一切代价。",
+            "es": "Pero incluso en estos primeros dias, hay una sombra. Baoyu es el chico dorado de la familia — se supone que debe estudiar para los examenes imperiales, seguir una carrera, traer honor al clan. A el no le importa nada. Prefiere pasar el rato con las chicas en el jardin. Y esa rebeldia? Le va a costar todo."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch2-s10.webp",
+          "text": {
+            "en": "What gets me is that Cao Xueqin wrote all of this from memory. He grew up in a wealthy family that lost everything. This entire novel is him trying to preserve a world that no longer exists. Every detail — every meal, every hairpin, every conversation — is an act of remembering.",
+            "zh": "最让我感慨的是，曹雪芹写这些全凭记忆。他自己就是在一个由盛转衰的大家族里长大的。整本小说就是他试图保存一个已经不存在的世界。每一个细节——每一顿饭、每一支簪子、每一段对话——都是一种铭记。",
+            "es": "Lo que me conmueve es que Cao Xueqin escribio todo esto de memoria. Crecio en una familia adinerada que lo perdio todo. Toda esta novela es el tratando de preservar un mundo que ya no existe. Cada detalle — cada comida, cada pasador de pelo, cada conversacion — es un acto de recordar."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Twelve Beauties",
+        "zh": "金陵十二钗",
+        "es": "Las Doce Bellezas"
+      },
+      "coverImage": "/classic/dream-of-the-red-chamber/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s1.webp",
+          "text": {
+            "en": "Can we talk about the women in this book? Because the Twelve Beauties of Jinling are not background characters. They're the POINT. Cao Xueqin said the entire novel was written to honor the remarkable women he knew. In 18th-century China, a man wrote a novel saying women are better than men. Revolutionary.",
+            "zh": "我们来聊聊这本书里的女性角色吧。金陵十二钗不是配角。她们才是重点。曹雪芹说整本小说就是为了纪念他认识的那些优秀女性。在18世纪的中国，一个男人写了一本小说说女人比男人好。这是真的很超前。",
+            "es": "Podemos hablar de las mujeres en este libro? Porque las Doce Bellezas de Jinling no son personajes de fondo. Son EL PUNTO. Cao Xueqin dijo que toda la novela fue escrita para honrar a las mujeres extraordinarias que conocio. En la China del siglo XVIII, un hombre escribio una novela diciendo que las mujeres son mejores que los hombres. Revolucionario."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s2.webp",
+          "text": {
+            "en": "There's Xue Baochai — Daiyu's rival, but calling her a rival feels wrong. She's warm, practical, graceful, and genuinely kind. She wears a golden locket with an inscription that perfectly matches Baoyu's jade. The 'Gold and Jade' match. Everyone says they're meant to be together.",
+            "zh": "先说薛宝钗——黛玉的'情敌'，但叫她情敌总觉得不太对。她温柔、务实、端庄，是真心善良的那种人。她戴着一个金锁，上面的字跟宝玉的玉完美匹配。'金玉良缘'。所有人都说他们才是天生一对。",
+            "es": "Esta Xue Baochai — la rival de Daiyu, pero llamarla rival se siente mal. Es calida, practica, elegante y genuinamente amable. Lleva un medallon dorado con una inscripcion que combina perfectamente con el jade de Baoyu. La union de 'Oro y Jade.' Todos dicen que estan destinados a estar juntos."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s3.webp",
+          "text": {
+            "en": "Wang Xifeng is the girlboss of the Jia mansion. She manages hundreds of servants, handles the finances, throws the parties, and does it all with a smile that hides a razor. She's funny and charming to your face — and absolutely ruthless behind closed doors. You love her and fear her at the same time.",
+            "zh": "王熙凤是贾府的大女主。她管着几百号仆人、管账、办宴会，笑里藏刀全套做齐。当面她又好笑又迷人——背后绝对是心狠手辣。你会同时爱她又怕她。",
+            "es": "Wang Xifeng es la jefa de la mansion Jia. Maneja cientos de sirvientes, se encarga de las finanzas, organiza las fiestas, y lo hace todo con una sonrisa que esconde una navaja. Es divertida y encantadora en tu cara — y absolutamente despiadada a puerta cerrada. La amas y la temes al mismo tiempo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s4.webp",
+          "text": {
+            "en": "Jia Tanchun is Baoyu's half-sister and honestly? She deserved better. She's smart, capable, and has real leadership skills. But because her birth mother is a concubine, she's always treated as lesser. When she finally gets to run the household, she's brilliant at it. Born in the wrong era.",
+            "zh": "贾探春是宝玉的同父异母妹妹，说实话？她配得上更好的。她聪明、能干、有真正的领导力。但因为她生母是小妾，她总是被看低一等。等她终于有机会管家的时候，她做得超级好。生错了时代。",
+            "es": "Jia Tanchun es la media hermana de Baoyu y honestamente? Merecia mas. Es inteligente, capaz y tiene verdaderas habilidades de liderazgo. Pero porque su madre biologica es una concubina, siempre la tratan como inferior. Cuando finalmente le toca dirigir la casa, es brillante. Nacida en la era equivocada."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s5.webp",
+          "text": {
+            "en": "Shi Xiangyun is the sunshine character. She's an orphan raised by her aunt's family, but she's funny, outgoing, and refuses to let hardship dim her spirit. She falls asleep on a stone bench surrounded by peonies and it becomes one of the most famous scenes in Chinese literature. Pure vibes.",
+            "zh": "史湘云是阳光担当。她是个孤儿，在姑妈家长大，但她开朗、爱笑，绝不让苦难磨灭她的精神。她有一次在芍药花丛中的石凳上睡着了，成为了中国文学史上最有名的场景之一。纯纯的美好。",
+            "es": "Shi Xiangyun es el personaje de sol. Es huerfana criada por la familia de su tia, pero es divertida, extrovertida y se niega a dejar que las dificultades apaguen su espiritu. Se queda dormida en un banco de piedra rodeada de peonias y se convierte en una de las escenas mas famosas de la literatura china. Pura vibra."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s6.webp",
+          "text": {
+            "en": "Miaoyu is a Buddhist nun living in the garden, but she's not really at peace. She's proud, obsessive about purity, and secretly full of suppressed emotions. Yuanchun is Baoyu's eldest sister, chosen as an imperial consort — she enters the palace and basically never comes back. Power as a cage.",
+            "zh": "妙玉是住在园子里的尼姑，但她内心其实一点都不平静。她清高、有洁癖、压抑着满腔情感。元春是宝玉的大姐，被选为皇妃——进了宫就基本回不来了。权力就是牢笼。",
+            "es": "Miaoyu es una monja budista que vive en el jardin, pero realmente no esta en paz. Es orgullosa, obsesiva con la pureza y secretamente llena de emociones reprimidas. Yuanchun es la hermana mayor de Baoyu, elegida como consorte imperial — entra al palacio y basicamente nunca regresa. El poder como jaula."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s7.webp",
+          "text": {
+            "en": "Yingchun is too gentle for this world — she can't stand up for herself and eventually gets married off to a monster who abuses her. Xichun is Baoyu's youngest cousin who watches everything fall apart and decides to become a nun. Keqing dies young and mysterious. Li Wan is a young widow who lives like a ghost.",
+            "zh": "迎春太温柔了，这个世界对不起她——她不会为自己争取，最后被嫁给一个虐待她的恶人。惜春是最小的堂妹，眼看着一切崩塌，决定出家。秦可卿年纪轻轻就死了，死因成谜。李纨是年轻的寡妇，活得像个隐形人。",
+            "es": "Yingchun es demasiado gentil para este mundo — no puede defenderse y eventualmente la casan con un monstruo que la maltrata. Xichun es la prima menor de Baoyu que ve todo desmoronarse y decide hacerse monja. Keqing muere joven y misteriosamente. Li Wan es una viuda joven que vive como un fantasma."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s8.webp",
+          "text": {
+            "en": "And then there are the maids — Qingwen, who's too fierce and gets destroyed for it. Xiren, who's loyal and practical but makes compromises Daiyu never would. Ping'er, who navigates Xifeng's cruelty with quiet grace. These aren't minor characters. They're whole people with whole lives.",
+            "zh": "还有丫鬟们——晴雯，太刚烈了，所以被毁了。袭人，忠诚务实但会做黛玉永远不会做的妥协。平儿，在凤姐的残酷下默默保持优雅。她们不是配角。她们是有完整人生的完整的人。",
+            "es": "Y luego estan las criadas — Qingwen, que es demasiado fiera y es destruida por eso. Xiren, que es leal y practica pero hace compromisos que Daiyu nunca haria. Ping'er, que navega la crueldad de Xifeng con gracia silenciosa. Estos no son personajes menores. Son personas completas con vidas completas."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s9.webp",
+          "text": {
+            "en": "What's wild is that every single one of these women is smarter, more talented, and more emotionally mature than the men around them. And every single one of them is trapped by a system that doesn't value them. Cao Xueqin sees this clearly. He's furious about it. And that fury powers the entire novel.",
+            "zh": "疯狂的是，这些女性每一个都比身边的男人更聪明、更有才华、更成熟。但每一个都被困在一个不重视她们的体制里。曹雪芹看得清清楚楚。他为此愤怒。这种愤怒驱动了整本小说。",
+            "es": "Lo loco es que cada una de estas mujeres es mas inteligente, mas talentosa y mas madura emocionalmente que los hombres a su alrededor. Y cada una de ellas esta atrapada por un sistema que no las valora. Cao Xueqin ve esto claramente. Esta furioso por ello. Y esa furia impulsa toda la novela."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch3-s10.webp",
+          "text": {
+            "en": "Baoyu is the only man in the novel who genuinely respects women. He says girls are made of water and boys are made of mud. He refuses to study the classics because they're all written by men about power. In a Confucian society, that's basically heresy. And he doesn't care.",
+            "zh": "宝玉是小说里唯一真正尊重女性的男人。他说女儿是水做的骨肉，男人是泥做的骨肉。他不愿意读四书五经因为都是男人写的关于权力的东西。在儒家社会里，这基本就是离经叛道。但他不在乎。",
+            "es": "Baoyu es el unico hombre en la novela que genuinamente respeta a las mujeres. Dice que las chicas estan hechas de agua y los chicos de barro. Se niega a estudiar los clasicos porque todos fueron escritos por hombres sobre el poder. En una sociedad confuciana, eso es basicamente herejia. Y no le importa."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Grand View Garden",
+        "zh": "大观园",
+        "es": "El Jardin de la Gran Vista"
+      },
+      "coverImage": "/classic/dream-of-the-red-chamber/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s1.webp",
+          "text": {
+            "en": "The Jia family builds a GARDEN. Not just any garden — the Grand View Garden, a sprawling paradise of pavilions, lakes, bridges, bamboo groves, and winding paths. They build it for Yuanchun's imperial visit. It's basically a theme park designed to impress the emperor's consort. And it's gorgeous.",
+            "zh": "贾家修了一个园子。不是随便一个园子——大观园，一个有亭台楼阁、湖泊、小桥、竹林和蜿蜒小径的人间仙境。是为元春省亲建的。基本就是一个为了让皇妃满意而建的主题乐园。美爆了。",
+            "es": "La familia Jia construye un JARDIN. No cualquier jardin — el Jardin de la Gran Vista, un paraiso extenso de pabellones, lagos, puentes, bosques de bambu y senderos serpenteantes. Lo construyen para la visita imperial de Yuanchun. Es basicamente un parque tematico disenado para impresionar a la consorte del emperador. Y es precioso."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s2.webp",
+          "text": {
+            "en": "Yuanchun visits and it's heartbreaking. She's the imperial consort now — powerful in name, prisoner in reality. She sees her family and just weeps. She says, 'Why did you send me to that place where no one is ever happy?' Even a palace can be a prison. Then she's gone. Back behind the walls.",
+            "zh": "元春省亲，看得让人心碎。她现在是皇妃了——名义上尊贵，实际上是囚徒。她见到家人就哭。她说：'当初为什么要把我送到那个不得见人的地方？'就算是皇宫也可以是监狱。然后她就走了。回到高墙后面。",
+            "es": "Yuanchun visita y es desgarrador. Ahora es la consorte imperial — poderosa de nombre, prisionera en realidad. Ve a su familia y simplemente llora. Dice: 'Por que me enviaron a ese lugar donde nadie es feliz?' Hasta un palacio puede ser una prision. Y luego se va. De vuelta detras de los muros."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s3.webp",
+          "text": {
+            "en": "After Yuanchun leaves, she orders that Baoyu and his cousins should live IN the garden. This is where the magic happens. Baoyu moves into a courtyard called Happy Red Court. Daiyu gets Bamboo Lodge. Baochai gets Alpinia Park. Each home perfectly matches its owner. It's a paradise within a paradise.",
+            "zh": "元春走后下旨让宝玉和姐妹们住进大观园。魔法从这里开始。宝玉搬进了怡红院。黛玉住进了潇湘馆。宝钗住了蘅芜苑。每个住所都跟主人完美契合。这是人间天堂里的天堂。",
+            "es": "Despues de que Yuanchun se va, ordena que Baoyu y sus primas vivan EN el jardin. Aqui es donde ocurre la magia. Baoyu se muda a un patio llamado la Corte del Rojo Feliz. Daiyu recibe el Pabellon del Bambu. Baochai recibe el Parque de Alpinia. Cada hogar combina perfectamente con su duena. Es un paraiso dentro de un paraiso."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s4.webp",
+          "text": {
+            "en": "The garden becomes this bubble where the young people can just BE. They write poetry, play games, have tea parties, and argue about literature. It's the most beautiful depiction of youth I've ever read. You know it can't last — and that's what makes it so perfect.",
+            "zh": "大观园变成了一个让年轻人自由自在的泡泡世界。他们写诗、做游戏、喝茶、讨论文学。这是我读过的最美的青春描写。你知道这不会持续——但这正是它如此完美的原因。",
+            "es": "El jardin se convierte en esta burbuja donde los jovenes pueden simplemente SER. Escriben poesia, juegan, tienen fiestas de te y discuten sobre literatura. Es la representacion mas hermosa de la juventud que he leido. Sabes que no puede durar — y eso es lo que lo hace tan perfecto."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s5.webp",
+          "text": {
+            "en": "They form a poetry club — the Begonia Society. Daiyu writes the saddest, most beautiful poems. Baochai writes clever, polished ones. Xiangyun writes bold, unconventional ones. Tanchun organizes everything. These girls aren't just pretty faces — they're artists. Real, talented artists.",
+            "zh": "她们成立了诗社——海棠诗社。黛玉写最忧伤最美的诗。宝钗写机智精致的。湘云写大胆不拘一格的。探春负责组织。这些女孩不只是好看——她们是艺术家。真正的、有才华的艺术家。",
+            "es": "Forman un club de poesia — la Sociedad de la Begonia. Daiyu escribe los poemas mas tristes y hermosos. Baochai escribe unos inteligentes y pulidos. Xiangyun escribe unos audaces y poco convencionales. Tanchun organiza todo. Estas chicas no son solo caras bonitas — son artistas. Artistas reales y talentosas."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s6.webp",
+          "text": {
+            "en": "The most iconic scene? Daiyu burying fallen flower petals. She gathers them in a silk bag and buries them by the creek, singing a poem: 'Today I bury the flowers, but who will bury me?' She's mourning beauty that can't be preserved. She's mourning herself. I'm not crying, you're crying.",
+            "zh": "最经典的场景？黛玉葬花。她把落花装在绢袋里，埋在小溪边，唱着：'侬今葬花人笑痴，他年葬侬知是谁？'她在哀悼无法保存的美好。她在哀悼她自己。我没哭，是你在哭。",
+            "es": "La escena mas iconica? Daiyu enterrando petalos de flores caidas. Los recoge en una bolsa de seda y los entierra junto al arroyo, cantando un poema: 'Hoy entierro las flores, pero quien me enterrara a mi?' Esta llorando por la belleza que no puede preservarse. Se esta llorando a si misma. No estoy llorando, tu estas llorando."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s7.webp",
+          "text": {
+            "en": "Baoyu overhears her and starts crying too. He stands behind a tree listening to the whole poem and just loses it. These two are so in sync emotionally that when one feels pain, the other shatters. It's beautiful and it's devastating and it's the most romantic thing I've ever read.",
+            "zh": "宝玉偷听到了她的葬花词，也哭了。他站在树后面听完整首诗，直接破防了。这两个人的情感同步率高到一个人痛另一个就碎。既美好又毁灭，这是我读过的最浪漫的事。",
+            "es": "Baoyu la escucha y tambien empieza a llorar. Se queda detras de un arbol escuchando todo el poema y simplemente se derrumba. Estos dos estan tan sincronizados emocionalmente que cuando uno siente dolor, el otro se quiebra. Es hermoso y es devastador y es lo mas romantico que he leido."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s8.webp",
+          "text": {
+            "en": "The garden chapters are peak storytelling because nothing huge happens and EVERYTHING happens. It's daily life — meals, arguments, festivals, jokes, naps. But through these tiny moments, you fall completely in love with every character. And when the garden eventually falls apart, it destroys you.",
+            "zh": "大观园的篇章是小说的巅峰，因为什么大事都没发生但又什么都发生了。就是日常生活——吃饭、吵架、过节、说笑、午睡。但通过这些微小的时刻，你完全爱上了每一个角色。等到后来大观园衰败的时候，你会被彻底击溃。",
+            "es": "Los capitulos del jardin son la cima de la narrativa porque nada enorme pasa y TODO pasa. Es vida cotidiana — comidas, discusiones, festivales, bromas, siestas. Pero a traves de estos momentos diminutos, te enamoras completamente de cada personaje. Y cuando el jardin eventualmente se desmorona, te destruye."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s9.webp",
+          "text": {
+            "en": "There's a crab feast where everyone writes poems about crabs while getting drunk. There's a snow scene where Xiangyun roasts venison and Daiyu complains it's uncivilized. There's Baoyu getting into trouble with his dad and the girls rallying around him. It's a friend group you desperately wish you could join.",
+            "zh": "有一场螃蟹宴，大家一边喝酒一边写咏蟹诗。有一场雪景，湘云烤鹿肉，黛玉嫌她粗鲁。有宝玉被他爸打了然后姐妹们都围过来安慰他。这是一个你拼了命想加入的朋友圈。",
+            "es": "Hay un banquete de cangrejos donde todos escriben poemas sobre cangrejos mientras se emborrachan. Hay una escena de nieve donde Xiangyun asa venado y Daiyu se queja de que es incivilizado. Hay momentos donde Baoyu se mete en problemas con su papa y las chicas se unen alrededor de el. Es un grupo de amigos al que desesperadamente desearias unirte."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch4-s10.webp",
+          "text": {
+            "en": "But outside the garden walls, the real world is closing in. Debts are mounting. Political enemies are circling. The older generation is getting weaker. The garden is a temporary reprieve from reality — and deep down, everyone knows it. Even the flowers know. They keep falling.",
+            "zh": "但在园墙外面，现实世界在逼近。债务在堆积。政敌在虎视眈眈。老一辈越来越弱。大观园只是对现实的短暂逃避——内心深处每个人都知道。连花都知道。它们一直在落。",
+            "es": "Pero fuera de los muros del jardin, el mundo real se esta acercando. Las deudas se acumulan. Los enemigos politicos estan rodeando. La generacion mayor se debilita. El jardin es un respiro temporal de la realidad — y en el fondo, todos lo saben. Hasta las flores lo saben. Siguen cayendo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Gold and Jade",
+        "zh": "金玉良缘",
+        "es": "Oro y Jade"
+      },
+      "coverImage": "/classic/dream-of-the-red-chamber/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s1.webp",
+          "text": {
+            "en": "Here's the love triangle that breaks everything. Baoyu loves Daiyu — soul-deep, irrational, all-consuming. But Baochai has the golden locket that matches his jade. Everyone in the family thinks Baochai is the better match. She's stable, healthy, comes from a wealthy family. She's the 'sensible' choice.",
+            "zh": "这就是那个毁掉一切的三角恋。宝玉爱黛玉——灵魂深处的、不理性的、全身心的爱。但宝钗有跟他的玉完美搭配的金锁。家里所有人都觉得宝钗更合适。她稳重、健康、家境好。她是'理智'的选择。",
+            "es": "Aqui esta el triangulo amoroso que rompe todo. Baoyu ama a Daiyu — desde el alma, irracional, todo lo consume. Pero Baochai tiene el medallon dorado que combina con su jade. Todos en la familia piensan que Baochai es la mejor opcion. Es estable, saludable, viene de familia adinerada. Es la eleccion 'sensata'."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s2.webp",
+          "text": {
+            "en": "Daiyu knows she's losing. She has no parents to advocate for her, no money, no political connections. All she has is Baoyu's heart — and even that she's never sure of. So she tests him. Constantly. She picks fights, says cutting things, storms off. And he always comes back. Always.",
+            "zh": "黛玉知道她在输。她没有父母为她撑腰，没有钱，没有政治关系。她只有宝玉的心——连这个她都不确定。所以她不停地试探他。吵架、说尖酸的话、赌气走开。但他总是回来。每次都回来。",
+            "es": "Daiyu sabe que esta perdiendo. No tiene padres que aboguen por ella, no tiene dinero, no tiene conexiones politicas. Todo lo que tiene es el corazon de Baoyu — y ni siquiera de eso esta segura. Asi que lo pone a prueba. Constantemente. Busca peleas, dice cosas hirientes, se va furiosa. Y el siempre vuelve. Siempre."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s3.webp",
+          "text": {
+            "en": "The jealousy scenes are SO real. Daiyu sees Baochai sitting close to Baoyu and makes a snide comment. Baoyu gets defensive. Daiyu cries. They don't speak for three days. Then Baoyu shows up with some excuse and they're fine again. If you've ever been a teenager in love, you KNOW this cycle.",
+            "zh": "吃醋的场景太真实了。黛玉看到宝钗跟宝玉坐得很近就阴阳怪气。宝玉急了。黛玉哭了。三天不说话。然后宝玉找个借口来了两个人又好了。如果你青春期恋爱过，你完全知道这个循环。",
+            "es": "Las escenas de celos son TAN reales. Daiyu ve a Baochai sentada cerca de Baoyu y hace un comentario sarcastico. Baoyu se pone a la defensiva. Daiyu llora. No se hablan por tres dias. Luego Baoyu aparece con alguna excusa y estan bien de nuevo. Si alguna vez fuiste adolescente enamorado, CONOCES este ciclo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s4.webp",
+          "text": {
+            "en": "But here's the thing about Baochai — she's not a villain. She genuinely cares about Baoyu. She gives Daiyu medicine when Daiyu is sick. She tells Baoyu to study for his own good. The tragedy isn't that Baochai is bad — it's that she's GOOD, and the situation is still impossible.",
+            "zh": "但宝钗不是反派。她是真心关心宝玉的。黛玉生病的时候她送药。她劝宝玉读书也是为他好。悲剧不在于宝钗不好——恰恰在于她很好，但这个局面依然无解。",
+            "es": "Pero aqui esta la cosa sobre Baochai — no es una villana. Genuinamente se preocupa por Baoyu. Le da medicina a Daiyu cuando esta enferma. Le dice a Baoyu que estudie por su propio bien. La tragedia no es que Baochai sea mala — es que es BUENA, y la situacion sigue siendo imposible."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s5.webp",
+          "text": {
+            "en": "There's a pivotal moment where Baoyu accidentally tells Daiyu's maid what he really feels — that he and Daiyu share the same heart. Daiyu overhears from behind a window and cries so hard she can't breathe. Happy tears? Sad tears? Both. She finally knows he loves her. And she knows it doesn't matter.",
+            "zh": "有一个关键时刻，宝玉不小心跟黛玉的丫鬟说了心里话——他和黛玉是知己。黛玉在窗后偷听到了，哭得喘不上气。开心的泪？伤心的泪？都是。她终于知道他爱她了。她也知道这没有用。",
+            "es": "Hay un momento crucial donde Baoyu accidentalmente le dice a la criada de Daiyu lo que realmente siente — que el y Daiyu comparten el mismo corazon. Daiyu escucha desde detras de una ventana y llora tanto que no puede respirar. Lagrimas felices? Lagrimas tristes? Ambas. Finalmente sabe que el la ama. Y sabe que no importa."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s6.webp",
+          "text": {
+            "en": "Baoyu's father beats him severely for associating with actors and neglecting his studies. Baoyu is bedridden for days. Both Daiyu and Baochai visit. Daiyu comes with red, swollen eyes and says almost nothing. Baochai comes with words of comfort and practical advice. Two kinds of love. Neither is wrong.",
+            "zh": "宝玉因为跟戏子来往、不好好读书被他爸暴打了一顿。卧床好几天。黛玉和宝钗都来看他。黛玉来的时候眼睛哭肿了，几乎不说话。宝钗来的时候带着安慰的话和实用的建议。两种爱。都没有错。",
+            "es": "El padre de Baoyu lo golpea severamente por asociarse con actores y descuidar sus estudios. Baoyu esta en cama por dias. Tanto Daiyu como Baochai lo visitan. Daiyu llega con ojos rojos e hinchados y casi no dice nada. Baochai llega con palabras de consuelo y consejos practicos. Dos tipos de amor. Ninguno esta mal."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s7.webp",
+          "text": {
+            "en": "The 'Wood and Stone' bond is what Baoyu and Daiyu share — emotional, spiritual, fated from a past life. The 'Gold and Jade' match is what society pushes — practical, prosperous, materially sound. The novel never says one is right and one is wrong. It just shows you how the world always chooses gold over wood.",
+            "zh": "'木石前盟'是宝玉和黛玉的缘分——情感的、精神的、前世注定的。'金玉良缘'是社会推的——务实的、繁荣的、物质上合理的。小说从来没说哪个对哪个错。它只是让你看到这个世界总是选金而弃木。",
+            "es": "El vinculo de 'Madera y Piedra' es lo que Baoyu y Daiyu comparten — emocional, espiritual, destinado desde una vida pasada. La union de 'Oro y Jade' es lo que la sociedad impulsa — practica, prospera, materialmente solida. La novela nunca dice que una es correcta y otra incorrecta. Solo te muestra como el mundo siempre elige oro sobre madera."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s8.webp",
+          "text": {
+            "en": "Daiyu's health keeps getting worse. She coughs, she's thin, she can barely eat. Her illness mirrors her emotional state — she's being consumed by a love she can't express in a world that won't let her have it. Traditional Chinese medicine calls it 'heart sickness.' Modern people would call it anxiety and depression.",
+            "zh": "黛玉的身体越来越差。咳嗽、消瘦、吃不下东西。她的病映照着她的情感——她被一段说不出口的爱消耗着，在一个不允许她拥有它的世界里。中医叫这个'心病'。现代人叫焦虑和抑郁。",
+            "es": "La salud de Daiyu sigue empeorando. Tose, esta delgada, apenas puede comer. Su enfermedad refleja su estado emocional — esta siendo consumida por un amor que no puede expresar en un mundo que no se lo permite. La medicina china tradicional lo llama 'enfermedad del corazon.' La gente moderna lo llamaria ansiedad y depresion."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s9.webp",
+          "text": {
+            "en": "Meanwhile, the Xue family quietly campaigns for the Gold and Jade match. Aunt Xue drops hints. Mrs. Wang — Baoyu's mother — starts to favor Baochai. Nobody asks Baoyu what he wants. Nobody asks Daiyu. Nobody asks Baochai either, honestly. None of them get to choose.",
+            "zh": "与此同时，薛家暗中推动金玉良缘。薛姨妈暗示。王夫人——宝玉的妈——开始偏向宝钗。没人问宝玉想要什么。没人问黛玉。说实话也没人问宝钗。他们谁都没有选择权。",
+            "es": "Mientras tanto, la familia Xue silenciosamente hace campana por la union de Oro y Jade. La tia Xue deja pistas. La senora Wang — la madre de Baoyu — empieza a favorecer a Baochai. Nadie le pregunta a Baoyu que quiere. Nadie le pregunta a Daiyu. Nadie le pregunta a Baochai tampoco, honestamente. Ninguno de ellos puede elegir."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch5-s10.webp",
+          "text": {
+            "en": "The saddest part? Baoyu and Daiyu can't even talk about their feelings directly. In this society, an unmarried boy and girl discussing marriage would be scandalous. So they speak in metaphors, in poetry, in loaded silences. They understand each other perfectly. And they're still helpless.",
+            "zh": "最悲伤的是什么？宝玉和黛玉甚至不能直接谈论他们的感情。在那个社会，未婚男女讨论婚事是丑闻。所以他们用隐喻、用诗词、用意味深长的沉默来交流。他们完全理解对方。但依然无能为力。",
+            "es": "La parte mas triste? Baoyu y Daiyu ni siquiera pueden hablar de sus sentimientos directamente. En esta sociedad, un chico y una chica solteros discutiendo sobre matrimonio seria escandaloso. Asi que hablan en metaforas, en poesia, en silencios cargados. Se entienden perfectamente. Y aun asi son impotentes."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "Cracks in the Jade",
+        "zh": "大厦将倾",
+        "es": "Grietas en el jade"
+      },
+      "coverImage": "/classic/dream-of-the-red-chamber/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s1.webp",
+          "text": {
+            "en": "The Jia family is falling apart and everyone is pretending it's fine. The silver is running out. The servants are stealing. The younger generation is useless — gambling, drinking, having affairs. The only people actually trying to hold things together are the women, and nobody listens to them.",
+            "zh": "贾家在崩塌，所有人都假装没事。银子快花完了。仆人在偷东西。小辈们废了——赌博、喝酒、搞外遇。真正在努力维持的只有女人们，但没人听她们的。",
+            "es": "La familia Jia se esta desmoronando y todos fingen que esta bien. La plata se esta acabando. Los sirvientes estan robando. La generacion joven es inutil — apostando, bebiendo, teniendo aventuras. Las unicas personas tratando de mantener las cosas juntas son las mujeres, y nadie las escucha."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s2.webp",
+          "text": {
+            "en": "Tanchun takes over household management and she's INCREDIBLE. She cuts costs, fires corrupt servants, starts garden enterprises. She's doing what none of the men can do. But she's fighting a losing battle — the rot goes too deep. And she knows she'll eventually be married off to some distant place.",
+            "zh": "探春接管了管家权，她干得太好了。她削减开支、辞退贪腐的仆人、搞起了园子里的产业。她在做那些男人们都做不到的事。但她在打一场注定失败的仗——腐败太深了。而且她知道自己最终会被远嫁。",
+            "es": "Tanchun toma el control de la administracion del hogar y es INCREIBLE. Recorta gastos, despide sirvientes corruptos, inicia empresas en el jardin. Esta haciendo lo que ninguno de los hombres puede. Pero esta peleando una batalla perdida — la podredumbre es demasiado profunda. Y sabe que eventualmente la casaran con alguien en un lugar lejano."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s3.webp",
+          "text": {
+            "en": "Wang Xifeng's health is failing. She's been running this household at full speed for years and her body is giving out. The miscarriage, the stress, the political scheming — it's catching up. She starts losing control of the servants. The woman who commanded an empire of a household is slowly losing her grip.",
+            "zh": "王熙凤的身体也不行了。她全速运转管了这个家好几年，身体垮了。小产、压力、政治算计——一切都在反噬。她开始管不住仆人了。这个曾经掌控整个大宅院的女人正在慢慢失去控制。",
+            "es": "La salud de Wang Xifeng esta fallando. Ha estado dirigiendo esta casa a toda velocidad durante anos y su cuerpo esta cediendo. El aborto espontaneo, el estres, las intrigas politicas — todo la esta alcanzando. Empieza a perder control de los sirvientes. La mujer que comandaba un imperio domestico esta perdiendo lentamente su dominio."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s4.webp",
+          "text": {
+            "en": "Qingwen — Baoyu's fiery, beautiful maid — gets expelled from the household on false accusations. She's sick, she's innocent, and nobody protects her. Baoyu visits her on her deathbed and she tears her fingernails off for him as a keepsake. She dies that night. She was eighteen.",
+            "zh": "晴雯——宝玉那个又美又烈的丫鬟——被人诬陷赶出了贾府。她生着病，她是清白的，但没人保护她。宝玉去看她最后一面，她把指甲撕下来给他当念想。那天晚上她就死了。她十八岁。",
+            "es": "Qingwen — la feroz y hermosa criada de Baoyu — es expulsada de la casa con acusaciones falsas. Esta enferma, es inocente, y nadie la protege. Baoyu la visita en su lecho de muerte y ella se arranca las unas para darselas como recuerdo. Muere esa noche. Tenia dieciocho anos."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s5.webp",
+          "text": {
+            "en": "Baoyu writes a eulogy for Qingwen that's really a eulogy for all the girls who deserve better. He calls her a hibiscus fairy. He says the world is cruel to beautiful, honest people. He's starting to understand what the fairy in the Land of Illusion tried to tell him — everything you love will be taken away.",
+            "zh": "宝玉为晴雯写了一篇祭文，其实是在悼念所有配得上更好命运的女孩。他说她是芙蓉花神。他说这个世界对美丽真诚的人太残忍了。他开始理解太虚幻境的仙子想告诉他的话——你爱的一切都会被夺走。",
+            "es": "Baoyu escribe una elegia para Qingwen que realmente es una elegia para todas las chicas que merecen mas. La llama hada del hibisco. Dice que el mundo es cruel con la gente hermosa y honesta. Esta empezando a entender lo que el hada en la Tierra de la Ilusion trato de decirle — todo lo que amas te sera arrebatado."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s6.webp",
+          "text": {
+            "en": "The garden itself starts to decay. Rooms that used to be full of laughter sit empty. Paths overgrow with weeds. One by one, the girls leave — married off, sent away, or worse. The paradise that felt so eternal is dissolving like morning mist. And Cao Xueqin describes every detail of its fading.",
+            "zh": "大观园本身也开始衰败。曾经充满笑声的房间空了。小路上长满了杂草。女孩们一个个离开——出嫁的、被送走的、更惨的。那个感觉永恒的人间仙境像晨雾一样在消散。曹雪芹描写了它消逝的每一个细节。",
+            "es": "El jardin mismo empieza a decaer. Habitaciones que solian estar llenas de risas estan vacias. Los senderos se llenan de maleza. Una por una, las chicas se van — casadas, enviadas lejos, o peor. El paraiso que se sentia tan eterno se disuelve como niebla matutina. Y Cao Xueqin describe cada detalle de su desvanecimiento."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s7.webp",
+          "text": {
+            "en": "A search party raids the garden — matriarchs and stewards going through every girl's belongings looking for 'improper' items. They find love letters, poetry, a pouch from a boy. Innocent things turned into evidence of corruption. It's a violation. The garden was supposed to be SAFE.",
+            "zh": "一队人来抄检大观园——管家婆子翻遍每个女孩的东西，找'不正经'的物件。她们找到了情书、诗稿、一个男孩送的荷包。无辜的东西被当成堕落的证据。这是一种侵犯。大观园本应是安全的。",
+            "es": "Un grupo de registro invade el jardin — matriarcas y administradores revisando las pertenencias de cada chica buscando objetos 'impropios.' Encuentran cartas de amor, poesia, una bolsita de un chico. Cosas inocentes convertidas en evidencia de corrupcion. Es una violacion. El jardin se suponia que era SEGURO."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s8.webp",
+          "text": {
+            "en": "Tanchun slaps the search party leader. She stands in her doorway and DARES them to go through her things. 'If there are problems in this family,' she says, 'they come from WITHIN, not from us girls.' She's right. And it changes nothing. The powerful never listen to the truth from the powerless.",
+            "zh": "探春扇了抄检领头人一巴掌。她站在门口，敢让她们翻她的东西。'这个家要出问题，'她说，'是从上面烂下来的，不是我们这些女孩。'她说得对。但什么都没改变。掌权者从不听弱者的真话。",
+            "es": "Tanchun abofetea a la lider del grupo de registro. Se para en su puerta y los RETA a revisar sus cosas. 'Si hay problemas en esta familia,' dice, 'vienen de ADENTRO, no de nosotras las chicas.' Tiene razon. Y no cambia nada. Los poderosos nunca escuchan la verdad de los sin poder."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s9.webp",
+          "text": {
+            "en": "Yuanchun dies in the imperial palace. The family loses its most important political protector. Without a consort in the palace, the Jia clan is vulnerable. The vultures start circling. And everyone in the mansion feels the ground shifting beneath their feet.",
+            "zh": "元春在宫里去世了。贾家失去了最重要的政治靠山。没有了宫里的娘娘，贾家就是一只待宰的羔羊。秃鹫们开始盘旋了。府里所有人都感觉到脚下的地在动。",
+            "es": "Yuanchun muere en el palacio imperial. La familia pierde su protector politico mas importante. Sin una consorte en el palacio, el clan Jia es vulnerable. Los buitres empiezan a rodear. Y todos en la mansion sienten el suelo moverse bajo sus pies."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch6-s10.webp",
+          "text": {
+            "en": "This is what Cao Xueqin does better than any writer in history — he shows you the exact moment when a world tips from 'still okay' to 'doomed.' It's not a single event. It's a thousand tiny fractures. A missing teacup. A servant's smirk. A letter that arrives too late. Death by a thousand paper cuts.",
+            "zh": "这就是曹雪芹比历史上任何作家都厉害的地方——他让你看到一个世界从'还行'到'完了'的精确转折点。不是一个事件。是一千个微小的裂缝。一个不见了的茶杯。一个仆人的冷笑。一封来迟的信。千刀万剐的死法。",
+            "es": "Esto es lo que Cao Xueqin hace mejor que cualquier escritor en la historia — te muestra el momento exacto cuando un mundo pasa de 'todavia bien' a 'condenado.' No es un solo evento. Son mil fracturas diminutas. Una taza de te que falta. La sonrisa burlona de un sirviente. Una carta que llega demasiado tarde. Muerte por mil cortecitos de papel."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Daiyu's Last Tears",
+        "zh": "黛玉焚稿",
+        "es": "Las ultimas lagrimas de Daiyu"
+      },
+      "coverImage": "/classic/dream-of-the-red-chamber/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s1.webp",
+          "text": {
+            "en": "The family decides: Baoyu will marry Baochai. They don't tell Baoyu who his bride is. They don't tell Daiyu at all. The plan is to trick Baoyu into thinking he's marrying Daiyu by putting a red veil over Baochai. In what universe is this a good idea? In none. It's monstrous.",
+            "zh": "家里做了决定：宝玉娶宝钗。他们没告诉宝玉新娘是谁。他们根本没告诉黛玉。计划是用红盖头盖住宝钗，骗宝玉以为他娶的是黛玉。在哪个宇宙这是个好主意？哪个都不是。这太残忍了。",
+            "es": "La familia decide: Baoyu se casara con Baochai. No le dicen a Baoyu quien es su novia. No le dicen a Daiyu en absoluto. El plan es enganar a Baoyu haciendole creer que se casa con Daiyu poniendo un velo rojo sobre Baochai. En que universo esto es buena idea? En ninguno. Es monstruoso."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s2.webp",
+          "text": {
+            "en": "Daiyu finds out anyway. A maid lets it slip. And the girl who has been holding herself together with poetry and pride and desperate hope just... shatters. She vomits blood. She burns every poem she ever wrote, every handkerchief Baoyu gave her. She's erasing herself from existence.",
+            "zh": "黛玉还是知道了。一个丫鬟不小心说漏了嘴。而这个一直靠诗词、骄傲和绝望的希望撑着的女孩就这么……碎了。她吐血了。她烧掉了自己写过的每一首诗、宝玉给她的每一条手帕。她在把自己从这个世界上抹去。",
+            "es": "Daiyu se entera de todos modos. Una criada lo deja escapar. Y la chica que se ha mantenido entera con poesia y orgullo y esperanza desesperada simplemente... se quiebra. Vomita sangre. Quema cada poema que escribio, cada panuelo que Baoyu le dio. Se esta borrando a si misma de la existencia."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s3.webp",
+          "text": {
+            "en": "The burning of the poems is one of the most devastating scenes in all of literature. Each poem was a piece of her soul — her loneliness, her love, her rage at the unfairness of it all. And she feeds them into the fire one by one. The smoke rises and her life goes with it.",
+            "zh": "焚稿是文学史上最让人崩溃的场景之一。每一首诗都是她灵魂的一片——她的孤独、她的爱、她对一切不公的愤怒。她一首一首地投进火里。烟升起来，她的生命也跟着走了。",
+            "es": "La quema de los poemas es una de las escenas mas devastadoras de toda la literatura. Cada poema era un pedazo de su alma — su soledad, su amor, su rabia contra la injusticia de todo. Y los alimenta al fuego uno por uno. El humo sube y su vida se va con el."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s4.webp",
+          "text": {
+            "en": "While Baoyu's wedding is being prepared on one side of the mansion — red lanterns, firecrackers, celebration — Daiyu is dying on the other side. The contrast is so cruel it feels deliberate. Because it IS deliberate. Cao Xueqin wants you to feel the obscenity of joy and death happening at the same time.",
+            "zh": "宝玉的婚礼在府邸的一边准备着——红灯笼、鞭炮、一片喜庆——黛玉在另一边在死去。这种对比残忍得像是故意的。因为就是故意的。曹雪芹就是要让你感受到欢喜和死亡同时发生的荒谬。",
+            "es": "Mientras la boda de Baoyu se prepara en un lado de la mansion — linternas rojas, fuegos artificiales, celebracion — Daiyu esta muriendo en el otro lado. El contraste es tan cruel que parece deliberado. Porque ES deliberado. Cao Xueqin quiere que sientas la obscenidad de la alegria y la muerte sucediendo al mismo tiempo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s5.webp",
+          "text": {
+            "en": "Daiyu's last words are: 'Baoyu, Baoyu, you —' She can't finish. She dies with his name on her lips and an unfinished sentence hanging in the air. What was she going to say? We'll never know. And that's the point. Some things can never be said.",
+            "zh": "黛玉的最后一句话是：'宝玉，宝玉，你好——'她没说完。她带着他的名字死去，一句未完的话悬在空中。她想说什么？我们永远不会知道了。这就是关键。有些话永远说不出口。",
+            "es": "Las ultimas palabras de Daiyu son: 'Baoyu, Baoyu, tu —' No puede terminar. Muere con su nombre en los labios y una oracion incompleta flotando en el aire. Que iba a decir? Nunca lo sabremos. Y ese es el punto. Algunas cosas nunca pueden ser dichas."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s6.webp",
+          "text": {
+            "en": "The crimson pearl flower has repaid her debt of tears. Every tear Daiyu ever shed was owed to the celestial attendant who watered her in heaven. Her entire life was the fulfillment of a cosmic promise. She came to this world to cry, and now she's done. The myth comes full circle.",
+            "zh": "绛珠仙草还完了泪债。黛玉流过的每一滴泪都是还给天上那个浇灌她的神瑛侍者的。她的整个人生就是一个宇宙承诺的兑现。她来这个世界是为了哭的，现在她完成了。神话闭环了。",
+            "es": "La flor de perla carmesi ha pagado su deuda de lagrimas. Cada lagrima que Daiyu derramo se la debia al asistente celestial que la rego en el cielo. Toda su vida fue el cumplimiento de una promesa cosmica. Vino a este mundo a llorar, y ahora ha terminado. El mito cierra el circulo."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s7.webp",
+          "text": {
+            "en": "Baoyu lifts the red veil at his wedding and it's Baochai. Not Daiyu. His face goes white. The joy drains out of the room. He asks about Daiyu and nobody will answer him. He already knows. In his bones, he already knows.",
+            "zh": "宝玉掀开红盖头，是宝钗。不是黛玉。他的脸瞬间白了。房间里的喜气全没了。他问黛玉呢，没人回答他。他已经知道了。他骨子里已经知道了。",
+            "es": "Baoyu levanta el velo rojo en su boda y es Baochai. No Daiyu. Su cara se pone blanca. La alegria se drena de la habitacion. Pregunta por Daiyu y nadie le responde. El ya sabe. En sus huesos, ya lo sabe."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s8.webp",
+          "text": {
+            "en": "Baochai is not happy either. She's married a man who loves someone else — someone who just died. She knew the plan. She participated in the deception. But what choice did she have? In this society, you marry who your family tells you to. Baochai is a victim too. Everyone is a victim.",
+            "zh": "宝钗也不幸福。她嫁了一个爱着别人的男人——那个人刚刚死了。她知道这个计划。她参与了这个骗局。但她有什么选择呢？在那个社会，你嫁给家里让你嫁的人。宝钗也是受害者。每个人都是受害者。",
+            "es": "Baochai tampoco esta feliz. Se caso con un hombre que ama a otra — alguien que acaba de morir. Ella sabia del plan. Participo en el engano. Pero que opcion tenia? En esta sociedad, te casas con quien tu familia te dice. Baochai tambien es victima. Todos son victimas."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s9.webp",
+          "text": {
+            "en": "I need you to understand — when Chinese readers talk about this chapter, they CRY. Grown adults weep reading about Daiyu burning her poems. It's been making people cry for 250 years. Because it's not just about Daiyu. It's about every person who loved something they couldn't keep.",
+            "zh": "你要知道——中国读者讲到这一回的时候是真的会哭的。成年人看到黛玉焚稿都会落泪。这个情节让人们哭了250年了。因为这不只是关于黛玉。这是关于每一个爱过却留不住的人。",
+            "es": "Necesito que entiendas — cuando los lectores chinos hablan de este capitulo, LLORAN. Adultos lloran leyendo sobre Daiyu quemando sus poemas. Ha hecho llorar a la gente durante 250 anos. Porque no se trata solo de Daiyu. Se trata de cada persona que amo algo que no pudo conservar."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch7-s10.webp",
+          "text": {
+            "en": "Here's what haunts me: Daiyu came to this world owing tears, and she paid every single one. But was it worth it? Was the love worth the suffering? The novel doesn't answer. It just shows you a girl burning poems in an empty room while wedding music plays across the courtyard. And lets you decide.",
+            "zh": "最让我放不下的是：黛玉来到这个世界是来还泪的，她一滴不少地还完了。但值得吗？爱值得那些苦吗？小说没有回答。它只是让你看到一个女孩在空房间里烧诗稿，院子对面传来婚礼的音乐。然后让你自己决定。",
+            "es": "Esto es lo que me persigue: Daiyu vino a este mundo debiendo lagrimas, y pago cada una. Pero valio la pena? El amor valio el sufrimiento? La novela no responde. Solo te muestra a una chica quemando poemas en una habitacion vacia mientras la musica de boda suena al otro lado del patio. Y te deja decidir."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "Awakening from the Dream",
+        "zh": "宝玉出家",
+        "es": "Despertar del sueno"
+      },
+      "coverImage": "/classic/dream-of-the-red-chamber/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s1.webp",
+          "text": {
+            "en": "The Jia family gets raided by the imperial court. Soldiers pour into the mansion, seize property, arrest family members. Everything Grandmother Jia built over decades is confiscated in a single afternoon. The great house that seemed untouchable crumbles like a sandcastle at high tide.",
+            "zh": "贾家被朝廷抄了。士兵涌进府邸，查封财产，抓人。贾母经营了几十年的一切在一个下午就被没收了。那个看起来坚不可摧的大家族像涨潮时的沙堡一样崩塌了。",
+            "es": "La familia Jia es allanada por la corte imperial. Soldados entran a la mansion, confiscan propiedades, arrestan miembros de la familia. Todo lo que la abuela Jia construyo durante decadas es confiscado en una sola tarde. La gran casa que parecia intocable se desmorona como un castillo de arena en la marea alta."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s2.webp",
+          "text": {
+            "en": "Grandmother Jia dies shortly after. The woman who held the family together with sheer willpower and love finally lets go. Her funeral is a shadow of what it should have been — the family can barely afford the coffin. The servants who once bowed to her are already gone.",
+            "zh": "贾母不久后去世了。这个用意志力和爱把整个家族凝聚在一起的女人终于撒手了。她的葬礼寒酸得不像话——家里连棺材都快买不起了。曾经对她鞠躬的仆人们早就跑了。",
+            "es": "La abuela Jia muere poco despues. La mujer que mantuvo a la familia unida con pura fuerza de voluntad y amor finalmente se rinde. Su funeral es una sombra de lo que deberia haber sido — la familia apenas puede pagar el ataud. Los sirvientes que alguna vez se inclinaban ante ella ya se fueron."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s3.webp",
+          "text": {
+            "en": "Wang Xifeng dies in poverty and disgrace. The woman who once managed thousands now has nothing. Her daughter Qiaojie is almost sold into prostitution by her own relatives until a peasant woman she once helped rescues the girl. Even in ruin, kindness echoes forward.",
+            "zh": "王熙凤在贫困和屈辱中死去。曾经管理上千人的女人现在一无所有。她的女儿巧姐差点被自己的亲戚卖进青楼，幸好一个她曾经帮助过的农妇救了这个女孩。即使在废墟中，善良也会回响。",
+            "es": "Wang Xifeng muere en pobreza y desgracia. La mujer que alguna vez manejaba miles ahora no tiene nada. Su hija Qiaojie casi es vendida a un prostibulo por sus propios parientes hasta que una campesina que ella alguna vez ayudo rescata a la nina. Incluso en la ruina, la bondad resuena hacia adelante."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s4.webp",
+          "text": {
+            "en": "The garden is empty now. Weeds choke the paths where the girls once walked arm in arm. The poetry club pavilion sits abandoned. Bamboo Lodge where Daiyu lived is silent. If the garden was a metaphor for youth, then its ruin is the most honest thing the novel says: youth ends. It always ends.",
+            "zh": "大观园现在空了。曾经女孩们手挽手走过的小路被杂草淹没。诗社的亭子荒废了。黛玉住过的潇湘馆寂静无声。如果大观园是青春的隐喻，那它的荒芜就是小说说过的最诚实的话：青春会结束。它总是会结束。",
+            "es": "El jardin esta vacio ahora. Las malezas ahogan los senderos donde las chicas alguna vez caminaron del brazo. El pabellon del club de poesia esta abandonado. El Pabellon del Bambu donde Daiyu vivia esta en silencio. Si el jardin era una metafora de la juventud, entonces su ruina es lo mas honesto que la novela dice: la juventud termina. Siempre termina."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s5.webp",
+          "text": {
+            "en": "Baoyu sits for the imperial examinations — the thing everyone wanted him to do his whole life. And he passes brilliantly. His father finally approves of him. The family name is restored. And then? Baoyu walks out of the examination hall, meets the monk and the Taoist, and disappears forever.",
+            "zh": "宝玉参加了科举考试——所有人一辈子都想让他做的事。他考得很好。他爸终于认可他了。家族名誉恢复了。然后呢？宝玉走出考场，遇到了那一僧一道，然后永远消失了。",
+            "es": "Baoyu se presenta a los examenes imperiales — lo que todos querian que hiciera toda su vida. Y aprueba brillantemente. Su padre finalmente lo aprueba. El nombre de la familia es restaurado. Y entonces? Baoyu sale del salon de examenes, se encuentra con el monje y el taoista, y desaparece para siempre."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s6.webp",
+          "text": {
+            "en": "He becomes a monk. He gives up everything — wife, family, status, name. The jade pendant that was his identity since birth? Gone. The boy who was born into wealth and love chooses to leave it all behind. Because he finally understands: the dream was always a dream. And it's time to wake up.",
+            "zh": "他出家了。他放弃了一切——妻子、家庭、地位、名声。那块从出生就跟着他的通灵宝玉？没了。这个生来就有财富和爱的男孩选择了全部抛下。因为他终于明白了：梦始终是梦。是时候醒了。",
+            "es": "Se hace monje. Renuncia a todo — esposa, familia, estatus, nombre. El colgante de jade que fue su identidad desde el nacimiento? Se fue. El chico que nacio en riqueza y amor elige dejarlo todo atras. Porque finalmente entiende: el sueno siempre fue un sueno. Y es hora de despertar."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s7.webp",
+          "text": {
+            "en": "His father sees him one last time — across a frozen river, wearing a red cape, barefoot in the snow. Baoyu bows three times and walks away into the white emptiness. His father reaches for him but he's already gone. It's the most haunting image in all of Chinese literature.",
+            "zh": "他爸最后一次见到他——隔着一条冰冻的河，他穿着红色斗篷，赤脚站在雪地里。宝玉拜了三拜，走进了白茫茫的虚空。他爸伸手去够他，但他已经走了。这是中国文学史上最难忘的画面。",
+            "es": "Su padre lo ve por ultima vez — al otro lado de un rio congelado, usando una capa roja, descalzo en la nieve. Baoyu se inclina tres veces y camina hacia el vacio blanco. Su padre extiende la mano hacia el pero ya se fue. Es la imagen mas inquietante de toda la literatura china."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s8.webp",
+          "text": {
+            "en": "Baochai is left behind, pregnant and alone. She did everything right. She was good, she was patient, she was everything society asked her to be. And she's still abandoned. Because this novel isn't about who deserves what. It's about the fundamental impossibility of getting what you deserve in a broken world.",
+            "zh": "宝钗被留下了，怀着孕，独自一人。她做对了所有事。她善良、她忍耐、她是社会要求她成为的一切。但她还是被抛弃了。因为这本小说不是关于谁配得上什么。它是关于在一个破碎的世界里根本不可能得到你应得的东西。",
+            "es": "Baochai queda atras, embarazada y sola. Hizo todo bien. Fue buena, fue paciente, fue todo lo que la sociedad le pidio que fuera. Y aun asi fue abandonada. Porque esta novela no se trata de quien merece que. Se trata de la imposibilidad fundamental de obtener lo que mereces en un mundo roto."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s9.webp",
+          "text": {
+            "en": "The stone returns to its original place on the cliff, with the entire story carved onto its surface. A Taoist priest finds it and copies down the tale. That tale becomes the novel we're reading. The stone that wasn't good enough for heaven wrote the greatest novel in Chinese history. Think about that.",
+            "zh": "那块石头回到了悬崖上的老位置，整个故事刻在了石头表面。一个道士发现了它，把故事抄了下来。那个故事就是我们在读的这本小说。那块不被天庭看上的石头写出了中国历史上最伟大的小说。你品品这个。",
+            "es": "La piedra regresa a su lugar original en el acantilado, con toda la historia tallada en su superficie. Un sacerdote taoista la encuentra y copia el relato. Ese relato se convierte en la novela que estamos leyendo. La piedra que no fue suficientemente buena para el cielo escribio la novela mas grande de la historia china. Piensa en eso."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s10.webp",
+          "text": {
+            "en": "Cao Xueqin died before finishing the novel. The last 40 chapters were completed by someone else. He poured his entire life into this story — his memories, his grief, his rage at injustice — and he never saw it finished. Just like Daiyu's last sentence, the novel itself is beautifully, heartbreakingly incomplete.",
+            "zh": "曹雪芹没写完小说就去世了。后四十回是别人续写的。他把一生都倾注在这个故事里——他的记忆、他的悲伤、他对不公的愤怒——但他没能看到它完成。就像黛玉最后那句没说完的话，这本小说本身也是美丽的、令人心碎的、未完成的。",
+            "es": "Cao Xueqin murio antes de terminar la novela. Los ultimos 40 capitulos fueron completados por otra persona. Vertio toda su vida en esta historia — sus memorias, su dolor, su rabia contra la injusticia — y nunca la vio terminada. Como la ultima oracion de Daiyu, la novela misma es hermosa, desgarradoramente incompleta."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s11.webp",
+          "text": {
+            "en": "There's a saying in China: 'All who read Red Chamber dream of being Baoyu, but wake up as everyone else.' This book changes how you see beauty, love, family, loss. It doesn't give you answers. It gives you something better — the courage to feel things fully, even knowing they won't last.",
+            "zh": "中国有句话：'读红楼的人都想做宝玉，醒来却发现自己是别人。'这本书会改变你看待美、爱、家庭和失去的方式。它不给你答案。它给你更好的东西——即使知道一切都会消逝，也要全身心去感受的勇气。",
+            "es": "Hay un dicho en China: 'Todos los que leen el Sueno del Pabellon Rojo suenan con ser Baoyu, pero despiertan siendo todos los demas.' Este libro cambia como ves la belleza, el amor, la familia, la perdida. No te da respuestas. Te da algo mejor — el coraje de sentir las cosas plenamente, aun sabiendo que no duraran."
+          }
+        },
+        {
+          "id": 12,
+          "illustration": "/classic/dream-of-the-red-chamber/art/ch8-s12.webp",
+          "text": {
+            "en": "This is the novel that launched an entire academic field — Redology. Scholars have spent centuries debating every line. But you don't need a PhD to feel what this book does to you. You just need to have loved something. Lost something. Looked at fallen petals and felt your heart crack open. That's all.",
+            "zh": "这本书开创了一整个学术领域——红学。学者们花了几百年研究每一句话。但你不需要博士学位来感受这本书对你做了什么。你只需要爱过什么。失去过什么。看着落花觉得心碎就够了。就这么简单。",
+            "es": "Esta es la novela que lanzo todo un campo academico — la Rojologia. Academicos han pasado siglos debatiendo cada linea. Pero no necesitas un doctorado para sentir lo que este libro te hace. Solo necesitas haber amado algo. Perdido algo. Mirado petalos caidos y sentido tu corazon abrirse. Eso es todo."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Geometry Dash</title>
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Geometry Dash" />
+<meta property="og:description" content="Jump over spikes and obstacles in this auto-scrolling side-scroller. One tap, one chance — how far can you get?" />
+<meta property="og:image" content="https://note.kevin-personal.com/projects/thumbs/geometry-dash-square.jpg" />
+<meta property="og:image:secure_url" content="https://note.kevin-personal.com/projects/thumbs/geometry-dash-square.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:alt" content="Geometry Dash" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="1200" />
+<meta property="og:url" content="https://note.kevin-personal.com/projects/geometry-dash.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Geometry Dash" />
+<meta name="twitter:description" content="Jump over spikes and obstacles in this auto-scrolling side-scroller. One tap, one chance — how far can you get?" />
+<meta name="twitter:image" content="https://note.kevin-personal.com/projects/thumbs/geometry-dash-square.jpg" />
+<meta itemprop="name" content="Geometry Dash" />
+<meta itemprop="description" content="Jump over spikes and obstacles in this auto-scrolling side-scroller. One tap, one chance — how far can you get?" />
+<meta itemprop="image" content="https://note.kevin-personal.com/projects/thumbs/geometry-dash-square.jpg" />
+<link rel="image_src" href="https://note.kevin-personal.com/projects/thumbs/geometry-dash-square.jpg" />
+<meta name="description" content="Jump over spikes and obstacles in this auto-scrolling side-scroller. One tap, one chance — how far can you get?" />
+<style>
+  * { margin: 0; padding: 0; }
+  body { background: #000; display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<img src="https://note.kevin-personal.com/projects/thumbs/geometry-dash-square.jpg" alt="thumbnail" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" />
+
+<canvas id="c"></canvas>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+const W = 800, H = 450;
+canvas.width = W;
+canvas.height = H;
+
+function resize() {
+  const scale = Math.min(innerWidth / W, innerHeight / H);
+  canvas.style.width = (W * scale) + 'px';
+  canvas.style.height = (H * scale) + 'px';
+}
+resize();
+window.addEventListener('resize', resize);
+
+// Constants
+const GROUND_Y = H - 60;
+const BLOCK = 40;
+const GRAVITY = 1;
+const JUMP_FORCE = -18;
+const SPEED = 5;
+const PLAYER_SIZE = 34;
+
+// Colors
+const BG_COLORS = ['#0a0a2e', '#1a0a3e', '#0a1a3e', '#2a0a1e'];
+const GROUND_COLOR = '#1a1a4a';
+const PLAYER_COLOR = '#40e0d0';
+const PLAYER_GLOW = '#00ffcc';
+const SPIKE_COLOR = '#ffffff';
+const BLOCK_COLOR = '#1a1a5a';
+const PORTAL_COLOR = '#ff00ff';
+
+// Game state
+let player, camera, obstacles, decorations, score, state, frameCount, attempts;
+let particles = [];
+let bgPulse = 0;
+let gameSpeed = SPEED;
+
+// Level generator
+function generateLevel() {
+  const obs = [];
+  const dec = [];
+  let x = 600;
+
+  // Patterns — all designed to be clearable with a single jump
+  const patterns = [
+    // Single spike
+    () => { obs.push({ type: 'spike', x, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK }); x += BLOCK * 3; },
+    // Double spike
+    () => {
+      obs.push({ type: 'spike', x, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      obs.push({ type: 'spike', x: x + BLOCK, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      x += BLOCK * 4;
+    },
+    // Triple spike
+    () => {
+      for (let i = 0; i < 3; i++) obs.push({ type: 'spike', x: x + i * BLOCK, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      x += BLOCK * 5;
+    },
+    // Single block to jump on
+    () => {
+      obs.push({ type: 'block', x, y: GROUND_Y - BLOCK, w: BLOCK * 2, h: BLOCK });
+      x += BLOCK * 4;
+    },
+    // Block then spike
+    () => {
+      obs.push({ type: 'block', x, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      obs.push({ type: 'spike', x: x + BLOCK * 3, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      x += BLOCK * 6;
+    },
+    // Gap (small)
+    () => {
+      obs.push({ type: 'gap', x, w: BLOCK * 2 });
+      x += BLOCK * 5;
+    },
+    // Spike then block then spike
+    () => {
+      obs.push({ type: 'spike', x, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      obs.push({ type: 'block', x: x + BLOCK * 3, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      obs.push({ type: 'spike', x: x + BLOCK * 6, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      x += BLOCK * 9;
+    },
+    // Two spikes with gap between
+    () => {
+      obs.push({ type: 'spike', x, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      obs.push({ type: 'spike', x: x + BLOCK * 4, y: GROUND_Y - BLOCK, w: BLOCK, h: BLOCK });
+      x += BLOCK * 7;
+    },
+  ];
+
+  // Generate 100 obstacle groups
+  for (let i = 0; i < 100; i++) {
+    const pattern = patterns[Math.floor(Math.random() * patterns.length)];
+    pattern();
+    // Guaranteed minimum spacing between patterns so player can land and react
+    x += BLOCK * 5 + Math.floor(Math.random() * 3) * BLOCK;
+  }
+
+  // Background decorations
+  for (let dx = 0; dx < x; dx += 120 + Math.random() * 200) {
+    dec.push({
+      x: dx,
+      y: 40 + Math.random() * (GROUND_Y - 150),
+      size: 10 + Math.random() * 30,
+      speed: 0.3 + Math.random() * 0.5,
+      type: Math.random() > 0.5 ? 'diamond' : 'square'
+    });
+  }
+
+  return { obs, dec };
+}
+
+function reset() {
+  player = { x: 100, y: GROUND_Y - PLAYER_SIZE, vy: 0, rotation: 0, onGround: true, dead: false };
+  camera = { x: 0 };
+  const level = generateLevel();
+  obstacles = level.obs;
+  decorations = level.dec;
+  score = 0;
+  state = 'ready';
+  frameCount = 0;
+  particles = [];
+  gameSpeed = SPEED;
+  if (attempts === undefined) attempts = 0;
+}
+reset();
+
+function jump() {
+  if (state === 'dead') {
+    if (frameCount > 30) { attempts++; reset(); state = 'playing'; }
+    return;
+  }
+  if (state === 'ready') state = 'playing';
+  if (player.onGround) {
+    player.vy = JUMP_FORCE;
+    player.onGround = false;
+  }
+}
+
+// Multi-input
+document.addEventListener('keydown', e => {
+  if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') { e.preventDefault(); jump(); }
+});
+canvas.addEventListener('click', jump);
+canvas.addEventListener('touchstart', e => { e.preventDefault(); jump(); });
+
+// Particles
+function spawnParticles(x, y, color, count) {
+  for (let i = 0; i < count; i++) {
+    particles.push({
+      x, y,
+      vx: (Math.random() - 0.5) * 8,
+      vy: (Math.random() - 0.5) * 8 - 2,
+      life: 30 + Math.random() * 20,
+      maxLife: 50,
+      size: 2 + Math.random() * 4,
+      color
+    });
+  }
+}
+
+function spawnTrail() {
+  if (state !== 'playing') return;
+  particles.push({
+    x: player.x - camera.x,
+    y: player.y + PLAYER_SIZE,
+    vx: -1 + Math.random() * -1,
+    vy: Math.random() * 2 - 1,
+    life: 15 + Math.random() * 10,
+    maxLife: 25,
+    size: 2 + Math.random() * 3,
+    color: PLAYER_GLOW
+  });
+}
+
+function updateParticles() {
+  for (let i = particles.length - 1; i >= 0; i--) {
+    const p = particles[i];
+    p.x += p.vx;
+    p.y += p.vy;
+    p.life--;
+    if (p.life <= 0) particles.splice(i, 1);
+  }
+}
+
+function drawParticles() {
+  for (const p of particles) {
+    const alpha = p.life / p.maxLife;
+    ctx.globalAlpha = alpha;
+    ctx.fillStyle = p.color;
+    ctx.fillRect(p.x - p.size/2, p.y - p.size/2, p.size, p.size);
+  }
+  ctx.globalAlpha = 1;
+}
+
+// Collision
+function hitSpike(sx, sy, sw, sh) {
+  // Triangle collision (approximate with inner rect)
+  const px = player.x - camera.x, py = player.y;
+  const pr = PLAYER_SIZE * 0.4;
+  const cx = sx - camera.x + sw / 2, cy = sy + sh * 0.3;
+  const hw = sw * 0.3, hh = sh * 0.6;
+  return px + pr > cx - hw && px + PLAYER_SIZE - pr < cx + hw &&
+         py + PLAYER_SIZE > cy && py + pr < cy + hh;
+}
+
+function hitBlock(bx, by, bw, bh) {
+  const px = player.x - camera.x, py = player.y;
+  return px + PLAYER_SIZE > bx - camera.x && px < bx - camera.x + bw &&
+         py + PLAYER_SIZE > by && py < by + bh;
+}
+
+// Draw functions
+function drawBg() {
+  bgPulse += 0.01;
+  const ci = Math.floor(bgPulse) % BG_COLORS.length;
+  const ni = (ci + 1) % BG_COLORS.length;
+  const t = bgPulse - Math.floor(bgPulse);
+
+  // Interpolate bg colors
+  ctx.fillStyle = BG_COLORS[ci];
+  ctx.fillRect(0, 0, W, H);
+
+  // Grid lines
+  ctx.strokeStyle = 'rgba(255,255,255,0.03)';
+  ctx.lineWidth = 1;
+  const offsetX = (-camera.x * 0.5) % 60;
+  for (let gx = offsetX; gx < W; gx += 60) {
+    ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, GROUND_Y); ctx.stroke();
+  }
+  for (let gy = 0; gy < GROUND_Y; gy += 60) {
+    ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke();
+  }
+}
+
+function drawDecorations() {
+  ctx.globalAlpha = 0.08;
+  for (const d of decorations) {
+    const dx = d.x - camera.x * d.speed;
+    if (dx < -50 || dx > W + 50) continue;
+    ctx.save();
+    ctx.translate(dx, d.y);
+    ctx.rotate(frameCount * 0.01 * d.speed);
+    ctx.fillStyle = '#ffffff';
+    if (d.type === 'diamond') {
+      ctx.beginPath();
+      ctx.moveTo(0, -d.size);
+      ctx.lineTo(d.size, 0);
+      ctx.lineTo(0, d.size);
+      ctx.lineTo(-d.size, 0);
+      ctx.closePath();
+      ctx.fill();
+    } else {
+      ctx.fillRect(-d.size/2, -d.size/2, d.size, d.size);
+    }
+    ctx.restore();
+  }
+  ctx.globalAlpha = 1;
+}
+
+function drawGround() {
+  // Main ground
+  ctx.fillStyle = GROUND_COLOR;
+  ctx.fillRect(0, GROUND_Y, W, H - GROUND_Y);
+  // Top line with glow
+  ctx.shadowColor = PLAYER_GLOW;
+  ctx.shadowBlur = 8;
+  ctx.strokeStyle = '#ffffff';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(0, GROUND_Y);
+  ctx.lineTo(W, GROUND_Y);
+  ctx.stroke();
+  ctx.shadowBlur = 0;
+
+  // Ground grid
+  ctx.strokeStyle = 'rgba(255,255,255,0.05)';
+  const gOff = (-camera.x) % BLOCK;
+  for (let gx = gOff; gx < W; gx += BLOCK) {
+    ctx.beginPath(); ctx.moveTo(gx, GROUND_Y); ctx.lineTo(gx, H); ctx.stroke();
+  }
+  for (let gy = GROUND_Y; gy < H; gy += BLOCK) {
+    ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke();
+  }
+}
+
+function drawSpike(x, y, w, h) {
+  const sx = x - camera.x;
+  if (sx < -w || sx > W + w) return;
+  ctx.fillStyle = SPIKE_COLOR;
+  ctx.shadowColor = '#fff';
+  ctx.shadowBlur = 4;
+  ctx.beginPath();
+  ctx.moveTo(sx, y + h);
+  ctx.lineTo(sx + w / 2, y);
+  ctx.lineTo(sx + w, y + h);
+  ctx.closePath();
+  ctx.fill();
+  ctx.shadowBlur = 0;
+}
+
+function drawBlock(x, y, w, h) {
+  const bx = x - camera.x;
+  if (bx < -w || bx > W + w) return;
+  ctx.fillStyle = BLOCK_COLOR;
+  ctx.fillRect(bx, y, w, h);
+  ctx.strokeStyle = 'rgba(255,255,255,0.15)';
+  ctx.lineWidth = 1;
+  ctx.strokeRect(bx, y, w, h);
+  // Inner lines
+  ctx.strokeStyle = 'rgba(255,255,255,0.05)';
+  ctx.beginPath();
+  ctx.moveTo(bx, y); ctx.lineTo(bx + w, y + h);
+  ctx.moveTo(bx + w, y); ctx.lineTo(bx, y + h);
+  ctx.stroke();
+}
+
+function drawPlayer() {
+  const px = player.x - camera.x, py = player.y;
+  ctx.save();
+  ctx.translate(px + PLAYER_SIZE / 2, py + PLAYER_SIZE / 2);
+  ctx.rotate(player.rotation);
+
+  // Glow
+  ctx.shadowColor = PLAYER_GLOW;
+  ctx.shadowBlur = 15;
+
+  // Main square
+  ctx.fillStyle = PLAYER_COLOR;
+  ctx.fillRect(-PLAYER_SIZE / 2, -PLAYER_SIZE / 2, PLAYER_SIZE, PLAYER_SIZE);
+
+  // Border
+  ctx.strokeStyle = '#ffffff';
+  ctx.lineWidth = 2;
+  ctx.strokeRect(-PLAYER_SIZE / 2, -PLAYER_SIZE / 2, PLAYER_SIZE, PLAYER_SIZE);
+
+  // Inner icon
+  ctx.shadowBlur = 0;
+  ctx.fillStyle = 'rgba(255,255,255,0.3)';
+  ctx.fillRect(-6, -6, 12, 12);
+
+  ctx.restore();
+}
+
+function drawUI() {
+  // Score / percentage
+  ctx.fillStyle = 'white';
+  ctx.font = 'bold 24px Arial';
+  ctx.textAlign = 'left';
+  ctx.fillText(`${score}%`, 20, 35);
+
+  // Attempts
+  ctx.font = '14px Arial';
+  ctx.fillText(`Attempt ${attempts + 1}`, 20, 55);
+
+  // Progress bar
+  const maxDist = obstacles.length > 0 ? obstacles[obstacles.length - 1].x || 8000 : 8000;
+  const progress = Math.min(camera.x / maxDist, 1);
+  ctx.fillStyle = 'rgba(255,255,255,0.2)';
+  ctx.fillRect(W / 2 - 100, 15, 200, 8);
+  ctx.fillStyle = PLAYER_GLOW;
+  ctx.fillRect(W / 2 - 100, 15, 200 * progress, 8);
+}
+
+function drawReady() {
+  ctx.fillStyle = 'white';
+  ctx.font = 'bold 32px Arial';
+  ctx.textAlign = 'center';
+  ctx.fillText('Geometry Dash', W / 2, H / 3);
+  ctx.font = '18px Arial';
+  ctx.fillText('Tap, click, or press Space to jump', W / 2, H / 3 + 40);
+}
+
+function drawDead() {
+  ctx.fillStyle = 'rgba(255,0,0,0.3)';
+  ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = 'white';
+  ctx.font = 'bold 28px Arial';
+  ctx.textAlign = 'center';
+  ctx.fillText('You crashed!', W / 2, H / 3);
+  ctx.font = '18px Arial';
+  ctx.fillText(`Score: ${score}%`, W / 2, H / 3 + 35);
+  ctx.fillText('Tap to retry', W / 2, H / 3 + 70);
+}
+
+function checkGaps() {
+  for (const o of obstacles) {
+    if (o.type !== 'gap') continue;
+    const gx = o.x - camera.x;
+    const px = player.x - camera.x;
+    if (px + PLAYER_SIZE > gx && px < gx + o.w) {
+      return true; // over a gap
+    }
+  }
+  return false;
+}
+
+function update() {
+  frameCount++;
+  if (state === 'ready') {
+    player.y = GROUND_Y - PLAYER_SIZE + Math.sin(frameCount * 0.05) * 3;
+    return;
+  }
+  if (state === 'dead') return;
+
+  // Move player forward, camera follows
+  player.x += gameSpeed;
+  camera.x = player.x - 100;
+
+  // Gravity
+  player.vy += GRAVITY;
+  player.y += player.vy;
+
+  // Rotation when airborne
+  if (!player.onGround) {
+    player.rotation += 0.08;
+  } else {
+    // Snap rotation to nearest 90 degrees
+    const target = Math.round(player.rotation / (Math.PI / 2)) * (Math.PI / 2);
+    player.rotation += (target - player.rotation) * 0.3;
+  }
+
+  // Ground collision
+  const overGap = checkGaps();
+  if (overGap && player.y + PLAYER_SIZE > GROUND_Y) {
+    // Fell in gap - die
+    die();
+    return;
+  }
+
+  if (player.y + PLAYER_SIZE >= GROUND_Y && !overGap) {
+    player.y = GROUND_Y - PLAYER_SIZE;
+    player.vy = 0;
+    player.onGround = true;
+  } else if (!overGap) {
+    player.onGround = false;
+  } else {
+    player.onGround = false;
+  }
+
+  // Ceiling
+  if (player.y < 0) {
+    player.y = 0;
+    player.vy = 0;
+  }
+
+  // Block collisions
+  for (const o of obstacles) {
+    if (o.type === 'block') {
+      const bx = o.x - camera.x;
+      const px = player.x - camera.x;
+      if (px + PLAYER_SIZE > bx && px < bx + o.w &&
+          player.y + PLAYER_SIZE > o.y && player.y < o.y + o.h) {
+        // Land on top
+        if (player.vy > 0 && player.y + PLAYER_SIZE - player.vy <= o.y + 4) {
+          player.y = o.y - PLAYER_SIZE;
+          player.vy = 0;
+          player.onGround = true;
+        } else {
+          // Hit side or bottom
+          die();
+          return;
+        }
+      }
+    }
+  }
+
+  // Spike collisions
+  for (const o of obstacles) {
+    if (o.type === 'spike' && hitSpike(o.x, o.y, o.w, o.h)) {
+      die();
+      return;
+    }
+  }
+
+  // Score based on distance
+  const maxDist = obstacles.length > 0 ? obstacles[obstacles.length - 1].x || 8000 : 8000;
+  score = Math.min(Math.floor((camera.x / maxDist) * 100), 100);
+
+  // Trail particles
+  if (frameCount % 2 === 0) spawnTrail();
+
+  // Gradually speed up
+  gameSpeed = SPEED + camera.x * 0.0001;
+}
+
+function die() {
+  state = 'dead';
+  player.dead = true;
+  frameCount = 0;
+  const px = player.x - camera.x;
+  spawnParticles(px + PLAYER_SIZE/2, player.y + PLAYER_SIZE/2, PLAYER_COLOR, 30);
+  spawnParticles(px + PLAYER_SIZE/2, player.y + PLAYER_SIZE/2, '#ffffff', 15);
+}
+
+function loop() {
+  requestAnimationFrame(loop);
+  update();
+  updateParticles();
+
+  drawBg();
+  drawDecorations();
+  drawGround();
+
+  // Draw obstacles
+  for (const o of obstacles) {
+    if (o.type === 'spike') drawSpike(o.x, o.y, o.w, o.h);
+    else if (o.type === 'block') drawBlock(o.x, o.y, o.w, o.h);
+    // Gaps are just absence of ground - draw gap edges
+    else if (o.type === 'gap') {
+      const gx = o.x - camera.x;
+      if (gx > -o.w && gx < W + o.w) {
+        ctx.fillStyle = '#000';
+        ctx.fillRect(gx, GROUND_Y, o.w, H - GROUND_Y);
+      }
+    }
+  }
+
+  drawParticles();
+  if (!player.dead) drawPlayer();
+  drawUI();
+
+  if (state === 'ready') drawReady();
+  if (state === 'dead') drawDead();
+}
+loop();
+</script>
+</body>
+</html>

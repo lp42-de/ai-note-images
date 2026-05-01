@@ -1,0 +1,318 @@
+{
+  "slug": "little",
+  "title": {
+    "en": "Little"
+  },
+  "subtitle": {
+    "en": "All the big things"
+  },
+  "coverImage": "/journey/little-cover.webp",
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "image": "/journey/little-1.jpg",
+      "caption": {
+        "en": "She insisted Pooh needed a diaper too"
+      },
+      "story": {
+        "en": "The living room floor. Pink boots, purple sweater, and a Winnie the Pooh in a diaper she put on herself. She looked at me like this was obviously the right thing to do.\n\nIt was. It obviously was."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "She's always hungry."
+      },
+      "cutouts": {
+        "character": "lj1-totoro-pooh.webp"
+      }
+    },
+    {
+      "id": 2,
+      "image": "/journey/little-2.jpg",
+      "caption": {
+        "en": "The face before the food arrives"
+      },
+      "story": {
+        "en": "A restaurant table. White plate, napkin folded, blue fork gripped like a weapon. She's grinning at me with the particular intensity of someone who has been promised chicken nuggets.\n\nThe waiter isn't fast enough. He never is."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "Then the volume goes up."
+      },
+      "cutouts": {
+        "character": "lj2-ponyo-hungry.webp"
+      }
+    },
+    {
+      "id": 3,
+      "image": "/journey/little-3.jpg",
+      "caption": {
+        "en": "This is how she enters every room"
+      },
+      "story": {
+        "en": "Arms wide. Smile wider. The whole restaurant just became her stage. Other parents glance over — some with sympathy, some with envy.\n\nI stopped being embarrassed about this months ago. Now I just document it."
+      },
+      "sentiment": "joyful",
+      "bridge": {
+        "en": "Outside, spring is happening."
+      },
+      "cutouts": {
+        "character": "lj3-mei-arms.webp"
+      }
+    },
+    {
+      "id": 4,
+      "image": "/journey/little-4.jpg",
+      "caption": {
+        "en": "Her first spring she'll actually remember"
+      },
+      "story": {
+        "en": "Cherry blossoms. Blue sky. Green grass that hasn't been mowed yet. She stands in the middle of it all like the world arranged this for her specifically.\n\nIt didn't. But she doesn't know that yet, and I'm not telling."
+      },
+      "sentiment": "joyful",
+      "bridge": {
+        "en": "She reaches for everything."
+      },
+      "cutouts": {
+        "character": "lj4-mei-blossoms.webp"
+      }
+    },
+    {
+      "id": 5,
+      "image": "/journey/little-5.jpg",
+      "caption": {
+        "en": "Everything deserves to be touched at least once"
+      },
+      "story": {
+        "en": "The flower market. She's reaching up, fingers almost touching petals she's not supposed to touch. Pink and white blooms stacked around her like a gentle wall.\n\nI should stop her. I don't. Some rules are suggestions."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "She has a quieter side too."
+      },
+      "cutouts": {
+        "character": "lj5-ponyo-flowers.webp"
+      }
+    },
+    {
+      "id": 6,
+      "image": "/journey/little-6.jpg",
+      "caption": {
+        "en": "Already deciding who she wants to be"
+      },
+      "story": {
+        "en": "The garden. Purple flowers, white fence, overcast sky. She stands with a composure that doesn't belong to someone her age. Not smiling, not frowning. Just being.\n\nShe does this sometimes. Goes somewhere inside herself. I wait."
+      },
+      "sentiment": "peaceful",
+      "bridge": {
+        "en": "Then the world opens up again."
+      },
+      "cutouts": {
+        "character": "lj6-kiki-garden.webp"
+      }
+    },
+    {
+      "id": 7,
+      "image": "/journey/little-7.jpg",
+      "caption": {
+        "en": "She belongs in every story"
+      },
+      "story": {
+        "en": "A cartoon wall. Purple characters, green hills, painted clouds. She stands in front of it like she walked out of the illustration and forgot to go back in.\n\nEvery mural, every drawing, every picture book — she thinks they're all about her. She might be right."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "She has subjects to rule."
+      },
+      "cutouts": {
+        "character": "lj7-mei-mural.webp"
+      }
+    },
+    {
+      "id": 8,
+      "image": "/journey/little-8.jpg",
+      "caption": {
+        "en": "A quiet throne in a noisy kingdom"
+      },
+      "story": {
+        "en": "A white rocking chair in a toy store. She's holding a doll, sitting like a queen receiving guests. The shy smile says she knows exactly how this looks.\n\nShe's three. She already has a public persona."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "She's not always alone."
+      },
+      "cutouts": {
+        "character": "lj8-chihiro-chair.webp"
+      }
+    },
+    {
+      "id": 9,
+      "image": "/journey/little-9.jpg",
+      "caption": {
+        "en": "Two heads bent over the same small wonder"
+      },
+      "story": {
+        "en": "A restaurant booth. Her and her sister, heads almost touching, looking down at something together. A pink stuffed animal between them. Adults blur in the background.\n\nThis is the photo I'll keep longest. Two people who chose each other before they could choose anything."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "She's learning to reach."
+      },
+      "cutouts": {
+        "character": "lj9-soot-sprites.webp"
+      }
+    },
+    {
+      "id": 10,
+      "image": "/journey/little-10.jpg",
+      "caption": {
+        "en": "She can't reach all the keys yet. She tries anyway."
+      },
+      "story": {
+        "en": "The piano. She's leaning forward on the bench, arms stretched, fingers finding keys by feel. The tablet on the music stand shows notes she can't read yet.\n\nShe plays anyway. Wrong notes, right spirit. That's the whole lesson."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "She's small next to big things."
+      },
+      "cutouts": {
+        "character": "lj10-ponyo-piano.webp"
+      }
+    },
+    {
+      "id": 11,
+      "image": "/journey/little-11.jpg",
+      "caption": {
+        "en": "Taking her to see things bigger than both of us"
+      },
+      "story": {
+        "en": "An art museum. White walls, a dark sculpture three times her height. She stands next to it in colorful sneakers, looking up.\n\nI bring her to places like this not because she'll understand. Because someday she'll remember that I tried."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "She insists on helping."
+      },
+      "cutouts": {
+        "character": "lj11-mahito-museum.webp"
+      }
+    },
+    {
+      "id": 12,
+      "image": "/journey/little-12.jpg",
+      "caption": {
+        "en": "She insisted on her own cart"
+      },
+      "story": {
+        "en": "The grocery store. A child-sized cart, a determined grip, an aisle of things taller than her. She's helping. She's very serious about it.\n\nThe cart has one apple in it. It's the most important apple in the store."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "Summer hits different."
+      },
+      "cutouts": {
+        "character": "lj12-mei-cart.webp"
+      }
+    },
+    {
+      "id": 13,
+      "image": "/journey/little-13.jpg",
+      "caption": {
+        "en": "The speed limit doesn't apply to her"
+      },
+      "story": {
+        "en": "Sidewalk, tricycle, full volume. Arms out, mouth open, the sheer physics of joy in motion. A doll sits forgotten behind her, holding on for dear life.\n\nI'm running to keep up. I'm always running to keep up."
+      },
+      "sentiment": "joyful",
+      "bridge": {
+        "en": "She walks ahead now."
+      },
+      "cutouts": {
+        "character": "lj13-ponyo-run.webp"
+      }
+    },
+    {
+      "id": 14,
+      "image": "/journey/little-14.jpg",
+      "caption": {
+        "en": "She keeps walking ahead. I keep following."
+      },
+      "story": {
+        "en": "The brick sidewalk. Summer dress, hair blowing, looking back over her shoulder with a smile that knows I'm watching.\n\nShe walks ahead more often now. I follow. That's the whole job description, updated."
+      },
+      "sentiment": "peaceful",
+      "bridge": {
+        "en": "She's ordering for herself."
+      },
+      "cutouts": {
+        "character": "lj14-kiki-walk.webp"
+      }
+    },
+    {
+      "id": 15,
+      "image": "/journey/little-15.jpg",
+      "caption": {
+        "en": "She orders for herself now"
+      },
+      "story": {
+        "en": "A restaurant. Confident smile, denim jacket, menu she's pretending to read. She knows what she wants. She always knows what she wants.\n\nI don't remember when she stopped needing help with menus. I just noticed one day that she'd stopped."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "She's reading the fine print."
+      },
+      "cutouts": {
+        "character": "lj15-chihiro-smile.webp"
+      }
+    },
+    {
+      "id": 16,
+      "image": "/journey/little-16.jpg",
+      "caption": {
+        "en": "She's reading the margarita menu. She's three."
+      },
+      "story": {
+        "en": "A Mexican restaurant. She's looking up from the menu with that expression — the one where she's daring you to say something. Her finger is pointing at the cantina section.\n\nI don't correct her. I just take the photo."
+      },
+      "sentiment": "joyful",
+      "bridge": {
+        "en": "She knows what she wants."
+      },
+      "cutouts": {
+        "character": "lj16-mei-menu.webp"
+      }
+    },
+    {
+      "id": 17,
+      "image": "/journey/little-17.jpg",
+      "caption": {
+        "en": "I'll have this one, she said, pointing"
+      },
+      "story": {
+        "en": "Same restaurant, closer. The smirk. The pointed finger. The absolute certainty of someone who has never been wrong about anything in her entire three years.\n\nShe pointed at the cantina section. Noted. Filed. Will revisit in eighteen years."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "And then she just looked at me."
+      },
+      "cutouts": {
+        "character": "lj17-ponyo-point.webp"
+      }
+    },
+    {
+      "id": 18,
+      "image": "/journey/little-18.jpg",
+      "caption": {
+        "en": "Sometimes she looks at me like she already knows everything"
+      },
+      "story": {
+        "en": "Daisies. Overcast light. A stuffed animal tucked under one arm. She's looking straight at the camera — straight at me — with an expression that doesn't belong on a face that young.\n\nNot smiling. Not serious. Just present. Like she's the one taking notes."
+      },
+      "sentiment": "peaceful",
+      "cutouts": {
+        "character": "lj18-mei-daisies.webp"
+      }
+    }
+  ]
+}

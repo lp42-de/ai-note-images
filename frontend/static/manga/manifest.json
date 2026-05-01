@@ -1,0 +1,14 @@
+{
+  "series": [
+    {
+      "slug": "42-samurais",
+      "title": "42 Samurais",
+      "author": "Elena Chow",
+      "description": "A 5-year-old girl walks into a Japanese dojo and discovers a world of wooden swords, silent footwork, and a mysterious girl named Sasaki Kojiro.",
+      "coverImage": "/manga/42-samurais/cover.webp",
+      "publishedAt": "2026-03-13",
+      "bookCount": 2,
+      "chapterCount": 15
+    }
+  ]
+}

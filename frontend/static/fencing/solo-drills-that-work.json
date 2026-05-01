@@ -1,0 +1,203 @@
+{
+  "slug": "solo-drills-that-work",
+  "title": {
+    "en": "Solo Drills That Actually Work"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Solo Drills That Actually Work"
+      },
+      "subheading": {
+        "en": "No partner? No excuse. Twenty minutes. Go."
+      },
+      "bridge": {
+        "en": "You want to get better but you only have club twice a week. Here's what you do with the other five days..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#0f172a'/><defs><linearGradient id='sd-g1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.3'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#sd-g1)'/><g transform='translate(170,95)'><circle cx='0' cy='-30' r='10' fill='none' stroke='#f59e0b' stroke-width='2.5'/><line x1='0' y1='-20' x2='0' y2='10' stroke='#f59e0b' stroke-width='2.5'/><line x1='-10' y1='25' x2='0' y2='10' stroke='#f59e0b' stroke-width='2.5'/><line x1='10' y1='25' x2='0' y2='10' stroke='#f59e0b' stroke-width='2.5'/><line x1='0' y1='-8' x2='30' y2='-20' stroke='#f59e0b' stroke-width='2'/><line x1='30' y1='-20' x2='50' y2='-20' stroke='#f59e0b' stroke-width='2'/><circle cx='-60' cy='0' r='3' fill='#2563eb' opacity='0'/><circle cx='60' cy='0' r='3' fill='#2563eb' opacity='0'/></g><g transform='translate(170,150)'><rect x='-55' y='-14' width='110' height='28' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='4' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>20 MINUTES</text></g><text x='170' y='200' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>no partner needed. no excuses left.</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why Solo Practice Matters"
+      },
+      "quote": {
+        "en": "Club twice a week builds a hobby fencer. Daily solo work builds a competitor."
+      },
+      "attribution": {
+        "en": "Training reality"
+      },
+      "body": {
+        "en": "Most club fencers train 2-3 times a week. That's 4-6 hours of blade time. It's enough to learn the sport. It's not enough to compete seriously.\n\nHere's the math. Your opponents at tournaments are training too. If they fence 3 times at club AND practice solo 4 times a week, they're getting double your reps. Over a season, that gap is enormous.\n\nSolo practice isn't a substitute for partner work. You can't practice parry-riposte timing alone. But footwork, point control, conditioning, and mental rehearsal? Those are all solo skills. And they're the foundation everything else sits on.\n\nThe fencers who improve fastest aren't the ones with the most talent. They're the ones who train when nobody's watching. Twenty minutes a day, five days a week, changes your trajectory completely."
+      },
+      "bridge": {
+        "en": "Here's the 20-minute protocol..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>the math doesn't lie</text><g transform='translate(85,110)'><rect x='-60' y='-45' width='120' height='90' rx='8' fill='#1e293b' stroke='#334155' stroke-width='1.5'/><text x='0' y='-25' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>CLUB ONLY</text><text x='0' y='-5' fill='#2563eb' font-size='22' text-anchor='middle' font-weight='700' font-family='sans-serif'>6h</text><text x='0' y='12' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>per week</text><text x='0' y='30' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>hobby fencer</text></g><g transform='translate(255,110)'><rect x='-60' y='-45' width='120' height='90' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-25' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>CLUB + SOLO</text><text x='0' y='-5' fill='#f59e0b' font-size='22' text-anchor='middle' font-weight='700' font-family='sans-serif'>12h</text><text x='0' y='12' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>per week</text><text x='0' y='30' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>competitor</text></g><text x='170' y='195' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>20 min/day x 5 days = trajectory change</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The 20-Minute Solo Protocol"
+      },
+      "quote": {
+        "en": "Five blocks. Four minutes each. No wasted time."
+      },
+      "attribution": {
+        "en": "Session design"
+      },
+      "body": {
+        "en": "This is your daily session. Twenty minutes, five blocks, no excuses.\n\nBLOCK 1: FOOTWORK (4 min)\nAdvance-retreat sequences. Lunge recovery. Speed ladder patterns. Get your legs warm and your feet precise.\n\nBLOCK 2: POINT CONTROL (4 min)\nWall target work. Hit the same spot from different distances. Accuracy under fatigue.\n\nBLOCK 3: SHADOW FENCING (4 min)\nVisualize an opponent. Fence a full bout in your head. Move your body through the actions.\n\nBLOCK 4: STRENGTH + AGILITY (4 min)\nWall sits, jump squats, single-leg balance, lateral hops. Fencing-specific conditioning.\n\nBLOCK 5: MENTAL REHEARSAL (4 min)\nSimulated pressure. Timer drills. Competition visualization. This is where training meets performance.\n\nNo gym required. No equipment beyond your weapon and a wall. Do it in your garage, your yard, or your living room."
+      },
+      "bridge": {
+        "en": "Let's break down each block, starting with footwork..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='700' font-family='sans-serif'>20-MINUTE PROTOCOL</text><g transform='translate(50,70)'><rect x='-30' y='-15' width='60' height='30' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='4' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>FEET</text></g><g transform='translate(120,70)'><rect x='-30' y='-15' width='60' height='30' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='4' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>POINT</text></g><g transform='translate(190,70)'><rect x='-30' y='-15' width='60' height='30' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='4' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>SHADOW</text></g><g transform='translate(260,70)'><rect x='-30' y='-15' width='60' height='30' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-2' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>STRENGTH</text><text x='0' y='10' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>+ AGILITY</text></g><g transform='translate(155,120)'><rect x='-30' y='-15' width='60' height='30' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='4' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>MENTAL</text></g><text x='50' y='105' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>4 min</text><text x='120' y='105' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>4 min</text><text x='190' y='105' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>4 min</text><text x='260' y='105' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>4 min</text><text x='155' y='155' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>4 min</text><g transform='translate(170,185)'><rect x='-90' y='-12' width='180' height='24' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='0' y='4' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>garage, yard, or living room</text></g></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Footwork Ladder"
+      },
+      "quote": {
+        "en": "Your blade is only as good as the legs carrying it."
+      },
+      "attribution": {
+        "en": "Footwork fundamentals"
+      },
+      "body": {
+        "en": "Four minutes. Set a timer. Go.\n\nSET 1 (60s): Basic advance-retreat. Focus on form. Back foot pushes the advance. Front foot leads the retreat. Stay low in your guard. No bouncing.\n\nSET 2 (60s): Double advance-retreat. Two advances, two retreats. Maintain rhythm. Don't let the second advance get lazy.\n\nSET 3 (60s): Advance-advance-lunge, recover. Full extension, fast recovery back to guard. Repeat. This is your attack sequence -- make it automatic.\n\nSET 4 (60s): Speed round. Same advance-retreat, but as fast as you can while keeping form. The moment your form breaks, slow down. Speed without form is just flailing.\n\nVariation: add a fleche or balestra. Mix in direction changes. The goal is to make footwork feel like breathing -- automatic, effortless, and always available."
+      },
+      "bridge": {
+        "en": "Now add the blade..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>FOOTWORK LADDER — 4 MIN</text><g transform='translate(170,65)'><rect x='-120' y='-15' width='240' height='28' rx='5' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='-100' y='3' fill='#2563eb' font-size='8' font-weight='600' font-family='sans-serif'>SET 1</text><text x='-40' y='3' fill='#94a3b8' font-size='8' font-family='sans-serif'>advance-retreat (form)</text><text x='100' y='3' fill='#64748b' font-size='7' font-family='sans-serif'>60s</text></g><g transform='translate(170,100)'><rect x='-120' y='-15' width='240' height='28' rx='5' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='-100' y='3' fill='#2563eb' font-size='8' font-weight='600' font-family='sans-serif'>SET 2</text><text x='-40' y='3' fill='#94a3b8' font-size='8' font-family='sans-serif'>double advance-retreat</text><text x='100' y='3' fill='#64748b' font-size='7' font-family='sans-serif'>60s</text></g><g transform='translate(170,135)'><rect x='-120' y='-15' width='240' height='28' rx='5' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='-100' y='3' fill='#f59e0b' font-size='8' font-weight='600' font-family='sans-serif'>SET 3</text><text x='-40' y='3' fill='#94a3b8' font-size='8' font-family='sans-serif'>adv-adv-lunge-recover</text><text x='100' y='3' fill='#64748b' font-size='7' font-family='sans-serif'>60s</text></g><g transform='translate(170,170)'><rect x='-120' y='-15' width='240' height='28' rx='5' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='-100' y='3' fill='#f59e0b' font-size='8' font-weight='600' font-family='sans-serif'>SET 4</text><text x='-40' y='3' fill='#94a3b8' font-size='8' font-family='sans-serif'>speed round (keep form!)</text><text x='100' y='3' fill='#64748b' font-size='7' font-family='sans-serif'>60s</text></g><text x='170' y='210' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>make footwork feel like breathing</text></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Wall Target Point Control"
+      },
+      "quote": {
+        "en": "If you can't hit a piece of tape on a wall, you can't hit a moving target on a fencer."
+      },
+      "attribution": {
+        "en": "Precision training"
+      },
+      "body": {
+        "en": "Put a piece of tape on a wall at chest height. That's your target. Now train your point.\n\nDRILL 1: STANDING HITS. From en-garde, extend and touch the tape. Recover. Repeat 20 times. Focus on the point arriving at exactly the same spot every time.\n\nDRILL 2: LUNGE HITS. From lunge distance, attack the tape. Full extension, full lunge. The point must hit the tape, not the wall around it. If you miss, slow down.\n\nDRILL 3: DISTANCE VARIATION. Hit the tape from close range. Then take a step back and hit it again. Another step back. Keep hitting the same spot from increasing distances. This trains your arm extension to adjust automatically.\n\nDRILL 4: FATIGUE HITS. Do 20 jump squats, then immediately hit the tape 10 times. Your arm shakes. Your point wanders. Train accuracy when your body is tired -- because that's when it matters most in a bout."
+      },
+      "bridge": {
+        "en": "Now fence without an opponent..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>WALL TARGET — 4 MIN</text><g transform='translate(170,110)'><rect x='50' y='-60' width='8' height='120' rx='2' fill='#1e293b' stroke='#334155' stroke-width='1'/><rect x='51' y='-5' width='6' height='10' rx='1' fill='#f59e0b'/><text x='70' y='2' fill='#f59e0b' font-size='7' font-family='sans-serif'>target</text><g transform='translate(-40,0)'><circle cx='0' cy='-25' r='7' fill='none' stroke='#2563eb' stroke-width='2'/><line x1='0' y1='-18' x2='0' y2='5' stroke='#2563eb' stroke-width='2'/><line x1='-8' y1='18' x2='0' y2='5' stroke='#2563eb' stroke-width='2'/><line x1='8' y1='18' x2='0' y2='5' stroke='#2563eb' stroke-width='2'/><line x1='0' y1='-12' x2='40' y2='-15' stroke='#2563eb' stroke-width='2'/><line x1='40' y1='-15' x2='90' y2='-2' stroke='#f59e0b' stroke-width='1.5' stroke-dasharray='4 3'/></g></g><g transform='translate(50,185)'><text x='0' y='0' fill='#94a3b8' font-size='7' font-family='sans-serif'>standing</text></g><g transform='translate(110,185)'><text x='0' y='0' fill='#94a3b8' font-size='7' font-family='sans-serif'>lunge</text></g><g transform='translate(170,185)'><text x='0' y='0' fill='#94a3b8' font-size='7' font-family='sans-serif'>distance</text></g><g transform='translate(240,185)'><text x='0' y='0' fill='#f59e0b' font-size='7' font-weight='600' font-family='sans-serif'>fatigue</text></g><line x1='50' y1='195' x2='270' y2='195' stroke='#334155' stroke-width='1'/><path d='M50,195 L270,195' stroke='#2563eb' stroke-width='2' stroke-dasharray='55 5'/></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Shadow Fencing"
+      },
+      "quote": {
+        "en": "The opponent in your head is the best training partner you'll ever have."
+      },
+      "attribution": {
+        "en": "Mental rehearsal"
+      },
+      "body": {
+        "en": "Shadow fencing is fencing a full bout against an imaginary opponent. It sounds weird. It's wildly effective.\n\nHere's how to do it properly:\n\nSTEP 1: PICK AN OPPONENT. Someone you've fenced before. Someone you'll face at the next tournament. A specific style -- 'tall lefty who likes to attack.'\n\nSTEP 2: FENCE THE BOUT. Move your feet, extend your arm, lunge, parry. Full physical actions, not just mental visualization. Your body needs to rehearse the movements.\n\nSTEP 3: REACT TO THEM. Don't just attack into empty space. Imagine their response. They parry -- you disengage. They attack -- you take the parry. They retreat -- you close distance.\n\nSTEP 4: KEEP SCORE. 'I scored with the fleche. 1-0.' 'They got me with a counter-attack. 1-1.' Keeping score adds structure and prevents the drill from drifting.\n\nFour minutes of shadow fencing gives your brain hundreds of micro-decisions. That's the same decision volume as a real bout, without needing a partner."
+      },
+      "bridge": {
+        "en": "Now let's build the body underneath the skills..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>SHADOW FENCING — 4 MIN</text><g transform='translate(110,110)'><circle cx='0' cy='-25' r='8' fill='none' stroke='#2563eb' stroke-width='2'/><line x1='0' y1='-17' x2='0' y2='8' stroke='#2563eb' stroke-width='2'/><line x1='-8' y1='22' x2='0' y2='8' stroke='#2563eb' stroke-width='2'/><line x1='8' y1='22' x2='0' y2='8' stroke='#2563eb' stroke-width='2'/><line x1='0' y1='-8' x2='25' y2='-18' stroke='#2563eb' stroke-width='2'/><line x1='25' y1='-18' x2='45' y2='-18' stroke='#f59e0b' stroke-width='2'/></g><g transform='translate(230,110)' opacity='0.3'><circle cx='0' cy='-25' r='8' fill='none' stroke='#94a3b8' stroke-width='2' stroke-dasharray='3 2'/><line x1='0' y1='-17' x2='0' y2='8' stroke='#94a3b8' stroke-width='2' stroke-dasharray='3 2'/><line x1='-8' y1='22' x2='0' y2='8' stroke='#94a3b8' stroke-width='2' stroke-dasharray='3 2'/><line x1='8' y1='22' x2='0' y2='8' stroke='#94a3b8' stroke-width='2' stroke-dasharray='3 2'/><line x1='0' y1='-8' x2='-25' y2='-18' stroke='#94a3b8' stroke-width='2' stroke-dasharray='3 2'/><line x1='-25' y1='-18' x2='-45' y2='-18' stroke='#94a3b8' stroke-width='2' stroke-dasharray='3 2'/><text x='0' y='45' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>imagined</text></g><g transform='translate(170,175)'><rect x='-80' y='-14' width='160' height='28' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='0' y='4' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>pick opponent + keep score + react</text></g></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Balance and Agility"
+      },
+      "quote": {
+        "en": "You can't lunge if you can't balance. You can't recover if you can't hop."
+      },
+      "attribution": {
+        "en": "Athletic foundation"
+      },
+      "body": {
+        "en": "Fencing demands explosive movement from awkward positions. Build the foundation.\n\nSINGLE-LEG STANCE: Stand on your front leg in en-garde position. Hold 30 seconds. Switch to back leg. Hold 30 seconds. If it's easy, close your eyes. Balance is the foundation of every action.\n\nLATERAL HOPS: Stand on one foot. Hop sideways 6 inches and stick the landing. Hold for 2 seconds. Hop back. Repeat 10 each side. This trains the lateral stability your ankles need during direction changes.\n\nSPLIT JUMPS: Start in a lunge position. Jump and switch legs mid-air. Land in a lunge on the other side. 10 reps. This builds the explosive power for lunge recovery.\n\nCARIOCA DRILL: Sideways stepping with crossovers. 30 seconds each direction. This improves hip mobility and coordination -- both critical for complex footwork.\n\nFour minutes of these drills builds the athlete underneath the fencer."
+      },
+      "bridge": {
+        "en": "Now add fencing-specific strength..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>BALANCE + AGILITY — 4 MIN</text><g transform='translate(85,80)'><rect x='-55' y='-22' width='110' height='44' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>SINGLE LEG</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>30s each, eyes closed</text></g><g transform='translate(255,80)'><rect x='-55' y='-22' width='110' height='44' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>LATERAL HOPS</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>10 each side, stick it</text></g><g transform='translate(85,150)'><rect x='-55' y='-22' width='110' height='44' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>SPLIT JUMPS</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>10 reps, lunge to lunge</text></g><g transform='translate(255,150)'><rect x='-55' y='-22' width='110' height='44' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>CARIOCA</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>30s each direction</text></g></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Strength Basics for Fencers"
+      },
+      "quote": {
+        "en": "You don't need a gym. You need a wall and your own body weight."
+      },
+      "attribution": {
+        "en": "Fencing-specific strength"
+      },
+      "body": {
+        "en": "These four exercises target exactly the muscles fencing demands. No equipment needed.\n\nWALL SITS: Back against the wall, thighs parallel to the floor. Hold 45 seconds. This builds the isometric quad endurance you need to stay low in your guard for an entire bout.\n\nJUMP SQUATS: Regular squat, then explode upward. Land soft, immediately go into the next squat. 15 reps. This is your lunge power. Every explosive lunge comes from this movement pattern.\n\nCALF RAISES: Stand on the edge of a step, rise onto your toes, lower slowly. 20 reps each leg. Your calves drive every advance and retreat. Most fencers neglect them until they cramp.\n\nPLANK: Hold for 60 seconds. Core stability controls your balance during lunges and recoveries. A weak core means a wobbly lunge, a slow recovery, and wasted energy.\n\nFour exercises. Four minutes. The difference shows up in the third period when everyone else is fading."
+      },
+      "bridge": {
+        "en": "Physical training is half of it. Now add pressure..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>STRENGTH — 4 MIN</text><g transform='translate(85,80)'><rect x='-55' y='-22' width='110' height='44' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>WALL SITS</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>45s hold, thighs parallel</text></g><g transform='translate(255,80)'><rect x='-55' y='-22' width='110' height='44' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>JUMP SQUATS</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>15 reps, land soft</text></g><g transform='translate(85,150)'><rect x='-55' y='-22' width='110' height='44' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>CALF RAISES</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>20 each leg, slow lower</text></g><g transform='translate(255,150)'><rect x='-55' y='-22' width='110' height='44' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>PLANK</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>60s hold, core tight</text></g><text x='170' y='205' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>the difference shows in the 3rd period</text></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Add Pressure and Track Progress"
+      },
+      "quote": {
+        "en": "Practice without pressure is just exercise. Practice with pressure is training."
+      },
+      "attribution": {
+        "en": "Performance science"
+      },
+      "body": {
+        "en": "Solo practice becomes powerful when you add simulated pressure and track your progress.\n\nTHE MENTAL LAYER:\n-- Use a timer. Every drill has a countdown. Time pressure mimics competition urgency.\n-- Keep score. In shadow fencing, track the score. Fence to 5. Feel the pressure of 4-4.\n-- Add fatigue sets. Do your point control drill AFTER jump squats. Accuracy under fatigue is competition reality.\n-- Visualize stakes. 'This is the DE for the top 8. Score is 14-14. One touch decides it.' Make it real in your head.\n\nTRACKING PROGRESS:\n-- Video yourself once a month. Same drills, same angle. Compare across months.\n-- Track your wall-sit time. Your lunge reach. Your point accuracy percentage.\n-- Build a weekly schedule: Mon/Wed/Fri full protocol. Tue/Thu footwork-only sessions.\n\nThe schedule makes it a habit. The tracking makes it visible. And the pressure makes it transfer to competition."
+      },
+      "bridge": {
+        "en": "Let's close with who you are now..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>pressure + tracking = real growth</text><g transform='translate(85,90)'><rect x='-60' y='-35' width='120' height='75' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-18' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>ADD PRESSURE</text><text x='0' y='-2' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>timer countdowns</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>keep score</text><text x='0' y='22' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>fatigue sets</text><text x='0' y='34' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>visualize stakes</text></g><g transform='translate(255,90)'><rect x='-60' y='-35' width='120' height='75' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-18' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>TRACK PROGRESS</text><text x='0' y='-2' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>monthly video</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>wall-sit time</text><text x='0' y='22' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>accuracy %</text><text x='0' y='34' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>weekly schedule</text></g><g transform='translate(170,185)'><rect x='-100' y='-12' width='200' height='24' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='0' y='4' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>Mon/Wed/Fri full | Tue/Thu footwork</text></g></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Train When Nobody's Watching"
+      },
+      "quote": {
+        "en": "Champions are made in the garage. Tournaments just reveal them."
+      },
+      "attribution": {
+        "en": "Identity close"
+      },
+      "body": {
+        "en": "Most fencers wait for club to get better. They show up, fence, go home, and hope improvement happens by itself.\n\nYou're not most fencers.\n\nYou have a 20-minute protocol. Five blocks. Footwork that makes your legs automatic. Point control that makes your accuracy reliable. Shadow fencing that sharpens your decisions. Strength work that keeps you explosive in the third period. And mental pressure that makes practice feel like competition.\n\nYou don't need a partner. You don't need a gym. You don't need permission. You need twenty minutes and the willingness to show up.\n\nThe fencer who trains alone isn't lonely. They're ahead. Every solo session is a deposit the competition isn't making. When you meet them on the strip, you'll know. And they'll feel it.\n\nYou are a fencer who trains when nobody's watching. That's where champions are made."
+      },
+      "bridge": {
+        "en": "Twenty minutes. Every day. That's the whole secret."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><defs><radialGradient id='sd-rg' cx='50%' cy='50%' r='50%'><stop offset='0%' stop-color='#f59e0b' stop-opacity='0.15'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></radialGradient></defs><rect width='340' height='220' rx='18' fill='url(#sd-rg)'/><g transform='translate(170,85)'><circle cx='0' cy='0' r='50' fill='none' stroke='#f59e0b' stroke-width='2.5'/><circle cx='0' cy='0' r='35' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5' opacity='0.7'/><text x='0' y='-10' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>TRAIN</text><text x='0' y='4' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>WHEN</text><text x='0' y='18' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>NOBODY'S</text><text x='0' y='32' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>WATCHING</text></g><text x='170' y='165' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>every solo session is a deposit</text><text x='170' y='180' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>the competition isn't making.</text><text x='170' y='205' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>that's where champions are made.</text></svg>"
+    }
+  ]
+}

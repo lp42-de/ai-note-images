@@ -1,0 +1,203 @@
+{
+  "slug": "find-your-fight-zone",
+  "title": {
+    "en": "Find Your Fight Zone"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Find Your Fight Zone"
+      },
+      "subheading": {
+        "en": "Too calm and you're flat. Too amped and you're wild. The sweet spot wins."
+      },
+      "bridge": {
+        "en": "You've been told to 'just relax' before a bout. Here's why that's terrible advice..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#0f172a'/><defs><linearGradient id='fyz-g1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.3'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#fyz-g1)'/><g transform='translate(170,115)'><path d='M-120,30 Q-80,30 -50,10 Q-20,-10 0,-40 Q20,-10 50,10 Q80,30 120,30' fill='none' stroke='#2563eb' stroke-width='3' opacity='0.7'/><path d='M-120,30 Q-80,30 -50,10 Q-20,-10 0,-40' fill='none' stroke='#2563eb' stroke-width='3'/><path d='M0,-40 Q20,-10 50,10 Q80,30 120,30' fill='none' stroke='#ef4444' stroke-width='3'/><circle cx='0' cy='-40' r='6' fill='#f59e0b'/><text x='0' y='-50' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>OPTIMAL</text><text x='-100' y='48' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>flat</text><text x='100' y='48' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>panicked</text><text x='0' y='65' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>arousal level</text></g></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The Arousal Spectrum"
+      },
+      "quote": {
+        "en": "Energy is not the enemy. Uncontrolled energy is."
+      },
+      "attribution": {
+        "en": "Sport psychology"
+      },
+      "body": {
+        "en": "Your body has an energy dial that runs from flat to panicked. Most fencers think they need to be at one end or the other -- either totally calm or completely fired up.\n\nBoth are wrong.\n\nToo low and you're sluggish. Your feet are heavy. Your reactions are late. You watch touches happen to you.\n\nToo high and you're frantic. Your hand grips too tight. You lunge early. You chase the blade instead of reading the action.\n\nSomewhere in the middle is a zone where you're sharp, fast, and controlled. That's your fight zone. Every fencer's zone is in a slightly different place."
+      },
+      "bridge": {
+        "en": "So why does 'just relax' fail..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>the energy dial</text><g transform='translate(170,120)'><rect x='-130' y='-15' width='260' height='30' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><linearGradient id='fyz-bar' x1='0' y1='0' x2='1' y2='0'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.3'/><stop offset='40%' stop-color='#f59e0b' stop-opacity='0.5'/><stop offset='60%' stop-color='#f59e0b' stop-opacity='0.5'/><stop offset='100%' stop-color='#ef4444' stop-opacity='0.3'/></linearGradient><rect x='-126' y='-11' width='252' height='22' rx='4' fill='url(#fyz-bar)'/><text x='-100' y='4' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>FLAT</text><text x='0' y='4' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>ZONE</text><text x='100' y='4' fill='#ef4444' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>PANIC</text></g><g transform='translate(60,170)'><text x='0' y='0' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>heavy feet</text><text x='0' y='12' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>slow reactions</text></g><g transform='translate(170,170)'><text x='0' y='0' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>sharp + controlled</text><text x='0' y='12' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>fast + focused</text></g><g transform='translate(280,170)'><text x='0' y='0' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>tight grip</text><text x='0' y='12' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>wild lunges</text></g></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "Why 'Just Relax' Is Bad Advice"
+      },
+      "quote": {
+        "en": "Telling a fencer to relax before a bout is like telling a sprinter to slow down before a race."
+      },
+      "attribution": {
+        "en": "Coaching insight"
+      },
+      "body": {
+        "en": "You need energy to fence. Adrenaline sharpens your reflexes. Elevated heart rate gets blood to your muscles. Cortisol keeps you alert.\n\n'Just relax' tries to push you down to zero. But zero is the flat zone -- where touches land on you because you're not ready.\n\nThe goal is never to eliminate activation. The goal is to control it. A race car doesn't win by turning the engine off. It wins by hitting the right gear.\n\nInstead of 'relax,' think 'dial.' You need to find your specific RPM -- the level where your body is activated but your mind is clear."
+      },
+      "bridge": {
+        "en": "Science actually mapped this curve over 100 years ago..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><g transform='translate(170,110)'><path d='M-100,40 L-100,-50' fill='none' stroke='#334155' stroke-width='1'/><path d='M-100,40 L100,40' fill='none' stroke='#334155' stroke-width='1'/><text x='-100' y='58' fill='#64748b' font-size='8' font-family='sans-serif'>low energy</text><text x='100' y='58' fill='#64748b' font-size='8' text-anchor='end' font-family='sans-serif'>high energy</text><text x='-115' y='-40' fill='#64748b' font-size='7' font-family='sans-serif' transform='rotate(-90,-115,-10)'>performance</text><path d='M-80,30 Q-30,-50 80,30' fill='none' stroke='#2563eb' stroke-width='2.5'/><circle cx='-80' cy='30' r='4' fill='#2563eb' opacity='0.5'/><text x='-80' y='22' fill='#2563eb' font-size='7' text-anchor='middle' font-family='sans-serif'>flat</text><circle cx='80' cy='30' r='4' fill='#ef4444' opacity='0.5'/><text x='80' y='22' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif'>panic</text><line x1='-80' y1='35' x2='-30' y2='35' stroke='#ef4444' stroke-width='6' opacity='0.15'/><text x='-55' y='38' fill='#ef4444' font-size='6' text-anchor='middle' font-weight='600' font-family='sans-serif'>\"RELAX\"</text><line x1='-30' y1='-50' x2='-30' y2='40' stroke='#f59e0b' stroke-width='1' stroke-dasharray='3 3' opacity='0.5'/><text x='-30' y='-55' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>sweet spot</text></g></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Yerkes-Dodson Curve"
+      },
+      "quote": {
+        "en": "Peak performance lives on a mountain, not a cliff."
+      },
+      "attribution": {
+        "en": "Yerkes & Dodson, 1908"
+      },
+      "body": {
+        "en": "In 1908, psychologists Yerkes and Dodson discovered something every fencer should know: performance follows an inverted U-curve against arousal.\n\nLow arousal = low performance. You're bored, flat, disengaged.\nModerate arousal = peak performance. You're alert, focused, fluid.\nHigh arousal = declining performance. You're anxious, rushed, rigid.\n\nThis isn't opinion. It's been replicated hundreds of times across sports, music, surgery, and military ops.\n\nThe catch: the curve is different for every person and every task. Complex skills like fencing peak at moderate arousal. Simple skills like bench press peak at higher arousal. Your job is to find YOUR peak on YOUR curve."
+      },
+      "bridge": {
+        "en": "So how do you figure out where your zone is..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#94a3b8' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>YERKES-DODSON CURVE</text><g transform='translate(170,125)'><path d='M-110,50 L-110,-55' fill='none' stroke='#334155' stroke-width='1.5'/><path d='M-110,50 L110,50' fill='none' stroke='#334155' stroke-width='1.5'/><text x='0' y='68' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>AROUSAL</text><text x='-125' y='0' fill='#94a3b8' font-size='7' font-family='sans-serif' transform='rotate(-90,-125,0)'>PERFORMANCE</text><path d='M-90,40 Q-50,-20 0,-50 Q50,-20 90,40' fill='none' stroke='#2563eb' stroke-width='3'/><rect x='-25' y='-55' width='50' height='15' rx='4' fill='#f59e0b' opacity='0.2' stroke='#f59e0b' stroke-width='1.5'/><text x='0' y='-44' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='700' font-family='sans-serif'>YOUR ZONE</text><circle cx='-70' cy='25' r='12' fill='none' stroke='#2563eb' stroke-width='1' stroke-dasharray='3 2'/><text x='-70' y='28' fill='#64748b' font-size='6' text-anchor='middle' font-family='sans-serif'>bored</text><circle cx='70' cy='25' r='12' fill='none' stroke='#ef4444' stroke-width='1' stroke-dasharray='3 2'/><text x='70' y='28' fill='#64748b' font-size='6' text-anchor='middle' font-family='sans-serif'>anxious</text></g></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Reading Your Body's Signals"
+      },
+      "quote": {
+        "en": "Your body is already telling you where you are on the curve. Start listening."
+      },
+      "attribution": {
+        "en": "Biofeedback principle"
+      },
+      "body": {
+        "en": "Your body broadcasts your arousal state constantly. Learn the signals.\n\nTOO LOW -- yawning, slow blinks, heavy legs, wandering thoughts, loose grip, no urgency. You feel 'whatever.'\n\nIN THE ZONE -- warm muscles, steady breathing, clear focus, quick feet, controlled grip, confident posture. You feel 'ready.'\n\nTOO HIGH -- racing heart, shallow breathing, sweaty palms, tight jaw, tunnel vision, rushing actions. You feel 'desperate.'\n\nThe trick is to check in before you step on strip. Not after the first touch. Not at half-time. Before. Once you can read your own state, you can start adjusting it."
+      },
+      "bridge": {
+        "en": "Okay, you know where you are. Now let's move the dial up..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>read the signals</text><g transform='translate(57,125)'><rect x='-40' y='-50' width='80' height='100' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='1.5' opacity='0.8'/><text x='0' y='-30' fill='#2563eb' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>TOO LOW</text><text x='0' y='-12' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>yawning</text><text x='0' y='0' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>heavy legs</text><text x='0' y='12' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>wandering mind</text><text x='0' y='30' fill='#2563eb' font-size='8' text-anchor='middle' font-family='sans-serif'>\"whatever\"</text></g><g transform='translate(170,125)'><rect x='-40' y='-50' width='80' height='100' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-30' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>IN ZONE</text><text x='0' y='-12' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>warm muscles</text><text x='0' y='0' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>steady breath</text><text x='0' y='12' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>quick feet</text><text x='0' y='30' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>\"ready\"</text></g><g transform='translate(283,125)'><rect x='-40' y='-50' width='80' height='100' rx='8' fill='#1e293b' stroke='#ef4444' stroke-width='1.5' opacity='0.8'/><text x='0' y='-30' fill='#ef4444' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>TOO HIGH</text><text x='0' y='-12' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>racing heart</text><text x='0' y='0' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>tight jaw</text><text x='0' y='12' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>tunnel vision</text><text x='0' y='30' fill='#ef4444' font-size='8' text-anchor='middle' font-family='sans-serif'>\"desperate\"</text></g></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Pump-Up Tools"
+      },
+      "quote": {
+        "en": "If you're flat, don't wait for the bout to wake you up. The bout won't be patient."
+      },
+      "attribution": {
+        "en": "Competition prep"
+      },
+      "body": {
+        "en": "When you're too low on the dial, you need to bring energy UP. These work fast.\n\nPHYSICAL: Short explosive movements. Jump in place. Slap your thighs. Do ten fast advances. Shake your arms out hard. Get your heart rate moving.\n\nMENTAL: Replay your best touch ever. The one where everything clicked. Feel the speed, hear the buzzer, see the light. Visualization fires the same neural pathways as real movement.\n\nAUDIO: Your pump-up song. One song that always gets you going. Put it on three minutes before you step on strip. This is Pavlov for athletes -- train the association.\n\nSELF-TALK: Short, aggressive phrases. 'My strip.' 'I'm faster.' 'First touch mine.' Not hope -- declaration."
+      },
+      "bridge": {
+        "en": "But what if you're already too high..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>PUMP-UP TOOLKIT</text><g transform='translate(85,80)'><circle cx='0' cy='0' r='22' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='16' text-anchor='middle' font-family='sans-serif'>&#9889;</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>PHYSICAL</text></g><g transform='translate(255,80)'><circle cx='0' cy='0' r='22' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-3' fill='#2563eb' font-size='14' text-anchor='middle' font-family='sans-serif'>&#128065;</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>MENTAL</text></g><g transform='translate(85,155)'><circle cx='0' cy='0' r='22' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-3' fill='#f59e0b' font-size='14' text-anchor='middle' font-family='sans-serif'>&#9835;</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>AUDIO</text></g><g transform='translate(255,155)'><circle cx='0' cy='0' r='22' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-3' fill='#f59e0b' font-size='14' text-anchor='middle' font-family='sans-serif'>&#128172;</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>SELF-TALK</text></g><path d='M107,80 L233,80' stroke='#334155' stroke-width='1' stroke-dasharray='4 3'/><path d='M107,155 L233,155' stroke='#334155' stroke-width='1' stroke-dasharray='4 3'/><path d='M85,102 L85,133' stroke='#334155' stroke-width='1' stroke-dasharray='4 3'/><path d='M255,102 L255,133' stroke='#334155' stroke-width='1' stroke-dasharray='4 3'/><g transform='translate(170,118)'><rect x='-20' y='-10' width='40' height='20' rx='5' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><path d='M-5,0 L0,5 L8,-5' fill='none' stroke='#f59e0b' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Calm-Down Tools"
+      },
+      "quote": {
+        "en": "You can't think and panic at the same time. Pick one."
+      },
+      "attribution": {
+        "en": "Anxiety regulation"
+      },
+      "body": {
+        "en": "When you're too high on the dial, you need to bring energy DOWN. These work in 30 seconds or less.\n\nBOX BREATHING: Inhale 4 counts. Hold 4 counts. Exhale 4 counts. Hold 4 counts. Two cycles and your heart rate drops. Navy SEALs use this under gunfire.\n\nPERIPHERAL VISION: Stare at one point, then consciously widen your gaze to see the edges of your vision. This triggers the parasympathetic nervous system and reduces tunnel vision instantly.\n\nGROUNDING: Feel your feet on the strip. Squeeze your weapon handle once, then release. Wiggle your toes. Physical sensation pulls you out of mental spiraling.\n\nSLOW WALK: Walk to your en-garde line slowly and deliberately. Not your usual pace. Slower. Your body follows your movement tempo."
+      },
+      "bridge": {
+        "en": "Now let's put these tools into a pre-bout system..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>CALM-DOWN TOOLKIT</text><g transform='translate(85,90)'><rect x='-50' y='-30' width='100' height='55' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='0' y='-12' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>BOX BREATHING</text><text x='-30' y='5' fill='#94a3b8' font-size='7' font-family='sans-serif'>in 4</text><text x='30' y='5' fill='#94a3b8' font-size='7' text-anchor='end' font-family='sans-serif'>hold 4</text><text x='-30' y='16' fill='#94a3b8' font-size='7' font-family='sans-serif'>out 4</text><text x='30' y='16' fill='#94a3b8' font-size='7' text-anchor='end' font-family='sans-serif'>hold 4</text></g><g transform='translate(255,90)'><rect x='-50' y='-30' width='100' height='55' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='0' y='-12' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>WIDE VISION</text><circle cx='0' cy='8' r='12' fill='none' stroke='#94a3b8' stroke-width='1' stroke-dasharray='3 2'/><circle cx='0' cy='8' r='4' fill='#f59e0b' opacity='0.6'/><line x1='-25' y1='8' x2='-15' y2='8' stroke='#94a3b8' stroke-width='1' marker-start='url(#fyz-arr)'/><line x1='25' y1='8' x2='15' y2='8' stroke='#94a3b8' stroke-width='1' marker-start='url(#fyz-arr)'/></g><g transform='translate(85,175)'><rect x='-50' y='-25' width='100' height='45' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><text x='0' y='-8' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>GROUNDING</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>feet + grip + toes</text></g><g transform='translate(255,175)'><rect x='-50' y='-25' width='100' height='45' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><text x='0' y='-8' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>SLOW WALK</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>tempo = control</text></g><defs><marker id='fyz-arr' markerWidth='6' markerHeight='6' refX='0' refY='3' orient='auto'><path d='M6,0 L0,3 L6,6' fill='#94a3b8'/></marker></defs></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Pre-Bout Arousal Check"
+      },
+      "quote": {
+        "en": "Check in before you hook up. Not after. Before."
+      },
+      "attribution": {
+        "en": "Match preparation"
+      },
+      "body": {
+        "en": "Make this your habit 90 seconds before every bout.\n\nSTEP 1: SCAN. Close your eyes for three seconds. Notice: heart rate, breathing, grip tension, leg readiness. No judgment -- just notice.\n\nSTEP 2: RATE. Ask yourself: 'On a scale of 1-10, where am I right now?' 1 is half asleep. 10 is full panic. Your target zone is probably 5-7, but you'll learn your exact number over time.\n\nSTEP 3: ADJUST. Below your zone? Pump up. Above your zone? Calm down. In your zone? Lock it in with one focus word.\n\nSTEP 4: GO. Step on strip with intention. You chose your state. You didn't let the state choose you."
+      },
+      "bridge": {
+        "en": "But the bout doesn't stay static. You need to adjust between touches..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>90-SECOND PRE-BOUT CHECK</text><g transform='translate(55,75)'><circle cx='0' cy='0' r='22' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-4' fill='#2563eb' font-size='18' text-anchor='middle' font-weight='700' font-family='sans-serif'>1</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>SCAN</text></g><g transform='translate(140,75)'><circle cx='0' cy='0' r='22' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-4' fill='#2563eb' font-size='18' text-anchor='middle' font-weight='700' font-family='sans-serif'>2</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>RATE</text></g><g transform='translate(225,75)'><circle cx='0' cy='0' r='22' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-4' fill='#f59e0b' font-size='18' text-anchor='middle' font-weight='700' font-family='sans-serif'>3</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>ADJUST</text></g><g transform='translate(305,75)'><circle cx='0' cy='0' r='22' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-4' fill='#f59e0b' font-size='18' text-anchor='middle' font-weight='700' font-family='sans-serif'>4</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>GO</text></g><line x1='80' y1='75' x2='115' y2='75' stroke='#334155' stroke-width='2' marker-end='url(#fyz-a2)'/><line x1='165' y1='75' x2='200' y2='75' stroke='#334155' stroke-width='2' marker-end='url(#fyz-a2)'/><line x1='250' y1='75' x2='280' y2='75' stroke='#334155' stroke-width='2' marker-end='url(#fyz-a2)'/><g transform='translate(170,140)'><rect x='-80' y='-18' width='160' height='55' rx='8' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='0' y='-2' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Where am I? 1-10\"</text><text x='-50' y='15' fill='#2563eb' font-size='7' text-anchor='middle' font-family='sans-serif'>1-4: pump up</text><text x='0' y='15' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>5-7: lock in</text><text x='50' y='15' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif'>8-10: calm down</text><text x='0' y='28' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>your number will sharpen over time</text></g><defs><marker id='fyz-a2' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Adjusting Between Touches"
+      },
+      "quote": {
+        "en": "The best fencers don't stay in the zone automatically. They keep putting themselves back."
+      },
+      "attribution": {
+        "en": "Elite performance"
+      },
+      "body": {
+        "en": "Your arousal shifts during a bout. A close call spikes you up. A long wait drags you down. A bad ref call sends you through the roof.\n\nBetween every touch, you have 5-10 seconds. Use them.\n\nAFTER SCORING: Adrenaline surges. You might get overconfident and rush the next touch. Quick check -- are you still controlled? If too high, one slow exhale. Reset your feet.\n\nAFTER BEING HIT: Frustration and urgency spike together. This is where most runs happen. Walk slowly to your line. Peripheral vision. One focus word.\n\nDURING A BREAK: If there's a halt or equipment check, don't let your energy crash. Stay in motion. Bounce on your toes. Keep the engine warm.\n\nThe fencer who manages their dial between touches wins more close bouts than the one who doesn't."
+      },
+      "bridge": {
+        "en": "Let's wrap this up with an identity shift..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>dial management during the bout</text><g transform='translate(170,80)'><rect x='-130' y='-12' width='260' height='24' rx='5' fill='#1e293b' stroke='#334155' stroke-width='1'/><linearGradient id='fyz-d2' x1='0' y1='0' x2='1' y2='0'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.4'/><stop offset='35%' stop-color='#f59e0b' stop-opacity='0.5'/><stop offset='65%' stop-color='#f59e0b' stop-opacity='0.5'/><stop offset='100%' stop-color='#ef4444' stop-opacity='0.4'/></linearGradient><rect x='-126' y='-8' width='252' height='16' rx='3' fill='url(#fyz-d2)'/></g><g transform='translate(60,130)'><rect x='-45' y='-20' width='90' height='50' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><text x='0' y='-5' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>AFTER SCORING</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>slow exhale</text><text x='0' y='19' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>reset feet</text></g><g transform='translate(170,130)'><rect x='-45' y='-20' width='90' height='50' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='0' y='-5' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>AFTER BEING HIT</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>slow walk back</text><text x='0' y='19' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>wide vision</text></g><g transform='translate(280,130)'><rect x='-45' y='-20' width='90' height='50' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1.5'/><text x='0' y='-5' fill='#94a3b8' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>DURING BREAK</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>stay in motion</text><text x='0' y='19' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>keep engine warm</text></g><text x='170' y='200' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>the dial moves. keep adjusting.</text></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You're a Dial-Turner, Not a Passenger"
+      },
+      "quote": {
+        "en": "Champions don't hope for the right energy. They build it."
+      },
+      "attribution": {
+        "en": "Identity close"
+      },
+      "body": {
+        "en": "Most fencers step on strip and hope they feel right. Sometimes they're lucky. Mostly they're not.\n\nYou're not that fencer anymore.\n\nYou understand the curve. You can read your signals. You have tools to go up and tools to go down. You check in before the bout and adjust between every touch.\n\nThis is what separates athletes who 'have good days sometimes' from athletes who perform on demand. It's not talent. It's not luck. It's dial management.\n\nYour fight zone exists. It's real. It's specific to you. And now you know how to find it, enter it, and stay in it.\n\nThe bout starts when you choose your state. Choose well."
+      },
+      "bridge": {
+        "en": "Find your zone. Own your zone. Fence from your zone."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><defs><radialGradient id='fyz-rg' cx='50%' cy='50%' r='50%'><stop offset='0%' stop-color='#f59e0b' stop-opacity='0.15'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></radialGradient></defs><rect width='340' height='220' rx='18' fill='url(#fyz-rg)'/><g transform='translate(170,95)'><circle cx='0' cy='0' r='55' fill='none' stroke='#f59e0b' stroke-width='2.5'/><circle cx='0' cy='0' r='40' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5' opacity='0.7'/><path d='M0,-35 L3,-15 L-3,-15Z' fill='#f59e0b'/><text x='0' y='5' fill='#f59e0b' font-size='12' text-anchor='middle' font-weight='700' font-family='sans-serif'>YOUR</text><text x='0' y='20' fill='#f59e0b' font-size='12' text-anchor='middle' font-weight='700' font-family='sans-serif'>ZONE</text><text x='-45' y='45' fill='#2563eb' font-size='7' font-family='sans-serif'>low</text><text x='45' y='45' fill='#ef4444' font-size='7' text-anchor='end' font-family='sans-serif'>high</text><path d='M-50,35 Q-55,20 -50,5' fill='none' stroke='#2563eb' stroke-width='1.5' opacity='0.5'/><path d='M50,35 Q55,20 50,5' fill='none' stroke='#ef4444' stroke-width='1.5' opacity='0.5'/></g><text x='170' y='180' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>find it. enter it. stay in it.</text><text x='170' y='200' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>the bout starts when you choose your state.</text></svg>"
+    }
+  ]
+}

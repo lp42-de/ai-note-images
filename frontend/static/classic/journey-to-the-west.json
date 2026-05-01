@@ -1,0 +1,537 @@
+{
+  "slug": "journey-to-the-west",
+  "title": {
+    "en": "Journey to the West",
+    "zh": "西游记",
+    "es": "Viaje al Oeste"
+  },
+  "author": "Wu Cheng’en",
+  "coverImage": "/classic/journey-to-the-west/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Born from Stone",
+        "zh": "石猴出世",
+        "es": "Nacido de la piedra"
+      },
+      "coverImage": "/classic/journey-to-the-west/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/journey-to-the-west/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so this story starts with a ROCK. Not just any rock — a magical boulder on a mountain called Flower Fruit Mountain that’s been soaking up the energy of heaven and earth for like, thousands of years. And one day it just... cracks open. And out pops a stone monkey.",
+            "zh": "这个故事开头就很炸——花果山上有一块仙石，吸了几千年的天地精华，然后有一天‘砰’的一声裂开了。蹦出来一只石猴。就这么简单粗暴。",
+            "es": "Esta historia empieza con una ROCA. No cualquier roca — una piedra mágica en una montaña llamada la Montaña de las Flores y Frutas que absorbió la energía del cielo y la tierra por miles de años. Y un día simplemente... se abre. Y sale un mono de piedra."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/journey-to-the-west/art/ch1-s2.webp",
+          "text": {
+            "en": "This monkey is WILD from day one. He shoots golden beams from his eyes that alarm the Jade Emperor up in heaven. He runs with the other monkeys, swims in rivers, eats fruit, lives his best life. But then he finds a waterfall — and jumps straight through it.",
+            "zh": "这只猴子从第一天起就超炸。眼里射出金光，直接惊动了天上的玉帝。他跟别的猴子一起跑、游泳、吃水果，日子过得美滋滋的。然后他发现了一个瀑布——直接跳了进去。",
+            "es": "Este mono es SALVAJE desde el día uno. Lanza rayos dorados de sus ojos que alarman al Emperador de Jade en el cielo. Corre con los otros monos, nada en ríos, come fruta, vive su mejor vida. Pero entonces encuentra una cascada — y salta directo a través."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/journey-to-the-west/art/ch1-s3.webp",
+          "text": {
+            "en": "Behind the waterfall? A hidden paradise. A cave with stone beds and kitchens and everything. The monkeys are like “whoever finds us a home becomes our king!” And guess who found it? Our boy. From that day on, he’s the HANDSOME MONKEY KING. Yes, that’s his actual title.",
+            "zh": "瀑布后面？一个隐秘的仙境。水帘洞，石桌石凳石灶台全都有。猴子们之前说过‘谁能找到一个好地方就拜他为王’。猜猜谁找到的？咱们这位大哥。从此他就是美猴王。对，这是正式称号。",
+            "es": "¿Detrás de la cascada? Un paraíso escondido. Una cueva con camas de piedra y cocina y todo. Los monos dijeron «quien nos encuentre un hogar será nuestro rey». ¿Y adivína quién lo encontró? Nuestro chico. Desde ese día es el REY MONO HERMOSO. Sí, ese es su título oficial."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/journey-to-the-west/art/ch1-s4.webp",
+          "text": {
+            "en": "But here’s the thing — one day the Monkey King is at a feast and suddenly starts crying. Everyone’s confused. He says: “One day we’ll get old and die.” He’s realized that even kings are mortal. And he CANNOT accept that.",
+            "zh": "但问题来了——有一天美猴王正在宴会上突然就哭了。大家都懵了。他说：总有一天我们都会老死。他意识到就算是王也逃不过生老病死。他完全接受不了这件事。",
+            "es": "Pero aquí está la cosa — un día el Rey Mono está en un banquete y de repente empieza a llorar. Todos están confundidos. Dice: «Algún día envejeceremos y moriremos.» Se dio cuenta de que hasta los reyes son mortales. Y NO puede aceptarlo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/journey-to-the-west/art/ch1-s5.webp",
+          "text": {
+            "en": "So he builds a raft and sails across the ocean to find a master who can teach him immortality. He searches for YEARS. Finally he finds Master Subhuti in a mountain cave. And this old sage agrees to teach him — but only if the monkey can keep his ego in check. Spoiler: he cannot.",
+            "zh": "于是他扎了个竹筏，漂洋过海去找能教他长生不老术的师父。他找了好几年。终于在一个山洞里找到了菩提祖师。这位老神仙答应教他——但前提是这猴子得控制住自己的脾气。剧透：他控制不住。",
+            "es": "Así que construye una balsa y navega por el océano para encontrar un maestro que le enseñe la inmortalidad. Busca durante AÑOS. Finalmente encuentra al Maestro Subhuti en una cueva de montaña. Y este viejo sabio acepta enseñarle — pero solo si el mono controla su ego. Spoiler: no puede."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/journey-to-the-west/art/ch1-s6.webp",
+          "text": {
+            "en": "The Monkey King learns the 72 Transformations — he can turn into literally ANYTHING. A tree, a bug, a temple, another person. And the cloud somersault — one flip covers 108,000 li. That’s basically teleportation. He’s now the most powerful being who’s ever lived. And he knows it.",
+            "zh": "美猴王学会了七十二变——他能变成任何东西。树、虫子、庙、另一个人。还学了筋斗云——一个筋斗十万八千里。基本就是瞬移。他现在是有史以来最强的存在。而且他自己非常清楚这一点。",
+            "es": "El Rey Mono aprende las 72 Transformaciones — puede convertirse literalmente en CUALQUIER COSA. Un árbol, un insecto, un templo, otra persona. Y la voltereta en las nubes — un salto cubre 108,000 li. Es básicamente teletransportación. Ahora es el ser más poderoso que jamás haya existido. Y lo sabe."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Ruyi Jingu Bang",
+        "zh": "如意金箍棒",
+        "es": "El bastón mágico"
+      },
+      "coverImage": "/classic/journey-to-the-west/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/journey-to-the-west/art/ch2-s1.webp",
+          "text": {
+            "en": "So the Monkey King decides he needs a weapon worthy of him. He marches into the Dragon King’s palace — yes, underwater — and demands the best weapon they have. The Dragon King is NOT happy about this uninvited guest.",
+            "zh": "美猴王觉得他需要一件配得上他的武器。他直接闯进龙宫——对，就是海底的龙宫——要求拿出最好的武器。龙王对这位不速之客非常不爽。",
+            "es": "El Rey Mono decide que necesita un arma digna de él. Marcha hasta el palacio del Rey Dragón — sí, bajo el agua — y exige la mejor arma que tengan. El Rey Dragón NO está contento con este invitado no deseado."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/journey-to-the-west/art/ch2-s2.webp",
+          "text": {
+            "en": "They show him swords, spears, halberds — he breaks them all like toothpicks. Too light, too fragile. Then someone mentions this giant iron pillar at the bottom of the sea. It’s been there for ages. Nobody can even MOVE it. The Monkey King walks up to it and it starts GLOWING.",
+            "zh": "他们给他看了刀、枪、戟——他全给掰断了跟牙签似的。太轻了太脆了。然后有人提到海底有根大铁柱。放在那儿不知道多少年了。没人能动得了。美猴王走过去，那根铁柱开始发光。",
+            "es": "Le muestran espadas, lanzas, alabardas — las rompe todas como palillos. Muy ligeras, muy frágiles. Entonces alguien menciona un pilar gigante de hierro en el fondo del mar. Ha estado ahí por eras. Nadie puede siquiera MOVERLO. El Rey Mono se acerca y empieza a BRILLAR."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/journey-to-the-west/art/ch2-s3.webp",
+          "text": {
+            "en": "It’s the Ruyi Jingu Bang — the Compliant Golden-Hooped Rod. It can grow as tall as the sky or shrink to the size of a needle. It weighs 17,550 pounds and it CHOSE him. He tucks it behind his ear when he doesn’t need it. Behind. His. Ear. I love this monkey.",
+            "zh": "那就是如意金箍棒——想变多大变多大，想变多小变多小。重一万三千五百斤，而且它选择了他。不用的时候他就把它缩小塞耳朵里。耳朵里。我太爱这只猴子了。",
+            "es": "Es el Ruyi Jingu Bang — el Bastón Dorado que Obedece. Puede crecer hasta el cielo o encogerse al tamaño de una aguja. Pesa 17,550 libras y lo ELIGIÓ a él. Se lo guarda detrás de la oreja cuando no lo necesita. Detrás. De. La. Oreja. Amo a este mono."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/journey-to-the-west/art/ch2-s4.webp",
+          "text": {
+            "en": "But he doesn’t stop there. He bullies the Dragon Kings of ALL four seas into giving him golden armor, a phoenix-feather cap, and cloud-walking boots. The dragons are so furious they file a formal complaint with heaven. The Monkey King has made his first enemies upstairs.",
+            "zh": "但他没停。他逼着四海龙王给了他黄金锁子甲、凤翅紫金冠、藕丝步云履。龙王们气得直接上天庭告状。美猴王在天上树了第一批敌人。",
+            "es": "Pero no se detiene ahí. Obliga a los Reyes Dragones de los CUATRO mares a darle una armadura dorada, un gorro de plumas de fénix y botas para caminar en las nubes. Los dragones están tan furiosos que presentan una queja formal al cielo. El Rey Mono se ha ganado sus primeros enemigos arriba."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/journey-to-the-west/art/ch2-s5.webp",
+          "text": {
+            "en": "Then he goes to the Underworld. Death comes knocking? The Monkey King literally beats up the judges of hell, grabs the Book of Life and Death, and CROSSES HIS NAME OUT. And all his monkey subjects’ names too. He’s made himself immortal by pure audacity.",
+            "zh": "然后他去了地府。阎王来索命？美猴王直接暴打了地府判官，抢过生死簿，把自己的名字划掉了。顺便也把花果山所有猴子的名字都划了。他靠纯粹的胆量让自己长生不老了。",
+            "es": "Luego va al Inframundo. ¿La muerte viene a buscarlo? El Rey Mono literalmente golpea a los jueces del infierno, toma el Libro de la Vida y la Muerte, y TACHA SU NOMBRE. Y los nombres de todos sus monos también. Se ha hecho inmortal por pura audacia."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/journey-to-the-west/art/ch2-s6.webp",
+          "text": {
+            "en": "At this point heaven is getting really nervous. This monkey has stolen the Dragon King’s treasures, defied death itself, and declared himself “Great Sage Equal to Heaven.” He’s not asking permission. He’s TELLING them who he is. And honestly? The swagger is unmatched.",
+            "zh": "这时候天庭真的慌了。这只猴子抢了龙王的宝贝，逆了阎王的命，还给自己封了个‘齐天大圣’。他不是在请求许可。他是在告诉他们他是谁。说实话？这份霸气无人能及。",
+            "es": "A estas alturas el cielo está muy nervioso. Este mono robó los tesoros del Rey Dragón, desafió a la muerte misma, y se declaró «Gran Sabio Igual al Cielo.» No está pidiendo permiso. Les ESTÁ DICIENDO quién es. ¿Y honestamente? El estilo no tiene rival."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Havoc in Heaven",
+        "zh": "大闹天宫",
+        "es": "Caos en el Cielo"
+      },
+      "coverImage": "/classic/journey-to-the-west/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/journey-to-the-west/art/ch3-s1.webp",
+          "text": {
+            "en": "Heaven tries to handle the Monkey King diplomatically first. They give him a job — basically a horse groomer. THE GREATEST WARRIOR IN EXISTENCE is assigned to feed horses. When he finds out how low-ranking the job is, he FLIPS OUT and storms back to his mountain.",
+            "zh": "天庭先想用外交手段搞定美猴王。给了他一个官——弼马温，基本就是养马的。有史以来最强的战士被派去喂马。他发现这官有多小的时候，直接暴怒，摔门走人回了花果山。",
+            "es": "El cielo intenta manejar al Rey Mono diplomáticamente primero. Le dan un trabajo — básicamente cuidar caballos. EL GUERRERO MÁS GRANDE DE LA EXISTENCIA asignado a alimentar caballos. Cuando descubre lo bajo del rango, EXPLOTA y regresa a su montaña."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/journey-to-the-west/art/ch3-s2.webp",
+          "text": {
+            "en": "So they try again. This time they make him Guardian of the Peach Garden — the garden where the peaches of immortality grow. It’s like putting a kid in charge of a candy store. Guess what happens? He eats ALL the peaches. Every. Last. One.",
+            "zh": "所以他们再试一次。这次让他看守蟠桃园——就是种着长生不老仙桃的那个园子。这就像让一个小孩看糖果店。猜猜怎么着？他把蟠桃全吃了。一个不剩。",
+            "es": "Así que intentan otra vez. Esta vez lo hacen Guardián del Jardín de los Duraznos — el jardín donde crecen los duraznos de la inmortalidad. Es como poner a un niño a cargo de una dulcería. ¿Adivina qué pasa? Se come TODOS los duraznos. Cada. Uno."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/journey-to-the-west/art/ch3-s3.webp",
+          "text": {
+            "en": "But WAIT. He then crashes the Queen Mother’s immortality banquet — the biggest party in heaven that he wasn’t invited to — drinks all the divine wine, eats all the pills of immortality from Laozi’s furnace, and stumbles home drunk. He’s now basically invincible. And very, very wanted.",
+            "zh": "但等等。他又闯了王母娘娘的蟠桃会——天上最大的派对，偏偏没请他——喝光了仙酒，吃光了太上老君炼的金丹，然后醉醺醺地溜回家了。他现在基本上是无敌的。也是头号通缉犯。",
+            "es": "Pero ESPERA. Después se cuela en el banquete de inmortalidad de la Reina Madre — la fiesta más grande del cielo a la que NO fue invitado — se bebe todo el vino divino, se come todas las píldoras de inmortalidad del horno de Laozi, y se tambalea a casa borracho. Ahora es básicamente invencible. Y muy, muy buscado."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/journey-to-the-west/art/ch3-s4.webp",
+          "text": {
+            "en": "Heaven sends 100,000 soldiers after him. The Monkey King fights them ALL. He takes on the greatest generals, the celestial warriors, the thunder gods. He’s a one-monkey army. They literally cannot touch him. It is the most epic battle sequence in all of Chinese literature.",
+            "zh": "天庭派了十万天兵天将来抓他。美猴王一个打全部。天上最强的将军、天兵、雷公全来了。他一个人就是一支军队。他们根本碰不到他。这是中国文学史上最史诗级的战斗场面。",
+            "es": "El cielo envía 100,000 soldados tras él. El Rey Mono pelea contra TODOS. Enfrenta a los mejores generales, los guerreros celestiales, los dioses del trueno. Es un ejército de un solo mono. Literalmente no pueden tocarlo. Es la secuencia de batalla más épica de toda la literatura china."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/journey-to-the-west/art/ch3-s5.webp",
+          "text": {
+            "en": "They finally capture him and try to execute him. Fire? Doesn’t work. Lightning? Nope. They throw him into Laozi’s Eight Trigrams Furnace to be melted down. He stays in there for 49 DAYS. And when they open it? He jumps out with FIRE EYES AND GOLDEN PUPILS. The furnace gave him X-ray vision.",
+            "zh": "他们终于抓住他了，想处死他。火烧？没用。雷劈？不行。把他扔进太上老君的八卦炉里炼。他在里面待了四十九天。打开炉子的时候？他蹦出来了——练成了火眼金睛。八卦炉反倒给了他透视眼。",
+            "es": "Finalmente lo capturan e intentan ejecutarlo. ¿Fuego? No funciona. ¿ Rayos? No. Lo meten en el Horno de los Ocho Trigramas de Laozi para fundirlo. Se queda ahí 49 DÍAS. ¿Y cuando lo abren? Salta con OJOS DE FUEGO Y PUPILAS DORADAS. El horno le dio visión de rayos X."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/journey-to-the-west/art/ch3-s6.webp",
+          "text": {
+            "en": "He bursts out and fights his way through ALL of heaven AGAIN. Nobody can stop him. He’s flipping tables, breaking pillars, causing absolute chaos. The Jade Emperor is literally hiding behind his throne. The heavens have never seen anything like this. And honestly? Neither have I.",
+            "zh": "他冲出来又打穿了整个天庭。没人拦得住。他掀桌子、砸柱子、搞得天翻地覆。玉帝躲在龙椅后面。天庭从来没见过这种场面。说真的？我也没见过。",
+            "es": "Sale y se abre paso peleando por TODO el cielo OTRA VEZ. Nadie puede detenerlo. Voltea mesas, rompe pilares, causa caos absoluto. El Emperador de Jade está literalmente escondido detrás de su trono. El cielo nunca ha visto nada igual. ¿Y honestamente? Yo tampoco."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Under the Mountain",
+        "zh": "压在五行山下",
+        "es": "Bajo la montaña"
+      },
+      "coverImage": "/classic/journey-to-the-west/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/journey-to-the-west/art/ch4-s1.webp",
+          "text": {
+            "en": "So who do you call when a monkey is destroying heaven and nobody can stop him? Buddha. The actual Buddha. He shows up and the Monkey King — drunk on his own power — challenges him. “I can do ANYTHING,” he says. Famous last words.",
+            "zh": "所以当一只猴子把天庭打得稀巴烂而且没人拦得住的时候你找谁？如来佛祖。真的佛祖。他出现了，美猴王——被自己的力量冲昏了头——直接挑战他。说什么都难不倒我。这是经典的死亡flag。",
+            "es": "Entonces, ¿a quién llamas cuando un mono está destruyendo el cielo y nadie puede detenerlo? A Buda. El mismísimo Buda. Aparece y el Rey Mono — borracho de su propio poder — lo desafía. «Puedo hacer CUALQUIER COSA,» dice. Famosas últimas palabras."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/journey-to-the-west/art/ch4-s2.webp",
+          "text": {
+            "en": "Buddha holds up his palm and says: “If you can jump out of my hand, I’ll give you heaven.” The Monkey King laughs. He does his cloud somersault — 108,000 li in one leap — and reaches what he thinks is the edge of the universe. Five giant pillars. He writes his name on one. Then pees on it. Because he’s THAT monkey.",
+            "zh": "佛祖伸出手掌说：你要是能翻出我的手掌心，天庭就归你。美猴王哈哈大笑。一个筋斗翻了十万八千里，到了他以为是宇宙尽头的地方。五根巨柱。他在一根上写了‘齐天大圣到此一游’。然后在上面撒了泡尿。因为他就是这样的猴子。",
+            "es": "Buda levanta su palma y dice: «Si puedes saltar fuera de mi mano, te daré el cielo.» El Rey Mono se ríe. Hace su voltereta en las nubes — 108,000 li de un salto — y llega a lo que cree es el borde del universo. Cinco pilares gigantes. Escribe su nombre en uno. Y se orina en él. Porque es ESE tipo de mono."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/journey-to-the-west/art/ch4-s3.webp",
+          "text": {
+            "en": "He flies back, smirking. “I win.” Buddha smiles and shows his hand. There, on his middle finger, in the Monkey King’s own handwriting: his name. And it smells like pee. He never left Buddha’s palm. The entire universe he thought he crossed? It was Buddha’s HAND. Mind = blown.",
+            "zh": "他飞回来，一脸得意。我赢了。佛祖微微一笑，摊开手掌。只见中指上，用美猴王自己的字迹写着他的名字。还有一股尿骚味。他压根就没离开佛祖的掌心。他以为自己翻越的整个宇宙？是佛祖的手。三观直接碎了。",
+            "es": "Vuela de regreso, sonriendo. «Gané.» Buda sonríe y muestra su mano. Ahí, en su dedo medio, con la letra del propio Rey Mono: su nombre. Y huele a pis. Nunca salió de la palma de Buda. ¿Todo el universo que creyó cruzar? Era la MANO de Buda. Mente = volada."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/journey-to-the-west/art/ch4-s4.webp",
+          "text": {
+            "en": "Buddha flips his hand and SLAMS the Monkey King under a mountain — the Five Elements Mountain. A golden seal on top. The most powerful being in existence, trapped under a rock. The irony. Born from stone, imprisoned by stone.",
+            "zh": "佛祖手掌一翻，直接把美猴王压在了五行山下。山顶一道金字封印。有史以来最强大的存在，被压在一块石头底下。多讽刺。从石头中出生，被石头囚禁。",
+            "es": "Buda voltea su mano y APLASTA al Rey Mono bajo una montaña — la Montaña de los Cinco Elementos. Un sello dorado encima. El ser más poderoso de la existencia, atrapado bajo una roca. La ironía. Nacido de piedra, aprisionado por piedra."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/journey-to-the-west/art/ch4-s5.webp",
+          "text": {
+            "en": "And there he stays. For FIVE HUNDRED YEARS. Five centuries alone under a mountain, with nothing but rain and wind and his own thoughts. The monkey who couldn’t sit still for five minutes sits for five hundred years. It’s the longest timeout in history.",
+            "zh": "他就这么待着。五百年。五个世纪独自压在山下，只有风吹雨打和自己的念头作伴。一个五分钟都坐不住的猴子，坐了五百年。这是历史上最长的罚站。",
+            "es": "Y ahí se queda. Por QUINIENTOS AÑOS. Cinco siglos solo bajo una montaña, sin nada más que lluvia, viento y sus propios pensamientos. El mono que no podía quedarse quieto cinco minutos se queda quinientos años. Es el castigo más largo de la historia."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/journey-to-the-west/art/ch4-s6.webp",
+          "text": {
+            "en": "But here’s the thing — those 500 years change him. Not completely. He’s still the Monkey King. But something cracks open inside, the way the stone cracked open to birth him. He learns what it feels like to need someone. And that’s going to matter more than all his powers combined.",
+            "zh": "但重点来了——这五百年改变了他。不是完全改变。他还是那个美猴王。但内心深处有什么东西裂开了，就像当初那块仙石裂开一样。他知道了需要别人是什么感觉。而这比他所有的法力加在一起都重要。",
+            "es": "Pero aquí está la cosa — esos 500 años lo cambian. No completamente. Sigue siendo el Rey Mono. Pero algo se abre dentro de él, como la piedra se abrió para darle vida. Aprende lo que se siente necesitar a alguien. Y eso va a importar más que todos sus poderes juntos."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Monk and the Monkey",
+        "zh": "僧与猴",
+        "es": "El monje y el mono"
+      },
+      "coverImage": "/classic/journey-to-the-west/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/journey-to-the-west/art/ch5-s1.webp",
+          "text": {
+            "en": "500 years later, a Buddhist monk named Tang Sanzang is chosen for the most dangerous mission in the world: travel from China to India to retrieve the sacred scriptures. On foot. Through demon-infested territory. He’s gentle, devout, and absolutely TERRIFIED.",
+            "zh": "五百年后，一个叫唐三藏的和尚被选中执行世上最危险的任务：从中国走到印度去取真经。走路去。穿过满是妖魔的地界。他心地善良、虔诚，但也怕得要死。",
+            "es": "500 años después, un monje budista llamado Tang Sanzang es elegido para la misión más peligrosa del mundo: viajar de China a India para obtener las escrituras sagradas. A pie. Por territorio infestado de demonios. Es gentil, devoto y está absolutamente ATERRADO."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/journey-to-the-west/art/ch5-s2.webp",
+          "text": {
+            "en": "He passes by Five Elements Mountain and hears a voice: “Master! Over here!” It’s the Monkey King, still trapped after 500 years. He promises to protect Tang Sanzang on his journey if the monk will free him. Tang Sanzang removes the golden seal, and BOOM — the mountain splits open.",
+            "zh": "他路过五行山，听到一个声音喊：师父！这边！是美猴王，被压了五百年还在。他答应保护唐三藏西天取经，只要师父肯放了他。唐三藏揭了金字封印，轰——山开了。",
+            "es": "Pasa por la Montaña de los Cinco Elementos y escucha una voz: «¡Maestro! ¡Aquí!» Es el Rey Mono, aún atrapado después de 500 años. Promete proteger a Tang Sanzang en su viaje si el monje lo libera. Tang Sanzang quita el sello dorado, y BOOM — la montaña se abre."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/journey-to-the-west/art/ch5-s3.webp",
+          "text": {
+            "en": "The Monkey King is FREE. He kneels before Tang Sanzang and calls him Master. The most powerful being in existence, humbling himself before a frail human monk. It’s the beginning of the greatest odd-couple partnership in all of literature.",
+            "zh": "美猴王自由了。他跪在唐三藏面前叫他师父。有史以来最强大的存在，在一个弱不禁风的凡人和尚面前低下了头。这是文学史上最伟大的一对奇葩搭档的开始。",
+            "es": "El Rey Mono está LIBRE. Se arrodilla ante Tang Sanzang y lo llama Maestro. El ser más poderoso de la existencia, humildándose ante un frágil monje humano. Es el comienzo de la mejor pareja dispreja de toda la literatura."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/journey-to-the-west/art/ch5-s4.webp",
+          "text": {
+            "en": "But there’s a catch. The Bodhisattva Guanyin gives Tang Sanzang a golden headband for the monkey. Once it’s on, the monk can chant a sutra that makes it TIGHTEN — causing agonizing pain. It’s a leash for the most uncontrollable being alive.",
+            "zh": "但有个附加条件。观音菩萨给了唐三藏一个紧箍。一旦戴上，师父念紧箍咒就会越收越紧——痛不欲生。这是给世上最不可控的存在套上的缰绳。",
+            "es": "Pero hay una trampa. La Bodhisattva Guanyin le da a Tang Sanzang una diadema dorada para el mono. Una vez puesta, el monje puede recitar un sutra que la APRIETA — causando dolor agonizante. Es una correa para el ser más incontrolable que existe."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/journey-to-the-west/art/ch5-s5.webp",
+          "text": {
+            "en": "The first time Tang Sanzang uses it, the Monkey King screams and rolls on the ground. He’s furious. He wants to kill the monk. But he can’t. And slowly, painfully, he starts to understand something: power isn’t everything. Loyalty is earned, not forced.",
+            "zh": "第一次唐三藏念紧箍咒的时候，美猴王疼得满地打滚。他气疯了。他想杀了这个和尚。但他做不到。然后慢慢地、痛苦地，他开始明白一件事：力量不是一切。忠诚是赢得的，不是逼出来的。",
+            "es": "La primera vez que Tang Sanzang lo usa, el Rey Mono grita y rueda por el suelo. Está furioso. Quiere matar al monje. Pero no puede. Y lenta, dolorosamente, empieza a entender algo: el poder no lo es todo. La lealtad se gana, no se fuerza."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/journey-to-the-west/art/ch5-s6.webp",
+          "text": {
+            "en": "These two could not be more different. The monkey is wild, violent, impatient. The monk is gentle, trusting, infuriatingly merciful to EVERYONE including demons who want to eat him. But they need each other. The monk needs protection. The monkey needs purpose. It’s beautiful and maddening.",
+            "zh": "这两个人简直天差地别。猴子暴躁、冲动、没耐心。和尚温和、轻信、对所有人都慈悲得让人抓狂——包括想吃他的妖怪。但他们需要彼此。和尚需要保护。猴子需要目标。这段关系又美好又让人崩溃。",
+            "es": "Estos dos no podrían ser más diferentes. El mono es salvaje, violento, impaciente. El monje es gentil, confiado, misericordioso hasta la desesperación con TODOS incluyendo demonios que quieren comérselo. Pero se necesitan mutuamente. El monje necesita protección. El mono necesita propósito. Es hermoso y enloquecedor."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Band of Pilgrims",
+        "zh": "取经四人组",
+        "es": "Los peregrinos"
+      },
+      "coverImage": "/classic/journey-to-the-west/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/journey-to-the-west/art/ch6-s1.webp",
+          "text": {
+            "en": "Every great team needs more members, right? First up: Zhu Bajie — Pigsy. He used to be a celestial marshal in heaven but got kicked out for hitting on the Moon Goddess at a party. Now he’s a pig demon. Literally. He’s lazy, greedy, girl-crazy, and absolutely hilarious.",
+            "zh": "每个伟大的团队都需要更多成员对吧？第一个：猪八戒。他以前是天庭的天蓬元帅，因为在蟠桃会上调戏了嫦娥被贬下凡。现在变成了猪妖。真的是猪。又懒又贪又好色，但绝对是搞笑担当。",
+            "es": "Todo gran equipo necesita más miembros, ¿no? Primero: Zhu Bajie — Cerdito. Solía ser mariscal celestial en el cielo pero lo echaron por coquetear con la Diosa de la Luna en una fiesta. Ahora es un demonio cerdo. Literalmente. Es perezoso, goloso, mujeriego y absolutamente hilário."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/journey-to-the-west/art/ch6-s2.webp",
+          "text": {
+            "en": "Pigsy and the Monkey King have the BEST sibling energy. They bicker constantly. Wukong thinks Pigsy is useless. Pigsy thinks Wukong is a showoff. But when it counts? Pigsy will fight to the death for the team. He just needs a nap first.",
+            "zh": "八戒和悟空简直就是兄弟拌嘴的典范。天天吵。悟空觉得八戒没用。八戒觉得悟空爱显摆。但到了关键时刻？八戒能拼了命保护团队。只不过他先得睡个觉。",
+            "es": "Cerdito y el Rey Mono tienen la MEJOR energía de hermanos. Pelean constantemente. Wukong piensa que Cerdito es inútil. Cerdito piensa que Wukong es un presumido. ¿Pero cuando importa? Cerdito luchará hasta la muerte por el equipo. Solo necesita una siesta primero."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/journey-to-the-west/art/ch6-s3.webp",
+          "text": {
+            "en": "Next: Sha Wujing — Sandy. He’s a river demon, former celestial general who broke a crystal goblet in heaven (harsh punishment, I know). He’s quiet, reliable, carries all the luggage, and never complains. Every group needs a Sandy.",
+            "zh": "然后是沙悟净——沙和尚。河妖，以前是天庭的卷帘大将，因为打碎了一个琉璃盏被贬。他话不多、靠得住、一直挑着行李，从不抱怨。每个队伍都需要一个沙和尚。",
+            "es": "Siguiente: Sha Wujing — Sandy. Es un demonio de río, ex general celestial que rompió una copa de cristal en el cielo (castigo duro, lo sé). Es callado, confiable, carga todo el equipaje y nunca se queja. Todo grupo necesita un Sandy."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/journey-to-the-west/art/ch6-s4.webp",
+          "text": {
+            "en": "And finally: the White Dragon Horse. He’s actually a dragon prince who was sentenced to death for burning his father’s pearl. Guanyin saved him and turned him into a horse for the journey. A DRAGON disguised as a horse. This team is absolutely unhinged.",
+            "zh": "最后是白龙马。他其实是一条龙太子，因为烧了他爹的夜明珠被判了死刑。观音救了他，把他变成马给三藏骑。一条龙假装成马。这个团队简直没有正常的。",
+            "es": "Y finalmente: el Caballo Dragón Blanco. En realidad es un príncipe dragón sentenciado a muerte por quemar la perla de su padre. Guanyin lo salvó y lo convirtió en caballo para el viaje. Un DRAGÓN disfrazado de caballo. Este equipo está completamente loco."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/journey-to-the-west/art/ch6-s5.webp",
+          "text": {
+            "en": "So the party is set: a gentle monk, an overpowered monkey, a lazy pig, a quiet sand demon, and a dragon pretending to be a horse. They’re heading west through 81 trials. Each one designed to test them in a different way. It’s the original road trip from hell.",
+            "zh": "阵容齐了：一个心软的和尚、一只开了挂的猴子、一头懒猪、一个沉默的沙妖，还有一条装成马的龙。他们要向西走过九九八十一难。每一难都从不同的角度考验他们。这是史上最原始的地狱公路旅行。",
+            "es": "El equipo está listo: un monje gentil, un mono superpoderado, un cerdo perezoso, un demonio de arena callado, y un dragón pretendiendo ser caballo. Van hacia el oeste a través de 81 pruebas. Cada una diseñada para probarlos de diferente manera. Es el viaje por carretera original del infierno."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/journey-to-the-west/art/ch6-s6.webp",
+          "text": {
+            "en": "And here’s what’s beautiful about this group — they’re all broken. Every single one of them is a screw-up who fell from grace. The journey isn’t just about getting scriptures. It’s about redemption. About becoming something better than what you were. And that hits different.",
+            "zh": "而这个团队最打动人的地方在于——他们每一个都是有缺陷的。每一个人都曾经犯过错，从高处跌落。这段旅程不只是去取经。而是关于救赎。关于变成比过去更好的自己。这感觉不一样了。",
+            "es": "Y lo hermoso de este grupo es que todos están rotos. Cada uno es alguien que falló y cayó en desgracia. El viaje no se trata solo de obtener escrituras. Se trata de redención. De convertirse en algo mejor de lo que fuiste. Y eso pega diferente."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Flaming Mountain",
+        "zh": "火焰山",
+        "es": "La Montaña de Fuego"
+      },
+      "coverImage": "/classic/journey-to-the-west/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/journey-to-the-west/art/ch7-s1.webp",
+          "text": {
+            "en": "Of all 81 trials, this one is THE most famous. The pilgrims reach a mountain that is literally ON FIRE. Flames stretching for 800 li. You cannot go over it. You cannot go around it. The only way through is to put the fire out with the Banana Leaf Fan.",
+            "zh": "八十一难里面，这一难是最出名的。师徒到了一座山，整座山都在烧。火焰绵延八百里。你翻不过去。你绕不过去。唯一的办法是用芭蕉扇把火扇灭。",
+            "es": "De las 81 pruebas, esta es LA más famosa. Los peregrinos llegan a una montaña que está literalmente EN LLAMAS. Fuego extendiéndose por 800 li. No puedes pasar por encima. No puedes rodearla. La única forma es apagar el fuego con el Abanico de Hoja de Banana."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/journey-to-the-west/art/ch7-s2.webp",
+          "text": {
+            "en": "Problem: the Banana Leaf Fan belongs to Princess Iron Fan. And Princess Iron Fan is the wife of the Bull Demon King. And the Bull Demon King used to be the Monkey King’s sworn brother. And their son Red Boy previously tried to eat Tang Sanzang and got captured by Guanyin. So... it’s complicated.",
+            "zh": "问题是：芭蕉扇属于铁扇公主。铁扇公主是牛魔王的老婆。牛魔王曾经是美猴王的结拜兄弟。他们的儿子红孩儿之前想吃唐僧结果被观音收了。所以……情况很复杂。",
+            "es": "Problema: el Abanico pertenece a la Princesa Abanico de Hierro. Y ella es la esposa del Rey Demonio Toro. Y el Rey Demonio Toro solía ser hermano jurado del Rey Mono. Y su hijo Red Boy previamente intentó comerse a Tang Sanzang y fue capturado por Guanyin. Así que... es complicado."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/journey-to-the-west/art/ch7-s3.webp",
+          "text": {
+            "en": "Wukong goes to ask politely. Princess Iron Fan slams the door in his face. He sneaks in as a bug, gets inside her stomach, and causes havoc until she gives him the fan. But she tricks him — it’s a FAKE fan. He waves it and the fire gets BIGGER. Classic.",
+            "zh": "悟空先去好好商量。铁扇公主砰的把门关了。他变成虫子钻进她肚子里大闹一通，逼她交出扇子。但她骗了他——给了把假的。他一扇，火更大了。经典。",
+            "es": "Wukong va a pedir amablemente. La Princesa le cierra la puerta en la cara. Se cuela como un insecto, entra en su estómago y causa caos hasta que ella le da el abanico. Pero lo engaña — es un abanico FALSO. Lo agita y el fuego se hace MÁS GRANDE. Clásico."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/journey-to-the-west/art/ch7-s4.webp",
+          "text": {
+            "en": "What follows is this insane three-way battle between the Monkey King, Princess Iron Fan, and the Bull Demon King. Shape-shifting, betrayals, stolen fans, aerial combat. The Bull Demon King turns into a GIANT white bull. Wukong grows to match. It’s kaiju-level chaos.",
+            "zh": "接下来是悟空、铁扇公主和牛魔王之间疯狂的三方大战。变身、背叛、偷扇子、空中格斗。牛魔王变成了一头巨大的白牛。悟空也变大。简直是怪兽级别的混战。",
+            "es": "Lo que sigue es una batalla demente a tres bandas entre el Rey Mono, la Princesa y el Rey Demonio Toro. Cambios de forma, traiciones, abanicos robados, combate aéreo. El Rey Demonio Toro se convierte en un TORO BLANCO GIGANTE. Wukong crece para igualarlo. Es caos nivel kaiju."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/journey-to-the-west/art/ch7-s5.webp",
+          "text": {
+            "en": "They finally get the real fan. Wukong waves it once — the fire dies. Waves it twice — a cool breeze. Three times — rain falls and the mountain is finally passable. The pilgrims cross. One more trial down, and the team is stronger than ever.",
+            "zh": "他们终于拿到了真的芭蕉扇。悟空扇一下——火灭了。扇两下——凉风习习。扇三下——天降大雨，火焰山终于能过了。师徒顺利通过。又过了一难，团队比以往更强了。",
+            "es": "Finalmente obtienen el abanico real. Wukong lo agita una vez — el fuego muere. Dos veces — una brisa fresca. Tres veces — llueve y la montaña es finalmente pasable. Los peregrinos cruzan. Una prueba más superada, y el equipo es más fuerte que nunca."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/journey-to-the-west/art/ch7-s6.webp",
+          "text": {
+            "en": "This trial is about more than firepower (literally). It’s about the Monkey King dealing with his past relationships, his pride, his mistakes. He can’t just smash his way through everything anymore. Sometimes you need patience, strategy, and a little humility. Even if you’re the Great Sage Equal to Heaven.",
+            "zh": "这一难不只是关于战斗力（字面意义上的火力）。而是关于美猴王面对过去的关系、他的骄傲、他的过错。他不能再一味地蛮干了。有时候你需要的是耐心、策略，和一点谦逊。哪怕你是齐天大圣。",
+            "es": "Esta prueba es sobre más que poder de fuego (literalmente). Es sobre el Rey Mono lidiando con sus relaciones pasadas, su orgullo, sus errores. Ya no puede abrirse paso a golpes por todo. A veces necesitas paciencia, estrategia y un poco de humildad. Aunque seas el Gran Sabio Igual al Cielo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "Reaching the West",
+        "zh": "取得真经",
+        "es": "Llegando al Oeste"
+      },
+      "coverImage": "/classic/journey-to-the-west/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/journey-to-the-west/art/ch8-s1.webp",
+          "text": {
+            "en": "After 14 years, 81 trials, and more demon fights than anyone can count, they finally see it. Thunderclap Monastery. The home of Buddha. The end of the road. Tang Sanzang falls to his knees and weeps. They made it. They actually made it.",
+            "zh": "十四年，八十一难，打的妖怪数都数不清，他们终于看到了。雷音寺。佛祖的道场。路的尽头。唐三藏跪倒在地放声大哭。他们到了。他们真的到了。",
+            "es": "Después de 14 años, 81 pruebas y más peleas con demonios de las que alguien pueda contar, finalmente lo ven. El Monasterio del Trueno. El hogar de Buda. El final del camino. Tang Sanzang cae de rodillas y llora. Lo lograron. Realmente lo lograron."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/journey-to-the-west/art/ch8-s2.webp",
+          "text": {
+            "en": "But because this story cannot let ANYTHING be easy, Buddha’s attendants hand them BLANK scrolls. Wordless scriptures. They basically got scammed at the finish line. The pilgrims are furious. They have to go back and complain. Only then do they get the real ones.",
+            "zh": "但因为这个故事就不让人省心，佛祖的弟子给了他们一堆白纸。无字真经。他们在终点线被骗了。师徒几个气炸了。只好折回去投诉。然后才拿到了真经。",
+            "es": "Pero porque esta historia NO puede dejar que NADA sea fácil, los asistentes de Buda les dan pergaminos EN BLANCO. Escrituras sin palabras. Básicamente los estafaron en la línea de meta. Los peregrinos están furiosos. Tienen que volver a quejarse. Solo entonces reciben las verdaderas."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/journey-to-the-west/art/ch8-s3.webp",
+          "text": {
+            "en": "Here’s the part that always gets me: as a reward for completing the journey, each pilgrim is transformed. Tang Sanzang becomes a Buddha. The Monkey King becomes the Victorious Fighting Buddha. Even Pigsy gets a title — Cleanser of the Altars (basically head of catering, which is perfect for him).",
+            "zh": "最让我感动的是这个部分：作为完成旅程的奖赏，每个人都得到了果位。唐三藏成了旃檀功德佛。美猴王成了斗战胜佛。连八戒都封了净坛使者（基本就是管吃的，太适合他了）。",
+            "es": "La parte que siempre me llega: como recompensa por completar el viaje, cada peregrino es transformado. Tang Sanzang se convierte en Buda. El Rey Mono se convierte en el Buda Victorioso en el Combate. Hasta Cerdito recibe un título — Limpiador de los Altares (básicamente jefe de banquetes, perfecto para él)."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/journey-to-the-west/art/ch8-s4.webp",
+          "text": {
+            "en": "When the golden headband finally falls off the Monkey King’s head, he reaches up to touch the bare spot. Tang Sanzang tells him it was never really there — it was in his mind all along. The restraint he learned, the patience, the love? That was the real transformation.",
+            "zh": "当紧箍终于从美猴王头上消失的时候，他伸手去摸那个空了的地方。唐三藏告诉他它其实一直不存在——那一直在他心里。他学会的克制、耐心、爱？那才是真正的蜕变。",
+            "es": "Cuando la diadema dorada finalmente se cae de la cabeza del Rey Mono, él levanta la mano para tocar el espacio vacío. Tang Sanzang le dice que en realidad nunca estuvo ahí — siempre estuvo en su mente. La contención que aprendió, la paciencia, el amor? Esa fue la verdadera transformación."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/journey-to-the-west/art/ch8-s5.webp",
+          "text": {
+            "en": "The monkey who wrecked heaven and defied death and couldn’t bow to anyone — he became a Buddha. Not because he was powerful. Because he learned to be selfless. Because he carried a fragile monk across a continent and never gave up. Power got him trapped. Love set him free.",
+            "zh": "那个大闹天宫、逆天改命、谁也不服的猴子——成佛了。不是因为他厉害。是因为他学会了无私。因为他背着一个弱不禁风的和尚穿越了整个大陆，从未放弃。力量让他被困。爱让他解脱。",
+            "es": "El mono que destruyó el cielo y desafió a la muerte y no podía inclinarse ante nadie — se convirtió en Buda. No porque fuera poderoso. Porque aprendió a ser desinteresado. Porque cargó a un monje frágil a través de un continente y nunca se rindió. El poder lo atrapó. El amor lo liberó."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/journey-to-the-west/art/ch8-s6.webp",
+          "text": {
+            "en": "That’s Journey to the West. The wildest, funniest, most epic coming-of-age story ever written — about a monkey made of stone who learned to have a heart. It’s been retold a thousand times in movies, anime, games, and manga. But nothing beats the original. Nothing even comes close.",
+            "zh": "这就是西游记。有史以来最疯狂、最搞笑、最史诗级的成长故事——讲的是一只石头做的猴子学会了拥有一颗心。它被翻拍成了无数的电影、动画、游戏和漫画。但没有什么比得上原著。什么都比不上。",
+            "es": "Eso es Viaje al Oeste. La historia de crecimiento más salvaje, divertida y épica jamás escrita — sobre un mono hecho de piedra que aprendió a tener corazón. Ha sido contada mil veces en películas, anime, juegos y manga. Pero nada supera al original. Nada se le acerca."
+          }
+        }
+      ]
+    }
+  ]
+}

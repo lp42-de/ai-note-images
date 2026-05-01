@@ -1,0 +1,223 @@
+{
+  "slug": "ice-is-slippery",
+  "title": {
+    "en": "Why Ice Is Slippery (Nobody Knows)"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Why Ice Is Slippery (Nobody Knows)"
+      },
+      "subheading": {
+        "en": "Scientists have studied ice for 150 years and still argue about why it's slippery. The answer you learned in school — \"pressure melting\" — is wrong."
+      },
+      "bridge": {
+        "en": "Start with a question you think you know the answer to..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#f8f7ff'/><g transform='translate(170,95)'><ellipse cx='0' cy='30' rx='90' ry='18' fill='#7c3aed' opacity='0.08'/><rect x='-70' y='-30' width='140' height='60' rx='8' fill='#7c3aed' opacity='0.06' stroke='#7c3aed' stroke-width='1.5'/><g fill='none' stroke='#7c3aed' stroke-width='1.5' opacity='0.3'><path d='M-50,-15 Q-30,-25 -10,-15 Q10,-5 30,-15 Q50,-25 60,-15'/><path d='M-55,0 Q-35,-10 -15,0 Q5,10 25,0 Q45,-10 65,0'/><path d='M-50,15 Q-30,5 -10,15 Q10,25 30,15 Q50,5 60,15'/></g><text x='0' y='5' fill='#7c3aed' font-size='22' text-anchor='middle' font-family='sans-serif' font-weight='800'>?</text></g><g transform='translate(170,160)'><text x='0' y='0' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='600'>150 years of research</text><text x='0' y='16' fill='#6b7280' font-size='9' text-anchor='middle' font-family='sans-serif'>Still no consensus</text></g><g fill='#7c3aed' opacity='0.12'><circle cx='50' cy='40' r='5'/><circle cx='290' cy='50' r='4'/><circle cx='55' cy='190' r='6'/><circle cx='285' cy='185' r='5'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The Question Everyone Thinks Is Solved"
+      },
+      "quote": {
+        "en": "Ask any adult why ice is slippery. They'll answer confidently. They'll be wrong."
+      },
+      "attribution": {
+        "en": "The most familiar unsolved problem in physics"
+      },
+      "body": {
+        "en": "Why is ice slippery? It seems like the kind of question a five-year-old asks and a teacher answers in thirty seconds. It's ice. It's slippery. Everyone knows why.\n\nExcept... they don't. If you ask a physicist — someone who actually studies surfaces and friction — they'll shift uncomfortably and say something like, \"Well, we have some theories.\"\n\nIce is one of the most studied substances on Earth. We've sent probes to look for it on Mars. We build entire industries on it (skating, hockey, curling, refrigeration). We salt roads to melt it. We've interacted with ice every day for all of human history.\n\nAnd after 150 years of serious scientific investigation, we still don't fully agree on why it's slippery. The answer you learned in school? Let's see if it survives scrutiny."
+      },
+      "bridge": {
+        "en": "Here's what your textbook told you..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THINGS WE UNDERSTAND vs. ICE</text><g transform='translate(40,55)'><g transform='translate(0,0)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif'>Why the sky is blue (Rayleigh scattering)</text></g><g transform='translate(0,22)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif'>Why metal conducts electricity (free electrons)</text></g><g transform='translate(0,44)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif'>Why the sun shines (nuclear fusion)</text></g><g transform='translate(0,66)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif'>Why apples fall (gravity)</text></g><g transform='translate(0,96)'><rect x='-5' y='-15' width='270' height='30' rx='8' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1.5'/><text x='3' y='0' fill='#ec4899' font-size='11' font-family='sans-serif'>&#x2753;</text><text x='22' y='0' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='600'>Why ice is slippery (?????)</text></g><g transform='translate(0,135)'><text x='0' y='0' fill='#6b7280' font-size='8' font-family='sans-serif'>Studied since 1850. Still debated in 2026.</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Textbook Answer Is Wrong"
+      },
+      "quote": {
+        "en": "Pressure melting sounds perfect: your weight melts the ice under your feet, creating a thin water layer. Beautiful theory. Doesn't work."
+      },
+      "attribution": {
+        "en": "The pressure melting hypothesis, debunked"
+      },
+      "body": {
+        "en": "Here's the explanation you probably learned: when you stand on ice, your weight creates pressure. Pressure lowers the melting point of ice (this is real physics — it's why ice skating works, supposedly). The ice under your blade melts into a thin water layer, and you glide on that liquid film.\n\nSounds elegant. Let's do the math.\n\nThe melting point of ice drops by about 0.0075 degrees Celsius per atmosphere of pressure. An average person standing on ice generates maybe 3-4 atmospheres of pressure through their shoes. That lowers the melting point by... 0.03 degrees C.\n\nSo this theory only works if the ice is already within 0.03 degrees of melting. On a day when it's -10 degrees C? The pressure from your entire body weight doesn't come close to melting the surface.\n\nYou'd literally need an elephant balancing on a nail to generate enough pressure. Yet ice is slippery at -30 degrees C. Something else is going on."
+      },
+      "bridge": {
+        "en": "The first real clue came from Michael Faraday in 1859..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>PRESSURE MELTING: THE MATH</text><g transform='translate(40,55)'><text x='0' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' font-weight='600'>Melting point drop per atmosphere: 0.0075 degrees C</text></g><g transform='translate(40,80)'><rect x='0' y='0' width='260' height='45' rx='8' fill='#7c3aed' opacity='0.06'/><text x='10' y='16' fill='#374151' font-size='9' font-family='sans-serif'>Person on ice: ~3-4 atm pressure</text><text x='10' y='32' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='600'>Melting point drops by: 0.03 degrees C</text></g><g transform='translate(40,140)'><rect x='0' y='0' width='260' height='45' rx='8' fill='#ec4899' opacity='0.06' stroke='#ec4899' stroke-width='1' stroke-dasharray='4,3'/><text x='10' y='16' fill='#374151' font-size='9' font-family='sans-serif'>Ice at -10 degrees C?</text><text x='10' y='32' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='600'>0.03 degrees C drop does NOTHING</text></g><g transform='translate(40,200)'><text x='0' y='0' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='600'>Yet ice is slippery at -30 degrees C. Theory fails.</text></g></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Faraday's Hunch"
+      },
+      "quote": {
+        "en": "In 1859, Michael Faraday suggested that ice has a thin liquid layer on its surface even below freezing. People thought he was wrong. He was ahead by 140 years."
+      },
+      "attribution": {
+        "en": "Faraday's surface melting hypothesis (1859)"
+      },
+      "body": {
+        "en": "Michael Faraday — the same scientist who discovered electromagnetic induction — did a beautifully simple experiment. He pressed two pieces of ice together. They froze to each other instantly, even in a room well below freezing.\n\nHis explanation: the surface of ice is already covered in a thin liquid-like layer. When two pieces touch, the layers merge and refreeze because they're now interior molecules, not surface molecules. This was called \"regelation\" — refreezing.\n\nThe scientific community largely ignored him. Pressure melting was the fashionable answer, and it sounded so satisfyingly mechanical: weight pushes, ice melts, you slide. Faraday's idea — that ice is inherently wet on its surface without any pressure — seemed strange.\n\nBut starting in the 1990s, physicists with new atomic-level imaging tools took a closer look at ice surfaces. And they found exactly what Faraday predicted."
+      },
+      "bridge": {
+        "en": "What they discovered was genuinely weird..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>FARADAY'S EXPERIMENT (1859)</text><g transform='translate(170,100)'><rect x='-100' y='-35' width='80' height='70' rx='8' fill='#7c3aed' opacity='0.1' stroke='#7c3aed' stroke-width='1.5'/><text x='-60' y='-5' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>ICE A</text><rect x='20' y='-35' width='80' height='70' rx='8' fill='#7c3aed' opacity='0.1' stroke='#7c3aed' stroke-width='1.5'/><text x='60' y='-5' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>ICE B</text><line x1='-20' y1='-30' x2='-20' y2='30' stroke='#ec4899' stroke-width='3' opacity='0.5'/><line x1='20' y1='-30' x2='20' y2='30' stroke='#ec4899' stroke-width='3' opacity='0.5'/><text x='0' y='55' fill='#ec4899' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Liquid-like layers on surfaces</text></g><g transform='translate(170,165)'><text x='0' y='0' fill='#6b7280' font-size='9' text-anchor='middle' font-family='sans-serif'>Press together &#x2192; layers merge &#x2192; refreeze</text><text x='0' y='18' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Ice surface is already wet</text></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Quasi-Liquid Layer"
+      },
+      "quote": {
+        "en": "The surface of ice isn't fully solid. The top few nanometers are a strange in-between state — not liquid, not solid, but something else entirely."
+      },
+      "attribution": {
+        "en": "Modern surface physics"
+      },
+      "body": {
+        "en": "Starting in the 1990s and accelerating through the 2000s, researchers used techniques like atomic force microscopy and X-ray scattering to zoom in on ice surfaces at the molecular level. What they found confirmed Faraday's 140-year-old guess.\n\nThe very top layer of ice — just a few nanometers thick, maybe 10-100 water molecules deep — is in a strange state. It's not frozen solid like the interior. It's not liquid water either. Scientists call it the \"quasi-liquid layer\" (QLL) or \"premelting layer.\"\n\nThe molecules in this layer are loosely organized. They vibrate more. They can slide past each other more easily than bulk ice molecules. It's like a dance floor on top of a frozen lake — the foundation is rigid, but the surface is moving.\n\nThis layer exists at temperatures well below zero. It's been detected at -30 degrees C, even -70 degrees C in some experiments. It's an inherent property of the ice surface, not something caused by pressure."
+      },
+      "bridge": {
+        "en": "But why does this layer exist at all?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>INSIDE THE ICE SURFACE</text><g transform='translate(40,55)'><rect x='0' y='0' width='260' height='30' rx='4' fill='#ec4899' opacity='0.15' stroke='#ec4899' stroke-width='1.5'/><text x='130' y='12' fill='#ec4899' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>QUASI-LIQUID LAYER (~1-100 nm)</text><text x='130' y='24' fill='#ec4899' font-size='7' text-anchor='middle' font-family='sans-serif'>Molecules dance freely</text><g fill='#ec4899' opacity='0.5'><circle cx='20' cy='15' r='3'/><circle cx='45' cy='10' r='3'/><circle cx='70' cy='18' r='3'/><circle cx='95' cy='8' r='3'/><circle cx='120' cy='16' r='3'/><circle cx='145' cy='11' r='3'/><circle cx='170' cy='19' r='3'/><circle cx='195' cy='9' r='3'/><circle cx='220' cy='17' r='3'/><circle cx='240' cy='12' r='3'/></g></g><g transform='translate(40,95)'><rect x='0' y='0' width='260' height='80' rx='4' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='130' y='15' fill='#7c3aed' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='700'>BULK ICE (SOLID)</text><text x='130' y='28' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>Rigid crystal lattice</text><g fill='#7c3aed' opacity='0.2'><circle cx='30' cy='45' r='3'/><circle cx='55' cy='45' r='3'/><circle cx='80' cy='45' r='3'/><circle cx='105' cy='45' r='3'/><circle cx='130' cy='45' r='3'/><circle cx='155' cy='45' r='3'/><circle cx='180' cy='45' r='3'/><circle cx='205' cy='45' r='3'/><circle cx='230' cy='45' r='3'/><circle cx='30' cy='65' r='3'/><circle cx='55' cy='65' r='3'/><circle cx='80' cy='65' r='3'/><circle cx='105' cy='65' r='3'/><circle cx='130' cy='65' r='3'/><circle cx='155' cy='65' r='3'/><circle cx='180' cy='65' r='3'/><circle cx='205' cy='65' r='3'/><circle cx='230' cy='65' r='3'/></g></g><g transform='translate(40,190)'><text x='0' y='0' fill='#6b7280' font-size='8' font-family='sans-serif'>Detected at -30 degrees C, even -70 degrees C</text><text x='0' y='16' fill='#7c3aed' font-size='8' font-family='sans-serif' font-weight='600'>Not caused by pressure — it just exists</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Why Surface Molecules Break Free"
+      },
+      "quote": {
+        "en": "A molecule inside ice has neighbors on all sides pulling it tight. A molecule on the surface has neighbors on only one side — so it's free to wiggle."
+      },
+      "attribution": {
+        "en": "Surface energy and broken bonds"
+      },
+      "body": {
+        "en": "Inside a block of ice, every water molecule is locked into a crystal lattice. Each molecule forms hydrogen bonds with four neighbors — up, down, left, right (roughly). It's trapped in a cage of connections.\n\nBut a molecule sitting on the surface doesn't have neighbors above it. It's only bonded on the sides and below. Missing those top bonds means it has extra energy — it's less constrained, more free to vibrate and rotate.\n\nThis is a general principle in physics called \"surface energy.\" It happens on every solid surface, not just ice. Metal surfaces have loosely bound atoms too. But with ice, the effect is unusually strong because hydrogen bonds are relatively weak compared to metallic bonds. Breaking even a few makes a big difference.\n\nThe result: surface molecules exist in a halfway state. Bound enough to stay on the surface, free enough to flow when something slides across them. A built-in lubricant that nobody designed."
+      },
+      "bridge": {
+        "en": "If it's solved, why are scientists still arguing?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>BONDS: INTERIOR vs. SURFACE</text><g transform='translate(100,110)'><text x='0' y='-65' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>INTERIOR</text><circle cx='0' cy='-30' r='10' fill='#7c3aed' opacity='0.3' stroke='#7c3aed' stroke-width='1.5'/><line x1='0' y1='-45' x2='0' y2='-55' stroke='#7c3aed' stroke-width='1.5'/><line x1='0' y1='-15' x2='0' y2='-5' stroke='#7c3aed' stroke-width='1.5'/><line x1='-15' y1='-30' x2='-25' y2='-30' stroke='#7c3aed' stroke-width='1.5'/><line x1='15' y1='-30' x2='25' y2='-30' stroke='#7c3aed' stroke-width='1.5'/><circle cx='0' cy='-55' r='5' fill='#7c3aed' opacity='0.15'/><circle cx='0' cy='-5' r='5' fill='#7c3aed' opacity='0.15'/><circle cx='-25' cy='-30' r='5' fill='#7c3aed' opacity='0.15'/><circle cx='25' cy='-30' r='5' fill='#7c3aed' opacity='0.15'/><text x='0' y='15' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>4 bonds = locked</text></g><g transform='translate(240,110)'><text x='0' y='-65' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>SURFACE</text><circle cx='0' cy='-30' r='10' fill='#ec4899' opacity='0.3' stroke='#ec4899' stroke-width='1.5'/><line x1='0' y1='-15' x2='0' y2='-5' stroke='#ec4899' stroke-width='1.5'/><line x1='-15' y1='-30' x2='-25' y2='-30' stroke='#ec4899' stroke-width='1.5'/><line x1='15' y1='-30' x2='25' y2='-30' stroke='#ec4899' stroke-width='1.5'/><circle cx='0' cy='-5' r='5' fill='#ec4899' opacity='0.15'/><circle cx='-25' cy='-30' r='5' fill='#ec4899' opacity='0.15'/><circle cx='25' cy='-30' r='5' fill='#ec4899' opacity='0.15'/><line x1='0' y1='-45' x2='0' y2='-52' stroke='#ec4899' stroke-width='1.5' stroke-dasharray='3,3' opacity='0.3'/><text x='0' y='-55' fill='#ec4899' font-size='7' text-anchor='middle' font-family='sans-serif'>missing!</text><text x='0' y='15' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>2-3 bonds = free to wiggle</text></g><g transform='translate(50,185)'><text x='0' y='0' fill='#7c3aed' font-size='8' font-family='sans-serif' font-weight='600'>Fewer bonds = more energy = quasi-liquid behavior</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Debate Is Still Raging"
+      },
+      "quote": {
+        "en": "We know the quasi-liquid layer exists. We still argue about how thick it is, what controls it, and whether it's actually what makes ice slippery."
+      },
+      "attribution": {
+        "en": "Active research, 2020s"
+      },
+      "body": {
+        "en": "The quasi-liquid layer is real. Nobody disputes that anymore. But scientists still disagree about almost everything else:\n\nHow thick is it? Estimates range from one molecule thick to hundreds of nanometers. Different measurement techniques give different answers. Nobody knows whose instrument is right.\n\nIs it actually what makes ice slippery? Some researchers argue the QLL is too thin to explain the low friction. They propose that friction itself generates heat, which creates a thicker melt layer on top of the QLL. Others say the QLL alone is enough.\n\nA 2018 study in the Journal of Chemical Physics proposed that the slipperiness comes from the QLL molecules rolling like tiny ball bearings. A 2019 paper disagreed, arguing they slide like a lubricant film. A 2023 paper introduced a completely new mechanism involving molecular-level water bridges.\n\nThis is not a dead question. It's an active research frontier. Papers are being published right now, in 2026, still proposing new answers."
+      },
+      "bridge": {
+        "en": "And that teaches us something important about science itself..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE OPEN QUESTIONS</text><g transform='translate(40,55)'><g transform='translate(0,0)'><rect x='0' y='-12' width='260' height='35' rx='6' fill='#ec4899' opacity='0.06' stroke='#ec4899' stroke-width='1' stroke-dasharray='4,3'/><text x='10' y='0' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='600'>How thick is the layer?</text><text x='10' y='14' fill='#6b7280' font-size='8' font-family='sans-serif'>1 molecule? 100 nm? Depends who you ask.</text></g><g transform='translate(0,40)'><rect x='0' y='-12' width='260' height='35' rx='6' fill='#ec4899' opacity='0.06' stroke='#ec4899' stroke-width='1' stroke-dasharray='4,3'/><text x='10' y='0' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='600'>Is the QLL enough?</text><text x='10' y='14' fill='#6b7280' font-size='8' font-family='sans-serif'>Or does friction heating create a second layer?</text></g><g transform='translate(0,80)'><rect x='0' y='-12' width='260' height='35' rx='6' fill='#ec4899' opacity='0.06' stroke='#ec4899' stroke-width='1' stroke-dasharray='4,3'/><text x='10' y='0' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='600'>Rolling or sliding?</text><text x='10' y='14' fill='#6b7280' font-size='8' font-family='sans-serif'>Ball bearings? Lubricant film? Water bridges?</text></g><g transform='translate(0,120)'><rect x='0' y='-12' width='260' height='35' rx='6' fill='#7c3aed' opacity='0.06' stroke='#7c3aed' stroke-width='1.5'/><text x='10' y='0' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='600'>Papers still being published in 2026</text><text x='10' y='14' fill='#6b7280' font-size='8' font-family='sans-serif'>This is an ACTIVE research frontier</text></g></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "What This Teaches About Science"
+      },
+      "quote": {
+        "en": "Science isn't a list of facts someone discovered and handed to you. It's a process of asking questions that nobody can answer yet."
+      },
+      "attribution": {
+        "en": "The real lesson"
+      },
+      "body": {
+        "en": "School gives you the impression that science is finished. Here's the formula. Memorize it. Test on Friday.\n\nBut real science looks like the ice question: messy, debated, unresolved, and exciting precisely because nobody has the answer yet. The textbook answer (pressure melting) was taught for over a century. It was wrong. And nobody updated the textbook until recently.\n\nThis pattern repeats constantly. An early theory sounds good, gets accepted, gets taught, and then slowly gets dismantled by better experiments. The new answer is always more complicated, more nuanced, and more interesting than the old one.\n\nScience isn't about knowing the right answer. It's about being comfortable with uncertainty while still pushing toward better answers. The ice question is a perfect example: we know MORE than we did in 1859, but we haven't finished. That's not a failure of science. That's how science works."
+      },
+      "bridge": {
+        "en": "And ice isn't the only everyday mystery that's still unsolved..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>SCIENCE IN SCHOOL vs. REAL SCIENCE</text><g transform='translate(85,120)'><rect x='-65' y='-60' width='130' height='110' rx='10' fill='#e5e7eb' opacity='0.5' stroke='#d1d5db' stroke-width='1.5'/><text x='0' y='-42' fill='#6b7280' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>SCHOOL</text><text x='0' y='-22' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Here is the answer.</text><text x='0' y='-8' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Memorize it.</text><text x='0' y='6' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Test on Friday.</text><text x='0' y='28' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>Certainty</text><text x='0' y='42' fill='#6b7280' font-size='14' text-anchor='middle' font-family='sans-serif'>&#x2713;</text></g><g transform='translate(255,120)'><rect x='-65' y='-60' width='130' height='110' rx='10' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='2'/><text x='0' y='-42' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>REAL SCIENCE</text><text x='0' y='-22' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Here are three theories.</text><text x='0' y='-8' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>All have evidence.</text><text x='0' y='6' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>None are complete.</text><text x='0' y='28' fill='#7c3aed' font-size='8' text-anchor='middle' font-family='sans-serif'>Productive uncertainty</text><text x='0' y='42' fill='#7c3aed' font-size='14' text-anchor='middle' font-family='sans-serif'>?</text></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Other 'Solved' Problems That Aren't"
+      },
+      "quote": {
+        "en": "Ice isn't special. The world is full of everyday phenomena that science hasn't fully explained."
+      },
+      "attribution": {
+        "en": "The unsolved everywhere"
+      },
+      "body": {
+        "en": "Ball lightning: glowing spheres that float through the air during thunderstorms. Thousands of eyewitness reports over centuries. Dozens of theories. No scientific consensus. We can't even reliably create it in a lab.\n\nCat purring: we know the sound comes from the larynx. We don't fully understand the neural mechanism that drives it. Cats purr when happy, but also when injured and dying. Why? No one's sure.\n\nBicycles: how does a bicycle stay upright? For a century, the answer was \"gyroscopic effect and trail.\" Then in 2011, engineers built a bicycle with no gyroscopic effect and no trail. It still balanced. The real mechanism is still being studied.\n\nGeneral anesthesia: we've been putting people to sleep for surgery since 1846. We still don't fully understand how anesthetic molecules interact with the brain to produce unconsciousness.\n\nThe world is full of things we use every day without truly understanding them. That's not embarrassing — it's an invitation."
+      },
+      "bridge": {
+        "en": "And that brings us to the most important point..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>EVERYDAY MYSTERIES</text><g transform='translate(40,50)'><g transform='translate(0,0)'><rect width='125' height='55' rx='6' fill='#ec4899' opacity='0.06' stroke='#ec4899' stroke-width='1'/><text x='10' y='18' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='700'>Ball Lightning</text><text x='10' y='32' fill='#6b7280' font-size='7' font-family='sans-serif'>Glowing spheres in storms</text><text x='10' y='44' fill='#6b7280' font-size='7' font-family='sans-serif'>No consensus since 1638</text></g><g transform='translate(135,0)'><rect width='125' height='55' rx='6' fill='#7c3aed' opacity='0.06' stroke='#7c3aed' stroke-width='1'/><text x='10' y='18' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='700'>Cat Purring</text><text x='10' y='32' fill='#6b7280' font-size='7' font-family='sans-serif'>Neural mechanism unknown</text><text x='10' y='44' fill='#6b7280' font-size='7' font-family='sans-serif'>Why purr when dying?</text></g><g transform='translate(0,65)'><rect width='125' height='55' rx='6' fill='#7c3aed' opacity='0.06' stroke='#7c3aed' stroke-width='1'/><text x='10' y='18' fill='#7c3aed' font-size='9' font-family='sans-serif' font-weight='700'>Bicycles</text><text x='10' y='32' fill='#6b7280' font-size='7' font-family='sans-serif'>How do they balance?</text><text x='10' y='44' fill='#6b7280' font-size='7' font-family='sans-serif'>Gyro theory debunked 2011</text></g><g transform='translate(135,65)'><rect width='125' height='55' rx='6' fill='#ec4899' opacity='0.06' stroke='#ec4899' stroke-width='1'/><text x='10' y='18' fill='#ec4899' font-size='9' font-family='sans-serif' font-weight='700'>Anesthesia</text><text x='10' y='32' fill='#6b7280' font-size='7' font-family='sans-serif'>Used since 1846</text><text x='10' y='44' fill='#6b7280' font-size='7' font-family='sans-serif'>Brain mechanism unclear</text></g></g><g transform='translate(55,190)'><text x='0' y='0' fill='#7c3aed' font-size='8' font-family='sans-serif' font-weight='600'>We use these daily without truly understanding them.</text></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Question the Obvious"
+      },
+      "quote": {
+        "en": "You are someone who questions the 'obvious.' That's what scientists do."
+      },
+      "attribution": {
+        "en": "Your edge"
+      },
+      "body": {
+        "en": "Most people hear \"why is ice slippery?\" and think it's a boring question with a known answer. You now know it's neither.\n\nThe pressure melting explanation you learned in school is wrong. Faraday guessed the real answer 140 years before the instruments existed to prove him partially right. The quasi-liquid layer is real but still not fully understood. And scientists are publishing new papers about it right now.\n\nThis should change how you think about everything you've been taught. Not to distrust science — but to understand that science is a living process, not a dead textbook. The \"settled\" answers are often just the best answers we have so far.\n\nThe best scientists aren't the ones who memorize the most facts. They're the ones who look at something everyone else ignores and ask, \"Wait... do we actually know why that happens?\"\n\nYou just did exactly that. You looked at ice — the most ordinary thing in the world — and discovered that beneath the surface, there's a 150-year mystery still waiting to be solved. That instinct to question the obvious? That's the beginning of real science."
+      },
+      "bridge": {
+        "en": ""
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#f8f7ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>WHAT YOU NOW KNOW</text><g transform='translate(40,50)'><g transform='translate(0,0)'><text x='0' y='0' fill='#ec4899' font-size='11' font-family='sans-serif'>&#x2717;</text><text x='18' y='0' fill='#6b7280' font-size='9' font-family='sans-serif' text-decoration='line-through'>Pressure melting makes ice slippery</text></g><g transform='translate(0,24)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Faraday proposed a liquid surface layer in 1859</text></g><g transform='translate(0,48)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>The quasi-liquid layer is real (confirmed 1990s+)</text></g><g transform='translate(0,72)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Surface molecules have fewer bonds = more freedom</text></g><g transform='translate(0,96)'><text x='0' y='0' fill='#ec4899' font-size='11' font-family='sans-serif'>&#x26A0;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Scientists STILL disagree on the full mechanism</text></g><g transform='translate(0,120)'><text x='0' y='0' fill='#7c3aed' font-size='11' font-family='sans-serif'>&#x2713;</text><text x='18' y='0' fill='#374151' font-size='9' font-family='sans-serif' font-weight='600'>Real science = open questions, not memorized facts</text></g></g></svg>"
+      }
+    }
+  ]
+}

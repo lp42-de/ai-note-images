@@ -1,0 +1,265 @@
+{
+  "slug": "ask-for-what-you-want",
+  "title": {
+    "en": "Ask for What You Want"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Ask for What You Want"
+      },
+      "subheading": {
+        "en": "The word \"no\" won't break you — but never asking might."
+      },
+      "bridge": {
+        "en": "I remember the first time I asked for something I didn't think I deserved..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><defs><linearGradient id='aw-bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#fdf8f0'/><stop offset='100%' stop-color='#f5efe3'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#aw-bg)'/><g transform='translate(170,95)'><circle cx='0' cy='-15' r='14' fill='none' stroke='#1e3a5f' stroke-width='2'/><line x1='0' y1='-1' x2='0' y2='20' stroke='#1e3a5f' stroke-width='2'/><line x1='0' y1='5' x2='-18' y2='-8' stroke='#1e3a5f' stroke-width='2' stroke-linecap='round'/><line x1='0' y1='5' x2='18' y2='-8' stroke='#1e3a5f' stroke-width='2' stroke-linecap='round'/><line x1='0' y1='20' x2='-12' y2='40' stroke='#1e3a5f' stroke-width='2' stroke-linecap='round'/><line x1='0' y1='20' x2='12' y2='40' stroke='#1e3a5f' stroke-width='2' stroke-linecap='round'/><path d='M18,-8 L28,-18 L38,-12' stroke='#b45309' stroke-width='2.5' stroke-linecap='round' fill='none'/><circle cx='42' cy='-15' r='3' fill='#b45309' opacity='0.6'/><circle cx='48' cy='-22' r='2' fill='#b45309' opacity='0.4'/><circle cx='36' cy='-22' r='1.5' fill='#b45309' opacity='0.3'/></g><g opacity='0.2'><circle cx='60' cy='170' r='4' fill='#1e3a5f'/><circle cx='90' cy='175' r='5' fill='#1e3a5f'/><circle cx='250' cy='175' r='5' fill='#1e3a5f'/><circle cx='280' cy='170' r='4' fill='#1e3a5f'/></g><text x='170' y='195' text-anchor='middle' font-size='8' fill='#b45309' font-family='Georgia' opacity='0.5'>raise your hand</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why Girls Stop Asking"
+      },
+      "quote": {
+        "en": "By age six, girls begin to believe that brilliance is a male trait."
+      },
+      "attribution": {
+        "en": "Lin Bian, researcher"
+      },
+      "body": {
+        "en": "Here's a pattern nobody talks about: girls start school raising their hands just as much as boys. By fourth grade, the gap is already wide. By high school, many girls have stopped volunteering answers altogether.\n\nIt's not that you lost your curiosity. The world taught you to wait. To be polite. To let someone else go first. Research from the University of Illinois found that girls as young as six start associating 'really, really smart' with boys, not themselves. That belief quietly shapes every hand that stays down."
+      },
+      "bridge": {
+        "en": "But what happens when you never ask?"
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><g opacity='0.3'><line x1='-100' y1='40' x2='100' y2='40' stroke='#1e3a5f' stroke-width='0.5'/><text x='-110' y='44' font-size='6' fill='#1e3a5f' font-family='Georgia'>grade</text><text x='-80' y='55' font-size='7' fill='#1e3a5f' font-family='Georgia'>K</text><text x='-30' y='55' font-size='7' fill='#1e3a5f' font-family='Georgia'>4th</text><text x='30' y='55' font-size='7' fill='#1e3a5f' font-family='Georgia'>8th</text><text x='80' y='55' font-size='7' fill='#1e3a5f' font-family='Georgia'>12th</text></g><path d='M-80,-30 L-30,-25 L30,-10 L80,5' fill='none' stroke='#1e3a5f' stroke-width='2' stroke-linecap='round'/><path d='M-80,-25 L-30,-5 L30,20 L80,35' fill='none' stroke='#b45309' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='6,4'/><circle cx='-80' cy='-25' r='3' fill='#b45309'/><circle cx='80' cy='35' r='3' fill='#b45309'/><text x='90' y='8' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>boys</text><text x='90' y='38' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.8'>girls</text><text x='0' y='-50' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>hands raised in class</text></g></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Cost of Silence"
+      },
+      "quote": {
+        "en": "You miss 100% of the shots you don't take."
+      },
+      "attribution": {
+        "en": "Wayne Gretzky"
+      },
+      "body": {
+        "en": "Every time you don't ask, you're making the decision for the other person. You're deciding they'll say no -- before they even get the chance to say yes.\n\nThink about what you've already left on the table. The solo you didn't audition for. The project lead role you wanted but never mentioned. The conversation with your teacher that could have changed your grade. Each unasked question has a cost. And the cost compounds. Over months and years, the girl who doesn't ask falls quietly behind the one who does."
+      },
+      "bridge": {
+        "en": "So how do you start asking -- without feeling pushy?"
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,100)'><rect x='-90' y='-40' width='180' height='80' rx='10' fill='#1e3a5f' opacity='0.05'/><g fill='#b45309' opacity='0.25'><rect x='-75' y='-25' width='30' height='50' rx='4'/><rect x='-35' y='-15' width='30' height='40' rx='4'/><rect x='5' y='-5' width='30' height='30' rx='4'/><rect x='45' y='5' width='30' height='20' rx='4'/></g><text x='-60' y='40' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.6'>solo</text><text x='-20' y='40' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.6'>lead</text><text x='20' y='40' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.6'>grade</text><text x='60' y='40' font-size='6' fill='#b45309' font-family='Georgia' opacity='0.6'>raise</text><text x='0' y='-50' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>opportunities left on the table</text></g></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Assertive + Empathetic"
+      },
+      "quote": {
+        "en": "Assertiveness is not what you do, it's who you are."
+      },
+      "attribution": {
+        "en": "Shakti Gawain"
+      },
+      "body": {
+        "en": "There's a myth that asking for things means being aggressive. Pushy. Demanding. That's not true. The most powerful askers combine two things: clarity and care.\n\nClarity means knowing what you want and saying it directly. Care means considering the other person's position. These aren't opposites. 'I would love to lead this project because I've been preparing for it, and I think my skills match what the team needs' -- that's assertive AND empathetic. You're not demanding. You're making a case. There's a difference."
+      },
+      "bridge": {
+        "en": "Let me give you a formula that makes any ask feel natural..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='-35' cy='0' r='45' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='35' cy='0' r='45' fill='none' stroke='#1e3a5f' stroke-width='2' opacity='0.4'/><text x='-60' y='5' text-anchor='middle' font-size='9' fill='#b45309' font-family='Georgia'>clarity</text><text x='60' y='5' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia'>care</text><rect x='-22' y='-12' width='44' height='24' rx='12' fill='#b45309' opacity='0.15'/><text x='0' y='5' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' font-weight='bold'>power</text></g><text x='170' y='180' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>assertive + empathetic = unstoppable</text></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The S-N-B Framework"
+      },
+      "quote": {
+        "en": "If you don't ask, the answer is always no."
+      },
+      "attribution": {
+        "en": "Nora Roberts"
+      },
+      "body": {
+        "en": "Every strong ask has three parts: Situation, Need, Benefit.\n\nSituation: set the context. 'I noticed our group project doesn't have a lead yet.' Need: state what you want. 'I'd like to take that role.' Benefit: explain why it helps everyone. 'I've already organized a rough timeline and I think I can keep us on track.'\n\nThat's it. Three sentences. You're not begging. You're not bragging. You're offering value. Practice this template and you'll find that asking stops feeling scary and starts feeling strategic."
+      },
+      "bridge": {
+        "en": "Before you try a big ask, let's build your muscles with small ones..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,40)'><rect x='-130' y='10' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.9'/><text x='-90' y='32' text-anchor='middle' font-size='11' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>S</text><text x='-90' y='47' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>situation</text><rect x='-40' y='10' width='80' height='50' rx='8' fill='#b45309' opacity='0.9'/><text x='0' y='32' text-anchor='middle' font-size='11' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>N</text><text x='0' y='47' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>need</text><rect x='50' y='10' width='80' height='50' rx='8' fill='#1e3a5f' opacity='0.9'/><text x='90' y='32' text-anchor='middle' font-size='11' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>B</text><text x='90' y='47' text-anchor='middle' font-size='7' fill='#fdf8f0' font-family='Georgia' opacity='0.8'>benefit</text><line x1='-50' y1='35' x2='-40' y2='35' stroke='#b45309' stroke-width='2' stroke-linecap='round'/><line x1='40' y1='35' x2='50' y2='35' stroke='#b45309' stroke-width='2' stroke-linecap='round'/></g><g transform='translate(170,130)'><rect x='-120' y='0' width='240' height='45' rx='8' fill='#1e3a5f' opacity='0.06'/><text x='-110' y='16' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.7'>\"Our project needs a lead...\"</text><text x='-110' y='28' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.7'>\"I'd like to take that role...\"</text><text x='-110' y='40' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.7'>\"I've organized a timeline...\"</text></g></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Start with Low-Stakes Asks"
+      },
+      "quote": {
+        "en": "Small acts of courage train you for the big ones."
+      },
+      "attribution": {
+        "en": "Brene Brown"
+      },
+      "body": {
+        "en": "You don't start by asking your principal for a policy change. You start with the coffee order.\n\nAsk for an extra napkin. Ask the librarian for a book recommendation. Ask a classmate to study together. Ask for a window seat on the bus. These feel tiny. That's the point. Each small ask rewires a little piece of your brain. It teaches you that asking doesn't end in rejection. It ends in a napkin, a good book, a study partner, or a seat with a view."
+      },
+      "bridge": {
+        "en": "Once you've warmed up, it's time for the asks that really matter..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "This Week"
+          },
+          "body": {
+            "en": "Make three small asks per day. A recommendation, a favor, a preference. Track how often the answer is yes. (Spoiler: it's almost always yes.)"
+          }
+        },
+        {
+          "title": {
+            "en": "Next Week"
+          },
+          "body": {
+            "en": "Upgrade to medium asks: a different deadline, a seat change, a role in a project. Notice how your voice steadies."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,100)'><g opacity='0.3'><rect x='-110' y='30' width='220' height='4' rx='2' fill='#1e3a5f'/></g><circle cx='-80' cy='15' r='18' fill='#1e3a5f' opacity='0.12'/><text x='-80' y='19' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia'>napkin</text><circle cx='-30' cy='5' r='22' fill='#1e3a5f' opacity='0.18'/><text x='-30' y='9' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia'>book rec</text><circle cx='30' cy='-8' r='26' fill='#b45309' opacity='0.2'/><text x='30' y='-4' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>study</text><circle cx='85' cy='-22' r='30' fill='#b45309' opacity='0.3'/><text x='85' y='-18' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia'>lead role</text><path d='M-80,15 L-30,5 L30,-8 L85,-22' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='4,3' opacity='0.5'/><text x='0' y='-55' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>small asks build big confidence</text></g></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Asking Teachers and Mentors"
+      },
+      "quote": {
+        "en": "A mentor is someone who sees more talent in you than you see in yourself."
+      },
+      "attribution": {
+        "en": "Bob Proctor"
+      },
+      "body": {
+        "en": "Teachers and mentors want to help you. That's literally their job. But they can't help if they don't know what you need.\n\n'Can you explain that concept again?' is not a weakness. 'Would you write me a recommendation?' is not an imposition. 'I'd love your advice on which program to apply to' is not a burden. I've never met a teacher who was annoyed by a student who cared enough to ask. The students who get the most support aren't the smartest. They're the ones who ask."
+      },
+      "bridge": {
+        "en": "Adults are one thing. But what about asking your peers?"
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='-40' cy='-20' r='16' fill='none' stroke='#1e3a5f' stroke-width='2'/><line x1='-40' y1='-4' x2='-40' y2='20' stroke='#1e3a5f' stroke-width='2'/><line x1='-40' y1='5' x2='-55' y2='-5' stroke='#1e3a5f' stroke-width='1.5' stroke-linecap='round'/><line x1='-40' y1='5' x2='-25' y2='-5' stroke='#1e3a5f' stroke-width='1.5' stroke-linecap='round'/><circle cx='40' cy='-20' r='12' fill='none' stroke='#b45309' stroke-width='2'/><line x1='40' y1='-8' x2='40' y2='12' stroke='#b45309' stroke-width='2'/><line x1='40' y1='0' x2='28' y2='-8' stroke='#b45309' stroke-width='1.5' stroke-linecap='round'/><path d='M28,-8 L20,-18' stroke='#b45309' stroke-width='1.5' stroke-linecap='round' fill='none'/><line x1='40' y1='0' x2='52' y2='-8' stroke='#b45309' stroke-width='1.5' stroke-linecap='round'/><path d='M-24,-12 Q0,-30 24,-12' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='4,3' opacity='0.6'/><text x='0' y='-35' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>ask</text><g fill='#b45309' opacity='0.3'><rect x='-15' y='30' width='30' height='20' rx='4'/><line x1='-8' y1='37' x2='8' y2='37' stroke='#fdf8f0' stroke-width='1'/><line x1='-8' y1='42' x2='5' y2='42' stroke='#fdf8f0' stroke-width='1'/></g><text x='0' y='65' text-anchor='middle' font-size='7' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>recommendation letter</text></g></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Asking Your Peers"
+      },
+      "quote": {
+        "en": "Vulnerability is the birthplace of connection."
+      },
+      "attribution": {
+        "en": "Brene Brown"
+      },
+      "body": {
+        "en": "Asking peers can feel harder than asking adults. There's more at stake -- your reputation, your social standing, the fear of looking needy.\n\nBut here's what actually happens when you ask a friend for help with math, or ask someone to sit with you, or ask a teammate to swap roles: they feel trusted. Asking isn't a sign of weakness in friendships. It's a sign of trust. The strongest friendships are built on mutual asking -- 'Can you help me?' and 'Can I help you?' back and forth, forever."
+      },
+      "bridge": {
+        "en": "But what about the scary part -- what if they say no?"
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,95)'><circle cx='-50' cy='-10' r='10' fill='none' stroke='#1e3a5f' stroke-width='1.5'/><circle cx='50' cy='-10' r='10' fill='none' stroke='#1e3a5f' stroke-width='1.5'/><circle cx='0' cy='-35' r='10' fill='none' stroke='#b45309' stroke-width='1.5'/><line x1='-50' y1='0' x2='-50' y2='18' stroke='#1e3a5f' stroke-width='1.5'/><line x1='50' y1='0' x2='50' y2='18' stroke='#1e3a5f' stroke-width='1.5'/><line x1='0' y1='-25' x2='0' y2='-7' stroke='#b45309' stroke-width='1.5'/><path d='M-42,-5 Q0,15 42,-5' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='4,3' opacity='0.5'/><path d='M-45,-15 Q-25,-42 -5,-35' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='4,3' opacity='0.5'/><path d='M45,-15 Q25,-42 5,-35' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='4,3' opacity='0.5'/><text x='0' y='45' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.5'>asking builds trust</text></g></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Handling \"No\" Gracefully"
+      },
+      "quote": {
+        "en": "Every no gets you closer to a yes."
+      },
+      "attribution": {
+        "en": "Mark Cuban"
+      },
+      "body": {
+        "en": "Let's be honest: sometimes the answer is no. And it stings.\n\nBut a 'no' is not a verdict on your worth. It's information. Maybe the timing was wrong. Maybe the person doesn't have what you need. Maybe you'll ask differently next time. The trick is this: respond with grace. 'Thank you for considering it' or 'I understand -- I'll try again next time.' That response keeps every door open. People remember how you handle rejection more than they remember the ask itself."
+      },
+      "bridge": {
+        "en": "Here's why the math is secretly on your side..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "When You Hear No"
+          },
+          "body": {
+            "en": "Say: 'Thank you for considering it.' Ask: 'Is there something I could do differently next time?' Then move on. Grace under pressure is its own superpower."
+          }
+        },
+        {
+          "title": {
+            "en": "Reframe the No"
+          },
+          "body": {
+            "en": "A no is not rejection. It's redirection. Every closed door teaches you something about which doors to try next."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,85)'><rect x='-50' y='-35' width='40' height='55' rx='6' fill='#1e3a5f' opacity='0.7'/><text x='-30' y='-5' text-anchor='middle' font-size='14' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>no</text><rect x='10' y='-35' width='40' height='55' rx='6' fill='#b45309' opacity='0.8'/><text x='30' y='-5' text-anchor='middle' font-size='14' fill='#fdf8f0' font-family='Georgia' font-weight='bold'>yes</text><path d='M-30,25 Q0,45 30,25' fill='none' stroke='#b45309' stroke-width='1.5' stroke-dasharray='4,3' opacity='0.5'/><text x='0' y='45' text-anchor='middle' font-size='7' fill='#b45309' font-family='Georgia' opacity='0.6'>no is not the end</text></g><g transform='translate(170,165)'><rect x='-80' y='-8' width='160' height='20' rx='10' fill='#b45309' opacity='0.1'/><text x='0' y='6' text-anchor='middle' font-size='8' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>\"thank you for considering it\"</text></g></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Are Someone Who Asks"
+      },
+      "quote": {
+        "en": "She believed she could, so she did."
+      },
+      "attribution": {
+        "en": "R.S. Grey"
+      },
+      "body": {
+        "en": "Every time you ask, something shifts inside you. Not because you always get what you want -- but because you stop being the person who waits and start being the person who acts.\n\nConfidence compounds. The first ask is the hardest. The second is a little easier. By the tenth, you barely think about it. By the hundredth, people describe you as someone who goes after what she wants. And you'll realize: you always were. You just needed to start.\n\nThis week's challenge: ask for one thing you want but haven't said out loud yet. Use the S-N-B framework. Say it clearly. And whatever happens -- you already won, because you asked."
+      },
+      "bridge": {
+        "en": "The answer is out there. But only if you ask the question."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "This Week's Challenge"
+          },
+          "body": {
+            "en": "Ask for one thing you've been holding back. A role, an opportunity, a conversation. Use the S-N-B framework. Write it down first if you need to."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Confidence Tracker"
+          },
+          "body": {
+            "en": "Keep a list of every ask you make this month. Note the outcome. Watch the yeses add up -- and notice how the nos stop hurting."
+          }
+        },
+        {
+          "title": {
+            "en": "Your Identity"
+          },
+          "body": {
+            "en": "Repeat after me: I am someone who asks for what she wants. I am someone who handles 'no' with grace. I am someone who doesn't wait for permission."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#fdf8f0'/><g transform='translate(170,90)'><circle cx='0' cy='0' r='55' fill='none' stroke='#b45309' stroke-width='2' opacity='0.25'/><circle cx='0' cy='0' r='40' fill='none' stroke='#b45309' stroke-width='2' opacity='0.4'/><circle cx='0' cy='0' r='22' fill='#b45309' opacity='0.12'/><circle cx='0' cy='-5' r='10' fill='none' stroke='#1e3a5f' stroke-width='2'/><line x1='0' y1='5' x2='0' y2='18' stroke='#1e3a5f' stroke-width='2'/><path d='M0,10 L-12,0' stroke='#1e3a5f' stroke-width='1.5' stroke-linecap='round' fill='none'/><path d='M-12,0 L-8,-12' stroke='#b45309' stroke-width='2' stroke-linecap='round' fill='none'/><path d='M0,10 L12,0' stroke='#1e3a5f' stroke-width='1.5' stroke-linecap='round' fill='none'/><path d='M12,0 L16,-10' stroke='#b45309' stroke-width='2' stroke-linecap='round' fill='none'/><g fill='#b45309' opacity='0.35'><circle cx='0' cy='-58' r='2.5'/><circle cx='40' cy='-40' r='2'/><circle cx='-40' cy='-40' r='2'/><circle cx='55' cy='5' r='2'/><circle cx='-55' cy='5' r='2'/><circle cx='40' cy='40' r='2'/><circle cx='-40' cy='40' r='2'/><circle cx='0' cy='58' r='2.5'/></g></g><text x='170' y='195' text-anchor='middle' font-size='9' fill='#1e3a5f' font-family='Georgia' opacity='0.6'>you are someone who asks</text></svg>"
+    }
+  ]
+}

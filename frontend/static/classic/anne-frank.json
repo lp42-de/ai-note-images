@@ -1,0 +1,679 @@
+{
+  "slug": "anne-frank",
+  "title": {
+    "en": "The Diary of a Young Girl",
+    "zh": "安妮日记",
+    "es": "El diario de Ana Frank"
+  },
+  "author": "Anne Frank",
+  "coverImage": "/classic/anne-frank/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Birthday Diary",
+        "zh": "生日日记",
+        "es": "El diario de cumpleaños"
+      },
+      "coverImage": "/classic/anne-frank/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-frank/art/ch1-s1.webp",
+          "text": {
+            "en": "On June 12, 1942, a girl in Amsterdam turns thirteen. Among her birthday presents is a red-and-white checkered diary. She has been eyeing it in a shop window for weeks. Anne Frank holds the little book and decides to make it her closest friend — someone she can tell everything to. She names the diary \"Kitty.\"",
+            "zh": "1942年6月12日，阿姆斯特丹一个女孩迎来了十三岁生日。在她的生日礼物中，有一本红白格子封面的日记本。她已经在橱窗前盯着它看了好几个星期。安妮·弗兰克捧着这本小书，决定让它成为她最亲密的朋友——一个可以倾诉一切的人。她给日记本取名叫“吉蒂”。",
+            "es": "El 12 de junio de 1942, una chica en Ámsterdam cumple trece años. Entre sus regalos de cumpleaños hay un diario a cuadros rojos y blancos. Lo ha estado mirando en un escaparate durante semanas. Ana Frank sostiene el pequeño libro y decide convertirlo en su amiga más cercana — alguien a quien pueda contarle todo. Le pone al diario el nombre de \"Kitty\"."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-frank/art/ch1-s2.webp",
+          "text": {
+            "en": "Anne writes about her life with the bright, restless energy of any thirteen-year-old. She has a wide circle of admirers and friends but confides that she doesn't feel truly close to any of them. She can talk and laugh with dozens of people, she says, but she can't seem to get beyond the surface. The diary will be different.",
+            "zh": "安妮用任何十三岁孩子都有的明亮而不安分的精力书写着自己的生活。她有很多仰慕者和朋友，但她坦言自己并不觉得和任何人真正亲近。她说她可以和很多人聊天大笑，但似乎总是无法深入。日记本会不一样。",
+            "es": "Ana escribe sobre su vida con la energía brillante e inquieta de cualquier chica de trece años. Tiene un amplio círculo de admiradores y amigos, pero confiesa que no se siente verdaderamente cercana a ninguno de ellos. Puede hablar y reír con docenas de personas, dice, pero no logra ir más allá de la superficie. El diario será diferente."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-frank/art/ch1-s3.webp",
+          "text": {
+            "en": "She describes her family: her father Otto, whom she adores — gentle, wise, the person who understands her best. Her mother Edith, with whom Anne has a complicated relationship even at thirteen. And her older sister Margot, quiet and studious, the one everyone calls \"the good daughter.\" Anne already senses that she is the louder, more difficult child.",
+            "zh": "她描述了自己的家人：她深爱的父亲奥托——温柔、智慧，最理解她的人。她的母亲伊迪丝，安妮与她的关系即使在十三岁时就已经很复杂。还有姐姐玛格特，安静好学，人人都叫她“乖女儿”。安妮已经意识到自己是那个更吵闹、更不省心的孩子。",
+            "es": "Describe a su familia: su padre Otto, a quien adora — gentil, sabio, la persona que mejor la entiende. Su madre Edith, con quien Ana tiene una relación complicada incluso a los trece años. Y su hermana mayor Margot, callada y estudiosa, a quien todos llaman \"la hija buena\". Ana ya percibe que ella es la niña más ruidosa y difícil."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-frank/art/ch1-s4.webp",
+          "text": {
+            "en": "Anne writes about her school, the Jewish Lyceum. Jewish children in Amsterdam can no longer attend schools with non-Jewish students — the German occupiers have made sure of that. She lists the restrictions almost casually: Jews must wear a yellow star, Jews cannot ride streetcars, Jews must shop between three and five o'clock, Jews cannot go to the cinema.",
+            "zh": "安妮写到了她的学校——犹太中学。阿姆斯特丹的犹太孩子已经不能和非犹太学生一起上学了——德国占领者确保了这一点。她几乎用漫不经心的语气列举着各种限制：犹太人必须佩戴黄色星星，犹太人不能乘坐有轨电车，犹太人只能在三点到五点之间购物，犹太人不能去电影院。",
+            "es": "Ana escribe sobre su escuela, el Liceo Judío. Los niños judíos en Ámsterdam ya no pueden asistir a escuelas con estudiantes no judíos — los ocupantes alemanes se han encargado de eso. Enumera las restricciones casi casualmente: los judíos deben llevar una estrella amarilla, los judíos no pueden usar tranvías, los judíos deben comprar entre las tres y las cinco, los judíos no pueden ir al cine."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-frank/art/ch1-s5.webp",
+          "text": {
+            "en": "The way she writes this list is striking. She does not rage or weep. She states the facts the way a child states facts — this is simply her world now. Jews cannot sit in their own gardens after eight o'clock. Jews cannot visit Christians. Jews must go to Jewish barbers. A thirteen-year-old should not have to write sentences like these.",
+            "zh": "她书写这份清单的方式令人震撼。她没有愤怒，没有哭泣。她像孩子陈述事实一样陈述着这些事实——这就是她现在的世界。犹太人八点以后不能坐在自己的花园里。犹太人不能拜访基督徒。犹太人必须去犹太理发师那里理发。一个十三岁的孩子不应该写下这样的句子。",
+            "es": "La forma en que escribe esta lista es impactante. No se enfurece ni llora. Declara los hechos como un niño declara hechos — este es simplemente su mundo ahora. Los judíos no pueden sentarse en sus propios jardines después de las ocho. Los judíos no pueden visitar a los cristianos. Los judíos deben ir a peluqueros judíos. Una niña de trece años no debería tener que escribir oraciones como estas."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-frank/art/ch1-s6.webp",
+          "text": {
+            "en": "But Anne is still Anne. Between the dark lines, she writes about boys she likes, teachers who annoy her, and her gift for talking too much in class. One teacher, fed up with her chatter, assigns her an essay called \"A Chatterbox.\" Anne writes it with such wit that the teacher reads it aloud and laughs. She is punished twice more and turns each essay into a small triumph.",
+            "zh": "但安妮还是安妮。在那些阴暗的句子之间，她写着她喜欢的男孩、惹她烦的老师，以及她在课堂上滔滔不绝的天赋。一位老师受够了她的喋喋不休，罚她写一篇叫《话匣子》的作文。安妮写得妙趣横生，老师大声朗读出来还笑了。她又被罚了两次，每次都把作文变成了小小的胜利。",
+            "es": "Pero Ana sigue siendo Ana. Entre las líneas oscuras, escribe sobre chicos que le gustan, profesores que la molestan y su don para hablar demasiado en clase. Un profesor, harto de su charla, le asigna un ensayo llamado \"Una parlanchina\". Ana lo escribe con tal ingenio que el profesor lo lee en voz alta y se ríe. Es castigada dos veces más y convierte cada ensayo en un pequeño triunfo."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/anne-frank/art/ch1-s7.webp",
+          "text": {
+            "en": "She writes about riding her bicycle through Amsterdam, about eating ice cream at the one shop that still serves Jews, about the boys who stare at her and the girlfriends she gossips with. These are the small, ordinary joys of a girl who does not yet know that in just a few weeks, her entire world will shrink to the size of a few hidden rooms.",
+            "zh": "她写到骑自行车穿过阿姆斯特丹，写到在仅存的一家还为犹太人服务的店里吃冰淇淋，写到盯着她看的男孩们和一起八卦的女朋友们。这些是一个女孩平凡而微小的快乐——她还不知道，再过几个星期，她的整个世界将缩小到几间隐藏的房间那么大。",
+            "es": "Escribe sobre andar en bicicleta por Ámsterdam, sobre comer helado en la única tienda que aún atiende a judíos, sobre los chicos que la miran y las amigas con las que chismea. Estas son las pequeñas alegrías ordinarias de una chica que aún no sabe que en solo unas semanas, su mundo entero se reducirá al tamaño de unas pocas habitaciones ocultas."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/anne-frank/art/ch1-s8.webp",
+          "text": {
+            "en": "Reading these early entries, you can feel a remarkable voice taking shape. Anne is funny, sharp, self-aware in ways that surprise even her. She already knows that she shows the world one Anne — the laughing, chatty, confident girl — while another Anne lives inside, quieter and deeper. The diary is where that second Anne will speak. And the world will listen for generations.",
+            "zh": "读着这些早期的日记，你能感受到一个非凡的声音正在成形。安妮风趣、敏锐、有着连她自己都惊讶的自我认知。她已经知道她向世界展示的是一个安妮——那个爱笑、爱聊、自信的女孩——而另一个安妮住在心里，更安静、更深沉。日记是那个第二个安妮说话的地方。而全世界将倾听她的声音，一代又一代。",
+            "es": "Al leer estas primeras entradas, puedes sentir una voz extraordinaria tomando forma. Ana es graciosa, aguda, consciente de sí misma de maneras que la sorprenden incluso a ella. Ya sabe que muestra al mundo una Ana — la chica risueña, parlanchina y segura — mientras otra Ana vive adentro, más callada y profunda. El diario es donde esa segunda Ana hablará. Y el mundo escuchará durante generaciones."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Going Into Hiding",
+        "zh": "躲入密室",
+        "es": "Entrar en la clandestinidad"
+      },
+      "coverImage": "/classic/anne-frank/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-frank/art/ch2-s1.webp",
+          "text": {
+            "en": "On July 5, 1942, a call-up notice arrives. It is for Margot — she is to report to a German labor camp. The Franks have been preparing for this moment. Otto has been secretly outfitting rooms above his office building at 263 Prinsengracht as a hiding place. The plan was to go into hiding on July 16. The call-up moves everything forward by ten days.",
+            "zh": "1942年7月5日，一份征召令送到了家里。是给玛格特的——她要去德国劳动营报到。弗兰克一家一直在为这一刻做准备。奥托一直在秘密地把他办公楼——王子运河263号——楼上的房间改造成藏身之处。原计划7月16日躲进去，征召令让一切提前了十天。",
+            "es": "El 5 de julio de 1942, llega una orden de presentación. Es para Margot — debe presentarse en un campo de trabajo alemán. Los Frank se han estado preparando para este momento. Otto ha estado acondicionando en secreto habitaciones sobre su edificio de oficinas en Prinsengracht 263 como escondite. El plan era esconderse el 16 de julio. La orden adelanta todo diez días."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-frank/art/ch2-s2.webp",
+          "text": {
+            "en": "Anne writes about that last night at home. She cannot sleep. The family stuffs clothes into bags and satchels — no suitcases, because a Jewish family carrying suitcases would be stopped immediately. Anne puts on layers and layers of clothing in the July heat: two vests, three pairs of pants, a dress, a skirt, a jacket, a raincoat. It is the only way to carry enough.",
+            "zh": "安妮写下了在家的最后一个晚上。她无法入睡。全家人把衣服塞进袋子和书包里——不能用行李箱，因为一个拎着行李箱的犹太家庭会立刻被拦住。安妮在七月的闷热中穿上了一层又一层的衣服：两件背心、三条裤子、一条裙子、一条半裙、一件夹克、一件雨衣。这是唯一能多带东西的办法。",
+            "es": "Ana escribe sobre esa última noche en casa. No puede dormir. La familia mete ropa en bolsas y carteras — nada de maletas, porque una familia judía cargando maletas sería detenida inmediatamente. Ana se pone capas y capas de ropa en el calor de julio: dos camisetas, tres pares de pantalones, un vestido, una falda, una chaqueta, un impermeable. Es la única manera de llevar suficiente."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-frank/art/ch2-s3.webp",
+          "text": {
+            "en": "The next morning, the family walks through the rain to the hiding place. They leave the apartment in deliberate disarray, with a scribbled note suggesting they have fled to Switzerland. Anne's cat, Moortje, is left behind. Anne writes about this small loss with a pain that is hard to read — she knows she may never see the cat, her room, her street again.",
+            "zh": "第二天早上，全家冒着雨走向藏身之处。他们故意把公寓弄得凌乱不堪，留下一张潦草的纸条暗示他们已经逃往瑞士。安妮的猫莫尔切被留下了。安妮写下这个小小的失去时流露出的痛楚令人心痛——她知道她可能再也见不到这只猫、她的房间、她的街道了。",
+            "es": "A la mañana siguiente, la familia camina bajo la lluvia hasta el escondite. Dejan el apartamento deliberadamente desordenado, con una nota garabateada sugiriendo que han huido a Suiza. El gato de Ana, Moortje, se queda atrás. Ana escribe sobre esta pequeña pérdida con un dolor difícil de leer — sabe que quizás nunca vuelva a ver al gato, su habitación, su calle."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-frank/art/ch2-s4.webp",
+          "text": {
+            "en": "The hiding place is called the Secret Annex — a set of rooms behind Otto Frank's office building, concealed behind a bookcase that swings open on hinges. The entrance is invisible. The rooms are cramped, dark, and musty. But they are safe. Or at least, that is the hope. Anne walks in and sees bare walls, boxes piled everywhere, a chaos of belongings. This is home now.",
+            "zh": "藏身之处被称为“密室”——奥托·弗兰克办公楼后面的一组房间，隐藏在一个可以旋转打开的书柜后面。入口是看不见的。房间狭小、昏暗、霉味弥漫。但它们是安全的。至少，人们这样希望。安妮走进去，看到光秃秃的墙壁、到处堆着的箱子、一片混乱的物品。这就是现在的家了。",
+            "es": "El escondite se llama el Anexo Secreto — un conjunto de habitaciones detrás del edificio de oficinas de Otto Frank, ocultas tras una estantería que gira sobre bisagras. La entrada es invisible. Las habitaciones son estrechas, oscuras y con olor a humedad. Pero son seguras. O al menos, esa es la esperanza. Ana entra y ve paredes desnudas, cajas apiladas por todos lados, un caos de pertenencias. Este es su hogar ahora."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-frank/art/ch2-s5.webp",
+          "text": {
+            "en": "Anne and her father immediately begin making the rooms livable. They put up curtains, unpack boxes, scrub floors. Anne pins her collection of movie star photos and postcards to the wall of the small room she shares with Fritz Pfeffer. In this gesture — a girl decorating her room — there is something both heartbreaking and defiant. She is making this place hers.",
+            "zh": "安妮和父亲立刻开始让这些房间变得宜居。他们挂上窗帘、拆开箱子、擦洗地板。安妮把她收集的电影明星照片和明信片贴在她和弗里茨·普费弗合住的小房间墙上。在这个举动中——一个女孩在装饰自己的房间——有一种既令人心碎又倔强的东西。她在把这个地方变成自己的。",
+            "es": "Ana y su padre inmediatamente comienzan a hacer las habitaciones habitables. Cuelgan cortinas, desempacan cajas, friegan pisos. Ana pega su colección de fotos de estrellas de cine y postales en la pared de la pequeña habitación que comparte con Fritz Pfeffer. En este gesto — una chica decorando su habitación — hay algo desgarrador y desafiante a la vez. Está haciendo este lugar suyo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-frank/art/ch2-s6.webp",
+          "text": {
+            "en": "Anne writes about the helpers — the people who risk their lives to keep the hidden families alive. Miep Gies, Johannes Kleiman, Victor Kugler, Bep Voskuijl. They bring food, news, books, and something equally vital: a connection to the outside world. Without them, the people in the Annex would have no hope at all. These helpers are quiet heroes in the truest sense.",
+            "zh": "安妮写到了那些帮助者——那些冒着生命危险让藏匿家庭活下去的人们。米普·吉斯、约翰内斯·克莱曼、维克多·库格勒、贝普·沃斯库伊尔。他们带来食物、消息、书籍，以及同样至关重要的东西：与外部世界的联系。没有他们，密室里的人将毫无希望。这些帮助者是最真实意义上的无声英雄。",
+            "es": "Ana escribe sobre los protectores — las personas que arriesgan sus vidas para mantener vivas a las familias escondidas. Miep Gies, Johannes Kleiman, Victor Kugler, Bep Voskuijl. Traen comida, noticias, libros, y algo igualmente vital: una conexión con el mundo exterior. Sin ellos, las personas en el Anexo no tendrían esperanza alguna. Estos protectores son héroes silenciosos en el sentido más verdadero."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/anne-frank/art/ch2-s7.webp",
+          "text": {
+            "en": "One week after the Franks arrive, the van Pels family joins them — Hermann, Auguste, and their fifteen-year-old son Peter. Later, in November, Fritz Pfeffer, a dentist, makes it eight people in total. Eight people in a handful of rooms, behind a bookcase, in the middle of occupied Amsterdam. Eight people trying to disappear.",
+            "zh": "弗兰克一家搬进去一周后，范·佩尔斯一家也加入了——赫尔曼、奥古斯特，以及他们十五岁的儿子彼得。后来在十一月，牙医弗里茨·普费弗的到来使总人数增加到八人。八个人挤在几间房间里，藏在一个书柜后面，在被占领的阿姆斯特丹的中心。八个人试图消失。",
+            "es": "Una semana después de que llegan los Frank, la familia van Pels se une a ellos — Hermann, Auguste, y su hijo de quince años, Peter. Más tarde, en noviembre, Fritz Pfeffer, un dentista, eleva el total a ocho personas. Ocho personas en un puñado de habitaciones, detrás de una estantería, en medio del Ámsterdam ocupado. Ocho personas intentando desaparecer."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/anne-frank/art/ch2-s8.webp",
+          "text": {
+            "en": "Anne writes her first entry from the Annex with a mixture of fear and something like wonder. She is aware that what is happening to her is extraordinary and terrible. But she is also thirteen, and part of her cannot help finding it a little bit exciting — the secret entrance, the hidden rooms, the bookcase door. That innocence is one of the most painful things in the entire diary.",
+            "zh": "安妮在密室里写下的第一篇日记，混合着恐惧和某种近似惊奇的情感。她意识到发生在她身上的事情既非同寻常又可怕。但她也只有十三岁，她的一部分禁不住觉得这有一点刺激——秘密入口、隐藏的房间、书柜门。那份天真是整本日记中最令人心痛的东西之一。",
+            "es": "Ana escribe su primera entrada desde el Anexo con una mezcla de miedo y algo parecido al asombro. Es consciente de que lo que le está pasando es extraordinario y terrible. Pero también tiene trece años, y parte de ella no puede evitar encontrarlo un poco emocionante — la entrada secreta, las habitaciones ocultas, la puerta de la estantería. Esa inocencia es una de las cosas más dolorosas de todo el diario."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/anne-frank/art/ch2-s9.webp",
+          "text": {
+            "en": "Outside, Amsterdam continues. People walk along the canals. Trams run. The office workers below go about their day, most of them never knowing that above them, behind a bookcase, eight people hold their breath and wait. Anne can hear the Westertoren church bells chime every quarter hour. That sound — the bells of a world she can no longer touch — becomes both comfort and torment.",
+            "zh": "外面，阿姆斯特丹照常运转。人们沿着运河散步，电车运行着。楼下的办公室职员照常工作，他们中的大多数人从未知道在他们头顶上方、书柜后面，有八个人屏住呼吸等待。安妮能听到西教堂的钟声每隔一刻钟响起。那个声音——来自一个她再也触碰不到的世界的钟声——既是安慰，也是折磨。",
+            "es": "Afuera, Ámsterdam continúa. La gente camina por los canales. Los tranvías funcionan. Los oficinistas abajo hacen su día, la mayoría sin saber que sobre ellos, detrás de una estantería, ocho personas contienen la respiración y esperan. Ana puede oír las campanas de la iglesia Westertoren sonar cada cuarto de hora. Ese sonido — las campanas de un mundo que ya no puede tocar — se convierte en consuelo y tormento a la vez."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Life in the Annex",
+        "zh": "密室里的生活",
+        "es": "La vida en el Anexo"
+      },
+      "coverImage": "/classic/anne-frank/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-frank/art/ch3-s1.webp",
+          "text": {
+            "en": "Anne writes about the rules of hiding. No one may move, cough, or run water between 8:30 in the morning and 5:30 in the evening, when the office workers are below. Shoes off. Voices at a whisper. The toilet can only be flushed at certain times. Every footstep is a risk. Every sneeze could be the end. Eight people must become ghosts in their own lives.",
+            "zh": "安妮写下了躲藏的规则。早上八点半到下午五点半——办公室职员在楼下工作时——没有人可以走动、咳嗽或放水。脱掉鞋子。只能用气声说话。厕所只能在特定时间冲水。每一步都是冒险。每一个喷嚏都可能意味着末日。八个人必须在自己的生活中变成幽灵。",
+            "es": "Ana escribe sobre las reglas de esconderse. Nadie puede moverse, toser ni abrir el agua entre las 8:30 de la mañana y las 5:30 de la tarde, cuando los oficinistas están abajo. Zapatos fuera. Voces en susurro. El inodoro solo puede tirarse a ciertas horas. Cada paso es un riesgo. Cada estornudo podría ser el fin. Ocho personas deben convertirse en fantasmas en sus propias vidas."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-frank/art/ch3-s2.webp",
+          "text": {
+            "en": "The daily routine becomes its own kind of prison. Anne writes about the schedule with a wry humor: wake up at 6:45, breakfast, silence all day, a brief period of relief when the workers leave, dinner, then darkness behind blackout curtains. The blackout curtains are essential — a single sliver of light could give them away. Anne describes pressing her face to the curtain's edge, desperate for a glimpse of sky.",
+            "zh": "日常作息本身变成了一种监狱。安妮用一种苦涩的幽默描写时间表：六点四十五起床，早餐，整天安静，工人离开后短暂的松口气，晚餐，然后是遮光窗帘后的黑暗。遮光窗帘至关重要——一丝光线就可能暴露他们。安妮描述自己把脸贴在窗帘边缘，渴望瞥一眼天空。",
+            "es": "La rutina diaria se convierte en su propia prisión. Ana escribe sobre el horario con un humor irónico: despertar a las 6:45, desayuno, silencio todo el día, un breve período de alivio cuando los trabajadores se van, cena, luego oscuridad detrás de las cortinas de oscurecimiento. Las cortinas son esenciales — una sola rendija de luz podría delatarlos. Ana describe presionar su cara contra el borde de la cortina, desesperada por ver un pedazo de cielo."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-frank/art/ch3-s3.webp",
+          "text": {
+            "en": "Food becomes an obsession. In the early months there is enough, but as the war drags on, meals grow smaller and more repetitive. Anne writes about eating the same beans, the same rotten potatoes, the same spoiled lettuce, week after week. She describes the food with vivid, comic disgust — but underneath the humor, there is real hunger. Growing children need more than what the ration cards can provide.",
+            "zh": "食物变成了一种执念。最初几个月食物还够，但随着战争拖延，饭菜变得越来越少、越来越单调。安妮写到一周又一周吃着同样的豆子、同样的烂土豆、同样的变质生菜。她用生动而滑稽的厌恶描写这些食物——但在幽默之下，是真实的饥饿。正在长身体的孩子需要的比配给卡能提供的更多。",
+            "es": "La comida se convierte en una obsesión. En los primeros meses hay suficiente, pero a medida que la guerra se prolonga, las comidas se hacen más pequeñas y repetitivas. Ana escribe sobre comer las mismas judías, las mismas papas podridas, la misma lechuga echada a perder, semana tras semana. Describe la comida con un disgusto vívido y cómico — pero debajo del humor, hay hambre real. Los niños en crecimiento necesitan más de lo que las tarjetas de racionamiento pueden dar."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-frank/art/ch3-s4.webp",
+          "text": {
+            "en": "Living with the van Pels family creates constant friction. Anne writes about Mrs. van Pels with barely concealed irritation — the arguments over butter, the complaints about sharing, the endless petty conflicts that become enormous when you cannot walk away. She writes about Mr. van Pels and his opinions on everything. Eight people, no privacy, no escape. Tempers fray like old cloth.",
+            "zh": "和范·佩尔斯一家一起生活制造了持续的摩擦。安妮几乎毫不掩饰地写着对范·佩尔斯太太的恼怒——为黄油争吵，为分享抱怨，无尽的琐碎冲突在你无法走开的时候变得巨大。她写到范·佩尔斯先生和他对一切事情的看法。八个人，没有隐私，没有逃离。脾气像旧布一样磨损。",
+            "es": "Vivir con la familia van Pels crea fricciones constantes. Ana escribe sobre la Sra. van Pels con irritación apenas disimulada — las discusiones por la mantequilla, las quejas por compartir, los interminables conflictos mezquinos que se vuelven enormes cuando no puedes alejarte. Escribe sobre el Sr. van Pels y sus opiniones sobre todo. Ocho personas, sin privacidad, sin escape. Los ánimos se desgastan como tela vieja."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-frank/art/ch3-s5.webp",
+          "text": {
+            "en": "Fritz Pfeffer, who arrives later, shares Anne's tiny room. Anne writes about him with increasing frustration. He is fussy, set in his ways, and takes over the small desk she uses for studying and writing. For a girl who lives through her words, losing access to her writing space is almost unbearable. She negotiates for desk time the way diplomats negotiate for territory.",
+            "zh": "后来到达的弗里茨·普费弗和安妮共用那间小房间。安妮写到他时越来越沮丧。他挑剔、固执，占用了她用来学习和写作的小书桌。对一个靠文字生活的女孩来说，失去写作空间几乎是不可承受的。她像外交官争取领土一样争取使用书桌的时间。",
+            "es": "Fritz Pfeffer, que llega después, comparte la diminuta habitación de Ana. Ana escribe sobre él con creciente frustración. Es quisquilloso, aferrado a sus costumbres, y se apodera del pequeño escritorio que ella usa para estudiar y escribir. Para una chica que vive a través de sus palabras, perder acceso a su espacio de escritura es casi insoportable. Negocia por tiempo de escritorio como los diplomáticos negocian por territorio."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-frank/art/ch3-s6.webp",
+          "text": {
+            "en": "The nights are the worst. Anne writes about the terror of air raids — the building shaking, the anti-aircraft guns booming, the sound of planes overhead. She crawls into her father's bed in the dark, trembling. Burglaries in the office below send waves of panic through the Annex. Every strange sound could mean discovery. Every knock could be the Gestapo.",
+            "zh": "夜晚是最难熬的。安妮写到空袭的恐惧——建筑物在摇晃，防空炮在轰鸣，头顶传来飞机的声音。她在黑暗中爬到父亲的床上，浑身发抖。楼下办公室的盗窃事件让密室里的人一阵阵恐慌。每一个奇怪的声音都可能意味着被发现。每一次敲门声都可能是盖世太保。",
+            "es": "Las noches son lo peor. Ana escribe sobre el terror de los bombardeos aéreos — el edificio temblando, los cañones antiaéreos retumbando, el sonido de los aviones sobre sus cabezas. Se mete en la cama de su padre en la oscuridad, temblando. Los robos en la oficina de abajo envían oleadas de pánico por el Anexo. Cada sonido extraño podría significar el descubrimiento. Cada golpe podría ser la Gestapo."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/anne-frank/art/ch3-s7.webp",
+          "text": {
+            "en": "But there are also moments of unexpected grace. Anne writes about celebrating holidays in the Annex — small gifts wrapped in whatever paper they can find, candles lit for Hanukkah, birthday surprises cobbled together from almost nothing. She writes about the radio, their lifeline, where they listen to the BBC and to Radio Oranje, the Dutch broadcast from London. News of the Allies gives them hope.",
+            "zh": "但也有意想不到的温馨时刻。安妮写到在密室里庆祝节日——用能找到的任何纸包裹的小礼物、为光明节点燃的蜡烛、用几乎什么都没有的东西拼凑出来的生日惊喜。她写到收音机——他们的生命线——收听BBC和奥兰治广播电台，那是从伦敦播出的荷兰语节目。盟军的消息给他们带来希望。",
+            "es": "Pero también hay momentos de gracia inesperada. Ana escribe sobre celebrar fiestas en el Anexo — pequeños regalos envueltos en cualquier papel que puedan encontrar, velas encendidas para Janucá, sorpresas de cumpleaños armadas de casi nada. Escribe sobre la radio, su línea de vida, donde escuchan la BBC y Radio Oranje, la transmisión holandesa desde Londres. Las noticias de los Aliados les dan esperanza."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/anne-frank/art/ch3-s8.webp",
+          "text": {
+            "en": "Anne writes about studying — she continues her education in hiding, working through textbooks in French, English, math, history. She reads voraciously, devouring every book the helpers bring. Learning becomes an act of resistance. To study, to read, to keep her mind alive — these are the ways Anne fights back against a world that wants her to be nothing.",
+            "zh": "安妮写到学习——她在藏匿中继续受教育，学习法语、英语、数学和历史课本。她如饥似渴地阅读，贪婪地吞噬帮助者带来的每一本书。学习变成了一种抵抗行为。去学习、去阅读、让自己的头脑保持活力——这些是安妮反抗一个想让她化为乌有的世界的方式。",
+            "es": "Ana escribe sobre estudiar — continúa su educación en el escondite, trabajando con libros de texto de francés, inglés, matemáticas, historia. Lee vorazmente, devorando cada libro que los protectores traen. Aprender se convierte en un acto de resistencia. Estudiar, leer, mantener su mente viva — estas son las formas en que Ana lucha contra un mundo que quiere que ella no sea nada."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/anne-frank/art/ch3-s9.webp",
+          "text": {
+            "en": "Perhaps the most striking thing about these entries is what Anne does not write. She rarely describes the full horror of what is happening to Jews across Europe. She knows — the radio tells them, the helpers tell them — but her diary is not a chronicle of the Holocaust. It is a chronicle of one girl's inner life, lived in the shadow of the Holocaust. And that is what makes it so powerful.",
+            "zh": "也许这些日记中最引人注目的是安妮没有写的东西。她很少描述正在整个欧洲发生在犹太人身上的全部恐怖。她知道——收音机告诉他们，帮助者告诉他们——但她的日记不是大屠杀的编年史。它是一个女孩内心生活的编年史，生活在大屠杀的阴影下。而这正是它如此有力量的原因。",
+            "es": "Quizás lo más llamativo de estas entradas es lo que Ana no escribe. Rara vez describe el horror completo de lo que les está pasando a los judíos en toda Europa. Lo sabe — la radio les cuenta, los protectores les cuentan — pero su diario no es una crónica del Holocausto. Es la crónica de la vida interior de una chica, vivida a la sombra del Holocausto. Y eso es lo que lo hace tan poderoso."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/anne-frank/art/ch3-s10.webp",
+          "text": {
+            "en": "Two years. Seven hundred and sixty-one days. That is how long the people in the Secret Annex will hide. Anne cannot know this yet. She knows only that each day is the same as the last, and that somewhere outside, the war continues. She writes to Kitty the way a castaway writes messages in bottles — with the desperate hope that someone, someday, will find them.",
+            "zh": "两年。七百六十一天。这就是密室里的人将要躲藏的时间。安妮还不知道这些。她只知道每一天和前一天一样，而在外面的某个地方，战争仍在继续。她写给吉蒂的信就像漂流者把信塞进漂流瓶——怀着绝望的希望，希望有人、有一天、会找到它们。",
+            "es": "Dos años. Setecientos sesenta y un días. Eso es cuánto tiempo se esconderán las personas en el Anexo Secreto. Ana aún no puede saberlo. Solo sabe que cada día es igual al anterior, y que en algún lugar afuera, la guerra continúa. Escribe a Kitty como un náufrago escribe mensajes en botellas — con la esperanza desesperada de que alguien, algún día, los encuentre."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Growing Up",
+        "zh": "成长",
+        "es": "Crecer"
+      },
+      "coverImage": "/classic/anne-frank/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-frank/art/ch4-s1.webp",
+          "text": {
+            "en": "Anne's relationship with her mother is one of the most honest and painful threads in the diary. She writes about feeling that her mother does not understand her, that Edith favors Margot, that they are fundamentally different people. Anne is harsh sometimes — she is a teenager, after all — and she writes things she will later regret. But the honesty is what makes these passages ring true across decades.",
+            "zh": "安妮与母亲的关系是日记中最真实、最痛苦的线索之一。她写到觉得母亲不理解她，伊迪丝偏爱玛格特，她们是根本不同的人。安妮有时候很尖刻——毕竟她是个青少年——她写下了一些后来会后悔的话。但正是这种坦诚让这些段落在几十年后依然真实。",
+            "es": "La relación de Ana con su madre es uno de los hilos más honestos y dolorosos del diario. Escribe sobre sentir que su madre no la entiende, que Edith favorece a Margot, que son personas fundamentalmente diferentes. Ana es dura a veces — después de todo, es una adolescente — y escribe cosas de las que luego se arrepentirá. Pero la honestidad es lo que hace que estos pasajes resuenen a través de las décadas."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-frank/art/ch4-s2.webp",
+          "text": {
+            "en": "She turns to her father instead. Otto Frank is the anchor of the Annex, the person everyone trusts and respects. Anne writes that he is the only one who truly sees her. When she is scolded by the others — and she is scolded often — it is Otto who defends her, or who later comes to sit with her and listen. In a world that has taken everything else, her father is her safe harbor.",
+            "zh": "她转而依靠父亲。奥托·弗兰克是密室的支柱，是每个人都信任和尊重的人。安妮写道他是唯一真正看到她的人。当她被其他人责备时——她经常被责备——是奥托为她辩护，或者后来来到她身边坐下倾听。在一个夺走了一切的世界里，她的父亲是她安全的港湾。",
+            "es": "Se vuelve hacia su padre en su lugar. Otto Frank es el ancla del Anexo, la persona en quien todos confían y respetan. Ana escribe que él es el único que realmente la ve. Cuando la regañan los demás — y la regañan a menudo — es Otto quien la defiende, o quien después viene a sentarse con ella y escuchar. En un mundo que le ha quitado todo lo demás, su padre es su puerto seguro."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-frank/art/ch4-s3.webp",
+          "text": {
+            "en": "Anne writes about the loneliness of being misunderstood. Everyone in the Annex sees her as the loud one, the difficult one, the girl who always talks back. She is scolded for being too noisy, too opinionated, too much. What hurts her most is that no one seems to realize there is more to her than what she shows. The diary is where the quieter, deeper Anne comes alive.",
+            "zh": "安妮写到被误解的孤独。密室里的每个人都把她看作吵闹的那个、难搞的那个、总是顶嘴的女孩。她因为太吵、太有主见、太过分而被训斥。最伤害她的是，似乎没有人意识到她比她表现出来的要丰富得多。日记是那个更安静、更深沉的安妮活过来的地方。",
+            "es": "Ana escribe sobre la soledad de ser incomprendida. Todos en el Anexo la ven como la ruidosa, la difícil, la chica que siempre contesta. La regañan por ser demasiado ruidosa, demasiado obstinada, demasiado. Lo que más le duele es que nadie parece darse cuenta de que hay más en ella de lo que muestra. El diario es donde la Ana más callada y profunda cobra vida."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-frank/art/ch4-s4.webp",
+          "text": {
+            "en": "As the months pass, Anne's writing changes. The early entries read like a bright, chatty girl's letters to a friend. But gradually, her observations become sharper, her reflections deeper. She begins to write about human nature, about suffering, about what it means to be good. A girl who entered the Annex at thirteen is becoming, on these pages, a real writer.",
+            "zh": "随着月份流逝，安妮的写作发生了变化。早期的日记读起来像一个开朗健谈的女孩写给朋友的信。但渐渐地，她的观察变得更加敏锐，她的反思更加深刻。她开始写人性、写苦难、写做一个好人意味着什么。一个十三岁进入密室的女孩，在这些纸页上正在变成一个真正的作家。",
+            "es": "A medida que pasan los meses, la escritura de Ana cambia. Las primeras entradas se leen como cartas de una chica alegre y parlanchina a una amiga. Pero gradualmente, sus observaciones se vuelven más agudas, sus reflexiones más profundas. Comienza a escribir sobre la naturaleza humana, sobre el sufrimiento, sobre lo que significa ser buena. Una chica que entró al Anexo a los trece años se está convirtiendo, en estas páginas, en una verdadera escritora."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-frank/art/ch4-s5.webp",
+          "text": {
+            "en": "Anne writes openly about wanting to be a writer. Not just wanting — needing. She tells Kitty that she wants to publish a book about her time in the Annex after the war. When she hears a radio broadcast calling for Dutch people to save their diaries and letters as records of the war, she begins revising her entries, shaping them into something she hopes the world will read.",
+            "zh": "安妮公开地写着想成为作家的愿望。不仅仅是想要——是需要。她告诉吉蒂，战后她想出版一本关于密室生活的书。当她听到一个广播呼吁荷兰人保存日记和信件作为战争记录时，她开始修改自己的日记，将它们塑造成她希望全世界都能读到的东西。",
+            "es": "Ana escribe abiertamente sobre querer ser escritora. No solo querer — necesitar. Le dice a Kitty que quiere publicar un libro sobre su tiempo en el Anexo después de la guerra. Cuando escucha una transmisión de radio pidiendo a los holandeses que guarden sus diarios y cartas como registros de la guerra, comienza a revisar sus entradas, dándoles forma en algo que espera que el mundo lea."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-frank/art/ch4-s6.webp",
+          "text": {
+            "en": "She writes short stories too, and fairy tales, and the beginning of a novel. She collects her favorite sentences. She experiments with style. In the cramped space of the Annex, with no teachers, no libraries, no literary world to belong to, Anne Frank teaches herself to write. The diary is not just a record of hiding. It is a record of a writer being born.",
+            "zh": "她还写短篇故事、童话故事，以及一部小说的开头。她收集自己最喜欢的句子。她尝试不同的风格。在密室狭小的空间里，没有老师、没有图书馆、没有可以归属的文学世界，安妮·弗兰克自学写作。这本日记不仅仅是躲藏的记录。它是一个作家诞生的记录。",
+            "es": "También escribe cuentos cortos, cuentos de hadas y el comienzo de una novela. Colecciona sus oraciones favoritas. Experimenta con el estilo. En el espacio estrecho del Anexo, sin profesores, sin bibliotecas, sin un mundo literario al cual pertenecer, Ana Frank se enseña a sí misma a escribir. El diario no es solo un registro de esconderse. Es el registro de una escritora naciendo."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/anne-frank/art/ch4-s7.webp",
+          "text": {
+            "en": "Anne also writes about her body changing, about becoming a woman in hiding. She describes these changes with a frankness that was remarkable for the time and remains striking today. She is honest about desire, about curiosity, about the strange experience of growing up when the world has stopped. These passages remind us that even in the darkest circumstances, the body insists on living.",
+            "zh": "安妮还写到身体的变化，写到在藏匿中成为女人。她用一种在当时非凡、在今天仍然引人注目的坦率描述这些变化。她对欲望、对好奇心、对在世界停止运转时成长的奇异经历都很坦诚。这些段落提醒我们，即使在最黑暗的境况下，身体仍坚持要活着。",
+            "es": "Ana también escribe sobre los cambios en su cuerpo, sobre convertirse en mujer mientras está escondida. Describe estos cambios con una franqueza que era notable para la época y sigue siendo sorprendente hoy. Es honesta sobre el deseo, sobre la curiosidad, sobre la extraña experiencia de crecer cuando el mundo se ha detenido. Estos pasajes nos recuerdan que incluso en las circunstancias más oscuras, el cuerpo insiste en vivir."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/anne-frank/art/ch4-s8.webp",
+          "text": {
+            "en": "In one of her most famous passages, Anne describes the \"two Annes.\" There is the outside Anne, the one the world sees — joking, flirting, superficial, never taking anything seriously. And there is the inside Anne — tender, serious, searching for meaning. She writes that the inside Anne is the better one, but she is afraid to show her. \"I'm afraid that people who know me as I usually am would discover I have another side, a better and finer side.\"",
+            "zh": "在她最著名的段落之一中，安妮描述了“两个安妮”。有一个外在的安妮，世界看到的那个——开玩笑、调情、肤浅、什么都不当真。还有一个内在的安妮——温柔、严肃、寻找意义。她写道内在的安妮更好，但她害怕展示出来。“我怕认识平时的我的人会发现我还有另一面，一个更好、更纯粹的一面。”",
+            "es": "En uno de sus pasajes más famosos, Ana describe las \"dos Anas\". Está la Ana exterior, la que el mundo ve — bromista, coqueta, superficial, sin tomarse nada en serio. Y está la Ana interior — tierna, seria, buscando significado. Escribe que la Ana interior es la mejor, pero tiene miedo de mostrarla. \"Tengo miedo de que la gente que me conoce como soy normalmente descubra que tengo otro lado, un lado mejor y más fino.\""
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/anne-frank/art/ch4-s9.webp",
+          "text": {
+            "en": "Later in the diary, Anne revisits her earlier entries and is embarrassed by some of them — the harsh words about her mother, the pettiness, the childishness. She can see herself changing, becoming more thoughtful, more generous. This self-awareness, this ability to look at her own flaws honestly, is what makes Anne Frank not just a historical witness but a writer of extraordinary depth. She was fifteen. She knew herself better than most people ever will.",
+            "zh": "在日记的后半部分，安妮重新翻看早期的日记，对其中一些内容感到尴尬——对母亲刻薄的话、小气的地方、孩子气的地方。她能看到自己在改变，变得更体贴、更宽容。这种自我意识，这种诚实面对自己缺点的能力，使安妮·弗兰克不仅仅是一个历史见证者，而是一位有着非凡深度的作家。她当时才十五岁。她比大多数人一辈子都更了解自己。",
+            "es": "Más adelante en el diario, Ana revisa sus entradas anteriores y se avergüenza de algunas — las palabras duras sobre su madre, las mezquindades, las infantilidades. Puede verse cambiando, volviéndose más reflexiva, más generosa. Esta autoconciencia, esta capacidad de mirar sus propios defectos honestamente, es lo que hace de Ana Frank no solo una testigo histórica sino una escritora de profundidad extraordinaria. Tenía quince años. Se conocía a sí misma mejor de lo que la mayoría de las personas jamás lo harán."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Peter",
+        "zh": "彼得",
+        "es": "Peter"
+      },
+      "coverImage": "/classic/anne-frank/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-frank/art/ch5-s1.webp",
+          "text": {
+            "en": "At first, Anne does not think much of Peter van Pels. She writes about him early on as shy, awkward, and not very interesting — a quiet boy who mostly keeps to himself in his small room at the top of the Annex. He is nearly sixteen when the families go into hiding. Anne, full of energy and opinions, finds him dull. They barely speak for over a year.",
+            "zh": "起初，安妮并不怎么在意彼得·范·佩尔斯。她早期写到他时觉得他害羞、笨拙、不太有趣——一个安静的男孩，大部分时间独自待在密室顶层的小房间里。家人躲起来时他快十六岁了。安妮精力充沛、主意很多，觉得他无聊。他们一年多几乎没有说话。",
+            "es": "Al principio, Ana no piensa mucho en Peter van Pels. Escribe sobre él al principio como tímido, torpe y no muy interesante — un chico callado que mayormente se mantiene solo en su pequeña habitación en lo alto del Anexo. Tiene casi dieciséis cuando las familias se esconden. Ana, llena de energía y opiniones, lo encuentra aburrido. Apenas hablan durante más de un año."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-frank/art/ch5-s2.webp",
+          "text": {
+            "en": "But in early 1944, something shifts. Anne begins going up to Peter's room to talk. He is gentler than she realized, and lonelier. He does not have Anne's gift for expressing himself, but he listens. In the Annex, where everyone else talks at her, Peter is the one who talks with her. She begins to look forward to these visits. She begins to count the hours until she can go upstairs.",
+            "zh": "但在1944年初，什么东西变了。安妮开始去彼得的房间聊天。他比她意识到的更温柔，也更孤独。他没有安妮善于表达自己的天赋，但他倾听。在密室里，别人都是对她说话，而彼得是与她交谈的人。她开始期待这些拜访。她开始数着时间，盼着能上楼去。",
+            "es": "Pero a principios de 1944, algo cambia. Ana comienza a subir a la habitación de Peter para hablar. Él es más gentil de lo que ella pensaba, y más solitario. No tiene el don de Ana para expresarse, pero escucha. En el Anexo, donde todos los demás le hablan a ella, Peter es el que habla con ella. Empieza a esperar estas visitas con ilusión. Empieza a contar las horas hasta que pueda subir."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-frank/art/ch5-s3.webp",
+          "text": {
+            "en": "Anne writes about these feelings with the breathless intensity of first love. She describes lying in bed at night, unable to sleep, thinking about Peter. She notices the way he looks at her. She analyzes every conversation. She wonders if he feels the same way. Every teenage girl who has ever had a crush will recognize these pages — and then remember that this girl is writing them in a room she cannot leave.",
+            "zh": "安妮用初恋般令人屏息的热烈写下这些感情。她描述晚上躺在床上无法入睡，想着彼得。她注意到他看她的方式。她分析每一次对话。她猜想他是否有同样的感觉。每一个曾经心动过的少女都会认出这些文字——然后想起这个女孩是在一个她无法离开的房间里写下它们的。",
+            "es": "Ana escribe sobre estos sentimientos con la intensidad sin aliento del primer amor. Describe estar acostada en la cama por la noche, sin poder dormir, pensando en Peter. Nota la manera en que él la mira. Analiza cada conversación. Se pregunta si él siente lo mismo. Toda adolescente que alguna vez ha tenido un enamoramiento reconocerá estas páginas — y luego recordará que esta chica las escribe en una habitación que no puede abandonar."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-frank/art/ch5-s4.webp",
+          "text": {
+            "en": "They begin sitting together in Peter's room near the attic window — the one place in the Annex where you can see a patch of sky, the top of a chestnut tree, a seagull in flight. Anne writes about looking at the sky with Peter beside her and feeling, for a moment, almost free. The chestnut tree becomes a symbol in the diary: nature, beauty, the world beyond these walls that they can see but cannot reach.",
+            "zh": "他们开始一起坐在彼得房间的阁楼窗户旁——密室里唯一一个可以看到一片天空、一棵栗树树顶、一只飞翔的海鸥的地方。安妮写到和彼得一起看着天空，那一刻感觉几乎自由了。那棵栗树在日记中成为了一个象征：自然、美丽、他们看得见却触碰不到的墙外世界。",
+            "es": "Empiezan a sentarse juntos en la habitación de Peter cerca de la ventana del ático — el único lugar del Anexo donde puedes ver un pedazo de cielo, la copa de un castaño, una gaviota en vuelo. Ana escribe sobre mirar el cielo con Peter a su lado y sentirse, por un momento, casi libre. El castaño se convierte en un símbolo en el diario: naturaleza, belleza, el mundo más allá de estas paredes que pueden ver pero no alcanzar."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-frank/art/ch5-s5.webp",
+          "text": {
+            "en": "On April 15, 1944, Anne receives her first kiss. She writes about it with tenderness and wonder. They are sitting on a divan near the attic window, and Peter leans toward her. It is a moment of extraordinary normalcy in an extraordinary situation — two teenagers in love, a first kiss, the kind of thing that happens in every schoolyard in the world. Except their schoolyard is a hiding place, and outside, people are dying.",
+            "zh": "1944年4月15日，安妮得到了她的初吻。她用温柔和惊奇写下了这一刻。他们坐在阁楼窗户旁的长沙发上，彼得向她靠过来。这是非凡处境中一个极其平常的时刻——两个相爱的青少年，一个初吻，世界上每个校园里都会发生的事情。只不过他们的校园是一个藏身之处，而外面，人们正在死去。",
+            "es": "El 15 de abril de 1944, Ana recibe su primer beso. Escribe sobre ello con ternura y asombro. Están sentados en un diván cerca de la ventana del ático, y Peter se inclina hacia ella. Es un momento de extraordinaria normalidad en una situación extraordinaria — dos adolescentes enamorados, un primer beso, el tipo de cosa que sucede en todos los patios de escuela del mundo. Excepto que su patio es un escondite, y afuera, la gente está muriendo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-frank/art/ch5-s6.webp",
+          "text": {
+            "en": "Otto Frank gently cautions Anne about spending so much time with Peter. He does not forbid it — that is not Otto's way — but he expresses concern. Anne is hurt but reflects on his words honestly. She writes that her father does not fully understand what Peter means to her: in a world stripped of everything, Peter is the one person who makes her feel less alone.",
+            "zh": "奥托·弗兰克温和地提醒安妮不要花太多时间和彼得在一起。他没有禁止——那不是奥托的方式——但他表达了担忧。安妮受了伤，但诚实地反思了他的话。她写道父亲并不完全理解彼得对她意味着什么：在一个被剥夺了一切的世界里，彼得是唯一让她感到不那么孤独的人。",
+            "es": "Otto Frank advierte gentilmente a Ana sobre pasar tanto tiempo con Peter. No lo prohíbe — esa no es la manera de Otto — pero expresa preocupación. Ana se siente herida pero reflexiona sobre sus palabras honestamente. Escribe que su padre no entiende completamente lo que Peter significa para ella: en un mundo despojado de todo, Peter es la única persona que la hace sentir menos sola."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/anne-frank/art/ch5-s7.webp",
+          "text": {
+            "en": "As time goes on, Anne begins to see Peter more clearly. She recognizes that he lacks the inner strength she values most. He is kind but passive, gentle but without ambition. She writes that she needs someone who challenges her intellectually, someone as strong-willed as she is. Even in the middle of her first love, Anne is honest enough to see its limits. She does not stop caring for Peter, but she understands that this love is shaped by their captivity.",
+            "zh": "随着时间推移，安妮开始更清楚地看到彼得。她认识到他缺乏她最看重的内在力量。他善良但被动，温柔但没有抱负。她写道她需要一个在智识上挑战她的人，一个和她一样意志坚定的人。即使在初恋的正中间，安妮也足够坦诚地看到它的局限。她没有停止关心彼得，但她明白这份爱是被他们的囚禁塑造的。",
+            "es": "Con el tiempo, Ana empieza a ver a Peter con más claridad. Reconoce que le falta la fortaleza interior que ella más valora. Es amable pero pasivo, gentil pero sin ambición. Escribe que necesita a alguien que la desafíe intelectualmente, alguien tan decidido como ella. Incluso en medio de su primer amor, Ana es lo suficientemente honesta para ver sus límites. No deja de querer a Peter, pero entiende que este amor está moldeado por su cautiverio."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/anne-frank/art/ch5-s8.webp",
+          "text": {
+            "en": "There is something achingly beautiful about reading Anne's love story. It has all the hallmarks of any first romance — the excitement, the doubt, the overanalysis, the joy. But it unfolds in a hidden room during a genocide. These two young people will never go on a date, never walk together in a park, never introduce each other to friends. Their entire love story exists in a few hundred square feet. And it is, somehow, one of the most human stories ever written.",
+            "zh": "阅读安妮的爱情故事有一种令人心痛的美。它有任何初恋的所有特征——兴奋、疑虑、过度分析、喜悦。但它在种族灭绝期间的一间密室里展开。这两个年轻人永远不会约会，永远不会一起在公园散步，永远不会把彼此介绍给朋友。他们整个爱情故事存在于几百平方英尺之内。而它，不知怎的，是有史以来最人性化的故事之一。",
+            "es": "Hay algo desgarradoramente hermoso en leer la historia de amor de Ana. Tiene todas las marcas de cualquier primer romance — la emoción, la duda, el sobreanálisis, la alegría. Pero se desarrolla en una habitación escondida durante un genocidio. Estos dos jóvenes nunca tendrán una cita, nunca caminarán juntos en un parque, nunca se presentarán a sus amigos. Toda su historia de amor existe en unos pocos cientos de metros cuadrados. Y es, de alguna manera, una de las historias más humanas jamás escritas."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "I Still Believe",
+        "zh": "我仍然相信",
+        "es": "Todavía creo"
+      },
+      "coverImage": "/classic/anne-frank/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-frank/art/ch6-s1.webp",
+          "text": {
+            "en": "On July 15, 1944, Anne writes one of the most famous sentences in all of literature: \"In spite of everything, I still believe that people are really good at heart.\" She is fifteen years old. She has been hiding for over two years. She knows what is happening to Jews across Europe. And she writes this. Not from naivety — from courage.",
+            "zh": "1944年7月15日，安妮写下了文学史上最著名的句子之一：“尽管发生了这一切，我仍然相信人们的内心本质上是善良的。”她十五岁。她已经躲藏了两年多。她知道整个欧洲正在发生什么。她写下了这句话。不是出于天真——而是出于勇气。",
+            "es": "El 15 de julio de 1944, Ana escribe una de las oraciones más famosas de toda la literatura: \"A pesar de todo, sigo creyendo que la gente es realmente buena en el fondo.\" Tiene quince años. Ha estado escondida durante más de dos años. Sabe lo que les está pasando a los judíos en toda Europa. Y escribe esto. No por ingenuidad — por valentía."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-frank/art/ch6-s2.webp",
+          "text": {
+            "en": "The full passage is even more remarkable than the famous line alone. Anne writes that she sees the world being slowly turned into a wilderness. She hears the approaching thunder. She feels the suffering of millions. And yet, she writes, when she looks up at the sky, she feels that everything will change for the better, that this cruelty will end, and that peace and tranquility will return.",
+            "zh": "完整的段落比那句名言单独读起来更加非凡。安妮写道她看到世界正在慢慢变成一片荒野。她听到逼近的雷声。她感受到数百万人的苦难。然而，她写道，当她仰望天空时，她感到一切都会变好，这份残酷会结束，和平与安宁会回来。",
+            "es": "El pasaje completo es aún más notable que la famosa frase sola. Ana escribe que ve el mundo convirtiéndose lentamente en un desierto. Oye el trueno que se acerca. Siente el sufrimiento de millones. Y sin embargo, escribe, cuando mira al cielo, siente que todo cambiará para mejor, que esta crueldad terminará, y que la paz y la tranquilidad regresarán."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-frank/art/ch6-s3.webp",
+          "text": {
+            "en": "Some readers have questioned whether Anne's optimism was realistic. But to read these words as simple optimism is to misunderstand them. Anne is not saying the world is good. She is saying she chooses to believe in goodness. There is a difference. She has seen cruelty up close. She has lived with fear every day. Her belief in humanity is not innocent — it is a deliberate act of faith, made with full knowledge of the darkness.",
+            "zh": "有些读者质疑安妮的乐观是否现实。但把这些话简单地理解为乐观是误解了它们。安妮并不是说世界是好的。她是说她选择相信善良。这是有区别的。她近距离见过残酷。她每天与恐惧为伴。她对人性的信念不是天真的——它是一种有意的信仰行为，在完全了解黑暗的情况下做出的。",
+            "es": "Algunos lectores han cuestionado si el optimismo de Ana era realista. Pero leer estas palabras como simple optimismo es malinterpretarlas. Ana no está diciendo que el mundo es bueno. Está diciendo que elige creer en la bondad. Hay una diferencia. Ha visto la crueldad de cerca. Ha vivido con miedo cada día. Su creencia en la humanidad no es inocente — es un acto deliberado de fe, hecho con pleno conocimiento de la oscuridad."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-frank/art/ch6-s4.webp",
+          "text": {
+            "en": "Anne writes about what she wants to do after the war. She wants to be a journalist, and then a famous writer. She wants to travel. She wants to go to Paris and London. She wants to see the world she has only read about in books. These passages are full of a fierce, determined hope — the hope of a young person who refuses to believe that her life will end in a hidden room.",
+            "zh": "安妮写到战后想做什么。她想当记者，然后成为著名作家。她想旅行。她想去巴黎和伦敦。她想看看她只在书上读到过的世界。这些段落充满了一种强烈而坚定的希望——一个拒绝相信自己的生命会终结在一间密室里的年轻人的希望。",
+            "es": "Ana escribe sobre lo que quiere hacer después de la guerra. Quiere ser periodista, y luego una escritora famosa. Quiere viajar. Quiere ir a París y Londres. Quiere ver el mundo del que solo ha leído en libros. Estos pasajes están llenos de una esperanza feroz y decidida — la esperanza de una joven que se niega a creer que su vida terminará en una habitación oculta."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-frank/art/ch6-s5.webp",
+          "text": {
+            "en": "She also writes about nature with a longing that is almost physical. She misses fresh air, trees, rain on her face, the feeling of grass under her feet. She writes about a night when she and Peter stayed up late looking at the stars through the attic window, and how the beauty of the sky made her forget, for a moment, everything else. Nature, for Anne, is proof that goodness still exists.",
+            "zh": "她还以一种近乎身体层面的渴望写着大自然。她想念新鲜空气、树木、打在脸上的雨、脚下草地的感觉。她写到有一个晚上，她和彼得熬夜透过阁楼窗户看星星，天空的美让她一瞬间忘记了其他一切。对安妮来说，大自然是善良仍然存在的证明。",
+            "es": "También escribe sobre la naturaleza con una añoranza casi física. Extraña el aire fresco, los árboles, la lluvia en su cara, la sensación de hierba bajo sus pies. Escribe sobre una noche en que ella y Peter se quedaron despiertos tarde mirando las estrellas por la ventana del ático, y cómo la belleza del cielo la hizo olvidar, por un momento, todo lo demás. La naturaleza, para Ana, es prueba de que la bondad aún existe."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-frank/art/ch6-s6.webp",
+          "text": {
+            "en": "In June 1944, the news the Annex has been waiting for finally comes: the Allied invasion of Normandy. D-Day. Anne writes about it with electrifying excitement. The BBC reports that the liberation of Europe has begun. The people in the Annex dare to believe that the end of the war is near. Anne writes: \"Could we be granted victory this year, 1944? We don't know yet. But hope lives on.\"",
+            "zh": "1944年6月，密室一直在等待的消息终于来了：盟军登陆诺曼底。D日。安妮用令人振奋的激动心情写下了它。BBC报道欧洲解放已经开始。密室里的人们敢于相信战争即将结束。安妮写道：“我们能在1944年赢得胜利吗？我们还不知道。但希望还在。”",
+            "es": "En junio de 1944, las noticias que el Anexo ha estado esperando finalmente llegan: la invasión aliada de Normandía. El Día D. Ana escribe sobre ello con una emoción electrizante. La BBC informa que la liberación de Europa ha comenzado. Las personas en el Anexo se atreven a creer que el fin de la guerra está cerca. Ana escribe: \"¿Se nos concederá la victoria este año, 1944? Aún no lo sabemos. Pero la esperanza sigue viva.\""
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/anne-frank/art/ch6-s7.webp",
+          "text": {
+            "en": "Anne writes about wanting to make a difference in the world. She does not want a small, domestic life. She wants her words to matter. She tells Kitty that she wants to go on living even after her death. \"I want to be useful or bring enjoyment to all people, even those I've never met,\" she writes. \"I want to go on living even after my death!\" She had no idea how completely this wish would come true.",
+            "zh": "安妮写到想要改变世界。她不想要一种平凡的居家生活。她想要自己的文字有意义。她告诉吉蒂，她希望即使在死后也能继续活着。“我想对所有人有用或带来快乐，甚至是那些我从未见过的人，”她写道。“我想在死后也继续活着！”她完全不知道这个愿望会多么完整地实现。",
+            "es": "Ana escribe sobre querer hacer una diferencia en el mundo. No quiere una vida pequeña y doméstica. Quiere que sus palabras importen. Le dice a Kitty que quiere seguir viviendo incluso después de su muerte. \"Quiero ser útil o dar alegría a todas las personas, incluso a las que nunca he conocido,\" escribe. \"¡Quiero seguir viviendo incluso después de mi muerte!\" No tenía idea de cuán completamente se cumpliría este deseo."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/anne-frank/art/ch6-s8.webp",
+          "text": {
+            "en": "What is most remarkable about Anne's hope is that it coexists with clear-eyed fear. She does not deny the darkness. She writes about the terror of being discovered, about the fate of friends who have been taken away, about the sounds of bombs. Her hope is not blind. It is a candle held steady in a storm. She knows it might go out. She holds it anyway.",
+            "zh": "安妮的希望最了不起的地方在于，它与清醒的恐惧并存。她不否认黑暗。她写到被发现的恐惧，写到被带走的朋友的命运，写到炸弹的声音。她的希望不是盲目的。它是暴风雨中稳稳举着的一支蜡烛。她知道它可能会熄灭。她还是举着它。",
+            "es": "Lo más notable de la esperanza de Ana es que coexiste con un miedo lúcido. No niega la oscuridad. Escribe sobre el terror de ser descubiertos, sobre el destino de amigos que han sido llevados, sobre el sonido de las bombas. Su esperanza no es ciega. Es una vela sostenida firme en una tormenta. Sabe que podría apagarse. La sostiene de todos modos."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/anne-frank/art/ch6-s9.webp",
+          "text": {
+            "en": "Anne writes that she believes, deep down, that people want to do right. She has seen the helpers risk everything to keep the Annex families alive. She has seen her father's kindness never waver. She has seen Peter's tenderness. Against the vast machinery of hatred, Anne holds up these small, human acts of goodness and says: this is what matters. This is what will last. History, tragically, would both prove her right and prove her wrong.",
+            "zh": "安妮写道，她在内心深处相信人们想做正确的事。她见过帮助者冒着一切危险让密室里的家庭活下去。她见过父亲的善良从未动摇。她见过彼得的温柔。面对庞大的仇恨机器，安妮举起这些微小的、人性的善举说：这才是重要的。这才是会留下来的。历史，悲剧性地，既证明了她是对的，也证明了她是错的。",
+            "es": "Ana escribe que cree, en el fondo, que la gente quiere hacer lo correcto. Ha visto a los protectores arriesgar todo para mantener vivas a las familias del Anexo. Ha visto que la bondad de su padre nunca flaquea. Ha visto la ternura de Peter. Contra la vasta maquinaria del odio, Ana sostiene estos pequeños actos humanos de bondad y dice: esto es lo que importa. Esto es lo que perdurará. La historia, trágicamente, le daría la razón y se la quitaría al mismo tiempo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Last Entry",
+        "zh": "最后一篇",
+        "es": "La última entrada"
+      },
+      "coverImage": "/classic/anne-frank/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/anne-frank/art/ch7-s1.webp",
+          "text": {
+            "en": "Anne's last diary entry is dated August 1, 1944. She writes about the \"two Annes\" again — the light one and the serious one. She is frustrated with herself, still trying to figure out who she really is. The entry is thoughtful, self-critical, searching. It reads like a girl in the middle of becoming someone. There is no ending. The diary simply stops.",
+            "zh": "安妮最后一篇日记写于1944年8月1日。她再次写到“两个安妮”——轻快的那个和严肃的那个。她对自己感到沮丧，仍在试图弄清楚自己到底是谁。这篇日记深思熟虑、自我审视、充满追寻。读起来像一个正在成长中的女孩。没有结尾。日记就这样停止了。",
+            "es": "La última entrada del diario de Ana está fechada el 1 de agosto de 1944. Escribe sobre las \"dos Anas\" de nuevo — la ligera y la seria. Está frustrada consigo misma, todavía tratando de descubrir quién es realmente. La entrada es reflexiva, autocrítica, buscadora. Se lee como una chica en medio de convertirse en alguien. No hay final. El diario simplemente se detiene."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/anne-frank/art/ch7-s2.webp",
+          "text": {
+            "en": "Three days later, on August 4, 1944, the Gestapo arrived at 263 Prinsengracht. Someone had informed on the hiding families. The bookcase was pulled aside. The eight people who had hidden for over two years were arrested. They were taken first to a Dutch transit camp at Westerbork, then put on a train. It was the last transport from the Netherlands to Auschwitz.",
+            "zh": "三天后，1944年8月4日，盖世太保来到了王子运河263号。有人告发了这些躲藏的家庭。书柜被推开了。躲藏了两年多的八个人全部被捕。他们先被送到荷兰的威斯特博克中转营，然后被装上火车。那是从荷兰开往奥斯维辛的最后一班运输列车。",
+            "es": "Tres días después, el 4 de agosto de 1944, la Gestapo llegó a Prinsengracht 263. Alguien había delatado a las familias escondidas. La estantería fue apartada. Las ocho personas que se habían escondido durante más de dos años fueron arrestadas. Primero las llevaron a un campo de tránsito holandés en Westerbork, luego las subieron a un tren. Fue el último transporte de los Países Bajos a Auschwitz."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/anne-frank/art/ch7-s3.webp",
+          "text": {
+            "en": "At Auschwitz, the men and women were separated. Anne, Margot, and their mother were together at first. In October, Anne and Margot were transferred to Bergen-Belsen, a camp in northern Germany. Conditions there were beyond description — overcrowded, without food, without sanitation, ravaged by disease. The sisters had each other, and that was almost all they had.",
+            "zh": "在奥斯维辛，男人和女人被分开了。安妮、玛格特和她们的母亲起初在一起。十月，安妮和玛格特被转移到贝尔根-贝尔森，德国北部的一个集中营。那里的条件无法形容——极度拥挤、没有食物、没有卫生设施、疾病肆虐。姐妹俩互相拥有，这几乎是她们仅有的全部。",
+            "es": "En Auschwitz, los hombres y las mujeres fueron separados. Ana, Margot y su madre estuvieron juntas al principio. En octubre, Ana y Margot fueron trasladadas a Bergen-Belsen, un campo en el norte de Alemania. Las condiciones allí estaban más allá de toda descripción — hacinamiento, sin comida, sin sanidad, devastado por enfermedades. Las hermanas se tenían la una a la otra, y eso era casi todo lo que tenían."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/anne-frank/art/ch7-s4.webp",
+          "text": {
+            "en": "Edith Frank died in Auschwitz in January 1945. Margot died in Bergen-Belsen in February, weakened by typhus. Anne died a few days later, also of typhus. She was fifteen years old. The camp was liberated by British soldiers just weeks afterward. The girl who had dreamed of becoming a writer, who had believed in the goodness of people, who had kissed a boy by an attic window — she did not live to see the war end.",
+            "zh": "伊迪丝·弗兰克于1945年1月在奥斯维辛去世。玛格特于二月在贝尔根-贝尔森去世，被斑疹伤寒夺去了力气。安妮在几天后也因斑疹伤寒去世。她十五岁。仅仅几周之后，英国士兵就解放了这座集中营。那个梦想成为作家的女孩，那个相信人性善良的女孩，那个在阁楼窗边亲吻过一个男孩的女孩——她没能活着看到战争结束。",
+            "es": "Edith Frank murió en Auschwitz en enero de 1945. Margot murió en Bergen-Belsen en febrero, debilitada por el tifus. Ana murió unos días después, también de tifus. Tenía quince años. El campo fue liberado por soldados británicos apenas semanas después. La chica que había soñado con ser escritora, que había creído en la bondad de la gente, que había besado a un chico junto a una ventana del ático — no vivió para ver el fin de la guerra."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/anne-frank/art/ch7-s5.webp",
+          "text": {
+            "en": "Of the eight people who hid in the Secret Annex, only one survived: Otto Frank, Anne's father. He returned to Amsterdam after the war, hollowed out by grief. Miep Gies, who had found Anne's diary scattered on the floor after the arrest, gave it to him. She had kept it unread, hoping to return it to Anne herself. Otto opened the checkered notebook and began to read his daughter's words.",
+            "zh": "在密室里躲藏的八个人中，只有一个活了下来：安妮的父亲奥托·弗兰克。战后他回到阿姆斯特丹，被悲痛掏空了。米普·吉斯——在逮捕后发现安妮的日记散落在地板上——把它交给了他。她一直没有读过它，希望能亲自还给安妮。奥托打开那本格子封面的笔记本，开始阅读女儿的文字。",
+            "es": "De las ocho personas que se escondieron en el Anexo Secreto, solo una sobrevivió: Otto Frank, el padre de Ana. Regresó a Ámsterdam después de la guerra, vaciado por el dolor. Miep Gies, que había encontrado el diario de Ana esparcido en el suelo después del arresto, se lo entregó. Lo había guardado sin leer, esperando devolvérselo a Ana en persona. Otto abrió el cuaderno a cuadros y comenzó a leer las palabras de su hija."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/anne-frank/art/ch7-s6.webp",
+          "text": {
+            "en": "Otto later said he had never known his daughter so deeply. The Anne in the diary was more thoughtful, more complex, more brilliant than even he had realized. He was stunned by her talent, by her honesty, by the depth of her inner world. He decided to fulfill her wish: he published the diary. It appeared in Dutch in 1947 under the title Anne had chosen herself — \"Het Achterhuis,\" The Secret Annex.",
+            "zh": "奥托后来说他从未如此深刻地了解过自己的女儿。日记中的安妮比他意识到的更深思、更复杂、更出色。他被她的才华、她的坦诚、她内心世界的深度所震撼。他决定实现她的愿望：他出版了日记。1947年以荷兰语出版，书名是安妮自己选的——\\“Het Achterhuis\\”，密室。",
+            "es": "Otto dijo después que nunca había conocido a su hija tan profundamente. La Ana del diario era más reflexiva, más compleja, más brillante de lo que incluso él se había dado cuenta. Quedó asombrado por su talento, por su honestidad, por la profundidad de su mundo interior. Decidió cumplir su deseo: publicó el diario. Apareció en holandés en 1947 bajo el título que Ana misma había elegido — \"Het Achterhuis\", El Anexo Secreto."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/anne-frank/art/ch7-s7.webp",
+          "text": {
+            "en": "The diary has since been translated into more than seventy languages and has sold over thirty million copies. It is one of the most widely read books in human history. The Secret Annex at 263 Prinsengracht is now a museum, visited by over a million people each year. The chestnut tree Anne loved eventually fell in a storm, but saplings from it were planted around the world — in schools, in parks, in places of memory.",
+            "zh": "这本日记后来被翻译成七十多种语言，销量超过三千万册。它是人类历史上最广泛阅读的书籍之一。王子运河263号的密室现在是一座博物馆，每年有超过一百万人参观。安妮热爱的那棵栗树最终在一场风暴中倒下了，但它的幼苗被种植在世界各地——在学校里、在公园里、在纪念场所。",
+            "es": "El diario ha sido traducido desde entonces a más de setenta idiomas y ha vendido más de treinta millones de copias. Es uno de los libros más leídos en la historia de la humanidad. El Anexo Secreto en Prinsengracht 263 es ahora un museo, visitado por más de un millón de personas cada año. El castaño que Ana amaba finalmente cayó en una tormenta, pero retoños de él fueron plantados alrededor del mundo — en escuelas, en parques, en lugares de memoria."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/anne-frank/art/ch7-s8.webp",
+          "text": {
+            "en": "Anne Frank wanted to be a writer. She wanted to go on living after her death. She wanted her words to reach people she would never meet. Every one of these wishes came true, in a way that is both miraculous and unbearably sad. She did not survive, but her diary did. And through it, she has spoken to millions of people across generations, cultures, and languages — a girl in a hidden room, writing by the light of a single candle, still believing.",
+            "zh": "安妮·弗兰克想成为一名作家。她想在死后继续活着。她想让自己的文字触及她永远不会遇到的人。这些愿望每一个都实现了，以一种既奇迹般又令人难以承受的悲伤方式。她没有活下来，但她的日记活了下来。通过它，她跨越世代、文化和语言，与数百万人对话——一个躲在密室里的女孩，在一根蜡烛的光芒下写作，依然相信着。",
+            "es": "Ana Frank quería ser escritora. Quería seguir viviendo después de su muerte. Quería que sus palabras llegaran a personas que nunca conocería. Cada uno de estos deseos se hizo realidad, de una manera que es a la vez milagrosa e insoportablemente triste. Ella no sobrevivió, pero su diario sí. Y a través de él, ha hablado a millones de personas a través de generaciones, culturas e idiomas — una chica en una habitación oculta, escribiendo a la luz de una sola vela, todavía creyendo."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/anne-frank/art/ch7-s9.webp",
+          "text": {
+            "en": "Hermann van Pels was killed at Auschwitz. Auguste van Pels died during transport between camps. Peter van Pels died at the Mauthausen camp, just days before its liberation. Fritz Pfeffer died at the Neuengamme camp. Of the helpers, all survived the war. Miep Gies lived to be one hundred years old, spending her later years speaking about Anne and the importance of standing up for what is right, even when it is dangerous.",
+            "zh": "赫尔曼·范·佩尔斯在奥斯维辛被杀害。奥古斯特·范·佩尔斯在营地间转运途中去世。彼得·范·佩尔斯在毛特豪森集中营去世，就在解放前几天。弗里茨·普费弗在诺因加默集中营去世。帮助者们全部幸存了下来。米普·吉斯活到了一百岁，晚年一直在讲述安妮的故事，讲述即使在危险的时候也要坚持做正确的事的重要性。",
+            "es": "Hermann van Pels fue asesinado en Auschwitz. Auguste van Pels murió durante el transporte entre campos. Peter van Pels murió en el campo de Mauthausen, apenas días antes de su liberación. Fritz Pfeffer murió en el campo de Neuengamme. De los protectores, todos sobrevivieron la guerra. Miep Gies vivió hasta los cien años, dedicando sus últimos años a hablar sobre Ana y la importancia de defender lo correcto, incluso cuando es peligroso."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/anne-frank/art/ch7-s10.webp",
+          "text": {
+            "en": "Otto Frank devoted the rest of his life to sharing Anne's diary with the world. He answered thousands of letters from readers. He said that the diary taught him something he had not fully known: that his younger daughter had been, in the words she left behind, extraordinary. He died in 1980. On his desk was a photograph of Anne, laughing.",
+            "zh": "奥托·弗兰克将余生都奉献给了将安妮的日记分享给全世界。他回复了数千封读者来信。他说日记教会了他一些他从未完全知道的东西：他的小女儿，在她留下的文字里，是非凡的。他于1980年去世。他的书桌上放着一张安妮在笑的照片。",
+            "es": "Otto Frank dedicó el resto de su vida a compartir el diario de Ana con el mundo. Respondió miles de cartas de lectores. Dijo que el diario le enseñó algo que no había sabido completamente: que su hija menor había sido, en las palabras que dejó atrás, extraordinaria. Murió en 1980. En su escritorio había una fotografía de Ana, riendo."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/anne-frank/art/ch7-s11.webp",
+          "text": {
+            "en": "\"I want to go on living even after my death,\" Anne wrote. And she does. Not as a symbol, not as a statistic, not as a name on a memorial — but as a voice. A funny, sharp, complicated, deeply human voice. A girl who loved movies and gossip and writing and a boy named Peter. A girl who was afraid of the dark and the sound of guns. A girl who, despite everything, believed.",
+            "zh": "“我想在死后也继续活着，”安妮写道。她做到了。不是作为一个符号，不是作为一个统计数字，不是作为纪念碑上的一个名字——而是作为一个声音。一个风趣、敏锐、复杂、深刻而人性的声音。一个热爱电影、八卦、写作和一个叫彼得的男孩的女孩。一个害怕黑暗和枪声的女孩。一个尽管经历了一切，依然相信的女孩。",
+            "es": "\"Quiero seguir viviendo incluso después de mi muerte,\" escribió Ana. Y lo hace. No como un símbolo, no como una estadística, no como un nombre en un memorial — sino como una voz. Una voz graciosa, aguda, complicada, profundamente humana. Una chica que amaba las películas, los chismes, la escritura y a un chico llamado Peter. Una chica que tenía miedo de la oscuridad y del sonido de los disparos. Una chica que, a pesar de todo, creyó."
+          }
+        },
+        {
+          "id": 12,
+          "illustration": "/classic/anne-frank/art/ch7-s12.webp",
+          "text": {
+            "en": "Her diary ends in the middle of a thought. There is no farewell, no final message, no neat conclusion. And perhaps that is the most important thing about it. Anne Frank's diary is unfinished because her life was unfinished. She was taken in the middle of growing up, in the middle of becoming. What remains is not an ending but a voice — still speaking, still questioning, still hoping, after all these years.",
+            "zh": "她的日记在一个思绪的中间结束了。没有告别，没有最后的留言，没有整齐的结尾。也许这是关于它最重要的事情。安妮·弗兰克的日记是未完成的，因为她的生命是未完成的。她在成长的中间、在成为的中间被带走了。留下来的不是一个结局，而是一个声音——在这么多年之后，依然在说话，依然在追问，依然在希望。",
+            "es": "Su diario termina en medio de un pensamiento. No hay despedida, no hay mensaje final, no hay conclusión ordenada. Y quizás eso es lo más importante. El diario de Ana Frank está incompleto porque su vida quedó incompleta. Fue arrebatada en medio de crecer, en medio de convertirse. Lo que queda no es un final sino una voz — todavía hablando, todavía preguntando, todavía esperando, después de todos estos años."
+          }
+        }
+      ]
+    }
+  ]
+}

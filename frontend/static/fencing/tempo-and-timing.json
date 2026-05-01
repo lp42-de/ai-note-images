@@ -1,0 +1,203 @@
+{
+  "slug": "tempo-and-timing",
+  "title": {
+    "en": "Tempo and Timing"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Tempo and Timing"
+      },
+      "subheading": {
+        "en": "You're fast enough. You're just predictable."
+      },
+      "bridge": {
+        "en": "You've been told you need to be faster. What if that's the wrong problem entirely..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#0f172a'/><defs><linearGradient id='tt-g1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.3'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#tt-g1)'/><g transform='translate(170,100)'><g opacity='0.4'><circle cx='-80' cy='0' r='4' fill='#2563eb'/><circle cx='-50' cy='0' r='4' fill='#2563eb'/><circle cx='-20' cy='0' r='4' fill='#2563eb'/><circle cx='10' cy='0' r='4' fill='#2563eb'/><circle cx='40' cy='0' r='4' fill='#2563eb'/><text x='-35' y='20' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>predictable</text></g><g transform='translate(0,50)'><circle cx='-80' cy='0' r='4' fill='#f59e0b'/><circle cx='-45' cy='0' r='4' fill='#f59e0b'/><circle cx='-30' cy='0' r='6' fill='#f59e0b'/><circle cx='10' cy='0' r='3' fill='#f59e0b'/><circle cx='50' cy='0' r='5' fill='#f59e0b'/><text x='-15' y='20' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>unpredictable</text></g></g><g transform='translate(170,185)'><rect x='-45' y='-12' width='90' height='24' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='4' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>TEMPO</text></g></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Speed Alone Doesn't Win"
+      },
+      "quote": {
+        "en": "The fastest fencer in the room doesn't always win. The least readable one does."
+      },
+      "attribution": {
+        "en": "Tactical principle"
+      },
+      "body": {
+        "en": "You've watched a fast fencer lose to a slower one and wondered how. Here's how.\n\nSpeed is a straight line. If you always attack at the same speed, your opponent only needs to time one rhythm. Fast or slow, consistent equals readable. And readable equals beatable.\n\nThink about a pitcher in baseball. A 100 mph fastball is devastating -- until the batter sees three in a row and adjusts. Then the 80 mph changeup freezes them. The changeup is slower but it wins because it breaks the pattern.\n\nFencing works the same way. Your opponent is constantly calibrating to your rhythm. Every action you do at the same speed gives them more data. After three touches, they have your timing. After five, they're parrying before you finish.\n\nThe problem isn't your speed. The problem is your predictability."
+      },
+      "bridge": {
+        "en": "So what exactly is tempo in fencing..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>speed vs unpredictability</text><g transform='translate(170,80)'><rect x='-120' y='-25' width='240' height='50' rx='8' fill='#1e293b' stroke='#ef4444' stroke-width='1.5'/><text x='-90' y='-5' fill='#ef4444' font-size='9' font-weight='600' font-family='sans-serif'>FAST + CONSISTENT</text><line x1='-90' y1='12' x2='90' y2='12' stroke='#ef4444' stroke-width='2' stroke-dasharray='15 10'/><text x='100' y='16' fill='#64748b' font-size='7' font-family='sans-serif'>= readable</text></g><g transform='translate(170,155)'><rect x='-120' y='-25' width='240' height='50' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='-90' y='-5' fill='#f59e0b' font-size='9' font-weight='600' font-family='sans-serif'>VARIED TEMPO</text><line x1='-90' y1='12' x2='-60' y2='12' stroke='#f59e0b' stroke-width='2'/><line x1='-50' y1='12' x2='-30' y2='12' stroke='#f59e0b' stroke-width='3'/><line x1='-15' y1='12' x2='15' y2='12' stroke='#f59e0b' stroke-width='1'/><line x1='30' y1='12' x2='60' y2='12' stroke='#f59e0b' stroke-width='2.5'/><line x1='70' y1='12' x2='90' y2='12' stroke='#f59e0b' stroke-width='1.5'/><text x='100' y='16' fill='#f59e0b' font-size='7' font-weight='600' font-family='sans-serif'>= dangerous</text></g></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "What Tempo Means in Fencing"
+      },
+      "quote": {
+        "en": "Tempo is the heartbeat of the phrase. Change it and you change everything."
+      },
+      "attribution": {
+        "en": "Classical fencing theory"
+      },
+      "body": {
+        "en": "In music, tempo is beats per minute. In fencing, tempo is the rhythm of your actions -- how fast and how evenly you move through a phrase.\n\nEvery fencing action takes time. An advance takes one tempo. A lunge takes one tempo. A disengage takes one tempo. A parry-riposte takes two tempos.\n\nWhen you fence, you string these tempos together into phrases. Advance-advance-lunge is a three-tempo phrase. Your opponent hears that rhythm. They learn it.\n\nTempo isn't just speed. It's the spacing between actions. Two advances at the same speed have even spacing. Two advances where the second is faster have compressed spacing. Same actions, different rhythm, completely different result.\n\nControlling tempo means controlling the conversation. You choose when to speed up, when to slow down, and when to pause."
+      },
+      "bridge": {
+        "en": "Most fencers get trapped in one tempo..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>TEMPO = RHYTHM OF ACTIONS</text><g transform='translate(170,80)'><text x='-110' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>advance</text><text x='-45' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>advance</text><text x='25' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>lunge</text><circle cx='-80' cy='15' r='8' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='-80' y='18' fill='#2563eb' font-size='8' text-anchor='middle' font-family='sans-serif'>1</text><circle cx='-15' cy='15' r='8' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='-15' y='18' fill='#2563eb' font-size='8' text-anchor='middle' font-family='sans-serif'>2</text><circle cx='50' cy='15' r='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='50' y='18' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>3</text><line x1='-70' y1='15' x2='-25' y2='15' stroke='#334155' stroke-width='1' stroke-dasharray='3 2'/><line x1='-5' y1='15' x2='40' y2='15' stroke='#334155' stroke-width='1' stroke-dasharray='3 2'/></g><g transform='translate(170,140)'><text x='-100' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>same speed</text><text x='30' y='0' fill='#64748b' font-size='8' font-family='sans-serif'>= even spacing</text></g><g transform='translate(170,170)'><text x='-100' y='0' fill='#f59e0b' font-size='8' font-weight='600' font-family='sans-serif'>varied speed</text><text x='30' y='0' fill='#f59e0b' font-size='8' font-family='sans-serif'>= broken rhythm</text></g><text x='170' y='205' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>same actions, different tempo, different outcome</text></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The One-Tempo Trap"
+      },
+      "quote": {
+        "en": "If you always fence at one speed, your opponent only needs to solve one problem."
+      },
+      "attribution": {
+        "en": "Pattern recognition"
+      },
+      "body": {
+        "en": "Watch a club fencer in pools. Their first bout: advance-advance-lunge. Fast. It works. Touch.\n\nSecond bout: advance-advance-lunge. Same speed. It works again. Another touch.\n\nThird bout: advance-advance-lunge. The opponent parries it clean. Wait, what happened?\n\nThe opponent didn't get faster. They got your timing. Three identical phrases gave them a perfect read. Now they know exactly when your lunge is coming.\n\nThis is the one-tempo trap. You find a speed that works and you stay there. It feels great because you're scoring. But every identical action is a free lesson for your opponent.\n\nBy the elimination rounds, everyone knows your rhythm. The weapon that carried you through pools is now a liability. Not because it's bad -- because it's predictable."
+      },
+      "bridge": {
+        "en": "The fix is using tempo changes as a weapon..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#ef4444' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>THE ONE-TEMPO TRAP</text><g transform='translate(170,70)'><text x='-100' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>bout 1:</text><line x1='-50' y1='-3' x2='50' y2='-3' stroke='#2563eb' stroke-width='2' stroke-dasharray='15 10'/><text x='70' y='0' fill='#2563eb' font-size='8' font-family='sans-serif'>score!</text></g><g transform='translate(170,100)'><text x='-100' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>bout 2:</text><line x1='-50' y1='-3' x2='50' y2='-3' stroke='#2563eb' stroke-width='2' stroke-dasharray='15 10'/><text x='70' y='0' fill='#2563eb' font-size='8' font-family='sans-serif'>score!</text></g><g transform='translate(170,130)'><text x='-100' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>bout 3:</text><line x1='-50' y1='-3' x2='50' y2='-3' stroke='#ef4444' stroke-width='2' stroke-dasharray='15 10'/><text x='70' y='0' fill='#ef4444' font-size='8' font-weight='600' font-family='sans-serif'>parried</text></g><g transform='translate(170,165)'><path d='M-50,-5 L50,-5' stroke='#ef4444' stroke-width='1' stroke-dasharray='3 2'/><text x='0' y='10' fill='#ef4444' font-size='8' text-anchor='middle' font-family='sans-serif'>they solved your rhythm</text></g><g transform='translate(170,200)'><text x='0' y='0' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>every identical action = free lesson for opponent</text></g></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Changing Tempo as a Weapon"
+      },
+      "quote": {
+        "en": "Accelerate, decelerate, pause. Three gears. Infinite combinations."
+      },
+      "attribution": {
+        "en": "Tempo manipulation"
+      },
+      "body": {
+        "en": "You have three gears. Learn to shift between them.\n\nACCELERATE: Start slow, finish fast. Advance at walking pace, then explode into the lunge. The opponent calibrates to your slow rhythm and can't adjust to the sudden speed change.\n\nDECELERATE: Start fast, slow down. Rush your advance, then slow your final action. The opponent prepares for a fast finish that never comes. Their parry arrives too early, their counter-attack misses timing.\n\nPAUSE: Move-move-STOP-move. Insert a beat of stillness into your phrase. The pause breaks their prediction engine. They expected continuous motion and got silence. Now they're guessing.\n\nThe magic isn't in any single gear. It's in the shift between gears. A fast attack after three slow ones is devastating. A pause after three rushes is disorienting. The change is the weapon."
+      },
+      "bridge": {
+        "en": "Let's zoom in on small tempo disruptions..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='700' font-family='sans-serif'>THREE GEARS</text><g transform='translate(57,90)'><circle cx='0' cy='0' r='30' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-8' fill='#2563eb' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>ACC</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>slow</text><text x='0' y='18' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>FAST</text></g><g transform='translate(170,90)'><circle cx='0' cy='0' r='30' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-8' fill='#2563eb' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>DEC</text><text x='0' y='8' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>FAST</text><text x='0' y='18' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>slow</text></g><g transform='translate(283,90)'><circle cx='0' cy='0' r='30' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-4' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>PAUSE</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>move...stop</text></g><line x1='90' y1='90' x2='137' y2='90' stroke='#334155' stroke-width='2' marker-end='url(#tt-a1)'/><line x1='203' y1='90' x2='250' y2='90' stroke='#334155' stroke-width='2' marker-end='url(#tt-a1)'/><g transform='translate(170,160)'><rect x='-100' y='-14' width='200' height='28' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><text x='0' y='4' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>the shift between gears is the weapon</text></g><defs><marker id='tt-a1' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Half-Steps and Hesitations"
+      },
+      "quote": {
+        "en": "A half-step is a question mark. It asks: 'What will you do if I do this?'"
+      },
+      "attribution": {
+        "en": "Tactical footwork"
+      },
+      "body": {
+        "en": "You don't need big tempo changes to be unpredictable. Small disruptions work just as well.\n\nTHE HALF-STEP: Instead of a full advance, take half a step. Your front foot moves, your back foot barely follows. The opponent sees movement and starts their response -- but you're not fully committed. You've created a micro-decision point.\n\nTHE HESITATION: Mid-advance, freeze for a quarter-second. Not a stop. A stutter. The opponent's prediction engine glitches. Were you attacking? Were you faking? They don't know, and that uncertainty is your advantage.\n\nTHE CHECK: Step forward, then immediately tap your back foot. It looks like you're about to advance again but you haven't. The opponent reacts to movement that didn't happen.\n\nThese micro-disruptions cost you almost nothing. They cost your opponent their certainty."
+      },
+      "bridge": {
+        "en": "Now let's talk about the most powerful tempo tool: the broken tempo attack..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>MICRO-DISRUPTIONS</text><g transform='translate(170,75)'><rect x='-120' y='-18' width='240' height='36' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='-100' y='-2' fill='#f59e0b' font-size='9' font-weight='600' font-family='sans-serif'>HALF-STEP</text><text x='20' y='-2' fill='#94a3b8' font-size='8' font-family='sans-serif'>front foot moves,</text><text x='20' y='12' fill='#94a3b8' font-size='8' font-family='sans-serif'>back foot barely follows</text></g><g transform='translate(170,120)'><rect x='-120' y='-18' width='240' height='36' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='-100' y='-2' fill='#f59e0b' font-size='9' font-weight='600' font-family='sans-serif'>HESITATION</text><text x='20' y='-2' fill='#94a3b8' font-size='8' font-family='sans-serif'>freeze mid-advance</text><text x='20' y='12' fill='#94a3b8' font-size='8' font-family='sans-serif'>quarter-second stutter</text></g><g transform='translate(170,165)'><rect x='-120' y='-18' width='240' height='36' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='-100' y='-2' fill='#f59e0b' font-size='9' font-weight='600' font-family='sans-serif'>CHECK</text><text x='20' y='-2' fill='#94a3b8' font-size='8' font-family='sans-serif'>step + back-foot tap</text><text x='20' y='12' fill='#94a3b8' font-size='8' font-family='sans-serif'>react to nothing</text></g><text x='170' y='210' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>costs you nothing. costs them their certainty.</text></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Broken Tempo Attack"
+      },
+      "quote": {
+        "en": "Start fast. Pause. Finish when they've already committed their parry."
+      },
+      "attribution": {
+        "en": "Advanced attacking"
+      },
+      "body": {
+        "en": "This is the most effective tempo tool in competitive fencing. Master it and you'll beat parry-happy opponents every time.\n\nHere's how it works:\n\nPhase 1: START your attack. Extend your arm, step forward. Everything looks like a direct attack. Your opponent sees it and starts their parry.\n\nPhase 2: PAUSE. Mid-action, hold for a fraction of a second. The opponent's parry sweeps through empty space -- you're not there yet.\n\nPhase 3: FINISH. Complete the attack after their parry is done. They've committed and recovered. Your blade arrives in the gap.\n\nThe broken tempo attack exploits a fundamental truth: parries are timed to the attacker's rhythm. Break the rhythm and the parry misses. The opponent did the right thing at the wrong time -- and that's your touch.\n\nWarning: the pause must be subtle. Too long and the ref sees a broken attack with no priority."
+      },
+      "bridge": {
+        "en": "You can also read your opponent's tempo..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='700' font-family='sans-serif'>BROKEN TEMPO ATTACK</text><g transform='translate(170,75)'><rect x='-110' y='-18' width='220' height='30' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='-90' y='0' fill='#2563eb' font-size='9' font-weight='600' font-family='sans-serif'>1. START</text><text x='20' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>arm out, step forward</text></g><g transform='translate(170,115)'><rect x='-110' y='-18' width='220' height='30' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='-90' y='0' fill='#f59e0b' font-size='9' font-weight='700' font-family='sans-serif'>2. PAUSE</text><text x='20' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>parry sweeps empty air</text></g><g transform='translate(170,155)'><rect x='-110' y='-18' width='220' height='30' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='-90' y='0' fill='#2563eb' font-size='9' font-weight='600' font-family='sans-serif'>3. FINISH</text><text x='20' y='0' fill='#94a3b8' font-size='8' font-family='sans-serif'>blade arrives in the gap</text></g><path d='M58,90 L58,95' stroke='#334155' stroke-width='2' marker-end='url(#tt-a2)'/><path d='M58,130 L58,135' stroke='#334155' stroke-width='2' marker-end='url(#tt-a2)'/><text x='170' y='200' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>right thing, wrong time = your touch</text><defs><marker id='tt-a2' markerWidth='6' markerHeight='6' refX='3' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Reading Opponent Tempo"
+      },
+      "quote": {
+        "en": "Their feet tell you their tempo. Their tempo tells you their plan."
+      },
+      "attribution": {
+        "en": "Pattern reading"
+      },
+      "body": {
+        "en": "Tempo works both ways. You can change yours, and you can read theirs.\n\nFAST FEET = THEY WANT TO ATTACK. Quick, short advances. Bouncing on toes. Closing distance rapidly. They're building momentum for an offensive action. Prepare your defense or hit them in preparation.\n\nSLOW FEET = THEY'RE WAITING. Long, deliberate steps. Hanging back. Measuring you. They want you to attack so they can counter. Don't give them what they want -- or use a broken tempo to make their counter miss.\n\nSUDDEN TEMPO CHANGE = SOMETHING IS COMING. If they've been slow and suddenly accelerate, an attack is launching. If they've been fast and suddenly stop, they're baiting you.\n\nCONSTANT TEMPO = OPPORTUNITY. If they never vary their rhythm, you can time your actions perfectly. Their predictability is your advantage -- the same advantage your opponents get when you don't vary yours."
+      },
+      "bridge": {
+        "en": "Time to practice these changes deliberately..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>read their feet, read their plan</text><g transform='translate(85,80)'><rect x='-60' y='-25' width='120' height='50' rx='8' fill='#1e293b' stroke='#ef4444' stroke-width='2'/><text x='0' y='-7' fill='#ef4444' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>FAST FEET</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>attack incoming</text><text x='0' y='20' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>defend or hit prep</text></g><g transform='translate(255,80)'><rect x='-60' y='-25' width='120' height='50' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-7' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>SLOW FEET</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>waiting to counter</text><text x='0' y='20' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>don't rush in</text></g><g transform='translate(85,160)'><rect x='-60' y='-25' width='120' height='50' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-7' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>TEMPO CHANGE</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>something is coming</text><text x='0' y='20' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>stay alert</text></g><g transform='translate(255,160)'><rect x='-60' y='-25' width='120' height='50' rx='8' fill='#1e293b' stroke='#334155' stroke-width='2'/><text x='0' y='-7' fill='#94a3b8' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>CONSTANT</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>predictable</text><text x='0' y='20' fill='#f59e0b' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>your opportunity</text></g></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Drilling Tempo Changes"
+      },
+      "quote": {
+        "en": "Tempo variation is a skill. Skills are trained, not wished for."
+      },
+      "attribution": {
+        "en": "Practice design"
+      },
+      "body": {
+        "en": "Tempo changes feel awkward at first. Your body wants to move at one speed. You have to train the variation.\n\nMETRONOME DRILL: Set a metronome. Advance on each beat. Then change the tempo mid-set. Start at 60 BPM, jump to 120. Then back to 60. Then stop entirely. Feel the difference in your legs.\n\nPARTNER DRILL: Fence a bout where you MUST change tempo every three actions. Fast-fast-slow. Slow-slow-fast. Pause-fast-fast. Call out the pattern before you start. This forces variety.\n\nTHREE-SPEED DRILL: Set up three cones. Walk to the first. Jog to the second. Sprint to the third. Now randomize the order. Sprint-walk-jog. Walk-sprint-walk. Apply this to your footwork on strip.\n\nTHE FEEL DRILL: Fence normally but rate your tempo variation after each bout on 1-5. Were you always at one speed? Score a 1. Did you change gears constantly? Score a 5. Track it over a week."
+      },
+      "bridge": {
+        "en": "The hardest part isn't physical. It's mental..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>TEMPO DRILLS</text><g transform='translate(85,80)'><rect x='-60' y='-22' width='120' height='44' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>METRONOME</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>60 BPM &#8594; 120 &#8594; stop</text></g><g transform='translate(255,80)'><rect x='-60' y='-22' width='120' height='44' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>PARTNER</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>change every 3 actions</text></g><g transform='translate(85,150)'><rect x='-60' y='-22' width='120' height='44' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>THREE-SPEED</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>walk-jog-sprint cones</text></g><g transform='translate(255,150)'><rect x='-60' y='-22' width='120' height='44' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>FEEL RATING</text><text x='0' y='10' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>score 1-5 per bout</text></g></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Control the Rhythm"
+      },
+      "quote": {
+        "en": "The fencer who controls the tempo controls the bout. Full stop."
+      },
+      "attribution": {
+        "en": "Identity close"
+      },
+      "body": {
+        "en": "Being unpredictable feels wrong at first. Your body wants the comfort of one speed. Your brain wants the safety of a pattern that worked before.\n\nBut comfort is the enemy of growth. The fencer who always fences at one tempo is the fencer who plateaus.\n\nYou're past that now.\n\nYou understand that speed isn't the problem -- predictability is. You know the three gears: accelerate, decelerate, pause. You can disrupt with half-steps and hesitations. You can break an opponent's parry timing with a broken tempo attack. And you can read their tempo to predict their actions.\n\nYou are not a one-speed fencer. You are a fencer who controls the rhythm of the bout. You decide when to rush, when to crawl, and when to stop the music entirely.\n\nSpeed wins points. Tempo wins bouts."
+      },
+      "bridge": {
+        "en": "Control the rhythm. Break the pattern. Win the bout."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><defs><radialGradient id='tt-rg' cx='50%' cy='50%' r='50%'><stop offset='0%' stop-color='#f59e0b' stop-opacity='0.15'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></radialGradient></defs><rect width='340' height='220' rx='18' fill='url(#tt-rg)'/><g transform='translate(170,85)'><circle cx='0' cy='0' r='50' fill='none' stroke='#f59e0b' stroke-width='2.5'/><circle cx='0' cy='0' r='35' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5' opacity='0.7'/><text x='0' y='-8' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>YOUR</text><text x='0' y='5' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>RHYTHM</text><text x='0' y='18' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>YOUR BOUT</text><g opacity='0.5'><circle cx='-45' cy='-25' r='3' fill='#2563eb'/><circle cx='40' cy='-30' r='4' fill='#2563eb'/><circle cx='-40' cy='30' r='3' fill='#2563eb'/><circle cx='45' cy='25' r='5' fill='#2563eb'/><circle cx='-50' cy='5' r='2' fill='#2563eb'/></g></g><text x='170' y='165' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>speed wins points.</text><text x='170' y='185' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='700' font-family='sans-serif'>tempo wins bouts.</text></svg>"
+    }
+  ]
+}

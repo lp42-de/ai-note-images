@@ -1,0 +1,79 @@
+{
+  "decks": [
+    {
+      "slug": "elv",
+      "title": {
+        "en": "Elevance Health (ELV) \u2014 Buffett Score: 4.9/10"
+      },
+      "description": {
+        "en": "Grade C. A real business in crisis: Medicaid margins collapsing (-1.75% op. margin in 2026), management credibility broken (two >10% EPS guidance misses), and zero margin of safety at $310. Fair value ~$305, entry price $185."
+      },
+      "publishedAt": "2026-04-29T18:00:00Z",
+      "slideCount": 12,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "msft",
+      "title": {
+        "en": "Microsoft \u2014 Buffett Score: 7.5/10"
+      },
+      "description": {
+        "en": "Grade B. Best moat (7.86), best management (Nadella 8.3/10), best consistency (9.8/10). The most Buffett-like big tech stock \u2014 but valuation at 26x P/E offers no margin of safety."
+      },
+      "publishedAt": "2026-04-25T18:00:00Z",
+      "slideCount": 19,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "googl",
+      "title": {
+        "en": "Alphabet \u2014 Buffett Score: 6.7/10"
+      },
+      "description": {
+        "en": "Grade C+. Perfect 12/12 financial screen but dual-front risk: AI search disruption + DOJ antitrust. PEG of 3.9 is the worst in the group."
+      },
+      "publishedAt": "2026-04-25T18:00:00Z",
+      "slideCount": 20,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "nvda",
+      "title": {
+        "en": "NVIDIA \u2014 Buffett Score: 5.8/10"
+      },
+      "description": {
+        "en": "Grade C-. Best raw financials (75% gross margin, 56% net margin) but four 50%+ crashes, no succession plan, and 41x P/E. A Munger stock, not a Buffett stock."
+      },
+      "publishedAt": "2026-04-25T18:00:00Z",
+      "slideCount": 20,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "amzn",
+      "title": {
+        "en": "Amazon \u2014 Buffett Score: 4.9/10"
+      },
+      "description": {
+        "en": "Grade C. Exceptional moat (7.4) and management (7.0), but 37x P/E with -47% margin of safety disqualifies it. AWS is the business; retail is the loss leader. Buffett entry point: $130-150."
+      },
+      "publishedAt": "2026-04-28T18:00:00Z",
+      "slideCount": 20,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    }
+  ]
+}

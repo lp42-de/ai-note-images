@@ -1,0 +1,71 @@
+{
+  "section": "harness",
+  "description": "Practical how-to guides and technical tutorials for software engineers",
+  "decks": [
+    {
+      "slug": "teams-vs-agents",
+      "title": "Teams vs Agents",
+      "subtitle": "When to coordinate, when to parallelize",
+      "description": "Understand the core differences between agents and teams in Claude Code, when to use each, and how to apply the coordination pattern beyond code.",
+      "target_audience": "Software engineers",
+      "difficulty": "intermediate",
+      "estimated_read_time": "8 minutes",
+      "tags": ["claude-code", "teams", "agents", "parallelism", "coordination", "design-patterns"],
+      "date_published": "2026-04-29",
+      "cover": "teams-agents-cover.webp",
+      "content_file": "teams-agents-en.json",
+      "total_slides": 12,
+      "languages": ["en"],
+      "review_status": {
+        "technical_accuracy": "PASS",
+        "professional_voice": "PASS",
+        "svg_quality": "PASS"
+      }
+    },
+    {
+      "slug": "config-command-guide",
+      "title": "/config Command Guide",
+      "subtitle": "The 13 toggles, slash commands, and troubleshooting",
+      "description": "Master the Claude Code /config interactive settings UI. Learn the 13 official toggles, when to use slash commands vs settings.json, and how to debug configuration issues.",
+      "target_audience": "Software engineers",
+      "difficulty": "beginner",
+      "estimated_read_time": "6 minutes",
+      "tags": ["claude-code", "config", "settings", "toggles", "reference", "quick-start"],
+      "date_published": "2026-04-29",
+      "cover": "config-command-guide-cover.webp",
+      "content_file": "config-command-guide-en.json",
+      "total_slides": 6,
+      "languages": ["en"],
+      "review_status": {
+        "technical_accuracy": "PASS",
+        "professional_voice": "PASS",
+        "svg_quality": "PENDING"
+      }
+    },
+    {
+      "slug": "config-layers-guide",
+      "title": "Configuration Layers & Advanced Setup",
+      "subtitle": "Precedence, permissions, hooks, and team patterns",
+      "description": "Deep dive into Claude Code's five-layer configuration system. Learn precedence rules, where settings live, the 10 gotchas, and how to set up configuration for teams.",
+      "target_audience": "Software engineers",
+      "difficulty": "intermediate",
+      "estimated_read_time": "10 minutes",
+      "tags": ["claude-code", "config", "settings.json", "precedence", "permissions", "hooks", "team-setup"],
+      "date_published": "2026-04-29",
+      "cover": "config-layers-guide-cover.webp",
+      "content_file": "config-layers-guide-en.json",
+      "total_slides": 7,
+      "languages": ["en"],
+      "review_status": {
+        "technical_accuracy": "PASS",
+        "professional_voice": "PASS",
+        "svg_quality": "PENDING"
+      }
+    }
+  ],
+  "metadata": {
+    "total_decks": 3,
+    "last_updated": "2026-04-29",
+    "harness_publish_skill_version": "1.0"
+  }
+}

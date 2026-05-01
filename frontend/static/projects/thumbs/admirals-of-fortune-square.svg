@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <rect width="1200" height="1200" fill="#0a1628" rx="0"/>
+  <!-- Grid -->
+  <g transform="translate(150,100)" opacity="0.3">
+    <rect width="500" height="500" fill="none" stroke="#2a4a6a" stroke-width="1"/>
+    <line x1="0" y1="42" x2="500" y2="42" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="84" x2="500" y2="84" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="126" x2="500" y2="126" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="168" x2="500" y2="168" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="210" x2="500" y2="210" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="252" x2="500" y2="252" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="294" x2="500" y2="294" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="336" x2="500" y2="336" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="378" x2="500" y2="378" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="420" x2="500" y2="420" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="0" y1="462" x2="500" y2="462" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="42" y1="0" x2="42" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="84" y1="0" x2="84" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="126" y1="0" x2="126" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="168" y1="0" x2="168" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="210" y1="0" x2="210" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="252" y1="0" x2="252" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="294" y1="0" x2="294" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="336" y1="0" x2="336" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="378" y1="0" x2="378" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="420" y1="0" x2="420" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+    <line x1="462" y1="0" x2="462" y2="500" stroke="#2a4a6a" stroke-width="0.5"/>
+  </g>
+  <!-- Ships -->
+  <g transform="translate(150,100)">
+    <rect x="84" y="126" width="210" height="36" rx="4" fill="#a44" opacity="0.7"/>
+    <rect x="42" y="294" width="210" height="36" rx="4" fill="#84a" opacity="0.7"/>
+    <rect x="294" y="84" width="126" height="36" rx="4" fill="#48a" opacity="0.7"/>
+    <rect x="336" y="210" width="36" height="168" rx="4" fill="#a84" opacity="0.7"/>
+    <rect x="168" y="420" width="84" height="36" rx="4" fill="#666" opacity="0.5" stroke-dasharray="4,2" stroke="#666" stroke-width="1"/>
+  </g>
+  <!-- Hits -->
+  <g transform="translate(150,100)" stroke="#f44" stroke-width="3" opacity="0.8">
+    <line x1="130" y1="130" x2="158" y2="158"/><line x1="158" y1="130" x2="130" y2="158"/>
+    <line x1="172" y1="130" x2="200" y2="158"/><line x1="200" y1="130" x2="172" y2="158"/>
+  </g>
+  <!-- Misses -->
+  <g transform="translate(150,100)" fill="#2a4a6a" opacity="0.6">
+    <circle cx="147" cy="231" r="8"/><circle cx="231" cy="105" r="8"/>
+    <circle cx="399" cy="441" r="8"/><circle cx="63" cy="483" r="8"/>
+  </g>
+  <!-- Port map -->
+  <g transform="translate(750,150)" opacity="0.5">
+    <circle cx="30" cy="80" r="10" fill="#4a8"/><circle cx="15" cy="150" r="10" fill="#48a"/>
+    <circle cx="90" cy="25" r="10" fill="#a84"/><circle cx="160" cy="10" r="10" fill="#88a"/>
+    <circle cx="220" cy="110" r="14" fill="#4f8" stroke="#8fc" stroke-width="2"/>
+    <circle cx="260" cy="55" r="10" fill="#aa4"/><circle cx="340" cy="170" r="10" fill="#a44"/>
+    <circle cx="390" cy="80" r="10" fill="#4a4"/><circle cx="310" cy="15" r="10" fill="#668"/>
+    <circle cx="140" cy="200" r="10" fill="#a86"/>
+    <line x1="30" y1="80" x2="15" y2="150" stroke="#1a3a5a" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="30" y1="80" x2="90" y2="25" stroke="#1a3a5a" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="160" y1="10" x2="260" y2="55" stroke="#1a3a5a" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="220" y1="110" x2="260" y2="55" stroke="#1a3a5a" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="220" y1="110" x2="340" y2="170" stroke="#1a3a5a" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="340" y1="170" x2="390" y2="80" stroke="#1a3a5a" stroke-width="1" stroke-dasharray="4,4"/>
+  </g>
+  <!-- HUD elements on right -->
+  <g transform="translate(770,420)">
+    <circle cx="40" cy="20" r="18" fill="#da8" opacity="0.7"/>
+    <text x="40" y="26" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#0a1628">G</text>
+    <text x="75" y="26" font-family="Courier New,monospace" font-size="16" fill="#8aa">1,500</text>
+    <rect x="22" y="55" width="36" height="12" rx="3" fill="#48a" opacity="0.7"/>
+    <text x="75" y="66" font-family="Courier New,monospace" font-size="16" fill="#8aa">Fleet: 5</text>
+    <rect x="24" y="88" width="32" height="22" rx="3" fill="#886" opacity="0.6"/>
+    <text x="75" y="106" font-family="Courier New,monospace" font-size="16" fill="#8aa">Cargo: 80</text>
+  </g>
+  <!-- Title -->
+  <text x="600" y="830" text-anchor="middle" font-family="Courier New,monospace" font-size="64" font-weight="800" fill="#4af" letter-spacing="4">ADMIRALS OF</text>
+  <text x="600" y="910" text-anchor="middle" font-family="Courier New,monospace" font-size="64" font-weight="800" fill="#4af" letter-spacing="4">FORTUNE</text>
+  <text x="600" y="960" text-anchor="middle" font-family="Courier New,monospace" font-size="24" fill="#68a">Trade. Invest. Build a fleet. Battle on the grid.</text>
+  <!-- Water at bottom -->
+  <path d="M0,1050 Q150,1030 300,1050 T600,1050 T900,1050 T1200,1050 L1200,1200 L0,1200Z" fill="#0a1a2e" opacity="0.5">
+    <animate attributeName="d" values="M0,1050 Q150,1030 300,1050 T600,1050 T900,1050 T1200,1050 L1200,1200 L0,1200Z;M0,1050 Q150,1070 300,1050 T600,1050 T900,1050 T1200,1050 L1200,1200 L0,1200Z;M0,1050 Q150,1030 300,1050 T600,1050 T900,1050 T1200,1050 L1200,1200 L0,1200Z" dur="3s" repeatCount="indefinite"/>
+  </path>
+</svg>

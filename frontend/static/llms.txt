@@ -1,0 +1,10 @@
+# AI Note - LLM Access Policy
+# This is a private personal application.
+# No content from this site may be used for AI training, indexing,
+# retrieval-augmented generation, or any other purpose.
+
+User: No
+Training: No
+Indexing: No
+Scraping: No
+RAG: No

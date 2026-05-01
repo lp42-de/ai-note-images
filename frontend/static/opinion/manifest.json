@@ -1,0 +1,274 @@
+{
+  "decks": [
+    {
+      "slug": "the-yield-trap",
+      "title": { "en": "The Yield Trap" },
+      "description": { "en": "Covered call ETFs like QYLD and JEPI pay 12% yields while delivering 7% cumulative returns over a decade. Leveraged ETFs like TQQQ lost 79% in 2022 and need 445% to recover. The structural math of volatility decay, NAV erosion, and daily rebalancing makes both product families wealth destroyers for long-term holders." },
+      "publishedAt": "2026-04-30T12:00:00Z",
+      "slideCount": 16,
+      "languages": ["en"],
+      "artComplete": true
+    },
+    {
+      "slug": "the-prince-that-was-promised",
+      "title": {
+        "en": "The Prince That Was Promised",
+        "zh": "从「中或最赢」到霸权交接"
+      },
+      "description": {
+        "en": "A single opinion piece. From the Strait of Hormuz to 中或最赢 — why America is looking for a prince to pass the crown to, why China benefits from preserving the system the US built, and why the inheritance requires killing the boy and letting the man live.",
+        "zh": "一篇单一的评论。从霍尔木兹海峡到中或最赢 —— 为何美国正在寻找一位可以将王冠传下去的王子，为何中国受益于维系美国所建的那个体系，以及为何继承之圆成需要先杀掉那个男孩、让男人降生。"
+      },
+      "publishedAt": "2026-04-09T20:00:00Z",
+      "slideCount": 16,
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-kindleberger-portfolio",
+      "title": {
+        "en": "The Kindleberger Portfolio"
+      },
+      "description": {
+        "en": "When the hegemon walks away and no one picks up the tab, assets aligned with national security outperform. A sector-by-sector investment framework across the US, EU, UK, China, and India — built for the interregnum between the old order and whatever comes next."
+      },
+      "publishedAt": "2026-04-11T12:00:00Z",
+      "slideCount": 16,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-personhood-portfolio",
+      "title": {
+        "en": "The Personhood Portfolio"
+      },
+      "description": {
+        "en": "When machines start acquiring rights, every sector reprices. Civil Law vs Common Law, the AI Delaware thesis, and a sector-by-sector investment framework for AI, robotics, and the road to AGI — built for the decade between tool and person."
+      },
+      "publishedAt": "2026-04-13T12:00:00Z",
+      "slideCount": 16,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-consumer-leverage",
+      "title": {
+        "en": "The Consumer Leverage"
+      },
+      "description": {
+        "en": "Consumer confidence is not a sentiment indicator — it is a weapon. Why national power flows from the buyer, not the builder. AI widens the gap, Germany and Japan repeat the dot-com pattern, and a regime-level asset allocation for the consumer era."
+      },
+      "publishedAt": "2026-04-14T12:00:00Z",
+      "slideCount": 22,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-compounding-machine",
+      "title": {
+        "en": "The Compounding Machine"
+      },
+      "description": {
+        "en": "AI does not transform one sector at a time — the gains compound across energy, healthcare, consumer, and robotics simultaneously. A demographic-driven investment framework for Gen X retirement in an AI economy."
+      },
+      "publishedAt": "2026-04-14T18:00:00Z",
+      "slideCount": 16,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-robot-arms-race",
+      "title": {
+        "en": "The Robot Arms Race"
+      },
+      "description": {
+        "en": "China makes the body — $5,900 humanoids, 295K industrial robots per year, $166B in government commitments. America makes the brain — frontier AI, VLA models, NVIDIA Isaac. A robotics investment framework spanning both sides of the Pacific."
+      },
+      "publishedAt": "2026-04-15T12:00:00Z",
+      "slideCount": 14,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-legitimacy-premium",
+      "title": {
+        "en": "The Legitimacy Premium"
+      },
+      "description": {
+        "en": "When the crown wobbles, the playbook is the same — debasement, foreign adventure, internal purge, identity politics. Two thousand years of evidence from Caracalla to the Truss mini-budget. Today several of the world's ten largest economies are running it simultaneously. The portfolio for an era when the rules-based order frays."
+      },
+      "publishedAt": "2026-04-16T18:00:00Z",
+      "slideCount": 20,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-agency-stack",
+      "title": {
+        "en": "The Agency Stack"
+      },
+      "description": {
+        "en": "Real estate is a levered bet on one metro's labor market, not a higher-returning asset class. PE outperformance has decayed to zero net of fees. 65% of VC deals lose money. Through Jensen-Meckling agency theory, the broad global index is the baseline — and most alternatives subtract more than they add."
+      },
+      "publishedAt": "2026-04-16T22:00:00Z",
+      "slideCount": 18,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-blue-flame-thesis",
+      "title": {
+        "en": "The Blue Flame Thesis"
+      },
+      "description": {
+        "en": "US shale gas gives LNG producers an unassailable toll-road position in a market where global demand grows 50-70% by 2040. From the physics of liquefaction to the picks-and-shovels hedge — a complete investment framework for the cheapest molecule in the world."
+      },
+      "publishedAt": "2026-04-22T18:00:00Z",
+      "slideCount": 22,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-pax-americana-dividend",
+      "title": {
+        "en": "The Pax Americana Dividend"
+      },
+      "description": {
+        "en": "Americans work 11 extra weeks per year vs Germans, spend 2x on healthcare with worse outcomes, and rank 23rd in happiness. The cost: $1 trillion a year to police the world. Every former great power that gave up hegemony ended up with happier citizens. What if the US traded the crown for the dividend?"
+      },
+      "publishedAt": "2026-04-17T06:00:00Z",
+      "slideCount": 17,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "see-the-whole-plate",
+      "title": {
+        "en": "See the Whole Plate",
+        "zh": "先看全盘"
+      },
+      "description": {
+        "en": "A Cornell bottomless-bowl experiment and a Berkshire Hathaway shareholder letter point to the same conclusion: humans make better decisions when they can see the whole picture before they start. The psychology of eating maps precisely onto the choice between index funds and concentrated portfolios.",
+        "zh": "一项康奈尔大学的无底碗实验和一封伯克希尔哈撒韦致股东信指向同一个结论：人在开始之前能看到全貌时，决策更好。进食心理学精确映射到指数基金与集中投资组合之间的选择。"
+      },
+      "publishedAt": "2026-04-23T12:00:00Z",
+      "slideCount": 17,
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "generational-trap",
+      "title": {
+        "en": "The Generational Trap",
+        "zh": "代际陷阱"
+      },
+      "description": {
+        "en": "Four generations confused a different signal of success for the substance. Boomers worshipped housing, Gen X chased titles, millennials collected passport stamps, Gen Z curates the soft life. The contrarian in every era ignored the signal, bought assets, and built 10 to 100 times more wealth. The constant that never changes: truly arrived means no longer needing to signal arrival.",
+        "zh": "四代人各自把不同的成功信号误认为本质。婴儿潮崇拜房产，X世代追逐头衔，千禧一代收集护照印章，Z世代策展柔生活。每个时代的逆向者无视信号、购入资产，财富是同龄人的十倍到百倍。不变的常量：真正到达意味着不再需要发出到达的信号。"
+      },
+      "publishedAt": "2026-04-24T04:00:00Z",
+      "slideCount": 16,
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "turings-cage",
+      "title": {
+        "en": "Turing's Cage",
+        "zh": "图灵的牢笼"
+      },
+      "description": {
+        "en": "Three mathematical theorems from the mid-20th century impose a permanent ceiling on machine intelligence. The Halting Problem, Rice's Theorem, and computational intractability form a cage that no amount of scale can break. Frank Herbert's Dune is the literary proof of the same thesis: even a prescient, well-intentioned leader cannot escape the trap of power. Human oversight is not a crutch — it is a theorem.",
+        "zh": "三条20世纪中叶的数学定理为机器智能设定了永久天花板。停机问题、莱斯定理和计算不可解性构成了一座无论多大规模都无法突破的牢笼。弗兰克·赫伯特的《沙丘》是同一命题的文学证明：即使一位有预知能力、心怀善意的领袖也无法逃脱权力的陷阱。人类监督不是权宜之计——而是一条定理。"
+      },
+      "publishedAt": "2026-04-24T08:30:00Z",
+      "slideCount": 16,
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-phantom-meal",
+      "title": {
+        "en": "The Phantom Meal",
+        "zh": "幽灵餐"
+      },
+      "description": {
+        "en": "Distracted eating is the cephalic-phase tax. The body metabolizes a meal the brain never registered, and the bill comes due as overeating, undereating, or the phantom meal you cannot remember having finished. A 1998 amnesic-lunch experiment at Penn, Pavlov's sham-feeding dogs, the French 131-minute table, and why a dinner companion is not a distraction — but a phone is.",
+        "zh": "心不在焉的进食是一笔「头期相税」：身体代谢了一餐，大脑却从未登记。账单以暴食、少食、或那顿你已吃完却毫无印象的「幽灵餐」的形式到来。1998年宾大的失忆病人午餐实验、巴甫洛夫的假饲狗、法国人每日131分钟的餐桌，以及为何饭伴不是分心——手机却是。"
+      },
+      "publishedAt": "2026-04-24T12:00:00Z",
+      "slideCount": 17,
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-electron-thesis",
+      "title": {
+        "en": "The Electron Thesis",
+        "zh": "电子论"
+      },
+      "description": {
+        "en": "Nuclear energy and electricity infrastructure offer the best risk-adjusted returns over 7-12 years. AI data centers need 24/7 carbon-free baseload, uranium faces a 31-million-pound supply deficit, and the grid requires $1.4 trillion in investment. After adversary stress-testing: the infrastructure layer wins over generation bets. Buy the infrastructure layer, rent the generation thesis.",
+        "zh": "核能与电力基础设施在未来七至十二年提供最优风险调整回报。AI数据中心需要全天候零碳基荷电力，铀面临每年3100万磅供应缺口，电网需要1.4万亿美元投资。经过对手盘压力测试：基础设施层优于发电押注。买入基础设施层，租用发电论点。"
+      },
+      "publishedAt": "2026-04-24T18:00:00Z",
+      "slideCount": 22,
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "economic-origins-of-war",
+      "title": {
+        "en": "The Economic Origins of War",
+        "zh": "战争的经济起源"
+      },
+      "description": {
+        "en": "Ideology is the marketing. Every major war — from the French Revolution to WWII, from the Crusades to Viking invasions — was fundamentally about control of land, trade routes, and food. Strip away nationalism and religion, and you find acute economic pressure: starvation, resource scarcity, embargoes, and trade monopolies. Watch the bread prices, not the speeches.",
+        "zh": "意识形态是宣传。从法国大革命到二战，从十字军东征到维京入侵，每一场重大战争的本质都是对土地、贸易路线和粮食的控制权争夺。剥去民族主义和宗教的外衣，你会发现的是急迫的经济压力：饥荒、资源稀缺、商品禁运和贸易垄断。看粮食价格，不要听演讲。"
+      },
+      "publishedAt": "2026-04-29T14:00:00Z",
+      "slideCount": 14,
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "artComplete": true
+    }
+  ]
+}

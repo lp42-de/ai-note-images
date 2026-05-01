@@ -1,0 +1,46 @@
+{
+  "slug": "one-thousand-and-one-nights",
+  "title": {
+    "en": "One Thousand and One Nights",
+    "zh": "一千零一夜",
+    "es": "Las mil y una noches"
+  },
+  "author": "Anonymous",
+  "coverImage": "/classic/one-thousand-and-one-nights/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Scheherazade",
+        "zh": "山鲁佐德",
+        "es": "Scheherazade"
+      },
+      "coverImage": "/classic/one-thousand-and-one-nights/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/one-thousand-and-one-nights/art/ch1-s1.webp",
+          "text": {
+            "en": "King Shahryar discovers his wife’s betrayal and goes insane. He marries a new woman every night and executes her at dawn. Then Scheherazade volunteers. She’s brilliant, brave, and has a plan: she starts telling him a story so incredible he HAS to hear the ending. So he lets her live one more night.",
+            "zh": "国王山鲁亚尔发现妻子背叛后发了疯。他每晚娶一个新娘子，黎明就处死。然后山鲁佐德自愿嫁了。她聪明、勇敢，而且有个计划：她开始讲一个精彩到国王必须听完的故事。于是他让她再活一晚。",
+            "es": "El Rey Shahryar descubre la traición de su esposa y enloquece. Se casa con una mujer nueva cada noche y la ejecuta al amanecer. Entonces Scheherazade se ofrece. Es brillante, valiente, y tiene un plan: empieza a contarle una historia tan increíble que ÉL TIENE que escuchar el final. Así que la deja vivir una noche más."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/one-thousand-and-one-nights/art/ch1-s2.webp",
+          "text": {
+            "en": "One thousand and one nights. That’s how long she keeps going. Aladdin and his lamp. Ali Baba and the forty thieves. Sinbad’s impossible voyages. Story within story within story. She doesn’t fight with a sword. She fights with WORDS. And she wins. The most powerful woman in all of literature.",
+            "zh": "一千零一夜。她就这样讲了下去。阿拉丁和他的神灯。阿里巴巴和四十大盗。辛巴达不可思议的航行。故事套故事套故事。她不用剑战斗。她用文字战斗。而她赢了。整个文学史上最强大的女性。",
+            "es": "Mil y una noches. Así de tiempo sigue. Aladín y su lámpara. Alí Babá y los cuarenta ladrones. Los viajes imposibles de Simbad. Historia dentro de historia dentro de historia. No pelea con espada. Pelea con PALABRAS. Y gana. La mujer más poderosa de toda la literatura."
+          }
+        }
+      ]
+    }
+  ]
+}

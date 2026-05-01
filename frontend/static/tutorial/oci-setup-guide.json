@@ -1,0 +1,1232 @@
+{
+  "slug": "oci-setup-guide",
+  "title": {
+    "en": "OCI Free Tier: From Zero to A1 ARM Instance"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "OCI Free Tier: From Zero to A1 ARM Instance"
+      },
+      "subheading": {
+        "en": "4 ARM cores + 24 GB RAM, forever free. This guide has 29 focused slides — one action per slide — with explicit locations, account isolation rules, and foolproof verification steps."
+      },
+      "image": "/tutorial/oci-setup-guide/slide-01.webp",
+      "bridge": {
+        "en": "Start here: account isolation rules that prevent termination."
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "CRITICAL: Account Isolation Rules"
+      },
+      "quote": {
+        "en": "Oracle enforces strict account isolation. One violation = ALL accounts terminated. Read this carefully."
+      },
+      "body": {
+        "en": "Each OCI account requires:\n\n✓ A UNIQUE PERSON's real name and email (different person = different account)\n✓ A UNIQUE CREDIT CARD (one card per account; prepaid cards fail)\n✓ A UNIQUE IP ADDRESS at signup time (your public ISP IP recorded by Oracle)\n✓ A DIFFERENT BROWSER or INCOGNITO MODE (different cookies = different signup)\n\nWhat Oracle detects and terminates:\n• Same person creating multiple accounts → ALL terminated\n• Same credit card on multiple accounts → ALL terminated\n• Same IP address signing up twice → ALL terminated\n• Same browser cookies → ALL terminated\n\nIf you need multiple accounts, each must belong to a different REAL PERSON.\n\nCredit card: $1 temporary hold for 3-5 days (verification only, refunded)."
+      },
+      "image": "/tutorial/oci-setup-guide/slide-02.webp",
+      "stats": [
+        {
+          "value": "1 person",
+          "label": {
+            "en": "per account"
+          },
+          "color": "#ef4444"
+        },
+        {
+          "value": "1 IP",
+          "label": {
+            "en": "per signup"
+          },
+          "color": "#ef4444"
+        },
+        {
+          "value": "1 card",
+          "label": {
+            "en": "per account"
+          },
+          "color": "#ef4444"
+        }
+      ],
+      "bridge": {
+        "en": "Understand the rules? Let's start signup."
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "STEP 1-2: Enter Personal Details"
+      },
+      "quote": {
+        "en": "LOCATION: cloud.oracle.com signup form | On your personal computer"
+      },
+      "body": {
+        "en": "ACTION: Go to cloud.oracle.com and click 'Sign Up'\n\nVERIFY YOUR IP:\n• Your home ISP IP or VPN IP is being recorded\n• If you've EVER created an OCI account from this IP, Oracle will reject you\n• If unsure, use a VPN with a different IP address\n\nFILL THE FORM:\n• Full Name: Your real name (MUST match credit card)\n• Email Address: Your personal email (not work, not shared)\n• Country: Where you actually live (MUST match credit card)\n\nVERIFICATION:\n• Name field shows your entered text\n• Email shows as valid (no red error)\n• Country dropdown shows your selection\n\nNEXT: Check your email for verification link"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Name"
+          },
+          "body": {
+            "en": "Must match your credit card exactly"
+          }
+        },
+        {
+          "title": {
+            "en": "Email"
+          },
+          "body": {
+            "en": "Check your Spam/Promotions folder"
+          }
+        },
+        {
+          "title": {
+            "en": "Country"
+          },
+          "body": {
+            "en": "Must match both card and residence"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Form filled? Now verify your email."
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "STEP 3: Verify Your Email Address"
+      },
+      "quote": {
+        "en": "LOCATION: Your email inbox"
+      },
+      "body": {
+        "en": "ACTION: Check your email for Oracle verification\n\nWHAT TO LOOK FOR:\n• Sender: \"Oracle\" or noreply@oracle.com\n• Subject: \"Verify your email address\" or \"Email Verification\"\n• Body: Contains a blue button or link like \"Verify Email Now\" or \"Confirm Email\"\n• WARNING: Check Spam, Promotions, and other folders if not in Inbox\n\nVERIFICATION LINK:\n• The link expires in 24 hours\n• Clicking it takes you back to cloud.oracle.com\n• You'll see a confirmation message\n\nIF YOU DON'T GET THE EMAIL:\n• Wait 5 minutes (sometimes delayed)\n• Check all folders (Inbox, Spam, Promotions, Updates)\n• Try signing up again with the same email\n• If stuck for >1 hour, use a different email address and restart\n\nNEXT: Return to OCI signup form after clicking the link"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci7.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Check Spam"
+          },
+          "body": {
+            "en": "Email often lands in Promotions folder"
+          }
+        },
+        {
+          "title": {
+            "en": "24-Hour Limit"
+          },
+          "body": {
+            "en": "Verification link expires in 24 hours"
+          }
+        },
+        {
+          "title": {
+            "en": "Already Verified?"
+          },
+          "body": {
+            "en": "Form may auto-advance if you're quick"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Email verified? Now choose your account name."
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "STEP 5: Set Cloud Account Name (PERMANENT)"
+      },
+      "quote": {
+        "en": "LOCATION: OCI signup form | This choice is PERMANENT and cannot be changed"
+      },
+      "body": {
+        "en": "ACTION: Enter your Cloud Account Name\n\nWHAT THIS IS:\n• Your tenancy name (becomes part of your login URL)\n• Example: 'claude-free-tier' becomes 'claude-free-tier.ociusercontent.com'\n• You'll use this name to log in later\n\nFIELD RULES:\n• Lowercase letters only (a-z)\n• Numbers (0-9) are allowed\n• Hyphens (-) are allowed\n• NO spaces, underscores, or special characters\n• Minimum 3 characters, maximum 30 characters\n\nEXAMPLES:\n✓ claude-free-tier\n✓ my-ai-infra\n✓ agentic-a1\n✗ Claude-Free-Tier (uppercase not allowed)\n✗ my_ai_infra (underscore not allowed)\n✗ my ai infra (spaces not allowed)\n\nVERIFICATION:\n• Green checkmark appears if valid\n• If you see a red error, remove invalid characters\n\nWARNING: You CANNOT change this after account creation. Choose wisely."
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci11.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Permanent"
+          },
+          "body": {
+            "en": "Cannot be changed after signup"
+          }
+        },
+        {
+          "title": {
+            "en": "Format"
+          },
+          "body": {
+            "en": "lowercase-with-hyphens only"
+          }
+        },
+        {
+          "title": {
+            "en": "Length"
+          },
+          "body": {
+            "en": "3-30 characters"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Account name set? Now pick your home region (CRITICAL DECISION)."
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "STEP 6: Choose Home Region (PERMANENT & CRITICAL)"
+      },
+      "quote": {
+        "en": "LOCATION: OCI signup form dropdown | This choice locks you into a region FOREVER. All free-tier A1 instances must be in this region."
+      },
+      "body": {
+        "en": "ACTION: Click the Home Region dropdown and select one\n\nRECOMMENDED (Almost Always Available):\n✅ us-ashburn-1 (Ashburn, Virginia) — BEST CHOICE, A1 almost always available\n✅ us-phoenix-1 (Phoenix, Arizona) — Good alternative, A1 usually available\n✅ us-chicago-1 (Chicago, Illinois) — Third best option\n\nNOT RECOMMENDED (Often Full for Weeks):\n❌ eu-frankfurt-1 (Frankfurt, Germany) — A1 capacity full 60% of the time\n❌ uk-london-1 (London, UK) — A1 capacity full 70% of the time\n\nWHAT HAPPENS IF YOUR REGION FILLS UP:\n• You CANNOT create A1 instances in other regions\n• You must wait for capacity to return (could be weeks)\n• You CANNOT change regions after signup\n\nWHAT THIS MEANS FOR YOU:\n• All your free-tier A1 instances live in this region ONLY\n• If you need an instance in a different region, you'd need a different account\n• European/Asian users: Still pick US region for better availability\n\nCHOOSE BASED ON:\n1. A1 availability (prioritize US regions)\n2. Your actual geography (if you must be remote, pick closest US region)\n3. Network latency (US-East = 6-20ms from US coast, 80-150ms from Europe)\n\nVERIFICATION:\n• Dropdown shows the region code (e.g., 'us-ashburn-1')\n• Some regions may show a warning icon if full\n\nFINAL WARNING: You cannot change this decision. Select carefully."
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci11.png",
+      "stats": [
+        {
+          "value": "us-ashburn-1",
+          "label": {
+            "en": "BEST"
+          },
+          "color": "#10b981"
+        },
+        {
+          "value": "us-phoenix-1",
+          "label": {
+            "en": "GOOD"
+          },
+          "color": "#3b82f6"
+        },
+        {
+          "value": "eu-frankfurt-1",
+          "label": {
+            "en": "RISKY"
+          },
+          "color": "#ef4444"
+        }
+      ],
+      "bridge": {
+        "en": "Region locked in? Now enter your address."
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "STEP 8: Enter Residential Address"
+      },
+      "quote": {
+        "en": "LOCATION: OCI signup form | Your address MUST match your credit card billing address"
+      },
+      "body": {
+        "en": "ACTION: Fill in your address fields\n\nFIELDS TO COMPLETE:\n• Street Address: Your residential street address (not PO box)\n  Example: '123 Main Street' or '456 Oak Avenue, Apt 5'\n• City: Your city/town name\n• State/Province: Your state, province, or region code\n  Example: 'California', 'BC', 'Ontario'\n• ZIP/Postal Code: Your postal code\n  Example: '94102', 'V6B 2R5', 'M5H 2N2'\n• Country: Your country (should auto-fill from earlier)\n\nCRITICAL REQUIREMENT:\nThis address MUST MATCH your credit card's billing address EXACTLY.\n• Same street address\n• Same city\n• Same state/province\n• Same ZIP/postal code\n• Same country\n\nIF MISMATCH:\n• Oracle will reject the card during verification\n• You'll get an error: 'Address does not match card on file'\n• You'll have to restart with a matching address\n\nVERIFICATION:\n• All fields show your entered data\n• No red error messages\n• You proceed to credit card entry\n\nTIP: Have your credit card in front of you when filling this out to ensure exact match."
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci12.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Must Match"
+          },
+          "body": {
+            "en": "Address must match your credit card exactly"
+          }
+        },
+        {
+          "title": {
+            "en": "No PO Box"
+          },
+          "body": {
+            "en": "Use your actual residential address"
+          }
+        },
+        {
+          "title": {
+            "en": "Double-Check"
+          },
+          "body": {
+            "en": "Misspellings cause card rejection"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Address verified? Now add your credit card."
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "STEP 9: Add Credit Card for Verification"
+      },
+      "quote": {
+        "en": "LOCATION: OCI signup form — Credit Card section | $1 temporary hold (refunded in 3-5 days)"
+      },
+      "body": {
+        "en": "ACTION: Fill in your credit card details\n\nFIELDS:\n• Card Number: Full 16-digit number (no spaces)\n  Example: 4111111111111111\n• Card Holder Name: Name on card (must match name from Step 2)\n• Expiration Date: MM/YY format\n  Example: 03/26 (March 2026)\n• CVV/Security Code: 3-4 digit code on back of card\n  Example: 123 or 1234\n• Billing Address: Should auto-fill from Step 8\n  Verify it matches your card\n\nCARD TYPE:\n✅ Real credit cards (Visa, Mastercard, American Express, Discover)\n✅ Real debit cards (often work)\n❌ Prepaid cards (usually rejected)\n❌ Virtual card numbers (usually rejected)\n\nWHAT HAPPENS NEXT:\n• Oracle will charge $1 to verify the card is real\n• This $1 appears as a temporary hold for 3-5 days\n• After 3-5 days, the $1 is automatically refunded\n• You are NOT charged further unless you upgrade to paid tier\n\nCOMMON ERRORS:\n• 'Card declined' — Usually prepaid/virtual cards or wrong details\n• 'Address does not match' — Billing address doesn't match Step 8\n• 'Name does not match' — Cardholder name doesn't match Step 2\n\nVERIFICATION:\n• All fields filled\n• No red error messages\n• Ready to proceed to CAPTCHA\n\nNEXT: Complete CAPTCHA and finish signup"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci15.png",
+      "cards": [
+        {
+          "title": {
+            "en": "$1 Hold"
+          },
+          "body": {
+            "en": "Temporary charge, refunded in 3-5 days"
+          }
+        },
+        {
+          "title": {
+            "en": "Real Card Only"
+          },
+          "body": {
+            "en": "Prepaid cards almost always fail"
+          }
+        },
+        {
+          "title": {
+            "en": "Match Details"
+          },
+          "body": {
+            "en": "Name and address must match card on file"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Card added? Complete the CAPTCHA and finish signup."
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "STEP 10: Complete CAPTCHA & Verify Terms"
+      },
+      "quote": {
+        "en": "LOCATION: OCI signup form (bottom) | Final step before account creation"
+      },
+      "body": {
+        "en": "ACTION: Solve CAPTCHA and agree to terms\n\nCAPTCHA VERIFICATION:\n• You'll see a challenge: 'I'm not a robot' checkbox or image puzzle\n• Robot checkbox: Just click the box, usually auto-verifies\n• Image puzzle: Select matching images (cars, stop signs, street signs, etc.)\n  - Click all images that match the prompt\n  - Click 'Verify' when done\n  - If wrong, you get another puzzle\n• Grid puzzle: Type numbers or letters from a distorted image\n\nTERMS & CONDITIONS:\n• Find the checkbox: 'I agree to the Oracle Cloud terms and conditions'\n• Read them if you want (dense legal text, takes 10+ min)\n• OR just check the box to accept\n• This is binding — you're agreeing to Oracle's terms\n\nFINAL BUTTON:\n• Look for blue button: 'Complete Signup' or 'Finish' or 'Create Account'\n• Click it\n\nWHAT HAPPENS AFTER:\n• Page shows 'Processing...' or 'Creating your account...'\n• You see a loading spinner for 5-15 seconds\n• Then either:\n  A) Success: 'Account created! Check your email' message\n  B) Error: 'Card declined' or 'Verification failed' (restart from Step 9)\n\nAFTER SUCCESS:\n• DO NOT close the browser\n• Oracle may show your tenancy OCID and initial login credentials\n• You'll receive an email titled 'Welcome to Oracle Cloud'\n• That email contains critical information (save it!)\n\nVERIFICATION:\n• Success message appears\n• Email arrives within 5-15 minutes\n• Account is now created and provisioning\n\nNEXT: Sign in to OCI Console"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci18.png",
+      "cards": [
+        {
+          "title": {
+            "en": "CAPTCHA"
+          },
+          "body": {
+            "en": "Prove you're human (robot checkbox or puzzle)"
+          }
+        },
+        {
+          "title": {
+            "en": "Agree Terms"
+          },
+          "body": {
+            "en": "Check the box to accept Oracle's terms"
+          }
+        },
+        {
+          "title": {
+            "en": "Wait 5-15 Min"
+          },
+          "body": {
+            "en": "Account provisioning, check email"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Account created! Now sign in to the console."
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "STEP 11: Sign In to OCI Console"
+      },
+      "quote": {
+        "en": "LOCATION: cloud.oracle.com | You now have an account. Time to log in."
+      },
+      "body": {
+        "en": "ACTION: Sign in with your new account\n\nGO TO CLOUD.ORACLE.COM:\n• Open cloud.oracle.com in your browser\n• You'll see the login page with a blue 'Sign In' button\n• Click 'Sign In'\n\nENTER CLOUD ACCOUNT NAME:\n• Page asks: 'Cloud Account Name'\n• Enter the account name you chose in Step 5\n• Example: If you chose 'claude-free-tier', type that\n• Click 'Next'\n\nENTER CREDENTIALS:\n• Page asks: 'Email Address' or 'Username'\n• Enter the email address from Step 2\n• Password field appears\n• Enter the temporary password from your 'Welcome to Oracle Cloud' email\n  OR the password you just created during signup\n• Click 'Sign In'\n\nFORCE PASSWORD CHANGE (first login):\n• Oracle may ask you to change your password\n• Enter a new strong password (12+ characters, mixed case, numbers)\n• Confirm the new password\n• Click 'Change Password' or 'Continue'\n\nSUCCESS:\n• You're redirected to the OCI Console dashboard\n• You see a home screen with tiles for Compute, Storage, Networking, etc.\n• Top right shows your username\n• Left sidebar shows the navigation menu (hamburger icon)\n\nVERIFICATION:\n• You see the OCI Console home page\n• Top left shows Oracle Cloud logo\n• You can see your tenancy name in top right\n\nNEXT: Navigate to User Settings to add API keys"
+      },
+      "image": "/tutorial/oci-setup-guide/step-10-signin.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Account Name"
+          },
+          "body": {
+            "en": "Use the name from Step 5"
+          }
+        },
+        {
+          "title": {
+            "en": "Temp Password"
+          },
+          "body": {
+            "en": "From welcome email, change on first login"
+          }
+        },
+        {
+          "title": {
+            "en": "Home Page"
+          },
+          "body": {
+            "en": "Shows dashboard after successful login"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Logged in? Navigate to API Keys now."
+      }
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "heading": {
+        "en": "STEP 12-13: Navigate to User Settings → API Keys"
+      },
+      "quote": {
+        "en": "LOCATION: OCI Console (top right) | You're setting up programmatic access via API keys"
+      },
+      "body": {
+        "en": "ACTION: Find your profile menu and open User Settings\n\nLOCATE PROFILE MENU:\n• Top right corner of OCI Console\n• Look for a circular icon or your username\n• This is your Profile menu\n• Click it\n\nPROFILE DROPDOWN:\n• Menu opens showing options:\n  - Your full name\n  - Your email address (grayed out)\n  - 'User Settings' (this is what you want)\n  - 'Tenancy Settings'\n  - 'Sign Out'\n• Click on 'User Settings' or 'My User Settings'\n\nUSER SETTINGS PAGE:\n• You're now on your profile page\n• Left sidebar shows sections:\n  - 'Resources' (expanded by default)\n    ✓ API Keys (THIS IS WHAT YOU WANT)\n    ✓ Tokens\n    ✓ Linked Accounts\n  - 'Auth Tokens'\n  - 'Customer Secret Keys'\n  - And other account settings\n• Main area shows profile information\n\nFIND API KEYS SECTION:\n• Look at the left sidebar under 'Resources'\n• You should see 'API Keys' as a clickable option\n• If you don't see it, scroll down the sidebar\n• Click on 'API Keys'\n\nAPI KEYS PAGE:\n• Main heading: 'API Keys'\n• Top right: Blue button 'Add API Key' (this is what you'll use next)\n• Below: Empty table with columns:\n  - Key ID\n  - Fingerprint\n  - Created\n  - (empty for new accounts)\n\nVERIFICATION:\n• You see the 'Add API Key' button\n• The page title is 'API Keys'\n• You're in User Settings\n\nNEXT: Generate your API key pair on your local machine"
+      },
+      "image": "/tutorial/oci-setup-guide/step-11-api-keys.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Profile Menu"
+          },
+          "body": {
+            "en": "Top right corner, circular icon or name"
+          }
+        },
+        {
+          "title": {
+            "en": "User Settings"
+          },
+          "body": {
+            "en": "Choose from profile dropdown menu"
+          }
+        },
+        {
+          "title": {
+            "en": "API Keys"
+          },
+          "body": {
+            "en": "Under 'Resources' in left sidebar"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Found API Keys page? Now generate your key pair locally."
+      }
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "heading": {
+        "en": "STEP 14: Generate API Key Pair (LOCAL MACHINE)"
+      },
+      "quote": {
+        "en": "LOCATION: Your local computer terminal | Private key stays local; only public key goes to Oracle"
+      },
+      "body": {
+        "en": "ACTION: Run commands on your local machine to create an RSA key pair\n\nWHY YOUR LOCAL MACHINE:\n• Your private key (the secret) NEVER leaves your machine\n• Only the public key (the lock) goes to Oracle\n• This is asymmetric encryption security\n\nRUN THESE COMMANDS:\nOpen your terminal and execute:\n\nmkdir -p ~/.oci\nopenssl genrsa -out ~/.oci/oci_api_key.pem 2048\nchmod 600 ~/.oci/oci_api_key.pem\nopenssl rsa -pubout -in ~/.oci/oci_api_key.pem -out ~/.oci/oci_api_key_public.pem\n\nCOMMAND BREAKDOWN:\n1. mkdir -p ~/.oci\n   → Creates ~/.oci directory (if it doesn't exist)\n   → -p flag means 'don't error if it exists'\n\n2. openssl genrsa -out ~/.oci/oci_api_key.pem 2048\n   → Generates a 2048-bit RSA private key\n   → Saves to ~/.oci/oci_api_key.pem (the PRIVATE key, keep secret!)\n   → Takes 5-10 seconds\n\n3. chmod 600 ~/.oci/oci_api_key.pem\n   → Sets permissions to 600 (read/write for owner only)\n   → Prevents others on your system from reading your private key\n\n4. openssl rsa -pubout -in ~/.oci/oci_api_key.pem -out ~/.oci/oci_api_key_public.pem\n   → Extracts the public key from the private key\n   → Saves public key to ~/.oci/oci_api_key_public.pem\n   → This is what you'll upload to Oracle\n\nWHAT YOU GET:\n• ~/.oci/oci_api_key.pem (PRIVATE KEY — keep this secret!)\n• ~/.oci/oci_api_key_public.pem (PUBLIC KEY — safe to share with Oracle)\n\nVERIFICATION:\n• No errors in terminal\n• Commands complete without warnings\n• Both key files are created\n\nNEXT: View your public key to prepare for upload"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-girl-terminal.webp",
+      "cards": [
+        {
+          "title": {
+            "en": "Private Key"
+          },
+          "body": {
+            "en": "oci_api_key.pem — keep secret, never share"
+          }
+        },
+        {
+          "title": {
+            "en": "Public Key"
+          },
+          "body": {
+            "en": "oci_api_key_public.pem — safe to upload to Oracle"
+          }
+        },
+        {
+          "title": {
+            "en": "Permissions"
+          },
+          "body": {
+            "en": "chmod 600 locks private key to owner only"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Keys generated? Now view your public key."
+      }
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "heading": {
+        "en": "STEP 15: Display Your Public Key"
+      },
+      "quote": {
+        "en": "LOCATION: Your local terminal | Copy this entire output to paste into OCI Console"
+      },
+      "body": {
+        "en": "ACTION: Display your public key so you can copy it\n\nRUN THIS COMMAND:\n\ncat ~/.oci/oci_api_key_public.pem\n\nOUTPUT YOU'LL SEE:\n\n-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBIjANBgkqhkiG9w0B...\n[many lines of random-looking base64 characters]\n[20-30 lines total]\n...\n-----END PUBLIC KEY-----\n\nWHAT TO COPY:\n• Entire output including:\n  ✓ -----BEGIN PUBLIC KEY-----\n  ✓ All the base64 lines in the middle\n  ✓ -----END PUBLIC KEY-----\n• DO NOT copy just the middle part\n• DO NOT copy just the BEGIN/END lines\n• Must be the COMPLETE output\n\nHOW TO COPY:\n• Mac: Triple-click to select all, then Cmd+C\n• Linux: Triple-click to select all, then Ctrl+C\n• Windows: Right-click, select 'Mark', drag to select all, then press Enter\n• Or: Pipe to clipboard:\n  pbpaste < ~/.oci/oci_api_key_public.pem  (Mac)\n  xclip -i ~/.oci/oci_api_key_public.pem  (Linux)\n\nVERIFICATION:\n• You see 'BEGIN PUBLIC KEY' and 'END PUBLIC KEY' lines\n• Middle section is solid block of characters\n• No errors in output\n\nSTORE IN CLIPBOARD:\n• You now have the public key copied to clipboard\n• Keep your terminal open or remember the output\n• You'll paste this into OCI Console in the next step\n\nNEXT: Go to OCI Console and paste this public key"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-girl-terminal.webp",
+      "cards": [
+        {
+          "title": {
+            "en": "BEGIN/END"
+          },
+          "body": {
+            "en": "Must include both lines in copy"
+          }
+        },
+        {
+          "title": {
+            "en": "All Lines"
+          },
+          "body": {
+            "en": "Copy entire output, not just middle part"
+          }
+        },
+        {
+          "title": {
+            "en": "To Clipboard"
+          },
+          "body": {
+            "en": "Triple-click to select, Cmd/Ctrl+C to copy"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Public key copied? Go to OCI Console to upload it."
+      }
+    },
+    {
+      "id": 14,
+      "type": "content",
+      "heading": {
+        "en": "STEP 16: Upload Public Key to OCI"
+      },
+      "quote": {
+        "en": "LOCATION: OCI Console → User Settings → API Keys | Paste your public key here"
+      },
+      "body": {
+        "en": "ACTION: Upload your public key to OCI Console\n\nCLICK THE BUTTON:\n• On the API Keys page, find the blue 'Add API Key' button (top right)\n• Click it\n\nADD API KEY DIALOG:\n• A modal popup appears titled 'Add API Key'\n• You see two radio button options:\n  ○ 'Generate API Key Pair' (DO NOT SELECT)\n  ◉ 'Paste a public key' (SELECT THIS ONE)\n• Make sure 'Paste a public key' is selected (filled circle ●)\n\nPASTE YOUR KEY:\n• Below the selected option, you'll see a large text area\n• Placeholder text: 'Paste your public key here'\n• Click in the text area\n• Paste your public key (Cmd+V or Ctrl+V)\n• The entire key should fill the text area (lots of base64 characters)\n\nVERIFY PASTED KEY:\n• Text starts with: -----BEGIN PUBLIC KEY-----\n• Text ends with: -----END PUBLIC KEY-----\n• Middle is solid base64 characters (no gaps)\n• No error messages\n\nCLICK ADD:\n• Find the blue 'Add' button (bottom right of dialog)\n• Click it\n• Page may show 'Adding...' or brief loading spinner\n• Dialog closes\n\nSUCCESS:\n• You're back on API Keys page\n• Your key now appears in the table with:\n  - Key ID: Long string like 'ocid1.key.oc1...[long string]'\n  - Fingerprint: Format like 'AA:BB:CC:DD:EE:FF:...'\n  - Created: Today's date\n\nVERIFICATION:\n• Key appears in the API Keys table\n• No error message\n• Configuration preview popup appears (see next step)\n\nNEXT: Save your configuration file preview"
+      },
+      "image": "/tutorial/oci-setup-guide/step-14-add-api-key.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Select Option"
+          },
+          "body": {
+            "en": "Choose 'Paste a public key', NOT 'Generate'"
+          }
+        },
+        {
+          "title": {
+            "en": "Full Key"
+          },
+          "body": {
+            "en": "Include BEGIN/END lines and all base64 text"
+          }
+        },
+        {
+          "title": {
+            "en": "Success"
+          },
+          "body": {
+            "en": "Key appears in table with Fingerprint"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Key uploaded? Now save your configuration preview."
+      }
+    },
+    {
+      "id": 15,
+      "type": "content",
+      "heading": {
+        "en": "STEP 17: Save Configuration File Preview"
+      },
+      "quote": {
+        "en": "LOCATION: OCI Console popup | CRITICAL: This preview only shows ONCE. Copy before closing."
+      },
+      "body": {
+        "en": "ACTION: Copy and save your configuration preview\n\nWHAT APPEARS:\n• After uploading your key, a popup titled 'Configuration File Preview' appears\n• White box with blue title and text:\n  'Copy the following to your ~/.oci/config file'\n• Large gray text box containing:\n  [DEFAULT]\n  user=ocid1.user.oc1...[your actual user OCID]\n  fingerprint=AA:BB:CC:DD:...[your actual fingerprint]\n  key_file=~/.oci/oci_api_key.pem\n  tenancy=ocid1.tenancy.oc1...[your actual tenancy OCID]\n  region=us-ashburn-1\n\nCRITICAL WARNING:\n• This popup appears ONLY ONCE\n• If you close it without copying, the information is GONE\n• You cannot get it back without deleting the key and creating a new one\n• So: DO NOT close this popup until you've copied the configuration\n\nCOPY THE CONFIGURATION:\n• Option A (Easiest): Click blue 'Copy' button → Copies all text to clipboard\n• Option B (Manual): Triple-click in the text box to select all, then Cmd/Ctrl+C\n\nPASTE INTO TEXT EDITOR:\n• Open a text editor (Notepad, VS Code, Vim, TextEdit, etc.) on your local machine\n• Create a new file named 'oci-config-temp.txt'\n• Paste the configuration (Cmd+V or Ctrl+V)\n• You should see:\n  [DEFAULT]\n  user=ocid1.user.oc1...\n  fingerprint=AA:BB:CC:...\n  key_file=~/.oci/oci_api_key.pem\n  tenancy=ocid1.tenancy.oc1...\n  region=us-ashburn-1\n• Save the file to your Desktop or Documents\n\nWHAT TO SAVE:\n• user=... (your user OCID)\n• fingerprint=... (for your API key)\n• key_file=~/.oci/oci_api_key.pem (always this)\n• tenancy=... (your tenancy OCID)\n• region=... (your home region from Step 6)\n\nVERIFICATION:\n• Configuration is in clipboard\n• File is saved locally\n• You have a backup copy\n\nCLOSE THE POPUP:\n• Click 'Close' button\n• Popup disappears\n• You're back on API Keys page\n• You're done with OCI Console for now\n\nNEXT: Install OCI CLI on your local machine"
+      },
+      "image": "/tutorial/oci-setup-guide/step-15-config-preview.png",
+      "cards": [
+        {
+          "title": {
+            "en": "ONLY ONCE"
+          },
+          "body": {
+            "en": "This preview never shows again if closed"
+          }
+        },
+        {
+          "title": {
+            "en": "Copy Before"
+          },
+          "body": {
+            "en": "Closing the popup - copy configuration first"
+          }
+        },
+        {
+          "title": {
+            "en": "Save Backup"
+          },
+          "body": {
+            "en": "Save to text file in case you lose clipboard"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Configuration saved? Now install OCI CLI."
+      }
+    },
+    {
+      "id": 16,
+      "type": "content",
+      "heading": {
+        "en": "STEP 18: Install OCI Command-Line Interface (CLI)"
+      },
+      "quote": {
+        "en": "LOCATION: Your local machine terminal | Download and install the OCI CLI tool"
+      },
+      "body": {
+        "en": "ACTION: Install OCI CLI using the official installer\n\nRUN THIS COMMAND:\n\nbash -c \"$(curl -L https://raw.githubusercontent.com/oracle/oci-cli/master/scripts/install/install.sh)\"\n\nWHAT THIS DOES:\n• Downloads OCI CLI installer script from Oracle's GitHub\n• Runs the installer automatically\n• Takes 2-5 minutes to download and install\n• You may see progress messages and installation steps\n\nDURING INSTALLATION:\n• You may see prompts like 'Where should I install OCI CLI?'\n  → Press Enter to accept default location\n• You may see 'Do you want to add CLI to PATH?'\n  → Type 'Y' and press Enter\n• The installer creates directories and downloads Python dependencies\n• At the end, you'll see 'Installation complete!' or 'OCI CLI installed successfully!'\n\nIF INSTALLATION FAILS:\n• Check your internet connection\n• Make sure you have 500 MB free disk space\n• Try again with: python3 -m pip install oci-cli (alternative method)\n\nVERIFY INSTALLATION:\nAfter installation completes, run these commands to confirm:\n\nwhich oci\n(should show: /usr/local/bin/oci or similar path)\n\noci --version\n(should show: Oracle Cloud Infrastructure CLI, version X.Y.Z)\n\nSUCCESS:\n• Both commands show output without errors\n• OCI CLI is installed and ready to use\n\nNEXT: Create your OCI config file"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-girl-cli.webp",
+      "cards": [
+        {
+          "title": {
+            "en": "2-5 Minutes"
+          },
+          "body": {
+            "en": "Installation takes a few minutes"
+          }
+        },
+        {
+          "title": {
+            "en": "Press Enter"
+          },
+          "body": {
+            "en": "Accept defaults for all prompts"
+          }
+        },
+        {
+          "title": {
+            "en": "Verify"
+          },
+          "body": {
+            "en": "Test with 'oci --version'"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "CLI installed? Now create your config file."
+      },
+      "optional": true
+    },
+    {
+      "id": 17,
+      "type": "content",
+      "heading": {
+        "en": "STEP 19: Create ~/.oci/config File"
+      },
+      "quote": {
+        "en": "LOCATION: Your local machine | Create the configuration file that OCI CLI reads"
+      },
+      "body": {
+        "en": "ACTION: Create ~/.oci/config file with your credentials\n\nOPEN TEXT EDITOR:\n• Open your text editor (VS Code, Vim, Nano, Notepad, etc.)\n• Create a new file\n• DO NOT copy-paste yet; we'll use the backup you saved earlier\n\nCOPY YOUR CONFIGURATION:\n• Open the 'oci-config-temp.txt' file you saved in Step 17\n• Copy all the content (Cmd+A to select all, Cmd+C to copy)\n• Paste into your new file in the editor\n\nCONTENT SHOULD LOOK LIKE:\n\n[DEFAULT]\nuser=ocid1.user.oc1...[your actual user OCID]\nfingerprint=AA:BB:CC:DD:...[your actual fingerprint]\nkey_file=~/.oci/oci_api_key.pem\ntenancy=ocid1.tenancy.oc1...[your actual tenancy OCID]\nregion=us-ashburn-1\n\nVERIFY EACH LINE:\n• [DEFAULT] section header (required, exactly this name)\n• user=ocid1.user.oc1... (starts with ocid1.user, unique to your account)\n• fingerprint=AA:BB:CC:... (format: hex digits and colons)\n• key_file=~/.oci/oci_api_key.pem (exactly this path)\n• tenancy=ocid1.tenancy.oc1... (starts with ocid1.tenancy, unique to your account)\n• region=us-ashburn-1 (or whatever region you chose in Step 6)\n\nSAVE THE FILE:\n• Save as: ~/.oci/config (no .txt extension)\n• Location: In your home directory under .oci folder\n• Make sure the path is correct: /Users/yourname/.oci/config (Mac) or /home/yourname/.oci/config (Linux)\n\nSET PERMISSIONS:\nAfter saving, set restricted permissions so only you can read it:\n\nchmod 600 ~/.oci/config\n\nVERIFICATION:\n• File exists at ~/.oci/config\n• File contains all 5 lines (with your actual values)\n• No error messages when running chmod\n• File has 600 permissions (read/write for owner only)\n\nNEXT: Test your OCI CLI connection"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-girl-editor.webp",
+      "cards": [
+        {
+          "title": {
+            "en": "No .txt"
+          },
+          "body": {
+            "en": "Save as 'config', not 'config.txt'"
+          }
+        },
+        {
+          "title": {
+            "en": "Exact Values"
+          },
+          "body": {
+            "en": "Paste your actual OCIDs and fingerprint"
+          }
+        },
+        {
+          "title": {
+            "en": "chmod 600"
+          },
+          "body": {
+            "en": "Restrict permissions to owner only"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Config file created? Now test your CLI."
+      },
+      "optional": true
+    },
+    {
+      "id": 18,
+      "type": "content",
+      "heading": {
+        "en": "STEP 20: Test OCI CLI Connection"
+      },
+      "quote": {
+        "en": "LOCATION: Your local terminal | Verify CLI can authenticate to OCI"
+      },
+      "body": {
+        "en": "ACTION: Run a test command to verify your setup works\n\nRUN THIS COMMAND:\n\noci iam user get --user-id <your-user-ocid>\n\nWHERE TO GET YOUR USER OCID:\n• From your 'oci-config-temp.txt' file\n• Look for the line: user=ocid1.user.oc1...\n• Copy everything after 'user=' (the entire ocid1.user.oc1... string)\n• Paste it into the command\n\nEXAMPLE:\n\noci iam user get --user-id ocid1.user.oc1..aaaa...abcdefgh\n\nWAIT FOR RESPONSE:\n• Command takes 2-5 seconds to execute\n• It contacts OCI servers to verify your credentials\n\nSUCCESS RESPONSE:\nIf everything is set up correctly, you'll see JSON output like:\n\n{\n  \"data\": {\n    \"id\": \"ocid1.user.oc1..aaaa...abcdefgh\",\n    \"name\": \"yourname@example.com\",\n    \"email\": \"yourname@example.com\",\n    \"compartment_id\": \"ocid1.tenancy.oc1..aaaa...\",\n    \"lifecycle_state\": \"ACTIVE\",\n    \"time_created\": \"2026-04-29T...\",\n    \"freeform_tags\": {},\n    \"defined_tags\": {}\n  },\n  \"etag\": \"...\"\n}\n\nERROR RESPONSES (and fixes):\n\n1. 'ServiceError: Authorization failed: Invalid API key'\n   → Fingerprint doesn't match\n   → Solution: Verify fingerprint in ~/.oci/config matches OCI Console\n\n2. 'ServiceError: Invalid private key in config'\n   → Private key file not found or wrong path\n   → Solution: Check ~/.oci/oci_api_key.pem exists with chmod 600\n\n3. 'ServiceError: User OCID not found'\n   → User OCID doesn't exist or is wrong\n   → Solution: Copy exact user OCID from your config file\n\n4. 'ConnectionError' or 'timeout'\n   → Internet connection issue\n   → Solution: Check internet, firewall, try again\n\nVERIFICATION:\n• Command returns JSON with your user information\n• No error messages\n• Output shows your actual email and name\n\nSUCCESS MEANS:\n• Your API key is correct\n• Your config file is correct\n• Your OCI credentials are working\n• You can now use OCI CLI to manage infrastructure\n\nNEXT: Create a Virtual Cloud Network (VCN)"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-girl-cli.webp",
+      "cards": [
+        {
+          "title": {
+            "en": "Copy User OCID"
+          },
+          "body": {
+            "en": "From config file user= line"
+          }
+        },
+        {
+          "title": {
+            "en": "JSON Response"
+          },
+          "body": {
+            "en": "Success shows your user data"
+          }
+        },
+        {
+          "title": {
+            "en": "If Error"
+          },
+          "body": {
+            "en": "Check fingerprint, key path, credentials"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "CLI working? Now create your VCN."
+      },
+      "optional": true
+    },
+    {
+      "id": 19,
+      "type": "content",
+      "heading": {
+        "en": "STEP 22: Create VCN with Wizard (Start)"
+      },
+      "quote": {
+        "en": "LOCATION: OCI Console → Networking | Start the VCN creation wizard"
+      },
+      "body": {
+        "en": "ACTION: Access the VCN creation wizard\n\nNAVIGATE TO VCN:\n• Go to cloud.oracle.com (should still be logged in)\n• If not logged in, log in with your credentials from Step 11\n• Click hamburger menu (top left, three horizontal lines)\n• Search bar appears at the top\n• Type: 'Virtual Cloud Network'\n• Click on 'Virtual Cloud Networks' under Networking section\n\nVCN PAGE:\n• You're now on the Virtual Cloud Networks page\n• Shows a list of VCNs (empty for new accounts)\n• Top left: Blue button 'Start VCN Wizard'\n• Click it\n\nWIZARD DIALOG:\n• Title: 'Create Virtual Cloud Network'\n• Several options appear:\n  - 'Create VCN with Internet Connectivity' (SELECT THIS)\n  - 'Create VCN without Internet' (don't select)\n  - 'Create VCN using Advanced Options' (don't select)\n• Select 'Create VCN with Internet Connectivity'\n• Click 'Start VCN Wizard' button\n\nFIRST SCREEN OF WIZARD:\n• Heading: 'Create a Virtual Cloud Network with Internet Connectivity'\n• Multiple input fields appear (see next step)\n\nVERIFICATION:\n• You're in the VCN Wizard\n• You see input fields for VCN Name, CIDR Block, etc.\n\nNEXT: Configure the VCN settings"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci32.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Start Wizard"
+          },
+          "body": {
+            "en": "Blue button on VCN list page"
+          }
+        },
+        {
+          "title": {
+            "en": "Select Option"
+          },
+          "body": {
+            "en": "Choose 'Create with Internet Connectivity'"
+          }
+        },
+        {
+          "title": {
+            "en": "Proceed"
+          },
+          "body": {
+            "en": "Wizard opens configuration form"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Wizard started? Now configure VCN settings."
+      },
+      "optional": true
+    },
+    {
+      "id": 20,
+      "type": "content",
+      "heading": {
+        "en": "STEP 24: Configure VCN Settings"
+      },
+      "quote": {
+        "en": "LOCATION: VCN Wizard dialog | Fill in network configuration details"
+      },
+      "body": {
+        "en": "ACTION: Fill in VCN configuration fields\n\nFIELD 1: VCN NAME\n• Label: 'VCN Name' or 'Virtual Cloud Network Name'\n• Current value: Empty\n• Type: 'a1-free-vcn' or 'my-vcn' or any name you prefer\n• Rules: lowercase letters, numbers, hyphens only\n• Tip: Use descriptive name so you remember what it's for\n• Verify: Name appears as you type\n\nFIELD 2: VCN CIDR BLOCK\n• Label: 'VCN CIDR Block' or 'CIDR Block'\n• Default value: '10.0.0.0/16' (pre-filled)\n• ✅ DO NOT CHANGE THIS\n• This is the private IP range for your network\n• 10.0.0.0/16 gives you 65,536 private IP addresses\n• Verify: Shows '10.0.0.0/16'\n\nFIELD 3: PUBLIC SUBNET CIDR BLOCK\n• Label: 'Public Subnet CIDR Block'\n• Default value: '10.0.1.0/24' (pre-filled)\n• ✅ DO NOT CHANGE THIS\n• This is where your instance will get a private IP (10.0.1.x)\n• Verify: Shows '10.0.1.0/24'\n\nFIELD 4: PRIVATE SUBNET CIDR BLOCK\n• Label: 'Private Subnet CIDR Block'\n• Default value: '10.0.2.0/24' (pre-filled)\n• ✅ Optional for this guide, can leave as-is\n• You won't use this for your A1 instance\n• Verify: Shows '10.0.2.0/24' (or you can change it, doesn't matter)\n\nCHECKBOXES:\n• ☑ 'Create Internet Gateway' (MUST BE CHECKED)\n  → This allows your instance to connect to the internet\n  → Should be checked by default (blue checkmark)\n• ☑ 'Create Service Gateway' (optional, can be checked or unchecked)\n  → This allows access to Oracle Cloud Services\n  → Not needed for basic setup, safe to leave unchecked\n• ☑ 'Create NAT Gateway' (leave UNCHECKED)\n  → Creates a Network Address Translation gateway\n  → Not needed for free tier, would add cost if checked\n\nRIGHT PANEL - SUMMARY:\n• Shows what will be created:\n  - '1 Virtual Cloud Network'\n  - '2 Subnets' (public and private)\n  - '1 Internet Gateway'\n  - 'Route tables for both subnets'\n  - 'Security lists with rules for both subnets'\n\nVERIFICATION:\n• VCN Name is filled in\n• CIDR blocks show defaults (10.0.0.0/16, 10.0.1.0/24, 10.0.2.0/24)\n• 'Create Internet Gateway' is checked\n• Summary shows on right side\n• No red error messages\n\nBUTTONS AT BOTTOM:\n• Left: 'Previous' (grayed out on first screen)\n• Right: 'Next' button (blue, ready to click)\n\nNEXT: Review and create the VCN"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci13.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Name"
+          },
+          "body": {
+            "en": "Your choice, e.g., 'a1-free-vcn'"
+          }
+        },
+        {
+          "title": {
+            "en": "CIDR Blocks"
+          },
+          "body": {
+            "en": "Don't change defaults (10.0.0.0/16)"
+          }
+        },
+        {
+          "title": {
+            "en": "Internet GW"
+          },
+          "body": {
+            "en": "MUST be checked for internet access"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "VCN configured? Review and create it."
+      },
+      "optional": true
+    },
+    {
+      "id": 21,
+      "type": "content",
+      "heading": {
+        "en": "STEP 25: Review & Create VCN"
+      },
+      "quote": {
+        "en": "LOCATION: VCN Wizard — Final review screen"
+      },
+      "body": {
+        "en": "ACTION: Review settings and create the VCN\n\nREVIEW SCREEN:\n• Page shows a summary of what will be created\n• Left side: Your configuration\n• Right side: What will be created\n\nVERIFY THE SETTINGS:\n• VCN Name: Shows your name from Step 24\n• VCN CIDR: Shows 10.0.0.0/16\n• Public Subnet: Shows 10.0.1.0/24\n• Internet Gateway: Shows as enabled\n• Route Tables: Shows as will be created\n• Security Lists: Shows as will be created\n\nCLICK CREATE:\n• Find the blue 'Create' button (bottom right)\n• Click it\n• Page shows 'Creating Virtual Cloud Network...'\n• Loading spinner appears\n• Takes 20-40 seconds to complete\n\nSUCCESS:\n• Page redirects to 'Virtual Cloud Network Details' page\n• Shows your new VCN name in the title\n• Green checkmark appears next to VCN name\n• Status shows 'Available'\n• Subnets appear in a list below with green checkmarks\n• Internet Gateway shows as 'Available'\n\nWHAT WAS CREATED:\n✅ 1 Virtual Cloud Network (VCN)\n✅ 1 Public Subnet (10.0.1.0/24)\n✅ 1 Private Subnet (10.0.2.0/24) — optional, you won't use this\n✅ 1 Internet Gateway — connects VCN to the internet\n✅ 2 Route Tables — tells traffic where to go\n✅ 2 Security Lists — firewall rules (SSH port 22 allowed by default)\n\nVERIFICATION:\n• VCN shows 'Available' status\n• All subnets show green checkmarks\n• Internet Gateway shows 'Available'\n• No error messages\n\nNEXT: Launch your OCI instance"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci16.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Creation Time"
+          },
+          "body": {
+            "en": "20-40 seconds to complete"
+          }
+        },
+        {
+          "title": {
+            "en": "Green Checks"
+          },
+          "body": {
+            "en": "All components show 'Available'"
+          }
+        },
+        {
+          "title": {
+            "en": "Next Step"
+          },
+          "body": {
+            "en": "Launch Compute instance"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "VCN created! Now launch your A1 instance."
+      },
+      "optional": true
+    },
+    {
+      "id": 22,
+      "type": "content",
+      "heading": {
+        "en": "STEP 27-29: Launch Instance — Basics (Name & Image)"
+      },
+      "quote": {
+        "en": "LOCATION: OCI Console → Compute → Instances | Create your A1 ARM instance"
+      },
+      "body": {
+        "en": "ACTION: Navigate to Instances and start launch process\n\nNAVIGATE TO INSTANCES:\n• Go to cloud.oracle.com (should be logged in)\n• Click hamburger menu (top left)\n• Type 'Instances' in search bar\n• Click 'Instances' under Compute section\n• You're now on the Instances page (should be empty for new account)\n\nCLICK CREATE INSTANCE:\n• Top left: Blue button 'Create Instance'\n• Click it\n• Instance launch form loads\n\nINSTANCE NAME:\n• Field: 'Instance Name'\n• Type: 'agentic-a1' or 'my-a1' or any name\n• Rules: lowercase, hyphens, no spaces\n• This is the hostname of your instance\n• Verify: Name appears as you type\n\nIMAGE SECTION:\n• Shows 'Oracle Linux' or similar image\n• Button: 'Change Image' (optional)\n• If you prefer Ubuntu instead of Oracle Linux, click 'Change Image'\n  → Search for 'Ubuntu'\n  → Select latest Ubuntu image\n  → Click 'Select'\n• For this guide, Oracle Linux is fine (default)\n• Verify: Image shows a valid operating system\n\nVERIFICATION:\n• Instance Name is filled in\n• Image is selected (Oracle Linux or Ubuntu)\n• Both fields show valid entries\n\nNEXT: Select the A1 Flex shape"
+      },
+      "image": "/tutorial/oci-setup-guide/step-22-create-instance.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Name"
+          },
+          "body": {
+            "en": "e.g., 'agentic-a1'"
+          }
+        },
+        {
+          "title": {
+            "en": "Image"
+          },
+          "body": {
+            "en": "Oracle Linux or Ubuntu, both work"
+          }
+        },
+        {
+          "title": {
+            "en": "Next"
+          },
+          "body": {
+            "en": "Select the A1 Flex shape"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Basics configured? Now select A1 Flex shape."
+      },
+      "optional": true
+    },
+    {
+      "id": 23,
+      "type": "content",
+      "heading": {
+        "en": "STEP 31: Select A1 Flex Shape (CRITICAL)"
+      },
+      "quote": {
+        "en": "LOCATION: Instance launch form — Shape section | This determines your CPU and memory (must be A1 Flex for free tier)"
+      },
+      "body": {
+        "en": "ACTION: Select the VM.Standard.A1.Flex shape\n\nLOCATE SHAPE SECTION:\n• Scroll down the launch form\n• Find 'Shape' section with heading 'Compute Shape' or 'Shape'\n• Shows 'Flexible' or similar as current selection\n• Button: 'Change Shape' (blue link or button)\n\nCLICK CHANGE SHAPE:\n• Dialog opens showing shape options\n• Many shapes are listed: E2, E3, E4, VM.Standard.B, etc.\n\nFIND A1 FLEX SHAPE:\n• Search box at top: Search for 'A1'\n• Type: 'A1'\n• Results filter to show A1 shapes\n• Look for: 'VM.Standard.A1.Flex'\n• This shape should have a green label: 'Always Free'\n\nSELECT A1 FLEX:\n• Click on 'VM.Standard.A1.Flex' row\n• Shape is highlighted/selected\n• Button appears: 'Select Shape' or 'Confirm' (blue)\n• Click it\n\nVERIFICATION:\n• Shape section now shows 'VM.Standard.A1.Flex'\n• Shape has green 'Always Free' label\n• No error messages\n\nCRITICAL WARNING:\n• If you accidentally select a different shape (like E2.1.Micro), you'll be charged\n• Verify the shape is exactly 'VM.Standard.A1.Flex' with 'Always Free' label\n• If wrong, click 'Change Shape' again and select the correct one\n\nNEXT: Configure OCPUs and memory"
+      },
+      "image": "/tutorial/oci-setup-guide/step-23-shape-arm.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Search 'A1'"
+          },
+          "body": {
+            "en": "Filter shapes to find A1 Flex"
+          }
+        },
+        {
+          "title": {
+            "en": "Always Free"
+          },
+          "body": {
+            "en": "Green label shows it's free tier eligible"
+          }
+        },
+        {
+          "title": {
+            "en": "Confirm"
+          },
+          "body": {
+            "en": "Click Select after choosing A1 Flex"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "A1 Flex selected? Now configure CPUs and memory."
+      },
+      "optional": true
+    },
+    {
+      "id": 24,
+      "type": "content",
+      "heading": {
+        "en": "STEP 32: Configure A1 Flex Resources (OCPUs & Memory)"
+      },
+      "quote": {
+        "en": "LOCATION: Instance launch form — Shape Config section | Set to maximum free tier: 4 OCPUs, 24 GB RAM"
+      },
+      "body": {
+        "en": "ACTION: Configure CPU cores and memory for your instance\n\nSHAPE CONFIG SECTION:\n• After selecting A1.Flex, new fields appear\n• Heading: 'Shape Configuration' or 'Flexible Shape Configuration'\n\nFIELD 1: NUMBER OF OCPUs\n• Label: 'Number of OCPUs' or 'OCPUs'\n• Current value: 1 (default minimum)\n• Maximum free tier: 4\n• How to change:\n  Option A: Click in field and type '4'\n  Option B: Use slider/spinner controls to increase to 4\n  Option C: Click 'Max' button if available\n• Verify: Field shows '4'\n\nFIELD 2: MEMORY (GB)\n• Label: 'Memory (GB)' or 'Memory'\n• Current value: 1 or similar (default minimum)\n• Maximum free tier: 24\n• How to change:\n  Option A: Click in field and type '24'\n  Option B: Use slider/spinner controls to increase to 24\n  Option C: Auto-calculates based on OCPUs (if you set 4 OCPUs, memory may auto-set to 24)\n• Verify: Field shows '24'\n\nOTHER FIELDS (DO NOT CHANGE):\n• 'Network Bandwidth (Gbps)': Shows something like '4' or '16'\n  → Auto-calculates based on OCPUs and memory\n  → DO NOT change this\n• 'Disk Utilization (%)': Shows a percentage\n  → DO NOT change this\n  → Auto-calculated\n\nWARNING:\n• If you set OCPUs > 4 or Memory > 24 GB, you'll be charged\n• Free tier is STRICTLY 4 OCPUs max and 24 GB memory max\n• Always verify: '4 OCPUs' and '24 GB' before proceeding\n\nVERIFICATION:\n• Number of OCPUs: 4\n• Memory (GB): 24\n• Both fields show maximum free tier values\n• No error messages\n\nNEXT: Configure networking and SSH key"
+      },
+      "image": "/tutorial/oci-setup-guide/step-24-arm-sliders.png",
+      "stats": [
+        {
+          "value": "4",
+          "label": {
+            "en": "OCPUs (ARM cores)"
+          },
+          "color": "#10b981"
+        },
+        {
+          "value": "24 GB",
+          "label": {
+            "en": "Memory (RAM)"
+          },
+          "color": "#3b82f6"
+        },
+        {
+          "value": "$0",
+          "label": {
+            "en": "Cost (free tier)"
+          },
+          "color": "#f59e0b"
+        }
+      ],
+      "bridge": {
+        "en": "Resources configured? Now set up networking."
+      },
+      "optional": true
+    },
+    {
+      "id": 25,
+      "type": "content",
+      "heading": {
+        "en": "STEP 33: Configure Networking & Add SSH Key"
+      },
+      "quote": {
+        "en": "LOCATION: Instance launch form — Networking & SSH Key sections"
+      },
+      "body": {
+        "en": "ACTION: Configure network and add your SSH public key\n\nNETWORKING SECTION:\n\nField 1: Virtual Cloud Network\n• Label: 'Virtual Cloud Network' or 'VCN'\n• Shows dropdown with available VCNs\n• Select: Your VCN name from Step 24 (e.g., 'a1-free-vcn')\n• Verify: Your VCN name appears in the field\n\nField 2: Subnet\n• Label: 'Subnet' or 'Available Subnets'\n• Shows dropdown with available subnets\n• Select: The PUBLIC subnet (labeled with 'Public Subnet' or showing CIDR 10.0.1.0/24)\n• DO NOT select the private subnet (10.0.2.0/24)\n• Verify: Public subnet is selected\n\nField 3: Assign Public IPv4 Address\n• Label: 'Assign a public IPv4 address' or similar\n• Toggle switch: Must be ON (blue/checked)\n• This gives your instance a public IP you can SSH into\n• CRITICAL: If this is OFF, you cannot connect to your instance from the internet\n• Verify: Toggle is blue/checked/ON\n\nSSH KEY SECTION:\n\nHeading: 'Add SSH Keys' or 'SSH Keys'\n\nOption Selection:\n• Radio button 1: 'Generate a new key pair' (DO NOT SELECT)\n• Radio button 2: 'Paste SSH Keys' (SELECT THIS)\n• Radio button 3: 'Upload SSH key files' (optional, don't use)\n• Select 'Paste SSH Keys'\n\nPaste Your SSH Public Key:\n• Large text area appears with placeholder 'Paste your SSH key here'\n• Go to your local machine terminal\n• Run: cat ~/.ssh/id_rsa.pub\n• Copy the entire output (starts with 'ssh-rsa' and ends with your email/name)\n• Paste into the text area (Cmd+V or Ctrl+V)\n• The key should fill the text area completely\n\nVERIFY SSH KEY:\n• Text starts with: 'ssh-rsa'\n• Text ends with: Your email or username (e.g., 'user@computer')\n• No line breaks in the middle (should be one long line or multiple lines but all from one key)\n• No error messages\n\nCRITICAL WARNING:\n• Paste your PUBLIC key (id_rsa.pub)\n• DO NOT paste your PRIVATE key (id_rsa)\n• If you paste the private key, your instance will be insecure\n\nVERIFICATION:\n• VCN: Your VCN name selected\n• Subnet: Public subnet selected\n• Public IP: Toggle is ON (blue)\n• SSH Key: Public key pasted (starts with ssh-rsa)\n• No error messages\n\nNEXT: Review and create the instance"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci22.png",
+      "cards": [
+        {
+          "title": {
+            "en": "VCN"
+          },
+          "body": {
+            "en": "Select your VCN from Step 24"
+          }
+        },
+        {
+          "title": {
+            "en": "Subnet"
+          },
+          "body": {
+            "en": "Choose PUBLIC subnet (10.0.1.0/24)"
+          }
+        },
+        {
+          "title": {
+            "en": "Public IP"
+          },
+          "body": {
+            "en": "Toggle MUST be ON (blue) for internet access"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Networking configured? Now create the instance."
+      },
+      "optional": true
+    },
+    {
+      "id": 26,
+      "type": "content",
+      "heading": {
+        "en": "STEP 35: Create Instance & Get IP Address"
+      },
+      "quote": {
+        "en": "LOCATION: Instance launch form — Final creation | Click Create and wait for instance to boot"
+      },
+      "body": {
+        "en": "ACTION: Create your instance and retrieve its IP address\n\nFINAL REVIEW:\nBefore clicking Create, verify:\n✓ Instance Name: Filled in (e.g., 'agentic-a1')\n✓ Image: Selected (Oracle Linux or Ubuntu)\n✓ Shape: VM.Standard.A1.Flex\n✓ OCPUs: 4\n✓ Memory: 24 GB\n✓ VCN: Your VCN selected\n✓ Subnet: Public subnet selected\n✓ Public IP: Toggle is ON (blue)\n✓ SSH Key: Public key pasted\n\nCLICK CREATE:\n• Find blue 'Create Instance' button (bottom right)\n• Click it\n• Page shows 'Creating Instance...'\n• Loading spinner appears\n• Takes 30-60 seconds to complete\n\nINSTANCE DETAILS PAGE:\n• After creation, you're redirected to instance details\n• Page shows your instance name in the title\n• Status: 'PROVISIONING' (light blue) → 'RUNNING' (green) after 30-60 sec\n• Wait for green 'RUNNING' status\n\nFIND YOUR PUBLIC IP ADDRESS:\n• Scroll down the instance details page\n• Find section: 'Primary VNIC Information' or 'Networking Details'\n• Look for field: 'Primary Public IPv4 Address'\n• You'll see an IP address like: 129.213.42.168\n• This is your instance's public IP\n• Copy it to clipboard or write it down\n\nWHAT THE IP LOOKS LIKE:\n• Format: XXX.XXX.XXX.XXX (four numbers separated by dots)\n• Example: 129.213.42.168\n• This is what you'll use to SSH in\n\nALSO NOTE:\n• 'Primary Private IPv4': Shows 10.0.1.x (private IP inside VCN)\n• Don't use this for SSH — use the public IP\n\nVERIFICATION:\n• Instance status shows 'RUNNING' (green circle)\n• Public IPv4 address is visible and copied\n• No error messages\n\nNEXT: SSH into your instance"
+      },
+      "image": "/tutorial/oci-setup-guide/step-26-deployment.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Creation Time"
+          },
+          "body": {
+            "en": "30-60 seconds to boot"
+          }
+        },
+        {
+          "title": {
+            "en": "Wait for Green"
+          },
+          "body": {
+            "en": "Status must show RUNNING before SSH"
+          }
+        },
+        {
+          "title": {
+            "en": "Copy IP"
+          },
+          "body": {
+            "en": "Save Public IPv4 address for SSH"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Instance created and IP retrieved? Now SSH in."
+      },
+      "optional": true
+    },
+    {
+      "id": 27,
+      "type": "content",
+      "heading": {
+        "en": "STEP 37: SSH Into Your Instance"
+      },
+      "quote": {
+        "en": "LOCATION: Your local machine terminal | Connect to your running instance"
+      },
+      "body": {
+        "en": "ACTION: Open an SSH connection to your instance\n\nCOMMAND TO RUN:\nOn your local machine terminal, run:\n\nssh -i ~/.ssh/id_rsa -o IdentitiesOnly=yes opc@<PUBLIC_IP>\n\nREPLACE <PUBLIC_IP> WITH YOUR ACTUAL IP:\n• Remove the angle brackets < >\n• Insert the IP address from Step 36\n• Example: ssh -i ~/.ssh/id_rsa -o IdentitiesOnly=yes opc@129.213.42.168\n\nWHAT EACH PART MEANS:\n• ssh = OpenSSH command\n• -i ~/.ssh/id_rsa = Use this private key file for authentication\n• -o IdentitiesOnly=yes = Only use the specified key (security best practice)\n• opc = Default user on Oracle Linux instances (ubuntu if Ubuntu image)\n• @129.213.42.168 = Connect to this IP address\n\nFIRST CONNECTION WARNING:\n• You'll see:\n  'The authenticity of host \"129.213.42.168\" can't be established.\n  RSA key fingerprint is SHA256:...\n  Are you sure you want to continue connecting (yes/no)?'\n• This is normal (first time connecting to this host)\n• Type: yes\n• Press Enter\n• Host is added to ~/.ssh/known_hosts\n\nSUCCESS:\n• You see: opc@instance-20250430-XXXXXX:~$\n• This is your shell prompt INSIDE the instance\n• You're now connected and can run commands on your A1 instance\n\nERROR: 'Connection refused' or 'Connection timed out'\n• Instance may still be booting (give it 60+ seconds)\n• Network rules may block port 22 (check security list has SSH enabled)\n• IP address may be wrong (re-verify from instance details)\n• SSH key may not match (ensure public key was pasted correctly)\n\nERROR: 'Permission denied (publickey)'\n• SSH key authentication failed\n• Verify ~/.ssh/id_rsa exists and has 600 permissions\n• Verify the public key (id_rsa.pub) matches what you pasted to OCI\n\nVERIFICATION:\n• You see the shell prompt: opc@instance-...:~$\n• No error messages\n• You can type commands\n\nNEXT: Verify your instance resources"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-08.webp",
+      "cards": [
+        {
+          "title": {
+            "en": "Public IP"
+          },
+          "body": {
+            "en": "Replace <PUBLIC_IP> with actual IP from step 36"
+          }
+        },
+        {
+          "title": {
+            "en": "First Time"
+          },
+          "body": {
+            "en": "Type 'yes' at authenticity prompt"
+          }
+        },
+        {
+          "title": {
+            "en": "Prompt"
+          },
+          "body": {
+            "en": "opc@instance-...:~$ means you're in"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Connected! Now verify your instance configuration."
+      },
+      "optional": true
+    },
+    {
+      "id": 28,
+      "type": "content",
+      "heading": {
+        "en": "STEP 38: Verify Instance Resources"
+      },
+      "quote": {
+        "en": "LOCATION: SSH session on your instance | Confirm you got what you paid for (0 dollars)"
+      },
+      "body": {
+        "en": "ACTION: Run commands to verify your instance has 4 cores, 24 GB RAM, and ARM architecture\n\nCOMMAND 1: Check CPU Architecture\n\nuname -m\n\nEXPECTED OUTPUT:\naarch64\n\nMEANING: You have an ARM-based processor (Ampere A1 ARMv8)\n\nCOMMAND 2: Check Number of CPU Cores\n\nnproc\n\nEXPECTED OUTPUT:\n4\n\nMEANING: You have 4 CPU cores (4 OCPUs)\n\nCOMMAND 3: Check Memory\n\nfree -h\n\nEXPECTED OUTPUT:\n              total        used        free      shared  buff/cache   available\nMem:            23Gi       200Mi        22Gi       0B       800Mi        22Gi\n\nMEANING:\n• Total: ~23 or 24 Gi (gigabytes) — you have 24 GB RAM\n• Used: ~200 Mi (megabytes) — Linux is using ~200 MB\n• Free: ~22 Gi — you have 22 GB available\n\nCOMMAND 4: Check Disk Space\n\ndf -h /\n\nEXPECTED OUTPUT:\nFilesystem      Size  Used Avail Use% Mounted on\n/dev/sda1       200G   10G  190G   5% /\n\nMEANING:\n• Total disk: 200G (200 gigabytes)\n• Used: ~10G (10 gigabytes)\n• Available: ~190G (190 gigabytes free)\n• You have plenty of disk space\n\nIF EVERYTHING MATCHES:\n✅ You have an ARM-based A1 instance\n✅ You have 4 CPU cores\n✅ You have 24 GB of RAM\n✅ You have ~200 GB of storage\n✅ Your instance is working perfectly\n✅ You're paying $0/month (free tier)\n\nIF SOMETHING'S WRONG:\n• Architecture shows something other than 'aarch64':\n  → You may have selected wrong shape\n  → Contact Oracle support\n• CPU cores shows '2' or '1' instead of '4':\n  → You may have configured wrong OCPUs\n  → Contact Oracle support\n• Memory is much less than 24 GB:\n  → You may have configured wrong memory\n  → Contact Oracle support\n\nVERIFICATION:\n• All four commands run without errors\n• Outputs match expected values\n\nNEXT: Summary and what to do next"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-08.webp",
+      "stats": [
+        {
+          "value": "aarch64",
+          "label": {
+            "en": "CPU type (ARM)"
+          },
+          "color": "#10b981"
+        },
+        {
+          "value": "4",
+          "label": {
+            "en": "Cores"
+          },
+          "color": "#3b82f6"
+        },
+        {
+          "value": "24 GB",
+          "label": {
+            "en": "Memory"
+          },
+          "color": "#f59e0b"
+        }
+      ],
+      "bridge": {
+        "en": "Resources verified! You're done with setup."
+      },
+      "optional": true
+    },
+    {
+      "id": 29,
+      "type": "summary",
+      "heading": {
+        "en": "Setup Complete! You Have a Free OCI A1 Instance"
+      },
+      "body": {
+        "en": "You've successfully set up your Oracle Cloud free-tier A1 instance. Here's what you've built:"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-09.webp",
+      "cards": [
+        {
+          "title": {
+            "en": "Instance Details"
+          },
+          "body": {
+            "en": "4 ARM OCPUs, 24 GB RAM, ~200 GB storage, $0/month forever"
+          }
+        },
+        {
+          "title": {
+            "en": "Access"
+          },
+          "body": {
+            "en": "SSH via public IP with your private key"
+          }
+        },
+        {
+          "title": {
+            "en": "Network"
+          },
+          "body": {
+            "en": "VCN with public subnet, internet gateway, SSH enabled"
+          }
+        },
+        {
+          "title": {
+            "en": "Automation"
+          },
+          "body": {
+            "en": "OCI CLI installed, API keys configured, ready for scripts/automation"
+          }
+        }
+      ]
+    }
+  ]
+}

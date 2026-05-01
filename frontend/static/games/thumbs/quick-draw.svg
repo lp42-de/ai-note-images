@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#fff" rx="16"/>
+  <!-- Playful doodle-style drawing -->
+  <g fill="none" stroke="#333" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cat doodle -->
+    <ellipse cx="240" cy="150" rx="55" ry="45"/>
+    <path d="M195,118 L185,80 L215,108"/>
+    <path d="M265,108 L295,80 L285,118"/>
+    <circle cx="222" cy="142" r="5" fill="#333"/>
+    <circle cx="258" cy="142" r="5" fill="#333"/>
+    <path d="M235,158 Q240,168 245,158"/>
+    <path d="M220,160 L195,155"/>
+    <path d="M220,165 L200,170"/>
+    <path d="M260,160 L285,155"/>
+    <path d="M260,165 L280,170"/>
+    <!-- Pencil -->
+    <g transform="translate(380,80) rotate(30)">
+      <rect x="0" y="0" width="16" height="120" rx="2" fill="#fbbf24" stroke="#333" stroke-width="2.5"/>
+      <polygon points="0,120 8,148 16,120" fill="#fde68a" stroke="#333" stroke-width="2.5"/>
+      <rect x="0" y="0" width="16" height="20" rx="2" fill="#fb923c" stroke="#333" stroke-width="2.5"/>
+    </g>
+  </g>
+  <!-- Timer -->
+  <circle cx="500" cy="240" r="35" fill="none" stroke="#ef4444" stroke-width="4"/>
+  <text x="500" y="248" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#ef4444">20s</text>
+  <text x="320" y="310" text-anchor="middle" font-family="system-ui,sans-serif" font-size="32" font-weight="800" fill="#333">Quick, Draw!</text>
+  <text x="320" y="340" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#888">Can AI guess your doodle?</text>
+</svg>

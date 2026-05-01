@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="ph" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#ph)" rx="16"/>
+  <!-- Atom model -->
+  <g transform="translate(320,155)">
+    <ellipse cx="0" cy="0" rx="130" ry="40" fill="none" stroke="#34d399" stroke-width="2.5" opacity="0.7" transform="rotate(-30)"/>
+    <ellipse cx="0" cy="0" rx="130" ry="40" fill="none" stroke="#60a5fa" stroke-width="2.5" opacity="0.7" transform="rotate(30)"/>
+    <ellipse cx="0" cy="0" rx="130" ry="40" fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0.7"/>
+    <circle cx="0" cy="0" r="16" fill="#ef4444"/>
+    <circle cx="0" cy="0" r="8" fill="#fbbf24"/>
+    <!-- Orbiting electrons -->
+    <circle cx="110" cy="-35" r="7" fill="#34d399"><animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="-80" cy="50" r="7" fill="#60a5fa"><animateTransform attributeName="transform" type="rotate" from="120 0 0" to="480 0 0" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="30" cy="-60" r="7" fill="#fbbf24"><animateTransform attributeName="transform" type="rotate" from="240 0 0" to="600 0 0" dur="3.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="320" y="300" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="800" fill="white">PhET Simulations</text>
+  <text x="320" y="330" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6ee7b7">Interactive science &amp; math</text>
+</svg>

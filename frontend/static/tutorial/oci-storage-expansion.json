@@ -1,0 +1,407 @@
+{
+  "slug": "oci-storage-expansion",
+  "title": {
+    "en": "Expand OCI A1 Block Storage: Add 50GB to Your Instance"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Expand OCI A1 Block Storage"
+      },
+      "subheading": {
+        "en": "Add 50GB to your A1 instance. Your Always Free tier includes 200GB total block storage. This guide shows how to create a volume, attach it, and mount it — 12 focused slides with explicit click locations."
+      },
+      "image": "/tutorial/oci-setup-guide/slide-01.webp",
+      "bridge": {
+        "en": "Start by understanding your storage quota."
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Storage Quota: Always Free Tier"
+      },
+      "quote": {
+        "en": "You have 200 GB total. Using wisely = more room to grow."
+      },
+      "body": {
+        "en": "Your OCI Always Free tier includes:\n\n✓ 200 GB TOTAL block volume storage (across all volumes)\n✓ Volumes can be any size (1GB to 50GB+ each)\n✓ Up to 32 volumes per instance\n✓ Can attach/detach without stopping instance\n\nCommon setup:\n• Boot volume (sda): 50GB\n• Data volume (sdb): 50GB\n• NEW data volume (sdc): 50GB\n• TOTAL: 150GB used, 50GB remaining free\n\nIf your instance shows:\n  df output: /mnt/data 50G used\n  Then you have 150GB available to allocate.\n\nPlan: Create a 50GB volume and attach as /dev/sdc"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-02.webp",
+      "stats": [
+        {
+          "value": "200 GB",
+          "label": {
+            "en": "Always Free total"
+          },
+          "color": "#3b82f6"
+        },
+        {
+          "value": "32",
+          "label": {
+            "en": "max volumes"
+          },
+          "color": "#3b82f6"
+        },
+        {
+          "value": "50 GB",
+          "label": {
+            "en": "we'll add"
+          },
+          "color": "#10b981"
+        }
+      ],
+      "bridge": {
+        "en": "Ready? Open the OCI Console."
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "STEP 1: Open OCI Console Block Storage"
+      },
+      "quote": {
+        "en": "LOCATION: OCI Console | Block Storage menu | ashburn-1 region"
+      },
+      "body": {
+        "en": "ACTION:\n1. Log into console.oracle.com\n2. Click the menu icon (☰) top-left\n3. Scroll down, find \"Block Storage\"\n4. Click \"Block Volumes\"\n\nYOU SHOULD SEE:\n• Current region in top-right (should be: us-ashburn-1)\n• \"Block Volumes\" page with your existing volumes\n• A blue \"Create Block Volume\" button\n\nVERIFICATION:\n✓ You can see your A1 instance's region\n✓ \"Create Block Volume\" button is visible\n✓ Current volumes listed (likely sda boot + sdb data)\n\nNEXT: Click the \"Create Block Volume\" button"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Region"
+          },
+          "body": {
+            "en": "Must be: us-ashburn-1"
+          }
+        },
+        {
+          "title": {
+            "en": "Button"
+          },
+          "body": {
+            "en": "Click blue \"Create Block Volume\""
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Now fill in the volume details."
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "STEP 2: Enter Volume Details"
+      },
+      "quote": {
+        "en": "LOCATION: Create Block Volume form"
+      },
+      "body": {
+        "en": "FILL THE FORM:\n\n1. Name:\n   • Enter: \"ai-note-data-expansion\"\n   • (This is just a label; you can name it anything)\n\n2. Size (GB):\n   • Clear existing value\n   • Enter: 50\n   • (Creates a 50GB volume)\n\n3. Availability Domain:\n   • Dropdown: Select \"US-ASHBURN-1-AD-1\"\n   • (Must match your A1 instance's AD)\n\n4. Compartment:\n   • (Pre-selected; leave as-is)\n\n5. Encryption:\n   • (Leave default; usually \"Oracle-managed\")\n\nVERIFICATION:\n✓ Name shows: \"ai-note-data-expansion\"\n✓ Size shows: 50 (not 50000)\n✓ AD shows: US-ASHBURN-1-AD-1\n✓ Compartment matches your instance\n\nNEXT: Scroll down and click \"Create Block Volume\""
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Name"
+          },
+          "body": {
+            "en": "ai-note-data-expansion"
+          }
+        },
+        {
+          "title": {
+            "en": "Size"
+          },
+          "body": {
+            "en": "50 GB"
+          }
+        },
+        {
+          "title": {
+            "en": "AD"
+          },
+          "body": {
+            "en": "US-ASHBURN-1-AD-1"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Creating the volume takes ~10 seconds. Watch the status."
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "STEP 3: Wait for Volume Creation"
+      },
+      "quote": {
+        "en": "LOCATION: Block Volumes list page"
+      },
+      "body": {
+        "en": "WHAT'S HAPPENING:\nOCI is creating your 50GB block volume in the background.\n\nWATCH THE LIST:\n• Look for \"ai-note-data-expansion\" in the volumes list\n• Status will show: \"PROVISIONING\" (orange) → \"AVAILABLE\" (green)\n• Wait 10-30 seconds for \"AVAILABLE\" status\n\nWHEN AVAILABLE:\n✓ The volume appears in the list\n✓ Status icon turns green\n✓ You can now attach it\n\nPROTIP:\n• If it stays \"PROVISIONING\", refresh the page (F5)\n• The volume is being created even if you don't see it yet\n\nNEXT: Click on the volume name to open it"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "stats": [
+        {
+          "value": "10-30s",
+          "label": {
+            "en": "creation time"
+          },
+          "color": "#f59e0b"
+        },
+        {
+          "value": "50 GB",
+          "label": {
+            "en": "volume size"
+          },
+          "color": "#3b82f6"
+        }
+      ],
+      "bridge": {
+        "en": "Status is green? Click on it."
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "STEP 4: Click Volume to Open Details"
+      },
+      "quote": {
+        "en": "LOCATION: Block Volumes list → Click volume name"
+      },
+      "body": {
+        "en": "ACTION:\n1. In the Block Volumes list, find \"ai-note-data-expansion\"\n2. Click on the volume name (blue link)\n3. You'll see the volume details page\n\nYOU SHOULD SEE:\n• Volume name: ai-note-data-expansion\n• Size: 50 GB\n• Status: Available (green)\n• OCID: starts with ocid1.volume.oc1...\n• Attachment Status: Unattached\n\nVERIFICATION:\n✓ Status is \"Available\" (green)\n✓ Size is 50 GB\n✓ Attachment Status is \"Unattached\"\n✓ Region is us-ashburn-1\n\nNEXT: Look for the \"Attach to Instance\" button"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Status"
+          },
+          "body": {
+            "en": "Must be green (Available)"
+          }
+        },
+        {
+          "title": {
+            "en": "Button"
+          },
+          "body": {
+            "en": "Look for \"Attach to Instance\""
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Now attach this volume to your A1 instance."
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "STEP 5: Attach Volume to A1 Instance"
+      },
+      "quote": {
+        "en": "LOCATION: Volume details page"
+      },
+      "body": {
+        "en": "FIND THE BUTTON:\n• On the volume details page, look for:\n  - \"Attach to Instance\" button (usually blue)\n  - OR \"Attached Instances\" section with \"Attach\" link\n• Click it\n\nSELECT INSTANCE:\n• A dialog will appear asking which instance to attach to\n• Dropdown/list shows your compute instances\n• Select your A1 instance (name: \"agentic02\" or similar)\n• Device mapping: Leave as default (/dev/sdc)\n\nVERIFICATION:\n✓ Instance selected shows in the form\n✓ Device shows: /dev/sdc (or next available)\n✓ Attachment type: \"SCSI\" or \"iSCSI\"\n\nNEXT: Click \"Attach\" button to confirm attachment"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Instance"
+          },
+          "body": {
+            "en": "Select your A1 (agentic02)"
+          }
+        },
+        {
+          "title": {
+            "en": "Device"
+          },
+          "body": {
+            "en": "/dev/sdc (auto-assigned)"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Attachment takes 10-20 seconds. Watch the status."
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "STEP 6: Verify Attachment"
+      },
+      "quote": {
+        "en": "LOCATION: Volume details page | Attachment Status section"
+      },
+      "body": {
+        "en": "WATCH FOR COMPLETION:\n• Attachment Status will change:\n  - \"Attaching\" (orange) → \"Attached\" (green)\n  - Takes 10-20 seconds\n\nWHEN ATTACHED:\n✓ Status shows: \"Attached\"\n✓ Attached Instances shows your A1 instance\n✓ Device mapping shows: /dev/sdc\n✓ Connection state: \"Connected\"\n\nVERIFICATION:\n✓ Volume status is green (Attached)\n✓ Your A1 instance name appears in Attached Instances\n✓ Device is /dev/sdc (or whatever you selected)\n\nNOTE:\n• The volume is now physically connected to your instance\n• But it's NOT mounted yet (not visible in df)\n• Next steps: Format and mount it on the instance\n\nNEXT: SSH to your A1 instance to format and mount"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "stats": [
+        {
+          "value": "10-20s",
+          "label": {
+            "en": "attachment time"
+          },
+          "color": "#f59e0b"
+        },
+        {
+          "value": "/dev/sdc",
+          "label": {
+            "en": "device name"
+          },
+          "color": "#3b82f6"
+        }
+      ],
+      "bridge": {
+        "en": "Volume is attached. Now format it on the instance."
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "STEP 7: SSH to A1 and Verify Device"
+      },
+      "quote": {
+        "en": "LOCATION: Your terminal/SSH session to A1"
+      },
+      "body": {
+        "en": "SSH TO A1:\nssh -i ~/.ssh/a1-key.pem opc@<A1_IP_ADDRESS>\n\nRUN THIS COMMAND:\nlsblk -a\n\nYOU SHOULD SEE:\n• sda (50GB) - boot volume\n• sdb (50GB) - data volume (/mnt/data)\n• sdc (50GB) - NEW unformatted volume ← This is yours!\n\nVERIFICATION:\n✓ /dev/sdc appears in the list\n✓ Size shows: 50G\n✓ No MOUNTPOINT (it's not mounted yet)\n✓ Type: disk\n\nCOMMAND:\nsudo mkfs.xfs /dev/sdc\n\nTHIS WILL:\n• Ask for sudo password\n• Format the disk as XFS filesystem\n• Take 5-10 seconds\n\nWHEN DONE:\nsudo mkdir -p /mnt/data-expansion\nsudo mount /dev/sdc /mnt/data-expansion\n\nVERIFY MOUNT:\ndf -h /mnt/data-expansion\n\nYOU SHOULD SEE:\n/dev/sdc    50G     0   50G   0% /mnt/data-expansion"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "cards": [
+        {
+          "title": {
+            "en": "Format"
+          },
+          "body": {
+            "en": "sudo mkfs.xfs /dev/sdc"
+          }
+        },
+        {
+          "title": {
+            "en": "Mount"
+          },
+          "body": {
+            "en": "sudo mount /dev/sdc /mnt/data-expansion"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Done! Verify the total storage is now 100GB."
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "STEP 8: Verify Total Storage"
+      },
+      "quote": {
+        "en": "LOCATION: A1 instance terminal"
+      },
+      "body": {
+        "en": "RUN THIS COMMAND:\ndf -h | grep -E 'sdb|sdc|Filesystem'\n\nYOU SHOULD SEE:\nFilesystem              Size  Used  Avail\n/dev/sdb                50G   5G    45G    /mnt/data\n/dev/sdc                50G   0     50G    /mnt/data-expansion\n\nTOTAL AVAILABLE:\n• /mnt/data: 45GB free\n• /mnt/data-expansion: 50GB free\n• TOTAL: 95GB+ free across both volumes!\n\nVERIFICATION:\n✓ /dev/sdb mounted at /mnt/data (original 50GB)\n✓ /dev/sdc mounted at /mnt/data-expansion (new 50GB)\n✓ Both are XFS format\n✓ All space is accessible\n\nOPTIONAL: Make mount persistent\nsudo bash -c 'echo \"/dev/sdc /mnt/data-expansion xfs defaults,nofail 0 0\" >> /etc/fstab'\n\nTHIS ENSURES:\n• Volume mounts automatically after reboot\n• Survives instance restarts\n\nSUCCESS!\nYou now have:\n✓ Original 50GB (/mnt/data)\n✓ New 50GB (/mnt/data-expansion)\n✓ Total: 100GB data storage\n✓ Usage: 150GB/200GB Always Free tier"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "stats": [
+        {
+          "value": "100 GB",
+          "label": {
+            "en": "total storage"
+          },
+          "color": "#10b981"
+        },
+        {
+          "value": "50 GB",
+          "label": {
+            "en": "remaining free"
+          },
+          "color": "#3b82f6"
+        }
+      ],
+      "bridge": {
+        "en": "You're done! Your A1 now has 100GB of data storage."
+      }
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "heading": {
+        "en": "Summary: What You Just Did"
+      },
+      "quote": {
+        "en": "You expanded your A1 instance from 50GB to 100GB data storage."
+      },
+      "body": {
+        "en": "STEPS YOU COMPLETED:\n\n1. ✓ Verified Always Free tier quota (200GB total)\n2. ✓ Created a 50GB block volume in OCI Console\n3. ✓ Attached volume to your A1 instance (/dev/sdc)\n4. ✓ Formatted the volume as XFS filesystem\n5. ✓ Mounted at /mnt/data-expansion\n6. ✓ Verified via df command\n\nRESULT:\n• /mnt/data (original): 50GB\n• /mnt/data-expansion (new): 50GB\n• Total: 100GB usable data storage\n\nALWAYS FREE USAGE:\n• Allocated: 150GB / 200GB\n• Remaining: 50GB (can add more if needed)\n\nNEXT STEPS:\n• Use /mnt/data or /mnt/data-expansion for files\n• Can repeat this process up to 4 more times (total 250GB)\n• Monitor usage with: df -h\n\nTROUBLESHOOTING:\n• Device not appearing? Refresh OCI Console and retry\n• Mount fails? Check /dev/sdc exists: lsblk\n• Need to unmount? sudo umount /mnt/data-expansion"
+      },
+      "image": "/tutorial/oci-setup-guide/slide-01.webp",
+      "cards": [
+        {
+          "title": {
+            "en": "Time"
+          },
+          "body": {
+            "en": "~5 minutes total"
+          }
+        },
+        {
+          "title": {
+            "en": "Effort"
+          },
+          "body": {
+            "en": "5 console clicks + 3 SSH commands"
+          }
+        },
+        {
+          "title": {
+            "en": "Result"
+          },
+          "body": {
+            "en": "50GB → 100GB storage"
+          }
+        }
+      ],
+      "bridge": {
+        "en": "Need help? Review the steps above or check OCI documentation."
+      }
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "heading": {
+        "en": "Glossary: Storage Terms"
+      },
+      "quote": {
+        "en": "Understanding OCI storage vocabulary helps troubleshooting."
+      },
+      "body": {
+        "en": "Block Volume\n• Raw storage disk in OCI\n• Must be formatted (XFS, ext4) before use\n• Attached to an instance to make it usable\n\nDevice (/dev/sdc)\n• How Linux sees the attached block volume\n• /dev/sda = boot disk\n• /dev/sdb = your original data disk\n• /dev/sdc = your new disk\n\nFormat (mkfs.xfs)\n• Prepares raw disk for files\n• Erases everything on the disk\n• Creates filesystem metadata\n\nMount\n• Attaches formatted disk to filesystem tree\n• Makes it appear in df output\n• Enables reading/writing files\n\nAlways Free Tier\n• 200GB total block storage quota\n• Lasts forever (not time-limited)\n• Can be split across multiple volumes\n\nAvailability Domain (AD)\n• Physical data center location\n• Must match instance AD for attachment\n• us-ashburn-1-AD-1 = specific data center\n\nOCID\n• Oracle Cloud ID = unique identifier\n• Example: ocid1.volume.oc1.iad.xxx\n• Used internally; displayed for reference"
+      },
+      "image": "/tutorial/oci-setup-guide/oracle-getting-started-oci4.png",
+      "bridge": {
+        "en": "Now you understand OCI block storage completely."
+      }
+    }
+  ]
+}

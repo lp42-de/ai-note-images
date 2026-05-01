@@ -1,0 +1,230 @@
+{
+  "slug": "frida-kahlo",
+  "title": {
+    "en": "Frida Kahlo"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Frida Kahlo"
+      },
+      "subheading": {
+        "en": "Magdalena Carmen Frida Kahlo y Calderón (1907–1954). The painter who turned a broken body into a mirror for an entire nation's identity."
+      },
+      "image": "/person/img/01-title.webp",
+      "bridge": {
+        "en": "She was never trying to paint dreams. She was painting her own reality."
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Coyoacán, 1907"
+      },
+      "image": "/person/img/02-childhood.webp",
+      "quote": {
+        "en": "I was born in a house of blue walls, in the middle of a revolution that would rewrite everything my parents had known."
+      },
+      "attribution": "Frida Kahlo",
+      "body": {
+        "en": "Frida Kahlo was born on July 6, 1907, in La Casa Azul — the Blue House — in Coyoacán, then a small town on the outskirts of Mexico City. Her father, Guillermo Kahlo, was a German-Hungarian photographer who had emigrated to Mexico in 1891. Her mother, Matilde Calderón y González, was of mixed Spanish and indigenous descent, a devout Catholic whose temperament ran opposite to her husband's secular intellectualism.\n\nGuillermo suffered from epilepsy and built his career as a commercial and architectural photographer, eventually winning a government commission to document Mexico's colonial heritage for the centennial of independence. Frida adored him. She inherited his precision, his discipline with a lens, and his tendency toward melancholy. From her mother she took stubbornness and a volatile emotional range she would later channel into paint.\n\nAt age six, Frida contracted polio. The disease withered her right leg, leaving it noticeably thinner than the left — a disfigurement she would spend a lifetime concealing beneath long skirts and later, Tehuana dresses. The children in her neighborhood called her \"Frida pata de palo\" — Frida peg-leg. Her father responded by encouraging her into athletics: swimming, wrestling, soccer, boxing. She became, by her own account, a tomboy and a fighter. The polio was the first catastrophe. It would not be the last.\n\nThe Mexican Revolution (1910–1920) formed the backdrop of her childhood. Though the Kahlo household was relatively insulated, the upheaval — Zapata's agrarian revolt, Villa's northern campaigns, the collapse of the Porfirian order — saturated the culture she grew up in. Later, Frida would claim 1910 as her birth year, aligning herself with the revolution as a founding myth. It was a deliberate act of self-creation, the first of many."
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Accident"
+      },
+      "image": "/person/img/03-accident.webp",
+      "quote": {
+        "en": "The collision scattered us the way a bullfighter scatters a bull. I was pierced through — the handrail went in at the hip and came out the other side. Nobody expected me to live."
+      },
+      "attribution": "Frida Kahlo, recounting the 1925 bus accident",
+      "body": {
+        "en": "On September 17, 1925, the eighteen-year-old Frida was riding a wooden bus home from school with her boyfriend Alejandro Gómez Arias when it collided with a streetcar. The impact was catastrophic. An iron handrail pierced her pelvis. Her spinal column was broken in three places. Her collarbone fractured. Her right leg suffered eleven fractures. Her right foot was crushed. Her left shoulder was dislocated. The injuries would define the rest of her life.\n\nShe spent three months immobilized in a full-body plaster cast at the Red Cross Hospital, then more months in bed at home. Her mother installed a mirror on the canopy above her bed. Frida began to paint — first herself, because she was the subject most available. The self-portrait was not vanity. It was proximity.\n\nThe medical record across her lifetime reads like a catalog of surgical intervention: over thirty operations, bone grafts, spinal fusions, amputations. She wore corsets made of plaster, leather, and steel for years at a time. She painted several of them, turning orthopedic constraint into aesthetic statement. In \"The Broken Column\" (1944), she depicted her torso split open along the spine, a crumbling Ionic column standing in for her vertebrae, her skin studded with nails, her eyes wet but her gaze level.\n\nThe accident did not make Frida Kahlo an artist. She had been admitted to the Escuela Nacional Preparatoria — one of only thirty-five girls in a student body of two thousand — and was already moving in intellectual circles that included the future poets and politicians of post-revolutionary Mexico. But the accident gave her subject matter that was inexhaustible: her own body, its breakdowns, its reconstruction, its refusal to function as promised. Pain was not her theme. Survival was."
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Diego"
+      },
+      "image": "/person/img/04-diego.webp",
+      "quote": {
+        "en": "I have suffered two grave accidents in my life. One in which a streetcar knocked me down. The other accident is Diego."
+      },
+      "attribution": "Frida Kahlo",
+      "body": {
+        "en": "Frida married Diego Rivera on August 21, 1929. She was twenty-two. He was forty-two, already the most famous painter in the Americas, a man whose murals on public buildings had made him the visual architect of post-revolutionary Mexican identity. Her mother called the union \"a marriage between an elephant and a dove.\" Her father gave his consent on the grounds that Diego could afford her medical bills.\n\nThe marriage was ferocious. Rivera was a serial philanderer whose affairs included one with Frida's younger sister, Cristina — a betrayal that nearly destroyed her. Frida responded with affairs of her own, with men and women: the sculptor Isamu Noguchi, the revolutionary Leon Trotsky (who lived in the Blue House during his Mexican exile), the singer Chavela Vargas, the photographer Nickolas Muray. Her bisexuality was not hidden. It was simply part of the architecture of her life, as visible as the Tehuana dresses.\n\nThey divorced in 1939 and remarried in 1940. The second marriage came with conditions Frida set: financial independence, no sexual obligations, separate living quarters within the same property. Diego accepted. The terms tell you everything about the power dynamic by that point. She had become famous in her own right. André Breton had championed her work in Paris. The Louvre had purchased a painting — \"The Frame\" (1938) — making her the first Mexican artist in its collection.\n\nDiego was her gravitational center, her antagonist, and her most persistent subject. She painted him as a third eye on her forehead, as a baby she cradled, as a presence she could neither absorb nor expel. The relationship was a war of mutually assured destruction conducted in oil paint and fresco. Neither won. Neither quit."
+      }
+    },
+    {
+      "id": 5,
+      "type": "timeline",
+      "heading": {
+        "en": "A Life in Fractures and Paint"
+      },
+      "image": "/person/img/05-timeline.webp",
+      "body": {
+        "en": "Kahlo's biography resists the conventional arc of early struggle followed by recognition. The struggle never stopped. The recognition came in bursts, often from unexpected directions, and was frequently overshadowed by the next medical crisis or the next rupture with Diego. What follows is the structural skeleton — the dates that moved the needle."
+      },
+      "items": [
+        {
+          "year": "1907",
+          "text": { "en": "Born July 6 in Coyoacán, Mexico City, third daughter of Guillermo Kahlo and Matilde Calderón." }
+        },
+        {
+          "year": "1913",
+          "text": { "en": "Contracts polio at age six. Right leg permanently damaged. Begins a lifetime of physical compensation." }
+        },
+        {
+          "year": "1922",
+          "text": { "en": "Enrolls at the Escuela Nacional Preparatoria, one of thirty-five girls among two thousand students. Meets Diego Rivera for the first time — he is painting a mural in the school auditorium." }
+        },
+        {
+          "year": "1925",
+          "text": { "en": "September 17: bus-streetcar collision. Pelvis pierced by iron handrail. Spine broken in three places. Begins painting during recovery." }
+        },
+        {
+          "year": "1929",
+          "text": { "en": "Marries Diego Rivera. Joins the Mexican Communist Party. Moves into a dual house in San Ángel designed by Juan O'Gorman." }
+        },
+        {
+          "year": "1930–34",
+          "text": { "en": "Lives in the United States while Diego paints murals in San Francisco, Detroit, and New York. Suffers multiple miscarriages. Paints \"Henry Ford Hospital\" (1932) — one of the first artworks to depict miscarriage with clinical honesty." }
+        },
+        {
+          "year": "1937",
+          "text": { "en": "Leon Trotsky arrives in Mexico and lives at the Blue House. Frida and Trotsky begin an affair. She paints \"Self-Portrait Dedicated to Leon Trotsky.\"" }
+        },
+        {
+          "year": "1938",
+          "text": { "en": "First solo exhibition at the Julien Levy Gallery in New York. Half the paintings sell. André Breton writes the catalog essay, calling her art \"a ribbon around a bomb.\"" }
+        },
+        {
+          "year": "1939",
+          "text": { "en": "Exhibits in Paris at the \"Mexique\" show organized by Breton. The Louvre acquires \"The Frame\" — first work by a 20th-century Mexican artist in its collection. Divorces Diego." }
+        },
+        {
+          "year": "1940",
+          "text": { "en": "Remarries Diego under new terms. Paints \"The Two Fridas\" and \"Self-Portrait with Cropped Hair\" — two of her most analyzed works." }
+        },
+        {
+          "year": "1943",
+          "text": { "en": "Appointed professor of painting at La Esmeralda, the Education Ministry's art school. Health forces her to teach from home. Her students, \"Los Fridos,\" become a recognized movement." }
+        },
+        {
+          "year": "1950–53",
+          "text": { "en": "Hospitalized for a year in Mexico City. Undergoes multiple spinal surgeries. Right leg amputated below the knee in 1953 due to gangrene." }
+        },
+        {
+          "year": "1953",
+          "text": { "en": "First solo exhibition in Mexico, at the Galería Arte Contemporáneo. Arrives by ambulance; her four-poster bed is installed in the gallery. She receives guests from the bed. It is both a triumph and a farewell." }
+        },
+        {
+          "year": "1954",
+          "text": { "en": "Dies July 13 at the Blue House. Official cause: pulmonary embolism. She was forty-seven. Her last diary entry reads: \"I hope the exit is joyful — and I hope never to return.\"" }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The Work"
+      },
+      "image": "/person/img/06-work.webp",
+      "quote": {
+        "en": "I paint my own reality. The only thing I know is that I paint because I need to, and I paint whatever passes through my head without any other consideration."
+      },
+      "attribution": "Frida Kahlo",
+      "body": {
+        "en": "Kahlo produced approximately 200 paintings in her lifetime, of which 55 are self-portraits. The self-portraits are not a series in the conventional sense — they are a continuous negotiation with her own image conducted over three decades. In each one, she holds herself still for the viewer: the unibrow, the faint mustache, the direct gaze, the Tehuana headdress or the braided crown of flowers. The face is a constant. Everything else — the background, the animals, the botanical elements, the surgical hardware — shifts to carry the argument of each painting.\n\nHer palette draws from Mexican folk art, ex-voto paintings, and pre-Columbian visual traditions. The ex-voto connection is significant: these small devotional paintings, typically rendered on tin, depict a crisis (accident, illness, divine intervention) and include a text panel thanking the saint who intervened. Kahlo secularized the form. Her paintings depict the crisis — the broken body, the miscarriage, the betrayal — but there is no saint, no rescue, no resolution. The sufferer and the witness are the same person.\n\nAndré Breton tried to claim her for Surrealism, and the label has stuck in popular culture. Kahlo rejected it. \"They thought I was a Surrealist, but I wasn't. I never painted dreams. I painted my own reality.\" The distinction matters. The Surrealists — Dalí, Magritte, Ernst — drew from the unconscious, from dream logic, from Freudian displacement. Kahlo drew from her medical chart, her mirror, her marriage, her politics. The imagery is fantastical — deer with her face, roots growing from her torso, a fetus floating in space — but the source material is autobiographical, not psychoanalytic.\n\nHer most celebrated works include \"The Two Fridas\" (1939), a double self-portrait in which one Frida wears European dress and the other Tehuana clothing, their hearts exposed and connected by a single artery; \"The Broken Column\" (1944), the split-torso painting described above; \"Self-Portrait with Thorn Necklace and Hummingbird\" (1940), in which a dead hummingbird hangs from a crown of thorns around her neck, flanked by a black cat and a spider monkey; and \"Henry Ford Hospital\" (1932), in which she lies bleeding on a hospital bed after a miscarriage, tethered by red ribbons to a fetus, a snail, a pelvis, and an orchid.\n\nWhat distinguishes her body of work from nearly every other painter of the twentieth century is its refusal to aestheticize. Pain is not transcended. The body is not idealized. The viewer is not given the comfort of metaphor without the underlying data. She painted medical events — miscarriage, surgery, amputation — with a specificity that anticipated the confessional art movements of the 1960s and 1970s by decades."
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "Politics and Identity"
+      },
+      "image": "/person/img/07-politics.webp",
+      "quote": {
+        "en": "I want to be worthy, with my painting, of the people to whom I belong and to the ideas that strengthen me."
+      },
+      "attribution": "Frida Kahlo",
+      "body": {
+        "en": "Kahlo was a lifelong communist. She joined the Mexican Communist Party in 1928, was expelled and readmitted several times, and maintained her membership until death. Her politics were not incidental to her art — they structured it. The Tehuana dresses she wore daily were not costume; they were a political statement, an identification with indigenous Zapotec culture against the Europeanized aesthetics of the Mexican bourgeoisie. The monkeys, parrots, and pre-Columbian artifacts that populate her paintings are assertions of Mexicanidad — Mexican identity as a living, syncretic tradition, not a colonial inheritance.\n\nHer relationship with Trotsky was political as well as personal. She and Diego hosted him at the Blue House from 1937 to 1939, providing asylum when no other country would. After the affair ended and the political relationship cooled, Trotsky moved to another house in Coyoacán, where he was assassinated by Ramón Mercader in August 1940. Kahlo was briefly detained and questioned by police. She was released without charges.\n\nHer last public act was political. On July 2, 1953, eleven days before her death, she attended a protest against the CIA-backed coup in Guatemala, pushed through the streets in a wheelchair. She held a sign reading \"For Peace.\" A photograph from the event shows her face gaunt, her eyes fierce, her grip on the placard unshaking.\n\nThe political Kahlo has been largely erased by the commercial Kahlo. Her face appears on tote bags, refrigerator magnets, shot glasses, and fashion lines marketed to demographics that would not recognize the name of a single Mexican communist. The commodification is ironic but not accidental — it follows the same pattern that stripped Che Guevara's face of its revolutionary content and turned it into a brand. Kahlo's image sells because it is visually distinctive and emotionally legible. The politics behind the image require context the merchandise does not provide."
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The Blue House"
+      },
+      "image": "/person/img/08-blue-house.webp",
+      "quote": {
+        "en": "I leave you my portrait so that you will have my presence all the days and nights that I am away from you."
+      },
+      "attribution": "Frida Kahlo, inscription on a painting given to Diego Rivera",
+      "body": {
+        "en": "La Casa Azul — the Blue House at Londres 247, Coyoacán — is where Frida was born, where she lived most of her life, where she died, and where her ashes remain. Diego Rivera donated it to the Mexican nation in 1957, and it opened as the Frida Kahlo Museum in 1958. It is now the most visited museum in Coyoacán and one of the most visited in Mexico City, drawing over 500,000 visitors annually.\n\nThe house is both a domestic space and a curated self-portrait. The cobalt-blue walls, the courtyard garden with its pre-Columbian sculptures, the kitchen with its earthenware pots arranged by color, the studio with its wheelchair positioned before the easel — every detail reinforces the image Kahlo constructed during her lifetime. The line between the woman and the myth was blurred deliberately, and the house is where that blurring is most visible.\n\nIn 2004, a bathroom in the Blue House was unsealed for the first time since Rivera's death. Inside were over 22,000 documents, 6,000 photographs, clothing, medical corsets, prosthetic legs, and personal effects that had been locked away for nearly fifty years. The discovery reshaped Kahlo scholarship. The corsets — some painted with communist symbols, others decorated with fetuses and weeping eyes — revealed the degree to which her art extended into every surface she touched. The prosthetic leg, fitted with a red leather boot embroidered with Chinese dragons, showed a woman who refused to let a medical device be merely functional.\n\nThe Blue House is not a museum in the conventional sense. It is a carefully maintained argument about how a life should be remembered."
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Legacy and Market"
+      },
+      "image": "/person/img/09-legacy.webp",
+      "quote": {
+        "en": "Feet, what do I need you for when I have wings to fly?"
+      },
+      "attribution": "Frida Kahlo, diary entry after her leg amputation, 1953",
+      "body": {
+        "en": "For decades after her death, Kahlo was remembered primarily as Diego Rivera's wife. The recovery began with Hayden Herrera's 1983 biography \"Frida: A Biography of Frida Kahlo,\" which repositioned her as a major artist in her own right and supplied the narrative framework — trauma, resilience, passion, defiance — that every subsequent treatment would follow. The 2002 film \"Frida,\" starring Salma Hayek, cemented her in popular consciousness worldwide.\n\nThe art market has responded accordingly. In November 2025, her painting \"El Sueño (La Cama)\" (1940) sold at Sotheby's for $54.7 million, making it the most expensive work by a woman artist ever sold at auction. The previous record, also held by Kahlo, was $34.9 million for \"Diego y Yo\" in 2021. Her market trajectory is among the steepest of any twentieth-century artist: works that sold for five figures in the 1990s now trade in eight figures. The supply is extremely limited — roughly 200 paintings, most held by institutions — which concentrates demand on the few dozen works still in private hands.\n\nHer institutional presence continues to expand. A new museum exploring her early life opened in Coyoacán in September 2025. MoMA's exhibition \"Frida y Diego: The Last Dream\" opened in March 2026. The Tate Modern's \"Frida: The Making of an Icon\" is scheduled for June 2026 and has already sold out its advance allocation. The Museum of Fine Arts Houston mounted the same exhibition earlier in 2026 to record attendance.\n\nThe critical reassessment runs deeper than popularity. Kahlo is now read as a precursor to confessional art, to disability art, to queer art, to decolonial art — each field claims her as an ancestor. The feminist art historians of the 1970s and 1980s recovered her from obscurity; the identity-politics scholars of the 2000s and 2010s reframed her as intersectional before the word existed. Whether this layering of contemporary categories onto a mid-century Mexican painter illuminates or distorts is an open question. What is not open to question is the scale of her influence. No painter of the twentieth century is more widely recognized by face alone. The unibrow is a logo."
+      }
+    },
+    {
+      "id": 10,
+      "type": "summary",
+      "heading": {
+        "en": "The Mirror and the Myth"
+      },
+      "image": "/person/img/10-summary.webp",
+      "quote": {
+        "en": "I used to think I was the strangest person in the world but then I thought there are so many people in the world, there must be someone just like me who feels bizarre and flawed in the same ways I do. I am out there. I just have to find her."
+      },
+      "attribution": "Frida Kahlo",
+      "body": {
+        "en": "Frida Kahlo turned damage into method. The broken spine, the shattered pelvis, the amputated leg, the miscarriages, the unfaithful husband — each became raw material for paintings that refused to look away. She was not a Surrealist, not a folk artist, not a feminist icon in the contemporary sense, though she has been conscripted into all three categories. She was a painter who used her own body as the terrain of her art, and who did so with a technical precision and emotional directness that anticipated movements that would not arrive for decades.\n\nThe commodification of her image — the tote bags, the Barbie dolls, the face masks — is a distortion, but it is also evidence. Her face became a logo because it was already a painting: the unibrow, the flowers, the steady gaze were composed long before the merchandise designers arrived. She was her own first product.\n\nWhat endures is not the myth but the work. Two hundred paintings, fifty-five self-portraits, a diary illustrated with ink and watercolor, a house that is itself a work of art. The output is small by the standards of her contemporaries — Picasso, Rivera, Orozco — but the density is unmatched. Every painting carries the full weight of a life lived in pain, in politics, in love, and in defiance of the body's refusal to cooperate.\n\nShe did not hope to be remembered as a symbol. She hoped the exit would be joyful. The paintings do the remembering for her."
+      },
+      "cards": [
+        {
+          "label": { "en": "Born" },
+          "value": { "en": "July 6, 1907 — Coyoacán, Mexico" }
+        },
+        {
+          "label": { "en": "Died" },
+          "value": { "en": "July 13, 1954 — Coyoacán, Mexico (age 47)" }
+        },
+        {
+          "label": { "en": "Known For" },
+          "value": { "en": "Self-portraits, Mexican identity, pain as subject matter" }
+        },
+        {
+          "label": { "en": "Auction Record" },
+          "value": { "en": "$54.7M — El Sueño (La Cama), Sotheby's, November 2025" }
+        }
+      ]
+    }
+  ]
+}

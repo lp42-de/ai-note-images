@@ -1,0 +1,623 @@
+{
+  "slug": "a-christmas-carol",
+  "title": {
+    "en": "A Christmas Carol",
+    "zh": "圣诞颂歌",
+    "es": "Un Cuento de Navidad"
+  },
+  "author": "Charles Dickens",
+  "coverImage": "/classic/a-christmas-carol/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Marley's Ghost",
+        "zh": "马利的鬼魂",
+        "es": "El fantasma de Marley"
+      },
+      "coverImage": "/classic/a-christmas-carol/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s1.webp",
+          "text": {
+            "en": "Ebenezer Scrooge is the WORST person in London. He's rich, he's old, and he hates absolutely everything — especially Christmas. His whole personality is saying no. No to charity. No to kindness. No to his nephew's dinner invitation. No to basic human connection. He's basically a human 'do not disturb' sign with a top hat.",
+            "zh": "埃比尼泽·斯克鲁奇是全伦敦最糟糕的人。有钱、老、讨厌一切——尤其是圣诞节。他的全部个性就是说不。不捐钱。不友善。不去侄子家吃饭。不跟任何人产生联系。他基本上就是一个戴礼帽的人形'请勿打扰'牌。",
+            "es": "Ebenezer Scrooge es la PEOR persona de Londres. Es rico, viejo, y odia absolutamente todo — especialmente la Navidad. Toda su personalidad consiste en decir no. No a la caridad. No a la bondad. No a la invitación de su sobrino a cenar. No a la conexión humana básica. Es básicamente un letrero humano de 'no molestar' con sombrero de copa."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s2.webp",
+          "text": {
+            "en": "Dickens literally opens the book by telling us that Scrooge's business partner Jacob Marley is dead. 'Old Marley was as dead as a door-nail.' Same kind of guy as Scrooge — greedy, cold, obsessed with money. Scrooge doesn't miss him as a friend. He misses him as a cost-sharing arrangement. That tells you everything you need to know about this man.",
+            "zh": "狄更斯开头第一句就告诉我们斯克鲁奇的合伙人雅各布·马利死了。'马利死了，像门钉一样死透了。'和斯克鲁奇一样的人——贪婪、冷漠、只认钱。斯克鲁奇不是想念一个朋友。他想念的是分摊成本的安排。这就够你了解这个人了。",
+            "es": "Dickens literalmente abre el libro diciéndonos que el socio de Scrooge, Jacob Marley, está muerto. 'El viejo Marley estaba tan muerto como un clavo de puerta.' El mismo tipo de persona — codicioso, frío, obsesionado con el dinero. Scrooge no lo extraña como amigo. Lo extraña como un acuerdo para compartir gastos. Eso te dice todo lo que necesitas saber sobre este hombre."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s3.webp",
+          "text": {
+            "en": "It's Christmas Eve and Scrooge is at his counting house being awful, as usual. His clerk Bob Cratchit is literally FREEZING because Scrooge refuses to spend money on coal. Bob's sitting there with a scarf on, trying to warm his hands over a single candle. One candle. Because Scrooge monitors the coal supply like it's gold dust.",
+            "zh": "平安夜，斯克鲁奇照常在账房里当恶人。他的职员鲍勃·克拉奇特真的在挨冻，因为斯克鲁奇不肯花钱买煤。鲍勃围着围巾坐在那里，试图用一根蜡烛暖手。一根蜡烛。因为斯克鲁奇监控煤的用量像监控金粉一样。",
+            "es": "Es Nochebuena y Scrooge está en su oficina siendo horrible, como siempre. Su empleado Bob Cratchit literalmente se está CONGELANDO porque Scrooge se niega a gastar en carbón. Bob está ahí sentado con una bufanda, tratando de calentarse las manos sobre una sola vela. Una vela. Porque Scrooge controla el carbón como si fuera polvo de oro."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s4.webp",
+          "text": {
+            "en": "Two gentlemen come asking for donations for the poor and Scrooge literally says 'Are there no prisons? Are there no workhouses?' Like those are SOLUTIONS. Like shoving desperate people into prisons is charity. And when they say some people would rather die than go to a workhouse, Scrooge says 'Then they had better do it and decrease the surplus population.' ICE. COLD.",
+            "zh": "两个先生来募捐帮助穷人，斯克鲁奇直接说'没有监狱吗？没有济贫院吗？'好像那些是解决方案。好像把走投无路的人扔进监狱算慈善。当他们说有些人宁死也不去济贫院时，斯克鲁奇说'那他们最好去死，减少多余人口。'冷。到。骨。子。里。",
+            "es": "Dos señores vienen a pedir donaciones para los pobres y Scrooge literalmente dice '¿No hay prisiones? ¿No hay asilos?' Como si esas fueran SOLUCIONES. Como si meter a personas desesperadas en prisiones fuera caridad. Y cuando le dicen que algunos preferirían morir antes que ir a un asilo, Scrooge dice 'Entonces mejor que lo hagan y reduzcan la población sobrante.' HELADO. TOTAL."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s5.webp",
+          "text": {
+            "en": "His nephew Fred shows up all cheerful like 'Merry Christmas, Uncle!' and Scrooge hits him with 'Bah! Humbug!' That's his catchphrase. Bah humbug. Meaning: Christmas is fake, joy is fake, YOU are fake, everything warm and good in this world is a scam. Fred just laughs it off because he's genuinely a sweetheart. Scrooge does not deserve this man's patience.",
+            "zh": "他侄子弗雷德开开心心跑来说'圣诞快乐，叔叔！'斯克鲁奇一句'呸！骗人的！'怼回去。这是他的口头禅。呸骗人的。意思是：圣诞节是假的，快乐是假的，你也是假的，这个世界上一切温暖美好的东西都是骗局。弗雷德笑笑就算了，因为他是真的心善。斯克鲁奇不配这个人的耐心。",
+            "es": "Su sobrino Fred aparece todo alegre: '!Feliz Navidad, tío!' y Scrooge le suelta '!Bah! !Patrañas!' Esa es su frase célebre. Bah patrañas. Significa: la Navidad es falsa, la alegría es falsa, TÚ eres falso, todo lo cálido y bueno en este mundo es una estafa. Fred se ríe porque genuinamente es un amor. Scrooge no merece la paciencia de este hombre."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s6.webp",
+          "text": {
+            "en": "Here's the thing about Scrooge that Dickens makes painfully clear — the cold doesn't just come FROM him, it IS him. The weather freezes outside and Scrooge freezes inside. No warmth can reach him. Beggars don't approach him. Dogs avoid him. Even BLIND people sense him coming and pull away. He has turned himself into a walking void.",
+            "zh": "有个关于斯克鲁奇的事狄更斯写得很清楚——冷不只是从他身上散发出来的，冷就是他本人。外面天气冻，斯克鲁奇里面也冻。没有温暖能靠近他。乞丐不敢靠近他。狗都绕着他走。连瞎子都能感觉到他来了然后躲开。他把自己变成了一个行走的虚空。",
+            "es": "Esto es lo que Dickens deja dolorosamente claro sobre Scrooge — el frío no solo VIENE de él, ES él. El clima congela afuera y Scrooge congela adentro. Ningún calor puede alcanzarlo. Los mendigos no se le acercan. Los perros lo evitan. Hasta los CIEGOS lo sienten venir y se apartan. Se ha convertido en un vacío ambulante."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s7.webp",
+          "text": {
+            "en": "That night, Scrooge goes home to his dark, cold, empty house. He lives alone in rooms that used to belong to Marley. And then he sees something on his door knocker that stops him dead. Marley's face. Just his dead partner's face, glowing and staring at him with ghostly spectacles. Scrooge tells himself it's nothing. But you can FEEL the dread starting to crawl in.",
+            "zh": "那天晚上，斯克鲁奇回到他又黑又冷又空的家。他独自住在马利以前的房间里。然后他看到门环上的东西让他僵在原地。马利的脸。就……他死去的合伙人的脸，发着光，戴着幽灵眼镜盯着他。斯克鲁奇告诉自己没什么。但你能感觉到恐惧开始慢慢爬上来了。",
+            "es": "Esa noche, Scrooge vuelve a su casa oscura, fría y vacía. Vive solo en habitaciones que fueron de Marley. Y entonces ve algo en la aldaba que lo detiene en seco. La cara de Marley. Solo la cara de su socio muerto, brillando y mirándolo con anteojos fantasmales. Scrooge se dice que no es nada. Pero puedes SENTIR el terror empezando a arrastrarse."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s8.webp",
+          "text": {
+            "en": "He tries to ignore it. Locks himself in his room. Sits by a tiny fire. And then every bell in the house starts ringing. All at once. Then silence. Then footsteps on the stairs. Heavy footsteps, dragging something. The door flies open and there stands Jacob Marley's GHOST — transparent, wrapped in massive chains made of cashboxes and ledgers and padlocks.",
+            "zh": "他试图无视这一切。把自己锁在房间里。坐在一小堆火旁。然后屋里所有的铃铛都开始响了。同时响。然后寂静。然后楼梯上传来脚步声。沉重的脚步声，拖着什么东西。门猛地打开，站在那里的是雅各布·马利的鬼魂——透明的，缠着巨大的锁链，上面挂满了钱箱、账本和锁。",
+            "es": "Intenta ignorarlo. Se encierra en su habitación. Se sienta junto a un fuego diminuto. Y entonces todas las campanas de la casa empiezan a sonar. Todas a la vez. Luego silencio. Luego pasos en la escalera. Pasos pesados, arrastrando algo. La puerta se abre de golpe y ahí está el FANTASMA de Jacob Marley — transparente, envuelto en cadenas enormes hechas de cajas de dinero, libros de cuentas y candados."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s9.webp",
+          "text": {
+            "en": "Marley has been wandering the earth for seven years, unable to rest. Those chains? They're every selfish choice he made in life. Every time he looked away from someone in need. Every time he chose profit over people. He forged them link by link, yard by yard, and now he drags them through eternity. And Scrooge's chain? It's even LONGER. It was already this long seven years ago.",
+            "zh": "马利在地球上游荡了七年，无法安息。那些锁链？是他活着时每一个自私的选择。每一次他对需要帮助的人视而不见。每一次他选择利润而不是人。他一环一环、一码一码地锻造出来的，现在要拖着它们走过永恒。而斯克鲁奇的链条？还要更长。七年前就已经这么长了。",
+            "es": "Marley ha vagado por la tierra durante siete años sin poder descansar. ¿Esas cadenas? Son cada decisión egoísta que tomó en vida. Cada vez que miró hacia otro lado ante alguien necesitado. Cada vez que eligió ganancias sobre personas. Las forjó eslabón por eslabón, metro por metro, y ahora las arrastra por la eternidad. ¿Y la cadena de Scrooge? Es aún MÁS LARGA. Ya era así de larga hace siete años."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s10.webp",
+          "text": {
+            "en": "Marley tells Scrooge he's here to warn him. Three spirits are coming tonight — Christmas Past, Present, and Future. This is Scrooge's ONLY chance to avoid Marley's fate. Then Marley flies out the window and joins a sky full of chained ghosts, all wailing, reaching down toward homeless people on the street, desperate to help but unable to. It is genuinely terrifying.",
+            "zh": "马利告诉斯克鲁奇他来是为了警告他。今晚三个幽灵会来——过去的圣诞、现在的圣诞和未来的圣诞。这是斯克鲁奇唯一的机会避免马利的命运。然后马利飞出窗外，加入满天锁链缠身的鬼魂，全在哀嚎，向街上的流浪者伸手，拼命想帮忙却无能为力。真的毛骨悚然。",
+            "es": "Marley le dice a Scrooge que vino a advertirle. Tres espíritus vendrán esta noche — Navidad Pasada, Presente y Futura. Esta es la ÚNICA oportunidad de Scrooge para evitar el destino de Marley. Luego Marley sale volando por la ventana y se une a un cielo lleno de fantasmas encadenados, todos lamentándose, tratando de ayudar a personas sin hogar pero sin poder hacerlo. Es genuinamente aterrador."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/a-christmas-carol/art/ch1-s11.webp",
+          "text": {
+            "en": "Scrooge tries to convince himself it was all a dream. Bad cheese. Indigestion. A trick of the light. Anything but the truth. But deep down? He's shaken. For the first time in decades, Ebenezer Scrooge is genuinely afraid. And honestly? He should be. Because what's coming next is going to take everything he thought he knew about himself and WRECK it.",
+            "zh": "斯克鲁奇试图说服自己那只是个梦。奶酪吃坏了。消化不良。眼花了。什么都行就是不能是真的。但内心深处？他动摇了。几十年来第一次，埃比尼泽·斯克鲁奇是真的害怕了。说实话？他应该害怕。因为接下来发生的事会把他以为了解的自己彻底击碎。",
+            "es": "Scrooge intenta convencerse de que todo fue un sueño. Queso en mal estado. Indigestión. Un truco de la luz. Cualquier cosa menos la verdad. ¿Pero en el fondo? Está temblando. Por primera vez en décadas, Ebenezer Scrooge está genuinamente asustado. ¿Y sinceramente? Debería estarlo. Porque lo que viene va a tomar todo lo que creía saber sobre sí mismo y DESTROZARLO."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Ghost of Christmas Past",
+        "zh": "过去之灵",
+        "es": "El Fantasma de la Navidad Pasada"
+      },
+      "coverImage": "/classic/a-christmas-carol/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s1.webp",
+          "text": {
+            "en": "The clock strikes one and a strange glowing figure appears beside Scrooge's bed. The Ghost of Christmas Past looks like a child and an old person at the same time, with a jet of light streaming from the top of its head. It's beautiful and unsettling. It takes Scrooge's hand and suddenly they're FLYING through the air, back through time.",
+            "zh": "钟敲一点，一个奇怪的发光身影出现在斯克鲁奇床边。过去圣诞的幽灵看起来既像孩子又像老人，头顶射出一道光柱。美丽又令人不安。它握住斯克鲁奇的手，突然他们飞了起来，穿越时空回到过去。",
+            "es": "El reloj marca la una y una extraña figura luminosa aparece junto a la cama de Scrooge. El Fantasma de la Navidad Pasada parece un niño y un anciano al mismo tiempo, con un chorro de luz brotando de su cabeza. Es hermoso e inquietante. Toma la mano de Scrooge y de repente están VOLANDO por el aire, retrocediendo en el tiempo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s2.webp",
+          "text": {
+            "en": "They arrive at Scrooge's old boarding school. It's Christmas break and every other kid has gone home to their families. But there's one boy sitting alone in the empty schoolroom, reading by a dying candle. It's young Ebenezer. Abandoned by his father. Forgotten by everyone. And present-day Scrooge starts to CRY. When was the last time this man shed a single tear?",
+            "zh": "他们来到斯克鲁奇的旧寄宿学校。圣诞假期其他孩子都回家和家人团聚了。但有一个男孩独自坐在空荡荡的教室里，就着快灭的蜡烛看书。那是年幼的埃比尼泽。被父亲抛弃。被所有人遗忘。而现在的斯克鲁奇开始哭了。这个男人上一次流泪是什么时候？",
+            "es": "Llegan al viejo internado de Scrooge. Son vacaciones de Navidad y todos los niños se fueron a casa con sus familias. Pero hay un chico sentado solo en el aula vacía, leyendo junto a una vela moribunda. Es el joven Ebenezer. Abandonado por su padre. Olvidado por todos. Y el Scrooge del presente empieza a LLORAR. ¿Cuándo fue la última vez que este hombre derramó una sola lágrima?"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s3.webp",
+          "text": {
+            "en": "Here's the thing that CHANGES how you see Scrooge — he wasn't BORN cruel. He was made that way. His father resented him. He spent Christmas after Christmas alone in that cold school while other kids went home to warmth and love. Books were his only friends — Ali Baba, Robinson Crusoe. You start to understand: the coldness isn't who he is. It's armor.",
+            "zh": "这件事彻底改变了你看斯克鲁奇的方式——他不是天生残忍的。是被逼成这样的。他爸怨恨他。一个又一个圣诞节他独自待在冰冷的学校里，其他孩子回家享受温暖和爱。书是他唯一的朋友——阿里巴巴、鲁宾逊。你开始理解了：冷漠不是他的本性。是盔甲。",
+            "es": "Esto es lo que CAMBIA cómo ves a Scrooge — no NACIÓ cruel. Lo hicieron así. Su padre lo resentía. Pasó Navidad tras Navidad solo en esa escuela fría mientras otros niños iban a casa con calidez y amor. Los libros eran sus únicos amigos — Alí Babá, Robinson Crusoe. Empiezas a entender: la frialdad no es quien es. Es una armadura."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s4.webp",
+          "text": {
+            "en": "Then one Christmas, his little sister Fan bursts through the schoolroom door. 'I've come to bring you HOME, brother!' Their father has changed his mind. Fan is so full of light and love and excitement, and young Ebenezer's face just BREAKS OPEN with happiness. Fan grew up to be Fred's mother — she died young. And suddenly you understand why Fred keeps reaching out to his uncle. He's his mother's son.",
+            "zh": "然后有一年圣诞，他的小妹妹范冲进教室门。'我来带你回家，哥哥！'他们的父亲改主意了。范浑身散发着光芒、爱和兴奋，年幼的埃比尼泽的脸上绽放出快乐。范长大后成了弗雷德的妈妈——她很年轻就去世了。突然你明白了为什么弗雷德一直向叔叔伸出手。他是他妈妈的儿子。",
+            "es": "Entonces una Navidad, su hermanita Fan irrumpe por la puerta del aula. '!Vine a llevarte a CASA, hermano!' Su padre cambió de opinión. Fan está llena de luz, amor y emoción, y la cara del joven Ebenezer simplemente SE ILUMINA de felicidad. Fan creció y se convirtió en la madre de Fred — murió joven. Y de repente entiendes por qué Fred sigue acercándose a su tío. Es hijo de su madre."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s5.webp",
+          "text": {
+            "en": "Then the spirit shows him Fezziwig's Christmas party. Fezziwig was Scrooge's old boss when he was a young apprentice — loud, generous, RADIANT with joy. He claps his hands and the whole warehouse transforms into a dance hall. Fiddle music, mountains of food, everyone laughing. This man turned an ordinary room into pure magic. And he did it just because he COULD.",
+            "zh": "然后幽灵给他看了费兹威格的圣诞派对。费兹威格是斯克鲁奇年轻当学徒时的老东家——嗓门大、慷慨、浑身散发着快乐的光。他一拍手，整个仓库就变成了舞厅。小提琴音乐、堆积如山的食物、每个人都在笑。这个人把一间普通的屋子变成了纯粹的魔法。而他这样做只因为他能。",
+            "es": "Luego el espíritu le muestra la fiesta de Navidad de Fezziwig. Fezziwig era el antiguo jefe de Scrooge cuando era joven aprendiz — ruidoso, generoso, RADIANTE de alegría. Aplaude y todo el almacén se transforma en salón de baile. Música de violín, montañas de comida, todos riendo. Este hombre convirtió un cuarto ordinario en pura magia. Y lo hizo solo porque PODÍA."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s6.webp",
+          "text": {
+            "en": "Young Scrooge is DANCING. Laughing. He's light and happy and human. And Fezziwig didn't even spend that much money doing it. The spirit points this out. Scrooge defends Fezziwig — says the man had the power to make his workers' lives happy or miserable, and he CHOSE happiness. Then Scrooge thinks of Bob Cratchit, freezing in his office, and guilt flickers across his face for the first time.",
+            "zh": "年轻的斯克鲁奇在跳舞。在笑。他轻快、快乐、有人情味。而费兹威格甚至没花多少钱。幽灵指出了这一点。斯克鲁奇为费兹威格辩护——说这个人有能力让工人快乐或痛苦，而他选择了快乐。然后斯克鲁奇想到了鲍勃·克拉奇特，在办公室里冻得发抖，内疚第一次在他脸上闪过。",
+            "es": "El joven Scrooge está BAILANDO. Riendo. Es ligero, feliz y humano. Y Fezziwig ni siquiera gastó tanto dinero. El espíritu señala esto. Scrooge defiende a Fezziwig — dice que ese hombre tenía el poder de hacer felices o miserables a sus trabajadores, y ELIGIÓ la felicidad. Luego piensa en Bob Cratchit, congelándose en su oficina, y la culpa cruza su rostro por primera vez."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s7.webp",
+          "text": {
+            "en": "But the warmest memory becomes the most painful one. The spirit shows him Belle — the woman who loved him when he was young and kind and poor. She's standing in front of him with tears in her eyes, telling him that money has replaced her in his heart. That a golden idol now sits where she used to be. And she's RELEASING him from their engagement.",
+            "zh": "但最温暖的记忆变成了最痛苦的。幽灵给他看了贝儿——那个在他年轻、善良、贫穷时爱他的女人。她站在他面前含着眼泪，告诉他钱已经取代了她在他心中的位置。一个金色的偶像坐在了她曾经在的地方。她在解除他们的婚约。",
+            "es": "Pero el recuerdo más cálido se convierte en el más doloroso. El espíritu le muestra a Belle — la mujer que lo amaba cuando era joven, amable y pobre. Está frente a él con lágrimas en los ojos, diciéndole que el dinero la ha reemplazado en su corazón. Que un ídolo dorado ahora ocupa su lugar. Y lo está LIBERANDO de su compromiso."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s8.webp",
+          "text": {
+            "en": "Young Scrooge doesn't even fight for her. Doesn't argue. Doesn't say 'no, wait, YOU matter more.' He just lets her walk away. Because deep down, she's right — he already chose money over love. He just didn't have the courage to admit it. And present-day Scrooge watches this with AGONY written across his face, because he knows she was the last person who ever truly loved him.",
+            "zh": "年轻的斯克鲁奇甚至没有挽留她。没有争辩。没有说'不，等等，你更重要。'他就这样看着她离开。因为在内心深处，她是对的——他已经选了钱而不是爱。他只是没有勇气承认。而现在的斯克鲁奇脸上写满了痛苦地看着，因为他知道她是最后一个真心爱过他的人。",
+            "es": "El joven Scrooge ni siquiera lucha por ella. No discute. No dice 'no, espera, TÚ importas más.' Simplemente la deja irse. Porque en el fondo, ella tiene razón — ya eligió el dinero sobre el amor. Solo no tuvo el coraje de admitirlo. Y el Scrooge del presente observa con AGONÍA escrita en su cara, porque sabe que ella fue la última persona que realmente lo amó."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s9.webp",
+          "text": {
+            "en": "Then the spirit twists the knife harder. It shows Belle years later — married to another man, happy, surrounded by laughing children in a warm house on Christmas Eve. Her husband mentions seeing old Scrooge sitting alone at his desk, and Belle feels a moment of pity. The life Scrooge COULD have had. The family he threw away for gold coins and ledger books.",
+            "zh": "然后幽灵把刀拧得更深。它让他看到多年后的贝儿——嫁给了另一个人，幸福的，平安夜温暖的家里围绕着欢笑的孩子。她丈夫提到看见老斯克鲁奇独自坐在办公桌前，贝儿流露出一瞬间的怜悯。斯克鲁奇本可以拥有的人生。他为金币和账本抛弃的家庭。",
+            "es": "Luego el espíritu retuerce el cuchillo más fuerte. Le muestra a Belle años después — casada con otro hombre, feliz, rodeada de niños riendo en una casa cálida en Nochebuena. Su esposo menciona haber visto al viejo Scrooge sentado solo en su escritorio, y Belle siente un momento de compasión. La vida que Scrooge PODRÍA haber tenido. La familia que tiró por monedas de oro y libros de cuentas."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/a-christmas-carol/art/ch2-s10.webp",
+          "text": {
+            "en": "Scrooge can't take any more. He begs the spirit to stop. He grabs the spirit's glowing cap — the thing that controls its light — and forces it down, trying desperately to extinguish the past. But the light keeps leaking out from underneath. Because that's the thing about your past, right? You can try to bury it. You can try to smother it. But it never fully goes dark.",
+            "zh": "斯克鲁奇受不了了。他求幽灵停下。他抓住幽灵发光的帽子——控制光芒的东西——用力按下去，拼命想熄灭过去。但光一直从下面往外漏。因为过去就是这样的不是吗？你可以试着埋葬它。你可以试着闷死它。但它永远不会完全暗下去。",
+            "es": "Scrooge no puede soportar más. Le suplica al espíritu que pare. Agarra el gorro brillante del espíritu — lo que controla su luz — y lo presiona hacia abajo, tratando desesperadamente de extinguir el pasado. Pero la luz sigue escapándose por debajo. Porque así es el pasado, ¿verdad? Puedes intentar enterrarlo. Puedes intentar sofocarlo. Pero nunca se apaga del todo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Ghost of Christmas Present",
+        "zh": "现在之灵",
+        "es": "El Fantasma de la Navidad Presente"
+      },
+      "coverImage": "/classic/a-christmas-carol/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/a-christmas-carol/art/ch3-s1.webp",
+          "text": {
+            "en": "The second spirit is the COMPLETE OPPOSITE of Scrooge. The Ghost of Christmas Present is this enormous, joyful giant in a green robe lined with fur, sitting on a throne made entirely of food — turkeys, geese, cakes, fruit, everything delicious you can imagine. He's warm and loud and generous, laughing from his belly. He basically IS Christmas come to life.",
+            "zh": "第二个幽灵和斯克鲁奇完全相反。现在圣诞的幽灵是一个巨大的、快乐的巨人，穿着绿色毛皮长袍，坐在完全由食物堆成的宝座上——火鸡、鹅、蛋糕、水果，你能想到的所有美味。他温暖、嗓门大、慷慨，发自肚子里的大笑。他基本上就是圣诞节本人活过来了。",
+            "es": "El segundo espíritu es lo COMPLETAMENTE OPUESTO a Scrooge. El Fantasma de la Navidad Presente es un gigante enorme y alegre con una túnica verde forrada de piel, sentado en un trono hecho enteramente de comida — pavos, gansos, pasteles, frutas, todo lo delicioso que puedas imaginar. Es cálido, ruidoso y generoso, riendo desde el estómago. Básicamente ES la Navidad hecha vida."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/a-christmas-carol/art/ch3-s2.webp",
+          "text": {
+            "en": "He tells Scrooge he has over eighteen hundred brothers — because a new Ghost of Christmas Present is born every single year. He only lives for one day: Christmas Day itself. That detail is so Dickens. The spirit of generosity is reborn fresh every year, which means every year we get a new chance to be generous too. Do you see what he's doing there?",
+            "zh": "他告诉斯克鲁奇他有一千八百多个兄弟——因为每年都会诞生一个新的现在圣诞幽灵。他只活一天：圣诞节当天。这个细节太狄更斯了。慷慨的精神每年都会重新诞生，意味着每年我们都有新的机会去慷慨。你看到他在干什么了吗？",
+            "es": "Le dice a Scrooge que tiene más de mil ochocientos hermanos — porque un nuevo Fantasma de la Navidad Presente nace cada año. Solo vive un día: el día de Navidad mismo. Ese detalle es tan Dickens. El espíritu de la generosidad renace cada año, lo que significa que cada año tenemos una nueva oportunidad de ser generosos. ¿Ves lo que está haciendo ahí?"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/a-christmas-carol/art/ch3-s3.webp",
+          "text": {
+            "en": "The spirit takes Scrooge through London on Christmas morning and the city is ALIVE. People who have almost nothing are sharing what little food they have. Bakers are opening their ovens so poor families can cook their dinners. Families laughing. Strangers being kind. The spirit sprinkles something from his torch on the food of the poor — not making it richer, just making it taste like love.",
+            "zh": "幽灵带斯克鲁奇穿过圣诞早晨的伦敦，整座城市都活了。几乎什么都没有的人在分享他们仅有的食物。面包师打开烤炉让穷苦家庭来烤晚餐。家人们在笑。陌生人在互相友善。幽灵从火炬上撒下什么东西到穷人的食物上——不是让食物更丰盛，只是让它尝起来像爱。",
+            "es": "El espíritu lleva a Scrooge por Londres la mañana de Navidad y la ciudad está VIVA. Personas que casi no tienen nada comparten la poca comida que tienen. Los panaderos abren sus hornos para que las familias pobres cocinen sus cenas. Familias riendo. Extraños siendo amables. El espíritu rocía algo de su antorcha sobre la comida de los pobres — no la hace más rica, solo le da sabor a amor."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/a-christmas-carol/art/ch3-s4.webp",
+          "text": {
+            "en": "Scrooge watches all of it like an alien seeing Earth for the first time. He asks the spirit if the torch's magic can be sprinkled on any food, and the spirit says yes — but especially on a poor dinner, because that's where it's needed most. Think about that. The spirit doesn't bless the rich man's feast. It blesses the thin soup. Because love isn't about abundance — it's about attention.",
+            "zh": "斯克鲁奇看着这一切，像外星人第一次看到地球。他问幽灵火炬的魔法能撒在任何食物上吗，幽灵说是的——但尤其是穷人的晚餐，因为那里最需要。想想这个。幽灵不祝福富人的盛宴。它祝福的是稀汤。因为爱不是关于丰盛——是关于关注。",
+            "es": "Scrooge observa todo como un extraterrestre viendo la Tierra por primera vez. Le pregunta al espíritu si la magia de la antorcha puede rociarse en cualquier comida, y el espíritu dice sí — pero especialmente en una cena pobre, porque ahí es donde más se necesita. Piensa en eso. El espíritu no bendice el festín del rico. Bendice la sopa aguada. Porque el amor no se trata de abundancia — se trata de atención."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/a-christmas-carol/art/ch3-s5.webp",
+          "text": {
+            "en": "Then they visit Scrooge's nephew Fred's Christmas party. Fred is raising a toast to Uncle Scrooge — the man who literally just insulted him and slammed a door in his face hours ago. No bitterness. No grudge. No 'well FINE then.' Fred says Scrooge's bad temper only punishes Scrooge himself. And you know what? Fred is absolutely RIGHT. Scrooge's misery hurts nobody more than it hurts Scrooge.",
+            "zh": "然后他们去了斯克鲁奇侄子弗雷德的圣诞派对。弗雷德正在为斯克鲁奇叔叔举杯——就是几个小时前刚刚侮辱他、把门摔在他脸上的那个人。没有苦涩。没有怨恨。没有'那好吧随你。'弗雷德说叔叔的坏脾气最伤害的是他自己。你知道吗？弗雷德完全正确。斯克鲁奇的痛苦伤害任何人都不如伤害他自己多。",
+            "es": "Luego visitan la fiesta de Navidad del sobrino Fred. Fred está brindando por el tío Scrooge — el hombre que literalmente lo insultó y le cerró la puerta en la cara hace unas horas. Sin amargura. Sin rencor. Sin 'pues BIEN entonces.' Fred dice que el mal humor de Scrooge solo castiga al propio Scrooge. ¿Y sabes qué? Fred tiene TODA la razón. La miseria de Scrooge no lastima a nadie tanto como a él mismo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/a-christmas-carol/art/ch3-s6.webp",
+          "text": {
+            "en": "The party guests play a guessing game and the answer is 'Uncle Scrooge' and everyone LAUGHS. Not cruelly — but the way you laugh about someone who's become a joke, a cautionary tale. Scrooge stands there invisible, watching people enjoy themselves, and you can see this tiny crack forming in his shell. He actually wants to JOIN IN. He's forgotten how, but something in him remembers what fun feels like.",
+            "zh": "派对上大家玩猜谜游戏，答案是'斯克鲁奇叔叔'，所有人都笑了。不是恶意的——而是那种你笑话一个已经变成笑柄、变成反面教材的人的方式。斯克鲁奇隐形地站在那里，看着人们开心，你能看到他壳上一条小小的裂缝在形成。他其实想加入。他忘了怎么做，但他内心深处还记得快乐是什么感觉。",
+            "es": "Los invitados juegan a las adivinanzas y la respuesta es 'el tío Scrooge' y todos se RÍEN. No cruelmente — sino como te ríes de alguien que se ha convertido en un chiste, una historia de advertencia. Scrooge está ahí invisible, viendo a la gente divertirse, y puedes ver una pequeña grieta formándose en su coraza. Realmente quiere UNIRSE. Ha olvidado cómo, pero algo en él recuerda cómo se siente la diversión."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/a-christmas-carol/art/ch3-s7.webp",
+          "text": {
+            "en": "The spirit shows him joy EVERYWHERE. Miners singing carols deep underground. Lighthouse keepers sharing a Christmas toast in the middle of a storm. Sailors humming holiday songs alone at sea. People with nothing, people in the hardest circumstances imaginable, still finding reasons to celebrate. And Scrooge — the richest man in any room he enters — is the poorest person in all of London.",
+            "zh": "幽灵让他看到快乐无处不在。矿工在地底深处唱颂歌。灯塔看守人在暴风雨中共享圣诞祝酒。水手在海上独自哼着节日歌曲。什么都没有的人，处在最艰难环境里的人，仍然在找理由庆祝。而斯克鲁奇——他走进任何房间都是最有钱的人——却是全伦敦最穷的人。",
+            "es": "El espíritu le muestra alegría EN TODAS PARTES. Mineros cantando villancicos en las profundidades. Fareros compartiendo un brindis navideño en medio de una tormenta. Marineros tarareando canciones festivas solos en el mar. Personas sin nada, en las circunstancias más difíciles imaginables, aún encontrando razones para celebrar. Y Scrooge — el hombre más rico en cualquier habitación — es la persona más pobre de todo Londres."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/a-christmas-carol/art/ch3-s8.webp",
+          "text": {
+            "en": "Before the spirit vanishes, he opens his robe to reveal two starving children clinging to his legs. They're skeletal, wretched, barely human. The boy is called Ignorance. The girl is called Want. They represent humanity's greatest failures — the things we choose not to see. And the spirit throws Scrooge's own words right back at him: 'Are there no prisons? Are there no workhouses?' DEVASTATING.",
+            "zh": "幽灵消失之前，打开长袍，露出两个饥饿的孩子紧抓着他的腿。他们骨瘦如柴，凄惨，几乎不像人。男孩叫无知。女孩叫贫穷。他们代表人类最大的失败——我们选择不去看的东西。幽灵把斯克鲁奇自己的话原封不动还给了他：'没有监狱吗？没有济贫院吗？'毁灭性的一击。",
+            "es": "Antes de desvanecerse, el espíritu abre su túnica y revela dos niños hambrientos aferrados a sus piernas. Están esqueléticos, miserables, apenas humanos. El niño se llama Ignorancia. La niña se llama Necesidad. Representan los mayores fracasos de la humanidad — las cosas que elegimos no ver. Y el espíritu le devuelve sus propias palabras: '¿No hay prisiones? ¿No hay asilos?' DEVASTADOR."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Cratchit Family",
+        "zh": "克拉奇特一家",
+        "es": "La familia Cratchit"
+      },
+      "coverImage": "/classic/a-christmas-carol/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s1.webp",
+          "text": {
+            "en": "But BEFORE the spirit shows Scrooge those terrifying children, he takes him somewhere that changes everything: Bob Cratchit's house. Bob makes almost nothing — fifteen shillings a week — because Scrooge pays him as little as humanly possible. And yet this family is making Christmas HAPPEN. They're pulling off a miracle on almost zero budget.",
+            "zh": "但在幽灵给斯克鲁奇看那些可怕的孩子之前，他先带他去了一个改变一切的地方：鲍勃·克拉奇特的家。鲍勃几乎不挣钱——每周十五先令——因为斯克鲁奇给他发的工资低到不能再低。但这一家人把圣诞节给过出来了。他们在几乎没有预算的情况下创造了一个奇迹。",
+            "es": "Pero ANTES de mostrarle esos niños aterradores, el espíritu lo lleva a un lugar que lo cambia todo: la casa de Bob Cratchit. Bob gana casi nada — quince chelines a la semana — porque Scrooge le paga lo mínimo humanamente posible. Y sin embargo esta familia está haciendo que la Navidad SUCEDA. Están logrando un milagro con casi cero presupuesto."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s2.webp",
+          "text": {
+            "en": "Mrs. Cratchit is cooking a tiny goose like it's a feast for royalty. The kids are setting the table like they're expecting the queen. Everything is small — the goose, the portions, the house itself. But nobody CARES. Because they have each other and they have today and right now, that is completely, absolutely enough.",
+            "zh": "克拉奇特太太烤一只小小的鹅，像是在为皇室准备宴席。孩子们摆桌子像是在迎接女王。一切都是小的——鹅、分量、房子本身。但没人在意。因为他们有彼此，他们有今天，而现在，这完全、绝对地足够了。",
+            "es": "La señora Cratchit cocina un ganso diminuto como si fuera un banquete real. Los niños ponen la mesa como si esperaran a la reina. Todo es pequeño — el ganso, las porciones, la casa misma. Pero a nadie le IMPORTA. Porque se tienen unos a otros y tienen el hoy, y ahora mismo, eso es completa y absolutamente suficiente."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s3.webp",
+          "text": {
+            "en": "The Cratchit kids are losing their MINDS over a Christmas pudding. A PUDDING. Something Scrooge wouldn't even notice on a table. When it comes out of the pot, they cheer like they've won the lottery. Mrs. Cratchit had been secretly terrified it wouldn't turn out — that there wouldn't be enough flour, that it might be too small. But it's perfect. Round and firm and spotted with raisins. And enough.",
+            "zh": "克拉奇特家的孩子们为一个圣诞布丁疯了。一个布丁！斯克鲁奇在桌上连看都不会看一眼的东西。当布丁从锅里端出来时，他们欢呼得像中了彩票。克拉奇特太太一直偷偷担心布丁做不好——面粉不够，可能太小了。但它完美。圆圆的、结实的、点缀着葡萄干。而且够吃。",
+            "es": "Los niños Cratchit ENLOQUECEN por un pudín de Navidad. UN PUDÍN. Algo que Scrooge ni notaría en una mesa. Cuando sale de la olla, celebran como si hubieran ganado la lotería. La señora Cratchit había estado secretamente aterrorizada de que no saliera bien — que no hubiera suficiente harina, que fuera demasiado pequeño. Pero es perfecto. Redondo, firme y salpicado de pasas. Y suficiente."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s4.webp",
+          "text": {
+            "en": "And then there's Tiny Tim. Bob Cratchit's youngest son. He walks with a little crutch and sits on a tiny stool by his father's side because the family can't afford the medical treatment that could save him. He's small and frail and sweet and brave, and he says 'God bless us, every one!' I'm sorry but I need a moment. That line has made people cry for almost two hundred years.",
+            "zh": "然后就是小蒂姆。鲍勃·克拉奇特最小的儿子。他拄着小拐杖走路，坐在父亲身边的小凳子上，因为家里付不起能救他的医药费。他又小又瘦弱又善良又勇敢，他说'上帝保佑我们每一个人！'不好意思我需要缓一下。这句话让人们哭了将近两百年了。",
+            "es": "Y luego está Tiny Tim. El hijo menor de Bob Cratchit. Camina con una pequeña muleta y se sienta en un banquito al lado de su padre porque la familia no puede pagar el tratamiento médico que podría salvarlo. Es pequeño, frágil, dulce y valiente, y dice '!Dios nos bendiga a todos!' Perdón pero necesito un momento. Esa frase ha hecho llorar a la gente durante casi doscientos años."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s5.webp",
+          "text": {
+            "en": "Bob carries Tim on his shoulders to church. He tells the family that Tim hopes people see him in church because he's disabled and it might remind them of how Jesus healed the sick. A CHILD thinking about making OTHER people feel better about their faith. This kid has more generosity in his little finger than Scrooge has in his entire fortune. And he's DYING because Scrooge won't pay a living wage.",
+            "zh": "鲍勃背着蒂姆去教堂。他告诉家人蒂姆希望人们在教堂看到他，因为他有残疾，这可能会让人想起耶稣治愈病人。一个孩子在想着怎么让别人对信仰感觉更好。这个孩子小指头里的慷慨比斯克鲁奇全部的财富都多。而他正在死去，因为斯克鲁奇不肯付一份能活下去的工资。",
+            "es": "Bob carga a Tim en sus hombros hasta la iglesia. Le cuenta a la familia que Tim espera que la gente lo vea en la iglesia porque es discapacitado y podría recordarles cómo Jesús sanaba a los enfermos. Un NIÑO pensando en hacer sentir mejor a OTRAS personas sobre su fe. Este niño tiene más generosidad en su meñique que Scrooge en toda su fortuna. Y se está MURIENDO porque Scrooge no paga un salario digno."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s6.webp",
+          "text": {
+            "en": "Scrooge asks the spirit if Tiny Tim will live. And the spirit's answer guts him: 'I see a vacant seat by the poor chimney corner, and a crutch without an owner.' If the future stays on this path, Tim will die. And it's not fate. It's not some cosmic plan. It's POVERTY. The poverty that Scrooge actively creates by paying Bob nothing and caring about nobody but himself.",
+            "zh": "斯克鲁奇问幽灵小蒂姆会活下来吗。幽灵的回答让他心碎：'我看到穷人壁炉角一把空椅子，和一根没有主人的拐杖。'如果未来不改变，蒂姆会死。这不是命运。不是什么宇宙安排。是贫穷。是斯克鲁奇主动制造的贫穷——给鲍勃发几乎没有的工资，除了自己谁都不关心。",
+            "es": "Scrooge le pregunta al espíritu si Tiny Tim vivirá. Y la respuesta lo destroza: 'Veo un asiento vacío junto a la pobre chimenea, y una muleta sin dueño.' Si el futuro sigue este camino, Tim morirá. Y no es destino. No es algún plan cósmico. Es POBREZA. La pobreza que Scrooge activamente crea pagándole nada a Bob y sin importarle nadie más que él mismo."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s7.webp",
+          "text": {
+            "en": "What absolutely kills me is that Bob Cratchit raises a toast to Scrooge. His BOSS. The man who underpays him, freezes him, and treats him like dirt. Mrs. Cratchit refuses at first — she calls Scrooge an odious, stingy, hard, unfeeling man and says she'll drink to his health for Bob's sake, not Scrooge's. Tell us how you REALLY feel, Mrs. C. But she does it. Because Bob asks her to. Because Bob is THAT good.",
+            "zh": "最让我受不了的是鲍勃·克拉奇特举杯敬斯克鲁奇。他的老板。那个给他少发工资、让他挨冻、把他当尘土的人。克拉奇特太太一开始拒绝——她说斯克鲁奇是个可恶的、吝啬的、冷酷无情的人，说她是看在鲍勃面子上才喝的，不是为斯克鲁奇。克太太你就直说吧。但她还是举杯了。因为鲍勃求她。因为鲍勃就是这么好的人。",
+            "es": "Lo que absolutamente me mata es que Bob Cratchit brinda por Scrooge. Su JEFE. El hombre que le paga de menos, lo congela y lo trata como basura. La señora Cratchit se niega al principio — llama a Scrooge un hombre odioso, tacaño, duro e insensible y dice que beberá por su salud por Bob, no por Scrooge. Dinos lo que REALMENTE piensas, señora C. Pero lo hace. Porque Bob se lo pide. Porque Bob es ASÍ de bueno."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s8.webp",
+          "text": {
+            "en": "The Cratchit family doesn't have enough food. They don't have enough heat. They definitely don't have enough money for medicine. But they have EACH OTHER. And watching them — the laughter, the love, the sheer gratitude for a pudding and a tiny goose — Scrooge finally, FINALLY understands what he traded away all those years ago when he let Belle walk out the door. He chose money. They chose life.",
+            "zh": "克拉奇特一家没有足够的食物。没有足够的暖气。当然也没有足够的钱买药。但他们有彼此。看着他们——笑声、爱、对一个布丁和一只小鹅发自内心的感恩——斯克鲁奇终于、终于明白了那些年前他让贝儿走出门时放弃了什么。他选了钱。他们选了生活。",
+            "es": "La familia Cratchit no tiene suficiente comida. No tiene suficiente calefacción. Definitivamente no tiene suficiente dinero para medicinas. Pero se tienen los UNOS A LOS OTROS. Y viéndolos — la risa, el amor, la pura gratitud por un pudín y un ganso diminuto — Scrooge finalmente, FINALMENTE entiende lo que sacrificó todos esos años cuando dejó que Belle saliera por la puerta. Él eligió el dinero. Ellos eligieron la vida."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s9.webp",
+          "text": {
+            "en": "After the Cratchits, the fire is blazing in earnest now. Scrooge isn't just watching anymore — each vision is a hammer blow cracking through decades of ice. The lonely schoolboy. The love he threw away. Fezziwig's lesson about kindness. A dying child whose father still toasts the man responsible. The walls Scrooge built are coming down brick by brick. And he can't stop it.",
+            "zh": "看完克拉奇特一家后，火烧得更旺了。斯克鲁奇不再只是旁观——每一个画面都是重锤，击穿几十年的冰层。孤独的少年。他抛弃的爱情。费兹威格关于善良的课程。一个快死的孩子，他的父亲仍然为那个要负责任的人举杯。斯克鲁奇建的墙正在一砖一砖地倒塌。他无法阻止。",
+            "es": "Después de los Cratchit, el fuego arde con fuerza. Scrooge ya no solo observa — cada visión es un martillazo rompiendo décadas de hielo. El niño solitario. El amor que tiró. La lección de Fezziwig sobre la bondad. Un niño moribundo cuyo padre aún brinda por el hombre responsable. Los muros que Scrooge construyó se derrumban ladrillo por ladrillo. Y no puede detenerlo."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/a-christmas-carol/art/ch4-s10.webp",
+          "text": {
+            "en": "But the hardest part? It's not over. There's still one more spirit coming. The first spirit made him sad. The second made him ashamed. But the third? The third is going to make him face the one thing no human being can avoid: what happens after you're gone. And this last spirit? This one doesn't play nice. This one doesn't talk, doesn't comfort, doesn't guide. It just SHOWS.",
+            "zh": "但最难的部分？还没结束。还有最后一个幽灵要来。第一个幽灵让他难过。第二个让他羞愧。但第三个？第三个要让他面对每个人都无法逃避的事：你走了之后会怎样。而最后这个幽灵？它可不客气。它不说话，不安慰，不引导。它只是展示。",
+            "es": "¿Pero lo más difícil? No ha terminado. Aún falta un espíritu más. El primero lo entristeció. El segundo le dio vergüenza. ¿Pero el tercero? El tercero va a hacerlo enfrentar lo único que ningún ser humano puede evitar: qué pasa después de que te vas. ¿Y este último espíritu? No juega limpio. No habla, no consuela, no guía. Solo MUESTRA."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Ghost of Christmas Yet to Come",
+        "zh": "未来之灵",
+        "es": "El Fantasma de la Navidad Futura"
+      },
+      "coverImage": "/classic/a-christmas-carol/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s1.webp",
+          "text": {
+            "en": "The third spirit is PURE TERROR. A dark, hooded phantom that never speaks, never shows its face, never does anything except point with one skeletal finger. It glides across the ground like a shadow wearing robes. It looks like Death itself, and honestly? It kind of is. The other spirits talked to Scrooge, joked with him, guided him. This one doesn't care about his feelings. It just shows.",
+            "zh": "第三个幽灵是纯粹的恐惧。一个黑暗的、戴着兜帽的幽灵，从不说话，从不露脸，除了用一根骨指指着之外什么都不做。它像穿着长袍的影子一样在地面上滑行。它看起来就像死神本人，说实话？差不多就是。其他幽灵和斯克鲁奇说话、开玩笑、引导他。这一个不在乎他的感受。它只是展示。",
+            "es": "El tercer espíritu es TERROR PURO. Un fantasma oscuro y encapuchado que nunca habla, nunca muestra su cara, nunca hace nada excepto señalar con un dedo esquelético. Se desliza por el suelo como una sombra con túnica. Parece la Muerte misma, y honestamente, más o menos lo es. Los otros espíritus hablaban con Scrooge, bromeaban, lo guiaban. A este no le importan sus sentimientos. Solo muestra."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s2.webp",
+          "text": {
+            "en": "The spirit takes him to a group of businessmen casually discussing someone's death over lunch. 'When did he die?' 'Last night, I believe.' 'What was wrong with him?' 'God knows.' 'What has he done with his money?' 'Haven't heard — left it to his company perhaps.' They don't even care WHO died. Nobody's going to the funeral. Scrooge doesn't yet realize they're talking about HIM.",
+            "zh": "幽灵带他去看一群商人午饭时随意讨论某人的死。'他什么时候死的？''昨晚吧。''他怎么了？''天知道。''他的钱怎么处理？''不知道——可能留给公司了。'他们甚至不在乎谁死了。没人要去葬礼。斯克鲁奇还没有意识到他们说的是他自己。",
+            "es": "El espíritu lo lleva ante un grupo de hombres de negocios discutiendo casualmente la muerte de alguien durante el almuerzo. '¿Cuándo murió?' 'Anoche, creo.' '¿Qué le pasaba?' 'Dios sabe.' '¿Qué hizo con su dinero?' 'No sé — se lo dejó a su empresa tal vez.' Ni les importa QUIÉN murió. Nadie irá al funeral. Scrooge aún no se da cuenta de que hablan de ÉL."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s3.webp",
+          "text": {
+            "en": "Then the spirit takes him to a dark, filthy part of London. People are STEALING from the dead man's house. His bedsheets. His curtains. His silver. Even the shirt off his body — they stripped it from him before they put him in the coffin. A laundress is selling his belongings and laughing about it. 'He frightened everyone away from him when he was alive,' she says. 'So we profit by it now he's dead!'",
+            "zh": "然后幽灵带他去了伦敦黑暗肮脏的角落。人们在从死者家里偷东西。床单。窗帘。银器。甚至在入棺之前把他身上的衬衫扒了下来。一个洗衣妇在卖他的东西哈哈大笑。'他活着的时候把每个人都吓跑了，'她说。'现在他死了我们就趁机赚钱！'",
+            "es": "Luego el espíritu lo lleva a una parte oscura y sucia de Londres. Personas están ROBANDO de la casa del muerto. Sus sábanas. Sus cortinas. Su plata. Incluso la camisa de su cuerpo — se la quitaron antes de meterlo al ataúd. Una lavandera vende sus cosas riéndose. 'Espantó a todos cuando estaba vivo,' dice. '!Así que nos aprovechamos ahora que está muerto!'"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s4.webp",
+          "text": {
+            "en": "Nobody mourns this man. Nobody misses him at all. He lived his entire life accumulating things, protecting things, hoarding things — and in death, those things are picked apart like carrion by vultures. Every possession he guarded with his life is being sold for pennies by people who think it's funny. THAT is the legacy of a life lived only for yourself.",
+            "zh": "没有人哀悼这个人。没有人想念他。他活了一辈子在积攒东西、保护东西、囤积东西——死后那些东西就像腐肉一样被秃鹫瓜分。他用生命守护的每一件财产都被人当笑话卖了几个铜板。这就是只为自己活的人生遗产。",
+            "es": "Nadie llora a este hombre. Nadie lo extraña en absoluto. Vivió toda su vida acumulando cosas, protegiendo cosas, acaparando cosas — y en la muerte, esas cosas son despedazadas como carroña por buitres. Cada posesión que guardó con su vida se vende por centavos por personas que lo encuentran gracioso. ESE es el legado de una vida vivida solo para ti mismo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s5.webp",
+          "text": {
+            "en": "Scrooge begs the spirit to show him SOMEONE, anyone, who feels something about this death. So the spirit shows a young couple who owed the dead man money. And they're... RELIEVED. Happy he's gone. Because now they have time to gather the money before the next creditor comes calling. The only emotion this man's death produces in anyone is relief. Let that sink in for a second.",
+            "zh": "斯克鲁奇求幽灵给他看有没有人对这个人的死有任何感触。任何人都行。于是幽灵给他看了一对欠死者钱的年轻夫妇。他们……如释重负。为他的死感到高兴。因为现在他们有时间在下一个债主来之前凑钱了。这个人的死在任何人身上产生的唯一情感就是松了口气。你品品。",
+            "es": "Scrooge le ruega al espíritu que le muestre a ALGUIEN, quien sea, que sienta algo por esta muerte. Así que el espíritu le muestra una pareja joven que le debía dinero al muerto. Y están... ALIVIADOS. Felices de que se fue. Porque ahora tienen tiempo de juntar el dinero antes de que llegue el siguiente acreedor. La única emoción que la muerte de este hombre produce en alguien es alivio. Deja que eso se asiente."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s6.webp",
+          "text": {
+            "en": "Then the spirit takes him back to the Cratchit house. But something is wrong. It's quiet now. Too quiet. The children are sitting still. Mrs. Cratchit is sewing by the fire, trying not to cry. Bob comes home from visiting a little grave and he can barely speak. Tiny Tim is dead. His little crutch stands in the corner, carefully preserved. Nobody can bear to move it.",
+            "zh": "然后幽灵又带他回到克拉奇特家。但有什么不对。现在很安静。太安静了。孩子们静静地坐着。克拉奇特太太在火炉边缝东西，忍着不哭。鲍勃从一座小坟回来，几乎说不出话。小蒂姆死了。他的小拐杖立在角落里，小心翼翼地保存着。没人忍心挪动它。",
+            "es": "Luego el espíritu lo lleva de vuelta a la casa de los Cratchit. Pero algo está mal. Está en silencio. Demasiado silencio. Los niños están sentados quietos. La señora Cratchit cose junto al fuego, tratando de no llorar. Bob llega a casa de visitar una pequeña tumba y apenas puede hablar. Tiny Tim ha muerto. Su pequeña muleta está en el rincón, cuidadosamente preservada. Nadie puede soportar moverla."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s7.webp",
+          "text": {
+            "en": "Bob goes upstairs and sits beside Tim's little body and kisses his face. He tells the family he ran into Fred on the street, and Fred was so kind to him, so genuinely sorry. The contrast DESTROYS you. The dead rich man — nobody cares. Dead Tiny Tim — his whole family is shattered. One man spent his life hoarding gold. One little boy spent his life loving people. The world is poorer without Tim. It's relieved without Scrooge.",
+            "zh": "鲍勃走上楼，坐在蒂姆的小小身体旁，亲了亲他的脸。他告诉家人他在街上遇到了弗雷德，弗雷德对他那么好，那么真诚地表示同情。这个对比彻底击溃你。有钱的死人——没人在乎。死去的小蒂姆——全家人心碎了。一个人一辈子在囤金子。一个小男孩一辈子在爱人。世界因为失去蒂姆而更贫穷。因为失去斯克鲁奇而如释重负。",
+            "es": "Bob sube y se sienta junto al pequeño cuerpo de Tim y besa su cara. Le dice a la familia que se encontró con Fred en la calle, y Fred fue tan amable con él, tan genuinamente apenado. El contraste te DESTRUYE. El hombre rico muerto — a nadie le importa. Tiny Tim muerto — toda su familia destrozada. Un hombre pasó su vida acumulando oro. Un niño pequeño pasó su vida amando. El mundo es más pobre sin Tim. Aliviado sin Scrooge."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s8.webp",
+          "text": {
+            "en": "The spirit brings Scrooge to a dark, overgrown, neglected graveyard. It points at a tombstone with one bony finger. Scrooge is SHAKING. He already knows. He's known since the businessmen's conversation, since the stolen bedsheets, since the laughing laundress. But he has to look. He brushes away the snow and reads his own name: EBENEZER SCROOGE. It was always him.",
+            "zh": "幽灵把斯克鲁奇带到一个黑暗、荒芜、无人照管的墓地。它用一根骨指指向一块墓碑。斯克鲁奇在发抖。他已经知道了。从商人们的对话开始他就知道了，从被偷的床单开始，从大笑的洗衣妇开始。但他必须看。他拂开积雪，读到了自己的名字：埃比尼泽·斯克鲁奇。一直都是他。",
+            "es": "El espíritu lleva a Scrooge a un cementerio oscuro, descuidado y abandonado. Señala una lápida con un dedo huesudo. Scrooge está TEMBLANDO. Ya lo sabe. Lo ha sabido desde la conversación de los empresarios, desde las sábanas robadas, desde la lavandera riendo. Pero tiene que mirar. Limpia la nieve y lee su propio nombre: EBENEZER SCROOGE. Siempre fue él."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s9.webp",
+          "text": {
+            "en": "Scrooge falls to his knees and GRABS the spirit's robe. He's sobbing like a child. He's begging. 'Spirit — are these the shadows of things that WILL be, or the shadows of things that only MAY be?' He swears he's changed. He swears he'll keep Christmas in his heart forever. He'll honor it all year. Just please — PLEASE — tell him he can still change his ending. The spirit says nothing. It just points at the grave.",
+            "zh": "斯克鲁奇跪倒在地，抓住幽灵的长袍。他像孩子一样哭泣。他在乞求。'幽灵——这些是必将发生的事的影子，还是仅仅可能发生的事的影子？'他发誓他已经变了。他发誓会永远把圣诞节放在心里。一整年都尊重它。求求了——求求了——告诉他他还能改变自己的结局。幽灵什么都不说。它只是指着坟墓。",
+            "es": "Scrooge cae de rodillas y AGARRA la túnica del espíritu. Está sollozando como un niño. Está suplicando. 'Espíritu — ¿son estas las sombras de cosas que SERÁN, o las sombras de cosas que solo PODRÍAN ser?' Jura que ha cambiado. Jura que guardará la Navidad en su corazón para siempre. La honrará todo el año. Solo por favor — POR FAVOR — dile que aún puede cambiar su final. El espíritu no dice nada. Solo señala la tumba."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/a-christmas-carol/art/ch5-s10.webp",
+          "text": {
+            "en": "Scrooge clutches the spirit's hand and promises — PROMISES — he will not be the man he was. He will live in the Past, the Present, and the Future all at once. He will not shut out the lessons of the three spirits. And as he makes this vow, clinging to the dark phantom's robe, the spirit begins to shrink and collapse and change — until it becomes a bedpost. His own bedpost. In his own room.",
+            "zh": "斯克鲁奇紧握幽灵的手，承诺——郑重承诺——他不会再做从前的那个人。他会同时活在过去、现在和未来之中。他不会关闭三个幽灵给他的教训。当他发出这个誓言，紧抓着黑暗幽灵的长袍时，幽灵开始缩小、坍塌、变化——直到变成了一根床柱。他自己的床柱。在他自己的房间里。",
+            "es": "Scrooge aprieta la mano del espíritu y promete — PROMETE — que no será el hombre que fue. Vivirá en el Pasado, el Presente y el Futuro al mismo tiempo. No cerrará las lecciones de los tres espíritus. Y mientras hace este juramento, aferrado a la túnica del fantasma oscuro, el espíritu empieza a encogerse y colapsar y cambiar — hasta convertirse en un poste de cama. Su propio poste. En su propia habitación."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "A New Man",
+        "zh": "新生",
+        "es": "Un hombre nuevo"
+      },
+      "coverImage": "/classic/a-christmas-carol/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s1.webp",
+          "text": {
+            "en": "Scrooge wakes up in his own bed and he's ALIVE. He grabs the bedposts. He touches the curtains — they're still here, nobody stole them. He's laughing and crying at the same time, running around his room like a giddy child. He doesn't know what day it is. He doesn't know if the spirits were real. He doesn't CARE. He throws open the window and yells at a boy below: 'What day is it?' 'Why, Christmas Day, sir!' HE HASN'T MISSED IT.",
+            "zh": "斯克鲁奇在自己床上醒来，他还活着！他抓住床柱。他摸摸窗帘——还在，没人偷走。他又哭又笑，像个兴奋的孩子在房间里跑来跑去。他不知道今天是几号。他不知道幽灵是不是真的。他不在乎。他猛地打开窗户对下面一个男孩喊：'今天是什么日子？''圣诞节啊先生！'他没有错过！",
+            "es": "Scrooge despierta en su propia cama y está VIVO. Agarra los postes. Toca las cortinas — siguen aquí, nadie las robó. Ríe y llora al mismo tiempo, corriendo por su habitación como un niño emocionado. No sabe qué día es. No sabe si los espíritus fueron reales. No le IMPORTA. Abre la ventana de golpe y le grita a un chico abajo: '¿Qué día es?' '!Pues Navidad, señor!' NO SE LA HA PERDIDO."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s2.webp",
+          "text": {
+            "en": "And then Ebenezer Scrooge — the man who said 'bah humbug' to the entire concept of human warmth — goes ABSOLUTELY FERAL with joy. He sends the biggest turkey in the shop to the Cratchit family, anonymously. The prize turkey. The enormous one, the one that's literally as big as the boy he pays to carry it. He giggles while arranging the delivery. GIGGLES. This cold, dead-eyed miser is GIGGLING. This man is reborn.",
+            "zh": "然后埃比尼泽·斯克鲁奇——那个对人类温暖整个概念说'呸骗人的'的人——完全疯了一样高兴。他把店里最大的火鸡匿名送到克拉奇特家。那只最大的火鸡。巨大的那只，跟他付钱让搬它的男孩一样大。他安排送货时咯咯笑。咯咯笑！这个冷冰冰、死鱼眼的守财奴在咯咯笑。这个人重生了。",
+            "es": "Y entonces Ebenezer Scrooge — el hombre que dijo 'patrañas' al concepto entero de calidez humana — se vuelve ABSOLUTAMENTE LOCO de alegría. Envía el pavo más grande de la tienda a los Cratchit, anónimamente. El pavo premio. El enorme, el que es literalmente tan grande como el chico al que paga para cargarlo. Se ríe tontamente mientras organiza la entrega. RISITAS. Este avaro frío y de ojos muertos se RÍE. Este hombre ha renacido."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s3.webp",
+          "text": {
+            "en": "He goes out into the street and he's saying MERRY CHRISTMAS to literally everyone he sees. Strangers. People he's scowled at for years. People who used to cross the street to avoid him. He runs into one of the charity collectors he brutally rejected yesterday, grabs his hands, and whispers a donation amount in his ear. The man nearly FAINTS. Because the number is staggeringly, impossibly generous.",
+            "zh": "他走上街头，对每一个看到的人说圣诞快乐。陌生人。他瞪了好几年的人。以前过马路躲他的人。他碰到了昨天被他残忍拒绝的募捐人之一，抓住他的手，在他耳边低声说了一个捐款数额。那人差点晕过去。因为那个数字大得惊人，大到不可思议的慷慨。",
+            "es": "Sale a la calle y le dice FELIZ NAVIDAD a literalmente todos los que ve. Extraños. Personas a las que ha fruncido el ceño durante años. Personas que cruzaban la calle para evitarlo. Se encuentra con uno de los recaudadores que rechazó brutalmente ayer, le toma las manos y le susurra una cantidad al oído. El hombre casi se DESMAYA. Porque la cifra es asombrosamente, imposiblemente generosa."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s4.webp",
+          "text": {
+            "en": "He shows up at nephew Fred's Christmas dinner. The nephew he rejected just YESTERDAY. He stands at the door, terrified for the first time in a completely different way — not scared of ghosts, but scared of being told 'you're too late.' Fred opens the door and Scrooge says 'It's I, your Uncle Scrooge. I've come to dinner. Will you let me in, Fred?' And Fred doesn't hesitate. Not for a SECOND.",
+            "zh": "他出现在侄子弗雷德的圣诞晚宴上。昨天才被他拒绝的侄子。他站在门口，以一种完全不同的方式第一次感到害怕——不是怕鬼，而是怕被告知'你太晚了。'弗雷德开门，斯克鲁奇说'是我，你的叔叔斯克鲁奇。我来吃晚餐。让我进来好吗，弗雷德？'弗雷德一秒都没有犹豫。一秒都没有。",
+            "es": "Aparece en la cena de Navidad de Fred. El sobrino que rechazó AYER. Está en la puerta, aterrorizado por primera vez de una manera completamente diferente — no asustado de fantasmas, sino de que le digan 'es demasiado tarde.' Fred abre la puerta y Scrooge dice 'Soy yo, tu tío Scrooge. Vine a cenar. ¿Me dejas entrar, Fred?' Y Fred no duda. Ni un SEGUNDO."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s5.webp",
+          "text": {
+            "en": "Fred pulls his uncle inside and they have the best Christmas dinner of their entire lives. The games, the laughter, the warmth — Scrooge gets to experience everything he watched as an invisible ghost just hours ago. And this time? He's not outside looking in. He's THERE. He's part of it. Fred never stopped believing in him. Even when Scrooge had completely stopped believing in himself.",
+            "zh": "弗雷德把叔叔拉进屋里，他们吃了这辈子最好的圣诞晚餐。游戏、欢笑、温暖——斯克鲁奇体验了几个小时前他作为隐形的鬼魂只能旁观的一切。而这一次？他不是在外面往里看。他在那里。他是其中的一部分。弗雷德从未放弃过对他的信任。即使斯克鲁奇已经完全放弃了对自己的信任。",
+            "es": "Fred mete a su tío adentro y tienen la mejor cena de Navidad de sus vidas. Los juegos, las risas, la calidez — Scrooge experimenta todo lo que observó como fantasma invisible hace apenas unas horas. ¿Y esta vez? No está afuera mirando hacia adentro. ESTÁ AHÍ. Es parte de ello. Fred nunca dejó de creer en él. Incluso cuando Scrooge había dejado completamente de creer en sí mismo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s6.webp",
+          "text": {
+            "en": "The next morning, Scrooge gets to the office EARLY and waits for Bob Cratchit. Bob comes in eighteen and a half minutes late — terrified, stammering, because he knows Scrooge will fire him on the spot. Scrooge puts on his old angry voice and growls: 'I am not going to stand for this sort of thing any longer.' Bob's heart drops into his shoes. And then Scrooge says: 'I'm going to RAISE YOUR SALARY.'",
+            "zh": "第二天早上，斯克鲁奇提前到了办公室，等鲍勃·克拉奇特。鲍勃迟到了十八分半钟——吓坏了，结结巴巴的，因为他知道斯克鲁奇会当场炒他鱿鱼。斯克鲁奇装出以前生气的声音咆哮：'我不会再容忍这种事了。'鲍勃的心沉到了鞋底。然后斯克鲁奇说：'我要给你加薪。'",
+            "es": "A la mañana siguiente, Scrooge llega a la oficina TEMPRANO y espera a Bob Cratchit. Bob llega dieciocho minutos y medio tarde — aterrorizado, tartamudeando, porque sabe que Scrooge lo va a despedir en el acto. Scrooge pone su vieja voz de enojado y gruñe: 'No voy a tolerar este tipo de cosas más.' El corazón de Bob cae a sus zapatos. Y entonces Scrooge dice: 'Voy a AUMENTARTE EL SUELDO.'"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s7.webp",
+          "text": {
+            "en": "Bob thinks Scrooge has gone mad. Scrooge tells Bob to put more coal on the fire — the FIRE, the thing he rationed like gold — and says they'll discuss Bob's affairs over a bowl of hot punch that very afternoon. He claps Bob on the back and calls him 'Bob.' Not 'Cratchit.' BOB. And he means it. You can feel this man's entire soul turning over like soil in spring.",
+            "zh": "鲍勃以为斯克鲁奇疯了。斯克鲁奇让鲍勃往火里多加些煤——火！他以前像金子一样管控的东西——说今天下午他们边喝一碗热潘趣酒边讨论鲍勃的事。他拍拍鲍勃的背叫他'鲍勃。'不是'克拉奇特。'是鲍勃。而且是真心的。你能感觉到这个人的整个灵魂像春天的土壤一样翻转过来。",
+            "es": "Bob cree que Scrooge se ha vuelto loco. Scrooge le dice a Bob que ponga más carbón en el fuego — el FUEGO, lo que racionaba como oro — y dice que discutirán los asuntos de Bob tomando un ponche caliente esa misma tarde. Le da una palmada en la espalda y lo llama 'Bob.' No 'Cratchit.' BOB. Y lo dice en serio. Puedes sentir el alma entera de este hombre revolviéndose como tierra en primavera."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s8.webp",
+          "text": {
+            "en": "Scrooge becomes a second father to Tiny Tim. He pays for the best doctors in London. He makes sure the Cratchit family never goes cold or hungry again. And Tiny Tim? Tim LIVES. He lives. The empty chair stays filled. The little crutch eventually gets put away because it's not needed anymore. One vision of the future, rewritten. Because one man decided to wake up and CARE.",
+            "zh": "斯克鲁奇成了小蒂姆的第二个父亲。他请了伦敦最好的医生。他确保克拉奇特一家再也不会挨冻挨饿。而小蒂姆？蒂姆活了。他活下来了。那把空椅子一直有人坐着。小拐杖最终被收了起来，因为不再需要了。未来的一个景象，被改写了。因为一个人决定醒来，决定在乎。",
+            "es": "Scrooge se convierte en un segundo padre para Tiny Tim. Paga los mejores doctores de Londres. Se asegura de que la familia Cratchit nunca vuelva a pasar frío ni hambre. ¿Y Tiny Tim? Tim VIVE. Vive. La silla vacía sigue ocupada. La pequeña muleta eventualmente se guarda porque ya no se necesita. Una visión del futuro, reescrita. Porque un hombre decidió despertar e IMPORTARLE."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s9.webp",
+          "text": {
+            "en": "Dickens tells us that Scrooge became as good a friend, as good a master, and as good a man as the good old city ever knew. Some people laughed at his transformation — thought it was a phase, thought it was madness. He let them laugh. Because he was wise enough now to know that nothing truly good ever happened in this world that some people didn't find ridiculous at first.",
+            "zh": "狄更斯告诉我们，斯克鲁奇成为了这座古老城市见过的最好的朋友、最好的老板、最好的人。有些人嘲笑他的转变——觉得只是一时兴起，觉得他疯了。他随他们笑。因为他现在足够聪明，知道这个世界上没有什么真正好的事一开始不会被某些人觉得荒唐的。",
+            "es": "Dickens nos dice que Scrooge se convirtió en el mejor amigo, el mejor patrón y el mejor hombre que la buena vieja ciudad jamás conoció. Algunas personas se rieron de su transformación — pensaron que era una fase, que era locura. Los dejó reír. Porque ahora era lo suficientemente sabio para saber que nada verdaderamente bueno ha sucedido en este mundo sin que algunos lo encontraran ridículo al principio."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s10.webp",
+          "text": {
+            "en": "And he kept Christmas. He kept it better than anyone alive. Not just one day a year — EVERY day. He carried the spirit of generosity and warmth and connection into every single interaction. He became living proof that people can change, completely, genuinely, down to their bones. That the chains we forge can be broken. That the grave we're digging can be filled back in.",
+            "zh": "而且他守护了圣诞节。比任何活着的人都守护得好。不只是一年一天——每一天。他把慷慨、温暖和联系的精神带进每一次交往中。他成了活生生的证据：人可以改变，彻底地、真诚地、从骨子里地改变。我们锻造的锁链可以被打碎。我们正在挖的坟墓可以被填回去。",
+            "es": "Y guardó la Navidad. La guardó mejor que cualquier persona viva. No solo un día al año — CADA día. Llevó el espíritu de generosidad, calidez y conexión a cada interacción. Se convirtió en prueba viviente de que las personas pueden cambiar, completa, genuinamente, hasta los huesos. Que las cadenas que forjamos pueden romperse. Que la tumba que estamos cavando puede rellenarse."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/a-christmas-carol/art/ch6-s11.webp",
+          "text": {
+            "en": "Here's why A Christmas Carol still WRECKS people almost two centuries later. It's not really about ghosts or Victorian London or even Christmas. It's about the most terrifying question any human being can ask: is it too late for me? Have I already become the person I was never supposed to be? And Dickens grabs you by the shoulders and says NO. It is NEVER too late. You can wake up tomorrow and choose to be different. You can look at your life and say 'I want to change the ending.' And you can. God bless us, every one.",
+            "zh": "这就是为什么《圣诞颂歌》在将近两个世纪后仍然能击碎人心。它不真的是关于鬼魂、维多利亚时代的伦敦、甚至圣诞节。它是关于每个人都可能问出的最可怕的问题：我是不是太晚了？我是不是已经变成了我不应该成为的人？而狄更斯抓住你的肩膀说不。永远不会太晚。你可以明天醒来选择做一个不同的人。你可以看着自己的人生说'我要改变结局。'而你能做到。上帝保佑我们每一个人。",
+            "es": "Esta es la razón por la que Un Cuento de Navidad sigue DESTROZANDO a la gente casi dos siglos después. No se trata realmente de fantasmas, ni del Londres victoriano, ni siquiera de Navidad. Se trata de la pregunta más aterradora que cualquier ser humano puede hacer: ¿es demasiado tarde para mí? ¿Ya me convertí en la persona que nunca debí ser? Y Dickens te agarra por los hombros y dice NO. NUNCA es demasiado tarde. Puedes despertar mañana y elegir ser diferente. Puedes mirar tu vida y decir 'quiero cambiar el final.' Y puedes. Dios nos bendiga a todos."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,843 @@
+{
+  "slug": "peter-pan",
+  "title": {
+    "en": "Peter Pan",
+    "zh": "彼得·潘",
+    "es": "Peter Pan"
+  },
+  "author": "J.M. Barrie",
+  "coverImage": "/classic/peter-pan/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Boy at the Window",
+        "zh": "窗边的男孩",
+        "es": "El chico en la ventana"
+      },
+      "coverImage": "/classic/peter-pan/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/peter-pan/art/ch1-s1.webp",
+          "text": {
+            "en": "So the Darling family lives in this house in London — Mr. and Mrs. Darling, three kids, and a DOG as their nanny. Yes. A giant Newfoundland named Nana who tucks the children into bed and gives them medicine. It's the most adorable, bizarre domestic setup you've ever heard of.",
+            "zh": "达林一家住在伦敦的一栋房子里——达林先生、达林太太、三个孩子，还有一只狗当保姆。没错。一只巨大的纽芬兰犬叫娜娜，负责把孩子们塞进被窝、喂他们吃药。这是你听过的最可爱又最离谱的家庭组合。",
+            "es": "La familia Darling vive en una casa en Londres — el señor y la señora Darling, tres hijos, y una PERRA como niñera. Sí. Una enorme Terranova llamada Nana que arropa a los niños y les da su medicina. Es la situación doméstica más adorable y rara que hayas escuchado."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/peter-pan/art/ch1-s2.webp",
+          "text": {
+            "en": "The kids are Wendy, John, and Michael. Wendy is the oldest and she's a STORYTELLER. She knows all the fairy tales and tells them at bedtime. And here's where it gets wild — Mrs. Darling keeps finding leaves on the nursery floor and a boy's face in her children's dreams. Someone has been visiting.",
+            "zh": "三个孩子是温迪、约翰和迈克尔。温迪是老大，她是个故事大王。她知道所有的童话，每晚睡前都讲。然后事情开始离谱了——达林太太不断在育儿室地板上发现树叶，还在孩子们的梦里看到一个男孩的脸。有人一直在来访。",
+            "es": "Los niños son Wendy, John y Michael. Wendy es la mayor y es una CUENTACUENTOS. Conoce todos los cuentos de hadas y los cuenta antes de dormir. Y aquí es donde se pone loco — la señora Darling sigue encontrando hojas en el piso del cuarto y la cara de un chico en los sueños de sus hijos. Alguien ha estado visitando."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/peter-pan/art/ch1-s3.webp",
+          "text": {
+            "en": "One night, Peter Pan flies in through the window. THE Peter Pan. A boy who never grows up, who ran away to Neverland as a baby and just... stayed a kid forever. He's come to listen to Wendy's stories because he doesn't know any of his own. Think about that for a second. He has no mother. No stories. No memories.",
+            "zh": "一天晚上，彼得·潘从窗户飞了进来。就是那个彼得·潘。一个永远不会长大的男孩，婴儿时就跑去了梦幻岛，然后就……永远当小孩了。他来听温迪讲故事，因为他自己一个故事都没有。想想这件事。他没有妈妈。没有故事。没有记忆。",
+            "es": "Una noche, Peter Pan entra volando por la ventana. EL Peter Pan. Un chico que nunca crece, que se escapó a Nunca Jamás cuando era bebé y simplemente... se quedó niño para siempre. Viene a escuchar los cuentos de Wendy porque no conoce ninguno propio. Piensa en eso un momento. No tiene mamá. No tiene cuentos. No tiene recuerdos."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/peter-pan/art/ch1-s4.webp",
+          "text": {
+            "en": "But Nana snaps at him and he escapes — WITHOUT his shadow. His literal shadow gets trapped in a drawer. Mrs. Darling finds it, folds it up, and puts it away like laundry. I love this book so much. Your shadow can just... detach. And someone's mom will fold it.",
+            "zh": "但娜娜朝他扑过去，他跑掉了——影子却没带走。他的影子，字面意义上的影子，被关在抽屉里了。达林太太找到它，叠好，像叠衣服一样收了起来。我太爱这本书了。你的影子居然可以……脱落。然后某人的妈妈会把它叠好。",
+            "es": "Pero Nana le muerde y él escapa — SIN su sombra. Su sombra literal queda atrapada en un cajón. La señora Darling la encuentra, la dobla y la guarda como si fuera ropa. Amo este libro. Tu sombra puede simplemente... desprenderse. Y la mamá de alguien la va a doblar."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/peter-pan/art/ch1-s5.webp",
+          "text": {
+            "en": "Peter comes BACK for his shadow. He tries to stick it on with soap — doesn't work — and starts crying. Wendy wakes up and sews it back on for him. This is their whole dynamic right here. Peter is wild and careless and broken. Wendy is the one who fixes things. She's already mothering him and she doesn't even know it yet.",
+            "zh": "彼得回来取他的影子。他试着用肥皂粘上去——没用——然后哭了。温迪醒了过来，帮他把影子缝了回去。他俩的关系就在这了。彼得野性、粗心、破碎。温迪是那个修补一切的人。她已经在母爱他了，自己还不知道。",
+            "es": "Peter VUELVE por su sombra. Intenta pegarla con jabón — no funciona — y se pone a llorar. Wendy se despierta y se la cose de nuevo. Esta es TODA su dinámica. Peter es salvaje, descuidado y roto. Wendy es quien arregla las cosas. Ya lo está cuidando como una madre y ni siquiera lo sabe todavía."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/peter-pan/art/ch1-s6.webp",
+          "text": {
+            "en": "Peter tells Wendy about Neverland — fairies, pirates, mermaids, a tribe of warriors. And he tells her about the Lost Boys, kids who fell out of their prams and were never claimed. They need a mother. Would Wendy come? Would she tell them stories? And Wendy's eyes go WIDE.",
+            "zh": "彼得告诉温迪关于梦幻岛的一切——仙女、海盗、美人鱼、一个战士部落。他还说到迷失男孩，那些从婴儿车里掉出来再也没人认领的孩子。他们需要一个妈妈。温迪愿意来吗？愿意给他们讲故事吗？温迪的眼睛睁得好大好大。",
+            "es": "Peter le cuenta a Wendy sobre Nunca Jamás — hadas, piratas, sirenas, una tribu de guerreros. Y le cuenta de los Niños Perdidos, niños que se cayeron de sus cochecitos y nadie los reclamó. Necesitan una madre. ¿Vendría Wendy? ¿Les contaría cuentos? Y los ojos de Wendy se abren ENORMES."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/peter-pan/art/ch1-s7.webp",
+          "text": {
+            "en": "Meanwhile Mr. Darling is having a TANTRUM because he can't tie his tie and he's embarrassed about having a dog for a nanny. So he chains Nana outside. The ONE night the nursery is unguarded. The one night. You can feel the story holding its breath.",
+            "zh": "与此同时达林先生在发脾气，因为他系不好领带，还觉得用狗当保姆很丢脸。所以他把娜娜拴到了外面。恰好育儿室没人看守的那个晚上。就那一个晚上。你能感觉到整个故事在屏住呼吸。",
+            "es": "Mientras tanto el señor Darling está haciendo un BERRINCHE porque no puede atarse la corbata y le da pena tener una perra de niñera. Así que encadena a Nana afuera. LA ÚNICA noche que el cuarto queda sin vigilancia. La única noche. Puedes sentir cómo la historia contiene la respiración."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/peter-pan/art/ch1-s8.webp",
+          "text": {
+            "en": "And with him is Tinker Bell — a fairy so small she can only hold one feeling at a time. Right now that feeling is jealousy, because Peter is paying attention to Wendy. Tink is glowing and furious and absolutely iconic. She's four inches tall and has more personality than most people you know.",
+            "zh": "跟他一起来的是小叮当——一个小到一次只能装下一种感情的仙女。现在那种感情是嫉妒，因为彼得在注意温迪。小叮当闪闪发光、气得要命，绝对是个传奇。她只有十厘米高，但比你认识的大多数人性格都要鲜明。",
+            "es": "Y con él viene Campanita — un hada tan pequeña que solo puede sentir una emoción a la vez. Ahora mismo esa emoción es celos, porque Peter le está poniendo atención a Wendy. Campanita brilla furiosa y es absolutamente icónica. Mide diez centímetros y tiene más personalidad que la mayoría de gente que conoces."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/peter-pan/art/ch1-s9.webp",
+          "text": {
+            "en": "Peter teaches them the trick: think lovely wonderful thoughts and they lift you up. Plus fairy dust. You need the fairy dust. Tinker Bell shakes some over them, very reluctantly, and suddenly the three Darling children are FLOATING above their beds. The nursery window is open. London glitters below. Neverland waits.",
+            "zh": "彼得教他们窍门：想美妙的、快乐的念头，你就会飘起来。再加上仙尘。仙尘是必须的。小叮当很不情愿地抖了一些在他们身上，突然三个达林家的孩子漂浮在床铺上方。育儿室的窗户开着。伦敦在下方闪烁。梦幻岛在等待。",
+            "es": "Peter les enseña el truco: piensen pensamientos hermosos y maravillosos y los elevarán. Más polvo de hada. Necesitas el polvo de hada. Campanita sacude un poco sobre ellos, muy a regañadientes, y de repente los tres niños Darling están FLOTANDO sobre sus camas. La ventana del cuarto está abierta. Londres brilla abajo. Nunca Jamás espera."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/peter-pan/art/ch1-s10.webp",
+          "text": {
+            "en": "They fly out. Three children in their nightgowns, soaring over London rooftops, following a boy and a jealous fairy toward the second star to the right and straight on till morning. Mrs. Darling comes home to an empty nursery and an open window. And she will leave that window open every single night until they come back. Every. Single. Night.",
+            "zh": "他们飞出去了。三个穿着睡衣的孩子，翱翔在伦敦的屋顶上空，跟着一个男孩和一个嫉妒的仙女，朝着右边第二颗星一直飞到天亮。达林太太回到家，看到空荡荡的育儿室和敞开的窗户。她会每一个晚上都把那扇窗户留着，直到他们回来。每一个。晚上。",
+            "es": "Salen volando. Tres niños en pijama, volando sobre los tejados de Londres, siguiendo a un chico y un hada celosa hacia la segunda estrella a la derecha y todo recto hasta el amanecer. La señora Darling llega a un cuarto vacío y una ventana abierta. Y dejará esa ventana abierta cada noche hasta que vuelvan. Cada. Una. De. Las. Noches."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Second Star to the Right",
+        "zh": "右边第二颗星",
+        "es": "La segunda estrella a la derecha"
+      },
+      "coverImage": "/classic/peter-pan/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/peter-pan/art/ch2-s1.webp",
+          "text": {
+            "en": "The flight to Neverland is LONG. Days and nights blur together. Peter keeps forgetting who the Darlings are mid-flight because his memory is basically nonexistent. He lives entirely in the present moment, which sounds dreamy until you realize it means he can't hold onto anyone. Not really.",
+            "zh": "飞往梦幻岛的路好长。白天和黑夜模糊在一起。彼得飞着飞着就忘了达林家的孩子是谁，因为他的记忆力基本为零。他完全活在当下，这听起来很浪漫，直到你意识到这意味着他留不住任何人。真的留不住。",
+            "es": "El vuelo a Nunca Jamás es LARGO. Días y noches se mezclan. Peter se olvida quiénes son los Darling a mitad del vuelo porque su memoria es básicamente inexistente. Vive enteramente en el presente, lo cual suena soñador hasta que te das cuenta de que significa que no puede aferrarse a nadie. No de verdad."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/peter-pan/art/ch2-s2.webp",
+          "text": {
+            "en": "Peter entertains himself by flying dangerously close to waves, daring them to catch him. He pushes Michael off a cloud to see what'll happen. He thinks near-death experiences are FUN. The Darlings are terrified. Wendy is already exhausted from keeping everyone alive. She's been a mother for approximately forty-five minutes.",
+            "zh": "彼得通过危险地贴近海浪飞行来自娱自乐，挑衅浪花来抓他。他把迈克尔从云上推下去看看会怎样。他觉得濒死体验很好玩。达林家的孩子们吓坏了。温迪已经累坏了，一直在保护所有人的命。她当妈妈大概才四十五分钟。",
+            "es": "Peter se divierte volando peligrosamente cerca de las olas, retándolas a atraparlo. Empuja a Michael de una nube para ver qué pasa. Piensa que las experiencias cercanas a la muerte son DIVERTIDAS. Los Darling están aterrados. Wendy ya está agotada de mantener a todos vivos. Lleva siendo madre aproximadamente cuarenta y cinco minutos."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/peter-pan/art/ch2-s3.webp",
+          "text": {
+            "en": "But then — Neverland appears. An island of impossible geography. Lagoons and forests and underground homes and a pirate ship anchored in a cove. It looks different for every child who dreams of it, but when you actually arrive? It's MORE. The colors are brighter. The danger is real.",
+            "zh": "然后——梦幻岛出现了。一座地理位置不可能存在的岛。泻湖、森林、地下的家、一艘停泊在海湾的海盗船。每个做梦的孩子看到的都不一样，但当你真正到达的时候？比想象的更多。颜色更鲜艳。危险是真的。",
+            "es": "Pero entonces — Nunca Jamás aparece. Una isla de geografía imposible. Lagunas y bosques y casas subterráneas y un barco pirata anclado en una cala. Se ve diferente para cada niño que sueña con ella, pero cuando llegas de verdad? Es MÁS. Los colores son más brillantes. El peligro es real."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/peter-pan/art/ch2-s4.webp",
+          "text": {
+            "en": "Tinker Bell flies ahead and tells the Lost Boys that Peter wants them to shoot down the \"Wendy bird.\" Because Tink is JEALOUS. She's willing to get a girl killed because Peter smiled at her. The boys don't question it. They load up their bows. This fairy is UNHINGED and I honestly respect it.",
+            "zh": "小叮当飞在前面，告诉迷失男孩们彼得想让他们射下“温迪鸟”。因为小叮当嫉妒。她愿意害死一个女孩，就因为彼得对人家笑了一下。男孩们没有质疑。他们拉开了弓。这个仙女简直疯了，但我真的佩服她。",
+            "es": "Campanita vuela adelante y les dice a los Niños Perdidos que Peter quiere que derriben al \"pájaro Wendy.\" Porque Campanita está CELOSA. Está dispuesta a hacer que maten a una chica porque Peter le sonrió. Los chicos no cuestionan nada. Cargan sus arcos. Esta hada está DESQUICIADA y honestamente la respeto."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/peter-pan/art/ch2-s5.webp",
+          "text": {
+            "en": "Tootles — the sweetest, saddest Lost Boy — shoots Wendy with an arrow. She falls from the sky. Everyone thinks she's dead. But the arrow hit an acorn button Peter gave her, a \"kiss\" she wore on a chain around her neck. It literally saved her life. Peter is FURIOUS at Tink and banishes her for a week.",
+            "zh": "图图——最甜、最让人心疼的迷失男孩——一箭射中了温迪。她从天上掉了下来。所有人以为她死了。但箭射中的是彼得给她的一颗橡果纽扣，一个她挂在脖子上的“吻”。它真的救了她的命。彼得对小叮当大发雷霆，罚她一周不准出现。",
+            "es": "Tootles — el Niño Perdido más dulce y triste — le dispara a Wendy con una flecha. Ella cae del cielo. Todos piensan que está muerta. Pero la flecha pegó en un botón de bellota que Peter le dio, un \"beso\" que llevaba en una cadena al cuello. Literalmente le salvó la vida. Peter está FURIOSO con Campanita y la destierra por una semana."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/peter-pan/art/ch2-s6.webp",
+          "text": {
+            "en": "The Lost Boys build Wendy a little house right where she fell, singing as they work. They've never had a mother. They don't even know what a mother IS, really. They just know they want one. They want bedtime stories and someone to tuck them in. It's the most heartbreaking construction project in literature.",
+            "zh": "迷失男孩们就在温迪掉落的地方给她建了一座小房子，一边干活一边唱歌。他们从来没有过妈妈。他们甚至不知道妈妈到底是什么。他们只知道他们想要一个。他们想要睡前故事，想要有人给他们盖被子。这是文学史上最令人心碎的建筑工程。",
+            "es": "Los Niños Perdidos le construyen a Wendy una casita justo donde cayó, cantando mientras trabajan. Nunca han tenido una madre. Ni siquiera saben qué ES una madre, realmente. Solo saben que quieren una. Quieren cuentos antes de dormir y alguien que los arrope. Es el proyecto de construcción más desgarrador de la literatura."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/peter-pan/art/ch2-s7.webp",
+          "text": {
+            "en": "Wendy wakes up inside her tiny house, surrounded by Lost Boys staring at her with enormous hopeful eyes. \"Will you be our mother?\" And Wendy — this girl who is ALSO a child — says yes. She's maybe twelve. She takes on six wild boys plus her two brothers. Because someone had to.",
+            "zh": "温迪在她的小房子里醒来，周围是迷失男孩们，用又大又充满希望的眼睛盯着她。“你愿意当我们的妈妈吗？”然后温迪——这个自己还是个孩子的女孩——说好。她大概十二岁。她接手了六个野男孩加上她两个弟弟。因为总要有人来做这件事。",
+            "es": "Wendy despierta dentro de su casita, rodeada de Niños Perdidos mirándola con ojos enormes y esperanzados. \"¿Quieres ser nuestra madre?\" Y Wendy — esta chica que TAMBIÉN es una niña — dice que sí. Tiene como doce años. Se hace cargo de seis chicos salvajes más sus dos hermanos. Porque alguien tenía que hacerlo."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/peter-pan/art/ch2-s8.webp",
+          "text": {
+            "en": "Peter announces he'll be their father. But not really. He's playing pretend. He ALWAYS plays pretend. He doesn't understand real feelings — he just knows what they're supposed to look like. And that's the crack at the center of this entire story. Peter Pan is the boy who can't feel the things he most desperately needs.",
+            "zh": "彼得宣布他当爸爸。但不是真的。他在过家家。他一直在过家家。他不懂真正的感情——他只知道感情应该看起来像什么样子。这就是整个故事核心的裂痕。彼得·潘是那个感受不到自己最迫切需要的东西的男孩。",
+            "es": "Peter anuncia que él será su padre. Pero no de verdad. Está jugando a pretender. SIEMPRE juega a pretender. No entiende los sentimientos reales — solo sabe cómo se supone que se ven. Y esa es la grieta en el centro de toda esta historia. Peter Pan es el chico que no puede sentir las cosas que más desesperadamente necesita."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/peter-pan/art/ch2-s9.webp",
+          "text": {
+            "en": "The underground home is MAGICAL. Each Lost Boy has a hollow tree as his entrance, custom-fitted to his size. Inside there's one big room with a fireplace made of mushrooms. Wendy cooks and tells stories and tucks everyone in at night. John and Michael are adapting fast — maybe too fast. They're starting to forget London.",
+            "zh": "地下之家太魔幻了。每个迷失男孩都有一棵空心树作为入口，按他的尺寸量身定做。里面有一个大房间，壁炉是蘑菇做的。温迪做饭、讲故事、每晚帮所有人盖被子。约翰和迈克尔适应得很快——也许太快了。他们开始忘记伦敦了。",
+            "es": "La casa subterránea es MÁGICA. Cada Niño Perdido tiene un árbol hueco como entrada, ajustado a su tamaño. Adentro hay un cuarto grande con una chimenea hecha de hongos. Wendy cocina, cuenta cuentos y arropa a todos por la noche. John y Michael se están adaptando rápido — quizás demasiado rápido. Están empezando a olvidar Londres."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/peter-pan/art/ch2-s10.webp",
+          "text": {
+            "en": "And that's the quiet horror of Neverland, isn't it? You can stay forever, but you lose everything real. Your parents' faces. Your address. Your own name, eventually. Neverland isn't just an island — it's the price you pay for refusing to grow. Nobody tells you about the price when you're flying toward the stars.",
+            "zh": "这就是梦幻岛安静的恐怖之处，不是吗？你可以永远待在这里，但你会失去所有真实的东西。父母的面孔。你的地址。最终，连你自己的名字。梦幻岛不只是一座岛——它是你拒绝成长要付出的代价。当你朝着星星飞去的时候，没有人告诉你这个代价。",
+            "es": "Y ese es el horror silencioso de Nunca Jamás, ¿no? Puedes quedarte para siempre, pero pierdes todo lo real. Las caras de tus padres. Tu dirección. Tu propio nombre, eventualmente. Nunca Jamás no es solo una isla — es el precio que pagas por negarte a crecer. Nadie te habla del precio cuando estás volando hacia las estrellas."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Lost Boys",
+        "zh": "迷失男孩",
+        "es": "Los Niños Perdidos"
+      },
+      "coverImage": "/classic/peter-pan/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/peter-pan/art/ch3-s1.webp",
+          "text": {
+            "en": "Let me tell you about the Lost Boys because they DESTROY me. There's Tootles, who always misses the adventure. Nibs, who's cheerful and brave. Slightly, who remembers the most about having a real family and pretends he doesn't care. The Twins, who nobody can tell apart, including themselves. And Curly, who's always getting in trouble.",
+            "zh": "让我给你讲讲迷失男孩们，因为他们真的让我心碎。图图，永远错过冒险的那个。尼布斯，活泼又勇敢。斯莱特利，对真正的家记得最多却假装不在乎。双胞胎，没人分得清谁是谁，包括他们自己。还有卷毛，永远在惹麻烦。",
+            "es": "Déjame contarte de los Niños Perdidos porque me DESTRUYEN. Está Tootles, que siempre se pierde la aventura. Nibs, alegre y valiente. Slightly, que es el que más recuerda sobre tener una familia real y pretende que no le importa. Los Gemelos, que nadie puede distinguir, ni ellos mismos. Y Curly, que siempre se mete en problemas."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/peter-pan/art/ch3-s2.webp",
+          "text": {
+            "en": "They live by Peter's rules, which are absolute and sometimes cruel. No one is allowed to look like Peter. No one is allowed to know things Peter doesn't know. If you start growing up — and kids DO grow up, even in Neverland — Peter \"thins them out.\" The book never explains what that means. And honestly? Good. I don't want to know.",
+            "zh": "他们按彼得的规矩生活，这些规矩绝对又时候很残酷。没人可以长得像彼得。没人可以知道彼得不知道的事。如果你开始长大了——孩子们确实会长大，即使在梦幻岛——彼得会“清理他们”。书里从没解释这是什么意思。说实话？这就对了。我不想知道。",
+            "es": "Viven bajo las reglas de Peter, que son absolutas y a veces crueles. Nadie puede parecerse a Peter. Nadie puede saber cosas que Peter no sabe. Si empiezas a crecer — y los niños SÍ crecen, incluso en Nunca Jamás — Peter los \"adelgaza.\" El libro nunca explica qué significa eso. ¿Y honestamente? Bien. No quiero saber."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/peter-pan/art/ch3-s3.webp",
+          "text": {
+            "en": "Their days are WILD. Fighting pirates in the morning, swimming with mermaids at lunch, battling wolves in the afternoon. Every day is an adventure and every adventure could kill them. The boys love it. They don't know any different. But Wendy notices things. She notices they flinch when they talk about mothers.",
+            "zh": "他们的日子超级疯狂。早上跟海盗打架，中午跟美人鱼游泳，下午跟狼群搏斗。每天都是冒险，每次冒险都可能送命。男孩们爱这样。他们不知道别的生活是什么样。但温迪注意到了一些事。她注意到他们一提到妈妈就会畏缩。",
+            "es": "Sus días son SALVAJES. Pelean con piratas en la mañana, nadan con sirenas al almuerzo, luchan contra lobos en la tarde. Cada día es una aventura y cada aventura podría matarlos. Los chicos lo aman. No conocen nada diferente. Pero Wendy nota cosas. Nota que se estremecen cuando hablan de madres."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/peter-pan/art/ch3-s4.webp",
+          "text": {
+            "en": "Wendy tells them Cinderella. She tells them Sleeping Beauty. She tells them about mothers who wait and fathers who worry. The Lost Boys sit in a circle around her, completely silent, drinking in every word. They're not listening to fairy tales. They're listening to descriptions of a life they'll never have.",
+            "zh": "温迪给他们讲灰姑娘。讲睡美人。讲等待的妈妈和担心的爸爸。迷失男孩们围坐一圈，完全安静，每个字都在拼命吸收。他们听的不是童话故事。他们在听一种他们永远不会拥有的生活的描述。",
+            "es": "Wendy les cuenta Cenicienta. Les cuenta La Bella Durmiente. Les cuenta sobre madres que esperan y padres que se preocupan. Los Niños Perdidos se sientan en círculo alrededor de ella, completamente en silencio, bebiendo cada palabra. No están escuchando cuentos de hadas. Están escuchando descripciones de una vida que nunca tendrán."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/peter-pan/art/ch3-s5.webp",
+          "text": {
+            "en": "Peter listens too, but differently. He doesn't understand why mothers matter. He ran away from his own. He says he went back once and the window was barred and there was another boy in his bed. His mother had replaced him. Is this true? Peter lies constantly. But the PAIN in that story — that's real.",
+            "zh": "彼得也在听，但方式不同。他不明白妈妈为什么重要。他从自己的妈妈那里跑掉了。他说他回去过一次，窗户被锁上了，他的床上睡着另一个男孩。他妈妈把他换掉了。这是真的吗？彼得一直在撒谎。但那个故事里的痛——那是真的。",
+            "es": "Peter también escucha, pero diferente. No entiende por qué las madres importan. Él se escapó de la suya. Dice que volvió una vez y la ventana estaba cerrada y había otro niño en su cama. Su madre lo había reemplazado. ¿Es verdad? Peter miente constantemente. Pero el DOLOR en esa historia — eso es real."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/peter-pan/art/ch3-s6.webp",
+          "text": {
+            "en": "The underground home starts feeling like a real family. Wendy darns socks that don't have holes because it makes everything feel domestic and warm. The boys play-fight and argue over who gets the most blanket. Michael sleeps with his teddy bear. It's cozy and safe and absolutely temporary. You can feel the clock ticking.",
+            "zh": "地下之家开始有真正的家的感觉了。温迪缝补没有破洞的袜子，因为这样让一切感觉很家常很温暖。男孩们打闹、争谁盖的被子最多。迈克尔抱着他的泰迪熊睡觉。温馨、安全、但绝对是暂时的。你能感觉到时间在滴答走。",
+            "es": "La casa subterránea empieza a sentirse como una familia real. Wendy remienda calcetines que no tienen agujeros porque hace que todo se sienta hogareño y cálido. Los chicos juegan a pelear y discuten sobre quién tiene más cobija. Michael duerme con su osito de peluche. Es acogedor y seguro y absolutamente temporal. Puedes sentir el reloj avanzando."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/peter-pan/art/ch3-s7.webp",
+          "text": {
+            "en": "Slightly is the one who breaks my heart most. He remembers things — fragments of a life before. A melody, maybe. A feeling of being held. He's the oldest Lost Boy and he's starting to grow, which means Peter will eventually get rid of him. He knows this. He tries to stay small.",
+            "zh": "最让我心碎的是斯莱特利。他记得一些东西——之前生活的碎片。一段旋律，也许。被抱着的感觉。他是最大的迷失男孩，他开始长大了，这意味着彼得最终会把他赶走。他知道。他努力保持矮小。",
+            "es": "Slightly es el que más me rompe el corazón. Recuerda cosas — fragmentos de una vida anterior. Una melodía, quizás. La sensación de ser cargado. Es el mayor de los Niños Perdidos y está empezando a crecer, lo que significa que Peter eventualmente se deshará de él. Lo sabe. Intenta mantenerse pequeño."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/peter-pan/art/ch3-s8.webp",
+          "text": {
+            "en": "John and Michael are settling in almost TOO well. John appoints himself the leader of expeditions. Michael starts calling Wendy \"mother\" and meaning it. He's forgetting his real mother. And Wendy — she makes them take a quiz every night. \"What's your father's name? What's your address?\" Because if they forget, they can never go home.",
+            "zh": "约翰和迈克尔适应得几乎太好了。约翰自封为探险队长。迈克尔开始管温迪叫“妈妈”，而且是真心的。他在忘记他真正的妈妈。而温迪——她每晚让他们做测验。“你爸爸叫什么名字？你家住哪里？”因为如果他们忘了，就永远回不了家了。",
+            "es": "John y Michael se están adaptando DEMASIADO bien. John se autonombra líder de expediciones. Michael empieza a llamar a Wendy \"madre\" y lo dice en serio. Está olvidando a su madre real. Y Wendy — les hace un examen cada noche. \"¿Cómo se llama tu padre? ¿Cuál es tu dirección?\" Porque si lo olvidan, nunca podrán volver a casa."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/peter-pan/art/ch3-s9.webp",
+          "text": {
+            "en": "Here's what gets me about the Lost Boys: they chose adventure over family, freedom over love, forever-childhood over growing up. And not one of them is happy. Not really. They have everything a kid could want except the ONE thing that matters. Someone waiting for them with the window open.",
+            "zh": "迷失男孩最让我感触的地方：他们选了冒险而不是家，自由而不是爱，永远的童年而不是长大。但没有一个是快乐的。真的没有。他们拥有一个孩子想要的一切，除了唯一重要的那样东西。有人为他们打开窗户等着他们回来。",
+            "es": "Lo que me llega de los Niños Perdidos es esto: eligieron la aventura sobre la familia, la libertad sobre el amor, la infancia eterna sobre crecer. Y ninguno es feliz. No de verdad. Tienen todo lo que un niño podría querer excepto la ÚNICA cosa que importa. Alguien esperándolos con la ventana abierta."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/peter-pan/art/ch3-s10.webp",
+          "text": {
+            "en": "Peter watches Wendy mother everyone and something flickers in his eyes. Confusion, maybe. Hunger. He doesn't know what he's feeling because he's never learned the words. Wendy asks him what he feels about her. \"I'm your loyal son, Wendy.\" Not lover. Not friend. Son. She wanted one answer and got another, and both of them pretend it's fine.",
+            "zh": "彼得看着温迪像妈妈一样照顾所有人，他的眼睛里闪过什么。困惑，也许。渴望。他不知道自己在感受什么，因为他从来没学过这些词。温迪问他对她有什么感觉。“我是你忠诚的儿子，温迪。”不是恋人。不是朋友。儿子。她想要一个答案却得到了另一个，两个人都假装没事。",
+            "es": "Peter observa a Wendy cuidar a todos como madre y algo parpadea en sus ojos. Confusión, quizás. Hambre. No sabe qué siente porque nunca aprendió las palabras. Wendy le pregunta qué siente por ella. \"Soy tu hijo leal, Wendy.\" No amante. No amigo. Hijo. Ella quería una respuesta y recibió otra, y los dos pretenden que está bien."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Mermaids' Lagoon",
+        "zh": "美人鱼的泻湖",
+        "es": "La laguna de las sirenas"
+      },
+      "coverImage": "/classic/peter-pan/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/peter-pan/art/ch4-s1.webp",
+          "text": {
+            "en": "The mermaids' lagoon is the most BEAUTIFUL and most DANGEROUS place on Neverland. The mermaids sun themselves on Marooners' Rock, combing their hair, singing. They're gorgeous. They're also terrible. They try to drown Wendy for fun. They only like Peter because Peter is like them — beautiful and heartless.",
+            "zh": "美人鱼泻湖是梦幻岛上最美丽也最危险的地方。美人鱼们在弃人礁上晒太阳、梳头发、唱歌。她们很美。她们也很可怕。她们试着把温迪淹死来取乐。她们只喜欢彼得，因为彼得跟她们一样——美丽又无情。",
+            "es": "La laguna de las sirenas es el lugar más HERMOSO y más PELIGROSO de Nunca Jamás. Las sirenas se asolean en la Roca de los Abandonados, peinándose el cabello, cantando. Son hermosas. También son terribles. Intentan ahogar a Wendy por diversión. Solo les gusta Peter porque Peter es como ellas — hermoso y despiadado."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/peter-pan/art/ch4-s2.webp",
+          "text": {
+            "en": "One day Peter and Wendy are on Marooners' Rock when the sky goes dark. Captain Hook's dinghy is coming. In the boat is Tiger Lily — the warrior princess — tied up and left to drown when the tide rises. Hook is using her as bait. The water is rising. Everything goes wrong at once.",
+            "zh": "有一天彼得和温迪在弃人礁上，天突然暗了。虎克船长的小船来了。船上是虎莲——那位战士公主——被绑着，等潮水涨上来就会淹死。虎克用她当诱饵。水在上涨。一切同时出了问题。",
+            "es": "Un día Peter y Wendy están en la Roca de los Abandonados cuando el cielo se oscurece. El bote del Capitán Garfio se acerca. En el bote está Tigrilla — la princesa guerrera — atada y dejada para ahogarse cuando suba la marea. Garfio la está usando como carnada. El agua sube. Todo sale mal de golpe."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/peter-pan/art/ch4-s3.webp",
+          "text": {
+            "en": "Peter does the most GENIUS thing. He imitates Hook's voice and calls out to the pirates: \"Set her free!\" The pirates are confused — they hear their captain giving orders from the rock. They untie Tiger Lily. Hook is LIVID. He knows it's Peter. And now it's personal.",
+            "zh": "彼得做了一件最天才的事。他模仿虎克的声音喊道：“放了她！”海盗们困惑了——他们听到船长从礁石上发号施令。他们解开了虎莲。虎克气疯了。他知道是彼得。现在这变成私事了。",
+            "es": "Peter hace lo más GENIAL. Imita la voz de Garfio y les grita a los piratas: \"¡Libérenla!\" Los piratas están confundidos — escuchan a su capitán dando órdenes desde la roca. Desatan a Tigrilla. Garfio está FURIOSO. Sabe que es Peter. Y ahora es personal."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/peter-pan/art/ch4-s4.webp",
+          "text": {
+            "en": "Hook and Peter fight on the rock as the tide comes in. Hook claws Peter with his iron hook, drawing blood. Peter is injured, stranded on the rock as the water rises. Wendy can't reach him. The lagoon is swallowing everything. Peter is going to drown. And he says the most haunting line in all of children's literature.",
+            "zh": "虎克和彼得在潮水涌来时在礁石上打了起来。虎克用他的铁钩抓伤了彼得，流了血。彼得受伤了，被困在礁石上，水越涨越高。温迪够不到他。泻湖在吞没一切。彼得要淹死了。然后他说出了儿童文学中最令人难忘的一句话。",
+            "es": "Garfio y Peter pelean en la roca mientras sube la marea. Garfio araña a Peter con su garfio de hierro, sacándole sangre. Peter está herido, varado en la roca mientras el agua sube. Wendy no puede alcanzarlo. La laguna se traga todo. Peter va a ahogarse. Y dice la frase más inquietante de toda la literatura infantil."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/peter-pan/art/ch4-s5.webp",
+          "text": {
+            "en": "\"To die will be an awfully big adventure.\" He says it smiling. This BOY. He's not scared of death because he doesn't understand what he'd be losing. He has no attachments. No memories worth keeping. Death is just the next game. And that's not bravery — that's the saddest thing I've ever read.",
+            "zh": "“死亡将是一次了不起的大冒险。”他笑着说的。这个男孩。他不怕死，因为他不明白自己会失去什么。他没有牵挂。没有值得保留的记忆。死亡只是下一个游戏。这不是勇敢——这是我读过的最悲伤的事。",
+            "es": "\"Morir será una aventura tremendamente grande.\" Lo dice sonriendo. Este CHICO. No le tiene miedo a la muerte porque no entiende qué perdería. No tiene apegos. No tiene recuerdos que valga la pena guardar. La muerte es solo el siguiente juego. Y eso no es valentía — es lo más triste que he leído jamás."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/peter-pan/art/ch4-s6.webp",
+          "text": {
+            "en": "But he doesn't die. A bird — a Never bird — floats her nest to him like a boat. Peter climbs in and sails to safety on a bird's nest across the lagoon. Because Neverland won't let him die. Neverland NEEDS him. He is the island's beating heart and the island always saves its heart.",
+            "zh": "但他没有死。一只鸟——永无鸟——把她的巢像船一样漂给他。彼得爬进去，坐着鸟巢渡过了泻湖。因为梦幻岛不会让他死。梦幻岛需要他。他是这座岛跳动的心脏，而岛总会保护自己的心脏。",
+            "es": "Pero no muere. Un pájaro — un pájaro de Nunca Jamás — le acerca su nido flotando como un bote. Peter se sube y navega a salvo sobre un nido de pájaro a través de la laguna. Porque Nunca Jamás no lo dejará morir. Nunca Jamás lo NECESITA. Él es el corazón latiente de la isla y la isla siempre salva su corazón."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/peter-pan/art/ch4-s7.webp",
+          "text": {
+            "en": "Tiger Lily is rescued and her people are GRATEFUL. They become Peter's allies, guarding the underground home at night. Tiger Lily herself has a massive crush on Peter. Wendy is not thrilled about this. Peter doesn't notice either girl's feelings because Peter doesn't notice feelings, period.",
+            "zh": "虎莲获救了，她的族人非常感激。他们成为彼得的盟友，晚上守卫地下之家。虎莲自己对彼得超级着迷。温迪对此不太高兴。彼得对两个女孩的感情都没注意到，因为彼得对感情这件事——完全没概念。",
+            "es": "Tigrilla es rescatada y su gente está AGRADECIDA. Se vuelven aliados de Peter, protegiendo la casa subterránea por las noches. La propia Tigrilla tiene un crush enorme con Peter. A Wendy no le encanta esto. Peter no nota los sentimientos de ninguna de las dos porque Peter no nota sentimientos, punto."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/peter-pan/art/ch4-s8.webp",
+          "text": {
+            "en": "After the lagoon battle, something shifts. Wendy looks at the Lost Boys and her brothers and starts thinking about home. Really thinking. The mermaids tried to drown her. Hook tried to kill them. Every day is danger dressed up as play. She's twelve years old and she's tired. Not of the adventure — of pretending it's enough.",
+            "zh": "泻湖之战后，有什么变了。温迪看着迷失男孩和她的弟弟们，开始想家。真正地想。美人鱼试过淹死她。虎克试过杀他们。每天都是伪装成游戏的危险。她十二岁了，她累了。不是厌倦了冒险——是厌倦了假装这就够了。",
+            "es": "Después de la batalla en la laguna, algo cambia. Wendy mira a los Niños Perdidos y a sus hermanos y empieza a pensar en casa. De verdad pensar. Las sirenas intentaron ahogarla. Garfio intentó matarlos. Cada día es peligro disfrazado de juego. Tiene doce años y está cansada. No de la aventura — de pretender que es suficiente."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/peter-pan/art/ch4-s9.webp",
+          "text": {
+            "en": "The lagoon at sunset is impossibly beautiful. The water turns gold. The mermaids sing something low and haunting. Even the pirates go quiet. For one moment, Neverland stops being a battleground and becomes what it really is — a dream. And dreams are wonderful. But you can't live inside one forever. Can you?",
+            "zh": "日落时的泻湖美得不可思议。水变成金色。美人鱼唱着低沉而幽远的歌。连海盗都安静了。有那么一刻，梦幻岛不再是战场，变成了它真正的样子——一个梦。梦是美好的。但你不能永远活在梦里。你能吗？",
+            "es": "La laguna al atardecer es imposiblemente hermosa. El agua se vuelve dorada. Las sirenas cantan algo bajo e inquietante. Hasta los piratas se callan. Por un momento, Nunca Jamás deja de ser un campo de batalla y se convierte en lo que realmente es — un sueño. Y los sueños son maravillosos. Pero no puedes vivir dentro de uno para siempre. ¿O sí?"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/peter-pan/art/ch4-s10.webp",
+          "text": {
+            "en": "That night Wendy tells the boys a new story — about three children who flew away from home and their mother who left the window open. She's not just telling a story. She's reminding herself. She's reminding John and Michael. And Peter sits in the corner, listening, pretending he doesn't care about a story that has a mother in it.",
+            "zh": "那天晚上温迪给男孩们讲了一个新故事——关于三个从家飞走的孩子和他们留着窗户的妈妈。她不只是在讲故事。她在提醒自己。提醒约翰和迈克尔。彼得坐在角落里，听着，假装他不在乎一个有妈妈的故事。",
+            "es": "Esa noche Wendy les cuenta a los chicos una nueva historia — sobre tres niños que volaron lejos de casa y su madre que dejó la ventana abierta. No solo está contando un cuento. Se está recordando a sí misma. Les está recordando a John y Michael. Y Peter se sienta en la esquina, escuchando, pretendiendo que no le importa una historia que tiene una madre."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Tinker Bell's Light",
+        "zh": "小叮当的光",
+        "es": "La luz de Campanita"
+      },
+      "coverImage": "/classic/peter-pan/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/peter-pan/art/ch5-s1.webp",
+          "text": {
+            "en": "Can we talk about Tinker Bell? Because she is NOT the sweet sparkly fairy Disney sold you. She's jealous, petty, vengeful, brave, loyal, and willing to literally die for Peter. She tried to have Wendy MURDERED. She is four inches of pure chaos and she is the most real character in this book.",
+            "zh": "我们能聊聊小叮当吗？因为她完全不是迪士尼卖给你的那个甜美闪亮的仙子。她嫉妒、小气、记仇、勇敢、忠诚，愿意为彼得去死。她试过让人杀掉温迪。她是十厘米的纯粹混乱，她是这本书里最真实的角色。",
+            "es": "¿Podemos hablar de Campanita? Porque NO es el hada dulce y brillante que Disney te vendió. Es celosa, mezquina, vengativa, valiente, leal, y está dispuesta a literalmente morir por Peter. Intentó hacer que MATARAN a Wendy. Es diez centímetros de puro caos y es el personaje más real de este libro."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/peter-pan/art/ch5-s2.webp",
+          "text": {
+            "en": "Fairies in Neverland are so small they can only hold one feeling at a time. When Tink is angry, she's ALL anger. When she loves, she loves with every atom. There's no room for nuance. No space for \"I love you but I'm also mad.\" Just one feeling, nuclear-hot, all-consuming. Honestly? Sometimes I relate.",
+            "zh": "梦幻岛的仙女太小了，一次只能容纳一种感情。当小叮当生气的时候，她全部都是愤怒。当她爱的时候，她用每一个原子去爱。没有空间装微妙的情感。没有“我爱你但我也生你气”的余地。只有一种感情，核弹般炽热，吞噬一切。说实话？有时候我挺能共情的。",
+            "es": "Las hadas en Nunca Jamás son tan pequeñas que solo pueden sentir una emoción a la vez. Cuando Campanita está enojada, es TODO enojo. Cuando ama, ama con cada átomo. No hay espacio para matices. No hay lugar para \"te quiero pero también estoy enojada.\" Solo un sentimiento, nuclear, que lo consume todo. ¿Honestamente? A veces me identifico."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/peter-pan/art/ch5-s3.webp",
+          "text": {
+            "en": "Tink goes to the pirates. She goes to CAPTAIN HOOK and tells him where the Lost Boys' underground home is. She betrays Peter because she can't stand watching Wendy get his attention. Think about how devastating that is. She loves him so much she'd rather see him in danger than share him.",
+            "zh": "小叮当去找了海盗。她去找虎克船长，告诉他迷失男孩地下之家的位置。她背叛彼得，因为她受不了看温迪得到他的注意。想想这有多惨。她太爱他了，宁可看他陷入危险也不愿意跟人分享他。",
+            "es": "Campanita va con los piratas. Va con el CAPITÁN GARFIO y le dice dónde está la casa subterránea de los Niños Perdidos. Traiciona a Peter porque no soporta ver a Wendy recibir su atención. Piensa en lo devastador que es eso. Lo ama tanto que prefiere verlo en peligro que compartirlo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/peter-pan/art/ch5-s4.webp",
+          "text": {
+            "en": "But here's the thing about Tink — she REGRETS it. The moment she realizes what she's done, what Hook will do with that information, she's horrified. She races back to warn Peter. She's not evil. She's just small — small body, small capacity for complex feelings, small ability to think past the burning in her chest.",
+            "zh": "但小叮当有一点——她后悔了。当她意识到自己做了什么，虎克会用那个信息做什么的那一刻，她吓坏了。她飞奔回去警告彼得。她不是邪恶的。她只是小——小身体、小容量装复杂的感情、小到来不及想过胸口的灼烧感。",
+            "es": "Pero aquí está lo importante de Campanita — se ARREPIENTE. En el momento en que se da cuenta de lo que hizo, de lo que Garfio hará con esa información, está horrorizada. Corre de vuelta para advertirle a Peter. No es malvada. Solo es pequeña — cuerpo pequeño, poca capacidad para sentimientos complejos, poca habilidad para pensar más allá del ardor en su pecho."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/peter-pan/art/ch5-s5.webp",
+          "text": {
+            "en": "Hook poisons Peter's medicine while he sleeps. A few drops of something deadly in his cup. Tinker Bell discovers it and warns Peter, but he doesn't believe her — he NEVER listens to her. So she does the only thing left. She drinks the poison herself. All of it.",
+            "zh": "虎克趁彼得睡着时在他的药里下了毒。在他的杯子里滴了几滴致命的东西。小叮当发现了，警告彼得，但他不相信她——他从来不听她的。所以她做了唯一剩下的事。她自己把毒药喝了。全部。",
+            "es": "Garfio envenena la medicina de Peter mientras duerme. Unas gotas de algo mortal en su taza. Campanita lo descubre y le advierte a Peter, pero él no le cree — NUNCA la escucha. Así que ella hace lo único que queda. Se bebe el veneno ella misma. Todo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/peter-pan/art/ch5-s6.webp",
+          "text": {
+            "en": "Her light starts going out. This tiny, furious, jealous, magnificent fairy is DYING. She drank poison for a boy who doesn't even understand what she did. Her glow fades from gold to flickering to almost nothing. Peter is panicking for maybe the first time in his life.",
+            "zh": "她的光开始熄灭。这个小小的、暴怒的、嫉妒的、了不起的仙女在死去。她为一个甚至不明白她做了什么的男孩喝下了毒药。她的光芒从金色变成闪烁再变成几乎没有。彼得也许是他人生中第一次慌了。",
+            "es": "Su luz empieza a apagarse. Esta hada diminuta, furiosa, celosa y magnífica está MURIENDO. Bebió veneno por un chico que ni siquiera entiende lo que ella hizo. Su brillo se apaga de dorado a parpadeante a casi nada. Peter está entrando en pánico quizás por primera vez en su vida."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/peter-pan/art/ch5-s7.webp",
+          "text": {
+            "en": "And then comes the most famous moment in the whole story. Peter turns to the audience — to YOU — and says: \"Do you believe in fairies?\" If you believe, clap your hands. Clap and she'll live. Every child reading, every child watching, CLAPS. Because what else can you do? A fairy is dying and your belief might save her.",
+            "zh": "然后来了整个故事最著名的时刻。彼得转向观众——转向你——说：“你相信仙女吗？”如果你相信，拍拍手。拍手她就能活。每一个读到这里的孩子、每一个看到这里的孩子，都拍手了。因为你还能做什么？一个仙女在死去，你的信念也许能救她。",
+            "es": "Y entonces llega el momento más famoso de toda la historia. Peter se voltea hacia la audiencia — hacia TI — y dice: \"¿Crees en las hadas?\" Si crees, aplaude. Aplaude y ella vivirá. Cada niño leyendo, cada niño mirando, APLAUDE. Porque ¿qué más puedes hacer? Un hada está muriendo y tu creencia podría salvarla."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/peter-pan/art/ch5-s8.webp",
+          "text": {
+            "en": "Tink lives. Her light blazes back, brighter than before. She survives because children believed in her. And okay, yes, it's a beautiful metaphor about the power of belief. But it's also something darker — Tinker Bell almost died because she loved someone who couldn't love her back. That's not a fairy tale problem. That's a HUMAN problem.",
+            "zh": "小叮当活了。她的光重新燃起，比以前更亮。她活下来了，因为孩子们相信她。好吧，是的，这是关于信念力量的美丽隐喻。但它也有更深层的东西——小叮当差点死去，因为她爱了一个无法回爱她的人。这不是童话问题。这是人的问题。",
+            "es": "Campanita vive. Su luz regresa ardiente, más brillante que antes. Sobrevive porque los niños creyeron en ella. Y ok, sí, es una hermosa metáfora sobre el poder de creer. Pero también es algo más oscuro — Campanita casi muere porque amó a alguien que no podía amarla de vuelta. Eso no es un problema de cuento de hadas. Es un problema HUMANO."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/peter-pan/art/ch5-s9.webp",
+          "text": {
+            "en": "After she recovers, Tink is different. Still jealous. Still petty. But something between her and Peter shifts — he saw her almost die, and for one second he FELT something. Not love, not exactly. But fear. Fear of losing her. It's the closest Peter Pan ever comes to a real emotion, and it's over a four-inch fairy who annoys him.",
+            "zh": "康复之后，小叮当变了。还是嫉妒。还是小气。但她和彼得之间有什么变了——他看到她差点死去，有那么一秒他感受到了什么。不是爱，不完全是。但是恐惧。失去她的恐惧。这是彼得·潘最接近真实情感的时刻，而那是因为一个让他烦的十厘米仙女。",
+            "es": "Después de recuperarse, Campanita es diferente. Sigue celosa. Sigue mezquina. Pero algo entre ella y Peter cambia — él la vio casi morir, y por un segundo SINTIÓ algo. No amor, no exactamente. Pero miedo. Miedo de perderla. Es lo más cercano que Peter Pan llega a una emoción real, y es por un hada de diez centímetros que lo irrita."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/peter-pan/art/ch5-s10.webp",
+          "text": {
+            "en": "Here's the thing about fairies in Barrie's world — they don't live long. A fairy's life is short and bright, like a spark. Tink will die eventually, not from poison but from time. And Peter will forget her. He forgets EVERYONE. That's not a maybe — it's a certainty. The boy who never grows up is also the boy who never remembers.",
+            "zh": "巴里的世界里有一件关于仙女的事——她们活不长。仙女的生命短暂而明亮，像一颗火花。小叮当最终会死去，不是因为毒药而是因为时间。而彼得会忘记她。他忘记所有人。这不是可能——是确定的。永远不长大的男孩，也是永远不记得的男孩。",
+            "es": "Aquí va algo sobre las hadas en el mundo de Barrie — no viven mucho. La vida de un hada es corta y brillante, como una chispa. Campanita morirá eventualmente, no por veneno sino por tiempo. Y Peter la olvidará. Olvida a TODOS. Eso no es un quizás — es una certeza. El chico que nunca crece también es el chico que nunca recuerda."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "Captain Hook",
+        "zh": "虎克船长",
+        "es": "El Capitán Garfio"
+      },
+      "coverImage": "/classic/peter-pan/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/peter-pan/art/ch6-s1.webp",
+          "text": {
+            "en": "Captain James Hook is NOT just a cartoon villain. He's an Eton-educated gentleman pirate who is OBSESSED with good form. He worries about whether his actions are in good taste. He plays the harpsichord. He has elegant handwriting. He is the most anxious, insecure villain in literature and I am FASCINATED by him.",
+            "zh": "詹姆斯·虎克船长不只是一个卡通反派。他是一个受过伊顿公学教育的绅士海盗，对“好风度”有着执念。他担心自己的行为是否得体。他弹大键琴。他有一手优美的字。他是文学史上最焦虑、最没安全感的反派，我对他着迷极了。",
+            "es": "El Capitán James Garfio NO es solo un villano de caricatura. Es un pirata caballero educado en Eton que está OBSESIONADO con las buenas formas. Le preocupa si sus acciones son de buen gusto. Toca el clavicordio. Tiene una letra elegante. Es el villano más ansioso e inseguro de la literatura y me FASCINA."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/peter-pan/art/ch6-s2.webp",
+          "text": {
+            "en": "Peter cut off Hook's hand and fed it to a crocodile. That's how they became enemies. The croc liked the taste so much it's been following Hook ever since, waiting for the rest of him. And the croc swallowed a clock, so Hook can always hear it coming. Tick. Tick. Tick. His fear has a SOUNDTRACK.",
+            "zh": "彼得砍掉了虎克的手，喂给了一条鳄鱼。他们就是这样成为敌人的。那条鳄鱼太喜欢那个味道了，从此一直跟着虎克，等着吃掉他剩下的部分。而且鳄鱼吞了一个钟，所以虎克总能听到它来了。嘀。嗒。嘀。他的恐惧有配乐。",
+            "es": "Peter le cortó la mano a Garfio y se la dio a un cocodrilo. Así se volvieron enemigos. Al cocodrilo le gustó tanto el sabor que ha estado siguiendo a Garfio desde entonces, esperando el resto. Y el cocodrilo se tragó un reloj, así que Garfio siempre puede oírlo venir. Tic. Tac. Tic. Su miedo tiene BANDA SONORA."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/peter-pan/art/ch6-s3.webp",
+          "text": {
+            "en": "But here's what haunts Hook most — it's not the croc, it's not the missing hand. It's Peter's COCKINESS. Peter is so arrogant, so carelessly brave, so sure of himself that Hook can't stand it. Because Hook used to be like that, once, before he grew up and learned what fear was. Peter is everything Hook lost.",
+            "zh": "但最困扰虎克的不是鳄鱼，也不是失去的手。是彼得的自大。彼得如此狂妄、如此无所畏惧、如此自信，虎克受不了。因为虎克曾经也那样，很久以前，在他长大并学会恐惧之前。彼得就是虎克失去的一切。",
+            "es": "Pero lo que más atormenta a Garfio — no es el cocodrilo, no es la mano perdida. Es la ARROGANCIA de Peter. Peter es tan presumido, tan descuidadamente valiente, tan seguro de sí mismo que Garfio no lo soporta. Porque Garfio solía ser así, antes, antes de crecer y aprender qué era el miedo. Peter es todo lo que Garfio perdió."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/peter-pan/art/ch6-s4.webp",
+          "text": {
+            "en": "Hook's crew is terrified of him. Smee, his first mate, is the only one who isn't scared — Smee is sweet and dim and somehow endearing. The rest are murderers and thieves, but they flinch when Hook raises his iron claw. Even villains have hierarchies. Even pirates have someone they're afraid of.",
+            "zh": "虎克的船员都怕他。斯密，他的大副，是唯一不怕的——斯密又蠢又呆又莫名可爱。其他人都是杀人犯和小偷，但虎克举起铁钩时他们都畏缩。连恶棍都有等级。连海盗都有害怕的人。",
+            "es": "La tripulación de Garfio le tiene terror. Smee, su primer oficial, es el único que no le teme — Smee es dulce, lento y de alguna forma entrañable. El resto son asesinos y ladrones, pero se estremecen cuando Garfio levanta su garra de hierro. Hasta los villanos tienen jerarquías. Hasta los piratas tienen a alguien a quien temen."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/peter-pan/art/ch6-s5.webp",
+          "text": {
+            "en": "Hook hatches his plan. He knows where the underground home is now, thanks to Tink. He'll capture the children when they come out, take them to his ship, and make them walk the plank. But what he REALLY wants is Peter. Everything else is just a way to get to Peter. This is a grudge match dressed as a kidnapping.",
+            "zh": "虎克制定了计划。多亏了小叮当，他现在知道地下之家在哪。他要在孩子们出来时抓住他们，带到船上，让他们走跳板。但他真正想要的是彼得。其他一切都只是接近彼得的方式。这是一场伪装成绑架的复仇之战。",
+            "es": "Garfio trama su plan. Sabe dónde está la casa subterránea ahora, gracias a Campanita. Capturará a los niños cuando salgan, los llevará a su barco y los hará caminar por la plancha. Pero lo que REALMENTE quiere es a Peter. Todo lo demás es solo una forma de llegar a Peter. Esto es una venganza personal disfrazada de secuestro."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/peter-pan/art/ch6-s6.webp",
+          "text": {
+            "en": "The pirate ship — the Jolly Roger — is gorgeous and terrifying. Dark wood, tattered sails, skull-and-crossbones flag. It sits in the cove like a bruise on the water. Hook paces the deck at night, listening for the clock in the crocodile, rehearsing his revenge. He's a man consumed by one boy's laughter.",
+            "zh": "海盗船——快乐罗杰号——华丽又恐怖。黑色木头、破烂的帆、骷髅旗。它停在海湾里，像水面上的一块淤青。虎克深夜在甲板上踱步，听着鳄鱼肚子里的钟声，排练他的复仇。他是一个被一个男孩的笑声吞噬的人。",
+            "es": "El barco pirata — el Jolly Roger — es hermoso y aterrador. Madera oscura, velas raídas, bandera de calavera y huesos. Se asienta en la cala como un moretón en el agua. Garfio camina por cubierta de noche, escuchando el reloj en el cocodrilo, ensayando su venganza. Es un hombre consumido por la risa de un chico."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/peter-pan/art/ch6-s7.webp",
+          "text": {
+            "en": "There's a moment where Hook sits alone and Barrie lets you inside his head. Hook is LONELY. He's spent years chasing a boy who treats him like a game. Nobody respects him the way he wants. Nobody fears him the way he needs. He is an adult in a world built for children, and that is its own kind of hell.",
+            "zh": "有一个时刻，虎克独自坐着，巴里让你进入他的内心。虎克很孤独。他花了多年追逐一个把他当游戏的男孩。没人用他想要的方式尊重他。没人用他需要的方式惧怕他。他是一个存在于为孩子而建的世界里的大人，这本身就是一种地狱。",
+            "es": "Hay un momento donde Garfio se sienta solo y Barrie te deja entrar en su cabeza. Garfio está SOLO. Ha pasado años persiguiendo a un chico que lo trata como un juego. Nadie lo respeta como él quiere. Nadie lo teme como él necesita. Es un adulto en un mundo construido para niños, y eso es su propio tipo de infierno."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/peter-pan/art/ch6-s8.webp",
+          "text": {
+            "en": "And you realize — Hook and Peter are mirrors. Peter is childhood without responsibility. Hook is adulthood without joy. Neither is whole. Neither is healthy. The hero can't feel. The villain can't stop feeling. This book is so much DARKER than anyone remembers.",
+            "zh": "然后你意识到——虎克和彼得是镜像。彼得是没有责任的童年。虎克是没有快乐的成年。两个都不完整。两个都不健康。英雄感受不到。反派停不下感受。这本书比任何人记得的都要黑暗得多。",
+            "es": "Y te das cuenta — Garfio y Peter son espejos. Peter es la infancia sin responsabilidad. Garfio es la adultez sin alegría. Ninguno está completo. Ninguno está sano. El héroe no puede sentir. El villano no puede dejar de sentir. Este libro es mucho más OSCURO de lo que nadie recuerda."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/peter-pan/art/ch6-s9.webp",
+          "text": {
+            "en": "Hook poisons the cake. He bakes a massive poisoned cake and leaves it where the Lost Boys will find it. Because this man will use PASTRY as a weapon of mass destruction. The boys would have eaten it too, except Wendy won't let them eat cake they found on the ground. Mothering literally saves their lives.",
+            "zh": "虎克给蛋糕下了毒。他烤了一个巨大的有毒蛋糕，放在迷失男孩们能发现的地方。因为这个男人会用糕点当大规模杀伤性武器。男孩们差点就吃了，但温迪不让他们吃在地上捡到的蛋糕。当妈妈这件事真的救了他们的命。",
+            "es": "Garfio envenena el pastel. Hornea un enorme pastel envenenado y lo deja donde los Niños Perdidos lo encontrarán. Porque este hombre usa la REPOSTERÍA como arma de destrucción masiva. Los chicos se lo habrían comido, pero Wendy no los deja comer pastel que encontraron en el suelo. Ser madre literalmente les salva la vida."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/peter-pan/art/ch6-s10.webp",
+          "text": {
+            "en": "The final confrontation is coming. Hook knows it. Peter knows it. The whole island holds its breath. Every fairy, every mermaid, every pirate, every lost boy — everyone is waiting. The crocodile ticks louder. The clock is running out. And Hook thinks: if he must die, at least let it be with good form. Even at the end, his vanity is all he has.",
+            "zh": "最后的对决要来了。虎克知道。彼得知道。整个岛屿都在屏息。每个仙女、每条美人鱼、每个海盗、每个迷失男孩——所有人都在等待。鳄鱼的嘀嗒声更响了。时间快到了。虎克想：如果他必须死，至少让他死得有风度。到最后，他的虚荣心是他仅有的一切。",
+            "es": "La confrontación final se acerca. Garfio lo sabe. Peter lo sabe. Toda la isla contiene la respiración. Cada hada, cada sirena, cada pirata, cada niño perdido — todos están esperando. El cocodrilo hace tic-tac más fuerte. El reloj se agota. Y Garfio piensa: si debe morir, que al menos sea con buena forma. Hasta al final, su vanidad es todo lo que tiene."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Final Battle",
+        "zh": "最后的战斗",
+        "es": "La batalla final"
+      },
+      "coverImage": "/classic/peter-pan/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/peter-pan/art/ch7-s1.webp",
+          "text": {
+            "en": "Wendy decides to go home. She tells the Lost Boys and they're devastated — but then she says something incredible. \"Come with me. ALL of you. My mother will adopt you.\" Every single Lost Boy says yes. Every one. They choose a mother over Neverland. They choose growing up over forever. And Peter? Peter says no.",
+            "zh": "温迪决定回家。她告诉迷失男孩们，他们心碎了——但她说了一件不可思议的事。“跟我走。你们所有人。我妈妈会收养你们的。”每一个迷失男孩都说了好。每一个。他们选择了妈妈而不是梦幻岛。他们选择了长大而不是永远。彼得呢？彼得说不。",
+            "es": "Wendy decide irse a casa. Les dice a los Niños Perdidos y están devastados — pero entonces dice algo increíble. \"Vengan conmigo. TODOS. Mi madre los adoptará.\" Cada uno de los Niños Perdidos dice que sí. Todos. Eligen una madre sobre Nunca Jamás. Eligen crecer sobre el para siempre. ¿Y Peter? Peter dice que no."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/peter-pan/art/ch7-s2.webp",
+          "text": {
+            "en": "\"I don't want to grow up. I want always to be a boy and have fun.\" He says it like it's simple. Like it's a choice you make and then you're fine. But Wendy is CRYING and he doesn't understand why. She's leaving. The boys are leaving. Everyone always leaves. And Peter will forget them. He always forgets.",
+            "zh": "“我不想长大。我想永远当小孩，玩得开心。”他说得像这很简单。像你做个选择然后就没事了。但温迪在哭，他不明白为什么。她要走了。男孩们要走了。每个人都总是会离开。而彼得会忘记他们。他总是忘。",
+            "es": "\"No quiero crecer. Quiero ser siempre un niño y divertirme.\" Lo dice como si fuera simple. Como si fuera una decisión que tomas y ya estás bien. Pero Wendy está LLORANDO y él no entiende por qué. Ella se va. Los chicos se van. Todos siempre se van. Y Peter los olvidará. Siempre olvida."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/peter-pan/art/ch7-s3.webp",
+          "text": {
+            "en": "But they never make it out. Hook's pirates are waiting at every hollow tree. One by one, the children climb out and get grabbed. Gagged, bound, dragged away. Wendy, John, Michael, every Lost Boy — captured. Hook leaves Peter's medicine poisoned and walks away whistling. He thinks he's won.",
+            "zh": "但他们没能出去。虎克的海盗守在每棵空心树旁。孩子们一个个爬出来就被抓住了。堵嘴、捆绑、拖走。温迪、约翰、迈克尔、每一个迷失男孩——全部被俘。虎克在彼得的药里下了毒，然后吹着口哨走了。他以为自己赢了。",
+            "es": "Pero nunca logran salir. Los piratas de Garfio esperan en cada árbol hueco. Uno por uno, los niños salen y son atrapados. Amordazados, atados, arrastrados. Wendy, John, Michael, cada Niño Perdido — capturados. Garfio deja la medicina de Peter envenenada y se va silbando. Cree que ganó."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/peter-pan/art/ch7-s4.webp",
+          "text": {
+            "en": "On the Jolly Roger, Hook gives the children a choice: join his crew or walk the plank. The Lost Boys are tempted — they're KIDS, they're scared, and being a pirate sounds better than drowning. But Wendy says no. She believes their mothers are waiting for them. And that faith, that stubborn faith, holds them together.",
+            "zh": "在快乐罗杰号上，虎克给孩子们一个选择：加入他的船员或走跳板。迷失男孩们心动了——他们是小孩，他们害怕，当海盗听起来比淹死好。但温迪说不。她相信他们的妈妈在等着他们。这份信念，这份固执的信念，把他们凝聚在一起。",
+            "es": "En el Jolly Roger, Garfio les da a los niños una opción: únanse a su tripulación o caminen por la plancha. Los Niños Perdidos están tentados — son NIÑOS, tienen miedo, y ser pirata suena mejor que ahogarse. Pero Wendy dice que no. Cree que sus madres los están esperando. Y esa fe, esa fe obstinada, los mantiene unidos."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/peter-pan/art/ch7-s5.webp",
+          "text": {
+            "en": "Meanwhile Peter wakes up underground ALONE. Everyone is gone. The silence is enormous. He reaches for his medicine — and Tink knocks it from his hand just in time. She tells him what happened. Hook has them. Hook will kill them. Peter grabs his sword. \"To die will be an awfully big adventure.\" He says it again. But this time he means it differently.",
+            "zh": "与此同时彼得在地下醒来，孤身一人。所有人都走了。寂静无比巨大。他伸手去拿药——小叮当在最后一刻把它打翻了。她告诉他发生了什么。虎克抓了他们。虎克会杀了他们。彼得抓起剑。“死亡将是一次了不起的大冒险。”他又说了一遍。但这次含义不同了。",
+            "es": "Mientras tanto Peter despierta bajo tierra SOLO. Todos se fueron. El silencio es enorme. Alcanza su medicina — y Campanita se la tira de la mano justo a tiempo. Le dice lo que pasó. Garfio los tiene. Garfio los va a matar. Peter toma su espada. \"Morir será una aventura tremendamente grande.\" Lo dice otra vez. Pero esta vez lo dice diferente."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/peter-pan/art/ch7-s6.webp",
+          "text": {
+            "en": "Peter flies to the Jolly Roger. He sneaks aboard using the ticking of the crocodile's clock to terrify the pirates — they think the croc is on the ship. He frees the children one by one in the dark. He's silent, efficient, furious. This isn't a game anymore. These are HIS people. Even if he can't say it, he knows it.",
+            "zh": "彼得飞向快乐罗杰号。他悄悄上船，利用鳄鱼钟的嘀嗒声恐吓海盗们——他们以为鳄鱼上了船。他在黑暗中一个个释放孩子们。他沉默、高效、愤怒。这不再是游戏了。这些是他的人。即使他说不出口，他知道。",
+            "es": "Peter vuela al Jolly Roger. Se cuela a bordo usando el tic-tac del reloj del cocodrilo para aterrorizar a los piratas — creen que el cocodrilo está en el barco. Libera a los niños uno por uno en la oscuridad. Es silencioso, eficiente, furioso. Esto ya no es un juego. Son SU gente. Aunque no pueda decirlo, lo sabe."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/peter-pan/art/ch7-s7.webp",
+          "text": {
+            "en": "The battle is CHAOS. Children fighting pirates. Lost Boys swinging swords they barely know how to hold. The deck is slippery. The night is wild. Wendy is locked in a cabin and she can hear everything — steel on steel, boys screaming, pirates falling into the sea. She pounds on the door. Her whole family is out there fighting.",
+            "zh": "战斗一片混乱。孩子们跟海盗打。迷失男孩们挥舞着他们几乎不会用的剑。甲板很滑。夜晚疯狂。温迪被锁在船舱里，她能听到一切——刀剑碰撞、男孩尖叫、海盗落入大海。她拼命捶门。她的整个家人都在外面战斗。",
+            "es": "La batalla es un CAOS. Niños peleando contra piratas. Niños Perdidos blandiendo espadas que apenas saben sostener. La cubierta está resbalosa. La noche es salvaje. Wendy está encerrada en una cabina y puede oír todo — acero contra acero, chicos gritando, piratas cayendo al mar. Golpea la puerta. Toda su familia está afuera peleando."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/peter-pan/art/ch7-s8.webp",
+          "text": {
+            "en": "Peter and Hook finally face each other. It's the fight we've been waiting for. Hook is bigger, stronger, more experienced. But Peter is FEARLESS. He fights like someone who has nothing to lose, and that makes him unstoppable. Hook realizes in mid-fight that Peter doesn't know what fear is. And that terrifies him more than the crocodile ever did.",
+            "zh": "彼得和虎克终于面对面了。这是我们一直在等的决斗。虎克更大、更强、更有经验。但彼得无所畏惧。他像一个没有什么可以失去的人那样战斗，这让他势不可挡。虎克在决斗中意识到彼得不知道恐惧是什么。这比鳄鱼更让他恐惧。",
+            "es": "Peter y Garfio finalmente se enfrentan. Es la pelea que hemos estado esperando. Garfio es más grande, más fuerte, más experimentado. Pero Peter NO TIENE MIEDO. Pelea como alguien que no tiene nada que perder, y eso lo hace imparable. Garfio se da cuenta en plena pelea de que Peter no sabe qué es el miedo. Y eso lo aterra más que el cocodrilo."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/peter-pan/art/ch7-s9.webp",
+          "text": {
+            "en": "Hook falls. Peter outfights him and Hook stumbles backward toward the rail. Below, the crocodile waits with its mouth open. Hook looks at Peter — this eternal boy, this heartless, laughing child who will never understand what he's taken — and asks himself one last question: \"Was this good form?\" Then he falls. The clock has stopped ticking.",
+            "zh": "虎克倒了。彼得打败了他，虎克踉跄后退到栏杆边。下面，鳄鱼张着嘴等着。虎克看着彼得——这个永恒的男孩、这个无情的、大笑的孩子，永远不会明白他夺走了什么——问了自己最后一个问题：“这算有风度吗？”然后他掉了下去。钟声停了。",
+            "es": "Garfio cae. Peter lo supera en combate y Garfio tropieza hacia atrás contra la barandilla. Abajo, el cocodrilo espera con la boca abierta. Garfio mira a Peter — este chico eterno, este niño despiadado y risueño que nunca entenderá lo que ha quitado — y se hace una última pregunta: \"¿Esto fue con buena forma?\" Entonces cae. El reloj dejó de hacer tic-tac."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/peter-pan/art/ch7-s10.webp",
+          "text": {
+            "en": "The pirates are defeated. The children cheer. Peter stands at the helm of the Jolly Roger, crowing like a rooster, the most triumphant boy alive. He sails the ship himself, steering by the stars. The Lost Boys are free. Everyone is going home. And Peter Pan is alone on a pirate ship, which is exactly what he wanted and exactly what he's always been — king of a lonely kingdom.",
+            "zh": "海盗们被打败了。孩子们欢呼。彼得站在快乐罗杰号的船舵旁，像公鸡一样啼叫，是世界上最得意的男孩。他自己驾驶这艘船，靠星星导航。迷失男孩们自由了。所有人都要回家了。而彼得·潘独自站在一艘海盗船上，这正是他想要的，也正是他一直以来的样子——一个孤独王国的国王。",
+            "es": "Los piratas son derrotados. Los niños celebran. Peter está al timón del Jolly Roger, cantando como un gallo, el chico más triunfante del mundo. Navega el barco él solo, guiándose por las estrellas. Los Niños Perdidos son libres. Todos van a casa. Y Peter Pan está solo en un barco pirata, que es exactamente lo que quería y exactamente lo que siempre ha sido — rey de un reino solitario."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "The Window Is Still Open",
+        "zh": "窗户还开着",
+        "es": "La ventana sigue abierta"
+      },
+      "coverImage": "/classic/peter-pan/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/peter-pan/art/ch8-s1.webp",
+          "text": {
+            "en": "They fly home. Over the sea, over London, back to the nursery. And the window IS open. Mrs. Darling kept it open every night, just like Wendy said she would. She's sitting by the fire, asleep, and her face is wet with tears even in her dreams. She never stopped waiting. Not for one single second.",
+            "zh": "他们飞回家了。越过大海，越过伦敦，回到育儿室。窗户开着。达林太太每晚都把窗户留着，就像温迪说的那样。她坐在壁炉旁，睡着了，脸上即使在梦中都是泪水。她从未停止等待。一秒都没有。",
+            "es": "Vuelan a casa. Sobre el mar, sobre Londres, de vuelta al cuarto. Y la ventana ESTÁ abierta. La señora Darling la mantuvo abierta cada noche, justo como Wendy dijo. Está sentada junto al fuego, dormida, y su cara está mojada de lágrimas incluso en sueños. Nunca dejó de esperar. Ni un solo segundo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/peter-pan/art/ch8-s2.webp",
+          "text": {
+            "en": "Peter arrives first with Tink. He looks at Mrs. Darling sleeping and for ONE moment, something in him wavers. He could have a mother. Right there. Waiting. But he decides to BAR the window — to lock it — so Wendy will think her mother forgot her and stay in Neverland forever. He almost does it. He ALMOST traps Wendy with a lie.",
+            "zh": "彼得和小叮当先到了。他看着熟睡的达林太太，有那么一刻，他内心动摇了。他可以有一个妈妈。就在那里。等着他。但他决定锁上窗户——把它关上——这样温迪会以为妈妈忘了她，然后永远留在梦幻岛。他差点就做了。他差点用谎言困住温迪。",
+            "es": "Peter llega primero con Campanita. Mira a la señora Darling dormida y por UN momento, algo en él vacila. Podría tener una madre. Ahí mismo. Esperando. Pero decide CERRAR la ventana — trancarla — para que Wendy piense que su madre la olvidó y se quede en Nunca Jamás para siempre. Casi lo hace. CASI atrapa a Wendy con una mentira."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/peter-pan/art/ch8-s3.webp",
+          "text": {
+            "en": "But he sees Mrs. Darling's tears and he can't do it. Even Peter Pan, the boy without feelings, can't close a window on a crying mother. He opens it back up. He lets Wendy go. And this is the bravest thing Peter ever does — not fighting Hook, not flying, not facing death. Letting someone he needs walk away.",
+            "zh": "但他看到达林太太的眼泪，他做不到。即使是彼得·潘，那个没有感情的男孩，也无法对着一个哭泣的母亲关上窗户。他又把窗户打开了。他让温迪走了。这是彼得做过的最勇敢的事——不是跟虎克打架，不是飞翔，不是面对死亡。是让一个他需要的人离开。",
+            "es": "Pero ve las lágrimas de la señora Darling y no puede hacerlo. Ni siquiera Peter Pan, el chico sin sentimientos, puede cerrar una ventana ante una madre llorando. La abre de nuevo. Deja ir a Wendy. Y esto es lo más valiente que Peter hace jamás — no pelear con Garfio, no volar, no enfrentar la muerte. Dejar que alguien que necesita se vaya."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/peter-pan/art/ch8-s4.webp",
+          "text": {
+            "en": "Wendy, John, and Michael slip into their beds like they never left. Mrs. Darling wakes up and finds them there and for a moment she thinks she's dreaming. Then the screaming and crying and hugging starts. Mr. Darling has been sleeping in Nana's kennel out of guilt this entire time. THE MAN SLEPT IN A DOG HOUSE FOR WEEKS.",
+            "zh": "温迪、约翰和迈克尔悄悄滑进他们的床，像从来没有离开过。达林太太醒来发现他们在那里，有一刻以为自己在做梦。然后尖叫、哭泣、拥抱开始了。达林先生一直因为内疚睡在娜娜的狗窝里。这个男人在狗窝里睡了好几个星期。",
+            "es": "Wendy, John y Michael se meten en sus camas como si nunca se hubieran ido. La señora Darling despierta y los encuentra ahí y por un momento cree que está soñando. Entonces empiezan los gritos, el llanto y los abrazos. El señor Darling ha estado durmiendo en la caseta de Nana por culpa todo este tiempo. ESTE HOMBRE DURMIÓ EN UNA CASA DE PERRO POR SEMANAS."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/peter-pan/art/ch8-s5.webp",
+          "text": {
+            "en": "Mrs. Darling adopts ALL the Lost Boys. Every last one. Slightly, Tootles, Nibs, the Twins, Curly — they all get a family. They all get a mother. They'll grow up now. They'll go to school and get jobs and forget how to fly. But they'll be loved. And that's the trade, isn't it? You can fly or you can be held. You can't do both.",
+            "zh": "达林太太收养了所有迷失男孩。每一个。斯莱特利、图图、尼布斯、双胞胎、卷毛——他们都有了家庭。都有了妈妈。他们现在会长大了。会上学、找工作、忘记怎么飞。但他们会被爱。这就是交换，不是吗？你可以飞翔，或者你可以被拥抱。两者不可兼得。",
+            "es": "La señora Darling adopta a TODOS los Niños Perdidos. Todos y cada uno. Slightly, Tootles, Nibs, los Gemelos, Curly — todos tienen una familia. Todos tienen una madre. Van a crecer ahora. Irán a la escuela, conseguirán trabajos y olvidarán cómo volar. Pero serán amados. Y ese es el trato, ¿no? Puedes volar o te pueden abrazar. No puedes hacer ambas cosas."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/peter-pan/art/ch8-s6.webp",
+          "text": {
+            "en": "Peter watches from the window. Mrs. Darling offers to adopt him too. She WANTS him. And for a flash you see it — the hunger, the wanting, the almost-yes. But he asks: \"Will I have to grow up?\" And when she says yes, he pulls back. \"I want always to be a boy and have fun.\" The window is open but Peter won't come through it.",
+            "zh": "彼得从窗户外面看着。达林太太提出也收养他。她想要他。有那么一瞬间你看到了——渴望、想要、几乎要答应了。但他问：“我必须长大吗？”当她说是的，他退缩了。“我想永远当小孩，玩得开心。”窗户开着，但彼得不会进来。",
+            "es": "Peter observa desde la ventana. La señora Darling ofrece adoptarlo también. Lo QUIERE. Y por un instante lo ves — el hambre, el deseo, el casi-sí. Pero pregunta: \"¿Tendré que crecer?\" Y cuando ella dice que sí, se retira. \"Quiero ser siempre un niño y divertirme.\" La ventana está abierta pero Peter no la cruzará."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/peter-pan/art/ch8-s7.webp",
+          "text": {
+            "en": "Wendy gets permission to visit Neverland once a year for spring cleaning. Once a year. Peter promises to come for her every spring. And for a while, he does. He comes and she flies away with him for a week and it's magical. But the gaps get longer. He forgets some years. He arrives late other years. Time means nothing to him.",
+            "zh": "温迪获准每年去梦幻岛一次做春季大扫除。一年一次。彼得承诺每年春天来接她。有一段时间，他确实来了。他来了，她跟他飞走一个星期，很美好。但间隔越来越长。有些年他忘了。有些年他来晚了。时间对他毫无意义。",
+            "es": "Wendy recibe permiso de visitar Nunca Jamás una vez al año para la limpieza de primavera. Una vez al año. Peter promete venir por ella cada primavera. Y por un tiempo, lo hace. Viene y ella vuela con él por una semana y es mágico. Pero los intervalos se alargan. Algunos años olvida. Otros años llega tarde. El tiempo no significa nada para él."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/peter-pan/art/ch8-s8.webp",
+          "text": {
+            "en": "Wendy grows up. She can't help it. She gets taller and her face changes and one year Peter comes and he doesn't recognize her. She's sitting by the fire, an adult now, and he lands on the windowsill and says, \"Wendy, why can't you fly anymore?\" And she says, \"Because I'm grown up. I forgot how.\" And Peter cries. A boy who never cries, cries.",
+            "zh": "温迪长大了。她没有办法。她长高了，脸变了，有一年彼得来了，他认不出她了。她坐在壁炉旁，已经是大人了，他停在窗台上说：“温迪，你为什么不能飞了？”她说：“因为我长大了。我忘记怎么飞了。”彼得哭了。一个从不哭的男孩，哭了。",
+            "es": "Wendy crece. No puede evitarlo. Se hace más alta y su cara cambia y un año Peter viene y no la reconoce. Está sentada junto al fuego, adulta ya, y él aterriza en el alféizar y dice: \"Wendy, ¿por qué ya no puedes volar?\" Y ella dice: \"Porque crecí. Olvidé cómo.\" Y Peter llora. Un chico que nunca llora, llora."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/peter-pan/art/ch8-s9.webp",
+          "text": {
+            "en": "But Wendy has a daughter now. Jane. And Jane knows all the stories because Wendy told them — every adventure, every battle, every star they flew past. Peter takes Jane to Neverland. And when Jane grows up, her daughter Margaret goes. It goes on and on. The story never ends. The window never closes. There's always another child ready to fly.",
+            "zh": "但温迪现在有女儿了。简。简知道所有的故事，因为温迪都讲过——每一次冒险、每一场战斗、他们飞过的每一颗星。彼得带简去了梦幻岛。简长大后，她的女儿玛格丽特也去了。就这样一直下去。故事永远不会结束。窗户永远不会关上。总有另一个孩子准备好飞翔。",
+            "es": "Pero Wendy tiene una hija ahora. Jane. Y Jane conoce todas las historias porque Wendy se las contó — cada aventura, cada batalla, cada estrella que pasaron volando. Peter se lleva a Jane a Nunca Jamás. Y cuando Jane crece, su hija Margaret va. Sigue y sigue. La historia nunca termina. La ventana nunca se cierra. Siempre hay otra niña lista para volar."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/peter-pan/art/ch8-s10.webp",
+          "text": {
+            "en": "And Peter? Peter stays the same. Forever young. Forever forgetting. He'll never know what it's like to grow old with someone, to have a memory that hurts, to love something so much it scares you. He got exactly what he wanted — eternal boyhood. And the book asks you, so quietly you almost miss it: was it worth it?",
+            "zh": "而彼得？彼得一直不变。永远年轻。永远遗忘。他永远不会知道和某人一起变老是什么感觉，不会有一段令人心痛的记忆，不会爱某样东西爱到害怕。他得到了他想要的一切——永恒的少年时代。而这本书问你，声音轻到你几乎会错过：这值得吗？",
+            "es": "¿Y Peter? Peter sigue igual. Siempre joven. Siempre olvidando. Nunca sabrá qué se siente envejecer con alguien, tener un recuerdo que duele, amar algo tanto que te asusta. Obtuvo exactamente lo que quería — niñez eterna. Y el libro te pregunta, tan quedito que casi no lo notas: ¿valió la pena?"
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/peter-pan/art/ch8-s11.webp",
+          "text": {
+            "en": "This book wrecked me. It's not about flying or pirates or fairy dust. It's about the terrifying, beautiful, inevitable thing that is growing up. Wendy chooses it. The Lost Boys choose it. Even Hook, in his broken way, has it. Only Peter refuses. And he's the loneliest character in all of literature. The boy who has everything except the one thing that makes everything matter.",
+            "zh": "这本书毁了我。它不是关于飞翔、海盗或仙尘的。它是关于成长这件既恐怖又美丽又不可避免的事。温迪选择了它。迷失男孩们选择了它。连虎克，以他破碎的方式，也拥有它。只有彼得拒绝了。他是所有文学作品中最孤独的角色。那个拥有一切却唯独没有那个让一切有意义的东西的男孩。",
+            "es": "Este libro me destrozó. No es sobre volar o piratas o polvo de hada. Es sobre esa cosa aterradora, hermosa e inevitable que es crecer. Wendy la elige. Los Niños Perdidos la eligen. Hasta Garfio, a su manera rota, la tiene. Solo Peter se niega. Y es el personaje más solitario de toda la literatura. El chico que tiene todo excepto lo único que hace que todo importe."
+          }
+        },
+        {
+          "id": 12,
+          "illustration": "/classic/peter-pan/art/ch8-s12.webp",
+          "text": {
+            "en": "So yeah. Read Peter Pan. Not the Disney version. The REAL one. The one where growing up is the greatest adventure, losing your childhood is the greatest grief, and a boy sits on a windowsill between two worlds, belonging to neither. Second star to the right and straight on till morning. But morning always comes. And that's the point.",
+            "zh": "所以，去读彼得·潘吧。不是迪士尼版本。真正的那个。在那个版本里，长大是最伟大的冒险，失去童年是最大的悲伤，一个男孩坐在窗台上，夹在两个世界之间，哪个都不属于。右边第二颗星，一直飞到天亮。但天亮总会来的。这就是要说的一切。",
+            "es": "Así que sí. Lean Peter Pan. No la versión de Disney. La REAL. La que dice que crecer es la mayor aventura, perder tu infancia es el mayor duelo, y un chico se sienta en un alféizar entre dos mundos, sin pertenecer a ninguno. La segunda estrella a la derecha y todo recto hasta el amanecer. Pero el amanecer siempre llega. Y ese es el punto."
+          }
+        }
+      ]
+    }
+  ]
+}

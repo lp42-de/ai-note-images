@@ -1,0 +1,483 @@
+{
+  "slug": "lord-of-the-rings",
+  "title": {
+    "en": "The Lord of the Rings",
+    "zh": "魔戒",
+    "es": "El Señor de los Anillos"
+  },
+  "author": "J.R.R. Tolkien",
+  "coverImage": "/classic/lord-of-the-rings/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "A Long-Expected Party",
+        "zh": "期待已久的客人",
+        "es": "Una fiesta largamente esperada"
+      },
+      "coverImage": "/classic/lord-of-the-rings/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/lord-of-the-rings/art/ch1-s1.webp",
+          "text": {
+            "en": "So there’s this place called the Shire. Rolling green hills, cozy little hobbit holes, gardens everywhere. It’s basically the most peaceful, perfect place you can imagine. And hobbits? They’re short, barefoot, and they eat like six meals a day. I want to be a hobbit.",
+            "zh": "有一个地方叫夏尔。绿油油的山丘、温馨的霍比特洞屋、到处都是花园。基本上是你能想象到的最和平、最完美的地方。霍比特人呢？个子矮矮的，不穿鞋，一天吃六顿饭。我也想当霍比特人。",
+            "es": "Hay un lugar llamado la Comarca. Colinas verdes, acogedoras casas hobbit excavadas en la tierra, jardines por todas partes. Es básicamente el lugar más pacífico y perfecto que puedas imaginar. ¿Y los hobbits? Son bajitos, descalzos y comen como seis comidas al día. Quiero ser hobbit."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/lord-of-the-rings/art/ch1-s2.webp",
+          "text": {
+            "en": "Bilbo Baggins is turning 111 years old — and he’s throwing the party of the century. Literally. Everyone in the Shire is invited. There are fireworks by Gandalf the wizard, mountains of food, and dancing on tables. It’s perfect.",
+            "zh": "比尔博·巴金斯要过111岁生日了——他要办一个世纪级的派对。字面意思。夏尔所有人都被邀请了。灰袍巧师甘道夫放烟花，山一样的食物，大家在桌子上跳舞。完美。",
+            "es": "Bilbo Baggins cumple 111 años — y está organizando la fiesta del siglo. Literalmente. Todo el mundo en la Comarca está invitado. Hay fuegos artificiales de Gandalf el mago, montañas de comida y baile sobre las mesas. Es perfecto."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/lord-of-the-rings/art/ch1-s3.webp",
+          "text": {
+            "en": "Then Bilbo gives his speech, puts on a magic ring, and VANISHES in front of everyone. Just disappears. Poof. The whole Shire loses their minds. But here’s the thing — that ring? That little gold ring? It’s about to ruin everything.",
+            "zh": "然后比尔博发表了一通演讲，戴上一枚魔法戒指，在所有人面前凭空消失了。就这么没了。嘟。整个夏尔都炸了。但重点是——那枚戒指？那枚小小的金戒指？它即将毁掉一切。",
+            "es": "Entonces Bilbo da su discurso, se pone un anillo mágico y DESAPARECE frente a todos. Simplemente se esfuma. Puf. Toda la Comarca enloquece. Pero aquí está la cosa — ¿ese anillo? ¿Ese pequeño anillo de oro? Está a punto de arruinarlo todo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/lord-of-the-rings/art/ch1-s4.webp",
+          "text": {
+            "en": "Gandalf tells Bilbo’s nephew Frodo the truth: this is the One Ring. THE One Ring. Forged by the Dark Lord Sauron to control all of Middle-earth. It’s pure evil and it’s been hiding in the Shire for 60 years. In a hobbit’s pocket. Let that sink in.",
+            "zh": "甘道夫告诉比尔博的侄子弗罗多真相：这是至尊魔戒。就是那枚。黑暗魔君索伦铸造的，用来统治整个中土世界。纯粹的邪恶，在夏尔藏了六十年。在一个霍比特人的口袋里。感受一下。",
+            "es": "Gandalf le dice a Frodo, el sobrino de Bilbo, la verdad: este es el Anillo Único. EL Anillo Único. Forjado por el Señor Oscuro Saurón para controlar toda la Tierra Media. Es pura maldad y ha estado escondido en la Comarca por 60 años. En el bolsillo de un hobbit. Deja que eso penetre."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/lord-of-the-rings/art/ch1-s5.webp",
+          "text": {
+            "en": "Frodo has to destroy it. Not use it, not hide it — DESTROY it. And the only place it can be unmade is Mount Doom, deep inside Sauron’s own territory. So this tiny, barefoot hobbit who’s never left the Shire has to walk into literal Mordor. No pressure.",
+            "zh": "弗罗多必须摧毁它。不是使用它，不是藏起来——是彻底摧毁。而唯一能销毁它的地方是末日火山，就在索伦的老巢里面。所以这个从没离开过夏尔的矮小赤脚霍比特人，得走进魔多。毫无压力。",
+            "es": "Frodo tiene que destruirlo. No usarlo, no esconderlo — DESTRUIRLO. Y el único lugar donde puede ser deshecho es el Monte del Destino, en el corazón del territorio de Saurón. Así que este pequeño hobbit descalzo que nunca ha salido de la Comarca tiene que caminar literalmente hasta Mordor. Sin presión."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/lord-of-the-rings/art/ch1-s6.webp",
+          "text": {
+            "en": "And his best friend Sam refuses to let him go alone. Samwise Gamgee — a gardener, a cook, the most loyal person in all of fiction — just says “I made a promise, Mr. Frodo.” And off they go. Two hobbits against the end of the world. If that doesn’t get you, nothing will.",
+            "zh": "而他最好的朋友山姆拒绝让他独自上路。山姆威斯·詹吉——一个园丁、一个厨子、整个文学史上最忠诚的人——只说了一句：我答应过的，弗罗多先生。然后他们就出发了。两个霍比特人对抗世界末日。如果这都打动不了你，什么都打动不了你了。",
+            "es": "Y su mejor amigo Sam se niega a dejarlo ir solo. Samwise Gamgee — un jardinero, un cocinero, la persona más leal de toda la ficción — simplemente dice: «Hice una promesa, señor Frodo.» Y se van. Dos hobbits contra el fin del mundo. Si eso no te llega, nada lo hará."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Fellowship",
+        "zh": "护戒队",
+        "es": "La Comunidad"
+      },
+      "coverImage": "/classic/lord-of-the-rings/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/lord-of-the-rings/art/ch2-s1.webp",
+          "text": {
+            "en": "In the elven city of Rivendell, the greatest leaders of Middle-earth gather to decide the Ring’s fate. Elves, dwarves, humans, wizards — all arguing. Everyone wants to use the Ring against Sauron. But Gandalf knows: the Ring corrupts EVERYONE who touches it. It must be destroyed.",
+            "zh": "在精灵城市瑞文戴尔，中土世界最伟大的领袖们聚在一起决定魔戒的命运。精灵、矮人、人类、巧师——各执己见。每个人都想用魔戒对付索伦。但甘道夫知道：魔戒会腐化每一个碰触它的人。必须销毁。",
+            "es": "En la ciudad élfica de Rivendel, los líderes más grandes de la Tierra Media se reúnen para decidir el destino del Anillo. Elfos, enanos, humanos, magos — todos discutiendo. Todos quieren usar el Anillo contra Saurón. Pero Gandalf sabe: el Anillo corrompe a TODOS los que lo tocan. Debe ser destruido."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/lord-of-the-rings/art/ch2-s2.webp",
+          "text": {
+            "en": "Frodo stands up — this tiny hobbit among kings and warriors — and says “I will take the Ring.” The room goes silent. He doesn’t say it with confidence. He says it because nobody else can. Because the Ring is least dangerous with someone who doesn’t want power.",
+            "zh": "弗罗多站了起来——这个在国王和战士中间的小小霍比特人——说：我来拿魔戒。全场鸦雀无声。他说这话的时候并不自信。他说出来是因为没有别人能拿。因为魔戒在一个不渴望权力的人手里最不危险。",
+            "es": "Frodo se levanta — este pequeño hobbit entre reyes y guerreros — y dice: «Yo llevaré el Anillo.» La sala queda en silencio. No lo dice con confianza. Lo dice porque nadie más puede. Porque el Anillo es menos peligroso con alguien que no desea el poder."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/lord-of-the-rings/art/ch2-s3.webp",
+          "text": {
+            "en": "Nine are chosen to protect him. Gandalf the wizard. Aragorn, the secret king. Legolas the elf archer. Gimli the dwarf warrior. Boromir the proud soldier. And hobbits Sam, Merry, and Pippin — because friendship matters more than battle skill. They are the Fellowship of the Ring.",
+            "zh": "九个人被选中保护他。巧师甘道夫。秘密国王阿拉贡。精灵弓箭手莱戈拉斯。矮人战士吉姆利。骄傲的士兵博罗米尔。还有霍比特人山姆、梅里和皮平——因为友谊比战斗技巧更重要。他们就是护戒队。",
+            "es": "Nueve son elegidos para protegerlo. Gandalf el mago. Aragorn, el rey secreto. Legolas el arquero elfo. Gimli el guerrero enano. Boromir el orgulloso soldado. Y los hobbits Sam, Merry y Pippin — porque la amistad importa más que la habilidad en batalla. Son la Comunidad del Anillo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/lord-of-the-rings/art/ch2-s4.webp",
+          "text": {
+            "en": "They cross mountains, navigate underground mines, face orcs and cave trolls. In the Mines of Moria, they wake something ancient and terrible. A Balrog — a demon of shadow and flame, towering and horrifying. And it’s blocking their only way out.",
+            "zh": "他们翻越山脉，穿过地下矿坑，对抗半兽人和洞穴巨魔。在莫瑞亚矿坑，他们唤醒了某种古老而可怕的东西。炎魔——一个由暗影和火焰构成的恶魔，巨大而恐怖。它挡在了他们唯一的出路上。",
+            "es": "Cruzan montañas, navegan minas subterráneas, enfrentan orcos y trolls. En las Minas de Moria, despiertan algo antiguo y terrible. Un Balrog — un demonio de sombra y llamas, enorme y horrífico. Y está bloqueando su única salida."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/lord-of-the-rings/art/ch2-s5.webp",
+          "text": {
+            "en": "Gandalf stands alone on a narrow bridge and faces the Balrog. “YOU SHALL NOT PASS!” he roars. He shatters the bridge with his staff. The Balrog falls. But its whip catches Gandalf’s ankle and drags him down into the abyss. He’s gone. The Fellowship’s leader is gone.",
+            "zh": "甘道夫独自站在一座窄桥上面对炎魔。你们不能过去！他呆喊。他用法杖击碎了桥。炎魔坠落。但它的火鞭缠住了甘道夫的脚踝，拖着他一起坠入深渊。他没了。护戒队的领袖没了。",
+            "es": "Gandalf se para solo en un puente estrecho y enfrenta al Balrog. «¡NO PASARÁN!» ruge. Rompe el puente con su bastón. El Balrog cae. Pero su látigo atrapa el tobillo de Gandalf y lo arrastra al abismo. Se fue. El líder de la Comunidad se fue."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/lord-of-the-rings/art/ch2-s6.webp",
+          "text": {
+            "en": "I’m going to be honest — I cried. Gandalf was the one who always had a plan, who always knew what to do. And now these hobbits and warriors have to keep going without him. The Ring is getting heavier. The enemy is getting closer. And the Fellowship is about to break apart.",
+            "zh": "说实话——我哭了。甘道夫是那个永远有计划、永远知道该怎么办的人。现在这些霍比特人和战士必须在没有他的情况下继续前行。魔戒越来越沉。敌人越来越近。而护戒队即将分崩离析。",
+            "es": "Voy a ser honesta — lloré. Gandalf era el que siempre tenía un plan, el que siempre sabía qué hacer. Y ahora estos hobbits y guerreros tienen que seguir sin él. El Anillo se vuelve más pesado. El enemigo se acerca. Y la Comunidad está a punto de romperse."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Breaking of the Fellowship",
+        "zh": "护戒队的破裂",
+        "es": "La ruptura de la Comunidad"
+      },
+      "coverImage": "/classic/lord-of-the-rings/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/lord-of-the-rings/art/ch3-s1.webp",
+          "text": {
+            "en": "Boromir breaks. The Ring has been whispering to him the entire journey — use me, save your city, be a hero. He corners Frodo and tries to take the Ring by force. The strongest soldier in the Fellowship, corrupted by a piece of jewelry. That’s how powerful this thing is.",
+            "zh": "博罗米尔崩了。魔戒整路都在对他低语——用我吧，救你的城市，成为英雄。他将弗罗多逼到角落，试图强抢魔戒。护戒队里最强的士兵，被一枚首饰给腐化了。这就是这东西的力量。",
+            "es": "Boromir se quiebra. El Anillo le ha estado susurrando todo el viaje — úsame, salva tu ciudad, sé un héroe. Acorrala a Frodo e intenta quitarle el Anillo por la fuerza. El soldado más fuerte de la Comunidad, corrompido por una pieza de joyería. Así de poderosa es esta cosa."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/lord-of-the-rings/art/ch3-s2.webp",
+          "text": {
+            "en": "Frodo realizes the Ring will destroy the Fellowship from within. So he makes the hardest choice: he leaves. Alone. Well, almost alone — Sam catches up and refuses to let him go. “I’m coming with you.” No argument. No debate. Just pure stubborn love.",
+            "zh": "弗罗多意识到魔戒会从内部摧毁护戒队。所以他做了最难的决定：他离开了。独自一人。好吧，几乎是独自一人——山姆追了上来，拒绝让他独行。我跟你一起去。没有争论。没有讨论。只有纯粹的执拗的爱。",
+            "es": "Frodo se da cuenta de que el Anillo destruirá la Comunidad desde dentro. Así que toma la decisión más difícil: se va. Solo. Bueno, casi solo — Sam lo alcanza y se niega a dejarlo ir. «Voy contigo.» Sin discusión. Sin debate. Solo puro amor terco."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/lord-of-the-rings/art/ch3-s3.webp",
+          "text": {
+            "en": "Meanwhile, orcs attack the rest of the Fellowship. Boromir redeems himself — he fights to protect Merry and Pippin with everything he has. He takes arrow after arrow but keeps standing. Keeps fighting. It’s the most heroic last stand you’ll ever read.",
+            "zh": "与此同时，半兽人袭击了其余的护戒队成员。博罗米尔救赎了自己——他拼尽全力保护梅里和皮平。一支接一支箭射中他，但他一直站着。一直在战。这是你读过的最英勇的最后一战。",
+            "es": "Mientras tanto, los orcos atacan al resto de la Comunidad. Boromir se redime — lucha para proteger a Merry y Pippin con todo lo que tiene. Recibe flecha tras flecha pero sigue de pie. Sigue luchando. Es la última resistencia más heroica que jamás leerás."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/lord-of-the-rings/art/ch3-s4.webp",
+          "text": {
+            "en": "Boromir dies in Aragorn’s arms. His last words: “I would have followed you. My brother. My captain. My king.” He never got to see his city saved. But he died protecting two hobbits with his life. And that matters.",
+            "zh": "博罗米尔死在阿拉贡的怀里。他最后的话：我会追随你的。我的兄弟。我的领袖。我的王。他没能看到自己的城市获救。但他用生命保护了两个霍比特人。这很重要。",
+            "es": "Boromir muere en los brazos de Aragorn. Sus últimas palabras: «Te habría seguido. Mi hermano. Mi capitán. Mi rey.» Nunca llegó a ver su ciudad salvada. Pero murió protegiendo a dos hobbits con su vida. Y eso importa."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/lord-of-the-rings/art/ch3-s5.webp",
+          "text": {
+            "en": "The Fellowship is broken. Frodo and Sam head to Mordor alone. Merry and Pippin are captured by orcs. Aragorn, Legolas, and Gimli must choose: follow Frodo or rescue the hobbits. The story splits into three threads, and every single one is incredible.",
+            "zh": "护戒队破裂了。弗罗多和山姆单独前往魔多。梅里和皮平被半兽人抓走了。阿拉贡、莱戈拉斯和吉姆利必须选择：追弗罗多还是救霍比特人。故事分成三条线，每一条都精彩绝伦。",
+            "es": "La Comunidad está rota. Frodo y Sam van solos a Mordor. Merry y Pippin son capturados por orcos. Aragorn, Legolas y Gimli deben elegir: seguir a Frodo o rescatar a los hobbits. La historia se divide en tres hilos, y cada uno es increíble."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Two Towers",
+        "zh": "双塔奇兵",
+        "es": "Las dos torres"
+      },
+      "coverImage": "/classic/lord-of-the-rings/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/lord-of-the-rings/art/ch4-s1.webp",
+          "text": {
+            "en": "Merry and Pippin escape their orc captors and stumble into Fangorn Forest, where they meet TREEBEARD. He’s an Ent — basically a living, walking, talking tree. He’s been around since before the elves. He talks SO slowly. And he is magnificent.",
+            "zh": "梅里和皮平从半兽人手里逃脱，跌跌撞撞进了法贡森林，遇到了树胡。他是一个树人——基本上就是一棵活的、会走、会说话的树。他比精灵还古老。说话超——慢——的。但他太魔性了。",
+            "es": "Merry y Pippin escapan de sus captores orcos y tropiezan en el Bosque de Fangorn, donde conocen a BÁRBOL. Es un Ent — básicamente un árbol viviente que camina y habla. Ha existido desde antes que los elfos. Habla MUY lentamente. Y es magnífico."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/lord-of-the-rings/art/ch4-s2.webp",
+          "text": {
+            "en": "Gandalf comes BACK. Not as Gandalf the Grey — as Gandalf the WHITE. He fought the Balrog all the way down the mountain, defeated it, died, and was literally sent back to finish the job. He’s more powerful, more focused, and his fashion upgrade is elite.",
+            "zh": "甘道夫回来了。不是灰袍甘道夫——是白袍甘道夫。他一路和炎魔打到山底，打败了它，死了，然后被派回来完成任务。更强大、更专注，而且新造型绝了。",
+            "es": "Gandalf VUELVE. No como Gandalf el Gris — como Gandalf el BLANCO. Peleó contra el Balrog hasta el fondo de la montaña, lo derrotó, murió, y fue literalmente enviado de vuelta para terminar el trabajo. Es más poderoso, más enfocado, y su cambio de look es de élite."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/lord-of-the-rings/art/ch4-s3.webp",
+          "text": {
+            "en": "The wizard Saruman has built an army of 10,000 orcs to destroy the kingdom of Rohan. The people flee to Helm’s Deep, a fortress carved into a mountain. 300 defenders against 10,000. The odds are impossible.",
+            "zh": "巧师萨鲁曼建了一支万人半兽人大军来摧毁洛汗王国。人民逃往圣盔谷——一座嵌入山体的堡垒。300名守军对或10000人。完全没有胜算。",
+            "es": "El mago Saruman ha construido un ejército de 10,000 orcos para destruir el reino de Rohan. La gente huye al Abismo de Helm, una fortaleza tallada en la montaña. 300 defensores contra 10,000. Las probabilidades son imposibles."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/lord-of-the-rings/art/ch4-s4.webp",
+          "text": {
+            "en": "The Battle of Helm’s Deep is one of the greatest battle sequences ever written. Rain pouring down, walls exploding, elves and men fighting side by side through the night. And just when all seems lost, at dawn, Gandalf arrives on the hilltop with an army of riders. The sun rises behind them. Chills.",
+            "zh": "圣盔谷之战是有史以来写得最好的战斗场景之一。大雨倾盆，城墙崩塔，精灵和人类并肩战斗整整一夜。就在一切似乎都完了的时候，黎明时分，甘道夫带着一支骑兵出现在山顶。太阳在他们身后升起。起鸡皮痙瘩。",
+            "es": "La Batalla del Abismo de Helm es una de las mejores secuencias de batalla jamás escritas. Lluvia cayendo, muros explotando, elfos y hombres luchando lado a lado toda la noche. Y justo cuando todo parece perdido, al amanecer, Gandalf llega a la colina con un ejército de jinetes. El sol sale detrás de ellos. Escalofríos."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/lord-of-the-rings/art/ch4-s5.webp",
+          "text": {
+            "en": "Meanwhile, Frodo and Sam are lost in the wilderness heading toward Mordor. And they’ve picked up a follower: Gollum. This wretched creature was consumed by the Ring for 500 years. He’s pitiful and dangerous in equal measure. And Frodo shows him mercy because Frodo sees what the Ring could turn HIM into.",
+            "zh": "与此同时，弗罗多和山姆在荒野中迷路了，正前往魔多。他们多了一个跟随者：咒魔。这个可悲的生物被魔戒吐噬了500年。他既可怕又可历。弗罗多对他表现出了慈悲，因为弗罗多看到了魔戒可能把他变成什么样子。",
+            "es": "Mientras tanto, Frodo y Sam están perdidos en el desierto camino a Mordor. Y han conseguido un seguidor: Gollum. Esta criatura miserable fue consumida por el Anillo durante 500 años. Es lamentable y peligroso en igual medida. Y Frodo le muestra piedad porque ve en qué podría convertirlo el Anillo a ÉL."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Return of the King",
+        "zh": "王者归来",
+        "es": "El retorno del rey"
+      },
+      "coverImage": "/classic/lord-of-the-rings/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/lord-of-the-rings/art/ch5-s1.webp",
+          "text": {
+            "en": "The final battle for Middle-earth happens at Minas Tirith — the White City. Sauron’s armies are ENORMOUS. Tens of thousands of orcs, war elephants the size of buildings, flying Nazgûl on winged beasts. The city is surrounded. There is no hope. And then you hear them.",
+            "zh": "中土世界的最终之战发生在米那斯提力斯——白城。索伦的大军铺天盖地。数万半兽人、楼房那么大的战象、骑着飞兽的戒灵。城市被围。没有希望。然后你听到了他们的声音。",
+            "es": "La batalla final por la Tierra Media ocurre en Minas Tirith — la Ciudad Blanca. Los ejércitos de Saurón son ENORMES. Decenas de miles de orcos, elefantes de guerra del tamaño de edificios, Nazgûl voladores en bestias aladas. La ciudad está rodeada. No hay esperanza. Y entonces los escuchas."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/lord-of-the-rings/art/ch5-s2.webp",
+          "text": {
+            "en": "The Riders of Rohan. Six thousand horsemen charging at dawn across the Pelennor Fields. The horns blowing. The ground shaking. King Théoden’s battle cry: “DEATH!” It is the single most magnificent cavalry charge in all of fantasy literature. I get goosebumps every single time.",
+            "zh": "洛汗的骑兵。六千骑兵在黎明时分冲过帕兰诺平原。号角响起。大地震动。塞奥顿国王的战吼：冲啊！死亡！这是整个奇幻文学史上最壮观的骑兵冲锋。每次看都起鸡皮痙瘩。",
+            "es": "Los Jinetes de Rohan. Seis mil jinetes cargando al amanecer por los Campos del Pelennor. Los cuernos sonando. La tierra temblando. El grito de batalla del Rey Théoden: «¡MUERTE!» Es la carga de caballería más magnífica de toda la literatura fantástica. Me da escalofríos cada vez."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/lord-of-the-rings/art/ch5-s3.webp",
+          "text": {
+            "en": "Éowyn, the king’s niece who was told to stay home because she’s a woman, rides into battle in disguise. When the Witch-king says “No man can kill me,” she rips off her helmet and says “I am no man.” Then drives her sword through his face. LEGENDARY.",
+            "zh": "伊奥玉，国王的侄女，被告知她是女人所以得留在家里，但她伪装上了战场。当戞王说没有人类男性能杀死我的时候，她扔掉头盔说：我不是男人。然后一剑刺穿了他的脸。传奇。",
+            "es": "Éowyn, la sobrina del rey a quien le dijeron que se quedara en casa por ser mujer, cabalga a la batalla disfrazada. Cuando el Rey Brujo dice «Ningún hombre puede matarme,» ella se quita el casco y dice «No soy un hombre.» Luego le clava la espada en la cara. LEGENDARIO."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/lord-of-the-rings/art/ch5-s4.webp",
+          "text": {
+            "en": "Aragorn finally claims his birthright. He’s been hiding his whole life, afraid of the weakness in his bloodline. But now he raises the reforged sword of his ancestors, rallies the Army of the Dead, and sails to Minas Tirith. The king has returned. And the world needs him.",
+            "zh": "阿拉贡终于接受了自己的血统。他藏了一辈子，害怕自己血脉中的软弱。但现在他举起祖先重铸的剑，召集亡灵军队，航行至米那斯提力斯。王者归来了。而世界需要他。",
+            "es": "Aragorn finalmente reclama su derecho de nacimiento. Se ha escondido toda su vida, temeroso de la debilidad en su linaje. Pero ahora levanta la espada reforjada de sus ancestros, reune al Ejército de los Muertos y navega hacia Minas Tirith. El rey ha vuelto. Y el mundo lo necesita."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/lord-of-the-rings/art/ch5-s5.webp",
+          "text": {
+            "en": "But this isn’t a story about big armies winning. It’s about two tiny hobbits crawling through the wasteland of Mordor, starving, exhausted, the Ring getting heavier with every step. Everything depends on them. On Frodo putting one foot in front of the other. That’s the real story.",
+            "zh": "但这个故事不是关于大军获胜的。而是关于两个小小的霍比特人在魔多的荒原上爸行，饥饿、筋疲力尽，魔戒每走一步都更沉。一切都取决于他们。取决于弗罗多能不能再迈出下一步。这才是真正的故事。",
+            "es": "Pero esta no es una historia sobre grandes ejércitos ganando. Es sobre dos pequeños hobbits arrastrándose por el páramo de Mordor, hambrientos, agotados, el Anillo cada vez más pesado con cada paso. Todo depende de ellos. De que Frodo ponga un pie delante del otro. Esa es la verdadera historia."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "Mount Doom",
+        "zh": "末日火山",
+        "es": "El Monte del Destino"
+      },
+      "coverImage": "/classic/lord-of-the-rings/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/lord-of-the-rings/art/ch6-s1.webp",
+          "text": {
+            "en": "Sam carries Frodo up the side of Mount Doom. Frodo can’t walk anymore. The Ring has taken everything from him — his strength, his hope, nearly his mind. And Sam, who has been faithful since the very first step, picks him up and says: “I can’t carry it for you, but I can carry you!”",
+            "zh": "山姆背着弗罗多爬上末日火山。弗罗多已经走不动了。魔戒夺取了他的一切——他的力量、他的希望、几乎还有他的理智。而山姆，从第一步就忠心耿耿的山姆，把他抉起来说：我背不动魔戒，但我能背你！",
+            "es": "Sam carga a Frodo cuesta arriba del Monte del Destino. Frodo ya no puede caminar. El Anillo le ha quitado todo — su fuerza, su esperanza, casi su mente. Y Sam, que ha sido fiel desde el primer paso, lo levanta y dice: «No puedo llevar el Anillo por ti, ¡pero puedo llevarte a ti!»"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/lord-of-the-rings/art/ch6-s2.webp",
+          "text": {
+            "en": "They reach the Crack of Doom — the fires where the Ring was forged. This is it. All Frodo has to do is let go. Drop the Ring into the fire. And then... he doesn’t. He puts it on instead. “The Ring is MINE.” After everything, at the very last moment, the Ring wins.",
+            "zh": "他们到了末日裂缝——魔戒被铸造的火焰。就是这里。弗罗多只需要松手。把魔戒丢进火里。然后……他没有。他反而戴上了它。魔戒是我的。在经历了一切之后，在最后一刻，魔戒赢了。",
+            "es": "Llegan a la Grieta del Destino — los fuegos donde el Anillo fue forjado. Es ahora. Todo lo que Frodo tiene que hacer es soltar. Dejar caer el Anillo al fuego. Y entonces... no lo hace. Se lo pone. «El Anillo es MÍO.» Después de todo, en el último momento, el Anillo gana."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/lord-of-the-rings/art/ch6-s3.webp",
+          "text": {
+            "en": "But Gollum — wretched, obsessed, pitiful Gollum — attacks Frodo and BITES the Ring off his finger. He dances with joy on the edge of the cliff, holding his “precious.” And then he slips. Falls into the fire. And the Ring is destroyed with him.",
+            "zh": "但是咒魔——可怕的、执迷的、可悲的咒魔——扑向弗罗多，一口咬下了他的手指和魔戒。他在悬崖边拉着他的宝贝欢快地跳舞。然后他滑了一跟头。掉进了火里。魔戒和他一起被销毁。",
+            "es": "Pero Gollum — miserable, obsesionado, lamentable Gollum — ataca a Frodo y le MUERDE el Anillo del dedo. Baila de alegría al borde del precipicio, sosteniendo su «tesoro.» Y entonces resbala. Cae al fuego. Y el Anillo es destruido con él."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/lord-of-the-rings/art/ch6-s4.webp",
+          "text": {
+            "en": "Here’s the thing that blows my mind: Frodo FAILED. He couldn’t destroy it. The Ring was too strong. What saved the world was mercy — Frodo’s mercy to Gollum, way back when Sam wanted to kill him. That act of kindness, months ago, ended up saving everything.",
+            "zh": "最让我震撼的是：弗罗多失败了。他没能摧毁魔戒。魔戒太强了。拯救世界的是慈悲——弗罗多对咒魔的慈悲，那时山姆想杀了呒魔但弗罗多没让。几个月前的那个善举，最终救了一切。",
+            "es": "Lo que me vuela la mente: Frodo FALLÓ. No pudo destruirlo. El Anillo era demasiado fuerte. Lo que salvó al mundo fue la misericordia — la misericordia de Frodo hacia Gollum, cuando Sam quería matarlo. Ese acto de bondad, meses atrás, terminó salvando todo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/lord-of-the-rings/art/ch6-s5.webp",
+          "text": {
+            "en": "Mount Doom erupts. Sauron falls. His tower collapses. His armies scatter. And on a rock surrounded by lava, Frodo and Sam sit together, thinking this is the end. But the eagles come. Gandalf sent the eagles. And they’re lifted to safety.",
+            "zh": "末日火山爆发。索伦倒了。他的黑塔崩了。他的大军溃散。而在一块被岩浆围绕的岩石上，弗罗多和山姆坐在一起，以为这就是终点。但巨鹰来了。甘道夫派来了巨鹰。他们被救了。",
+            "es": "El Monte del Destino erupciona. Saurón cae. Su torre colapsa. Sus ejércitos se dispersan. Y en una roca rodeada de lava, Frodo y Sam se sientan juntos, pensando que es el final. Pero las águilas vienen. Gandalf envió las águilas. Y son llevados a un lugar seguro."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Grey Havens",
+        "zh": "灰港",
+        "es": "Los Puertos Grises"
+      },
+      "coverImage": "/classic/lord-of-the-rings/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/lord-of-the-rings/art/ch7-s1.webp",
+          "text": {
+            "en": "The war is won. Aragorn is crowned king. He marries the elf Arwen, who gave up her immortality to be with him. Legolas and Gimli — the elf and dwarf who hated each other — become the best of friends. Middle-earth is healing.",
+            "zh": "战争胜利了。阿拉贡加冕为王。他娶了精灵阿尔温，她为了和他在一起放弃了永生。莱戈拉斯和吉姆利——那对曾经互相讨厌的精灵和矮人——成了最好的朋友。中土世界在愈合。",
+            "es": "La guerra se ha ganado. Aragorn es coronado rey. Se casa con la elfa Arwen, quien renunció a su inmortalidad para estar con él. Legolas y Gimli — el elfo y el enano que se odiaban — se vuelven los mejores amigos. La Tierra Media está sanando."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/lord-of-the-rings/art/ch7-s2.webp",
+          "text": {
+            "en": "The hobbits return to the Shire, but it’s not the same. THEY’re not the same. They’ve seen too much, been too far. Frodo especially. The Ring may be gone, but its wound never fully heals. He’s haunted by it. Some things you can’t come back from.",
+            "zh": "霍比特人回到夏尔，但一切都不一样了。他们也不一样了。他们见过太多，走得太远。尤其是弗罗多。魔戒虽然消失了，但它留下的伤痕永远无法完全愈合。他被它缠绕。有些事情你回不去了。",
+            "es": "Los hobbits regresan a la Comarca, pero ya no es lo mismo. ELLOS ya no son los mismos. Han visto demasiado, han ido demasiado lejos. Frodo especialmente. El Anillo puede haberse ido, pero su herida nunca sana completamente. Lo persigue. De algunas cosas no puedes volver."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/lord-of-the-rings/art/ch7-s3.webp",
+          "text": {
+            "en": "Frodo decides to leave Middle-earth forever. He sails from the Grey Havens to the Undying Lands with Gandalf, Bilbo, and the elves. It’s the most bittersweet scene in all of literature. He’s going somewhere he can finally heal. But it means saying goodbye to Sam. Forever.",
+            "zh": "弗罗多决定永远离开中土世界。他从灰港出发，与甘道夫、比尔博和精灵们一起航向不死之地。这是整个文学史上最苦乐参半的场景。他要去一个能让他痊愈的地方。但这意味着和山姆永别。",
+            "es": "Frodo decide dejar la Tierra Media para siempre. Zarpa desde los Puertos Grises hacia las Tierras Imperecederas con Gandalf, Bilbo y los elfos. Es la escena más agridulce de toda la literatura. Va a un lugar donde finalmente puede sanar. Pero significa decirle adiós a Sam. Para siempre."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/lord-of-the-rings/art/ch7-s4.webp",
+          "text": {
+            "en": "Sam watches the ship sail away. His best friend, the person he crossed the world for, disappearing over the horizon. And then he goes home. He opens the door. His wife Rosie is there. His daughter is in his arms. And he says: “Well, I’m back.”",
+            "zh": "山姆看着船远去。他最好的朋友，他为之走遍世界的人，消失在地平线那端。然后他回家了。他打开门。妻子罗赛在那里。女儿在他怀里。他说：好了，我回来了。",
+            "es": "Sam mira el barco alejarse. Su mejor amigo, la persona por la que cruzó el mundo, desapareciendo en el horizonte. Y luego va a casa. Abre la puerta. Su esposa Rosie está ahí. Su hija está en sus brazos. Y dice: «Bueno, he vuelto.»"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/lord-of-the-rings/art/ch7-s5.webp",
+          "text": {
+            "en": "Three words. The last line of the book. And they contain everything — grief and love and healing and the quiet courage of going on. Sam, the gardener, the cook, the one who never wanted adventure, turns out to be the truest hero of them all. Because he came home and he LIVED.",
+            "zh": "三个字。这本书的最后一句。却包含了一切——悲伤、爱、愈合、和继续前行的平凡勇气。山姆，那个园丁、厨子、从来不想冒险的人，最后成为了最真实的英雄。因为他回家了，而且他好好地活了下去。",
+            "es": "Tres palabras. La última línea del libro. Y contienen todo — dolor y amor y sanación y el coraje silencioso de seguir adelante. Sam, el jardinero, el cocinero, el que nunca quiso aventuras, resulta ser el héroe más verdadero de todos. Porque volvió a casa y VIVIÓ."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "Why It Matters",
+        "zh": "为什么重要",
+        "es": "Por qué importa"
+      },
+      "coverImage": "/classic/lord-of-the-rings/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/lord-of-the-rings/art/ch8-s1.webp",
+          "text": {
+            "en": "The Lord of the Rings isn’t really about magic or battles or even a ring. It’s about ordinary people doing extraordinary things because they have to. Because nobody else will. Frodo didn’t ask for this quest. Sam didn’t ask for this adventure. But they went anyway.",
+            "zh": "魔戒这个故事其实不是关于魔法、战争或者一枚戒指的。而是关于普通人做出不平凡的事，因为他们必须这么做。因为没有别人会去做。弗罗多没有主动要求这个任务。山姆也没有要求这次冒险。但他们还是去了。",
+            "es": "El Señor de los Anillos no es realmente sobre magia o batallas o siquiera un anillo. Es sobre personas ordinarias haciendo cosas extraordinarias porque tienen que hacerlo. Porque nadie más lo hará. Frodo no pidió esta misión. Sam no pidió esta aventura. Pero fueron de todos modos."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/lord-of-the-rings/art/ch8-s2.webp",
+          "text": {
+            "en": "Tolkien wrote this after surviving World War I. He watched his friends die in the trenches. And he wrote a story about how even in the darkest times, even when evil seems unstoppable, the small acts of courage and kindness are what save the world. Not swords. Not armies. Friendship.",
+            "zh": "托尔金是在经历了第一次世界大战之后写的这个故事。他亲眼目睹朋友们死在战壕里。然后他写了一个故事：即使在最黑暗的时刻，即使邪恶看似不可阐挡，救世界的是那些微小的勇气和善良。不是剑。不是军队。是友谊。",
+            "es": "Tolkien escribió esto después de sobrevivir la Primera Guerra Mundial. Vio morir a sus amigos en las trincheras. Y escribió una historia sobre cómo incluso en los tiempos más oscuros, cuando el mal parece imparable, los pequeños actos de coraje y bondad son lo que salvan al mundo. No las espadas. No los ejércitos. La amistad."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/lord-of-the-rings/art/ch8-s3.webp",
+          "text": {
+            "en": "Sam says it best: “There’s some good in this world, Mr. Frodo. And it’s worth fighting for.” That line has gotten me through some really hard days. Because it’s true. The world is dark sometimes. But there are Sams in it. And that’s enough.",
+            "zh": "山姆说得最好：这世界上还是有美好的东西的，弗罗多先生。值得为之战斗。这句话帮我度过了很多真的很难的日子。因为它是真的。这个世界有时候很黑暗。但世界上有山姆这样的人。这就够了。",
+            "es": "Sam lo dice mejor: «Hay algo bueno en este mundo, señor Frodo. Y vale la pena luchar por ello.» Esa frase me ha ayudado en días muy difíciles. Porque es verdad. El mundo es oscuro a veces. Pero hay Sams en él. Y eso es suficiente."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/lord-of-the-rings/art/ch8-s4.webp",
+          "text": {
+            "en": "The Lord of the Rings has been read by over 150 million people. It invented modern fantasy. Every dragon, every elf, every quest in every book, movie, and game since? They’re standing on Tolkien’s shoulders. But the story endures because of one thing: heart.",
+            "zh": "魔戒已经被超过1.5亿人读过。它发明了现代奇幻文学。此后每本书、每部电影、每个游戏里的龙、精灵、冒险？都站在托尔金的肩膀上。但这个故事能流传下来只因为一件事：它有心。",
+            "es": "El Señor de los Anillos ha sido leído por más de 150 millones de personas. Inventó la fantasía moderna. Cada dragón, cada elfo, cada misión en cada libro, película y juego desde entonces están parados sobre los hombros de Tolkien. Pero la historia perdura por una cosa: corazón."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/lord-of-the-rings/art/ch8-s5.webp",
+          "text": {
+            "en": "Read this book. Read it even if fantasy isn’t your thing. Because at its core, it’s not fantasy. It’s about holding on when you want to give up. It’s about friends who carry you when you can’t walk. It’s about a gardener who saved the world. And it will stay with you forever.",
+            "zh": "去读这本书。即使你不喜欢奇幻也去读。因为它的核心不是奇幻。它是关于在想放弃的时候坚持下去。关于你走不动的时候朋友背着你。关于一个园丁救了世界。它会永远留在你心里。",
+            "es": "Lee este libro. Léelo aunque la fantasía no sea lo tuyo. Porque en su esencia, no es fantasía. Es sobre aferrarte cuando quieres rendirte. Sobre amigos que te cargan cuando no puedes caminar. Sobre un jardinero que salvó al mundo. Y se quedará contigo para siempre."
+          }
+        }
+      ]
+    }
+  ]
+}

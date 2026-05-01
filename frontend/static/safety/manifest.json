@@ -1,0 +1,180 @@
+{
+  "decks": [
+    {
+      "slug": "your-location-is-private",
+      "coverImage": "/safety/your-location-is-private-cover.webp",
+      "title": {
+        "en": "Your Location Is Not Public Info"
+      },
+      "description": {
+        "en": "Snap Map, Find My, Life360 -- who's really watching? Here's how to control who knows where you are."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "deepfakes-your-playbook",
+      "coverImage": "/safety/deepfakes-your-playbook-cover.webp",
+      "title": {
+        "en": "Deepfakes Are Real -- Here's Your Playbook"
+      },
+      "description": {
+        "en": "Someone can fake a photo of you. Here's exactly what to do about it."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "sextortion-not-your-fault",
+      "coverImage": "/safety/sextortion-not-your-fault-cover.webp",
+      "title": {
+        "en": "Sextortion: It's Not Your Fault"
+      },
+      "description": {
+        "en": "1 in 5 teens have been targeted. You're not alone -- and there is a way out."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "spot-the-red-flags",
+      "coverImage": "/safety/spot-the-red-flags-cover.webp",
+      "title": {
+        "en": "Red Flags Aren't Just for Dating"
+      },
+      "description": {
+        "en": "Manipulation has a pattern. Learn to see it -- in relationships, friendships, and everywhere in between."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "trust-your-gut",
+      "coverImage": "/safety/trust-your-gut-cover.webp",
+      "title": {
+        "en": "Trust Your Gut -- It's Science"
+      },
+      "description": {
+        "en": "That weird feeling? Your brain is trying to protect you. Here's why you should listen."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "lock-down-digital-life",
+      "coverImage": "/safety/lock-down-digital-life-cover.webp",
+      "title": {
+        "en": "Lock Down Your Digital Life"
+      },
+      "description": {
+        "en": "Your password is probably terrible. Let's fix that -- and everything else."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "screenshots-live-forever",
+      "coverImage": "/safety/screenshots-live-forever-cover.webp",
+      "title": {
+        "en": "Screenshots Live Forever"
+      },
+      "description": {
+        "en": "Anything you send can be saved, shared, and screenshotted. Here's how to share intentionally."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "get-home-safe",
+      "coverImage": "/safety/get-home-safe-cover.webp",
+      "title": {
+        "en": "Get Home Safe Tonight"
+      },
+      "description": {
+        "en": "Rideshare, walking alone, or a sketchy party -- your exit plan."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "catfish-creep-or-friend",
+      "coverImage": "/safety/catfish-creep-or-friend-cover.webp",
+      "title": {
+        "en": "Catfish, Creep, or Real Friend?"
+      },
+      "description": {
+        "en": "How to tell who's real and who's playing a role."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "consent-is-clear",
+      "coverImage": "/safety/consent-is-clear-cover.webp",
+      "title": {
+        "en": "Consent Is Not Complicated"
+      },
+      "description": {
+        "en": "Yes means yes. Everything else means no. Your body, your boundaries, your rules."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "emergency-plan",
+      "coverImage": "/safety/emergency-plan-cover.webp",
+      "title": {
+        "en": "When Things Go Wrong: Your Emergency Plan"
+      },
+      "description": {
+        "en": "911, first aid, bystander mode -- be the one who knows what to do."
+      },
+      "publishedAt": "2026-03-09T00:00:00Z",
+      "slideCount": 10,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    }
+  ]
+}

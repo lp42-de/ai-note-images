@@ -1,0 +1,551 @@
+{
+  "slug": "pollyanna",
+  "title": {
+    "en": "Pollyanna",
+    "zh": "波丽安娜",
+    "es": "Pollyanna"
+  },
+  "author": "Eleanor H. Porter",
+  "coverImage": "/classic/pollyanna/cover.webp",
+  "languages": ["en", "zh", "es"],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Little Attic Room",
+        "zh": "小阁楼",
+        "es": "La pequeña buhardilla"
+      },
+      "coverImage": "/classic/pollyanna/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pollyanna/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so picture this — an eleven-year-old girl just lost her dad. Her ONLY parent. Her mom died when she was a baby, and her dad was a poor missionary who loved her more than anything. And now he's gone. The only relative who'll take her is Aunt Polly, this rich woman in a small Vermont town who has never wanted kids. Ever.",
+            "zh": "好你先想象一下——一个十一岁的女孩刚刚失去了爸爸。她唯一的亲人。妈妈在她很小的时候就去世了，爸爸是个穷传教士但超级爱她。现在爸爸也走了。唯一愿意收留她的亲戚是波莉姨妈，佛蒙特小镇上的有钱女人，从来没想过要养孩子。从来没有。",
+            "es": "A ver, imagínate esto: una niña de once años acaba de perder a su papá. Su ÚNICO padre. Su mamá murió cuando era bebé, y su papá era un misionero pobre que la amaba más que a nada. Y ahora se fue. La única pariente que la acepta es la tía Polly, una mujer rica de un pueblito de Vermont que jamás en su vida quiso tener hijos. Jamás."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pollyanna/art/ch1-s2.webp",
+          "text": {
+            "en": "Pollyanna arrives at this gorgeous mansion and she's SO excited. She's never had a nice home before — just missionary barrels full of other people's hand-me-downs. But Aunt Polly puts her in this tiny bare attic room. No pictures, no carpet, no mirror. Just a bed and some hooks on the wall. It's basically a punishment.",
+            "zh": "波丽安娜来到这栋超漂亮的大房子，她开心得不行。她从来没住过好房子——以前就靠教会募捐箱里别人不要的旧东西过日子。结果波莉姨妈把她塞进一间又小又空的阁楼。没有画，没有地毯，连镜子都没有。就一张床和墙上几个钩子。基本就是在罚她。",
+            "es": "Pollyanna llega a esta mansión preciosa y está SÚPER emocionada. Nunca tuvo una casa bonita — solo barriles de caridad llenos de ropa usada de otros. Pero la tía Polly la mete en un cuartito pelado en la buhardilla. Sin cuadros, sin alfombra, sin espejo. Solo una cama y unos ganchos en la pared. Básicamente un castigo."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pollyanna/art/ch1-s3.webp",
+          "text": {
+            "en": "And here's what gets me. Pollyanna looks around this sad little room... and she's THRILLED. She runs to the window and sees this incredible view of the whole valley — trees, church steeples, a river winding through it all. She says she doesn't NEED a mirror because the view is better than any picture. This kid just lost everything and she's finding beauty in a bare attic.",
+            "zh": "重点来了。波丽安娜看了看这间可怜巴巴的小房间……然后她超级开心！她跑到窗边看到了整个山谷的无敌景色——树木、教堂尖顶、一条河蜿蜒流过。她说她不需要镜子，因为窗外的景色比任何画都美。这孩子刚刚失去一切，却能在一间空阁楼里发现美。",
+            "es": "Y acá viene lo increíble. Pollyanna mira esta habitación triste... y está FELIZ. Corre a la ventana y ve una vista impresionante de todo el valle — árboles, campanarios, un río serpenteando. Dice que no NECESITA espejo porque la vista es mejor que cualquier cuadro. Esta niña acaba de perder todo y encuentra belleza en una buhardilla vacía."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pollyanna/art/ch1-s4.webp",
+          "text": {
+            "en": "Aunt Polly has all these RULES. Pollyanna must be punctual, tidy, speak only when spoken to. She assigns chores and schedules every minute of the day. She took Pollyanna in out of duty, not love. And Pollyanna just keeps trying to hug her. Aunt Polly literally flinches.",
+            "zh": "波莉姨妈有一大堆规矩。波丽安娜必须准时、整洁、不问不说话。她排满了家务和日程表，每分钟都安排得死死的。她收留波丽安娜是出于责任，不是爱。但波丽安娜一直想抱她。波莉姨妈每次都下意识地躲开。",
+            "es": "La tía Polly tiene un montón de REGLAS. Pollyanna tiene que ser puntual, ordenada, hablar solo cuando le hablen. Le asigna tareas y controla cada minuto del día. Aceptó a Pollyanna por obligación, no por amor. Y Pollyanna no para de intentar abrazarla. La tía Polly literalmente se encoge."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pollyanna/art/ch1-s5.webp",
+          "text": {
+            "en": "The maid Nancy is the first person who's actually kind to her. Nancy can't believe this kid got stuck in the attic when there are like ten beautiful bedrooms downstairs. But she also can't believe how HAPPY Pollyanna is about it. She keeps asking — aren't you upset? And Pollyanna just smiles and says she's glad she doesn't have a mirror because then she can't see her freckles.",
+            "zh": "女仆南希是第一个真正对她好的人。南希简直不敢相信这孩子被塞进了阁楼，楼下明明有十几间漂亮卧室。但她更不敢相信的是波丽安娜居然这么开心。她一直问——你不难过吗？波丽安娜就笑着说她很高兴没有镜子，因为这样就看不到自己的雀斑了。",
+            "es": "La criada Nancy es la primera persona que de verdad es amable con ella. Nancy no puede creer que metieron a esta niña en la buhardilla habiendo como diez cuartos hermosos abajo. Pero tampoco puede creer lo FELIZ que está Pollyanna. Le pregunta: ¿no estás triste? Y Pollyanna solo sonríe y dice que está contenta de no tener espejo porque así no puede ver sus pecas."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/pollyanna/art/ch1-s6.webp",
+          "text": {
+            "en": "That night, lying in her bare little bed, Pollyanna looks out the window at the stars and whispers that she's glad. Glad to be here. Glad to have a real home, even if her aunt doesn't want her. And you realize — this kid isn't naive. She KNOWS the situation. She's just choosing to find the good in it. That takes a kind of courage most adults don't have.",
+            "zh": "那天晚上，波丽安娜躺在光秃秃的小床上，望着窗外的星星，轻声说她很高兴。高兴来到这里。高兴有了一个真正的家，即使姨妈不想要她。你这才意识到——这孩子不是傻白甜。她很清楚自己的处境。她只是选择去发现好的一面。这种勇气大多数成年人都没有。",
+            "es": "Esa noche, acostada en su cama pelada, Pollyanna mira las estrellas por la ventana y susurra que está contenta. Contenta de estar aquí. Contenta de tener un hogar de verdad, aunque su tía no la quiera. Y te das cuenta — esta niña no es ingenua. SABE cómo están las cosas. Simplemente elige ver lo bueno. Eso requiere un coraje que la mayoría de los adultos no tienen."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Glad Game",
+        "zh": "快乐游戏",
+        "es": "El juego de la alegría"
+      },
+      "coverImage": "/classic/pollyanna/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pollyanna/art/ch2-s1.webp",
+          "text": {
+            "en": "So here's the thing about Pollyanna that makes her different from any character you've ever read. She plays this game — the Glad Game — and it literally changes an entire town. Her dad invented it when she was little, and the way it started? Honestly kind of heartbreaking.",
+            "zh": "好，波丽安娜和你读过的任何角色都不一样的地方在这里。她玩一个游戏——快乐游戏——这个游戏真的改变了整个小镇。是她爸爸在她小时候发明的，而这个游戏的起源？说实话，挺让人心酸的。",
+            "es": "Bueno, esto es lo que hace a Pollyanna diferente de cualquier personaje que hayas leído. Ella juega este juego — el Juego de la Alegría — y literalmente cambia a todo un pueblo. Su papá lo inventó cuando ella era chiquita, ¿y cómo empezó? La verdad, es bastante triste."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pollyanna/art/ch2-s2.webp",
+          "text": {
+            "en": "Pollyanna had begged for a doll. They put the request in the missionary barrel — you know, the charity donations. But instead of a doll, they got a pair of tiny crutches. CRUTCHES. A little girl asking for a doll and getting crutches. So her dad says: let's find something to be glad about. And Pollyanna says, \"I'm glad I don't NEED them!\"",
+            "zh": "波丽安娜一直想要一个洋娃娃。他们在教会募捐箱里提了这个请求——就是那种慈善捐赠。结果收到的不是洋娃娃，而是一副小拐杖。拐杖！一个小女孩想要洋娃娃，收到的却是拐杖。她爸爸就说：咱们来找找有什么值得高兴的。波丽安娜说：“我高兴的是我用不着它们！”",
+            "es": "Pollyanna había pedido una muñeca. Pusieron el pedido en el barril de caridad — ya sabes, las donaciones. Pero en vez de una muñeca, les llegaron muletas pequeñitas. MULETAS. Una niña pidiendo una muñeca y recibiendo muletas. Entonces su papá dice: busquemos algo por lo cual estar contentos. Y Pollyanna dice: \"¡Me alegro de no NECESITARLAS!\""
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pollyanna/art/ch2-s3.webp",
+          "text": {
+            "en": "That's the Glad Game. No matter what happens, you find something to be glad about. Sounds simple, right? Almost annoyingly simple. But here's what nobody gets at first — it's not about ignoring the bad stuff. It's about refusing to let the bad stuff win. There's a massive difference.",
+            "zh": "这就是快乐游戏。不管发生什么，都要找到一件值得高兴的事。听起来很简单对吧？简单得有点烦人。但一开始没人理解的是——这不是无视坏事。这是拒绝让坏事赢。这两者之间差别巨大。",
+            "es": "Ese es el Juego de la Alegría. Pase lo que pase, encuentras algo por lo cual estar contento. Suena simple, ¿no? Casi irritantemente simple. Pero lo que nadie entiende al principio es que no se trata de ignorar lo malo. Se trata de negarse a dejar que lo malo gane. Hay una diferencia enorme."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pollyanna/art/ch2-s4.webp",
+          "text": {
+            "en": "Nancy the maid is the first one to learn it. She's complaining about Monday — the worst day, the hardest chores. And Pollyanna goes: \"But that means there are SIX whole days before the next Monday!\" Nancy just stands there with her mouth open. She's never thought about it that way. Nobody has.",
+            "zh": "女仆南希是第一个学会这个游戏的人。她在抱怨星期一——最糟糕的一天，最累的家务。波丽安娜说：“可是这说明下一个星期一之前还有整整六天呢！”南希就那么张着嘴愣在那里。她从没这么想过。没人这么想过。",
+            "es": "Nancy la criada es la primera en aprenderlo. Está quejándose del lunes — el peor día, las tareas más pesadas. Y Pollyanna dice: \"¡Pero eso significa que hay SEIS días enteros antes del próximo lunes!\" Nancy se queda ahí con la boca abierta. Nunca lo había pensado así. Nadie lo había hecho."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pollyanna/art/ch2-s5.webp",
+          "text": {
+            "en": "Pollyanna tries to teach Aunt Polly the game, and honestly? It's kind of hilarious. She tells her aunt she's glad about something, and Aunt Polly just stares at her like she's from another planet. She straight up says \"I don't want to hear about your silly game.\" But you can tell — something registers. Just a tiny crack in the armor.",
+            "zh": "波丽安娜试着教波莉姨妈玩这个游戏，说真的？有点搞笑。她跟姨妈说她为某件事感到高兴，波莉姨妈看她的眼神就像她是外星人一样。姨妈直接说：“我不想听你那个傻游戏。”但你能感觉到——有什么东西触动了她。盔甲上出现了一条很小很小的裂缝。",
+            "es": "Pollyanna intenta enseñarle el juego a la tía Polly, ¿y sabes qué? Es bastante cómico. Le dice que está contenta por algo, y la tía Polly la mira como si fuera de otro planeta. Le dice directamente: \"No quiero escuchar tu jueguito tonto.\" Pero se nota — algo le llega. Solo una grieta pequeñita en la armadura."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/pollyanna/art/ch2-s6.webp",
+          "text": {
+            "en": "Her dad told her there were eight hundred happy texts in the Bible. EIGHT HUNDRED. He said that if God took the time to tell us to be glad that many times, He must have wanted us to do it. That stuck with Pollyanna forever. The game wasn't just a game — it was her father's last gift. His way of arming her against a world that would try to break her.",
+            "zh": "她爸爸告诉她圣经里有八百处关于快乐的经文。八百处！他说如果上帝花那么多篇幅告诉我们要快乐，那他一定非常希望我们这么做。这句话波丽安娜记了一辈子。这个游戏不仅仅是个游戏——它是父亲留给她的最后的礼物。是他教她对抗这个试图击垮她的世界的方式。",
+            "es": "Su papá le dijo que había ochocientos textos alegres en la Biblia. OCHOCIENTOS. Dijo que si Dios se tomó la molestia de decirnos tantas veces que estuviéramos contentos, seguro quería que lo hiciéramos. Eso se le quedó a Pollyanna para siempre. El juego no era solo un juego — era el último regalo de su padre. Su forma de armarla contra un mundo que intentaría quebrarla."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/pollyanna/art/ch2-s7.webp",
+          "text": {
+            "en": "And honestly? The more I think about the Glad Game, the more it messes with me. Because we all say \"look on the bright side\" but nobody actually DOES it. Pollyanna doesn't just say it — she lives it, breathes it, teaches it. She turns it into a philosophy that can survive actual grief. That's not childish optimism. That's radical.",
+            "zh": "说实话？我越想这个快乐游戏，越觉得它颠覆了我。因为我们都会说“往好处想”，但没人真正去做。波丽安娜不只是说说——她活在其中，呼吸着它，传播着它。她把它变成了一种能经受真正悲伤考验的哲学。这不是幼稚的乐观。这是一种革命性的力量。",
+            "es": "¿Y sabes qué? Cuanto más pienso en el Juego de la Alegría, más me descoloca. Porque todos decimos \"mira el lado bueno\" pero nadie lo HACE de verdad. Pollyanna no solo lo dice — lo vive, lo respira, lo enseña. Lo convierte en una filosofía que puede sobrevivir al dolor real. Eso no es optimismo infantil. Es algo radical."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Winning Hearts",
+        "zh": "征服全镇",
+        "es": "Conquistando corazones"
+      },
+      "coverImage": "/classic/pollyanna/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pollyanna/art/ch3-s1.webp",
+          "text": {
+            "en": "So Pollyanna basically goes on a friendship rampage through this entire town. And I don't mean she's just being nice — she straight up transforms people. The first is Mrs. Snow, this bedridden woman who's been complaining about everything for YEARS. Her own family is exhausted by her. Everyone dreads visiting.",
+            "zh": "波丽安娜基本上在整个小镇发起了一场友谊风暴。我不是说她只是在做好人——她真的在改变别人。第一个是斯诺太太，一个卧病在床抱怨了好多年的女人。她自己的家人都受不了她了。没人愿意去看她。",
+            "es": "Pollyanna básicamente lanza una cruzada de amistad por todo el pueblo. Y no me refiero a que simplemente es amable — literalmente transforma a la gente. La primera es la señora Snow, una mujer postrada en cama que lleva AÑOS quejándose de todo. Su propia familia está agotada. Nadie quiere visitarla."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pollyanna/art/ch3-s2.webp",
+          "text": {
+            "en": "Aunt Polly sends Pollyanna to Mrs. Snow's with some food — it's a duty call. And Mrs. Snow immediately starts complaining. The food is wrong, the weather is bad, her pillows hurt. And Pollyanna just... plays the game. She tells Mrs. Snow she should be glad the OTHER people aren't sick! Mrs. Snow has no idea how to respond to that.",
+            "zh": "波莉姨妈让波丽安娜给斯诺太太送吃的——就是个例行公事。斯诺太太立刻开始抱怨。吃的不对，天气不好，枕头不舒服。波丽安娜就……开始玩游戏。她跟斯诺太太说，她应该高兴别人没有生病啊！斯诺太太完全不知道怎么回应这种话。",
+            "es": "La tía Polly manda a Pollyanna a llevarle comida a la señora Snow — una visita de obligación. Y la señora Snow empieza a quejarse al instante. La comida está mal, el clima es horrible, las almohadas le molestan. Y Pollyanna simplemente... juega el juego. Le dice que debería estar contenta de que los DEMÁS no estén enfermos. La señora Snow no tiene idea de cómo responder a eso."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pollyanna/art/ch3-s3.webp",
+          "text": {
+            "en": "Each time Pollyanna visits, Mrs. Snow changes a little bit. She starts asking what color dress Pollyanna is wearing so she can request one she likes. She begins CHOOSING things instead of just complaining. Then one day she's actually sitting up in bed, interested in something for the first time in years. The Glad Game literally gets a bedridden woman moving again.",
+            "zh": "每次波丽安娜来看她，斯诺太太都会变化一点点。她开始问波丽安娜今天穿什么颜色的裙子，这样就能选一件自己喜欢的。她开始主动选择，不只是抱怨了。有一天她居然坐起来了，多年来第一次对什么事情产生了兴趣。快乐游戏真的让一个卧床不起的女人重新动了起来。",
+            "es": "Cada vez que Pollyanna la visita, la señora Snow cambia un poquito. Empieza a preguntar qué color de vestido lleva Pollyanna para elegir uno que le guste. Empieza a ELEGIR cosas en vez de solo quejarse. Un día está sentada en la cama, interesada en algo por primera vez en años. El Juego de la Alegría literalmente hace que una mujer postrada se mueva otra vez."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pollyanna/art/ch3-s4.webp",
+          "text": {
+            "en": "Then there's the minister, Reverend Ford. This man has been preaching these dry, guilt-heavy sermons for years — all fire and brimstone. Pollyanna tells him about the eight hundred happy texts. She says her father always thought it was funny that ministers focused on the sad parts when there was so much gladness. Reverend Ford goes home and rewrites his entire next sermon.",
+            "zh": "然后是福特牧师。这人多年来一直在讲那些枯燥的、充满罪恶感的布道——全是地狱火和硫磺。波丽安娜告诉他圣经里有八百处快乐经文。她说她爸爸总觉得很好笑，明明有那么多快乐的内容，牧师们偏偏只讲悲伤的部分。福特牧师回家后把下一篇布道全部重写了。",
+            "es": "Luego está el pastor, el Reverendo Ford. Este hombre lleva años dando sermones secos y culposos — puro fuego y azufre. Pollyanna le cuenta de los ochocientos textos alegres. Le dice que su papá siempre pensó que era gracioso que los pastores se enfocaran en lo triste cuando había tanta alegría. El Reverendo Ford llega a su casa y reescribe todo su próximo sermón."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pollyanna/art/ch3-s5.webp",
+          "text": {
+            "en": "The whole congregation notices the change. Suddenly the sermons are about joy, about gratitude, about finding God in the good stuff. People start actually WANTING to come to church. And Pollyanna has no idea she did this. She's just out there being herself, playing her game, and people are changing around her like dominoes.",
+            "zh": "整个教会都注意到了变化。突然间布道变成了关于喜乐、感恩、在美好事物中发现上帝。人们开始真正想来教堂了。而波丽安娜完全不知道这是她做的。她只是在那里做自己，玩她的游戏，周围的人像多米诺骨牌一样一个接一个地改变。",
+            "es": "Toda la congregación nota el cambio. De repente los sermones hablan de alegría, de gratitud, de encontrar a Dios en lo bueno. La gente empieza a QUERER ir a la iglesia. Y Pollyanna ni se entera de que ella causó esto. Solo anda por ahí siendo ella misma, jugando su juego, y la gente cambia a su alrededor como fichas de dominó."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/pollyanna/art/ch3-s6.webp",
+          "text": {
+            "en": "Even the grumpiest people in town start warming up. The gardener who yells at kids, the old ladies who gossip on porches, the doctor who's forgotten how to smile — one by one, Pollyanna gets to them. Not by lecturing. Not by being preachy. Just by being genuinely, relentlessly glad. It's kind of terrifying how powerful simple kindness can be.",
+            "zh": "连镇上最暴躁的人都开始变温和了。那个冲小孩吼叫的园丁，门廊上八卦的老太太们，忘了怎么笑的医生——波丽安娜一个一个地打动了他们。不是靠说教，不是靠讲道理。就是靠她真诚的、不屈不挠的快乐。简单的善意能有多强大，想想还真有点可怕。",
+            "es": "Hasta la gente más gruñona del pueblo empieza a ablandarse. El jardinero que les grita a los niños, las señoras que chismean en los porches, el doctor que olvidó cómo sonreír — uno por uno, Pollyanna los alcanza. No dando lecciones. No predicando. Solo siendo genuina e incansablemente alegre. Da un poco de miedo lo poderosa que puede ser la simple bondad."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Man in the Dark Room",
+        "zh": "黑暗房间里的人",
+        "es": "El hombre del cuarto oscuro"
+      },
+      "coverImage": "/classic/pollyanna/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pollyanna/art/ch4-s1.webp",
+          "text": {
+            "en": "Now this is the storyline that really got to me. There's this man in town — Mr. John Pendleton — who lives alone in a huge dark house. He's rich, he's bitter, and he HATES everyone. The whole town avoids him. Kids cross the street when they see him coming. He's basically the town monster.",
+            "zh": "这条故事线是真的打动我了。镇上有个人——约翰·彭德顿先生——一个人住在一栋又大又暗的房子里。他有钱，他愤世嫉俗，他讨厌所有人。全镇的人都躲着他。小孩看到他过来就跑到马路对面。他基本上就是镇上的怪物。",
+            "es": "Esta es la historia que de verdad me llegó. Hay un hombre en el pueblo — el señor John Pendleton — que vive solo en una casa enorme y oscura. Es rico, es amargado, y ODIA a todos. Todo el pueblo lo evita. Los niños cruzan la calle cuando lo ven venir. Es básicamente el monstruo del pueblo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pollyanna/art/ch4-s2.webp",
+          "text": {
+            "en": "Pollyanna finds him on a path one day after he's fallen and broken his leg. Any other kid would have run away. Pollyanna stays. She gets help, makes sure he's taken care of. And then — because she's Pollyanna — she starts visiting him. He tells her to go away. She comes back. He's rude. She comes back. He slams doors. She comes back.",
+            "zh": "有一天波丽安娜在小路上发现他摔倒了，腿骨折了。换成别的孩子早跑了。波丽安娜留下了。她去找人帮忙，确保他被照顾好。然后——因为她是波丽安娜——她开始去看望他。他叫她走。她又来了。他很粗鲁。她又来了。他摔门。她又来了。",
+            "es": "Pollyanna lo encuentra en un camino un día después de que se cayó y se rompió una pierna. Cualquier otro niño habría salido corriendo. Pollyanna se queda. Consigue ayuda, se asegura de que lo atiendan. Y luego — porque es Pollyanna — empieza a visitarlo. Él le dice que se vaya. Ella vuelve. Él es grosero. Ella vuelve. Él da portazos. Ella vuelve."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pollyanna/art/ch4-s3.webp",
+          "text": {
+            "en": "Slowly, Mr. Pendleton starts talking. Really talking. He shows her his prisms — these rainbow-making crystals he collects. His whole dark house fills with rainbows when the sunlight hits them. And Pollyanna loses her mind with joy. She says it's like being inside a rainbow. And for the first time in years, Mr. Pendleton actually laughs.",
+            "zh": "慢慢地，彭德顿先生开始说话了。真正地敞开心扉。他给她看他的棱镜——那些能制造彩虹的水晶收藏品。阳光照进来的时候，整间黑暗的房子都充满了彩虹。波丽安娜高兴得疯了。她说感觉像住在彩虹里面。多年来第一次，彭德顿先生真的笑了。",
+            "es": "Poco a poco, el señor Pendleton empieza a hablar. A hablar de verdad. Le muestra sus prismas — unos cristales que colecciona que crean arcoíris. Toda su casa oscura se llena de arcoíris cuando les da la luz del sol. Y Pollyanna enloquece de alegría. Dice que es como estar dentro de un arcoíris. Y por primera vez en años, el señor Pendleton se ríe de verdad."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pollyanna/art/ch4-s4.webp",
+          "text": {
+            "en": "Here's the twist that just wrecked me. Mr. Pendleton was in love with Pollyanna's mother. YEARS ago. She chose the poor missionary instead of the rich man. And he never got over it. He locked himself in that dark house and decided to hate the whole world because he couldn't have the one person he loved.",
+            "zh": "这个反转真的让我崩溃了。彭德顿先生曾经爱过波丽安娜的妈妈。很多年前的事了。她选择了那个穷传教士，没有选有钱人。他一辈子都没走出来。他把自己关在那间黑暗的房子里，决定恨全世界，因为他得不到唯一爱的那个人。",
+            "es": "Y acá viene el giro que me destruyó. El señor Pendleton estuvo enamorado de la mamá de Pollyanna. Hace AÑOS. Ella eligió al misionero pobre en vez del hombre rico. Y él nunca lo superó. Se encerró en esa casa oscura y decidió odiar al mundo entero porque no pudo tener a la única persona que amó."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pollyanna/art/ch4-s5.webp",
+          "text": {
+            "en": "When he looks at Pollyanna, he sees her mother's eyes. And it's breaking him open in a way nothing else could. This girl walks into his life with the same warmth, the same light, the same impossible optimism — and all those walls he built start crumbling. Not from force. From love.",
+            "zh": "他看着波丽安娜的时候，看到的是她妈妈的眼睛。这以一种其他任何事物都做不到的方式把他打开了。这个女孩带着同样的温暖、同样的光芒、同样不可思议的乐观走进他的生活——他建的那些墙开始崩塌。不是被推倒的。是被爱融化的。",
+            "es": "Cuando mira a Pollyanna, ve los ojos de su madre. Y eso lo está rompiendo de una forma que nada más podría. Esta niña entra en su vida con la misma calidez, la misma luz, el mismo optimismo imposible — y todas esas paredes que construyó empiezan a desmoronarse. No por la fuerza. Por el amor."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/pollyanna/art/ch4-s6.webp",
+          "text": {
+            "en": "Mr. Pendleton asks Pollyanna to come live with him. He wants to adopt her. He says he'll give her everything — the beautiful rooms, the prisms, all of it. But Pollyanna can't leave Aunt Polly. Even though Aunt Polly is cold and strict and probably wouldn't even miss her. Pollyanna stays out of loyalty to someone who hasn't earned it. And somehow that's not stupid — it's beautiful.",
+            "zh": "彭德顿先生请波丽安娜来跟他住。他想收养她。他说他会给她一切——漂亮的房间、棱镜、所有的。但波丽安娜不能离开波莉姨妈。虽然波莉姨妈又冷淡又严格，大概连想都不会想她。波丽安娜选择忠于一个还没有赢得她忠诚的人。不知为什么，这不是傻——这很美。",
+            "es": "El señor Pendleton le pide a Pollyanna que viva con él. Quiere adoptarla. Le dice que le dará todo — los cuartos hermosos, los prismas, todo. Pero Pollyanna no puede dejar a la tía Polly. Aunque la tía Polly es fría y estricta y probablemente ni la extrañaría. Pollyanna se queda por lealtad a alguien que no se la ha ganado. Y de alguna manera eso no es tonto — es hermoso."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Jimmy Bean",
+        "zh": "吉米·宾",
+        "es": "Jimmy Bean"
+      },
+      "coverImage": "/classic/pollyanna/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pollyanna/art/ch5-s1.webp",
+          "text": {
+            "en": "This chapter broke my heart in a way I wasn't ready for. Pollyanna meets this kid named Jimmy Bean — a scruffy little orphan boy wandering around town looking for someone to take him in. He ran away from the orphanage because nobody wanted to adopt him. Sound familiar? He's basically a boy version of Pollyanna, except without the Glad Game.",
+            "zh": "这一章以一种我完全没准备好的方式让我心碎了。波丽安娜遇到了一个叫吉米·宾的男孩——一个邋遢的小孤儿，在镇上到处找愿意收留他的人。他从孤儿院跑出来了，因为没人想领养他。听着熟悉吗？他基本上就是男版波丽安娜，只是没有快乐游戏。",
+            "es": "Este capítulo me rompió el corazón de una forma para la que no estaba lista. Pollyanna conoce a un niño llamado Jimmy Bean — un huerfanito desaliñado que anda por el pueblo buscando a alguien que lo acoja. Se escapó del orfanato porque nadie lo quería adoptar. ¿Te suena? Es básicamente una versión masculina de Pollyanna, pero sin el Juego de la Alegría."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pollyanna/art/ch5-s2.webp",
+          "text": {
+            "en": "Pollyanna's first instinct? Bring him to Aunt Polly, obviously! If Aunt Polly took HER in, surely she'd take in another orphan. So she marches Jimmy right up to the front door. And Aunt Polly says no. Flat out no. She says she has enough trouble with ONE child she didn't ask for.",
+            "zh": "波丽安娜的第一反应？当然是带他去找波莉姨妈！姨妈既然收留了她，肯定也会收留另一个孤儿。于是她领着吉米直接走到前门。波莉姨妈说不行。直接拒绝。她说一个没要求来的孩子就已经够烦了。",
+            "es": "¿El primer instinto de Pollyanna? Llevarlo con la tía Polly, ¡obviamente! Si la tía Polly la aceptó a ELLA, seguro aceptaría a otro huérfano. Así que lleva a Jimmy directo a la puerta principal. Y la tía Polly dice que no. Rotundamente no. Dice que ya tiene suficientes problemas con UNA niña que no pidió."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pollyanna/art/ch5-s3.webp",
+          "text": {
+            "en": "And for the first time in the whole book, Pollyanna struggles with the Glad Game. She sits on the porch with Jimmy and tries to find something to be glad about, and she just... can't. She says \"It's hard to be glad when a little boy has no home and nobody wants him.\" That one line hit me so hard.",
+            "zh": "在整本书里，波丽安娜第一次在快乐游戏上遇到了困难。她和吉米坐在门廊上，试着找到什么值得高兴的事，但她就是……找不到。她说：“一个小男孩没有家、没人要的时候，很难高兴起来。”这句话真的狠狠戳到我了。",
+            "es": "Y por primera vez en todo el libro, Pollyanna tiene problemas con el Juego de la Alegría. Se sienta en el porche con Jimmy e intenta encontrar algo por lo cual estar contenta, y simplemente... no puede. Dice: \"Es difícil estar contenta cuando un niño no tiene hogar y nadie lo quiere.\" Esa frase me pegó durísimo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pollyanna/art/ch5-s4.webp",
+          "text": {
+            "en": "But Pollyanna doesn't give up. She tries everyone. She goes to the Ladies' Aid society — the church charity group — and asks if they'll help Jimmy. They say they're too busy raising money for children in India. INDIA. There's a homeless kid right here and they're focused on somewhere else. Pollyanna can't understand it.",
+            "zh": "但波丽安娜没有放弃。她找了所有人。她去了妇女慈善会——教会的慈善团体——问她们能不能帮吉米。她们说她们在忙着为印度的儿童筹款。印度！这里明明就有一个无家可归的孩子，她们却只关注别的地方。波丽安娜完全无法理解。",
+            "es": "Pero Pollyanna no se rinde. Prueba con todos. Va a la sociedad de Señoras de Caridad — el grupo benéfico de la iglesia — y les pregunta si pueden ayudar a Jimmy. Le dicen que están muy ocupadas recaudando dinero para niños en India. ¡INDIA! Hay un niño sin hogar aquí mismo y se enfocan en otro lugar. Pollyanna no lo puede entender."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pollyanna/art/ch5-s5.webp",
+          "text": {
+            "en": "Here's what's genius about this part of the book. It's not even subtle. Porter is basically screaming: we'll cross oceans to help strangers but won't walk across the street for the kid in front of us. And it takes an eleven-year-old to point this out. The adults are so caught up in looking charitable that they forgot how to actually BE charitable.",
+            "zh": "这部分的天才之处在这里。这不是什么隐喻。波特几乎是在大喊：我们愿意跨越大洋去帮助陌生人，却不愿意走过街去帮面前的孩子。而点破这件事的是一个十一岁的小女孩。大人们太忙着看起来很慈善，以至于忘了怎么真正地行善。",
+            "es": "Lo genial de esta parte es que ni siquiera es sutil. Porter básicamente está gritando: cruzamos océanos para ayudar a extraños pero no cruzamos la calle por el niño que tenemos enfrente. Y se necesita una niña de once años para señalarlo. Los adultos están tan ocupados aparentando ser caritativos que olvidaron cómo SER caritativos de verdad."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/pollyanna/art/ch5-s6.webp",
+          "text": {
+            "en": "Eventually — and this is so satisfying — Mr. Pendleton takes Jimmy in. The loneliest man in town adopts the loneliest boy. Pollyanna couldn't come live with him, but she found him someone who needed him just as much as he needed someone. Two broken people finding each other. And it was Pollyanna who made the connection.",
+            "zh": "最后——这真的超级解气——彭德顿先生收留了吉米。镇上最孤独的男人收养了最孤独的男孩。波丽安娜不能去跟他住，但她给他找到了一个和他一样需要被需要的人。两个破碎的人找到了彼此。而牵线的人是波丽安娜。",
+            "es": "Al final — y esto es tan satisfactorio — el señor Pendleton acoge a Jimmy. El hombre más solitario del pueblo adopta al niño más solitario. Pollyanna no pudo ir a vivir con él, pero le encontró a alguien que lo necesitaba tanto como él necesitaba a alguien. Dos personas rotas que se encuentran. Y fue Pollyanna quien hizo la conexión."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "Aunt Polly's Secret",
+        "zh": "波莉姨妈的秘密",
+        "es": "El secreto de la tía Polly"
+      },
+      "coverImage": "/classic/pollyanna/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pollyanna/art/ch6-s1.webp",
+          "text": {
+            "en": "Something's been brewing with Aunt Polly this whole time, and you don't even notice it at first. She keeps asking Pollyanna about Mr. Pendleton. Casually. Too casually. Like — did he say anything? Did he ask about anyone? There's this whole undercurrent that Pollyanna is completely oblivious to.",
+            "zh": "波莉姨妈这边一直在酝酿着什么，你一开始根本没注意到。她一直在问波丽安娜关于彭德顿先生的事。随口问的。太随口了。比如——他说什么了吗？他问起谁了吗？有一种暗流涌动，而波丽安娜完全没察觉到。",
+            "es": "Algo ha estado pasando con la tía Polly todo este tiempo, y al principio ni lo notas. Sigue preguntándole a Pollyanna sobre el señor Pendleton. Como quien no quiere la cosa. Demasiado casual. Tipo — ¿dijo algo? ¿preguntó por alguien? Hay toda una corriente subterránea de la que Pollyanna no se da cuenta."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pollyanna/art/ch6-s2.webp",
+          "text": {
+            "en": "Because here's the bomb: Aunt Polly was in love with John Pendleton too. Or maybe she still is. When Pollyanna's mother chose the missionary, it wasn't just Pendleton who lost — Polly lost too. She lost her sister to a man she couldn't compete with, and she lost the man she loved to her own sister.",
+            "zh": "因为这是个炸弹：波莉姨妈也爱过约翰·彭德顿。或者说她现在还爱着。当波丽安娜的妈妈选择了传教士，失去的不只是彭德顿——波莉也失去了。她把姐妹输给了一个她无法竞争的男人，又把她爱的人输给了自己的姐妹。",
+            "es": "Porque acá viene la bomba: la tía Polly también estuvo enamorada de John Pendleton. O tal vez todavía lo está. Cuando la mamá de Pollyanna eligió al misionero, no solo Pendleton perdió — Polly también perdió. Perdió a su hermana por un hombre con quien no podía competir, y perdió al hombre que amaba por su propia hermana."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pollyanna/art/ch6-s3.webp",
+          "text": {
+            "en": "This explains EVERYTHING. Why Aunt Polly is so cold. Why she put Pollyanna in the attic. Why she flinches at hugs. This woman has been carrying decades of hurt — jealousy, rejection, grief — and she turned it all inward. She became hard because being soft nearly destroyed her.",
+            "zh": "这解释了一切。为什么波莉姨妈那么冷淡。为什么她把波丽安娜放在阁楼。为什么她躲避拥抱。这个女人承载了几十年的伤痛——嫉妒、被拒绝、悲伤——她把这一切都转向了内心。她变得坚硬，因为柔软差点毁了她。",
+            "es": "Esto lo explica TODO. Por qué la tía Polly es tan fría. Por qué puso a Pollyanna en la buhardilla. Por qué se encoge ante los abrazos. Esta mujer ha cargado décadas de dolor — celos, rechazo, duelo — y lo convirtió todo en dureza. Se volvió dura porque ser suave casi la destruyó."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pollyanna/art/ch6-s4.webp",
+          "text": {
+            "en": "When Pollyanna innocently tells her that Mr. Pendleton wanted to adopt her, Aunt Polly's face does this thing — just for a second — where all the armor drops. You can see the hurt girl underneath. Then she snaps back and says something sharp. But you SAW it. And you realize Aunt Polly isn't a villain. She's a tragedy.",
+            "zh": "当波丽安娜天真地告诉她彭德顿先生想收养她时，波莉姨妈的表情有一个瞬间——就那么一秒——所有的盔甲都掉了。你能看到里面那个受伤的女孩。然后她立刻恢复常态，说了句刻薄的话。但你看到了。你意识到波莉姨妈不是反派。她是一场悲剧。",
+            "es": "Cuando Pollyanna le cuenta inocentemente que el señor Pendleton quería adoptarla, la cara de la tía Polly hace algo — solo por un segundo — donde toda la armadura cae. Puedes ver a la chica herida debajo. Luego se recompone y dice algo cortante. Pero lo VISTE. Y te das cuenta de que la tía Polly no es la villana. Es una tragedia."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pollyanna/art/ch6-s5.webp",
+          "text": {
+            "en": "But here's the thing — Pollyanna is thawing her. Day by day, hug attempt by hug attempt. Aunt Polly starts making little changes she'd never admit to. She moves Pollyanna to a nicer room. She buys her a proper dress. She doesn't say \"I love you\" but she shows it in these tiny, almost invisible ways.",
+            "zh": "但重点是——波丽安娜在融化她。一天一天地，一次一次地试着抱她。波莉姨妈开始做一些她永远不会承认的小改变。她把波丽安娜搬到了更好的房间。给她买了像样的衣服。她不说“我爱你”，但她用这些微小的、几乎看不见的方式在表达。",
+            "es": "Pero lo importante es que Pollyanna la está derritiendo. Día a día, intento de abrazo tras intento de abrazo. La tía Polly empieza a hacer pequeños cambios que jamás admitiría. Mueve a Pollyanna a un cuarto más bonito. Le compra un vestido como se debe. No dice \"te quiero\" pero lo demuestra de formas pequeñísimas, casi invisibles."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/pollyanna/art/ch6-s6.webp",
+          "text": {
+            "en": "And Pollyanna — beautiful, clueless Pollyanna — just keeps loving her aunt without any idea about the complicated history. She doesn't know about Pendleton, about her mother, about any of it. She just sees a lonely woman who needs someone to be glad at her. And honestly? Maybe that's exactly the right way to see it.",
+            "zh": "而波丽安娜——美好的、什么都不知道的波丽安娜——就是一直爱着姨妈，完全不知道那些复杂的往事。她不知道彭德顿的事，不知道妈妈的事，什么都不知道。她只看到一个孤独的女人需要有人对她微笑。说实话？也许这才是最正确的看法。",
+            "es": "Y Pollyanna — hermosa e inocente Pollyanna — sigue queriendo a su tía sin tener idea de la historia complicada. No sabe lo de Pendleton, lo de su madre, nada. Solo ve a una mujer solitaria que necesita que alguien esté contento con ella. ¿Y sabes qué? Tal vez esa es exactamente la forma correcta de verlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Accident",
+        "zh": "那场意外",
+        "es": "El accidente"
+      },
+      "coverImage": "/classic/pollyanna/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pollyanna/art/ch7-s1.webp",
+          "text": {
+            "en": "I need to warn you about this chapter because I was NOT okay. Pollyanna is crossing the street and a car hits her. Just like that. One second she's running around being her sunshine self, the next she's lying in the road. The doctors come and the diagnosis is devastating — she may never walk again.",
+            "zh": "这一章我要提前警告你，因为我看完完全不行了。波丽安娜过马路的时候被车撞了。就那么突然。前一秒她还在到处跑到处笑，下一秒就躺在路上了。医生来了，诊断结果是毁灭性的——她可能再也走不了路了。",
+            "es": "Tengo que advertirte sobre este capítulo porque yo NO estaba bien. Pollyanna está cruzando la calle y un auto la atropella. Así de simple. Un segundo está corriendo siendo su yo radiante, al siguiente está tirada en la calle. Llegan los doctores y el diagnóstico es devastador — puede que nunca vuelva a caminar."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pollyanna/art/ch7-s2.webp",
+          "text": {
+            "en": "And then comes the moment that absolutely destroyed me. Pollyanna, lying in bed, tries to play the Glad Game. She TRIES. And she can't. She says \"I can't play it. I can't think of anything to be glad about. Not about having my legs.\" The girl who could find gladness in crutches-instead-of-a-doll can't find gladness in this.",
+            "zh": "然后到了那个彻底击垮我的时刻。波丽安娜躺在床上，试着玩快乐游戏。她试了。她做不到。她说：“我玩不了。我想不出有什么可以高兴的。关于我的腿这件事没有。”那个能在收到拐杖时为自己不需要拐杖而高兴的女孩，在这件事上找不到任何高兴的理由。",
+            "es": "Y entonces llega el momento que me destruyó por completo. Pollyanna, acostada en la cama, intenta jugar el Juego de la Alegría. Lo INTENTA. Y no puede. Dice: \"No puedo jugarlo. No puedo pensar en nada por lo cual estar contenta. No sobre mis piernas.\" La niña que encontró alegría en recibir muletas en vez de una muñeca no puede encontrar alegría en esto."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pollyanna/art/ch7-s3.webp",
+          "text": {
+            "en": "THIS is what makes the book real. If Pollyanna had just smiled through this too, it would have been fake. But Porter lets her break. She lets the most optimistic character in literature hit a wall she can't climb. Because some pain is just too big for games. And that makes everything she did BEFORE this moment matter a thousand times more.",
+            "zh": "这才是这本书真实的地方。如果波丽安娜在这种情况下也能笑着面对，那就是假的了。但波特让她崩溃了。她让文学作品中最乐观的角色撞上了一堵翻不过去的墙。因为有些痛苦大到任何游戏都无法承受。而这让她在这一刻之前做的一切变得重要了一千倍。",
+            "es": "ESTO es lo que hace que el libro sea real. Si Pollyanna hubiera sonreído ante esto también, habría sido falso. Pero Porter la deja quebrarse. Deja que el personaje más optimista de la literatura choque contra una pared que no puede escalar. Porque hay dolores demasiado grandes para los juegos. Y eso hace que todo lo que hizo ANTES de este momento importe mil veces más."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pollyanna/art/ch7-s4.webp",
+          "text": {
+            "en": "Aunt Polly is WRECKED. All that armor she built? Gone. She sits by Pollyanna's bed and holds her hand and finally, FINALLY shows the love she's been hiding. She blames herself for every cold word, every strict rule, every hug she pulled away from. It took the worst possible thing happening to crack her open.",
+            "zh": "波莉姨妈彻底崩溃了。她建造的所有盔甲？没了。她坐在波丽安娜的床边握着她的手，终于，终于展示了她一直隐藏的爱。她为每一句冷漠的话、每一条严格的规矩、每一次躲开的拥抱而自责。需要最糟糕的事情发生才能把她打开。",
+            "es": "La tía Polly está DESTROZADA. ¿Toda esa armadura que construyó? Desapareció. Se sienta junto a la cama de Pollyanna, le toma la mano y finalmente, FINALMENTE muestra el amor que estaba escondiendo. Se culpa por cada palabra fría, cada regla estricta, cada abrazo del que se apartó. Se necesitó que pasara lo peor para que se abriera."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pollyanna/art/ch7-s5.webp",
+          "text": {
+            "en": "The doctor, Dr. Chilton, tells them the truth — he can't help Pollyanna. There might be a specialist who can, but he's not sure. And here's the thing about Dr. Chilton — he's been in love with Aunt Polly for years. Another secret. This whole town is full of people who locked their hearts up, and it took a paralyzed little girl to unlock them all.",
+            "zh": "奇尔顿医生告诉他们实话——他治不了波丽安娜。也许有个专家能治，但他不确定。关于奇尔顿医生还有一件事——他暗恋波莉姨妈很多年了。又一个秘密。整个小镇都是把心锁起来的人，而打开他们所有人心锁的是一个瘫痪的小女孩。",
+            "es": "El doctor, Dr. Chilton, les dice la verdad — no puede ayudar a Pollyanna. Tal vez hay un especialista que pueda, pero no está seguro. Y lo que pasa con el Dr. Chilton es que ha estado enamorado de la tía Polly por años. Otro secreto. Todo este pueblo está lleno de gente que encerró su corazón bajo llave, y se necesitó una niña paralizada para abrirlos a todos."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/pollyanna/art/ch7-s6.webp",
+          "text": {
+            "en": "Pollyanna lies in her bed, staring at the ceiling, and for the first time she feels what everyone else in this book felt before she arrived — hopelessness. She understands now why Mrs. Snow complained, why Mr. Pendleton hid, why Aunt Polly went cold. When the worst thing happens, being glad feels impossible. And the game feels like a cruel joke.",
+            "zh": "波丽安娜躺在床上，盯着天花板，第一次感受到了这本书里其他人在她到来之前的感觉——绝望。她现在理解了为什么斯诺太太总是抱怨，为什么彭德顿先生躲起来，为什么波莉姨妈变得冷漠。当最糟糕的事情发生时，快乐感觉是不可能的。而那个游戏感觉像一个残酷的玩笑。",
+            "es": "Pollyanna yace en su cama, mirando el techo, y por primera vez siente lo que todos los demás en este libro sentían antes de que ella llegara — desesperanza. Ahora entiende por qué la señora Snow se quejaba, por qué el señor Pendleton se escondía, por qué la tía Polly se volvió fría. Cuando pasa lo peor, estar contento se siente imposible. Y el juego se siente como una broma cruel."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "The Town That Loved Her Back",
+        "zh": "回爱她的小镇",
+        "es": "El pueblo que la amó de vuelta"
+      },
+      "coverImage": "/classic/pollyanna/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/pollyanna/art/ch8-s1.webp",
+          "text": {
+            "en": "And then? The whole town shows up. Not just a few people. EVERYONE. They come to the door, one after another, carrying food, flowers, messages. And every single person says the same thing — Pollyanna taught me the Glad Game, and I need her to know it changed my life.",
+            "zh": "然后呢？全镇的人都来了。不是几个人。是所有人。他们一个接一个地来到门前，带着食物、鲜花、留言。每一个人都说了同样的话——波丽安娜教了我快乐游戏，我需要她知道，这改变了我的人生。",
+            "es": "¿Y entonces? Todo el pueblo aparece. No solo unas pocas personas. TODOS. Vienen a la puerta, uno tras otro, con comida, flores, mensajes. Y cada persona dice lo mismo — Pollyanna me enseñó el Juego de la Alegría, y necesito que sepa que cambió mi vida."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/pollyanna/art/ch8-s2.webp",
+          "text": {
+            "en": "Mrs. Snow — the woman who hadn't left her bed in years — gets up and bakes something for Pollyanna. GETS UP. Mr. Pendleton, who hated everyone, organizes the whole neighborhood to help. The minister changes his sermons again, this time to rally the town. Every single person Pollyanna touched is now touching her back.",
+            "zh": "斯诺太太——那个好几年没下过床的女人——起来了，给波丽安娜烤了东西。起来了！彭德顿先生，那个讨厌所有人的人，组织了整个街区来帮忙。牧师又改了布道，这次是号召全镇行动。每一个被波丽安娜感动过的人现在都在回报她。",
+            "es": "La señora Snow — la mujer que no se levantaba de la cama en años — se levanta y hornea algo para Pollyanna. SE LEVANTA. El señor Pendleton, que odiaba a todos, organiza a todo el vecindario para ayudar. El pastor cambia sus sermones otra vez, esta vez para unir al pueblo. Cada persona que Pollyanna tocó ahora le devuelve el gesto."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/pollyanna/art/ch8-s3.webp",
+          "text": {
+            "en": "They send message after message to Pollyanna's room. Nancy reads them to her. And each one is basically: \"I'm playing the Glad Game now, and I need you to play it too.\" They're giving her game back to her. The thing her father created, that she gave to the world, is now coming home when she needs it most.",
+            "zh": "他们给波丽安娜的房间送去一条又一条留言。南希读给她听。每一条都基本上是：“我现在在玩快乐游戏，我需要你也一起玩。”他们在把她的游戏还给她。她父亲创造的、她送给世界的东西，在她最需要的时候回来了。",
+            "es": "Le envían mensaje tras mensaje al cuarto de Pollyanna. Nancy se los lee. Y cada uno básicamente dice: \"Ahora estoy jugando el Juego de la Alegría, y necesito que tú también lo juegues.\" Le están devolviendo su juego. Lo que su padre creó, lo que ella le dio al mundo, ahora vuelve a casa cuando más lo necesita."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/pollyanna/art/ch8-s4.webp",
+          "text": {
+            "en": "Aunt Polly finally swallows her pride and calls Dr. Chilton — the man she's been avoiding for years because of their complicated feelings. She asks him to find the specialist. And Dr. Chilton does. He finds the best doctor in the country. And Aunt Polly and Dr. Chilton finally stop pretending they don't care about each other.",
+            "zh": "波莉姨妈终于放下了自尊，找了奇尔顿医生——那个因为复杂感情而回避了多年的人。她请他找专家。奇尔顿医生真的找到了。他找到了全国最好的医生。而波莉姨妈和奇尔顿医生终于不再假装彼此不在乎了。",
+            "es": "La tía Polly finalmente se traga el orgullo y llama al Dr. Chilton — el hombre al que ha evitado por años por sus sentimientos complicados. Le pide que encuentre al especialista. Y el Dr. Chilton lo hace. Encuentra al mejor doctor del país. Y la tía Polly y el Dr. Chilton finalmente dejan de fingir que no les importa el otro."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/pollyanna/art/ch8-s5.webp",
+          "text": {
+            "en": "The specialist examines Pollyanna and says — she CAN be helped. It won't be quick and it won't be easy, but she will walk again. And when Pollyanna hears this, she whispers something so perfect it made me cry: \"I'm glad. I'm glad for EVERYTHING. Because if I'd never lost my legs, all these people would never have told me how much the Glad Game meant.\"",
+            "zh": "专家检查了波丽安娜，说——她可以治好。不会很快，也不会很容易，但她会重新走路的。当波丽安娜听到这个消息，她轻声说了一句让我哭出来的完美的话：“我很高兴。我为一切感到高兴。因为如果我没有失去双腿，所有这些人永远不会告诉我快乐游戏对他们意味着多少。”",
+            "es": "El especialista examina a Pollyanna y dice — SÍ se puede ayudar. No será rápido ni fácil, pero volverá a caminar. Y cuando Pollyanna escucha esto, susurra algo tan perfecto que me hizo llorar: \"Estoy contenta. Estoy contenta por TODO. Porque si nunca hubiera perdido mis piernas, toda esta gente nunca me habría dicho cuánto significó el Juego de la Alegría.\""
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/pollyanna/art/ch8-s6.webp",
+          "text": {
+            "en": "She played the game. She found the glad. In the absolute worst thing that ever happened to her, she found something to be grateful for. Not by pretending the pain doesn't exist, but by seeing what it revealed — that she matters, that she changed people, that love comes back.",
+            "zh": "她玩了游戏。她找到了快乐。在她生命中发生过的最糟糕的事情里，她找到了值得感恩的东西。不是假装痛苦不存在，而是看到了痛苦所揭示的——她很重要，她改变了人们，爱会回来的。",
+            "es": "Jugó el juego. Encontró la alegría. En lo absolutamente peor que le pasó en la vida, encontró algo por lo cual estar agradecida. No fingiendo que el dolor no existe, sino viendo lo que reveló — que ella importa, que cambió a la gente, que el amor vuelve."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/pollyanna/art/ch8-s7.webp",
+          "text": {
+            "en": "This book is from 1913, and honestly? We need it more now than ever. Not the fake positivity you see on social media. The real kind — the kind that looks at crutches instead of a doll and says \"I'm glad I don't need them.\" The kind that costs something. The kind a little girl learned from her dying father and gave to an entire town. And the town gave it back.",
+            "zh": "这本书是1913年写的，说实话？我们现在比任何时候都更需要它。不是社交媒体上那种假积极。是真正的那种——看着拐杖而不是洋娃娃说“我很高兴我用不着它们”的那种。是需要付出代价的那种。是一个小女孩从临终的父亲那里学到、然后送给整个小镇的那种。而小镇把它还给了她。",
+            "es": "Este libro es de 1913, ¿y sabes qué? Lo necesitamos más ahora que nunca. No la positividad falsa que ves en redes sociales. La de verdad — la que mira muletas en vez de una muñeca y dice \"me alegro de no necesitarlas.\" La que cuesta algo. La que una niña aprendió de su padre moribundo y le dio a todo un pueblo. Y el pueblo se la devolvió."
+          }
+        }
+      ]
+    }
+  ]
+}

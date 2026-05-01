@@ -1,0 +1,75 @@
+{
+  "slug": "frankenstein",
+  "title": {
+    "en": "Frankenstein",
+    "zh": "弗兰肯斯坦",
+    "es": "Frankenstein"
+  },
+  "author": "Mary Shelley",
+  "coverImage": "/classic/frankenstein/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Creation",
+        "zh": "创造",
+        "es": "La creación"
+      },
+      "coverImage": "/classic/frankenstein/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/frankenstein/art/ch1-s1.webp",
+          "text": {
+            "en": "Victor Frankenstein is a university student OBSESSED with creating life. He stitches together a creature from dead bodies and brings it to life. The moment it opens its eyes, Victor is HORRIFIED and runs away. He created a living being and his first act was abandonment. That’s the real horror.",
+            "zh": "维克多·弗兰肯斯坦是一个痴迷于创造生命的大学生。他用尸体缝合出一个生物并赋予它生命。它睡开眼的那一刻，维克多吓坏了然后跑了。他创造了一个生命，第一件事就是抛弃。这才是真正的恐怖。",
+            "es": "Victor Frankenstein es un estudiante universitario OBSESIONADO con crear vida. Cose una criatura con cuerpos muertos y le da vida. El momento en que abre los ojos, Victor está HORRORIZADO y huye. Creó un ser vivo y su primer acto fue el abandono. Ese es el verdadero horror."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/frankenstein/art/ch1-s2.webp",
+          "text": {
+            "en": "The creature is intelligent, sensitive, and desperately lonely. He teaches himself to read. He watches a family from hiding and learns about love. When he finally approaches humans, they beat him and chase him away. He says: ‘I am alone and miserable. Only someone as ugly as I am could love me.’ YOUR HEART BREAKS.",
+            "zh": "这个生物聪明、敏感，而且绝望地孤独。他自学了读书。他藏起来观察一个家庭，学会了爱。当他终于接近人类时，他们打他赶他走。他说：我孤独又悲惨。只有和我一样丑的人才能爱我。你的心会碎。",
+            "es": "La criatura es inteligente, sensible y desesperadamente solitaria. Se enseña a leer solo. Observa a una familia escondido y aprende sobre el amor. Cuando finalmente se acerca a humanos, lo golpean y lo persiguen. Dice: ‘Estoy solo y miserable. Solo alguien tan feo como yo podría amarme.’ SE TE ROMPE EL CORAZÓN."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Monster or Man",
+        "zh": "怪物还是人",
+        "es": "Monstruo u hombre"
+      },
+      "coverImage": "/classic/frankenstein/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/frankenstein/art/ch2-s1.webp",
+          "text": {
+            "en": "The creature asks Victor for ONE thing: a companion. Someone like him. Victor starts making one, then destroys it. The creature’s rage becomes murder. Victor’s friends and family die one by one. But who started this cycle? The creature who kills, or the creator who abandoned?",
+            "zh": "生物只向维克多要了一样东西：一个伴侣。一个像他一样的人。维克多开始制作了又销毁了。生物的愤怒变成了谋杀。维克多的朋友和家人一个接一个死。但谁开始了这个循环？是杀人的生物，还是抛弃它的创造者？",
+            "es": "La criatura le pide a Victor UNA cosa: una compañera. Alguien como él. Victor empieza a hacer una, luego la destruye. La rabia de la criatura se convierte en asesinato. Los amigos y familia de Victor mueren uno a uno. ¿Pero quién empezó este ciclo? ¿La criatura que mata, o el creador que abandonó?"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/frankenstein/art/ch2-s2.webp",
+          "text": {
+            "en": "Mary Shelley was EIGHTEEN when she wrote this. Eighteen. She created the first science fiction novel, the first horror novel, and the most devastating metaphor for parental abandonment ever written. And she did it on a dare during a rainy weekend. If that doesn’t inspire you, nothing will.",
+            "zh": "玛丽·雪莱写这本书的时候才十八岁。十八岁。她创造了第一部科幻小说、第一部恐怖小说，以及有史以来关于父母抛弃最毁灭性的比喻。而且她是在一个下雨的周末被人挑战才写的。如果这都不能激励你，什么都不能了。",
+            "es": "Mary Shelley tenía DIECIOCHO años cuando escribió esto. Dieciocho. Creó la primera novela de ciencia ficción, la primera de horror, y la metáfora más devastadora sobre el abandono parental. Y lo hizo por un reto durante un fin de semana lluvioso. Si eso no te inspira, nada lo hará."
+          }
+        }
+      ]
+    }
+  ]
+}

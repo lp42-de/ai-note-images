@@ -1,0 +1,46 @@
+{
+  "slug": "the-tempest",
+  "title": {
+    "en": "The Tempest",
+    "zh": "暴风雨",
+    "es": "La tempestad"
+  },
+  "author": "William Shakespeare",
+  "coverImage": "/classic/the-tempest/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Storm",
+        "zh": "风暴",
+        "es": "La tormenta"
+      },
+      "coverImage": "/classic/the-tempest/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-tempest/art/ch1-s1.webp",
+          "text": {
+            "en": "Prospero was Duke of Milan until his brother Antonio stole his title and set him adrift at sea with his baby daughter Miranda. Now he lives on a magic island with spirits and a monster called Caliban. He’s had 12 years to plan his revenge. And tonight, he summons a tempest.",
+            "zh": "普罗斯佩罗曾是米兰公爵，直到弟弟安东尼奘了他的头衔，把他和婴儿女儿米兰达放逐到海上。现在他住在一座魔法岛上，有精灵和一个叫卡利班的怪物。他用了12年策划复仇。今晚，他召唤了一场暴风雨。",
+            "es": "Próspero fue Duque de Milán hasta que su hermano Antonio le robó el título y lo abandonó en el mar con su bebé Miranda. Ahora vive en una isla mágica con espíritus y un monstruo llamado Calibán. Ha tenido 12 años para planear su venganza. Y esta noche, invoca una tempestad."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-tempest/art/ch1-s2.webp",
+          "text": {
+            "en": "But here’s the twist: when Prospero has his enemies at his mercy, he FORGIVES them. He breaks his magic staff. He frees the spirit Ariel. He chooses to be human again. ‘The rarer action is in virtue than in vengeance.’ This was Shakespeare’s last play. His goodbye. And he chose to end with mercy.",
+            "zh": "但转折来了：当敌人在他掌控之中时，他选择了宽恕。他折断了魔法杖。释放了精灵爱丽尔。选择重新做人。这是莎士比亚的最后一部剧。他的告别。他选择以慈悲结束。",
+            "es": "Pero aquí está el giro: cuando Próspero tiene a sus enemigos a su merced, los PERDONA. Rompe su bastón mágico. Libera al espíritu Ariel. Elige ser humano de nuevo. Esta fue la última obra de Shakespeare. Su despedida. Y eligió terminar con misericordia."
+          }
+        }
+      ]
+    }
+  ]
+}

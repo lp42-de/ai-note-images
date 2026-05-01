@@ -1,0 +1,251 @@
+{
+  "slug": "economic-origins-of-war",
+  "title": {
+    "en": "The Economic Origins of War",
+    "zh": "战争的经济起源"
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "The Economic Origins of War",
+        "zh": "战争的经济起源"
+      },
+      "subheading": {
+        "en": "Why nations truly mobilize for conflict",
+        "zh": "国家真正动员备战的底层逻辑"
+      },
+      "bridge": {
+        "en": "Ideology is the marketing. Economics is the business model.",
+        "zh": "意识形态是宣发包装，经济诉求才是商业模式。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-01-01-title.webp"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The Illusion of Ideology",
+        "zh": "意识形态的幻象"
+      },
+      "quote": {
+        "en": "Scratch the surface of religious zeal or nationalism, and you find severe economic pressure.",
+        "zh": "剥开宗教狂热与民族主义的外衣，底色几乎总是严峻的经济危机。"
+      },
+      "body": {
+        "en": "War is astronomically expensive and destructive. Rational actors rarely engage in it unless the perceived return on investment is existential or massively profitable. Populations are frequently mobilized through appeals to nationalism or religion. Yet the underlying drivers are universally material.\n\nDuring periods of acute distress, leaders direct public anger toward external enemies. The soldiers fighting may genuinely believe in a noble cause. But the societal tensions that make the public willing to fight are rooted in material realities: control of land, control of trade, and access to food.",
+        "zh": "战争极其昂贵且极具破坏力。理性的决策者极少发动战争，除非预期的回报关乎生死存亡或能带来惊人利润。民众往往受民族主义或宗教感召而动员。然而，其深层驱动力无一例外是物质利益。\n\n在严重的经济困境中，领导者常将公众的愤怒引向外部敌人。前线士兵或许真诚地相信自己为崇高事业而战。但促使公众愿意卷入战火的社会张力，却根植于现实的物质基础：土地控制权、贸易主导权以及粮食的分配。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-02-02-myth.webp"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The French Revolution",
+        "zh": "法国大革命"
+      },
+      "quote": {
+        "en": "The sans-culottes were mobilized by starvation, not just philosophy.",
+        "zh": "动员无套裤汉的不仅是哲学启蒙，更是饥饿。"
+      },
+      "body": {
+        "en": "The French Revolution is often remembered as a triumph of Enlightenment ideals. In reality, it was directly triggered by a severe national financial crisis. The French state was functionally bankrupt, exacerbated by bad harvests that caused bread prices to skyrocket.\n\nThis economic despair successfully mobilized the peasants and urban poor to overthrow the monarchy. The ensuing revolutionary fervor and fear of foreign intervention allowed France to implement mass conscription. Ideals shaped the republic, but hunger fueled the revolution.",
+        "zh": "法国大革命常被视为启蒙思想的胜利。现实中，其直接导火索是一场严重的国家财政危机。法国政府当时已事实性破产，连续的农业歉收更令面包价格飙升。\n\n这种经济上的绝望成功动员了农民和城市贫民推翻君主制。随之而来的革命狂热和对外国干涉的恐惧，使得法国得以实行全民征兵。理想塑造了共和国，但饥饿才是革命的燃料。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-03-03-french.webp"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Great Depression & World War II",
+        "zh": "大萧条与二战"
+      },
+      "quote": {
+        "en": "Hyperinflation and mass unemployment created the desperation needed for radical ideologies.",
+        "zh": "恶性通胀与大规模失业，为极端意识形态创造了所需的绝望土壤。"
+      },
+      "body": {
+        "en": "The Great Depression devastated global economies, acting as a direct catalyst for the deadliest conflict in human history. In Germany, hyperinflation in the 1920s followed by the Depression destroyed the middle class and created mass unemployment.\n\nThis extreme economic crisis made the public desperate. The Nazi party mobilized the German public by promising economic recovery and seizing resources in the East. Concurrently, the Japanese Empire's expansion was driven by an acute need to secure raw materials to survive economic embargoes.",
+        "zh": "大萧条摧毁了全球经济，成为人类历史上最致命冲突的直接催化剂。在德国，1920年代的恶性通胀及随后的大萧条摧毁了中产阶级，造成了大规模失业。\n\n这种极端的经济危机令公众陷入绝望。纳粹党通过承诺经济复苏和夺取东方资源来动员德国民众。与此同时，日本帝国的扩张也是出于获取原材料、突破经济封锁的迫切需求。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-04-04-wwii.webp"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Hundred Years' War",
+        "zh": "百年战争"
+      },
+      "quote": {
+        "en": "A state-sponsored profit-making enterprise driven by trade monopolies.",
+        "zh": "一场由贸易垄断驱动、国家背书的逐利企业行为。"
+      },
+      "body": {
+        "en": "Shakespeare dramatized Henry V's war with France as a noble quest to reclaim a dynastic birthright. In truth, the war was a massive profit-making enterprise driven by trade monopolies and land acquisition.\n\nThe English economy was dependent on exporting wool to Flanders, which was under French pressure. England also sought to secure Gascony to control the lucrative wine trade. For the English nobility, war meant plunder and ransoming, offering a lucrative return on military investment.",
+        "zh": "莎士比亚将亨利五世对法战争戏剧化为重夺王权的正义之战。事实上，这场战争是一场由贸易垄断和土地兼并驱动的庞大逐利行动。\n\n当时英国经济高度依赖向佛兰德斯出口羊毛，而该地区正面临法国的政治压力。英国还试图控制加斯科涅以垄断利润丰厚的葡萄酒贸易。对英国贵族而言，战争意味着掠夺和巨额赎金，为军事投资提供了极高的回报率。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-05-05-hundred.webp"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The Crusades",
+        "zh": "十字军东征"
+      },
+      "quote": {
+        "en": "Landless nobility and merchant greed wrapped in theological justification.",
+        "zh": "神学外衣下，是失地贵族与商人贪婪的狂欢。"
+      },
+      "body": {
+        "en": "While the Pope called for the First Crusade in 1095 for theological reasons, the massive mobilization was driven by economic pressures. European inheritance laws left thousands of younger, heavily armed aristocratic sons landless. The Crusades offered a chance to conquer new estates in the Levant.\n\nSimultaneously, peasant famines pushed the starving masses to seek a promised land. Italian city-states funded the expeditions not for religion, but to break the Byzantine and Islamic monopolies on the lucrative Silk Road trade routes.",
+        "zh": "尽管教皇在1095年出于神学原因号召第一次十字军东征，但这场大动员的实际推手是经济压力。欧洲的继承法导致成千上万全副武装的年轻贵族子弟失去土地。东征为他们提供了在黎凡特夺取新领地的机会。\n\n与此同时，饥荒迫使忍饥挨饿的底层农民去寻找应许之地。意大利城邦资助这些远征，并非出于虔诚，而是为了打破拜占庭和伊斯兰势力对利润丰厚的丝绸之路贸易的垄断。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-06-06-crusades.webp"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Viking Invasions",
+        "zh": "维京入侵"
+      },
+      "quote": {
+        "en": "Ecological pressure and land scarcity drove the Norsemen westward.",
+        "zh": "生态压力与土地稀缺，迫使北方人向西远航。"
+      },
+      "body": {
+        "en": "The myth of the Viking Age features bloodthirsty pagans raiding for the glory of Odin. The reality was driven by acute ecological and economic pressures in Scandinavia. A population boom combined with a cooling climate made it impossible to feed everyone on limited arable land.\n\nInheritance laws created a demographic of disenfranchised, armed men with no economic prospects. When eastern silver trade routes dried up, they looked to the unguarded wealth of England. Initial raids for plunder quickly evolved into wars of conquest to secure fertile farmland.",
+        "zh": "关于维京时代的传统神话，充斥着为奥丁荣耀而战的嗜血异教徒。现实却是，斯堪的纳维亚半岛严峻的生态和经济压力催生了这一切。人口激增加上气候变冷，使得有限的耕地无法养活所有人。\n\n继承法造就了一大批失去土地、没有经济前途却掌握武装的年轻人。当东方的白银贸易路线干涸时，他们将目光投向了财富缺乏保护的英格兰。最初的掠夺很快演变为以夺取肥沃农田为目标的征服战争。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-07-07-viking.webp"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Rome vs. Carthage",
+        "zh": "罗马与迦太基"
+      },
+      "quote": {
+        "en": "An epic clash of civilizations that was fundamentally a maritime trade war.",
+        "zh": "文明碰撞的史诗，底色是一场残酷的海上贸易战。"
+      },
+      "body": {
+        "en": "The Punic Wars are framed as a clash of ancient superpowers. At its core, this was a pure trade war. Carthage controlled the Mediterranean maritime trade networks and the wealth of Sicily.\n\nThe rising Roman Republic needed to break the Carthaginian monopoly to fund its expanding state and secure the grain supply needed to feed the growing city of Rome. The conflict was a brutal calculation over who would control the economic engine of the ancient Mediterranean.",
+        "zh": "布匿战争常被描绘为古代超级大国间的霸权之争。但在其核心，这是一场纯粹的贸易战。迦太基当时控制着地中海的海上贸易网络和西西里岛的财富。\n\n崛起中的罗马共和国需要打破迦太基的垄断，以获取扩张国家版图所需的资金，并保障能够养活日益增长的罗马城人口的粮食供应。这场冲突是一场残酷的计算：谁能控制古代地中海的经济引擎。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-08-08-rome.webp"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The Fall of the Han Dynasty",
+        "zh": "汉朝的覆灭"
+      },
+      "quote": {
+        "en": "A textbook economic crisis triggered a scramble for agricultural monopolies.",
+        "zh": "一场教科书式的经济危机，引发了对农业垄断权的争夺。"
+      },
+      "body": {
+        "en": "The Romance of the Three Kingdoms tells of loyal warlords rising against a tyrant. The historical reality was a textbook economic crisis. Wealthy elites had monopolized arable land, avoiding taxes and forcing millions of peasants into starvation, sparking massive uprisings.\n\nWhen the capital fell, hyperinflation destroyed the currency system. The subsequent wars among warlords were not fought for abstract loyalty. They were brutal scrambles to secure the agricultural heartland and capture taxable populations. Whoever controlled the grain controlled the empire.",
+        "zh": "《三国演义》讲述了忠诚的军阀起兵讨伐暴君的故事。而历史的真相是一场教科书式的经济危机。权贵阶层垄断了耕地，逃避赋税，迫使数以百万计的农民面临饥饿，最终引发了大规模起义。\n\n首都沦陷后，恶性通胀摧毁了货币体系。随后军阀间的混战并非为了抽象的忠诚。这是一场残酷的生存竞争，旨在争夺农业核心地带并控制可征税的人口。谁控制了粮食，谁就控制了帝国。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-09-09-han.webp"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "The Mongol Invasions",
+        "zh": "蒙古西征"
+      },
+      "quote": {
+        "en": "Climate change on the steppe forced a nomadic economy to expand or starve.",
+        "zh": "大草原上的气候变迁，迫使游牧经济必须扩张，否则只有灭亡。"
+      },
+      "body": {
+        "en": "The Mongols did not conquer Asia out of a simple love of warfare. Paleoclimatology reveals a sudden drop in temperature in the Mongolian steppes in the late 12th century. This shortened the growing season for the grasses that fed their massive horse herds.\n\nFacing starvation and the collapse of their nomadic economy, Genghis Khan united the tribes and directed them outward. The objective was to extract resources from agricultural societies and seize absolute control of the lucrative Silk Road trade network.",
+        "zh": "蒙古人征服亚洲并非出于对战争的纯粹狂热。古气候学研究表明，12世纪末蒙古草原的气温骤降，缩短了牧草的生长期，而牧草正是他们庞大马群的命脉。\n\n面临饥荒和游牧经济崩溃的威胁，成吉思汗统一了各部落并将其力量引向外部。其核心目标是从农耕社会攫取资源，并夺取对利润丰厚的丝绸之路贸易网络的绝对控制权。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-10-10-mongol.webp"
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "heading": {
+        "en": "Nationalism as an Economic Wrapper",
+        "zh": "民族主义的经济内核"
+      },
+      "quote": {
+        "en": "Nationalism often arises as a psychological wrapper for economic anxiety.",
+        "zh": "民族主义往往是经济焦虑的心理投射。"
+      },
+      "body": {
+        "en": "Nationalism rarely arises in a vacuum. It often spikes when a specific ethnic or cultural group feels economically disenfranchised. Nineteenth-century nationalist uprisings were frequently driven by local populations tired of being taxed by distant imperial capitals.\n\nDuring the \"Scramble for Africa,\" European nations wrapped their conquests in the language of national prestige. In reality, their industrializing economies faced massive pressure to find new, cheap raw materials and captive markets for manufactured goods.",
+        "zh": "民族主义极少凭空出现。当特定族群或文化群体感到在经济上被边缘化时，民族主义情绪往往会高涨。19世纪的民族主义起义，常常是由厌倦了被遥远的帝国首都征税的当地民众所推动。\n\n在“瓜分非洲”的狂潮中，欧洲国家用民族尊严的语言包装其征服行为。实际上，这是因为他们正在工业化的经济体面临着寻找廉价原材料和工业品倾销市场的巨大压力。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-11-11-nationalism.webp"
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "heading": {
+        "en": "Existential Threats",
+        "zh": "生存威胁的本质"
+      },
+      "quote": {
+        "en": "What is truly threatened? Almost always, it is economic survival.",
+        "zh": "真正受到威胁的是什么？几乎总是经济上的生存权。"
+      },
+      "body": {
+        "en": "When a nation faces an \"existential threat,\" it is almost always their economic survival or access to critical resources that is at risk. Resource embargoes, such as those faced by Japan before World War II, can grind an economy to a halt, prompting military action framed as survival.\n\nIn the ancient world, to be conquered meant economic ruin—cities looted, lands confiscated, and populations enslaved. Even the Cold War was fundamentally an ideological clash over competing economic systems and access to global markets.",
+        "zh": "当一个国家面临“生存威胁”时，处于危险之中的几乎总是其经济命脉或关键资源的获取权。资源禁运（如二战前日本所面临的）能使经济停摆，从而引发被包装为“求生”的军事行动。\n\n在古代世界，被征服意味着经济彻底毁灭——城市被洗劫，土地被没收，人口被奴役。即使是冷战，本质上也是围绕着相互竞争的经济体系和全球市场准入的意识形态冲突。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-12-12-threats.webp"
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "heading": {
+        "en": "Pressure vs. Crisis",
+        "zh": "压力与危机"
+      },
+      "quote": {
+        "en": "You don't always need a sudden crash to start a war, but you need structural pressure.",
+        "zh": "发动战争不一定需要突发的崩盘，但离不开结构性的压力。"
+      },
+      "body": {
+        "en": "The distinction between a sudden crisis—like a stock market crash—and long-term pressure is crucial. While a sudden financial collapse can act as a rapid catalyst for war, long-term pressures are equally potent.\n\nPopulation growth outstripping food supply, ecological shifts, or the relentless need for new markets can slowly build the tension required for conflict. The people fighting may believe in the cause, but the societal readiness for war is forged by these underlying material realities.",
+        "zh": "突发危机（如股市崩盘）与长期压力之间的区别至关重要。虽然突发的金融崩溃可以成为战争的快速催化剂，但长期压力的破坏力同样惊人。\n\n人口增长超过粮食供应、生态环境变迁，或对新市场的无尽渴求，都在缓慢积累冲突所需的张力。参战者或许坚信他们为之奋斗的事业，但社会对战争的真正准备，却是由这些底层的物质现实所铸就的。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-13-13-crisis.webp"
+    },
+    {
+      "id": 14,
+      "type": "summary",
+      "heading": {
+        "en": "The Business of War",
+        "zh": "战争的商业本质"
+      },
+      "quote": {
+        "en": "Watch the bread prices, not the speeches. The flags follow the supply chain.",
+        "zh": "看粮食价格，不要听演讲。旗帜跟随供应链。"
+      },
+      "body": {
+        "en": "Historical analysis reveals a consistent pattern: underneath the banners of religion, nationalism, and ideological purity lies the cold calculus of resource acquisition and economic survival.\n\nRecognizing the economic origins of war does not diminish the human cost, but it clarifies the true motives behind state violence. To understand why nations mobilize, one must always look at the material pressures driving the decision.\n\nThe practical implication: geopolitical risk is fundamentally a risk about scarcity. When populations face acute food insecurity, commodity embargoes, or the collapse of trade routes, war becomes rational—not because leaders are evil, but because the alternative is starvation or economic collapse. Watch for rising commodity prices, harvest failures, trade-route disruptions, and population pressure on scarce arable land. These are the early signals. The ideology and nationalism come after—they are the justification, not the cause.",
+        "zh": "历史分析揭示了一个永恒的规律：在宗教、民族主义和纯粹意识形态的旗帜下，隐藏着对资源掠夺和经济生存的冷酷计算。\n\n承认战争的经济起源并不能减轻其带来的人类苦难，但它澄清了国家暴力背后的真实动机。要理解国家为何动员备战，必须始终审视驱动决策的物质压力。\n\n实际应用：地缘政治风险本质上是关于稀缺性的风险。当民众面临严重的粮食不安全、商品禁运或贸易路线崩溃时，战争就变得理性「——」不是因为领导人邪恶，而是因为替代方案是饥荒或经济崩溃。留意商品价格上涨、农业歉收、贸易路线中断和人口对稀有耕地的压力。这些是早期信号。意识形态和民族主义出现之后「——」它们是合理化，而非根源。"
+      },
+      "image": "/opinion/img/economic-origins-of-war-14-14-summary.webp"
+    }
+  ]
+}

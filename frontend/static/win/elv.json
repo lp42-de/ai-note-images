@@ -1,0 +1,425 @@
+{
+  "slug": "elv",
+  "title": {
+    "en": "Elevance Health (ELV) \u2014 Buffett Score: 4.9/10"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Elevance Health (ELV)"
+      },
+      "subheading": {
+        "en": "A Buffett Scorecard Analysis"
+      },
+      "stats": [
+        {
+          "value": "4.9/10",
+          "label": {
+            "en": "Composite Score"
+          }
+        },
+        {
+          "value": "C",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "$310",
+          "label": {
+            "en": "Current Price"
+          }
+        },
+        {
+          "value": "$305",
+          "label": {
+            "en": "Fair Value"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "What Elevance Does \u2014 ELI25"
+      },
+      "body": {
+        "en": "Elevance Health is a government-dependent managed care company that collects premiums and capitation from employers, Medicare, and states \u2014 then hopes the spread between premiums and actual medical costs covers administrative overhead. It operates three main segments: Commercial (employer plans), Government (Medicare Advantage + Medicaid in crisis), and Carelon (growing integrated health services attempting to replicate UnitedHealth/Optum's vertical model). The core structural problem: ELV has no pricing power over its largest cost input (medical costs) and faces margin compression when actuarial assumptions prove wrong \u2014 which they have for three consecutive years (2024-2025)."
+      },
+      "metrics": [
+        {
+          "value": "$197.6B",
+          "label": {
+            "en": "FY2025 Total Revenue"
+          }
+        },
+        {
+          "value": "140M",
+          "label": {
+            "en": "Shares Outstanding"
+          }
+        },
+        {
+          "value": "43%",
+          "label": {
+            "en": "Membership from Medicaid (in crisis)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "chart",
+      "heading": {
+        "en": "Three Segments \u2014 One Crisis"
+      },
+      "body": {
+        "en": "Commercial represents stable, mature profitability (14-16% underwriting margin) but is shrinking as employers shift to self-insurance. Government \u2014 Medicaid and Medicare Advantage combined \u2014 is the crisis: Medicaid is guiding -1.75% operating margin in 2026 (projected $875M-$1.05B in segment losses) after members fled the unprofitable book and adverse selection worsened the remaining cohort. Carelon is the only growth driver (29-33% CAGR, $2.9B operating gain) but has not yet closed the integration loop with the insurance book \u2014 three years of expansion produced zero measured MLR improvement.\n\n| Segment | FY2025 Revenue | Op. Margin | Stage |\n|---------|--------|------------|-------|\n| Commercial | $72-76B | 14-16% | Stable, mature |\n| Government (MA+Medicaid) | $98-104B | -1.75% (2026 guide) | **Active crisis** |\n| Carelon (Integrated Services) | $28.3B | 10-11% | High-growth, unproven |\n| **Total** | **$197.6B** | **3.4% net** | **Transitioning** |"
+      },
+      "metrics": [
+        {
+          "value": "90.2%",
+          "label": {
+            "en": "Medical Loss Ratio (2025)"
+          }
+        },
+        {
+          "value": "87.0%",
+          "label": {
+            "en": "MLR in 2023"
+          }
+        },
+        {
+          "value": "29-33%",
+          "label": {
+            "en": "Carelon Revenue CAGR"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "chart",
+      "heading": {
+        "en": "Financial Rules Screen \u2014 7/12 Passed"
+      },
+      "body": {
+        "en": "Elevance passes 7 of Buffett's 12 financial rules, matching the rate of both Coca-Cola (8/12) and Apple (7/12). However, four of the five failures reflect structural health insurance economics (43% gross margin vs. 40% threshold, 11.4% SG&A/GP vs. 30% threshold, 3.4% net margin vs. 20% threshold). The concerning fifth failure is the deteriorating balance sheet: D/E of 1.82x driven by a $6-7B debt increase in FY2024 alone, and FCF/NI of only 0.56x (real owner earnings ~$1.8B, not the $3.2B reported net income).\n\n| Rule | Threshold | ELV | Result |\n|------|-----------|-----|--------|\n| Cash > Debt | Cash > Debt | $34.7B vs $31.2B | PASS |\n| D/E < 0.80 | Ratio < 0.80 | 1.82x | FAIL |\n| Retained Earnings Growth | Positive YoY | +5.4% | PASS |\n| Gross Margin > 40% | > 40% | 15.9% | FAIL |\n| SG&A/GP < 30% | < 30% | 73.9% | FAIL |\n| **Passes** | | 7/12 | **C+ Grade** |"
+      },
+      "metrics": [
+        {
+          "value": "7/12",
+          "label": {
+            "en": "Rules Passed"
+          }
+        },
+        {
+          "value": "1.82x",
+          "label": {
+            "en": "Adjusted D/E"
+          }
+        },
+        {
+          "value": "15.9%",
+          "label": {
+            "en": "Gross Margin"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Moat Analysis \u2014 5.2/10 (Narrow & Regulatory-Driven)"
+      },
+      "body": {
+        "en": "Elevance's moat is real but narrow, anchored in two sources: switching costs (6/10 \u2014 employer contracts and member relationships have friction) and regulatory barriers (7/10 \u2014 state insurance licensing, capital requirements, and 14-state BCBS network license are genuine). The company scores only 3/10 on brand power, 3/10 on network effects, and critically, 2/10 on cost advantage. While MLR expanded from 87% to 90.5%, competitors like UnitedHealth navigated the same Medicaid environment with less damage, proving ELV has no structural cost advantage. The moat-widening bet \u2014 Carelon's vertical integration like Optum \u2014 remains theoretical after three years of expansion with zero measurable MLR benefit. The moat is narrowing, not widening."
+      },
+      "metrics": [
+        {
+          "value": "5.2/10",
+          "label": {
+            "en": "Composite Moat"
+          }
+        },
+        {
+          "value": "7/10",
+          "label": {
+            "en": "Regulatory Barriers"
+          }
+        },
+        {
+          "value": "2/10",
+          "label": {
+            "en": "Cost Advantage"
+          }
+        },
+        {
+          "value": "Narrowing",
+          "label": {
+            "en": "Trend"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Management \u2014 5.0/10 (Credible But Broken Guidance)"
+      },
+      "body": {
+        "en": "CEO Gail Boudreaux is experienced (8.5 years in role, former UnitedHealthcare leader) and made the strategically correct decision to aggressively buy back stock at depressed 2026 prices. However, the guidance track record is disqualifying: FY2024 guided $37.20 EPS, delivered ~$33 (-11%); FY2025 guided $34.85, delivered ~$30.29 (-13%). Two consecutive >10% misses under foreseeable conditions (Medicaid redetermination, cost trend acceleration) reflect systematic actuarial optimism bias, not bad luck. Insider ownership is minimal at 0.1% of market cap. Most concerning: Carelon president Peter Haytaian departed May 2026 at the critical execution juncture, with CFO Mark Kaye absorbing Carelon P&L as a side responsibility while managing $30.8B debt. Buffett would not be comfortable handing this management team more capital."
+      },
+      "metrics": [
+        {
+          "value": "5.0/10",
+          "label": {
+            "en": "Management Score"
+          }
+        },
+        {
+          "value": "-13%",
+          "label": {
+            "en": "FY2025 EPS Miss"
+          }
+        },
+        {
+          "value": "0.1%",
+          "label": {
+            "en": "Insider Ownership"
+          }
+        },
+        {
+          "value": "-1.75%",
+          "label": {
+            "en": "Medicaid Op. Margin (2026 guide)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "chart",
+      "heading": {
+        "en": "Historical Consistency \u2014 6.8/10 (But In Crisis)"
+      },
+      "body": {
+        "en": "The 2015-2024 consistency record is impressive: 10 consecutive years of revenue growth (9.6% CAGR), 9 of 10 years of adjusted EPS growth (14% CAGR), and $2.05 of market cap created per $1 of retained earnings. Then 2025 broke the thesis. Adjusted EPS fell 32% in a single year as MLR exceeded 90%. Free cash flow halved from peak and now runs 0.56x net income \u2014 reported earnings no longer validated by the cash register. This is not an accounting distortion; it reflects the core Buffett thesis risk on health insurance: pricing power over medical cost inflation is transient, not structural. When costs outrun premiums, there is no moat buffer. The 2024-2025 period is that scenario playing out in real time.\n\n| Period | Revenue | EPS | FCF | Market Cap Impact |\n|--------|---------|-----|-----|-------------------|\n| 2015-2024 (9 yrs) | 9.6% CAGR | 14.0% CAGR | Volatile | $2.05 per $1 retained |\n| 2024-2025 (1 yr) | +2.9% | -32% | -56% | **Value destruction** |"
+      },
+      "metrics": [
+        {
+          "value": "6.8/10",
+          "label": {
+            "en": "Consistency Score"
+          }
+        },
+        {
+          "value": "14% CAGR",
+          "label": {
+            "en": "EPS 2015-2024"
+          }
+        },
+        {
+          "value": "-32%",
+          "label": {
+            "en": "EPS 2025"
+          }
+        },
+        {
+          "value": "0.56x",
+          "label": {
+            "en": "FCF/NI Ratio"
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Valuation \u2014 2/10 Margin of Safety (ZERO DISCOUNT)"
+      },
+      "body": {
+        "en": "Fair value consensus across five methods: approximately $305/share. Current price: $310. Margin of safety: **ZERO**. This is the critical failure. Buffett requires a minimum 25-30% discount to intrinsic value before buying. ELV offers none. The DCF base case ($372) assumes $3.8B owner earnings; real owner earnings are ~$1.8B given FCF/NI of 0.56x, collapsing fair value to $215-240. Normalized P/E of 14-15x on realistic 2026 EPS of $22-26 yields $308-390 depending on assumptions. Price-to-tangible-book of 2.55x prices in a perfect ROE recovery from current 7.6% (crisis) to normalized 16-18%. The valuation is not cheap. It is full, pricing in a recovery that the data does not support, with zero downside protection if guidance misses repeat."
+      },
+      "metrics": [
+        {
+          "value": "$305",
+          "label": {
+            "en": "Consensus Fair Value"
+          }
+        },
+        {
+          "value": "$310",
+          "label": {
+            "en": "Current Price"
+          }
+        },
+        {
+          "value": "2/10",
+          "label": {
+            "en": "Margin of Safety Score"
+          }
+        },
+        {
+          "value": "$185",
+          "label": {
+            "en": "Buffett Entry Price"
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Risk Profile \u2014 3.3/10 (HIGH RISK)"
+      },
+      "body": {
+        "en": "Four existential risks compound into a high-risk thesis. **Permanent capital loss:** If MLR hits 92% (already touched 93.5% in Q4 2025), operating income disappears. With $30.8B debt and FCF halved, the company cannot service obligations while sustaining dividends and buybacks. Not bankruptcy, but permanent earnings impairment. **Moat erosion:** UnitedHealth/Optum is 10 years ahead on vertical integration with 90,000+ owned physicians. Carelon cannot replicate without a decade of capital. **Management execution:** Carelon lost its dedicated leadership at the critical juncture; CFO absorbing dual role introduces governance risk. **Valuation cliff:** A 50% decline to $150-160 would reflect a third consecutive guidance miss and MLR deterioration \u2014 entirely plausible given the track record. Bear case fair value is $180-220."
+      },
+      "metrics": [
+        {
+          "value": "3.3/10",
+          "label": {
+            "en": "Risk Score"
+          }
+        },
+        {
+          "value": "93.5%",
+          "label": {
+            "en": "MLR High (Q4 2025)"
+          }
+        },
+        {
+          "value": "-1.75%",
+          "label": {
+            "en": "Medicaid Op. Margin"
+          }
+        },
+        {
+          "value": "$180-220",
+          "label": {
+            "en": "Bear Case Fair Value"
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "Final Verdict \u2014 Grade: C (PASS, Do Not Buy)"
+      },
+      "body": {
+        "en": "**Buffett Score: 4.92/10 = C Grade = PASS**\n\nThis is a pass, not an avoid. Elevance is a real business with a real moat and a genuine history of compounding (2015-2024). But Buffett does not buy real businesses at fair value with broken near-term earnings and a 35-45% downside scenario. He buys wonderful businesses at fair prices.\n\nELV at $310 fails on four fronts:\n1. **Valuation:** Fair value ~$305, zero margin of safety\n2. **Earnings crisis:** MLR deteriorating, -32% EPS in 2025\n3. **Management credibility:** Two >10% guidance misses; leadership gap at Carelon\n4. **Moat trajectory:** Carelon hypothesis unproven; competitive position narrowing\n\n**The entry price is $185** (35-40% discount to fair value), contingent on three confirmations: (1) two quarters of MLR \u2264 89.5% in results, (2) Carelon under dedicated leadership, (3) owner earnings recovering toward $2.5B+.\n\nAt $310, every dollar of valuation prices in a full recovery with zero compensation for execution failure. That is not a Buffett setup."
+      },
+      "metrics": [
+        {
+          "value": "4.9/10",
+          "label": {
+            "en": "Composite Score"
+          }
+        },
+        {
+          "value": "C",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "$310",
+          "label": {
+            "en": "Current Price (Pass)"
+          }
+        },
+        {
+          "value": "$185",
+          "label": {
+            "en": "Buy Price (Buffett Entry)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "heading": {
+        "en": "The Buffett Sentence \u2014 What Is This Business?"
+      },
+      "body": {
+        "en": "\"Elevance Health is a government-dependent managed care company that collects premiums and capitation from employers and states, then hopes the spread between premiums received and actual medical costs covers its administrative overhead \u2014 a model with no pricing power over its largest cost input, no intrinsic brand loyalty, and a margin that disappears entirely when actuarial assumptions prove wrong.\"\n\nThis sentence captures the core structural limitation: ELV is a price-taker in its two largest government segments (Medicaid and Medicare Advantage), and its competitive position depends on actuarial accuracy and state/federal rate-setting outcomes, not durable brand loyalty or switching costs that Buffett's framework requires for a 10/10 score. When costs outrun pricing power, there is no moat left."
+      },
+      "metrics": [
+        {
+          "value": "Price-taker",
+          "label": {
+            "en": "Position in Medicaid/MA"
+          }
+        },
+        {
+          "value": "No pricing power",
+          "label": {
+            "en": "Over medical costs"
+          }
+        },
+        {
+          "value": "Structural risk",
+          "label": {
+            "en": "When costs accelerate"
+          }
+        },
+        {
+          "value": "Narrow moat",
+          "label": {
+            "en": "At 5.2/10"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "summary",
+      "heading": {
+        "en": "Scorecard Summary \u2014 All Dimensions"
+      },
+      "body": {
+        "en": "Elevance Health benchmarks against Coca-Cola (8/12 rules, 8.5/10 score) and Apple (7/12 rules, 8.2/10 score) across five scoring dimensions.\n\nFinancial Rules: 5.8/10 \u2014 7 of 12 rules passed; structural margins incompatible with Buffett framework\nMoat: 5.2/10 \u2014 Real but narrow; regulatory-driven, not brand-driven; cost advantage absent\nManagement: 5.0/10 \u2014 Credible CEO, but systematic actuarial optimism bias and guidance misses\nConsistency: 6.8/10 \u2014 Strong through 2024; earnings crisis in 2025 broke the compounding thesis\nValuation/Safety: 2.0/10 \u2014 **Zero margin of safety; stock at fair value with 35-45% downside risk**\n\nWeighted Composite: 4.92/10 = Grade C = PASS\n\nVERDICT: Do not buy at $310. This is a fairly valued business with broken near-term earnings and execution risk. Buffett requires 25-30% margin of safety. Entry price: $185 (contingent on MLR stabilization confirmation)."
+      },
+      "metrics": [
+        {
+          "value": "4.9/10",
+          "label": {
+            "en": "Composite Buffett Score"
+          }
+        },
+        {
+          "value": "C",
+          "label": {
+            "en": "Grade"
+          }
+        },
+        {
+          "value": "PASS",
+          "label": {
+            "en": "Investment Decision"
+          }
+        },
+        {
+          "value": "$185",
+          "label": {
+            "en": "Buffett Entry Price"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "slug": "gcp-vs-aws",
+  "title": { "en": "The Cloud Symmetry Map" },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": { "en": "The Cloud Symmetry Map" },
+      "subheading": { "en": "GCP vs AWS — An Engineering Comparison" },
+      "bridge": { "en": "Every GCP concept has an AWS parallel. This deck maps them all, with a deep focus on data engineering and ML/AI." },
+      "image": "/prep/img/gcp-vs-aws-01-title.webp",
+      "stats": [
+        { "value": "100+", "label": { "en": "Service Pairs Mapped" }, "color": "#1B4F72" },
+        { "value": "7", "label": { "en": "Domain Categories" }, "color": "#1B4F72" },
+        { "value": "31%", "label": { "en": "AWS Market Share" }, "color": "#FF9900" },
+        { "value": "12%", "label": { "en": "GCP Market Share" }, "color": "#4285F4" }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": { "en": "The Philosophical Divide" },
+      "subheading": { "en": "GCP thinks in projects and resources. AWS thinks in accounts and identities." },
+      "quote": { "en": "GCP IAM is easier to reason about for a small team. AWS IAM is more powerful but you need a PhD to audit it -- policies can be on the identity, the resource, the OU SCP, the permission boundary, and the session policy." },
+      "attribution": { "en": "Security Architect, AWS re:Invent community session, 2024" },
+      "bridge": { "en": "Two clouds, two mental models, each optimized for different organizational shapes." },
+      "image": "/prep/img/gcp-vs-aws-02-philosophy.webp",
+      "body": { "en": "The deepest difference between GCP and AWS is not which services they offer but how they organize the world. GCP uses a project-based hierarchy: Organization, Folders, Projects, Resources. Creating a project takes seconds via an API call. IAM policies live on resources and inherit downward. The model is resource-centric -- you look at a BigQuery dataset and see who has access.\n\nAWS uses an account-based hierarchy: Organization, OUs, Accounts. Creating an account is heavier -- minutes to hours via Control Tower. IAM policies live on identities and must be cross-referenced with resource-based policies, SCPs, permission boundaries, and session policies. The model is identity-centric -- you look at a role and see what it can do.\n\nGCP's global VPC means one network spans all regions with subnets in each. AWS VPCs are regional, requiring Transit Gateway peering for cross-region connectivity. GCP's global load balancer serves a single anycast IP worldwide. AWS requires Global Accelerator for the same pattern.\n\nGCP offers automatic sustained-use discounts of 20-30% with no commitment. AWS requires Reserved Instances or Savings Plans for comparable savings. GCP's billing model rewards consistent usage without contracts; AWS rewards long-term planning." }
+    },
+    {
+      "id": 3,
+      "type": "chart",
+      "heading": { "en": "The Core Infrastructure Map" },
+      "subheading": { "en": "Compute, containers, serverless, and networking equivalents" },
+      "image": "/prep/img/gcp-vs-aws-03-infra-map.webp",
+      "metrics": [
+        { "value": "Compute Engine", "label": { "en": "EC2 — VMs with custom machine types (GCP unique) vs 750+ fixed instance types (AWS)" } },
+        { "value": "GKE", "label": { "en": "EKS — GKE is the gold standard for managed Kubernetes; Autopilot removes node management entirely" } },
+        { "value": "Cloud Run", "label": { "en": "Lambda + Fargate — Serverless containers with GPU support (L4), 60-min timeout, scale-to-zero" } },
+        { "value": "Cloud Functions", "label": { "en": "Lambda — 2nd gen runs on Cloud Run; 60-min timeout and 1000 concurrent requests per instance" } },
+        { "value": "Global VPC", "label": { "en": "Regional VPC + Transit Gateway — GCP: one VPC spans all regions. AWS: one VPC per region, peered." } },
+        { "value": "Cloud IAM", "label": { "en": "AWS IAM — Resource-centric (GCP) vs identity-centric (AWS). Service Accounts vs IAM Roles." } }
+      ],
+      "body": { "en": "GCP's custom machine types let you pick exact vCPU and memory ratios -- useful for data workloads needing non-standard configurations like 4 vCPUs with 52 GB RAM. AWS compensates with a catalog of 750+ purpose-built instance types including Graviton (ARM), Inferentia, and Trainium.\n\nCloud Run stands out: GPU support (L4), 60-minute timeout, and container-based deployment make it viable for ML inference serving that Lambda cannot handle. On AWS, the equivalent requires ECS on EC2 with GPU instances, adding significant operational overhead.\n\nGKE Autopilot is widely regarded as the best managed Kubernetes offering available. One principal engineer reported moving 200 microservices from EKS to GKE Autopilot and reducing the platform team from six people to two." }
+    },
+    {
+      "id": 4,
+      "type": "chart",
+      "heading": { "en": "Storage and Data Warehousing" },
+      "subheading": { "en": "The foundation layer where GCP's gravitational pull begins" },
+      "image": "/prep/img/gcp-vs-aws-04-storage.webp",
+      "metrics": [
+        { "value": "GCS", "label": { "en": "S3 — Strong consistency from day one. Autoclass auto-tiers with no per-object fee. S3 has more granular tiers." } },
+        { "value": "BigQuery", "label": { "en": "Redshift — Serverless, $6.25/TB scanned (on-demand). No clusters, no tuning. The single strongest reason to choose GCP." } },
+        { "value": "BigQuery ML", "label": { "en": "Redshift ML — CREATE MODEL in SQL. Native (BQ) vs SageMaker-delegated (Redshift). BQ ML is far more mature." } },
+        { "value": "AlloyDB", "label": { "en": "Aurora PostgreSQL — Built-in columnar engine enables HTAP. Aurora has no equivalent for hybrid workloads." } },
+        { "value": "Cloud Spanner", "label": { "en": "Aurora Global — Globally consistent distributed ACID transactions. No AWS equivalent exists. 10x more expensive." } },
+        { "value": "Firestore", "label": { "en": "DynamoDB — Superior mobile offline sync (Firestore). Richer ecosystem and scale-to-zero pricing (DynamoDB)." } }
+      ],
+      "body": { "en": "BigQuery is the gravitational center of GCP's data story. A senior data engineer put it plainly: migrated from Redshift and cut costs 60% while eliminating all DBA work. The architecture is genuinely different -- separation of storage and compute with per-TB-scanned pricing means you pay nothing when you are not querying. Redshift Serverless approaches this but still has workgroups and namespaces to manage.\n\nAlloyDB's built-in columnar engine is a sleeper hit. It enables hybrid transactional and analytical processing in a single PostgreSQL-compatible database, eliminating the need for a separate warehouse for many workloads. Aurora has no columnar equivalent.\n\nCloud Spanner occupies a unique niche: globally distributed strong consistency with ACID transactions across continents. Nothing on AWS matches this capability, but at $650/month minimum for a single regional node, most workloads do not need it." }
+    },
+    {
+      "id": 5,
+      "type": "chart",
+      "heading": { "en": "ETL, ELT, and Batch Processing" },
+      "subheading": { "en": "Dataflow, Dataproc, and Glue: three philosophies of data transformation" },
+      "image": "/prep/img/gcp-vs-aws-05-etl.webp",
+      "metrics": [
+        { "value": "Dataflow", "label": { "en": "AWS Glue / Managed Flink — Apache Beam unified batch+stream. Steep learning curve but elegant model." } },
+        { "value": "Dataproc", "label": { "en": "EMR — Managed Spark/Hadoop. 90-second cluster startup vs EMR's 5-10 minutes. Enables ephemeral patterns." } },
+        { "value": "Data Fusion", "label": { "en": "Glue Studio — Visual drag-and-drop ETL. Data Fusion has always-on cost; Glue Studio charges only when jobs run." } },
+        { "value": "Dataprep", "label": { "en": "Glue DataBrew — Data wrangling for analysts. Dataprep has smarter AI suggestions; DataBrew has simpler pricing." } },
+        { "value": "Cloud Composer", "label": { "en": "MWAA / Step Functions — Both run managed Airflow at $300+/month. Step Functions is far cheaper for simple workflows." } }
+      ],
+      "body": { "en": "Dataflow runs Apache Beam, which provides true portability -- the same code runs on Dataflow, Spark, or Flink runners. The unified batch and stream model is elegant but the learning curve is real. PCollections, DoFns, windowing semantics -- it is a lot of abstraction for what might be a simple ETL.\n\nAWS Glue takes the pragmatic approach: visual editor, crawlers for automatic schema detection, built-in job bookmarks for incremental processing. It is not the best at anything but it is good enough at everything.\n\nDataproc's 90-second cluster startup is a genuine competitive advantage. Teams can spin up clusters per job and tear them down, keeping costs minimal. With EMR's 5-10 minute startup, that pattern is impractical, so teams run persistent clusters and pay for idle capacity.\n\nFor orchestration, Cloud Composer and MWAA are both managed Airflow at $300+/month minimum. Step Functions costs pennies for simple workflows but cannot match Airflow's rich DAG patterns for complex data pipelines." }
+    },
+    {
+      "id": 6,
+      "type": "chart",
+      "heading": { "en": "Streaming and Messaging" },
+      "subheading": { "en": "Pub/Sub is what Kinesis should have been" },
+      "image": "/prep/img/gcp-vs-aws-06-streaming.webp",
+      "metrics": [
+        { "value": "Pub/Sub", "label": { "en": "Kinesis / SNS+SQS / MSK — Truly serverless, no shard management, combines fan-out and queue semantics." } },
+        { "value": "Dataflow Streaming", "label": { "en": "Managed Flink (KDA) — Auto-tuning without intervention. Beam windowing vs Flink's richer streaming API." } },
+        { "value": "$40/TiB", "label": { "en": "Pub/Sub pricing per data volume vs Kinesis shard-hours + PUT units. Simpler to reason about." } },
+        { "value": "No shards", "label": { "en": "Pub/Sub auto-scales with no capacity planning. Kinesis requires shard management or On-Demand mode." } }
+      ],
+      "body": { "en": "One practitioner summed it up: We migrated from Kinesis to Pub/Sub and deleted 500 lines of shard management code. Pub/Sub is genuinely serverless with no capacity planning. It combines the fan-out capability of SNS with the durable queue semantics of SQS in a single service.\n\nKinesis Data Streams requires shard management -- you must provision shards, monitor their capacity, and reshard when throughput changes. Kinesis On-Demand mode reduces this burden but has throughput limits. Pub/Sub simply does not have this problem.\n\nFor Kafka-native workloads requiring log compaction, consumer groups, and exactly-once semantics, AWS's MSK (Managed Kafka) is the answer. GCP has no managed Kafka offering -- teams use Confluent Cloud instead.\n\nOn the stream processing side, Dataflow Streaming auto-tunes without intervention while Managed Flink requires KPU configuration. However, Flink has a richer streaming API with process functions, async I/O, and a CEP library that Beam's more abstract model does not expose." }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": { "en": "Data Governance and Catalogs" },
+      "subheading": { "en": "Dataplex aims for data mesh. Lake Formation aims for centralized security." },
+      "quote": { "en": "Lake Formation permissions are confusing. You have IAM policies AND Lake Formation grants AND S3 bucket policies. Three layers of security to debug." },
+      "attribution": { "en": "Practitioner, r/aws" },
+      "bridge": { "en": "For serious data governance, most teams end up using Collibra, Alation, or Atlan regardless of cloud." },
+      "image": "/prep/img/gcp-vs-aws-07-governance.webp",
+      "body": { "en": "Dataplex is GCP's ambitious play for data mesh governance across lakes, warehouses, and databases. It manages lakes with zones, offers built-in data quality rules, and includes lineage tracking. Lake Formation takes a narrower approach: a centralized permissions layer on top of S3 and the Glue Data Catalog, with mature column-level and row-level security.\n\nThe Glue Data Catalog is the one thing in AWS data that just works. It serves as a Hive metastore that every service understands -- Athena, EMR, Redshift Spectrum all read from it. GCP's Data Catalog provides richer search and structured tag templates but serves a smaller ecosystem.\n\nAWS is investing in DataZone as its higher-level governance product, which competes more directly with Dataplex. Both clouds are converging on similar capabilities but from different directions: GCP from data mesh, AWS from centralized lake security.\n\nFor most teams, the native catalogs handle metadata well but fall short on governance workflows. The practitioner consensus is that Collibra, Alation, or Atlan fills the gap regardless of which cloud you run." }
+    },
+    {
+      "id": 8,
+      "type": "title",
+      "heading": { "en": "ML & AI: The Deep Dive" },
+      "subheading": { "en": "Vertex AI vs SageMaker, Bedrock vs Model Garden, TPUs vs Trainium" },
+      "bridge": { "en": "The second half of the map -- where the clouds compete most aggressively for the next decade of compute." },
+      "image": "/prep/img/gcp-vs-aws-08-ml-divider.webp",
+      "stats": [
+        { "value": "Vertex AI", "label": { "en": "GCP ML Platform" }, "color": "#4285F4" },
+        { "value": "SageMaker", "label": { "en": "AWS ML Platform" }, "color": "#FF9900" },
+        { "value": "TPU v5e", "label": { "en": "GCP Custom Silicon" }, "color": "#4285F4" },
+        { "value": "Trainium2", "label": { "en": "AWS Custom Silicon" }, "color": "#FF9900" }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "chart",
+      "heading": { "en": "Vertex AI vs SageMaker" },
+      "subheading": { "en": "The full ML platform comparison: training, serving, pipelines, and MLOps" },
+      "image": "/prep/img/gcp-vs-aws-09-vertex-sagemaker.webp",
+      "metrics": [
+        { "value": "Training", "label": { "en": "Both offer custom containers with distributed training. Vertex integrates with TPUs; SageMaker has more built-in algorithms." } },
+        { "value": "Serving", "label": { "en": "Vertex: endpoints with traffic splitting. SageMaker: real-time, serverless, batch, and async inference modes." } },
+        { "value": "Pipelines", "label": { "en": "Vertex uses Kubeflow (portable but steeper curve). SageMaker Pipelines is native SDK (simpler but locked in)." } },
+        { "value": "Feature Store", "label": { "en": "Vertex V2 uses BigQuery as offline store natively. SageMaker uses S3 + Glue Catalog. BigQuery integration is powerful." } },
+        { "value": "AutoML", "label": { "en": "Vertex: vision, tabular, text, video. SageMaker Autopilot: tabular only but fully transparent (generated notebooks)." } },
+        { "value": "Notebooks", "label": { "en": "Vertex Workbench + Colab Enterprise vs SageMaker Studio. Studio is heavier but more integrated." } }
+      ],
+      "body": { "en": "SageMaker has more knobs and more footguns. Vertex AI is simpler to get started with, especially if your data is already in BigQuery. But SageMaker's ecosystem is deeper -- more built-in algorithms, better multi-model endpoints, and SageMaker Inference Recommender has no Vertex equivalent.\n\nThe pipeline story reveals the deepest philosophical difference. Vertex AI Pipelines runs Kubeflow under the hood, which means pipelines are portable across environments but the learning curve is steeper. SageMaker Pipelines uses a native SDK that is simpler and tighter integrated but locks you into AWS.\n\nFor AutoML, the split is clean: if you need tabular, SageMaker Autopilot generates full notebooks showing every candidate pipeline -- genuinely useful for learning and auditing. If you need vision, NLP, or video, Vertex AI AutoML wins by default because Autopilot simply does not do it.\n\nThe overall assessment: Vertex AI is simpler and more opinionated, good for teams under 10 ML engineers. SageMaker is better for large ML organizations that need every knob." }
+    },
+    {
+      "id": 10,
+      "type": "chart",
+      "heading": { "en": "Foundation Models and GenAI" },
+      "subheading": { "en": "Model Garden vs Bedrock: access, cost, and the model moat" },
+      "image": "/prep/img/gcp-vs-aws-10-genai.webp",
+      "metrics": [
+        { "value": "Gemini", "label": { "en": "GCP exclusive. 2M token context (1.5 Pro), native multimodal (text+image+video+audio). Flash is absurdly cheap." } },
+        { "value": "Bedrock", "label": { "en": "Unified API across Claude, Titan, Llama, Mistral, Cohere, AI21, Stability AI. Model-agnostic consumption." } },
+        { "value": "$0.075/1M", "label": { "en": "Gemini Flash input token price. Claude 3.5 Sonnet is $3/1M input -- 40x more expensive per token." } },
+        { "value": "Guardrails", "label": { "en": "Bedrock Guardrails is a real differentiator. Configurable content safety with no GCP equivalent at that level." } }
+      ],
+      "body": { "en": "If you want Gemini, you need GCP. If you want Claude, both work but Bedrock is simpler. If you want to run open-source models cheaply on your own GPUs, GCP Model Garden gives you more control.\n\nBedrock's single API across multiple providers is genuinely nice. On GCP you use the Gemini API for Gemini but a different flow for open models. Bedrock unifies the consumption experience. For organizations that want to swap models without changing code, Bedrock's abstraction layer is a clear advantage.\n\nGemini 1.5 Pro's 2-million-token context window is unmatched. For document-heavy workflows -- legal discovery, financial analysis, code understanding -- nothing else comes close. But Claude is generally regarded as better for coding and nuanced reasoning tasks.\n\nGemini Flash is the cost-efficiency story: at $0.075 per million input tokens, it is 40x cheaper than Claude 3.5 Sonnet for comparable quality on many tasks. For high-volume, cost-sensitive workloads, it is difficult to beat." }
+    },
+    {
+      "id": 11,
+      "type": "chart",
+      "heading": { "en": "AI Application Services" },
+      "subheading": { "en": "Vision, speech, NLP, documents, and agents -- the pre-built AI layer" },
+      "image": "/prep/img/gcp-vs-aws-11-ai-services.webp",
+      "metrics": [
+        { "value": "Vision AI", "label": { "en": "Rekognition — GCP: better OCR, especially non-Latin scripts. AWS: better face matching and celebrity recognition." } },
+        { "value": "Speech-to-Text", "label": { "en": "Transcribe — Chirp v2 is one universal model for 100+ languages. Transcribe has better medical transcription." } },
+        { "value": "Document AI", "label": { "en": "Textract — 60+ specialized parsers (GCP). Textract Queries lets you ask natural-language questions about docs." } },
+        { "value": "Dialogflow CX", "label": { "en": "Amazon Lex — CX has the most sophisticated visual flow builder. Lex integrates natively with Amazon Connect." } },
+        { "value": "Agent Builder", "label": { "en": "Bedrock Agents — Google Search grounding (GCP unique). Lambda integration for arbitrary actions (AWS strength)." } },
+        { "value": "Vertex AI Search", "label": { "en": "Kendra / KB — Kendra is expensive ($1K/mo min). Bedrock Knowledge Bases is cheapest for simple RAG." } }
+      ],
+      "body": { "en": "The pre-built AI services are largely comparable, with each cloud winning in specific niches. GCP's Vision API has significantly better OCR, especially for multi-language and non-Latin scripts. Rekognition's face matching and search capabilities are more powerful.\n\nGoogle's Chirp v2 speech model is a single universal model handling 100+ languages -- simpler and more modern than maintaining per-language models. Amazon Transcribe Medical is the better choice for healthcare-specific transcription with its HIPAA-eligible dedicated model.\n\nDocument AI offers 60+ pre-built specialized parsers for specific document types at lower prices than Textract's form parsing. But Textract's Queries feature -- where you simply ask \"what is the total?\" -- is incredibly convenient for ad-hoc extraction without training custom models.\n\nFor agents, GCP's Agent Builder has unique Google Search grounding for web-aware applications. Bedrock Agents leverages Lambda integration, meaning agents can do anything a Lambda function can do -- a more flexible action framework." }
+    },
+    {
+      "id": 12,
+      "type": "chart",
+      "heading": { "en": "Custom Silicon: TPUs vs Trainium" },
+      "subheading": { "en": "The hardware war that determines who wins on price-performance" },
+      "image": "/prep/img/gcp-vs-aws-12-silicon.webp",
+      "metrics": [
+        { "value": "TPU v5e", "label": { "en": "$1.20/chip/hr. Battle-tested since 2016. Google trains all its models on TPUs. Best with JAX framework." } },
+        { "value": "Trainium", "label": { "en": "$1.34/chip/hr. Newer (2022). Aggressive pricing. Neuron SDK improving but less mature ecosystem." } },
+        { "value": "Inferentia2", "label": { "en": "The cheapest way to serve LLMs at scale. $0.76/hr (inf2.xlarge). If your model compiles, savings are massive." } },
+        { "value": "H100 GPUs", "label": { "en": "GCP: ~$3.90/GPU/hr. AWS: ~$12.29/GPU/hr (p5). GCP is significantly cheaper for H100 instances." } }
+      ],
+      "body": { "en": "TPUs have been in production since 2016 and power every Google model. The JAX plus TPU combination is what Google uses internally and it shows -- the integration is seamless. For PyTorch users, XLA support works but adds friction. TPU Pods scale to thousands of chips interconnected via custom high-bandwidth interconnects.\n\nTrainium is AWS's answer, launched in 2022. It is priced aggressively to win market share and the Neuron SDK is improving rapidly. The catch: if your model hits an unsupported operation in the Neuron compiler, you are stuck debugging compiler issues rather than training models.\n\nInferentia2 is the inference story. At $0.76 per hour for an inf2.xlarge instance, it is genuinely the cheapest way to serve LLMs at scale -- if your model compiles cleanly with Neuron. That conditional does a lot of work.\n\nFor NVIDIA GPUs, GCP is significantly cheaper for H100 instances: roughly $3.90 per GPU per hour versus AWS's $12.29 on p5 instances. But availability often matters more than pricing -- reserved capacity is the only way to guarantee H100 access on either cloud." }
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "heading": { "en": "Monitoring, Logging, and Ops" },
+      "subheading": { "en": "GCP's 50 GB free logging tier and BigQuery export change the game for data teams" },
+      "quote": { "en": "We pipe all our Cloud Logging into BigQuery and run analytics on operational data alongside business data. Same SQL, same tool. On AWS we'd need CloudWatch Logs, Kinesis Firehose, S3, then Athena -- four services instead of one config." },
+      "attribution": { "en": "Data Engineer, dbt Community Slack, 2024" },
+      "bridge": { "en": "The observability stack follows the same pattern: GCP is simpler, AWS is more configurable." },
+      "image": "/prep/img/gcp-vs-aws-13-ops.webp",
+      "body": { "en": "Cloud Logging offers 50 GB per project per month free -- generous for small-to-mid data platforms. CloudWatch Logs has no free tier for ingestion. GCP's log router elegantly filters and routes logs to different sinks (BigQuery, GCS, Pub/Sub), a pattern more flexible than CloudWatch subscription filters.\n\nCloud Monitoring provides free GCP service metrics and free dashboards. CloudWatch charges $3 per dashboard after the first three and $0.30 per custom metric per month versus GCP's $0.10. Both offer managed Prometheus for teams standardizing on PromQL.\n\nGCP Error Reporting automatically detects and groups exceptions from Cloud Logging, showing error counts and stack traces. AWS has no single equivalent -- you would combine CloudWatch Logs Insights queries, X-Ray fault analysis, and possibly a third-party tool like Sentry.\n\nboto3 remains the best cloud SDK ever written -- nothing else comes close in documentation quality and community support. The gcloud CLI is better organized than the aws CLI but the ecosystem around AWS tooling is larger." }
+    },
+    {
+      "id": 14,
+      "type": "content",
+      "heading": { "en": "The Migration Question" },
+      "subheading": { "en": "Real stories from teams that switched -- and what they miss" },
+      "quote": { "en": "We migrated our data platform from Redshift + Glue + EMR to BigQuery + Dataflow + Dataproc. BigQuery alone was worth the migration -- 10x faster for ad-hoc analytics, zero cluster management, and 40% cheaper. The hardest part was re-training the team on GCP IAM." },
+      "attribution": { "en": "Head of Data Engineering, ad-tech company, Datanami, 2024" },
+      "bridge": { "en": "Multi-cloud is increasingly common: GCP for data, AWS for everything else." },
+      "image": "/prep/img/gcp-vs-aws-14-migration.webp",
+      "body": { "en": "The AWS-to-GCP migration story is almost always about BigQuery. Teams report 40-60% cost reductions and the elimination of all DBA work. The hardest part is consistently re-training engineers on GCP's different IAM and networking models -- it is different enough to confuse for the first month but not so different that it takes long to adapt.\n\nThe GCP-to-AWS migration story is almost always about compliance. One govtech CTO moved after a Series B because enterprise customers required FedRAMP and AWS GovCloud. GCP's Assured Workloads existed but compliance auditors had not certified it yet. The migration took nine months. The team misses BigQuery every day.\n\nThe pragmatic middle path is multi-cloud: GCP for data and ML, AWS for application infrastructure. One e-commerce company runs BigQuery plus Dataflow on GCP and everything else (ECS, RDS, Lambda) on AWS. They pay for cross-cloud data transfer and manage two sets of IAM, but BigQuery's advantage outweighs the overhead.\n\nThe hiring dimension is real: 80% of cloud engineers have AWS experience. A CTO of a 200-person company estimated an 18-month productivity recovery period for a full switch to GCP. The workforce gap is narrowing but remains significant." }
+    },
+    {
+      "id": 15,
+      "type": "chart",
+      "heading": { "en": "The Decision Matrix" },
+      "subheading": { "en": "When each cloud wins, by workload type" },
+      "image": "/prep/img/gcp-vs-aws-15-matrix.webp",
+      "cards": [
+        { "title": { "en": "GCP Wins" }, "body": { "en": "Ad-hoc analytics (BigQuery). Kubernetes at scale (GKE Autopilot). Streaming without capacity planning (Pub/Sub). Global OLTP (Spanner). HTAP workloads (AlloyDB). Large-scale training on JAX (TPUs). Cost-sensitive LLM inference (Gemini Flash). Small teams that value simplicity. Google Workspace organizations." } },
+        { "title": { "en": "AWS Wins" }, "body": { "en": "Broadest service catalog (200+ services). Enterprise compliance and governance (Control Tower, SCPs). Kafka-native streaming (MSK). Serverless architectures (Lambda ecosystem). General NoSQL (DynamoDB scale-to-zero). Managed caching (ElastiCache Serverless). Government and FedRAMP. Largest hiring pool and partner ecosystem." } },
+        { "title": { "en": "Tie or Context-Dependent" }, "body": { "en": "Managed Airflow (Composer vs MWAA). Batch ETL (Dataproc speed vs Glue simplicity). ML platform (Vertex simplicity vs SageMaker depth). Foundation model APIs (Gemini vs Claude). Vision and speech (each wins in different niches). Data governance (both are immature; third-party tools dominate)." } }
+      ],
+      "body": { "en": "The data engineering consensus is clear: GCP has the edge, primarily due to BigQuery. The entire GCP data stack -- BigQuery, Dataflow, Pub/Sub, Dataproc, Cloud Composer -- was designed to work together. The AWS equivalent -- Redshift, Glue, Kinesis/MSK, EMR, MWAA -- was built by different teams over different years and it shows in the integration seams.\n\nFor ML and AI, the picture is more nuanced. GCP wins on training cost-efficiency (TPUs) and simplicity (Vertex AI). AWS wins on platform maturity (SageMaker), model variety (Bedrock), and the broadest set of pre-built AI services. For traditional ML on tabular data, SageMaker is more mature. For deep learning and LLM work, GCP plus TPUs is a generation ahead in cost-efficiency." }
+    },
+    {
+      "id": 16,
+      "type": "summary",
+      "heading": { "en": "Net Assessment" },
+      "subheading": { "en": "Two clouds, one map, and the real question is not which is better" },
+      "image": "/prep/img/gcp-vs-aws-16-summary.webp",
+      "body": { "en": "The symmetry between GCP and AWS is near-total at the service level. For every GCP concept there is an AWS parallel, and vice versa. The differences that matter are not in what services exist but in how they are designed, how they integrate, and what organizational shape they assume.\n\nGCP is the data engineer's cloud. BigQuery is the single most compelling reason to choose it. The rest of the stack -- Pub/Sub, Dataflow, Dataproc, Vertex AI, TPUs -- follows naturally from that gravitational center. Teams that start with BigQuery rarely leave.\n\nAWS is the enterprise cloud. The broadest service catalog, the deepest compliance tooling, the largest workforce, and the most mature partner ecosystem. When the question is \"can we do X on this cloud,\" AWS almost always says yes first.\n\nThe real question for a data or ML team is not which cloud is better in the abstract. It is which cloud's defaults match your organizational shape: team size, compliance requirements, existing skills, and where your data already lives. For a 10-person data team building from scratch, GCP's simplicity and BigQuery are hard to beat. For a 500-person enterprise with existing AWS investments and FedRAMP requirements, switching clouds is rarely worth the disruption.\n\nThe fastest-growing pattern is pragmatic multi-cloud: GCP for data and ML, AWS for everything else. It is not elegant, but it captures the best of both worlds." }
+    }
+  ]
+}

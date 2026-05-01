@@ -1,0 +1,533 @@
+{
+  "slug": "the-jungle-book",
+  "title": { "en": "The Jungle Book", "zh": "丛林之书", "es": "El libro de la selva" },
+  "author": "Rudyard Kipling",
+  "coverImage": "/classic/the-jungle-book/cover.webp",
+  "languages": ["en", "zh", "es"],
+  "chapters": [
+    {
+      "id": 1,
+      "title": { "en": "Mowgli's Brothers", "zh": "莫格利的兄弟们", "es": "Los hermanos de Mowgli" },
+      "coverImage": "/classic/the-jungle-book/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-jungle-book/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so picture this: it's nighttime in the Indian jungle, and this tiny naked baby — like, a HUMAN baby — just crawls right up to a wolf den. And Mother Wolf looks down at this little thing and instead of, you know, doing what wolves do, she just... takes him in. Tucks him right between her own cubs like he belongs there.",
+            "zh": "好，你想象一下：印度丛林的夜晚，一个光溜溜的小婴儿——对，人类婴儿——直接爬到了狼穴门口。然后母狼低头看着这个小东西，没有做你想的那种事，而是……直接收了他。把他塞到自己的小狼崽中间，就好像他本来就属于那里。",
+            "es": "A ver, imagínate esto: es de noche en la selva de India, y un bebé humano — así, DESNUDO, un bebé real — se arrastra hasta la cueva de una loba. Y la Madre Loba mira a esta cosita y en vez de, bueno, hacer lo que hacen los lobos, simplemente... lo acoge. Lo acomoda entre sus propios cachorros como si siempre hubiera sido parte de la familia."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-jungle-book/art/ch1-s2.webp",
+          "text": {
+            "en": "But HERE'S the problem. Shere Khan — this massive, terrifying tiger — he's the one who drove the baby's parents away. And now he's outside the cave DEMANDING the wolves hand over the baby. He's like 'that's MY kill.' And Mother Wolf? She literally snarls in his face. A WOLF standing up to a TIGER. For a human baby she met five minutes ago.",
+            "zh": "但问题来了。谢尔汗——一只又大又可怕的老虎——就是他把这个婴儿的父母吓跑的。现在他蹲在洞口要求狼群把孩子交出来，说'那是我的猎物'。然后母狼呢？直接对着他的脸龇牙咆哮。一只狼，对抗一只老虎。为了一个她五分钟前才见到的人类婴儿。",
+            "es": "Pero AQUÍ viene el problema. Shere Khan — este tigre enorme, aterrador — es quien ahuyentó a los padres del bebé. Y ahora está afuera de la cueva EXIGIENDO que los lobos le entreguen al niño. Dice 'es MI presa.' ¿Y la Madre Loba? Le gruñe en la cara. Una LOBA enfrentándose a un TIGRE. Por un bebé humano que conoció hace cinco minutos."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-jungle-book/art/ch1-s3.webp",
+          "text": {
+            "en": "They name him Mowgli — it means 'little frog' because he's all smooth and wiggly and has no fur. Which is honestly kind of adorable? The wolf cubs just accept him immediately, like 'cool, new brother, he's weird but whatever.' And Mowgli grows up thinking he IS a wolf. He runs with the pack, he howls at the moon, he has absolutely no idea he's different.",
+            "zh": "他们给他起名莫格利——意思是'小青蛙'，因为他光溜溜的，扭来扭去，没有毛。说实话还挺可爱的？小狼崽们立刻就接受了他，态度就是'行，新兄弟，虽然长得怪怪的但无所谓'。然后莫格利就这么长大了，以为自己就是一只狼。他跟着狼群跑，对着月亮嚎叫，完全不知道自己跟别人不一样。",
+            "es": "Le ponen Mowgli — que significa 'ranita' porque es todo suavecito y se retuerce y no tiene pelo. Lo cual, honestamente, ¿es bastante tierno? Los cachorros lo aceptan de inmediato, tipo 'dale, nuevo hermano, es raro pero bueno.' Y Mowgli crece creyendo que ES un lobo. Corre con la manada, aúlla a la luna, no tiene absolutamente ni idea de que es diferente."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-jungle-book/art/ch1-s4.webp",
+          "text": {
+            "en": "But the wolf pack has rules. Every new cub has to be accepted at Council Rock, and Mowgli needs two sponsors who aren't his parents. That's when Baloo shows up — this big, sleepy bear who teaches all the wolf cubs the Law of the Jungle. He vouches for Mowgli. He's like 'I'll teach him, let him stay.' And then someone else steps forward...",
+            "zh": "但狼群有规矩。每只新幼崽都要在议事岩被接受，莫格利需要两个不是他父母的担保人。这时候巴鲁出场了——一只又大又懒的熊，专门教小狼崽丛林法则的。他为莫格利担保，说'我来教他，让他留下吧'。然后，又有人站了出来……",
+            "es": "Pero la manada tiene reglas. Cada cachorro nuevo tiene que ser aceptado en la Roca del Consejo, y Mowgli necesita dos padrinos que no sean sus padres. Ahí es cuando aparece Baloo — este oso grande y somnoliento que les enseña la Ley de la Selva a todos los cachorros. Él responde por Mowgli. Dice 'yo le enseño, déjenlo quedarse.' Y entonces alguien más da un paso al frente..."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-jungle-book/art/ch1-s5.webp",
+          "text": {
+            "en": "Bagheera. A black panther so beautiful and so deadly that the entire jungle respects him. He offers the pack a freshly killed bull — basically a bribe — and says 'the man-cub is mine to protect.' And the way Kipling writes it, you can tell Bagheera sees something in Mowgli. Something special. Something the jungle has never seen before.",
+            "zh": "巴希拉。一只黑豹，美丽到让人窒息，危险到让整个丛林都敬畏他。他给狼群献上一头刚杀的公牛——基本就是贿赂——然后说'这个人类幼崽由我来保护'。吉卜林写到这里的时候你能感觉到，巴希拉在莫格利身上看到了什么。某种特别的东西。丛林里从未见过的东西。",
+            "es": "Bagheera. Una pantera negra tan hermosa y tan letal que toda la selva lo respeta. Le ofrece a la manada un toro recién cazado — básicamente un soborno — y dice 'el cachorro humano es mío para proteger.' Y por cómo lo escribe Kipling, te das cuenta de que Bagheera ve algo en Mowgli. Algo especial. Algo que la selva jamás había visto."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-jungle-book/art/ch1-s6.webp",
+          "text": {
+            "en": "Here's the thing that gets me though — Shere Khan doesn't just go away. He lurks at the edges of the pack's territory, whispering to the younger wolves, turning them against Mowgli. 'Why do you let a MAN live among you?' And year after year, the tension builds. Because Shere Khan is patient. And he never, ever forgets.",
+            "zh": "但最让我在意的是——谢尔汗并没有就此离开。他潜伏在狼群领地边缘，对年轻的狼低声耳语，挑拨他们反对莫格利。'你们为什么让一个人类住在你们中间？'年复一年，紧张感越来越强。因为谢尔汗很有耐心。而且他永远、永远不会忘记。",
+            "es": "Pero lo que de verdad me impacta es que Shere Khan no se va. Se queda merodeando en los bordes del territorio, susurrándoles a los lobos jóvenes, poniéndolos en contra de Mowgli. '¿Por qué dejan que un HUMANO viva entre ustedes?' Y año tras año, la tensión crece. Porque Shere Khan es paciente. Y nunca, jamás olvida."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-jungle-book/art/ch1-s7.webp",
+          "text": {
+            "en": "And Mowgli? He's just a kid running wild through the trees, wrestling with his wolf brothers, sleeping in a pile of warm fur every night. He has no idea that his whole world is built on a promise that might break. That someday he'll have to choose between the only family he's ever known and something inside him he doesn't understand yet.",
+            "zh": "而莫格利呢？他就是一个在树林里疯跑的孩子，跟狼兄弟们摔跤打闹，每晚睡在一堆暖乎乎的毛皮中间。他完全不知道自己的整个世界建立在一个随时可能被打破的承诺上。不知道有一天他必须在他唯一认识的家人和内心某种他还不理解的东西之间做出选择。",
+            "es": "¿Y Mowgli? Es solo un niño corriendo salvaje entre los árboles, peleando con sus hermanos lobos, durmiendo cada noche en una pila de pelo calentito. No tiene ni idea de que todo su mundo está construido sobre una promesa que podría romperse. De que algún día tendrá que elegir entre la única familia que ha conocido y algo dentro de él que todavía no entiende."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": { "en": "The Law of the Jungle", "zh": "丛林法则", "es": "La Ley de la Selva" },
+      "coverImage": "/classic/the-jungle-book/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-jungle-book/art/ch2-s1.webp",
+          "text": {
+            "en": "So Baloo becomes Mowgli's teacher, right? And I need you to picture Baloo properly — he's not the goofy dancing bear from the Disney movie. He's this ancient, serious, kind-of-grumpy bear who has taught EVERY wolf cub in the pack for generations. He knows every rule, every plant, every secret word. And he does NOT go easy on Mowgli.",
+            "zh": "巴鲁成了莫格利的老师，对吧？我需要你好好想象一下巴鲁——他不是迪士尼电影里那个搞笑的跳舞熊。他是一只古老的、严肃的、有点暴躁的熊，几代以来教过狼群里的每一只幼崽。他知道每一条规矩、每一种植物、每一个暗号。而且他对莫格利一点都不手软。",
+            "es": "Entonces Baloo se convierte en el maestro de Mowgli, ¿no? Y necesito que te imagines a Baloo bien — no es el oso gracioso que baila en la película de Disney. Es un oso antiguo, serio, medio gruñón, que ha enseñado a CADA cachorro de la manada por generaciones. Se sabe cada regla, cada planta, cada palabra secreta. Y NO le tiene compasión a Mowgli."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-jungle-book/art/ch2-s2.webp",
+          "text": {
+            "en": "The Law of the Jungle isn't just 'don't eat each other' — it's this incredibly detailed system of rules about hunting rights, water truces, territory, when you can kill and when you absolutely cannot. And Mowgli has to memorize ALL of it. Different rules for different animals. Baloo literally smacks him when he gets it wrong. It's hardcore.",
+            "zh": "丛林法则不只是'别互相吃'——它是一套超级详细的规则体系，关于狩猎权利、饮水休战、领地划分、什么时候可以杀什么时候绝对不行。莫格利必须把这些全部背下来。不同的动物有不同的规矩。巴鲁答错了真的会拍他。相当硬核。",
+            "es": "La Ley de la Selva no es solo 'no se coman entre ustedes' — es un sistema increíblemente detallado de reglas sobre derechos de caza, treguas de agua, territorio, cuándo puedes matar y cuándo absolutamente no. Y Mowgli tiene que memorizar TODO. Reglas diferentes para animales diferentes. Baloo literalmente le da zarpazos cuando se equivoca. Es intenso."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-jungle-book/art/ch2-s3.webp",
+          "text": {
+            "en": "Bagheera watches the lessons and he's like 'Baloo, don't you think you're being too rough? He's just a little man-cub.' And Baloo gets genuinely offended. He's like 'NOTHING in the jungle is too small to be killed. These laws are the only thing standing between him and death. Would you rather he die because I was too gentle?'",
+            "zh": "巴希拉在旁边看着，忍不住说'巴鲁，你对他是不是太狠了？他只是个小人崽啊。'巴鲁真的生气了，说'丛林里没有什么东西小到不会被杀。这些法则是他和死亡之间唯一的屏障。你想让他因为我太温柔而送命吗？'",
+            "es": "Bagheera observa las lecciones y dice 'Baloo, ¿no crees que estás siendo muy duro? Es solo un cachorro humano.' Y Baloo se ofende de verdad. Le dice 'NADA en la selva es demasiado pequeño para ser cazado. Estas leyes son lo único que lo separa de la muerte. ¿Preferirías que muera porque fui demasiado suave?'"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-jungle-book/art/ch2-s4.webp",
+          "text": {
+            "en": "And here's what's so fascinating — Mowgli actually learns faster than any wolf cub ever has. Because he's human. His brain works differently. He can understand abstract concepts that wolves just can't grasp. Baloo starts to realize that this weird little hairless thing might actually be the best student he's ever had. And it kind of terrifies him.",
+            "zh": "最让人着迷的是——莫格利学得比任何小狼崽都快。因为他是人类。他的大脑运作方式不一样。他能理解狼根本无法领会的抽象概念。巴鲁开始意识到，这个奇怪的小光头可能是他教过的最好的学生。这让他有点害怕。",
+            "es": "Y lo fascinante es que Mowgli aprende más rápido que cualquier cachorro en la historia. Porque es humano. Su cerebro funciona diferente. Puede entender conceptos abstractos que los lobos simplemente no captan. Baloo empieza a darse cuenta de que esta cosita pelona y rara podría ser el mejor estudiante que ha tenido. Y eso, de alguna forma, lo aterra."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-jungle-book/art/ch2-s5.webp",
+          "text": {
+            "en": "The most important lesson? The Master Words. These are special phrases you say to different jungle peoples — snakes, birds, bees — that basically mean 'we are of one blood, you and I.' It's a jungle passport. Say the right words and even your enemies have to help you. Forget them and you're on your own. And Mowgli? He learns every single one.",
+            "zh": "最重要的课？丛林密语。这些是你对不同丛林族群——蛇、鸟、蜜蜂——说的特殊短语，意思基本就是'我们血脉相连，你和我'。相当于丛林通行证。说对了暗号，连你的敌人都必须帮你。忘了的话就只能靠自己。莫格利呢？他每一个都学会了。",
+            "es": "¿La lección más importante? Las Palabras Maestras. Son frases especiales que le dices a los diferentes pueblos de la selva — serpientes, aves, abejas — que básicamente significan 'somos de la misma sangre, tú y yo.' Es como un pasaporte de la selva. Di las palabras correctas y hasta tus enemigos tienen que ayudarte. Olvídalas y estás solo. ¿Y Mowgli? Se aprende cada una."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-jungle-book/art/ch2-s6.webp",
+          "text": {
+            "en": "But the thing that really hits different? Baloo starts to love this kid. Like genuinely, deeply love him. He'd never admit it — he's too old and grumpy for that — but you see it in how he always positions himself between Mowgli and danger. How his voice goes soft when Mowgli finally gets a lesson right. This ancient bear found something worth protecting.",
+            "zh": "但真正让人破防的是什么？巴鲁开始爱上了这个孩子。真真切切地、深深地爱着他。他永远不会承认——他太老太暴躁了——但你能看出来，他总是把自己挡在莫格利和危险之间。莫格利终于答对的时候他的声音会变得温柔。这只古老的熊找到了值得守护的东西。",
+            "es": "Pero lo que de verdad te llega al corazón es que Baloo empieza a querer a este niño. De verdad, profundamente. Nunca lo admitiría — es demasiado viejo y gruñón para eso — pero lo ves en cómo siempre se pone entre Mowgli y el peligro. Cómo su voz se suaviza cuando Mowgli por fin aprende una lección. Este oso anciano encontró algo que vale la pena proteger."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": { "en": "Bagheera's Price", "zh": "巴希拉的代价", "es": "El precio de Bagheera" },
+      "coverImage": "/classic/the-jungle-book/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-jungle-book/art/ch3-s1.webp",
+          "text": {
+            "en": "Can we talk about Bagheera for a second? Because his backstory is WILD. This sleek, powerful, feared-by-everyone panther? He wasn't born free. He was born in the King's palace, in a cage. A pet. He grew up behind iron bars, watching humans through the gaps, learning their ways. And one night, he broke the lock with his own paw and escaped into the jungle.",
+            "zh": "我们聊聊巴希拉好吗？因为他的身世太疯了。这只毛皮光亮、威风凛凛、所有人都怕的黑豹？他不是生来自由的。他出生在国王的宫殿里，在笼子里。一个宠物。他在铁栏杆后面长大，透过缝隙观察人类，学习他们的方式。然后有一天晚上，他用自己的爪子撬开了锁，逃进了丛林。",
+            "es": "¿Podemos hablar de Bagheera un momento? Porque su historia es INCREÍBLE. ¿Esta pantera elegante, poderosa, temida por todos? No nació libre. Nació en el palacio del Rey, en una jaula. Como mascota. Creció detrás de barrotes de hierro, observando a los humanos, aprendiendo sus costumbres. Y una noche, rompió la cerradura con su propia garra y escapó a la selva."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-jungle-book/art/ch3-s2.webp",
+          "text": {
+            "en": "So when Bagheera sees baby Mowgli at the wolf pack meeting, he GETS IT in a way no other animal can. He knows what it's like to be caught between the human world and the wild one. He knows the smell of iron bars and the taste of freedom. That's why he pays the price — a whole bull — to buy Mowgli's place in the pack. It's personal.",
+            "zh": "所以当巴希拉在狼群集会上看到小莫格利时，他的理解是其他动物做不到的。他知道被困在人类世界和野性世界之间是什么感觉。他记得铁栏杆的味道，也尝过自由的滋味。这就是为什么他愿意付出代价——一整头公牛——来换莫格利在狼群中的位置。这是出于个人原因。",
+            "es": "Entonces cuando Bagheera ve al bebé Mowgli en la reunión de la manada, lo ENTIENDE de una forma que ningún otro animal puede. Sabe lo que es estar atrapado entre el mundo humano y el salvaje. Conoce el olor del hierro y el sabor de la libertad. Por eso paga el precio — un toro entero — para comprar el lugar de Mowgli en la manada. Es personal."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-jungle-book/art/ch3-s3.webp",
+          "text": {
+            "en": "Bagheera becomes Mowgli's protector, but he's not warm about it. He's this intense, quiet presence who shows up in the shadows exactly when Mowgli needs him. He doesn't cuddle or praise — he teaches Mowgli to climb, to hunt, to move through the trees like liquid darkness. His love language is literally survival skills.",
+            "zh": "巴希拉成了莫格利的守护者，但他的方式不是温情脉脉的。他是那种沉默而强大的存在，总是在莫格利需要的时候从阴影中出现。他不会拥抱或表扬——他教莫格利爬树、捕猎、像液态的黑暗一样穿梭于树间。他的爱的语言就是：生存技能。",
+            "es": "Bagheera se convierte en el protector de Mowgli, pero no es cariñoso al respecto. Es esta presencia intensa y silenciosa que aparece entre las sombras exactamente cuando Mowgli lo necesita. No abraza ni elogia — le enseña a Mowgli a trepar, a cazar, a moverse entre los árboles como oscuridad líquida. Su lenguaje del amor es, literalmente, habilidades de supervivencia."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-jungle-book/art/ch3-s4.webp",
+          "text": {
+            "en": "There's this one scene where Mowgli is sleeping on a branch and Bagheera is lying on a lower branch, awake, watching. And Kipling writes it so you understand — Bagheera never fully sleeps when Mowgli is near. He's always listening for the crack of a twig, the rustle of a snake. This panther who trusts no one trusts himself to guard this one small human.",
+            "zh": "有一个场景，莫格利睡在一根树枝上，巴希拉卧在下面的一根树枝上，醒着，看着。吉卜林写得让你明白——莫格利在附近的时候，巴希拉从来不完全入睡。他始终在听，树枝断裂的声响，蛇滑行的窸窣。这只不信任任何人的黑豹，信任自己能守护这一个小小的人类。",
+            "es": "Hay una escena donde Mowgli duerme en una rama y Bagheera está acostado en una rama más baja, despierto, vigilando. Y Kipling lo escribe de forma que entiendes — Bagheera nunca duerme del todo cuando Mowgli está cerca. Siempre está escuchando el crujir de una ramita, el susurro de una serpiente. Esta pantera que no confía en nadie confía en sí mismo para cuidar a este pequeño humano."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-jungle-book/art/ch3-s5.webp",
+          "text": {
+            "en": "And Mowgli does this thing that drives Bagheera absolutely crazy — he looks him right in the eyes. In the jungle, staring into a predator's eyes is either a challenge or a death wish. But Mowgli does it because he's HUMAN. He doesn't know fear the way animals do. And every time their eyes meet, Bagheera flinches first. The deadliest panther in the jungle, flinching away from a child.",
+            "zh": "莫格利还有一个让巴希拉抓狂的习惯——他直直地盯着巴希拉的眼睛看。在丛林里，盯着猎食者的眼睛不是挑衅就是找死。但莫格利这么做是因为他是人类。他不像动物那样理解恐惧。而每次他们四目相对，先移开视线的都是巴希拉。丛林里最致命的黑豹，在一个孩子面前先低了头。",
+            "es": "Y Mowgli hace algo que vuelve loco a Bagheera — lo mira directamente a los ojos. En la selva, mirar fijamente a un depredador es un desafío o un deseo de muerte. Pero Mowgli lo hace porque es HUMANO. No conoce el miedo como los animales. Y cada vez que sus miradas se cruzan, Bagheera aparta la vista primero. La pantera más letal de toda la selva, desviando la mirada ante un niño."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-jungle-book/art/ch3-s6.webp",
+          "text": {
+            "en": "Here's what kills me: Bagheera knows. He KNOWS that Mowgli can't stay in the jungle forever. He knows because he lived between both worlds and it nearly destroyed him. But he can't say it. He can't tell this boy 'you don't belong here' when the jungle is the only home Mowgli has ever known. So he just stays close. And waits. And protects what he can, for as long as he can.",
+            "zh": "最让我心碎的是：巴希拉知道。他知道莫格利不可能永远留在丛林里。他知道，因为他自己曾经活在两个世界之间，差点被毁掉。但他说不出口。他没法对这个男孩说'你不属于这里'，因为丛林是莫格利唯一认识的家。所以他只是待在身边。等待。尽他所能地守护着，能守多久就守多久。",
+            "es": "Lo que me destroza es que Bagheera lo sabe. SABE que Mowgli no puede quedarse en la selva para siempre. Lo sabe porque él vivió entre ambos mundos y casi lo destruye. Pero no puede decirlo. No puede decirle a este niño 'tú no perteneces aquí' cuando la selva es el único hogar que Mowgli ha conocido. Así que solo se queda cerca. Y espera. Y protege lo que puede, por el tiempo que puede."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": { "en": "Kaa's Hunting", "zh": "卡阿的狩猎", "es": "La cacería de Kaa" },
+      "coverImage": "/classic/the-jungle-book/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-jungle-book/art/ch4-s1.webp",
+          "text": {
+            "en": "Okay this chapter is basically a kidnapping story and it's TERRIFYING. The Bandar-log — the monkey people — they've been watching Mowgli for weeks. They're obsessed with him because he can do something no monkey can: he can weave sticks together. Like, actual tool use. And they're like 'if we steal this kid, he can teach us, and then we'll be the greatest people in the jungle!'",
+            "zh": "好这一章基本上是个绑架故事，而且超级吓人。班达洛——猴子族群——他们已经偷偷观察莫格利好几周了。他们对他着迷，因为他能做猴子做不到的事：把树枝编到一起。就是，真正的工具使用。他们想'如果我们把这孩子偷走，他就能教我们，然后我们就是丛林里最厉害的族群了！'",
+            "es": "Este capítulo es básicamente una historia de secuestro y es ATERRADOR. Los Bandar-log — el pueblo mono — llevan semanas observando a Mowgli. Están obsesionados con él porque puede hacer algo que ningún mono puede: tejer ramas juntas. O sea, uso real de herramientas. Y piensan 'si nos robamos a este niño, nos puede enseñar, ¡y seremos el pueblo más grande de la selva!'"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-jungle-book/art/ch4-s2.webp",
+          "text": {
+            "en": "They grab him right out of the trees while Baloo and Bagheera aren't looking. One second Mowgli is sitting on a branch, the next — WHOOSH — dozens of hands snatch him and they're swinging through the canopy at insane speed. And Mowgli is scared but also? Kind of thrilled? He's never moved this fast, never been this high. The jungle is a blur of green below him.",
+            "zh": "他们趁巴鲁和巴希拉不注意，直接从树上把他抓走了。前一秒莫格利还坐在树枝上，下一秒——嗖——几十只手把他抓住，在树冠间以疯狂的速度荡来荡去。莫格利害怕，但同时？有点兴奋？他从没移动得这么快，从没到过这么高的地方。脚下的丛林变成一片绿色的模糊。",
+            "es": "Lo agarran de los árboles mientras Baloo y Bagheera no están mirando. Un segundo Mowgli está sentado en una rama, y al siguiente — ¡WHOOSH! — docenas de manos lo arrebatan y van columpiándose por las copas a una velocidad demencial. Y Mowgli tiene miedo pero también... ¿está emocionado? Nunca se había movido tan rápido, nunca había estado tan alto. La selva es un borrón verde debajo de él."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-jungle-book/art/ch4-s3.webp",
+          "text": {
+            "en": "But Mowgli is clever — remember, Baloo taught him well. He spots Chil the kite flying overhead and shouts the Master Words: 'We are of one blood, you and I! Mark my trail!' And Chil does. He follows from above, tracking where the monkeys are taking Mowgli, and flies back to tell Baloo and Bagheera. The Law of the Jungle literally saves his life.",
+            "zh": "但莫格利很聪明——记住，巴鲁教得好。他看到鹰鸢奇尔在头顶飞过，大喊丛林密语：'我们血脉相连，你和我！记住我的路线！'奇尔照做了。他从空中跟踪猴子把莫格利带到哪里，然后飞回去告诉巴鲁和巴希拉。丛林法则真的救了他的命。",
+            "es": "Pero Mowgli es listo — recuerda, Baloo le enseñó bien. Ve a Chil el milano volando arriba y grita las Palabras Maestras: '¡Somos de la misma sangre, tú y yo! ¡Marca mi rastro!' Y Chil lo hace. Los sigue desde arriba, rastreando adónde llevan los monos a Mowgli, y vuela de regreso para avisarle a Baloo y Bagheera. La Ley de la Selva literalmente le salva la vida."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-jungle-book/art/ch4-s4.webp",
+          "text": {
+            "en": "The monkeys take Mowgli to the Cold Lairs — these ancient, crumbling ruins of a human city, swallowed by the jungle. It's spooky and beautiful and sad all at once. The monkeys play at being civilized here, pretending the broken walls are a palace. But they can't focus on anything for more than five minutes. They have no laws, no leaders, no memory. It's chaos.",
+            "zh": "猴子们把莫格利带到了冷巢——一座被丛林吞噬的古老人类城市废墟。同时又诡异、又美丽、又悲伤。猴子们在这里假装文明，把断壁残垣当作宫殿。但他们什么事都坚持不了五分钟。没有法则，没有首领，没有记忆。完全是混乱。",
+            "es": "Los monos llevan a Mowgli a las Guaridas Frías — estas ruinas antiguas y desmoronadas de una ciudad humana, devorada por la selva. Es escalofriante, hermoso y triste al mismo tiempo. Los monos juegan a ser civilizados aquí, pretendiendo que las paredes rotas son un palacio. Pero no pueden concentrarse en nada por más de cinco minutos. No tienen leyes, ni líderes, ni memoria. Es puro caos."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-jungle-book/art/ch4-s5.webp",
+          "text": {
+            "en": "Baloo and Bagheera know they need help, so they go to the one creature everyone fears: Kaa, the rock python. Thirty feet of ancient, intelligent, absolutely terrifying snake. Nobody asks Kaa for favors. But Bagheera swallows his pride and does it anyway, because Mowgli is in danger. And Kaa agrees — not out of kindness, but because the monkeys once called him 'yellow earthworm.' He has a grudge.",
+            "zh": "巴鲁和巴希拉知道他们需要帮手，所以他们去找了所有人都害怕的生物：卡阿，岩蟒。三十英尺长的古老、聪明、绝对恐怖的大蛇。没人敢求卡阿帮忙。但巴希拉咽下骄傲去了，因为莫格利有危险。卡阿答应了——不是出于善良，而是因为猴子们曾经叫他'黄色蚯蚓'。他记仇。",
+            "es": "Baloo y Bagheera saben que necesitan ayuda, así que van a buscar a la única criatura que todos temen: Kaa, la pitón de roca. Diez metros de serpiente antigua, inteligente y absolutamente terrorífica. Nadie le pide favores a Kaa. Pero Bagheera se traga su orgullo y lo hace de todos modos, porque Mowgli está en peligro. Y Kaa acepta — no por bondad, sino porque los monos una vez lo llamaron 'gusano amarillo.' Les guarda rencor."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-jungle-book/art/ch4-s6.webp",
+          "text": {
+            "en": "The rescue is absolute chaos. Bagheera charges in first, clawing through waves of monkeys, getting swarmed. Baloo swings his massive paws, sending monkeys flying. But there are HUNDREDS of them. They're losing. Then Kaa arrives. And the moment the monkeys hear his hiss, they FREEZE. Complete silence. Because nothing in the jungle is more dangerous than an angry python.",
+            "zh": "救援行动完全是混战。巴希拉第一个冲进去，在猴群中左劈右砍，被淹没。巴鲁挥动巨大的熊掌，把猴子打飞。但猴子有几百只。他们要输了。然后卡阿来了。猴子们听到他嘶嘶声的那一刻，全部僵住了。鸦雀无声。因为丛林里没有什么比一条愤怒的蟒蛇更危险的了。",
+            "es": "El rescate es un caos total. Bagheera carga primero, arañando entre oleadas de monos, siendo abrumado. Baloo lanza zarpazos enormes, mandando monos a volar. Pero hay CIENTOS de ellos. Están perdiendo. Entonces llega Kaa. Y en el momento en que los monos escuchan su siseo, se CONGELAN. Silencio total. Porque nada en la selva es más peligroso que una pitón furiosa."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-jungle-book/art/ch4-s7.webp",
+          "text": {
+            "en": "Kaa does this thing called the Dance of the Hunger of Kaa — he starts swaying, making these slow, hypnotic loops with his body, and the monkeys literally cannot look away. They start walking TOWARD him. Into his coils. And Mowgli watches this in horror because he's the only one not affected. Because he's human. And in that moment, he understands for the first time — he is NOT like the others.",
+            "zh": "卡阿跳起了'卡阿的饥饿之舞'——他开始摇摆，用身体划出缓慢的、催眠般的圆弧，猴子们真的移不开眼睛。他们开始朝他走去。走进他的蛇圈。莫格利惊恐地看着这一切，因为他是唯一不受影响的。因为他是人类。在那一刻，他第一次明白了——他和其他人不一样。",
+            "es": "Kaa hace algo llamado la Danza del Hambre de Kaa — empieza a balancearse, haciendo estos bucles lentos e hipnóticos con su cuerpo, y los monos literalmente no pueden apartar la mirada. Empiezan a caminar HACIA él. Hacia sus anillos. Y Mowgli observa esto con horror porque es el único que no está afectado. Porque es humano. Y en ese momento, entiende por primera vez — él NO es como los demás."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": { "en": "Tiger! Tiger!", "zh": "虎！虎！", "es": "¡Tigre! ¡Tigre!" },
+      "coverImage": "/classic/the-jungle-book/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-jungle-book/art/ch5-s1.webp",
+          "text": {
+            "en": "So the moment finally comes. Shere Khan has been working on the young wolves for YEARS, poisoning them against Mowgli. And at the Council Rock meeting, when Akela the old wolf leader misses his kill — which means he's lost his authority — the pack turns. They actually turn on Mowgli. The boy who grew up with them. Their BROTHER. And Shere Khan sits there smiling.",
+            "zh": "那个时刻终于来了。谢尔汗花了好几年挑拨年轻的狼反对莫格利。在议事岩会议上，当老狼王阿克拉扑杀猎物失手——这意味着他失去了权威——狼群变了。他们真的转而反对莫格利。这个跟他们一起长大的男孩。他们的兄弟。而谢尔汗坐在那里微笑。",
+            "es": "El momento finalmente llega. Shere Khan ha estado trabajando a los lobos jóvenes durante AÑOS, envenenándolos contra Mowgli. Y en la reunión de la Roca del Consejo, cuando Akela el viejo líder falla su presa — lo que significa que perdió su autoridad — la manada se voltea. De verdad se voltean contra Mowgli. El niño que creció con ellos. Su HERMANO. Y Shere Khan está ahí sentado, sonriendo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-jungle-book/art/ch5-s2.webp",
+          "text": {
+            "en": "But Mowgli doesn't cry. He doesn't beg. He does something that shocks the entire pack — he grabs a fire pot from the nearby village (he'd stolen it earlier, the smart kid) and waves the burning branches at them. Fire. The Red Flower. The one thing every jungle animal fears more than anything. And Mowgli wields it like a weapon. Because he's MAN.",
+            "zh": "但莫格利没有哭。没有求饶。他做了一件震惊整个狼群的事——他抓起从附近村庄偷来的火盆（他早就偷好了，这个聪明的孩子），把燃烧的树枝朝他们挥舞。火。红花。每个丛林动物最害怕的东西。而莫格利像挥舞武器一样挥舞着它。因为他是人。",
+            "es": "Pero Mowgli no llora. No suplica. Hace algo que deja en shock a toda la manada — agarra una olla de fuego de la aldea cercana (la había robado antes, el chico listo) y agita las ramas encendidas contra ellos. Fuego. La Flor Roja. Lo único que todos los animales de la selva temen más que nada. Y Mowgli la empuña como un arma. Porque es HUMANO."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-jungle-book/art/ch5-s3.webp",
+          "text": {
+            "en": "He singes Shere Khan's fur and the tiger RUNS. The mighty Shere Khan, the terror of the jungle, running from a boy with a stick on fire. And then Mowgli turns to the wolves who betrayed him and says — and this line WRECKED me — 'I am leaving. But I will come back. And when I come back, it will be with Shere Khan's hide on my head.'",
+            "zh": "他烧焦了谢尔汗的毛皮，老虎跑了。威风凛凛的谢尔汗，丛林的恐怖，被一个拿着着火树枝的男孩吓跑了。然后莫格利转向背叛他的狼群说——这句话真的把我看哭了——'我要走了。但我会回来的。等我回来的时候，头上戴的会是谢尔汗的皮。'",
+            "es": "Le chamosca el pelo a Shere Khan y el tigre HUYE. El poderoso Shere Khan, el terror de la selva, huyendo de un niño con un palo en llamas. Y entonces Mowgli se voltea hacia los lobos que lo traicionaron y dice — y esta frase me DESTROZÓ — 'Me voy. Pero volveré. Y cuando vuelva, será con la piel de Shere Khan sobre mi cabeza.'"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-jungle-book/art/ch5-s4.webp",
+          "text": {
+            "en": "Mowgli goes to the human village and it's SO WEIRD for him. He doesn't understand doors. Clothes feel like traps. He can't sleep indoors because there are no stars. A woman named Messua takes him in because she thinks he might be her son who was stolen by a tiger years ago. And she might be right. Imagine that — his actual human mother, finding him after all those years.",
+            "zh": "莫格利去了人类村庄，对他来说超级奇怪。他不理解门是什么。衣服穿在身上像陷阱。他没法在室内睡觉因为看不到星星。一个叫梅苏亚的女人收留了他，因为她觉得他可能是她几年前被老虎叼走的儿子。她可能是对的。想想看——他真正的人类母亲，在这么多年后找到了他。",
+            "es": "Mowgli va a la aldea humana y es TAN RARO para él. No entiende las puertas. La ropa se siente como trampas. No puede dormir adentro porque no hay estrellas. Una mujer llamada Messua lo acoge porque cree que podría ser su hijo que un tigre se llevó años atrás. Y puede que tenga razón. Imagínate — su verdadera madre humana, encontrándolo después de todos esos años."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-jungle-book/art/ch5-s5.webp",
+          "text": {
+            "en": "They make him a buffalo herder — give him this massive herd to drive out to the grazing lands every day. And Mowgli's like 'okay this is easy, buffaloes are basically big dumb wolves.' But he's planning. Oh, he is PLANNING. Because his wolf brother Gray Brother comes to visit and tells him Shere Khan is out there. Waiting. Getting ready.",
+            "zh": "他们让他当水牛倌——每天赶一大群水牛去草场。莫格利想'好吧，这很简单，水牛基本上就是又大又笨的狼嘛'。但他在谋划。天哪，他在做计划。因为他的狼兄弟灰弟弟来看他，告诉他谢尔汗就在外面。等待着。准备着。",
+            "es": "Lo ponen a pastorear búfalos — le dan este rebaño enorme para llevar a pastar todos los días. Y Mowgli piensa 'bueno, esto es fácil, los búfalos son básicamente lobos grandes y tontos.' Pero está planeando. Oh, ESTÁ PLANEANDO. Porque su hermano lobo Gray Brother viene a visitarlo y le dice que Shere Khan está ahí afuera. Esperando. Preparándose."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-jungle-book/art/ch5-s6.webp",
+          "text": {
+            "en": "Mowgli's plan is brilliant and brutal. He splits the buffalo herd in two, drives them into a ravine from both ends with Shere Khan trapped in the middle. The tiger doesn't even see it coming. He's sleeping off a huge meal, fat and lazy, and then he hears the thunder of five hundred hooves coming from BOTH DIRECTIONS. And there's nowhere to run.",
+            "zh": "莫格利的计划既精妙又残忍。他把水牛群分成两半，从两头把它们赶进峡谷，而谢尔汗被困在中间。老虎根本没看到这一切的到来。他吃了一大顿正在睡觉，又胖又懒，然后他听到五百只蹄子从两个方向传来的雷鸣声。无处可逃。",
+            "es": "El plan de Mowgli es brillante y brutal. Divide la manada de búfalos en dos, los arreo por un barranco desde ambos extremos con Shere Khan atrapado en el medio. El tigre ni lo ve venir. Está durmiendo después de una comida enorme, gordo y perezoso, y entonces escucha el trueno de quinientas pezuñas que vienen de AMBAS DIRECCIONES. Y no tiene adónde huir."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-jungle-book/art/ch5-s7.webp",
+          "text": {
+            "en": "Shere Khan is trampled. Dead. And Mowgli — this boy who was raised by wolves, taught by a bear, protected by a panther — he skins the tiger right there in the ravine. He kept his promise. But when he brings the hide back to the village, they call him a sorcerer. A demon. They throw stones at him. The jungle rejected him for being human. The humans reject him for being wild. He belongs to neither world.",
+            "zh": "谢尔汗被踩死了。莫格利——这个被狼养大、被熊教导、被黑豹守护的男孩——就在峡谷里把老虎的皮剥了下来。他兑现了承诺。但当他把虎皮带回村庄时，他们叫他巫师。恶魔。向他扔石头。丛林因为他是人类而拒绝了他。人类因为他是野生的而拒绝了他。他哪里都不属于。",
+            "es": "Shere Khan es aplastado. Muerto. Y Mowgli — este niño criado por lobos, enseñado por un oso, protegido por una pantera — le arranca la piel al tigre ahí mismo en el barranco. Cumplió su promesa. Pero cuando trae la piel a la aldea, lo llaman hechicero. Demonio. Le tiran piedras. La selva lo rechazó por ser humano. Los humanos lo rechazan por ser salvaje. No pertenece a ningún mundo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": { "en": "Letting In the Jungle", "zh": "放丛林进来", "es": "Dejando entrar la selva" },
+      "coverImage": "/classic/the-jungle-book/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-jungle-book/art/ch6-s1.webp",
+          "text": {
+            "en": "After killing Shere Khan, Mowgli goes back to the village to warn Messua — the woman who might be his mother — that the villagers are turning violent. And she IS in danger. They've tied her up, accused her of witchcraft for sheltering a 'jungle demon.' They're going to burn her. BURN HER. Because she loved a boy who talked to animals.",
+            "zh": "杀了谢尔汗之后，莫格利回到村庄去警告梅苏亚——那个可能是他母亲的女人——说村民们变得暴力了。她确实有危险。他们把她绑了起来，指控她窝藏'丛林恶魔'是巫术。他们要烧死她。烧死她。就因为她爱了一个能跟动物说话的男孩。",
+            "es": "Después de matar a Shere Khan, Mowgli vuelve a la aldea para advertir a Messua — la mujer que podría ser su madre — que los aldeanos se están poniendo violentos. Y SÍ está en peligro. La han atado, la acusan de brujería por dar refugio a un 'demonio de la selva.' Van a quemarla. QUEMARLA. Porque amó a un niño que hablaba con animales."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-jungle-book/art/ch6-s2.webp",
+          "text": {
+            "en": "Mowgli frees Messua in the dead of night and sends her away to safety. And then? Then he gets angry. Not like, 'I'm upset' angry. Like, 'I am going to erase your village from the map' angry. He calls on the jungle itself. The elephants. The deer. The wild pigs. He tells them: this village hurt my people. Let the jungle take it back.",
+            "zh": "莫格利在深夜解救了梅苏亚，把她送去安全的地方。然后呢？然后他愤怒了。不是那种'我不开心'的愤怒。是那种'我要把你们的村庄从地图上抹去'的愤怒。他召唤了丛林本身。大象。鹿群。野猪。他告诉它们：这个村庄伤害了我的人。让丛林把它夺回来。",
+            "es": "Mowgli libera a Messua en la oscuridad de la noche y la envía a un lugar seguro. ¿Y después? Se enoja. No como 'estoy molesto.' Como 'voy a borrar tu aldea del mapa.' Llama a la selva misma. Los elefantes. Los ciervos. Los jabalíes. Les dice: esta aldea lastimó a mi gente. Que la selva se la lleve de vuelta."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-jungle-book/art/ch6-s3.webp",
+          "text": {
+            "en": "And they DO it. The elephants knock down the walls. The deer eat every crop. The pigs dig up every root. Vines start crawling over the houses before the dust even settles. It's not violent — no one gets hurt — but it's absolute. The village doesn't get destroyed. It gets RECLAIMED. The jungle simply takes back what was always hers.",
+            "zh": "它们真的做到了。大象推倒了围墙。鹿吃掉了每一片庄稼。猪拱翻了每一条根茎。尘埃还没落定，藤蔓就开始爬满房屋。没有暴力——没有人受伤——但却是彻底的。村庄没有被摧毁。它被收回了。丛林只是拿回了一直属于她的东西。",
+            "es": "Y lo HACEN. Los elefantes derriban los muros. Los ciervos devoran cada cosecha. Los jabalíes desentierran cada raíz. Las enredaderas empiezan a trepar por las casas antes de que el polvo se asiente. No es violento — nadie resulta herido — pero es absoluto. La aldea no es destruida. Es RECLAMADA. La selva simplemente recupera lo que siempre fue suyo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-jungle-book/art/ch6-s4.webp",
+          "text": {
+            "en": "What gets me about this scene is the POWER Mowgli has. He's not just a kid who talks to animals anymore. He's someone who can command the jungle itself. And that's terrifying! Even Bagheera and Baloo look at him differently now. They love him, but they're also starting to understand what humans are capable of. Why the jungle has always feared Man.",
+            "zh": "这个场景最打动我的是莫格利拥有的力量。他不再只是一个能跟动物说话的孩子。他是一个能指挥丛林本身的人。这很可怕！连巴希拉和巴鲁现在看他的眼神都不一样了。他们爱他，但他们也开始理解人类能做什么。为什么丛林一直害怕人。",
+            "es": "Lo que me impacta de esta escena es el PODER que tiene Mowgli. Ya no es solo un niño que habla con animales. Es alguien que puede comandar a la selva misma. ¡Y eso es aterrador! Incluso Bagheera y Baloo lo miran diferente ahora. Lo aman, pero también empiezan a entender de qué son capaces los humanos. Por qué la selva siempre le ha temido al Hombre."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-jungle-book/art/ch6-s5.webp",
+          "text": {
+            "en": "Mowgli watches the jungle swallow the village and feels... nothing. Or almost nothing. And that scares him more than Shere Khan ever did. Because he wanted to feel satisfied, wanted to feel like justice was done. But all he feels is tired. And alone. The village is gone. The wolf pack doesn't fully trust him. He's the most powerful creature in the jungle, and he's never been more lost.",
+            "zh": "莫格利看着丛林吞噬村庄，感到……什么都没有。或者几乎什么都没有。这比谢尔汗更让他害怕。因为他想感到满足，想感觉正义已经实现。但他只觉得疲惫。和孤独。村庄没了。狼群也不完全信任他。他是丛林里最强大的生物，却从来没有这么迷失过。",
+            "es": "Mowgli ve a la selva tragarse la aldea y siente... nada. O casi nada. Y eso lo asusta más de lo que Shere Khan jamás logró. Porque quería sentirse satisfecho, quería sentir que se hizo justicia. Pero lo único que siente es cansancio. Y soledad. La aldea desapareció. La manada no confía del todo en él. Es la criatura más poderosa de la selva, y nunca ha estado más perdido."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-jungle-book/art/ch6-s6.webp",
+          "text": {
+            "en": "He drapes Shere Khan's hide over Council Rock and sits there, this skinny teenage boy surrounded by wolves who don't know whether to follow him or flee from him. And he sings — actually sings — a song about how he is neither wolf nor man. He's something in between. Something the jungle has never had a name for. And honestly? It's heartbreaking.",
+            "zh": "他把谢尔汗的虎皮铺在议事岩上，坐在那里，一个瘦瘦的少年，身边围着不知道该追随他还是逃离他的狼群。然后他唱歌——真的唱了——一首关于他既不是狼也不是人的歌。他是介于两者之间的某种存在。丛林从来没有给这种存在起过名字。说实话？令人心碎。",
+            "es": "Extiende la piel de Shere Khan sobre la Roca del Consejo y se sienta ahí, este chico flaco adolescente rodeado de lobos que no saben si seguirlo o huir de él. Y canta — realmente canta — una canción sobre cómo no es ni lobo ni hombre. Es algo intermedio. Algo para lo que la selva nunca ha tenido nombre. ¿Y honestamente? Te rompe el corazón."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": { "en": "The Spring Running", "zh": "春天的奔跑", "es": "La carrera de primavera" },
+      "coverImage": "/classic/the-jungle-book/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-jungle-book/art/ch7-s1.webp",
+          "text": {
+            "en": "Okay so Spring comes to the jungle and EVERYTHING changes. The flowers explode, the animals go crazy with new energy, and there's this feeling in the air like the whole world is restless. Every creature feels the pull of Spring Running — this urge to move, to seek, to find your mate. It's beautiful and wild and urgent. And Mowgli feels it too. But different.",
+            "zh": "春天来到丛林，一切都变了。花朵绽放，动物们被新的能量搞得疯狂，空气中有一种整个世界都在躁动的感觉。每个生物都感受到春天奔跑的召唤——一种移动、寻找、找到伴侣的冲动。美丽、狂野、紧迫。莫格利也感受到了。但不一样。",
+            "es": "Llega la primavera a la selva y TODO cambia. Las flores explotan, los animales enloquecen con energía nueva, y hay esta sensación en el aire como si el mundo entero estuviera inquieto. Cada criatura siente la llamada de la Carrera de Primavera — esta urgencia de moverse, buscar, encontrar pareja. Es hermoso, salvaje y urgente. Y Mowgli también lo siente. Pero diferente."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-jungle-book/art/ch7-s2.webp",
+          "text": {
+            "en": "Mowgli is about seventeen now, and he starts feeling things he can't explain. A restlessness that has nothing to do with hunting. He runs through the jungle and wants to laugh and cry at the same time. His chest hurts. His eyes sting. He keeps looking toward the village lights at night without knowing why. His wolf brothers pair off, but Mowgli just feels... empty.",
+            "zh": "莫格利现在大概十七岁了，他开始有一些说不清的感觉。一种跟打猎无关的躁动。他在丛林里奔跑，同时想笑又想哭。胸口疼。眼睛发酸。他不知道为什么总是在夜里望向村庄的灯光。他的狼兄弟们都成双成对了，但莫格利只感到……空虚。",
+            "es": "Mowgli tiene como diecisiete años, y empieza a sentir cosas que no puede explicar. Una inquietud que no tiene nada que ver con cazar. Corre por la selva y quiere reír y llorar al mismo tiempo. Le duele el pecho. Le arden los ojos. Se queda mirando las luces de la aldea por la noche sin saber por qué. Sus hermanos lobos forman parejas, pero Mowgli solo se siente... vacío."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-jungle-book/art/ch7-s3.webp",
+          "text": {
+            "en": "He goes to Baloo and says 'what's wrong with me? I feel like poison is inside me.' And Baloo — old, wise, heartbroken Baloo — just looks at him with those ancient eyes and says 'there is nothing wrong with you, Little Brother. You are feeling the pull of the Man-Pack. It is not poison. It is love. And it is the one thing I cannot teach you.'",
+            "zh": "他去找巴鲁说'我怎么了？我感觉体内有毒'。巴鲁——年老的、智慧的、心碎的巴鲁——用那双古老的眼睛看着他说'你没有问题，小兄弟。你感受到的是人族的召唤。那不是毒。那是爱。而这是我唯一教不了你的东西。'",
+            "es": "Va con Baloo y le dice '¿qué me pasa? Siento como si tuviera veneno adentro.' Y Baloo — viejo, sabio, con el corazón roto — solo lo mira con esos ojos antiguos y dice 'no te pasa nada, Hermanito. Estás sintiendo la llamada de la Manada Humana. No es veneno. Es amor. Y es lo único que no puedo enseñarte.'"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-jungle-book/art/ch7-s4.webp",
+          "text": {
+            "en": "And Bagheera — the panther who was born in a cage, who broke free into the jungle, who paid a bull to save Mowgli's life — Bagheera says quietly 'I told you, Little Brother. Man goes to Man in the end. It is the Law.' And there are TEARS in his eyes. A panther. Crying. Because he always knew this day would come and he always hoped it wouldn't.",
+            "zh": "然后巴希拉——那只出生在笼子里的黑豹，逃入丛林的黑豹，用一头牛换来莫格利生命的黑豹——巴希拉轻声说'我告诉过你，小兄弟。人终归要回到人群中去。这是法则。'他的眼里有泪水。一只黑豹。在哭。因为他一直知道这一天会来，也一直希望它永远不会来。",
+            "es": "Y Bagheera — la pantera que nació en una jaula, que escapó a la selva, que pagó un toro para salvar la vida de Mowgli — Bagheera dice en voz baja 'te lo dije, Hermanito. El Hombre va con el Hombre al final. Es la Ley.' Y tiene LÁGRIMAS en los ojos. Una pantera. Llorando. Porque siempre supo que este día llegaría y siempre esperó que no llegara."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-jungle-book/art/ch7-s5.webp",
+          "text": {
+            "en": "Mowgli runs. He literally runs through the jungle as fast as he can, trying to outrun the feeling. He climbs to the highest treetop and screams. But the feeling won't go away. Because you can't outrun who you are. You can't live your whole life as a wolf when something inside you is undeniably, irreversibly human.",
+            "zh": "莫格利跑了。他真的在丛林里拼命奔跑，试图跑过这种感觉。他爬上最高的树顶尖叫。但这种感觉不会消失。因为你无法逃避你是谁。当你内心有些东西不可否认、不可逆转地属于人类时，你不可能一辈子以狼的身份活着。",
+            "es": "Mowgli corre. Literalmente corre por la selva lo más rápido que puede, tratando de dejar atrás el sentimiento. Trepa hasta la copa más alta y grita. Pero el sentimiento no se va. Porque no puedes huir de quien eres. No puedes vivir toda tu vida como un lobo cuando algo dentro de ti es innegable, irreversiblemente humano."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-jungle-book/art/ch7-s6.webp",
+          "text": {
+            "en": "He finds himself at the edge of the village, hidden in the tall grass, watching. A girl comes out to fill a water jug. She's laughing about something. The evening light catches her hair. And Mowgli — Master of the Jungle, killer of Shere Khan, boy raised by wolves — Mowgli's knees go weak. Because THAT'S the pull. That's the Spring Running. It was never about the season. It was about being human.",
+            "zh": "他发现自己站在村庄边缘，藏在高高的草丛里，看着。一个女孩出来打水。她在笑着什么。傍晚的光落在她的头发上。然后莫格利——丛林之主，谢尔汗的杀手，被狼养大的男孩——莫格利的膝盖发软了。因为这就是那股力量。这就是春天的奔跑。从来不是关于季节。是关于身为人类。",
+            "es": "Se encuentra al borde de la aldea, escondido en la hierba alta, observando. Una chica sale a llenar un cántaro de agua. Se ríe de algo. La luz del atardecer le ilumina el cabello. Y Mowgli — Amo de la Selva, asesino de Shere Khan, niño criado por lobos — a Mowgli le flaquean las rodillas. Porque ESO es la llamada. Esa es la Carrera de Primavera. Nunca fue sobre la estación. Fue sobre ser humano."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": { "en": "Mowgli's Farewell", "zh": "莫格利的告别", "es": "La despedida de Mowgli" },
+      "coverImage": "/classic/the-jungle-book/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-jungle-book/art/ch8-s1.webp",
+          "text": {
+            "en": "So this is it. Mowgli has made his decision. He's going to leave the jungle and live among humans. And the way Kipling writes this chapter, you can feel the weight of every word. It's like the whole jungle is holding its breath. The birds go quiet. The wind stops. Even the trees seem to lean in, as if they know they're about to lose him.",
+            "zh": "就是这一刻了。莫格利做了他的决定。他要离开丛林，去人类中间生活。吉卜林写这一章的方式，你能感受到每一个字的重量。好像整个丛林在屏住呼吸。鸟儿安静了。风停了。连树木都似乎在倾斜，好像它们知道即将失去他。",
+            "es": "Este es el momento. Mowgli ha tomado su decisión. Va a dejar la selva y vivir entre humanos. Y la forma en que Kipling escribe este capítulo, puedes sentir el peso de cada palabra. Es como si toda la selva estuviera conteniendo el aliento. Los pájaros se callan. El viento se detiene. Hasta los árboles parecen inclinarse, como si supieran que están a punto de perderlo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-jungle-book/art/ch8-s2.webp",
+          "text": {
+            "en": "He goes to say goodbye to his wolf mother first. Mother Wolf, who took in a naked human baby and nursed him alongside her own cubs. She's old now. Gray around the muzzle. Almost blind. And she presses her nose against Mowgli's face and says 'I loved you more than I ever loved my own cubs.' And Mowgli can't speak. He literally cannot speak.",
+            "zh": "他先去跟狼妈妈告别。母狼，当年收留了一个光着身子的人类婴儿，跟自己的崽子一起哺育他。她现在老了。嘴边的毛都灰了。几乎看不见了。她把鼻子贴在莫格利的脸上说'我爱你比爱我自己的崽子还要多'。莫格利说不出话来。他真的说不出来。",
+            "es": "Va a despedirse de su madre loba primero. La Madre Loba, que acogió a un bebé humano desnudo y lo amamantó junto a sus propios cachorros. Ahora está vieja. Con el hocico gris. Casi ciega. Y presiona su nariz contra la cara de Mowgli y dice 'te quise más de lo que jamás quise a mis propios cachorros.' Y Mowgli no puede hablar. Literalmente no puede hablar."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-jungle-book/art/ch8-s3.webp",
+          "text": {
+            "en": "Baloo tries to be tough about it. 'It is the Law,' he says. 'Man goes to Man.' But his voice cracks. This massive, ancient bear who has never shown weakness to anyone, his voice CRACKS. And then he does something he's never done before — he gently, so gently, puts his paw on Mowgli's head. That one gesture says everything he can't put into words.",
+            "zh": "巴鲁试图表现得坚强。'这是法则，'他说。'人终归要回到人群中。'但他的声音裂了。这只巨大的、古老的、从不在任何人面前示弱的熊，声音裂了。然后他做了一件从来没做过的事——他轻轻地，好轻好轻地，把爪子放在莫格利头上。那一个动作说尽了他无法用语言表达的一切。",
+            "es": "Baloo intenta ser fuerte. 'Es la Ley,' dice. 'El Hombre va con el Hombre.' Pero se le quiebra la voz. Este oso enorme y anciano que nunca ha mostrado debilidad ante nadie, se le QUIEBRA la voz. Y entonces hace algo que nunca había hecho — suavemente, tan suavemente, pone su zarpa sobre la cabeza de Mowgli. Ese único gesto dice todo lo que no puede poner en palabras."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-jungle-book/art/ch8-s4.webp",
+          "text": {
+            "en": "Bagheera walks Mowgli to the edge of the jungle in silence. Not a word. They've always understood each other without talking. And at the tree line, Bagheera stops and Mowgli turns to look at him. And here's the line that absolutely DESTROYED me: 'Remember, Bagheera loved thee.' Past tense. As if he's already gone. As if the Mowgli he knew is already becoming someone else.",
+            "zh": "巴希拉沉默地陪莫格利走到丛林边缘。一句话都没说。他们一直不需要说话就能互相理解。在树林的边界，巴希拉停下了，莫格利转头看他。接下来这句话彻底把我击溃了：'记住，巴希拉爱过你。'过去时态。好像他已经走了。好像他认识的那个莫格利已经在变成另一个人了。",
+            "es": "Bagheera camina con Mowgli hasta el borde de la selva en silencio. Ni una palabra. Siempre se entendieron sin hablar. Y en la línea de los árboles, Bagheera se detiene y Mowgli se voltea a mirarlo. Y aquí está la frase que absolutamente me DESTRUYÓ: 'Recuerda, Bagheera te amó.' En pasado. Como si ya se hubiera ido. Como si el Mowgli que conoció ya se estuviera convirtiendo en alguien más."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-jungle-book/art/ch8-s5.webp",
+          "text": {
+            "en": "The wolf brothers come in the night, one by one, pressing their noses against his hands in the darkness. Gray Brother. The others. They don't say goodbye because wolves don't. They just come close, breathe him in one last time, and slip back into the shadows. And you know they'll run the jungle paths they used to run together, but now there'll always be a gap in the pack where Mowgli should be.",
+            "zh": "狼兄弟们在夜里来了，一个接一个，在黑暗中用鼻子触碰他的手。灰弟弟。其他的。他们不说再见因为狼不说再见。他们只是靠近，最后一次呼吸他的气息，然后滑回阴影中。你知道他们还会跑过那些曾经一起跑过的丛林小路，但从此狼群里永远会有一个莫格利应该在的空位。",
+            "es": "Los hermanos lobos vienen por la noche, uno por uno, presionando sus narices contra sus manos en la oscuridad. Gray Brother. Los demás. No dicen adiós porque los lobos no lo dicen. Solo se acercan, lo respiran una última vez, y se deslizan de vuelta a las sombras. Y sabes que seguirán corriendo por los senderos de la selva que solían recorrer juntos, pero ahora siempre habrá un hueco en la manada donde debería estar Mowgli."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-jungle-book/art/ch8-s6.webp",
+          "text": {
+            "en": "At dawn, Mowgli walks out of the jungle. And he cries. The boy who faced Shere Khan without flinching, who commanded elephants, who danced with Kaa — he walks toward the village with tears streaming down his face. Not because the human world is scary. But because the jungle was his home and his family and his entire universe, and he's choosing to leave it. Not because he has to. Because he's grown into who he was always meant to be.",
+            "zh": "黎明时分，莫格利走出了丛林。他哭了。那个面对谢尔汗毫不退缩的男孩，指挥大象的男孩，与卡阿共舞的男孩——他向村庄走去，泪流满面。不是因为人类世界可怕。而是因为丛林是他的家、他的家人、他的整个宇宙，而他选择离开。不是因为他必须。是因为他已经成长为他注定要成为的人。",
+            "es": "Al amanecer, Mowgli sale de la selva. Y llora. El chico que enfrentó a Shere Khan sin pestañear, que comandó elefantes, que bailó con Kaa — camina hacia la aldea con lágrimas cayendo por su cara. No porque el mundo humano dé miedo. Sino porque la selva fue su hogar y su familia y su universo entero, y está eligiendo dejarla. No porque tenga que hacerlo. Porque ha crecido hasta ser quien siempre estaba destinado a ser."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-jungle-book/art/ch8-s7.webp",
+          "text": {
+            "en": "And the very last image Kipling gives us? Mowgli at the edge, looking back one final time. The jungle dark and alive behind him. The village ahead, smoky and strange and full of people who will never understand where he came from. He belongs to both worlds and neither. And he takes that first step forward knowing he'll carry the jungle inside him forever — its laws, its love, its wildness — no matter how far he walks into the world of men.",
+            "zh": "吉卜林给我们的最后一个画面？莫格利在边缘，最后一次回头望。身后是黑暗而鲜活的丛林。前方是烟雾缭绕的陌生村庄，满是永远不会理解他从哪里来的人。他属于两个世界，又不属于任何一个。他迈出了第一步，知道他将永远在心中承载着丛林——它的法则、它的爱、它的野性——无论他在人类的世界中走多远。",
+            "es": "¿Y la última imagen que nos da Kipling? Mowgli en el borde, mirando atrás una última vez. La selva oscura y viva detrás de él. La aldea adelante, humeante y extraña y llena de gente que nunca entenderá de dónde viene. Pertenece a ambos mundos y a ninguno. Y da ese primer paso sabiendo que llevará la selva dentro de él para siempre — sus leyes, su amor, su salvajismo — sin importar qué tan lejos camine en el mundo de los hombres."
+          }
+        }
+      ]
+    }
+  ]
+}

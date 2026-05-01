@@ -1,0 +1,555 @@
+{
+  "slug": "heidi",
+  "title": {
+    "en": "Heidi",
+    "zh": "海蒂",
+    "es": "Heidi"
+  },
+  "author": "Johanna Spyri",
+  "coverImage": "/classic/heidi/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Up the Mountain",
+        "zh": "上山",
+        "es": "Subiendo la montaña"
+      },
+      "coverImage": "/classic/heidi/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/heidi/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so picture this: a five-year-old girl named Heidi is being dragged up a mountain in the Swiss Alps by her aunt Dete. It's hot, the kid is wearing like ALL her clothes layered on top of each other because Dete didn't want to carry a suitcase. And Dete is basically dumping her. She's got a job in Frankfurt and can't be bothered with a kid anymore. Heidi's parents are dead, Dete raised her for a while, and now she's done.",
+            "zh": "好，你想象一下：一个叫海蒂的五岁小女孩，被她姨妈德特拽着往瑞士阿尔卑斯山上爬。大热天的，这小孩身上穿了所有的衣服一层叠一层，因为德特不想拎箱子。而且德特基本上就是在甩包袱——她在法兰克福找了份工作，再也不想带小孩了。海蒂父母双亡，德特养了她一阵子，现在不想养了。",
+            "es": "A ver, imagínate esto: una niña de cinco años llamada Heidi está siendo arrastrada montaña arriba en los Alpes suizos por su tía Dete. Hace un calor terrible, la niña lleva TODA su ropa puesta en capas porque Dete no quiso cargar una maleta. Y básicamente Dete la está abandonando. Consiguió trabajo en Frankfurt y ya no puede con una niña. Los papás de Heidi están muertos, Dete la crió un tiempo, y ahora ya se cansó."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/heidi/art/ch1-s2.webp",
+          "text": {
+            "en": "The village people are literally GOSSIPING as they walk by. Everyone's like, 'You're leaving that child with the Alm-Uncle? He's a total recluse! He never talks to anyone! There are RUMORS about him!' And Dete just keeps walking. She does not care. She's made up her mind and this kid is someone else's problem now.",
+            "zh": "村里人看到她们经过就开始八卦。所有人都在说：'你要把这孩子丢给阿尔姆大叔？他可是个怪人！从来不跟人说话！关于他的传言可多了！'但德特头也不回地继续走。她根本不在乎。她已经决定了，这孩子从今以后是别人的事。",
+            "es": "La gente del pueblo literalmente CHISMEA mientras pasan. Todos dicen: '¿Vas a dejar a esa niña con el Tío del Alm? ¡Es un ermitaño total! ¡Nunca habla con nadie! ¡Hay RUMORES sobre él!' Y Dete sigue caminando. Le da igual. Ya tomó su decisión y esta niña ahora es problema de otro."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/heidi/art/ch1-s3.webp",
+          "text": {
+            "en": "But here's the thing — while Dete is stressed and the villagers are horrified, Heidi? She's having the time of her LIFE. She strips off all those extra layers and runs around in her little undershirt, barefoot in the grass. She meets Peter the goatherd and his goats and she's just DELIGHTED. The higher they climb, the happier she gets. The wildflowers, the wind, the enormous sky — this kid was BORN for the mountains.",
+            "zh": "但重点来了——德特焦虑，村民惊恐，海蒂呢？她玩得开心死了。她把多余的衣服全脱了，穿着小背心光着脚在草地上跑。她遇到了放羊的彼得和他的山羊，开心得不得了。越往上爬她越快乐。野花、山风、无边无际的天空——这孩子天生就属于山上。",
+            "es": "Pero aquí viene lo bueno — mientras Dete está estresada y los del pueblo horrorizados, ¿Heidi? Se la está pasando INCREÍBLE. Se quita toda esa ropa extra y anda corriendo en camiseta, descalza en el pasto. Conoce a Pedro el cabrero y a sus cabras y está ENCANTADA. Mientras más suben, más feliz se pone. Las flores silvestres, el viento, ese cielo inmenso — esta niña NACIÓ para la montaña."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/heidi/art/ch1-s4.webp",
+          "text": {
+            "en": "They reach the grandfather's hut — this tiny wooden cabin perched on the mountainside with the most INSANE view of the valley below. Two enormous fir trees stand behind it, and you can hear the wind singing through them. The old man is sitting on a bench outside, smoking his pipe, looking like he wants absolutely nothing to do with anyone. He's got this intense stare and huge bushy eyebrows.",
+            "zh": "她们到了爷爷的小屋——一个小小的木头房子蹲在山坡上，脚下是那种绝美的山谷风景。屋后有两棵巨大的枞树，风穿过树枝发出呼呼的声音。老人坐在外面的长凳上抽烟斗，一脸生人勿近的样子。他眼神犀利，两道浓眉又粗又长。",
+            "es": "Llegan a la cabaña del abuelo — una casita de madera pequeñita en la ladera con la vista más INCREÍBLE del valle. Dos enormes abetos se alzan detrás, y se escucha el viento cantando entre las ramas. El viejo está sentado en una banca afuera, fumando su pipa, con cara de que no quiere saber NADA de nadie. Tiene esa mirada intensa y unas cejas enormes y tupidas."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/heidi/art/ch1-s5.webp",
+          "text": {
+            "en": "Dete basically says 'She's yours now, bye!' and LEAVES. The grandfather is FURIOUS. He didn't ask for this. He doesn't want a child. He's been living alone up here for years avoiding literally everyone. But Heidi? She just looks around the hut with these huge curious eyes, finds the loft where hay is stored, peeks out the little round window and goes, 'Grandfather, come look! You can see the whole valley!' And something in him just... shifts. Just a tiny bit.",
+            "zh": "德特基本上就说了句'她归你了，拜拜！'然后就跑了。爷爷气炸了。他没要这孩子。他不想养小孩。他一个人在山上住了好多年，躲着所有人。但海蒂呢？她就睁着好奇的大眼睛到处看，找到了阁楼上堆干草的地方，从小圆窗探出头说：'爷爷，快来看！能看到整个山谷！'老人心里有什么东西……动了一下。就那么一点点。",
+            "es": "Dete básicamente dice '¡Ya es tuya, adiós!' y SE VA. El abuelo está FURIOSO. Él no pidió esto. No quiere una niña. Ha vivido solo aquí arriba por años evitando a todo el mundo. ¿Pero Heidi? Ella solo mira la cabaña con esos ojazos curiosos, encuentra el desván donde guardan el heno, se asoma por la ventanita redonda y dice: '¡Abuelo, ven a ver! ¡Se ve todo el valle!' Y algo dentro de él... cambia. Solo un poquito."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/heidi/art/ch1-s6.webp",
+          "text": {
+            "en": "That first night, Heidi makes herself a bed in the hayloft. She piles up the sweet-smelling hay, puts a linen sheet over it, and lies there looking out the window at the stars. The wind howls through the fir trees and the whole cabin creaks, but she's not scared. She falls asleep smiling. Meanwhile the grandfather sits downstairs, staring at the fire, wondering what on earth just happened to his perfectly quiet life.",
+            "zh": "第一个晚上，海蒂在干草阁楼给自己搭了张床。她把香喷喷的干草堆起来，铺上一条亚麻床单，躺在那里透过窗户看星星。风在枞树间呼啸，整个小屋吱吱作响，但她一点都不怕。她笑着睡着了。而爷爷坐在楼下盯着炉火，心想自己安安静静的日子到底怎么就没了。",
+            "es": "Esa primera noche, Heidi se hace una cama en el desván. Apila el heno que huele dulce, pone una sábana de lino encima, y se acuesta mirando las estrellas por la ventana. El viento aúlla entre los abetos y toda la cabaña cruje, pero ella no tiene miedo. Se duerme sonriendo. Mientras tanto, el abuelo se queda abajo, mirando el fuego, preguntándose qué rayos acaba de pasar con su vida perfectamente tranquila."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Alm-Uncle",
+        "zh": "阿尔姆大叔",
+        "es": "El Tío del Alm"
+      },
+      "coverImage": "/classic/heidi/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/heidi/art/ch2-s1.webp",
+          "text": {
+            "en": "Here's what you need to know about Grandfather: this man has a PAST. The village thinks he's dangerous. They whisper that he killed a man, that he gambled away his fortune, that God punished him. His own son — Heidi's father — died in a mysterious accident, and people blamed him for that too. So he just... retreated. Built his cabin on the mountain and decided the world could go on without him.",
+            "zh": "关于爷爷你得知道：这个人有故事。村里人觉得他很危险。他们偷偷说他杀过人，赌光了家产，被上帝惩罚了。他自己的儿子——也就是海蒂的爸爸——死于意外，人们也怪他。所以他就……退了。在山上盖了间小屋，决定这世界没他也照样转。",
+            "es": "Esto es lo que tienes que saber del abuelo: este hombre tiene un PASADO. El pueblo cree que es peligroso. Murmuran que mató a un hombre, que perdió su fortuna en apuestas, que Dios lo castigó. Su propio hijo — el papá de Heidi — murió en un accidente misterioso, y la gente lo culpó a él también. Así que simplemente... se retiró. Construyó su cabaña en la montaña y decidió que el mundo podía seguir sin él."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/heidi/art/ch2-s2.webp",
+          "text": {
+            "en": "But Heidi doesn't know any of this and she does NOT care about reputations. She just sees a grumpy old man who makes really good toasted cheese. The first morning, she watches him milk the goats and she's FASCINATED. He melts cheese over the fire on a long fork and hands it to her on crusty bread. She says it's the best thing she's ever eaten. And you can tell — he likes that she likes it.",
+            "zh": "但海蒂什么都不知道，她也完全不在乎别人的名声。她眼里就是一个脾气不好但烤奶酪特别好吃的老头。第一天早上，她看他挤羊奶，看得入迷。他用长叉子在火上烤奶酪，配着硬面包递给她。她说这是她吃过最好吃的东西。你看得出来——她喜欢吃，他就高兴。",
+            "es": "Pero Heidi no sabe nada de esto y NO le importan las reputaciones. Ella solo ve a un viejo gruñón que hace un queso tostado buenísimo. La primera mañana, lo mira ordeñar las cabras y está FASCINADA. Él derrite queso sobre el fuego en un tenedor largo y se lo da con pan crujiente. Ella dice que es lo más rico que ha comido. Y se nota — a él le gusta que a ella le guste."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/heidi/art/ch2-s3.webp",
+          "text": {
+            "en": "Day by day, this tiny person just CRACKS him open. She asks a million questions. Why do the fir trees hum? What are the mountains' names? Why does that hawk scream like that? And instead of being annoyed, he actually starts answering. He builds her a little chair. Then a BIGGER chair. He fixes up a proper bed for her in the loft. Each small thing he makes is like a little surrender — like admitting, okay, you live here now.",
+            "zh": "一天天过去，这个小不点把他的心一点点撬开了。她问一万个问题。枞树为什么会哼歌？那些山叫什么名字？那只鹰为什么那样叫？爷爷居然不烦，还真开始回答了。他给她做了一把小椅子。然后又做了一把更大的椅子。他在阁楼给她好好整了张床。每做一样小东西就像投降一次——就像在承认：好吧，你就住这儿了。",
+            "es": "Día a día, esta personita lo va ABRIENDO. Le hace un millón de preguntas. ¿Por qué los abetos zumban? ¿Cómo se llaman las montañas? ¿Por qué ese halcón grita así? Y en vez de molestarse, él empieza a contestar. Le construye una sillita. Luego una silla MÁS GRANDE. Le arregla una cama de verdad en el desván. Cada cosita que hace es como una pequeña rendición — como admitir: bueno, ya vives aquí."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/heidi/art/ch2-s4.webp",
+          "text": {
+            "en": "The best part? Heidi watches the sunset from the hut every single evening, and one night the mountains turn this UNBELIEVABLE shade of pink and gold. She screams, 'Grandfather! The mountains are on FIRE!' And he comes out and looks and says, totally calm, 'That's just the sun saying goodnight.' But he stands there with her and watches. He hasn't watched a sunset in years.",
+            "zh": "最好的部分来了。海蒂每天傍晚都在小屋外看日落，有天晚上山峰变成了那种不可思议的粉金色。她大叫：'爷爷！山着火了！'他走出来看了看，特别淡定地说：'那只是太阳在说晚安。'但他就站在她身边一起看。他已经好多年没看过日落了。",
+            "es": "¿La mejor parte? Heidi mira el atardecer desde la cabaña todas las noches, y una noche las montañas se tiñen de un rosa y dorado INCREÍBLE. Ella grita: '¡Abuelo! ¡Las montañas están en LLAMAS!' Y él sale, mira, y dice todo tranquilo: 'Es solo el sol diciendo buenas noches.' Pero se queda ahí parado con ella, mirando. No había visto un atardecer en años."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/heidi/art/ch2-s5.webp",
+          "text": {
+            "en": "The village pastor comes up to tell him Heidi needs to go to school. The grandfather basically slams the door in his face. 'She's learning up here,' he says. 'The mountain teaches better than any school.' He's stubborn and difficult and honestly kind of rude. But you know what? When Heidi shivers at night, he adds an extra blanket without being asked. When she trips on the rocks, his hand is there instantly. He shows love through building and fixing and feeding — not through words.",
+            "zh": "村里的牧师上来说海蒂得去上学。爷爷基本上当着他的面把门摔上了。'她在这儿学，'他说。'山教得比任何学校都好。'他倔、不好相处、说实话还挺没礼貌。但你知道吗？海蒂晚上冷了，他不声不响就多盖一条毯子。她在石头上绊倒，他的手立刻就在那里。他通过做东西、修东西、喂东西来表达爱——不是用嘴。",
+            "es": "El pastor del pueblo sube a decirle que Heidi necesita ir a la escuela. El abuelo básicamente le cierra la puerta en la cara. 'Ella aprende aquí arriba,' dice. 'La montaña enseña mejor que cualquier escuela.' Es terco, difícil, y honestamente bastante grosero. ¿Pero sabes qué? Cuando Heidi tiembla de frío en la noche, él le pone otra cobija sin que se lo pidan. Cuando se tropieza en las rocas, su mano ya está ahí. Muestra amor construyendo, arreglando, alimentando — no con palabras."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/heidi/art/ch2-s6.webp",
+          "text": {
+            "en": "And slowly, something incredible happens. The angry hermit of the mountain starts coming ALIVE again. He hums while he carves wood. He laughs — actually LAUGHS — at something Heidi says. The goats nuzzle up to him and he doesn't push them away. This man who cut himself off from the whole world? A little girl in bare feet brought him back. Not with arguments or guilt, but just by being there, loving everything around her, and loving him too.",
+            "zh": "然后，慢慢地，不可思议的事发生了。山上那个愤怒的隐士开始重新活过来了。他削木头的时候会哼歌。他居然会笑——真的笑——因为海蒂说了什么好笑的话。山羊蹭过来他也不推开了。这个跟全世界断绝关系的人？一个光脚丫的小女孩把他拉了回来。不是靠讲道理或者让他愧疚，只是因为她在那里，爱着身边的一切，也爱着他。",
+            "es": "Y poco a poco, algo increíble pasa. El ermitaño furioso de la montaña empieza a REVIVIR. Tararea mientras talla madera. Se ríe — DE VERDAD se ríe — de algo que Heidi dice. Las cabras se le acercan y ya no las espanta. ¿Este hombre que se apartó del mundo entero? Una niña descalza lo trajo de vuelta. No con argumentos ni culpa, sino simplemente estando ahí, amando todo a su alrededor, y amándolo a él también."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Peter and the Goats",
+        "zh": "彼得和山羊们",
+        "es": "Pedro y las cabras"
+      },
+      "coverImage": "/classic/heidi/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/heidi/art/ch3-s1.webp",
+          "text": {
+            "en": "Let me tell you about Peter. He's the local goatherd — this tanned, scrappy kid who takes all the village goats up to the high pastures every day. He barely talks, can't read, and his idea of a good time is eating bread and cheese on a rock. But to Heidi, he is the COOLEST person alive. She begs Grandfather to let her go up to the pasture with him, and finally the old man says yes.",
+            "zh": "跟你说说彼得。他是村里的放羊娃——一个晒得黑黑的、结实的小孩，每天带着全村的山羊去高山牧场。他话不多，不识字，他觉得最好的娱乐就是坐在石头上吃面包和奶酪。但在海蒂眼里，他是世界上最酷的人。她求爷爷让她跟彼得一起去牧场，老人终于答应了。",
+            "es": "Déjame contarte de Pedro. Es el cabrero del pueblo — un chamaco moreno, flacucho, que lleva todas las cabras del pueblo a los pastos altos cada día. Casi no habla, no sabe leer, y su idea de pasarla bien es comer pan con queso en una roca. Pero para Heidi, él es la persona más GENIAL del mundo. Le ruega al abuelo que la deje subir al pasto con él, y al fin el viejo dice que sí."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/heidi/art/ch3-s2.webp",
+          "text": {
+            "en": "That first day on the mountain with the goats? Pure magic. Heidi names every single goat. There's Schwänli and Bärli — Grandfather's two goats, one white and one brown. There's Greenfinch the shy one and Snowhopper the wild one. She talks to them like they're people. She learns which ones like ear scratches, which ones butt if you turn your back, which ones steal food from the others. She's a goat EXPERT within hours.",
+            "zh": "她第一天跟山羊上山？简直是魔法。海蒂给每只山羊都取了名字。有小天鹅和小熊——爷爷的两只羊，一白一棕。有害羞的金翅雀和野性的雪跳跳。她跟它们说话就像跟人说话一样。她很快就搞清楚哪只喜欢挠耳朵，哪只你一转身就顶你，哪只偷别人的食物。几个小时她就成了山羊专家。",
+            "es": "¿El primer día en la montaña con las cabras? Magia pura. Heidi le pone nombre a cada cabra. Están Schwänli y Bärli — las dos cabras del abuelo, una blanca y una café. Está Jilguera la tímida y Saltanieves la alocada. Les habla como si fueran personas. Aprende cuáles quieren que les rasquen las orejas, cuáles te dan un topetazo si te volteas, cuáles le roban comida a las otras. Es EXPERTA en cabras en cuestión de horas."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/heidi/art/ch3-s3.webp",
+          "text": {
+            "en": "The view from the high pasture is absolutely UNREAL. You can see three countries. The snow on the mountaintops glitters like diamonds. Eagles circle overhead. And below, the whole valley spreads out like a painting — tiny villages, church steeples, the dark forests. Heidi lies in the grass with flowers all around her and just STARES at the sky. She tells Peter this is the most beautiful place in the world. Peter shrugs. He's never known anything else.",
+            "zh": "高山牧场的景色绝对不真实。你能看到三个国家。山顶的雪像钻石一样闪闪发光。老鹰在头顶盘旋。下面，整个山谷铺展开来像一幅画——小小的村庄、教堂尖顶、深色的森林。海蒂躺在草地上，四周全是花，就那么盯着天空看。她跟彼得说这是世界上最美的地方。彼得耸耸肩。他没见过别的地方。",
+            "es": "La vista desde los pastos altos es absolutamente IRREAL. Se ven tres países. La nieve en las cumbres brilla como diamantes. Las águilas dan vueltas arriba. Y abajo, todo el valle se extiende como una pintura — pueblitos, campanarios, bosques oscuros. Heidi se acuesta en el pasto rodeada de flores y solo MIRA el cielo. Le dice a Pedro que este es el lugar más hermoso del mundo. Pedro se encoge de hombros. Nunca ha conocido otra cosa."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/heidi/art/ch3-s4.webp",
+          "text": {
+            "en": "Peter's kind of jealous, honestly. Before Heidi showed up, he was the only kid on the mountain. Now the goats like HER better. They follow her around instead of listening to him. And Grandfather, who never gave Peter the time of day, now sends him off with extra food and tells him to watch over Heidi. Peter sulks about this. But also? He's kind of glad she's there. He just doesn't know how to say it.",
+            "zh": "彼得其实有点吃醋。海蒂来之前，山上就他一个小孩。现在山羊们更喜欢她了，都跟着她跑，不听他的。而且爷爷以前从来不搭理彼得，现在给他带上额外的食物，还让他照看海蒂。彼得心里不爽。但其实呢？他挺高兴她在这里的。他就是不知道怎么说出口。",
+            "es": "Pedro tiene algo de celos, la verdad. Antes de que Heidi llegara, él era el único niño en la montaña. Ahora las cabras la prefieren a ELLA. La siguen en vez de hacerle caso. Y el abuelo, que nunca le daba la hora a Pedro, ahora le manda comida extra y le dice que cuide a Heidi. Pedro se enfurruña. ¿Pero también? Está contento de que ella esté ahí. Solo no sabe cómo decirlo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/heidi/art/ch3-s5.webp",
+          "text": {
+            "en": "They also visit Peter's grandmother — this sweet, blind old woman who lives in a crumbling cottage that literally shakes when the wind blows. The shutters are falling off. The roof leaks. Heidi is HORRIFIED. She starts telling Grandfather about it and pestering him to fix it. And one day, he actually goes down there with his tools and nails the shutters back on, patches the roof. Peter's grandmother cries. Nobody has helped her in years.",
+            "zh": "他们还去看了彼得的奶奶——一个善良的盲老太太，住在一个摇摇欲坠的破房子里，风一吹整个房子都在抖。窗板快掉了，屋顶漏水。海蒂看了特别心疼。她回去就跟爷爷说，一直缠着他去修。有一天，爷爷真的带着工具下去了，把窗板钉好，补了屋顶。彼得的奶奶哭了。好多年没人帮过她了。",
+            "es": "También visitan a la abuela de Pedro — una anciana dulce y ciega que vive en una casita que se desmorona, que literalmente tiembla cuando sopla el viento. Los postigos se caen. El techo gotea. Heidi está HORRORIZADA. Empieza a contarle al abuelo y a insistirle que lo arregle. Y un día, él baja con sus herramientas, clava los postigos, parchea el techo. La abuela de Pedro llora. Nadie la había ayudado en años."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/heidi/art/ch3-s6.webp",
+          "text": {
+            "en": "These mountain days are the happiest of Heidi's life. Summers with the goats and the wildflowers, winters when the snow piles up to the windows and Grandfather pulls her on a sled down to Peter's grandmother. She learns the names of every peak, every bird call, every cloud formation. The mountain becomes her whole world, her whole heart. Which is exactly what makes what happens next so devastating.",
+            "zh": "这些山上的日子是海蒂一生中最快乐的时光。夏天跟山羊一起在野花间，冬天雪堆到窗户那么高，爷爷拉着雪橇带她去看彼得的奶奶。她学会了每座山峰的名字，每种鸟叫，每种云的样子。这座山成了她的整个世界，整颗心。而正因为如此，接下来发生的事才那么让人崩溃。",
+            "es": "Estos días en la montaña son los más felices de la vida de Heidi. Veranos con las cabras y las flores silvestres, inviernos cuando la nieve llega hasta las ventanas y el abuelo la lleva en trineo hasta donde la abuela de Pedro. Aprende el nombre de cada pico, cada canto de pájaro, cada formación de nubes. La montaña se vuelve todo su mundo, todo su corazón. Y por eso lo que pasa después es tan devastador."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Taken to Frankfurt",
+        "zh": "被带去法兰克福",
+        "es": "Llevada a Frankfurt"
+      },
+      "coverImage": "/classic/heidi/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/heidi/art/ch4-s1.webp",
+          "text": {
+            "en": "Aunt Dete comes BACK. And she has a 'wonderful opportunity' for Heidi. There's a rich man in Frankfurt named Herr Sesemann whose daughter Clara is in a wheelchair. Clara needs a companion — someone her age to keep her company while she studies with her tutor. Good food, nice clothes, education. Dete acts like she's doing Heidi a FAVOR. Grandfather sees right through it. He says NO. Absolutely not. You are NOT taking this child.",
+            "zh": "德特姨妈回来了。她给海蒂带来一个'绝好的机会'。法兰克福有个富人叫赛斯曼先生，他女儿克拉拉坐轮椅。克拉拉需要个小伙伴——一个同龄人在她跟家教学习时陪她。好吃好喝好衣服还能受教育。德特说得好像是在帮海蒂一样。爷爷一眼就看穿了。他说不行。绝对不行。你不许把这孩子带走。",
+            "es": "La tía Dete VUELVE. Y trae una 'maravillosa oportunidad' para Heidi. Hay un hombre rico en Frankfurt llamado Herr Sesemann cuya hija Clara está en silla de ruedas. Clara necesita una compañera — alguien de su edad que le haga compañía mientras estudia con su tutor. Buena comida, ropa bonita, educación. Dete actúa como si le estuviera haciendo un FAVOR a Heidi. El abuelo lo ve todo claro. Dice que NO. Absolutamente no. NO te vas a llevar a esta niña."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/heidi/art/ch4-s2.webp",
+          "text": {
+            "en": "But Dete is RUTHLESS. She threatens him — says the law is on her side, says Heidi needs proper schooling, says he's being selfish keeping her up on a mountain like a wild animal. And the worst part? She grabs Heidi when Grandfather isn't looking and RUSHES her down the mountain so fast the girl can't even say goodbye. Heidi keeps saying, 'Wait, let me go back! I need to say goodbye to Grandfather! I need to say goodbye to Peter!' But Dete won't stop.",
+            "zh": "但德特太狠了。她威胁他——说法律站她这边，说海蒂需要正规教育，说他把孩子留在山上像养野兽一样是自私。最糟糕的是？她趁爷爷不注意拉着海蒂就往山下跑，快到海蒂连再见都来不及说。海蒂一直说：'等等，让我回去！我要跟爷爷说再见！我要跟彼得说再见！'但德特根本不停。",
+            "es": "Pero Dete es DESPIADADA. Lo amenaza — dice que la ley está de su lado, que Heidi necesita educación, que él es egoísta por tenerla en la montaña como un animal salvaje. ¿Y lo peor? Agarra a Heidi cuando el abuelo no mira y la ARRASTRA montaña abajo tan rápido que la niña ni puede despedirse. Heidi sigue diciendo: '¡Espera, déjame volver! ¡Necesito despedirme del abuelo! ¡Necesito despedirme de Pedro!' Pero Dete no para."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/heidi/art/ch4-s3.webp",
+          "text": {
+            "en": "Frankfurt is a NIGHTMARE for Heidi. The Sesemann house is huge and grand and completely suffocating. Everything is dark wood, heavy curtains, closed windows. There's a terrifying housekeeper named Fräulein Rottenmeier who runs the place like a military operation. Heidi's first offense? She tries to open a window to see if there are mountains. There aren't. Just buildings. Rows and rows of buildings. She can't even see the sky properly.",
+            "zh": "法兰克福对海蒂来说是一场噩梦。赛斯曼家很大很气派，但让人窒息。到处是深色木头、厚重窗帘、关着的窗户。有个吓人的女管家叫罗特迈尔小姐，把这里管得像军营。海蒂第一个'罪行'？她想打开窗户看看有没有山。没有。只有楼房。一排又一排的楼房。她连天空都看不全。",
+            "es": "Frankfurt es una PESADILLA para Heidi. La casa Sesemann es enorme, elegante, y completamente sofocante. Todo es madera oscura, cortinas pesadas, ventanas cerradas. Hay un ama de llaves aterradora llamada Señorita Rottenmeier que dirige el lugar como operación militar. ¿La primera ofensa de Heidi? Intenta abrir una ventana para ver si hay montañas. No las hay. Solo edificios. Filas y filas de edificios. Ni siquiera puede ver el cielo bien."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/heidi/art/ch4-s4.webp",
+          "text": {
+            "en": "Fräulein Rottenmeier is the WORST. She hates everything about Heidi. Heidi doesn't know how to use silverware properly. She doesn't know how to curtsy. She talks about goats at dinner. She called the tutor 'funny-looking' to his face. Rottenmeier tries to rename her 'Adelheid' because 'Heidi' isn't a proper name. Every single day is a new list of things Heidi does wrong. The poor kid can't win.",
+            "zh": "罗特迈尔小姐是最讨厌的人。她看海蒂哪儿都不顺眼。海蒂不会用刀叉。不会行礼。吃饭时聊山羊。她当面说家教老师'长得好好笑'。罗特迈尔要把她名字改成'阿德莱德'，因为'海蒂'不是正式名字。每天都有新的罪名。这孩子怎么做都不对。",
+            "es": "La Señorita Rottenmeier es lo PEOR. Odia todo de Heidi. Heidi no sabe usar los cubiertos bien. No sabe hacer reverencia. Habla de cabras durante la cena. Le dijo al tutor 'chistoso' en su cara. Rottenmeier intenta rebautizarla 'Adelheid' porque 'Heidi' no es un nombre apropiado. Cada día es una nueva lista de cosas que Heidi hace mal. La pobre niña no puede ganar."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/heidi/art/ch4-s5.webp",
+          "text": {
+            "en": "But Clara? Clara is LOVELY. She's been stuck in that wheelchair in that dark house with only Rottenmeier for company, and Heidi is like a burst of sunshine walking in. Clara laughs more in one day with Heidi than she has in months. They become instant best friends. Heidi tells her about the mountains, the goats, the sunsets. Clara listens with these huge shining eyes and says, 'I wish I could see it.' And Heidi says, 'You will! I'll take you there someday!'",
+            "zh": "但克拉拉？克拉拉超级好。她一直困在轮椅上，在那个阴暗的房子里，只有罗特迈尔作伴，海蒂就像一束阳光闯了进来。克拉拉跟海蒂在一起一天笑的比过去几个月都多。她们立刻成了最好的朋友。海蒂跟她讲山上的事、山羊、日落。克拉拉睁着亮闪闪的大眼睛听，说：'我好想亲眼看看。'海蒂说：'你一定能的！总有一天我带你去！'",
+            "es": "¿Pero Clara? Clara es ENCANTADORA. Ha estado atrapada en esa silla de ruedas en esa casa oscura con solo Rottenmeier de compañía, y Heidi es como un rayo de sol entrando por la puerta. Clara se ríe más en un día con Heidi que en meses. Se vuelven mejores amigas al instante. Heidi le cuenta de las montañas, las cabras, los atardeceres. Clara escucha con esos ojos enormes y brillantes y dice: 'Ojalá pudiera verlo.' Y Heidi dice: '¡Lo vas a ver! ¡Te llevo algún día!'"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/heidi/art/ch4-s6.webp",
+          "text": {
+            "en": "There's this one scene that absolutely WRECKED me. Heidi sneaks out of the house and climbs a church tower because someone told her you could see far away from up high. She climbs all the way to the top, looks out, and... no mountains. Just the flat city stretching forever. She comes back down crying. The tower-keeper finds her and gives her a basket of kittens to cheer her up. She brings them home and Rottenmeier literally SCREAMS. It would be funny if Heidi wasn't so heartbroken underneath.",
+            "zh": "有一个场景真的把我看哭了。海蒂偷偷溜出去爬了一座教堂塔楼，因为有人跟她说从高处能看很远。她爬到最顶上，往外看……没有山。只有平坦的城市无边无际地延伸。她哭着爬下来。看塔人给了她一篮子小猫来逗她开心。她把猫带回家，罗特迈尔直接尖叫。本来挺好笑的，但海蒂心里那么难过，你就笑不出来了。",
+            "es": "Hay una escena que me DESTROZÓ. Heidi se escapa de la casa y sube una torre de iglesia porque alguien le dijo que desde arriba se ve lejos. Sube hasta la cima, mira afuera, y... no hay montañas. Solo la ciudad plana extendiéndose para siempre. Baja llorando. El cuidador de la torre le da una canasta de gatitos para animarla. Los lleva a casa y Rottenmeier literalmente GRITA. Sería gracioso si Heidi no estuviera tan destrozada por dentro."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/heidi/art/ch4-s7.webp",
+          "text": {
+            "en": "Heidi tries SO hard to be good. She learns to read — actually learns super fast once she's motivated. She saves her soft white bread rolls from dinner to bring to Peter's grandmother who can only eat soft bread because she has no teeth. She puts on the fancy dresses without complaining. She does everything they ask. But every night, she lies in bed in that big dark room and thinks about the sound of the wind in the fir trees. And every night, it gets a little harder to breathe.",
+            "zh": "海蒂真的很努力想表现好。她学会了认字——有了动力之后学得飞快。她把晚餐的白面包卷攒起来要带给彼得的奶奶，因为奶奶没牙只能吃软面包。她穿上那些华丽的裙子也不抱怨。他们要求什么她都做了。但每天晚上，她躺在那个又大又暗的房间里，想着枞树间风的声音。每一个晚上，呼吸都变得更难一点。",
+            "es": "Heidi se esfuerza TANTO por portarse bien. Aprende a leer — de hecho aprende super rápido una vez que tiene motivación. Guarda sus panecillos blancos suaves de la cena para llevárselos a la abuela de Pedro que solo puede comer pan suave porque no tiene dientes. Se pone los vestidos elegantes sin quejarse. Hace todo lo que le piden. Pero cada noche, se acuesta en esa habitación grande y oscura y piensa en el sonido del viento entre los abetos. Y cada noche, se le hace un poquito más difícil respirar."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Homesick",
+        "zh": "思乡",
+        "es": "Nostalgia"
+      },
+      "coverImage": "/classic/heidi/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/heidi/art/ch5-s1.webp",
+          "text": {
+            "en": "Okay this is the part that RUINS me. Heidi stops eating. Not like 'I'm not hungry' but like she physically cannot swallow. She gets thinner. She gets quieter. The sparkle just... drains out of her. Clara notices and gets scared. Even Rottenmeier notices something is wrong but just scolds her for being ungrateful. Because yeah, obviously the cure for a devastated child is to yell at her more.",
+            "zh": "好，这是让我崩溃的部分。海蒂不吃饭了。不是那种'我不饿'，而是她真的咽不下去。她越来越瘦，越来越安静。那种光芒从她身上一点点消失了。克拉拉注意到了，很害怕。连罗特迈尔都发现不对劲了，但她只会骂海蒂不知好歹。对啊，一个伤心的孩子你多骂骂就好了是吧。",
+            "es": "Bueno, esta es la parte que me DESTRUYE. Heidi deja de comer. No como 'no tengo hambre' sino que físicamente no puede tragar. Se pone más flaca. Más callada. Ese brillo simplemente... se apaga. Clara lo nota y se asusta. Hasta Rottenmeier nota que algo está mal pero solo la regaña por ser malagradecida. Porque claro, obviamente la cura para una niña destrozada es gritarle más."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/heidi/art/ch5-s2.webp",
+          "text": {
+            "en": "Here's the thing about Heidi's homesickness — it's not just 'I miss home.' It's PHYSICAL. She feels it in her chest, in her stomach, in her bones. She once sees a painting of green meadows in a book and bursts into tears so hard she can't stop. She hears someone say the word 'mountain' and her face just crumbles. She tries to hide it because she doesn't want to upset Clara. She pushes it all down. And that? That's where it gets dangerous.",
+            "zh": "海蒂的思乡不只是'我想家'。是身体上的。她的胸口疼，肚子疼，骨头都疼。她有次在书里看到一张绿色草地的画，哭到停不下来。她听到有人说'山'这个字，脸一下子就垮了。她努力忍着因为不想让克拉拉难过。她把所有的痛苦都往心里压。而这？就是危险的开始。",
+            "es": "Lo que pasa con la nostalgia de Heidi es que no es solo 'extraño mi casa'. Es FÍSICA. La siente en el pecho, en el estómago, en los huesos. Una vez ve una pintura de prados verdes en un libro y llora tan fuerte que no puede parar. Escucha a alguien decir la palabra 'montaña' y su cara se desmorona. Intenta ocultarlo porque no quiere molestar a Clara. Se lo traga todo. ¿Y eso? Ahí es donde se pone peligroso."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/heidi/art/ch5-s3.webp",
+          "text": {
+            "en": "She starts hoarding white bread rolls. Every dinner, she quietly slips her roll into her pocket. She's saving them for Peter's blind grandmother who told her the hard village bread hurt her gums. Heidi has this whole plan — when she finally goes home (because she HAS to go home, she tells herself every day), she'll bring a whole bag of soft rolls. It's the most heartbreaking thing because it shows she's still thinking about OTHERS while she's falling apart herself.",
+            "zh": "她开始藏白面包卷。每次晚餐，她都悄悄把面包放进口袋。她在给彼得的盲奶奶攒着——奶奶说过村里的硬面包硌牙。海蒂有个计划——等她终于回家的时候（因为她一定会回家的，她每天都这么告诉自己），她要带一大袋软面包回去。这真的太让人心碎了，因为她自己都快撑不住了，心里想的还是别人。",
+            "es": "Empieza a guardar panecillos blancos. Cada cena, discretamente mete su pan en el bolsillo. Los está guardando para la abuela ciega de Pedro que le dijo que el pan duro del pueblo le lastimaba las encías. Heidi tiene todo un plan — cuando por fin vuelva a casa (porque TIENE que volver, se dice cada día), va a llevar una bolsa entera de panecillos suaves. Es lo más desgarrador porque muestra que sigue pensando en LOS DEMÁS mientras ella se desmorona."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/heidi/art/ch5-s4.webp",
+          "text": {
+            "en": "One day the tutor Sebastian catches her crying and asks what's wrong. She can barely get the words out. 'I want to go home. I want to see Grandfather. I want to hear the fir trees.' He tells her she can't — not yet, maybe someday. And she nods and wipes her face and goes back to her lessons. But that night she cries into her pillow until it's soaked. She cries silently because Rottenmeier told her crying is 'vulgar.' A child was told that CRYING is vulgar. I cannot.",
+            "zh": "有一天仆人塞巴斯蒂安看到她哭，问她怎么了。她话都说不出来。'我想回家。我想见爷爷。我想听枞树的声音。'他说她不能走——还不行，也许以后吧。她点点头，擦了脸，回去上课了。但那天晚上她对着枕头哭到枕头湿透。她是无声地哭，因为罗特迈尔告诉她哭是'粗俗的'。一个孩子被告知哭是粗俗的。我真的受不了。",
+            "es": "Un día el sirviente Sebastián la descubre llorando y le pregunta qué le pasa. Apenas puede hablar. 'Quiero irme a casa. Quiero ver al abuelo. Quiero oír los abetos.' Él le dice que no puede — aún no, quizás algún día. Y ella asiente, se limpia la cara y vuelve a sus lecciones. Pero esa noche llora en su almohada hasta empaparla. Llora en silencio porque Rottenmeier le dijo que llorar es 'vulgar'. A una NIÑA le dijeron que llorar es vulgar. No puedo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/heidi/art/ch5-s5.webp",
+          "text": {
+            "en": "Clara's grandmother comes to visit — a completely different person from Rottenmeier. She's warm, she's wise, she actually SEES Heidi. She reads to her, she teaches her to pray, and she says something that sticks: 'When things are too hard to bear, you tell God about it, and He'll help you.' Heidi takes this literally. She starts praying every single night to go home. Weeks pass. Nothing happens. She stops praying. She tells the grandmother, 'God isn't listening.' And the grandmother says, 'He always listens. Sometimes the answer takes time.'",
+            "zh": "克拉拉的奶奶来看望——跟罗特迈尔完全是两种人。她温暖、智慧、她真的看得见海蒂。她给海蒂读书，教她祈祷，还说了句让人记住的话：'如果事情难以忍受，你就跟上帝说，他会帮你的。'海蒂真的信了。她每天晚上祈祷回家。好几个星期过去了。什么都没发生。她不再祈祷了。她跟奶奶说：'上帝没有在听。'奶奶说：'他一直在听。有时候答案需要时间。'",
+            "es": "La abuela de Clara viene de visita — una persona completamente diferente a Rottenmeier. Es cálida, sabia, realmente VE a Heidi. Le lee, le enseña a rezar, y le dice algo que se le queda: 'Cuando las cosas sean muy difíciles, cuéntaselo a Dios, y Él te va a ayudar.' Heidi se lo toma literal. Empieza a rezar cada noche para volver a casa. Pasan semanas. Nada pasa. Deja de rezar. Le dice a la abuela: 'Dios no me escucha.' Y la abuela dice: 'Siempre escucha. A veces la respuesta toma tiempo.'"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/heidi/art/ch5-s6.webp",
+          "text": {
+            "en": "Heidi's grief is so quiet and so deep that it breaks my heart. She doesn't throw tantrums. She doesn't rebel. She just fades. Day by day, the mountain girl who ran barefoot through wildflowers becomes a pale, silent shadow in a dark house. She obeys every rule, wears every stiff dress, sits through every lesson. And nobody understands that this perfect obedience isn't improvement — it's the sound of a spirit breaking. Something has to give. And it does.",
+            "zh": "海蒂的悲伤那么安静那么深，看得我心碎。她不发脾气，不反抗。她只是一点点消失。日复一日，那个在野花间光脚跑的山里姑娘，变成了一个苍白的、沉默的影子，困在阴暗的房子里。她服从每一条规矩，穿每一件硬邦邦的裙子，坐着上完每一堂课。没人明白这种完美的乖巧不是进步——而是一颗心碎裂的声音。总有什么要撑不住了。果然。",
+            "es": "La tristeza de Heidi es tan callada y tan profunda que me rompe el corazón. No hace berrinches. No se rebela. Solo se apaga. Día a día, la niña de la montaña que corría descalza entre flores se convierte en una sombra pálida y silenciosa en una casa oscura. Obedece cada regla, se pone cada vestido rígido, aguanta cada lección. Y nadie entiende que esa obediencia perfecta no es mejoría — es el sonido de un espíritu quebrándose. Algo tiene que ceder. Y cede."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Mysterious Sleepwalker",
+        "zh": "神秘的梦游者",
+        "es": "La sonámbula misteriosa"
+      },
+      "coverImage": "/classic/heidi/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/heidi/art/ch6-s1.webp",
+          "text": {
+            "en": "So the Sesemann house has a GHOST. At least, that's what everyone thinks. Every morning the front door is found wide open. Every single morning. The servants are terrified. Rottenmeier is convinced it's a supernatural visitation. They put locks on the door — still opens. They station someone to watch — the person falls asleep and the door opens anyway. The whole household is in a PANIC.",
+            "zh": "赛斯曼家闹鬼了。至少大家是这么想的。每天早上大门都会被发现敞开着。每一个早上。仆人们吓坏了。罗特迈尔坚信是鬼在作祟。他们把门锁了——还是会开。安排人看着——那人睡着了门还是开了。全家上下都慌了。",
+            "es": "La casa Sesemann tiene un FANTASMA. Al menos, eso creen todos. Cada mañana la puerta principal aparece abierta de par en par. Cada mañana. Los sirvientes están aterrados. Rottenmeier está convencida de que es una visita sobrenatural. Le ponen cerrojos a la puerta — sigue abriéndose. Ponen a alguien de guardia — la persona se duerme y la puerta se abre de todas formas. Toda la casa está en PÁNICO."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/heidi/art/ch6-s2.webp",
+          "text": {
+            "en": "Herr Sesemann — Clara's father — comes home to deal with the crisis. He brings his friend, the family doctor, and they decide to stay up all night to catch the ghost. They sit in the dark hallway with a lamp and wait. And at midnight... they hear soft footsteps. The front door creaks open. They grab the lamp and there, standing in the doorway in her white nightgown, eyes wide open but completely asleep — is Heidi.",
+            "zh": "赛斯曼先生——克拉拉的爸爸——赶回家处理这件事。他带了好朋友，也就是家庭医生，两人决定通宵守着抓鬼。他们坐在黑暗的走廊里，点着灯等。半夜……他们听到轻轻的脚步声。大门吱呀一声打开了。他们举起灯——门口站着的，穿着白色睡衣，眼睛睁着但完全在梦游的——是海蒂。",
+            "es": "Herr Sesemann — el papá de Clara — vuelve a casa para resolver la crisis. Trae a su amigo, el médico de la familia, y deciden quedarse despiertos toda la noche para atrapar al fantasma. Se sientan en el pasillo oscuro con una lámpara y esperan. Y a medianoche... escuchan pasos suaves. La puerta se abre con un crujido. Agarran la lámpara y ahí, parada en la puerta con su camisón blanco, ojos abiertos pero completamente dormida — está Heidi."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/heidi/art/ch6-s3.webp",
+          "text": {
+            "en": "She's SLEEPWALKING. Every night, her sleeping body does what her waking mind won't let her — it tries to go home. She walks to the front door and opens it, looking for the mountain path. Her body is literally trying to escape even while she's unconscious. When the doctor gently wakes her, she's confused and shivering, standing barefoot on cold stone. She has no idea how she got there. She thinks she was dreaming about the fir trees.",
+            "zh": "她在梦游。每天晚上，她沉睡的身体做着清醒时不敢做的事——试图回家。她走到大门前把门打开，在找上山的路。她的身体在无意识中都在试图逃走。医生轻轻叫醒她时，她又困惑又发抖，光着脚站在冰冷的石地板上。她完全不知道自己怎么到这里的。她说她在梦见枞树。",
+            "es": "Está SONÁMBULA. Cada noche, su cuerpo dormido hace lo que su mente despierta no le permite — intenta irse a casa. Camina hasta la puerta y la abre, buscando el camino de la montaña. Su cuerpo literalmente intenta escapar incluso mientras está inconsciente. Cuando el doctor la despierta suavemente, ella está confundida y temblando, descalza en la piedra fría. No tiene idea de cómo llegó ahí. Cree que estaba soñando con los abetos."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/heidi/art/ch6-s4.webp",
+          "text": {
+            "en": "The doctor examines her the next day and what he finds is alarming. She's malnourished. She's barely sleeping. She has dark circles under her eyes. She flinches at loud noises. And when he asks her gently, 'Heidi, do you want to go home?' she can't even answer. She just BREAKS. Months of bottled-up grief pour out of this tiny girl in huge, shaking sobs. She can't stop. She can't breathe. She cries like something inside her has finally shattered.",
+            "zh": "医生第二天给她做了检查，结果让人担忧。她营养不良，几乎睡不着觉，眼下有黑眼圈，听到大声音就吓一跳。他轻声问：'海蒂，你想回家吗？'她连回答都做不到。她就崩了。几个月压抑的悲伤从这个小小的身体里倾泻而出，她浑身颤抖地大哭。停不下来。喘不上气。她哭得好像心里有什么东西终于碎了。",
+            "es": "El doctor la examina al día siguiente y lo que encuentra es alarmante. Está desnutrida. Apenas duerme. Tiene ojeras. Se estremece con los ruidos fuertes. Y cuando le pregunta suavemente: 'Heidi, ¿quieres irte a casa?' ella ni puede contestar. Se QUIEBRA. Meses de dolor guardado salen de esta niñita en sollozos enormes y temblorosos. No puede parar. No puede respirar. Llora como si algo dentro de ella finalmente se hubiera roto."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/heidi/art/ch6-s5.webp",
+          "text": {
+            "en": "The doctor doesn't sugarcoat it. He tells Herr Sesemann: 'This child is dying. Not from any disease — from homesickness. If you don't send her home IMMEDIATELY, she will not survive. She's already sleepwalking, which means her nervous system is breaking down. The next stage is fever and collapse.' Herr Sesemann is horrified. He had no idea. Nobody told him. Rottenmeier certainly didn't mention it was this serious.",
+            "zh": "医生没有拐弯抹角。他跟赛斯曼先生说：'这孩子快不行了。不是因为什么病——是思乡。如果你不马上送她回家，她活不了。她已经在梦游了，说明她的神经系统在崩溃。下一步就是发烧和倒下。'赛斯曼先生震惊了。他完全不知道。没人告诉他。罗特迈尔当然不会说这么严重。",
+            "es": "El doctor no lo endulza. Le dice a Herr Sesemann: 'Esta niña se está muriendo. No de ninguna enfermedad — de nostalgia. Si no la manda a casa INMEDIATAMENTE, no va a sobrevivir. Ya está sonámbula, lo que significa que su sistema nervioso está colapsando. La siguiente fase es fiebre y derrumbe.' Herr Sesemann está horrorizado. No tenía idea. Nadie le dijo. Rottenmeier ciertamente no mencionó que fuera tan grave."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/heidi/art/ch6-s6.webp",
+          "text": {
+            "en": "And THIS is the part that gets me about Clara. She loves Heidi so much. She doesn't want her to leave. She'll be alone again in this dark house with Rottenmeier. But she looks at her friend — this fading, sleepwalking, starving little girl who just needs the mountain air — and she lets go. She says, 'Go home, Heidi. Go back to your grandfather.' She says it with tears streaming down her face. Because that's what real love does. It lets go when it has to.",
+            "zh": "而这就是克拉拉让我感动的地方。她那么爱海蒂，不想让她走。她又要一个人待在这个阴暗的房子里跟罗特迈尔作伴了。但她看着她的朋友——这个正在消逝的、梦游的、吃不下饭的小女孩，她只需要山上的空气——然后克拉拉放手了。她说：'回家吧，海蒂。回到你爷爷那里去。'她的眼泪流满了脸。因为真正的爱就是这样。该放手的时候，就放手。",
+            "es": "Y ESTA es la parte que me destroza de Clara. Ama tanto a Heidi. No quiere que se vaya. Va a estar sola otra vez en esta casa oscura con Rottenmeier. Pero mira a su amiga — esta niñita que se apaga, que camina dormida, que no come, que solo necesita el aire de la montaña — y la deja ir. Dice: 'Vete a casa, Heidi. Vuelve con tu abuelo.' Lo dice con lágrimas cayéndole por la cara. Porque eso es lo que hace el amor de verdad. Deja ir cuando tiene que hacerlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Going Home",
+        "zh": "回家",
+        "es": "De vuelta a casa"
+      },
+      "coverImage": "/classic/heidi/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/heidi/art/ch7-s1.webp",
+          "text": {
+            "en": "The journey home is everything. They put Heidi on a train with Sebastian. She sits at the window, clutching her bag of white bread rolls for Peter's grandmother. The landscape slowly changes — flat fields give way to hills, hills give way to mountains. And when she sees the first REAL mountain peak, snow-capped against the blue sky, she gasps so loud that Sebastian jumps. 'They're there! They're still there!' Like she was afraid they might have disappeared while she was gone.",
+            "zh": "回家的旅途承载了一切。他们让海蒂跟塞巴斯蒂安坐上火车。她坐在窗边，紧紧抱着给彼得奶奶攒的白面包袋子。窗外的风景慢慢变了——平原变成丘陵，丘陵变成山脉。当她看到第一座真正的雪山，白色的山尖顶着蓝天，她大声倒吸一口气，把塞巴斯蒂安吓了一跳。'它们在那儿！它们还在那儿！'好像她害怕她不在的时候山会消失。",
+            "es": "El viaje de vuelta lo es todo. Suben a Heidi al tren con Sebastián. Se sienta junto a la ventana, aferrada a su bolsa de panecillos blancos para la abuela de Pedro. El paisaje va cambiando — los campos planos dan paso a colinas, las colinas dan paso a montañas. Y cuando ve el primer pico REAL de montaña, coronado de nieve contra el cielo azul, jadea tan fuerte que Sebastián se sobresalta. '¡Están ahí! ¡Siguen ahí!' Como si tuviera miedo de que hubieran desaparecido mientras ella no estaba."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/heidi/art/ch7-s2.webp",
+          "text": {
+            "en": "She gets off the train in the village and just starts RUNNING. Up the path, past the village, past Peter's hut — she barely stops to hand the bread rolls to the grandmother, who's crying and grabbing her hands. 'Heidi! The child has come back!' But Heidi can't stop. She has to get to the top. Her legs burn and her lungs ache but she keeps climbing, higher and higher, past the fir trees that are singing in the wind just like she remembered.",
+            "zh": "她在村里下了火车就开始跑。往上跑，经过村子，经过彼得家——她几乎没停，把面包塞给奶奶，奶奶哭着抓住她的手。'海蒂！这孩子回来了！'但海蒂停不下来。她必须到山顶。腿烧得疼，肺也疼，但她一直往上爬，越来越高，经过那些枞树——它们在风里唱歌，跟她记忆中一模一样。",
+            "es": "Se baja del tren en el pueblo y simplemente empieza a CORRER. Subiendo el camino, pasando el pueblo, pasando la cabaña de Pedro — apenas se detiene para darle los panecillos a la abuela, que llora y le agarra las manos. '¡Heidi! ¡La niña ha vuelto!' Pero Heidi no puede parar. Tiene que llegar arriba. Le arden las piernas y le duelen los pulmones pero sigue subiendo, más y más alto, pasando los abetos que cantan con el viento tal como los recordaba."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/heidi/art/ch7-s3.webp",
+          "text": {
+            "en": "And then she sees it. The little hut. The two fir trees. The bench where Grandfather sits. And there he IS — standing outside like he's been waiting. Maybe he has been. Every day since she left. Heidi runs into his arms and she can't speak, she just holds on so tight. And the Alm-Uncle — this gruff, silent, terrifying old hermit — wraps his arms around this tiny girl and his eyes are wet. Neither of them says a word for a long time. They don't need to.",
+            "zh": "然后她看到了。那个小木屋。两棵枞树。爷爷坐的长凳。而他就在那里——站在屋外，好像一直在等。也许他真的在等。从她走后的每一天。海蒂冲进他怀里，说不出话，只是紧紧抱着。而阿尔姆大叔——这个粗犷沉默可怕的老隐士——抱着这个小小的人，眼睛湿了。他们很久都没说话。不需要说。",
+            "es": "Y entonces lo ve. La casita. Los dos abetos. La banca donde se sienta el abuelo. Y ahí ESTÁ — parado afuera como si hubiera estado esperando. Quizás sí. Cada día desde que ella se fue. Heidi corre a sus brazos y no puede hablar, solo se aferra con todas sus fuerzas. Y el Tío del Alm — este viejo ermitaño brusco, callado, temible — envuelve a esta niñita con sus brazos y tiene los ojos húmedos. Ninguno dice nada por un largo rato. No necesitan hacerlo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/heidi/art/ch7-s4.webp",
+          "text": {
+            "en": "That first evening back, Heidi climbs to her hay bed in the loft and looks out the little round window. The mountains are turning pink. The fir trees hum. The goat bells ring in the distance. And she cries again — but these are DIFFERENT tears. Relief tears. Coming-home tears. The kind that feel like a dam breaking, like your whole body is finally exhaling after months of holding its breath. She falls asleep smiling. For the first time in months, she sleeps through the night.",
+            "zh": "回来的第一个晚上，海蒂爬上阁楼的干草床，从小圆窗望出去。群山正在变粉。枞树在哼歌。远处传来羊铃声。她又哭了——但这次的眼泪不一样。是如释重负的眼泪。回家的眼泪。那种像水坝决堤一样的、像你全身终于在憋了好几个月后呼出一口气的感觉。她笑着睡着了。好几个月来，她第一次一觉睡到天亮。",
+            "es": "Esa primera noche de vuelta, Heidi sube a su cama de heno en el desván y mira por la ventanita redonda. Las montañas se están poniendo rosas. Los abetos zumban. Las campanitas de las cabras suenan a lo lejos. Y llora otra vez — pero estas son lágrimas DIFERENTES. Lágrimas de alivio. Lágrimas de volver a casa. De esas que se sienten como una presa rompiéndose, como si todo tu cuerpo finalmente exhala después de meses aguantando la respiración. Se duerme sonriendo. Por primera vez en meses, duerme toda la noche de corrido."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/heidi/art/ch7-s5.webp",
+          "text": {
+            "en": "The recovery is almost instant. Within DAYS, the color comes back to her cheeks. She eats everything Grandfather puts in front of her — toasted cheese, fresh milk, dark bread. She runs barefoot through the grass again. She visits Peter's grandmother with the white rolls and the old woman holds them like treasure. 'The child thought of me,' she keeps saying. 'All that time in the big city and she thought of me.' Peter is so happy she's back that he actually SMILES, which according to the book is extremely rare.",
+            "zh": "恢复几乎是瞬间的。几天之内，她脸颊的红润就回来了。爷爷做什么她吃什么——烤奶酪、鲜牛奶、黑面包。她又光着脚在草地上跑了。她带着白面包去看彼得的奶奶，老人把面包捧在手里像宝贝一样。'这孩子想着我呢，'她一直说。'在大城市那么久，她还想着我。'彼得高兴得真的笑了出来，书上说他极少笑。",
+            "es": "La recuperación es casi instantánea. En DÍAS, el color vuelve a sus mejillas. Come todo lo que el abuelo le pone enfrente — queso tostado, leche fresca, pan negro. Corre descalza en el pasto otra vez. Visita a la abuela de Pedro con los panecillos blancos y la anciana los sostiene como un tesoro. 'La niña pensó en mí,' sigue diciendo. 'Todo ese tiempo en la ciudad grande y pensó en mí.' Pedro está tan contento de que volvió que de hecho SONRÍE, lo cual según el libro es extremadamente raro."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/heidi/art/ch7-s6.webp",
+          "text": {
+            "en": "But something has changed in Grandfather too. Before Heidi left, he was still fighting the world — refusing church, refusing school, refusing the village. Now? He carries Heidi down to the village church on Sunday. He GOES TO CHURCH. The whole congregation is STUNNED. He tells the pastor he'll send Heidi to school in winter when the snow makes the mountain path dangerous. It's the tiniest olive branch, but for the Alm-Uncle, it's a revolution. Heidi didn't just come back — she brought him back to the world.",
+            "zh": "但爷爷也变了。海蒂走之前，他还在跟全世界对抗——不去教堂、不去学校、不跟村里人来往。现在？他周日抱着海蒂下山去教堂了。他去了教堂。全教堂的人都惊呆了。他跟牧师说冬天山路危险的时候会送海蒂去上学。这只是一个小小的橄榄枝，但对阿尔姆大叔来说，这是一场革命。海蒂不只是回来了——她把他带回了人间。",
+            "es": "Pero algo cambió en el abuelo también. Antes de que Heidi se fuera, él seguía peleando con el mundo — rechazando la iglesia, la escuela, el pueblo. ¿Ahora? Carga a Heidi hasta la iglesia del pueblo el domingo. VA A LA IGLESIA. Toda la congregación está ATÓNITA. Le dice al pastor que mandará a Heidi a la escuela en invierno cuando la nieve haga el camino peligroso. Es la ramita de olivo más pequeña, pero para el Tío del Alm, es una revolución. Heidi no solo volvió — lo trajo de vuelta al mundo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "Clara's Miracle",
+        "zh": "克拉拉的奇迹",
+        "es": "El milagro de Clara"
+      },
+      "coverImage": "/classic/heidi/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/heidi/art/ch8-s1.webp",
+          "text": {
+            "en": "Months later, Clara comes to visit the mountain. She's carried up in a sedan chair because obviously there's no wheelchair path up an Alp. And when they set her down on the bench in front of the hut and she sees the view for the first time — the green valley, the snow peaks, the eagles — she starts crying. Not sad tears. OVERWHELMED tears. 'This is what you were telling me about,' she whispers. 'It's even more beautiful than I imagined.'",
+            "zh": "几个月后，克拉拉来山上看望。她是坐轿子被抬上来的，毕竟阿尔卑斯山没有轮椅路。当他们把她放在小屋前的长凳上，她第一次看到那景色——绿色的山谷、雪白的山峰、盘旋的鹰——她哭了。不是伤心的眼泪。是被震撼的眼泪。'这就是你跟我说的，'她轻声说。'比我想象的还要美。'",
+            "es": "Meses después, Clara viene a visitar la montaña. La suben en una silla de mano porque obviamente no hay camino para silla de ruedas por un Alpe. Y cuando la sientan en la banca frente a la cabaña y ve la vista por primera vez — el valle verde, los picos nevados, las águilas — empieza a llorar. No lágrimas tristes. Lágrimas de estar ABRUMADA. 'Esto es lo que me contabas,' susurra. 'Es aún más hermoso de lo que imaginé.'"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/heidi/art/ch8-s2.webp",
+          "text": {
+            "en": "Grandfather takes one look at this fragile city girl and just... adopts her too. He makes her warm goat milk every morning. He carries her to the sunny spots. He builds up her strength with fresh air and mountain food. Clara's cheeks get pink for the first time in her life. She drinks milk straight from the goat and says it's the most delicious thing she's ever tasted. The mountain is doing for Clara what it did for Heidi — bringing her back to life.",
+            "zh": "爷爷看了这个柔弱的城市女孩一眼就……也认领了她。他每天早上给她热羊奶。他把她抱到有阳光的地方。他用新鲜空气和山上的食物让她变强壮。克拉拉的脸颊生平第一次变得红润。她直接从山羊那儿喝奶说这是她喝过最好喝的东西。这座山正在对克拉拉做它对海蒂做过的事——让她重新活过来。",
+            "es": "El abuelo mira a esta frágil niña de ciudad y simplemente... la adopta también. Le prepara leche de cabra caliente cada mañana. La carga a los lugares soleados. Le fortalece con aire fresco y comida de montaña. Las mejillas de Clara se ponen rosas por primera vez en su vida. Bebe leche directamente de la cabra y dice que es lo más delicioso que ha probado. La montaña está haciendo por Clara lo que hizo por Heidi — devolverla a la vida."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/heidi/art/ch8-s3.webp",
+          "text": {
+            "en": "Okay but Peter does something TERRIBLE. He's jealous that Clara is stealing Heidi's attention. So one morning, when no one's looking, he pushes Clara's wheelchair down the mountain. It tumbles and SMASHES on the rocks below. Gone. Destroyed. When everyone discovers what happened, there's panic — Clara has no way to get around at all now. Peter is terrified of being caught but keeps quiet. It seems like the worst thing. But it turns out to be the best.",
+            "zh": "但彼得干了一件很过分的事。他嫉妒克拉拉抢了海蒂的注意力。有天早上趁没人看见，他把克拉拉的轮椅推下了山。轮椅翻滚着在岩石上摔得粉碎。没了。毁了。大家发现的时候都慌了——克拉拉现在根本没法移动了。彼得吓坏了不敢吭声。这看起来是最糟糕的事。但它变成了最好的事。",
+            "es": "Pero Pedro hace algo TERRIBLE. Tiene celos de que Clara le roba la atención de Heidi. Así que una mañana, cuando nadie mira, empuja la silla de ruedas de Clara montaña abajo. Da tumbos y se DESTROZA en las rocas. Se fue. Destruida. Cuando todos descubren lo que pasó, hay pánico — Clara no tiene forma de moverse ahora. Pedro está aterrado de que lo descubran pero se queda callado. Parece lo peor. Pero resulta ser lo mejor."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/heidi/art/ch8-s4.webp",
+          "text": {
+            "en": "Because now, with no wheelchair, Clara HAS to try standing. Grandfather holds her up on one side, Heidi on the other. Her legs are shaking, her face is white with fear. But the mountain grass is soft under her feet. The sun is on her face. And with Heidi saying, 'You can do it, Clara! You CAN!' — she takes one step. Then another. Then another. Her legs are weak and wobbly but they WORK. They've always worked. She just never had a reason to use them.",
+            "zh": "因为现在没有轮椅了，克拉拉必须尝试站起来。爷爷在一边扶着她，海蒂在另一边。她的腿在抖，脸吓得发白。但山上的草在脚下很柔软。阳光照在她脸上。海蒂说：'你可以的，克拉拉！你可以的！'——她迈出了一步。又一步。又一步。她的腿很弱，摇摇晃晃，但它们能动。一直都能动。她只是从来没有理由用它们。",
+            "es": "Porque ahora, sin silla de ruedas, Clara TIENE que intentar pararse. El abuelo la sostiene de un lado, Heidi del otro. Sus piernas tiemblan, su cara está blanca de miedo. Pero el pasto de la montaña es suave bajo sus pies. El sol está en su cara. Y con Heidi diciendo: '¡Tú puedes, Clara! ¡SÍ puedes!' — da un paso. Luego otro. Luego otro. Sus piernas están débiles y temblorosas pero FUNCIONAN. Siempre funcionaron. Solo nunca tuvo una razón para usarlas."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/heidi/art/ch8-s5.webp",
+          "text": {
+            "en": "Every day Clara walks a little more. A few steps become a dozen. A dozen becomes a walk to the fir trees. The mountain air, the goat milk, the sunshine, and Heidi's relentless encouragement are doing what years of Frankfurt doctors couldn't. Clara is WALKING. She's walking on a mountain in Switzerland and crying happy tears and Heidi is jumping up and down screaming, 'CLARA IS WALKING! GRANDFATHER, LOOK!' And the old man is standing there with the biggest, proudest smile you've ever seen.",
+            "zh": "每天克拉拉都多走一点。几步变成十几步。十几步变成走到枞树那儿。山上的空气、羊奶、阳光，还有海蒂不停的鼓励，做到了法兰克福多年的医生做不到的事。克拉拉在走路了。她在瑞士的山上走路，流着快乐的眼泪，海蒂在旁边蹦来蹦去大叫：'克拉拉在走路了！爷爷你看！'老人站在那里，脸上是你见过的最大最骄傲的笑容。",
+            "es": "Cada día Clara camina un poco más. Unos pasos se convierten en una docena. Una docena se convierte en una caminata hasta los abetos. El aire de montaña, la leche de cabra, el sol, y el ánimo incansable de Heidi están logrando lo que años de doctores en Frankfurt no pudieron. Clara está CAMINANDO. Está caminando en una montaña en Suiza llorando lágrimas de felicidad y Heidi está saltando y gritando: '¡CLARA ESTÁ CAMINANDO! ¡ABUELO, MIRA!' Y el viejo está ahí parado con la sonrisa más grande y orgullosa que hayas visto."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/heidi/art/ch8-s6.webp",
+          "text": {
+            "en": "When Clara's father arrives and sees his daughter STANDING UP and walking toward him on her own two legs — this powerful, composed businessman just completely FALLS APART. He can't believe it. He grabs her and holds her and sobs. Then he turns to the grandfather and says, 'How can I ever repay you?' And the old hermit says something like, 'The child did it herself. The mountain just gave her a reason.' And he's right. That's the whole message of this book.",
+            "zh": "当克拉拉的爸爸来了，看到他的女儿站着、用自己的双腿向他走来——这个有权有势、沉着冷静的商人彻底崩溃了。他不敢相信。他抱住她，紧紧抱着，放声大哭。然后他转向爷爷说：'我怎么报答你？'老隐士说了类似这样的话：'是孩子自己做到的。山只是给了她一个理由。'他说得对。这就是整本书要说的。",
+            "es": "Cuando el papá de Clara llega y ve a su hija DE PIE caminando hacia él con sus propias piernas — este hombre de negocios poderoso y compuesto simplemente se DESMORONA. No puede creerlo. La agarra, la abraza y solloza. Luego se voltea al abuelo y dice: '¿Cómo puedo pagarle?' Y el viejo ermitaño dice algo como: 'La niña lo hizo sola. La montaña solo le dio una razón.' Y tiene razón. Ese es todo el mensaje de este libro."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/heidi/art/ch8-s7.webp",
+          "text": {
+            "en": "Here's why Heidi hits different: it's not really about a girl who loves mountains. It's about how love HEALS. Heidi heals her grandfather's broken heart. The mountain heals Heidi's broken spirit. And together, Heidi and the mountain heal Clara's body. Every character in this book is stuck — stuck in grief, stuck in loneliness, stuck in a wheelchair — and love is what unsticks them. Not magic. Not medicine. Just a barefoot girl who sees the beauty in everything and everyone, and makes you want to see it too.",
+            "zh": "海蒂这本书为什么让人念念不忘：它不只是讲一个爱山的女孩。它讲的是爱如何治愈一切。海蒂治愈了爷爷破碎的心。山治愈了海蒂破碎的灵魂。而海蒂和山一起，治愈了克拉拉的身体。书里每个人都被困住了——困在悲伤里、困在孤独里、困在轮椅里——而爱是解开一切的力量。不是魔法，不是药物。只是一个光脚丫的小女孩，她看见万物和每个人的美好，也让你想要去看见。",
+            "es": "Esto es lo que hace que Heidi sea diferente: no es realmente sobre una niña que ama las montañas. Es sobre cómo el amor SANA. Heidi sana el corazón roto de su abuelo. La montaña sana el espíritu roto de Heidi. Y juntas, Heidi y la montaña sanan el cuerpo de Clara. Cada personaje en este libro está atascado — atascado en el dolor, en la soledad, en una silla de ruedas — y el amor es lo que los libera. No la magia. No la medicina. Solo una niña descalza que ve la belleza en todo y en todos, y te hace querer verla también."
+          }
+        }
+      ]
+    }
+  ]
+}

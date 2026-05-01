@@ -1,0 +1,848 @@
+{
+  "slug": "wuthering-heights",
+  "title": {
+    "en": "Wuthering Heights",
+    "zh": "呼啸山庄",
+    "es": "Cumbres Borrascosas"
+  },
+  "author": "Emily Brontë",
+  "coverImage": "/classic/wuthering-heights/cover.webp",
+  "languages": ["en", "zh", "es"],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Stranger at the Door",
+        "zh": "门前的陌生人",
+        "es": "El extraño en la puerta"
+      },
+      "coverImage": "/classic/wuthering-heights/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wuthering-heights/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so this guy Lockwood rents a house in the Yorkshire moors and decides to visit his landlord, Heathcliff. Big mistake. Wuthering Heights is this dark, wind-battered farmhouse on top of a hill where NOTHING feels welcoming. The dogs growl. The servants glare. Heathcliff barely speaks. Lockwood is like 'cool cool this is fine.'",
+            "zh": "好，故事是这样的：一个叫洛克伍德的人在约克郡荒原上租了房子，然后决定去拜访房东希斯克利夫。大错特错。呼啸山庄是一座又黑又破的农舍，立在山顶上，风吹得哐哐响，什么都不友好。狗在叫，仆人白眼，希斯克利夫话都不想说。洛克伍德心想'行吧没事儿。'",
+            "es": "Bueno, hay un tipo llamado Lockwood que alquila una casa en los páramos de Yorkshire y decide visitar a su casero, Heathcliff. Gran error. Cumbres Borrascosas es una granja oscura y azotada por el viento en lo alto de una colina donde NADA se siente acogedor. Los perros gruñen. Los sirvientes lo fulminan con la mirada. Heathcliff apenas habla. Lockwood piensa 'genial, todo bien.'"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wuthering-heights/art/ch1-s2.webp",
+          "text": {
+            "en": "There's this young woman there too — beautiful but MEAN. And a rough young man who seems like a servant but isn't exactly. The whole house has this vibe of misery and rage simmering under the surface. Like everyone here has been through something terrible and nobody will talk about it.",
+            "zh": "那里还有个年轻女人——漂亮但是超凶。还有一个粗犷的年轻男人，看起来像仆人但又不完全是。整个房子弥漫着一种压抑和愤怒的气息。就好像这里每个人都经历过可怕的事情，但谁都不愿意说。",
+            "es": "Hay una joven ahí también — hermosa pero CRUEL. Y un hombre joven y rudo que parece sirviente pero no exactamente. Toda la casa tiene esta vibra de miseria y rabia hirviendo bajo la superficie. Como si todos hubieran pasado por algo terrible y nadie quiere hablar de ello."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wuthering-heights/art/ch1-s3.webp",
+          "text": {
+            "en": "A snowstorm traps Lockwood overnight. They stick him in a room nobody uses. He finds scratched names on the windowsill — 'Catherine Earnshaw, Catherine Heathcliff, Catherine Linton' — over and over like an obsession. Then he finds her diary. And that's when things get WEIRD.",
+            "zh": "暴风雪困住了洛克伍德，他被安排在一个没人住的房间过夜。他发现窗台上刻满了名字——'凯瑟琳·恩肖，凯瑟琳·希斯克利夫，凯瑟琳·林顿'——反反复复像是执念。然后他发现了她的日记。这下事情开始离谱了。",
+            "es": "Una tormenta de nieve atrapa a Lockwood toda la noche. Lo meten en un cuarto que nadie usa. Encuentra nombres grabados en el alféizar — 'Catherine Earnshaw, Catherine Heathcliff, Catherine Linton' — una y otra vez como una obsesión. Luego encuentra su diario. Y ahí es cuando las cosas se ponen RARAS."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wuthering-heights/art/ch1-s4.webp",
+          "text": {
+            "en": "Lockwood has a nightmare — or IS it? A ghost child claws at the window crying 'Let me in! I've been wandering the moors for twenty years!' He screams. Heathcliff comes running, throws open the window, and BEGS: 'Cathy! Come in! Please!' This grown man is sobbing into the darkness for a ghost. TWENTY YEARS of grief.",
+            "zh": "洛克伍德做了个噩梦——或者那不是梦？一个鬼魂小孩在窗外抓挠哭喊'让我进去！我在荒原上游荡了二十年！'他尖叫起来。希斯克利夫跑过来，猛地打开窗户，哀求道：'凯西！进来吧！求你了！'一个成年男人对着黑暗哭泣呼唤一个鬼魂。二十年的悲痛。",
+            "es": "Lockwood tiene una pesadilla — ¿o no lo es? Una niña fantasma araña la ventana llorando '¡Déjame entrar! ¡Llevo veinte años vagando por los páramos!' Él grita. Heathcliff viene corriendo, abre la ventana de golpe y SUPLICA: '¡Cathy! ¡Entra! ¡Por favor!' Este hombre adulto está sollozando en la oscuridad por un fantasma. VEINTE AÑOS de dolor."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wuthering-heights/art/ch1-s5.webp",
+          "text": {
+            "en": "Lockwood is SHOOK. He goes back to his rented house and asks his housekeeper Nelly Dean what on earth is going on at Wuthering Heights. Who is Heathcliff? Who was Catherine? Why is everyone there so miserable? Nelly sighs and says 'sit down, it's a long story.' And oh. It IS.",
+            "zh": "洛克伍德被吓到了。他回到自己租的房子问管家耐莉·迪恩：呼啸山庄到底怎么回事？希斯克利夫是谁？凯瑟琳又是谁？为什么那里所有人都那么痛苦？耐莉叹了口气说'坐下吧，说来话长。'天哪，确实话长。",
+            "es": "Lockwood está IMPACTADO. Vuelve a su casa alquilada y le pregunta a su ama de llaves Nelly Dean qué demonios pasa en Cumbres Borrascosas. ¿Quién es Heathcliff? ¿Quién era Catherine? ¿Por qué todos ahí son tan miserables? Nelly suspira y dice 'siéntese, es una historia larga.' Y vaya. SÍ que lo es."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wuthering-heights/art/ch1-s6.webp",
+          "text": {
+            "en": "Nelly starts from the beginning. Old Mr. Earnshaw lives at Wuthering Heights with his two kids — Hindley and Catherine. He takes a trip to Liverpool and comes back carrying a filthy, starving orphan boy he found on the streets. 'This is Heathcliff,' he says. 'He's part of the family now.' And Hindley HATES this immediately.",
+            "zh": "耐莉从头开始讲。老恩肖先生住在呼啸山庄，有两个孩子——辛德利和凯瑟琳。他去利物浦出差回来的时候带了一个又脏又饿的孤儿，是他在街头捡的。'这是希斯克利夫，'他说，'从现在起他是家里人了。'辛德利当场就恨上了。",
+            "es": "Nelly empieza desde el principio. El viejo señor Earnshaw vive en Cumbres Borrascosas con sus dos hijos — Hindley y Catherine. Hace un viaje a Liverpool y vuelve cargando a un niño huérfano sucio y hambriento que encontró en las calles. 'Este es Heathcliff,' dice. 'Ahora es parte de la familia.' Y Hindley lo ODIA inmediatamente."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wuthering-heights/art/ch1-s7.webp",
+          "text": {
+            "en": "But Catherine? Catherine takes one look at this wild, dark-eyed boy and it's like she found her other half. They're inseparable from day one. Running across the moors, hiding in the heather, making their own world that nobody else can enter. It's not puppy love. It's something deeper. Something almost scary in how absolute it is.",
+            "zh": "但凯瑟琳呢？凯瑟琳看了这个野性的、深色眼睛的男孩一眼，就好像找到了自己另一半。从第一天起他们就形影不离。在荒原上奔跑，藏在石楠丛里，创造一个只属于他们的世界。这不是小孩子过家家。这是更深的东西。深到让人害怕的那种绝对。",
+            "es": "¿Pero Catherine? Catherine mira a este chico salvaje de ojos oscuros y es como si encontrara su otra mitad. Son inseparables desde el primer día. Corriendo por los páramos, escondiéndose entre los brezos, creando su propio mundo donde nadie más puede entrar. No es amor infantil. Es algo más profundo. Algo casi aterrador en lo absoluto que es."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wuthering-heights/art/ch1-s8.webp",
+          "text": {
+            "en": "Here's what you need to understand right away: this is NOT a love story where you root for the couple to get together. This is a story about two people whose love is so consuming it DESTROYS everyone around them. It's like watching a wildfire — beautiful and devastating at the same time. Buckle up.",
+            "zh": "你需要先搞清楚一件事：这不是那种你巴不得两个人在一起的爱情故事。这是两个人的爱强烈到毁灭了身边所有人的故事。就像看野火——美丽和毁灭同时发生。系好安全带。",
+            "es": "Esto es lo que necesitas entender de entrada: esta NO es una historia de amor donde animas a la pareja a estar junta. Es una historia sobre dos personas cuyo amor es tan devorador que DESTRUYE a todos a su alrededor. Es como ver un incendio forestal — hermoso y devastador al mismo tiempo. Prepárate."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wuthering-heights/art/ch1-s9.webp",
+          "text": {
+            "en": "The Yorkshire moors are basically another character in this book. Endless, wild, harsh, beautiful — just like Heathcliff and Catherine themselves. Emily Bronte grew up on moors like these and you can FEEL it in every page. The landscape isn't backdrop. It's the soul of the story.",
+            "zh": "约克郡的荒原基本上就是这本书里的另一个角色。无边无际、狂野、严酷、美丽——就像希斯克利夫和凯瑟琳本人。艾米莉·勃朗特就在这样的荒原上长大，你在每一页都能感受到。风景不是背景板，它是故事的灵魂。",
+            "es": "Los páramos de Yorkshire son básicamente otro personaje del libro. Infinitos, salvajes, duros, hermosos — igual que Heathcliff y Catherine. Emily Brontë creció en páramos como estos y lo SIENTES en cada página. El paisaje no es telón de fondo. Es el alma de la historia."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wuthering-heights/art/ch1-s10.webp",
+          "text": {
+            "en": "Old Mr. Earnshaw favors Heathcliff over his own son, which makes Hindley's jealousy TOXIC. When Mr. Earnshaw dies, Hindley inherits everything. And now he has power over the boy he's always despised. You already know this isn't going to end well. For anyone.",
+            "zh": "老恩肖先生偏爱希斯克利夫胜过自己的亲儿子，这让辛德利的嫉妒变得有毒。恩肖先生死后辛德利继承了一切。现在他对自己一直鄙视的男孩有了支配权。你已经知道这不会有好结局了。对任何人都不会。",
+            "es": "El viejo señor Earnshaw favorece a Heathcliff sobre su propio hijo, lo que hace que los celos de Hindley se vuelvan TÓXICOS. Cuando el señor Earnshaw muere, Hindley hereda todo. Y ahora tiene poder sobre el chico que siempre despreció. Ya sabes que esto no va a terminar bien. Para nadie."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The Orphan on the Moors",
+        "zh": "荒原上的孤儿",
+        "es": "El huérfano en los páramos"
+      },
+      "coverImage": "/classic/wuthering-heights/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wuthering-heights/art/ch2-s1.webp",
+          "text": {
+            "en": "With Mr. Earnshaw dead, Hindley is in charge and he's BRUTAL. He degrades Heathcliff at every turn — forces him to work as a servant, denies him education, beats him. Hindley wants to erase everything his father gave this outsider. He wants Heathcliff to know he's nothing.",
+            "zh": "老恩肖死了，辛德利当家了，他简直残忍到极点。他处处羞辱希斯克利夫——逼他当仆人，不让他读书，打他。辛德利要抹掉父亲给这个外来者的一切。他要让希斯克利夫知道自己一文不值。",
+            "es": "Con el señor Earnshaw muerto, Hindley está al mando y es BRUTAL. Degrada a Heathcliff en cada oportunidad — lo obliga a trabajar como sirviente, le niega educación, lo golpea. Hindley quiere borrar todo lo que su padre le dio a este forastero. Quiere que Heathcliff sepa que no es nadie."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wuthering-heights/art/ch2-s2.webp",
+          "text": {
+            "en": "But Heathcliff takes it ALL. He doesn't break. He doesn't cry. He just stores it — every insult, every blow — somewhere deep inside him like fuel for a fire that hasn't started yet. And Catherine is right there with him, furious on his behalf. They're two rebels against the whole world.",
+            "zh": "但希斯克利夫全都忍下了。他不崩溃。他不哭。他只是把一切存起来——每一句侮辱、每一次殴打——藏在心底最深处，像是还没点燃的火的燃料。凯瑟琳一直陪在他身边，为他愤怒。他们是对抗整个世界的两个叛逆者。",
+            "es": "Pero Heathcliff lo aguanta TODO. No se quiebra. No llora. Solo lo almacena — cada insulto, cada golpe — en algún lugar profundo como combustible para un fuego que aún no ha empezado. Y Catherine está ahí con él, furiosa en su nombre. Son dos rebeldes contra el mundo entero."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wuthering-heights/art/ch2-s3.webp",
+          "text": {
+            "en": "Here's the thing about young Catherine and Heathcliff — they're FERAL together. They run wild on the moors, skip church, refuse to obey anyone. Catherine is not some delicate damsel. She's loud, stubborn, passionate, and half-savage herself. She matches Heathcliff's wildness perfectly.",
+            "zh": "年少的凯瑟琳和希斯克利夫在一起的时候简直像野孩子。他们在荒原上疯跑，逃教堂，不听任何人的话。凯瑟琳可不是什么温柔小姐。她大嗓门、倔脾气、充满热情，本身就半野生。她和希斯克利夫的野性完美匹配。",
+            "es": "Lo que pasa con Catherine y Heathcliff jóvenes es que juntos son SALVAJES. Corren libres por los páramos, faltan a la iglesia, se niegan a obedecer a nadie. Catherine no es ninguna damisela delicada. Es ruidosa, testaruda, apasionada y medio salvaje ella misma. Iguala la fiereza de Heathcliff perfectamente."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wuthering-heights/art/ch2-s4.webp",
+          "text": {
+            "en": "One night they sneak over to Thrushcross Grange — the fancy house down the valley where the Linton family lives. They peek through the windows at these rich, soft, civilized people and LAUGH. But then the Lintons' dog bites Catherine's ankle and the Lintons take her inside to recover. Heathcliff gets sent home like a stray.",
+            "zh": "一天晚上他们偷偷溜到画眉山庄——山谷下面林顿家的豪宅。他们趴在窗户上偷看这些有钱、文雅的人，然后大笑。但林顿家的狗咬了凯瑟琳的脚踝，林顿一家把她留下来养伤。希斯克利夫被赶回家，像一条流浪狗。",
+            "es": "Una noche se escapan a la Granja de los Tordos — la casa elegante del valle donde vive la familia Linton. Espían por las ventanas a esta gente rica, suave y civilizada y se RÍEN. Pero el perro de los Linton muerde el tobillo de Catherine y los Linton la llevan adentro a recuperarse. A Heathcliff lo mandan a casa como un perro callejero."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wuthering-heights/art/ch2-s5.webp",
+          "text": {
+            "en": "Catherine stays at the Grange for FIVE WEEKS. And when she comes back? She's different. She's wearing pretty dresses. Her hair is done. She has manners now. She's tasted what it's like to be a lady and she LIKES it. Heathcliff stares at her and you can see the crack forming. The first crack that will split everything apart.",
+            "zh": "凯瑟琳在画眉山庄待了整整五周。她回来的时候呢？变了。穿着漂亮裙子。头发梳得整整齐齐。有礼貌了。她尝到了当小姐的滋味，而且她喜欢。希斯克利夫看着她，你能看到裂痕开始出现。第一道裂痕，将把一切撕裂。",
+            "es": "Catherine se queda en la Granja por CINCO SEMANAS. ¿Y cuando vuelve? Es diferente. Lleva vestidos bonitos. El pelo arreglado. Tiene modales ahora. Ha probado lo que es ser una señorita y le GUSTA. Heathcliff la mira fijamente y puedes ver la grieta formándose. La primera grieta que va a partir todo en dos."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wuthering-heights/art/ch2-s6.webp",
+          "text": {
+            "en": "Edgar Linton starts visiting. He's everything Heathcliff is not — blond, gentle, educated, rich. Catherine flirts with him. Not because she loves him. Because she likes the way he makes her feel: civilized. Important. Normal. And Heathcliff watches it all, saying nothing, his dark eyes burning.",
+            "zh": "埃德加·林顿开始来拜访。他和希斯克利夫完全相反——金发、温柔、有教养、有钱。凯瑟琳和他调情。不是因为她爱他。是因为她喜欢他让她觉得自己文明、重要、正常。而希斯克利夫在旁边看着一切，什么都不说，黑色眼睛在燃烧。",
+            "es": "Edgar Linton empieza a visitar. Es todo lo que Heathcliff no es — rubio, gentil, educado, rico. Catherine coquetea con él. No porque lo ame. Porque le gusta cómo la hace sentir: civilizada. Importante. Normal. Y Heathcliff observa todo, sin decir nada, sus ojos oscuros ardiendo."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wuthering-heights/art/ch2-s7.webp",
+          "text": {
+            "en": "Catherine is being pulled in two directions and she KNOWS it. There's the wild part of her that belongs on the moors with Heathcliff, and the ambitious part that wants the big house and the fancy life. She can't have both. And the tragedy is she thinks she can.",
+            "zh": "凯瑟琳被两个方向撕扯着，她自己清楚得很。她内心有一部分是属于荒原和希斯克利夫的野性，另一部分想要大房子和上流生活。她不可能两者兼得。而悲剧就在于——她觉得自己可以。",
+            "es": "Catherine está siendo jalada en dos direcciones y lo SABE. Está la parte salvaje de ella que pertenece a los páramos con Heathcliff, y la parte ambiciosa que quiere la casa grande y la vida elegante. No puede tener ambas. Y la tragedia es que cree que sí puede."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wuthering-heights/art/ch2-s8.webp",
+          "text": {
+            "en": "Meanwhile Hindley's wife dies in childbirth, leaving baby Hareton. Hindley completely falls apart — drinking, gambling, becoming violent. The house descends into chaos. Wuthering Heights goes from grim to genuinely dangerous. And Heathcliff? He watches Hindley self-destruct and files it away. Useful. Later.",
+            "zh": "与此同时辛德利的妻子难产去世了，留下了小海尔顿。辛德利彻底崩溃——酗酒、赌博、变得暴力。整个房子陷入混乱。呼啸山庄从阴沉变成了真正的危险。希斯克利夫呢？他看着辛德利自我毁灭，默默记下来。有用。以后再说。",
+            "es": "Mientras tanto, la esposa de Hindley muere en el parto, dejando al bebé Hareton. Hindley se desmorona completamente — bebiendo, apostando, volviéndose violento. La casa cae en el caos. Cumbres Borrascosas pasa de sombría a genuinamente peligrosa. ¿Y Heathcliff? Observa a Hindley autodestruirse y lo archiva. Útil. Para después."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wuthering-heights/art/ch2-s9.webp",
+          "text": {
+            "en": "Heathcliff tries to clean himself up to compete with Edgar. He asks Nelly to help him look presentable. It's actually heartbreaking — this proud, fierce boy BEGGING for help to look good enough for the girl he loves. But the class system has already decided he's not enough. He never had a chance.",
+            "zh": "希斯克利夫试着把自己收拾干净来和埃德加竞争。他请耐莉帮他弄得体面些。这真的很心碎——一个骄傲、倔强的男孩求人帮忙让自己看起来配得上他爱的女孩。但阶级制度早就判定他不够好。他从来就没有机会。",
+            "es": "Heathcliff intenta arreglarse para competir con Edgar. Le pide a Nelly que lo ayude a verse presentable. Es realmente desgarrador — este chico orgulloso y feroz SUPLICANDO ayuda para verse lo suficientemente bueno para la chica que ama. Pero el sistema de clases ya decidió que no es suficiente. Nunca tuvo oportunidad."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wuthering-heights/art/ch2-s10.webp",
+          "text": {
+            "en": "The thing about Heathcliff is that he's not a villain yet. Not at this point. He's an abused kid clinging to the one person who ever loved him. And that makes everything that comes next so much worse. Because you KNOW what rejection does to someone who has nothing else.",
+            "zh": "关于希斯克利夫有一点你要明白——他现在还不是坏人。还没到那一步。他是一个被虐待的孩子，紧紧抓着唯一爱过他的人不放。这让接下来发生的一切更加可怕。因为你知道被拒绝对一个什么都没有的人意味着什么。",
+            "es": "Lo que pasa con Heathcliff es que todavía no es un villano. No en este punto. Es un niño maltratado aferrándose a la única persona que lo amó. Y eso hace que todo lo que viene después sea mucho peor. Porque SABES lo que el rechazo le hace a alguien que no tiene nada más."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Wild Hearts",
+        "zh": "狂野之心",
+        "es": "Corazones salvajes"
+      },
+      "coverImage": "/classic/wuthering-heights/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wuthering-heights/art/ch3-s1.webp",
+          "text": {
+            "en": "Catherine and Heathcliff's bond is like nothing else in literature. It's not romance. It's not friendship. It's IDENTITY. She literally says 'I AM Heathcliff.' Not 'I love him.' I AM him. They don't want each other. They ARE each other. That's why it's so terrifying.",
+            "zh": "凯瑟琳和希斯克利夫之间的联系在文学史上独一无二。不是爱情。不是友情。是身份认同。她原话说的是'我就是希斯克利夫。'不是'我爱他'。而是我就是他。他们不是想要彼此。他们就是彼此。这就是为什么它如此可怕。",
+            "es": "El vínculo entre Catherine y Heathcliff es como nada más en la literatura. No es romance. No es amistad. Es IDENTIDAD. Ella literalmente dice 'YO SOY Heathcliff.' No 'lo amo.' YO SOY él. No se quieren el uno al otro. SON el uno el otro. Por eso es tan aterrador."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wuthering-heights/art/ch3-s2.webp",
+          "text": {
+            "en": "They spend their days escaping onto the moors — their kingdom, their church, the only place that makes sense. They climb to Penistone Crags and lie in the heather watching storms roll in. The wildness of the landscape is their love language. Walls and ceilings are prisons to them.",
+            "zh": "他们整天往荒原上跑——那是他们的王国、他们的教堂，唯一有意义的地方。他们爬上佩尼斯通悬崖，躺在石楠丛里看暴风雨卷来。这片荒野是他们的爱情语言。墙壁和屋顶对他们来说是监狱。",
+            "es": "Pasan sus días escapando a los páramos — su reino, su iglesia, el único lugar que tiene sentido. Suben a los Riscos de Penistone y se acuestan entre los brezos viendo las tormentas llegar. La ferocidad del paisaje es su lenguaje de amor. Las paredes y los techos son prisiones para ellos."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wuthering-heights/art/ch3-s3.webp",
+          "text": {
+            "en": "But Catherine is also drawn to Thrushcross Grange like a moth to a flame. The Lintons have tea sets and carpets and WARMTH. Edgar adores her, treats her gently. She gets to play at being a lady there. And you can see her starting to live a double life — wild creature on the moors, polished girl in the parlor.",
+            "zh": "但凯瑟琳也像飞蛾扑火一样被画眉山庄吸引。林顿家有茶具、地毯和温暖。埃德加崇拜她，温柔地对她。在那里她可以假装做一个小姐。你能看到她开始过着双重生活——荒原上的野生动物，客厅里的精致女孩。",
+            "es": "Pero Catherine también se siente atraída por la Granja de los Tordos como una polilla a la llama. Los Linton tienen juegos de té y alfombras y CALIDEZ. Edgar la adora, la trata con gentileza. Puede jugar a ser señorita ahí. Y puedes verla empezando a vivir una doble vida — criatura salvaje en los páramos, chica refinada en el salón."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wuthering-heights/art/ch3-s4.webp",
+          "text": {
+            "en": "Heathcliff is losing her and he knows it. Every time she comes back from the Grange a little more polished, a little more distant, something in him hardens. He can't compete with Edgar's money or manners. All he has is the raw, absolute devotion of his entire being. And that's not enough for the world Catherine is choosing.",
+            "zh": "希斯克利夫正在失去她，他知道。每次她从画眉山庄回来变得更精致一点、更疏远一点，他内心就更硬一分。他无法和埃德加的钱和教养竞争。他拥有的只是全部生命的、毫无保留的忠诚。但这对凯瑟琳选择的那个世界来说不够。",
+            "es": "Heathcliff la está perdiendo y lo sabe. Cada vez que ella vuelve de la Granja un poco más refinada, un poco más distante, algo en él se endurece. No puede competir con el dinero ni los modales de Edgar. Todo lo que tiene es la devoción cruda y absoluta de todo su ser. Y eso no es suficiente para el mundo que Catherine está eligiendo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wuthering-heights/art/ch3-s5.webp",
+          "text": {
+            "en": "Can we talk about how Catherine slaps Edgar across the face AND pinches Nelly AND shakes little Hareton — all in the same scene? She's violent when she's frustrated. She's not a nice person! That's what makes her so compelling. She's selfish, contradictory, and completely alive. Bronte refuses to make her likable and I RESPECT that.",
+            "zh": "能聊聊凯瑟琳怎么在同一场戏里扇了埃德加一巴掌、掐了耐莉、还摇晃了小海尔顿吗？她一生气就动手。她不是什么好人！但这恰恰是她迷人的原因。她自私、矛盾、充满生命力。勃朗特拒绝把她写得讨人喜欢，我很佩服。",
+            "es": "¿Podemos hablar de cómo Catherine le da una bofetada a Edgar Y pellizca a Nelly Y sacude al pequeño Hareton — todo en la misma escena? Es violenta cuando se frustra. ¡No es una buena persona! Eso es lo que la hace tan fascinante. Es egoísta, contradictoria y completamente viva. Brontë se niega a hacerla simpática y RESPETO eso."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wuthering-heights/art/ch3-s6.webp",
+          "text": {
+            "en": "Edgar proposes to Catherine. She says yes. But then she goes to Nelly and has the most FAMOUS conversation in the entire book. She says 'I love him' about Edgar, but then — 'My love for Linton is like the foliage in the woods. Time will change it. My love for Heathcliff resembles the eternal rocks beneath.'",
+            "zh": "埃德加向凯瑟琳求婚了。她答应了。但她跑去找耐莉，说了整本书里最经典的一段话。她说她'爱'埃德加，但紧接着——'我对林顿的爱就像树林里的叶子。时间会改变它。我对希斯克利夫的爱像脚下永恒的岩石。'",
+            "es": "Edgar le propone matrimonio a Catherine. Ella dice que sí. Pero luego va con Nelly y tiene la conversación más FAMOSA de todo el libro. Dice 'lo amo' sobre Edgar, pero luego — 'Mi amor por Linton es como el follaje del bosque. El tiempo lo cambiará. Mi amor por Heathcliff se parece a las rocas eternas bajo la tierra.'"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wuthering-heights/art/ch3-s7.webp",
+          "text": {
+            "en": "She KNOWS she loves Heathcliff more. She admits it out loud! But she's going to marry Edgar anyway because Heathcliff is poor and degraded. And then she drops the bomb: 'It would degrade me to marry Heathcliff now.' DEGRADE. She uses that word. And guess who's hiding in the shadows, listening?",
+            "zh": "她知道自己更爱希斯克利夫。她大声承认了！但她还是要嫁给埃德加因为希斯克利夫又穷又卑微。然后她扔下一颗炸弹：'嫁给希斯克利夫现在对我来说是一种堕落。'堕落。她用了这个词。猜猜谁藏在暗处偷听？",
+            "es": "Ella SABE que ama más a Heathcliff. ¡Lo admite en voz alta! Pero va a casarse con Edgar de todas formas porque Heathcliff es pobre y degradado. Y entonces suelta la bomba: 'Me degradaría casarme con Heathcliff ahora.' DEGRADARÍA. Usa esa palabra. ¿Y adivina quién está escondido en las sombras, escuchando?"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wuthering-heights/art/ch3-s8.webp",
+          "text": {
+            "en": "She also says she plans to USE the marriage to help Heathcliff — like she can have her cake and eat it too. She thinks she can marry Edgar for his money and status while keeping Heathcliff as her soulmate on the side. The audacity! But also the delusion. She really thinks love and social climbing can coexist.",
+            "zh": "她还说她打算利用这段婚姻来帮助希斯克利夫——好像她能鱼和熊掌兼得一样。她以为可以为了埃德加的钱和地位嫁给他，同时保留希斯克利夫当她的灵魂伴侣。多大的胆子！但也是多大的自欺欺人。她真觉得爱情和功利能共存。",
+            "es": "También dice que planea USAR el matrimonio para ayudar a Heathcliff — como si pudiera tener todo. Cree que puede casarse con Edgar por su dinero y estatus mientras mantiene a Heathcliff como su alma gemela aparte. ¡Qué audacia! Pero también qué delirio. Realmente cree que el amor y la ambición social pueden coexistir."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wuthering-heights/art/ch3-s9.webp",
+          "text": {
+            "en": "But Catherine also says something devastating: 'Nelly, I AM Heathcliff! He's always, always in my mind. Not as a pleasure, but as my own being.' This isn't butterflies and love songs. This is existential. She literally cannot separate herself from him. Losing Heathcliff wouldn't break her heart. It would erase her identity.",
+            "zh": "但凯瑟琳还说了一句毁灭性的话：'耐莉，我就是希斯克利夫！他永远、永远在我心里。不是作为快乐，而是作为我自己。'这不是什么蝴蝶效应和情歌。这是存在层面的。她真的无法把自己和他分开。失去希斯克利夫不会让她心碎。会让她的身份消失。",
+            "es": "Pero Catherine también dice algo devastador: '¡Nelly, YO SOY Heathcliff! Siempre, siempre está en mi mente. No como un placer, sino como mi propio ser.' Esto no son mariposas ni canciones de amor. Es existencial. Literalmente no puede separarse de él. Perder a Heathcliff no le rompería el corazón. Borraría su identidad."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wuthering-heights/art/ch3-s10.webp",
+          "text": {
+            "en": "This whole conversation is the hinge of the novel. Catherine chooses society over soul. Comfort over truth. And she thinks she can somehow keep both worlds. Girl. You cannot. The moors and the manor are not compatible. And when you try to live in both, you destroy yourself.",
+            "zh": "这段对话是整本小说的转折点。凯瑟琳选择了社会而不是灵魂。选择了舒适而不是真实。她以为自己能同时保住两个世界。姐姐。你不可以。荒原和庄园不兼容。当你试图同时活在两个世界里，你毁掉的是自己。",
+            "es": "Toda esta conversación es el eje de la novela. Catherine elige sociedad sobre alma. Comodidad sobre verdad. Y cree que puede mantener ambos mundos de alguna manera. Amiga. No puedes. Los páramos y la mansión no son compatibles. Y cuando intentas vivir en ambos, te destruyes a ti misma."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Night He Vanished",
+        "zh": "他消失的那个夜晚",
+        "es": "La noche que desapareció"
+      },
+      "coverImage": "/classic/wuthering-heights/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wuthering-heights/art/ch4-s1.webp",
+          "text": {
+            "en": "Heathcliff only heard HALF the conversation. He heard 'it would degrade me to marry Heathcliff' and LEFT. He didn't stay for the part where Catherine says she IS him, where she says her love for him is eternal. He heard the rejection. He missed the devotion. And that half-heard truth changes EVERYTHING.",
+            "zh": "希斯克利夫只听到了一半。他听到'嫁给希斯克利夫是一种堕落'就走了。他没有听到凯瑟琳说她就是他，说她对他的爱是永恒的。他听到了拒绝。他错过了深情。这个听了一半的真相改变了一切。",
+            "es": "Heathcliff solo escuchó LA MITAD de la conversación. Escuchó 'me degradaría casarme con Heathcliff' y SE FUE. No se quedó para la parte donde Catherine dice que ella ES él, donde dice que su amor es eterno. Escuchó el rechazo. Se perdió la devoción. Y esa verdad a medias lo cambia TODO."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wuthering-heights/art/ch4-s2.webp",
+          "text": {
+            "en": "He vanishes into the night. Just gone. No note, no goodbye, nothing. A massive storm hits — thunder, lightning, a tree splits in half. Even the WEATHER is having a breakdown. Catherine runs out into the rain screaming for him. She searches all night. She makes herself dangerously sick. But he's gone.",
+            "zh": "他消失在夜色里。就这么走了。没有留言，没有告别，什么都没有。一场巨大的暴风雨来了——雷电交加，一棵树被劈成两半。连天气都在崩溃。凯瑟琳冲进暴雨里尖叫着找他。她找了一整夜。她把自己弄得病得很重。但他走了。",
+            "es": "Desaparece en la noche. Se fue. Sin nota, sin despedida, nada. Una tormenta enorme golpea — truenos, relámpagos, un árbol se parte en dos. Hasta el CLIMA está teniendo un colapso. Catherine sale corriendo bajo la lluvia gritando su nombre. Lo busca toda la noche. Se enferma gravemente. Pero él se fue."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wuthering-heights/art/ch4-s3.webp",
+          "text": {
+            "en": "This is the moment the novel splits in two. Before this night, there was hope. After this night, there's only damage. Catherine chose wrong and she knows it in her bones. But she's also too proud and too stubborn to admit it. So she doubles down. She'll marry Edgar. She'll be a lady. She'll be FINE. She is not fine.",
+            "zh": "这是小说一分为二的时刻。这个夜晚之前，还有希望。之后，就只剩伤害了。凯瑟琳选错了，她骨子里知道。但她太骄傲太倔强不肯承认。所以她加倍下注。她要嫁给埃德加。她要做个贵妇。她会没事的。她不会没事的。",
+            "es": "Este es el momento en que la novela se parte en dos. Antes de esta noche, había esperanza. Después, solo hay daño. Catherine eligió mal y lo sabe en lo más profundo. Pero es demasiado orgullosa y testaruda para admitirlo. Así que redobla la apuesta. Se casará con Edgar. Será una señora. Estará BIEN. No está bien."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wuthering-heights/art/ch4-s4.webp",
+          "text": {
+            "en": "Three years pass. Catherine marries Edgar and moves to Thrushcross Grange. She plays the part of the perfect wife in the perfect house. But it's a performance. Edgar loves her truly, and she's fond of him, but 'fond' is not 'I AM Heathcliff.' She's living in a beautiful cage.",
+            "zh": "三年过去了。凯瑟琳嫁给了埃德加，搬到画眉山庄。她在完美的房子里扮演完美的妻子。但这是表演。埃德加真心爱她，她对他有好感，但'好感'不等于'我就是希斯克利夫。'她活在一个美丽的笼子里。",
+            "es": "Pasan tres años. Catherine se casa con Edgar y se muda a la Granja de los Tordos. Hace el papel de esposa perfecta en la casa perfecta. Pero es una actuación. Edgar la ama de verdad, y ella le tiene cariño, pero 'cariño' no es 'YO SOY Heathcliff.' Está viviendo en una jaula hermosa."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wuthering-heights/art/ch4-s5.webp",
+          "text": {
+            "en": "And then. AND THEN. Heathcliff comes back. Three years later. He walks through the door and he is TRANSFORMED. Tall, well-dressed, wealthy, commanding. Where did the money come from? Nobody knows. Bronte never explains it and honestly? That mystery makes it even more terrifying. What did he DO out there?",
+            "zh": "然后呢。然后！希斯克利夫回来了。三年之后。他走进门来的时候完全变了一个人。高大、穿着讲究、有钱、气场强大。钱从哪来的？没人知道。勃朗特从来没解释过，说实话？这个谜反而让一切更可怕。他在外面到底干了什么？",
+            "es": "Y entonces. Y ENTONCES. Heathcliff regresa. Tres años después. Cruza la puerta y está TRANSFORMADO. Alto, bien vestido, rico, imponente. ¿De dónde salió el dinero? Nadie sabe. Brontë nunca lo explica y ¿sinceramente? Ese misterio lo hace aún más aterrador. ¿Qué HIZO allá afuera?"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wuthering-heights/art/ch4-s6.webp",
+          "text": {
+            "en": "Catherine's reaction when she sees him? Pure, unfiltered JOY. She grabs Edgar's hands and says 'Heathcliff's come back!' like it's Christmas morning. She has zero awareness of how inappropriate this is. Her husband is standing RIGHT THERE watching his wife light up for another man. Poor Edgar.",
+            "zh": "凯瑟琳看到他的反应？纯粹的、未经过滤的狂喜。她抓住埃德加的手说'希斯克利夫回来了！'就像圣诞节早上拆礼物一样。她完全没意识到这有多不合适。她丈夫就站在旁边，看着自己的妻子为另一个男人而发光。可怜的埃德加。",
+            "es": "¿La reacción de Catherine cuando lo ve? ALEGRÍA pura, sin filtro. Agarra las manos de Edgar y dice '¡Heathcliff ha vuelto!' como si fuera mañana de Navidad. Tiene cero consciencia de lo inapropiado que es. Su esposo está JUSTO AHÍ viendo a su esposa iluminarse por otro hombre. Pobre Edgar."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wuthering-heights/art/ch4-s7.webp",
+          "text": {
+            "en": "But Heathcliff didn't come back for a happy reunion. He came back for REVENGE. You can see it in his eyes even when he's being polite. He's smiling at Edgar the way a wolf smiles at a sheep. Every word is calculated. Every gesture is a chess move. The man who left was a heartbroken boy. The man who returned is a weapon.",
+            "zh": "但希斯克利夫回来不是为了大团圆。他回来是为了复仇。即使在客气的时候你都能从他眼睛里看出来。他对埃德加笑的方式就像狼对绵羊微笑。每句话都经过计算。每个动作都是一步棋。离开的那个人是一个心碎的男孩。回来的这个人是一件武器。",
+            "es": "Pero Heathcliff no volvió para un reencuentro feliz. Volvió por VENGANZA. Puedes verlo en sus ojos incluso cuando es educado. Le sonríe a Edgar como un lobo le sonríe a una oveja. Cada palabra es calculada. Cada gesto es un movimiento de ajedrez. El hombre que se fue era un chico con el corazón roto. El que regresó es un arma."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wuthering-heights/art/ch4-s8.webp",
+          "text": {
+            "en": "He moves in with Hindley at Wuthering Heights. HINDLEY. The man who abused him. Why? Because Hindley is a drunk gambler who's losing everything, and Heathcliff starts lending him money. He's literally buying Hindley's destruction with a smile. Patience and poison. That's Heathcliff's revenge strategy.",
+            "zh": "他搬去和辛德利一起住在呼啸山庄。辛德利！那个虐待过他的人。为什么？因为辛德利是个酒鬼赌徒正在把一切输光，而希斯克利夫开始借钱给他。他在笑着购买辛德利的毁灭。耐心和毒药。这就是希斯克利夫的复仇策略。",
+            "es": "Se muda con Hindley a Cumbres Borrascosas. ¡HINDLEY! El hombre que lo maltrató. ¿Por qué? Porque Hindley es un borracho apostador que está perdiendo todo, y Heathcliff empieza a prestarle dinero. Está literalmente comprando la destrucción de Hindley con una sonrisa. Paciencia y veneno. Esa es la estrategia de venganza de Heathcliff."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wuthering-heights/art/ch4-s9.webp",
+          "text": {
+            "en": "And he starts courting Isabella Linton — Edgar's sister. Not because he loves her. He openly ADMITS he doesn't. He does it to humiliate Edgar, to get inside the Linton family, to make Catherine jealous. Isabella is just a tool to him. She thinks it's love. It is absolutely not love.",
+            "zh": "然后他开始追求伊莎贝拉·林顿——埃德加的妹妹。不是因为他爱她。他公开承认他不爱。他这么做是为了羞辱埃德加、渗透林顿家族、让凯瑟琳嫉妒。伊莎贝拉对他来说只是工具。她以为这是爱情。这绝对不是爱情。",
+            "es": "Y empieza a cortejar a Isabella Linton — la hermana de Edgar. No porque la ame. Él ADMITE abiertamente que no. Lo hace para humillar a Edgar, para infiltrarse en la familia Linton, para poner celosa a Catherine. Isabella es solo una herramienta. Ella cree que es amor. Absolutamente no es amor."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wuthering-heights/art/ch4-s10.webp",
+          "text": {
+            "en": "Catherine warns Isabella: 'He's not a man, he's a fierce, pitiless, wolfish man.' She literally tells her Heathcliff will crush her. But Isabella doesn't listen because she's infatuated. Classic mistake. When someone's ex tells you they're dangerous, BELIEVE THEM. Isabella will learn this the hard way.",
+            "zh": "凯瑟琳警告伊莎贝拉：'他不是人，他是一个凶残、无情、狼一样的男人。'她明确告诉伊莎贝拉，希斯克利夫会毁了她。但伊莎贝拉不听因为她迷恋上了。经典错误。当一个人的前任告诉你他很危险的时候，相信她。伊莎贝拉会用惨痛的方式学到这一课。",
+            "es": "Catherine advierte a Isabella: 'No es un hombre, es un hombre feroz, despiadado, como un lobo.' Literalmente le dice que Heathcliff la aplastará. Pero Isabella no escucha porque está encaprichada. Error clásico. Cuando la ex de alguien te dice que es peligroso, CRÉELE. Isabella lo aprenderá por las malas."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/wuthering-heights/art/ch4-s11.webp",
+          "text": {
+            "en": "The returning Heathcliff is one of literature's greatest transformations. He went from powerless orphan to the most dangerous person in the room. But here's what's devastating — the love is still there. Under all the revenge plotting, under all the cruelty, he still aches for Catherine. And THAT is what makes him unforgettable.",
+            "zh": "希斯克利夫的归来是文学史上最伟大的转变之一。他从无助的孤儿变成了房间里最危险的人。但令人心碎的是——爱还在。在所有复仇计划之下，在所有残忍之下，他仍然渴望凯瑟琳。这才是让他令人难忘的原因。",
+            "es": "El regreso de Heathcliff es una de las grandes transformaciones de la literatura. Pasó de huérfano sin poder al hombre más peligroso de la habitación. Pero lo devastador es que el amor sigue ahí. Bajo toda la planificación de venganza, bajo toda la crueldad, todavía anhela a Catherine. Y ESO es lo que lo hace inolvidable."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Two Houses at War",
+        "zh": "两座宅子的战争",
+        "es": "Dos casas en guerra"
+      },
+      "coverImage": "/classic/wuthering-heights/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wuthering-heights/art/ch5-s1.webp",
+          "text": {
+            "en": "Isabella elopes with Heathcliff. Edgar disowns her immediately — 'she is my sister no more.' When Catherine hears, she's FURIOUS. Not jealous exactly — more like outraged that Heathcliff would use this pathetic strategy. And outraged that Isabella fell for it. Everybody's angry. Nobody's happy. Welcome to Wuthering Heights.",
+            "zh": "伊莎贝拉和希斯克利夫私奔了。埃德加立刻和她断绝关系——'她不再是我妹妹了。'凯瑟琳听说后气炸了。不完全是嫉妒——更像是愤怒希斯克利夫居然用这种手段。也愤怒伊莎贝拉居然上当了。所有人都在生气。没有人开心。欢迎来到呼啸山庄。",
+            "es": "Isabella se fuga con Heathcliff. Edgar la repudia inmediatamente — 'ya no es mi hermana.' Cuando Catherine se entera, está FURIOSA. No celosa exactamente — más bien indignada de que Heathcliff use esta estrategia patética. E indignada de que Isabella cayera. Todos están enojados. Nadie es feliz. Bienvenidos a Cumbres Borrascosas."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wuthering-heights/art/ch5-s2.webp",
+          "text": {
+            "en": "Isabella writes letters home describing her new life. It's HORRIFYING. Heathcliff ignores her, mocks her, treats her like furniture. Wuthering Heights is filthy and violent. She went from silk curtains to sleeping near a room where Hindley keeps loaded pistols. She wanted a Byronic hero. She got a monster.",
+            "zh": "伊莎贝拉写信回家描述她的新生活。太恐怖了。希斯克利夫无视她、嘲笑她、把她当家具。呼啸山庄又脏又暴力。她从丝绸窗帘到睡在辛德利放着上了膛的手枪的房间旁边。她想要一个拜伦式英雄。她得到了一个怪物。",
+            "es": "Isabella escribe cartas a casa describiendo su nueva vida. Es HORROROSO. Heathcliff la ignora, se burla de ella, la trata como un mueble. Cumbres Borrascosas es sucia y violenta. Pasó de cortinas de seda a dormir cerca de un cuarto donde Hindley guarda pistolas cargadas. Quería un héroe byroniano. Le tocó un monstruo."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wuthering-heights/art/ch5-s3.webp",
+          "text": {
+            "en": "Heathcliff hangs Isabella's little dog on the way to the elopement. HANGS HER DOG. That detail tells you everything. This man is capable of cruelty to the most innocent creature just to prove a point. Emily Bronte does not let you romanticize him. She shoves the ugliness in your face and says 'still fascinated? Yeah. Me too.'",
+            "zh": "希斯克利夫在私奔的路上吊死了伊莎贝拉的小狗。吊死了她的狗。这个细节说明了一切。这个男人能对最无辜的生灵施加残忍只为证明一件事。艾米莉·勃朗特不让你美化他。她把丑陋摆在你面前说'还被吸引吗？对，我也是。'",
+            "es": "Heathcliff ahorca al perrito de Isabella camino a la fuga. AHORCA A SU PERRO. Ese detalle lo dice todo. Este hombre es capaz de crueldad hacia la criatura más inocente solo para probar algo. Emily Brontë no te deja romantizarlo. Te pone la fealdad en la cara y dice '¿todavía fascinado? Sí. Yo también.'"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wuthering-heights/art/ch5-s4.webp",
+          "text": {
+            "en": "Edgar tries to keep Catherine away from Heathcliff. He draws a line: it's me or him. Choose. And Catherine's response? She locks herself in her room, stops eating, and basically wills herself into a fever. She doesn't choose. She IMPLODES. If she can't have both worlds, she'll destroy herself instead.",
+            "zh": "埃德加试图让凯瑟琳远离希斯克利夫。他划了一条线：要么他要么我。选。凯瑟琳的回应？她把自己锁在房间里不吃东西，基本上是靠意志力让自己发了高烧。她不选。她自我爆炸。如果不能同时拥有两个世界，她宁可毁灭自己。",
+            "es": "Edgar intenta mantener a Catherine lejos de Heathcliff. Traza una línea: soy yo o él. Elige. ¿Y la respuesta de Catherine? Se encierra en su cuarto, deja de comer y básicamente se provoca una fiebre por pura voluntad. No elige. IMPLOSIONA. Si no puede tener ambos mundos, se destruirá a sí misma."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wuthering-heights/art/ch5-s5.webp",
+          "text": {
+            "en": "During her delirium she tears a pillow apart with her teeth and identifies each feather by what bird it came from. It's SO specific and SO unhinged. She stares at herself in the mirror and doesn't recognize her own reflection. She talks about being a child on the moors with Heathcliff. She's losing her mind and it's GUTTING.",
+            "zh": "她在神志不清的时候用牙齿撕开了一个枕头，然后辨认每一根羽毛是什么鸟的。这个细节太具体了太疯狂了。她盯着镜子里的自己却认不出自己的倒影。她讲着自己小时候和希斯克利夫在荒原上的事。她在失去理智，看得人心如刀割。",
+            "es": "Durante su delirio destroza una almohada con los dientes e identifica cada pluma por qué pájaro era. Es TAN específico y TAN desquiciado. Se mira al espejo y no reconoce su propio reflejo. Habla de ser niña en los páramos con Heathcliff. Está perdiendo la razón y es DESGARRADOR."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wuthering-heights/art/ch5-s6.webp",
+          "text": {
+            "en": "Heathcliff forces his way in to see her. Their reunion is not sweet. It's VIOLENT. They grab each other so hard they leave bruises. Catherine screams at him for abandoning her. He screams at her for marrying Edgar. They're both right. They're both wrong. They're both destroying each other in real time.",
+            "zh": "希斯克利夫闯进来见她。他们的重逢不是甜蜜的。是暴烈的。他们抓着彼此用力到留下淤青。凯瑟琳尖叫着骂他抛弃了她。他尖叫着骂她嫁给了埃德加。他们都对。他们都错。他们在实时地互相毁灭。",
+            "es": "Heathcliff se abre paso para verla. Su reencuentro no es dulce. Es VIOLENTO. Se agarran tan fuerte que se dejan moretones. Catherine le grita por abandonarla. Él le grita por casarse con Edgar. Ambos tienen razón. Ambos están equivocados. Se están destruyendo mutuamente en tiempo real."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wuthering-heights/art/ch5-s7.webp",
+          "text": {
+            "en": "Catherine says: 'You and Edgar have broken my heart, Heathcliff. You have killed me.' And Heathcliff fires back: 'YOU killed yourself. I have not one word of comfort. You deserve this.' He's CRUEL to a dying woman. But his cruelty comes from a wound so deep he can't function any other way. Hurt people hurt people. That's the whole book.",
+            "zh": "凯瑟琳说：'你和埃德加伤透了我的心，希斯克利夫。你们杀了我。'希斯克利夫回击：'是你自己杀了自己。我没有一句安慰的话。你活该。'他对一个快死的女人如此残忍。但他的残忍来自一个深到无法用其他方式面对的伤口。受伤的人伤害别人。这就是整本书。",
+            "es": "Catherine dice: 'Tú y Edgar me han roto el corazón, Heathcliff. Me han matado.' Y Heathcliff responde: 'TÚ te mataste a ti misma. No tengo una palabra de consuelo. Te lo mereces.' Es CRUEL con una mujer moribunda. Pero su crueldad viene de una herida tan profunda que no puede funcionar de otra manera. La gente herida hiere. Ese es todo el libro."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wuthering-heights/art/ch5-s8.webp",
+          "text": {
+            "en": "Then they hold each other. Just hold each other. And he sobs into her hair. For a moment all the rage dissolves and they're just two broken kids who needed each other and couldn't figure out how to make it work. It's the most devastating scene in English literature and I will DIE on that hill.",
+            "zh": "然后他们抱在一起。就是抱着。他把脸埋在她头发里哭。有一瞬间所有的愤怒都消融了，他们只是两个需要彼此却不知道怎么在一起的破碎的孩子。这是英国文学中最令人心碎的场景，我愿意为此争到底。",
+            "es": "Luego se abrazan. Solo se abrazan. Y él llora contra su pelo. Por un momento toda la rabia se disuelve y solo son dos niños rotos que se necesitaban y no supieron cómo hacerlo funcionar. Es la escena más devastadora de la literatura inglesa y DEFENDERÉ eso hasta la muerte."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wuthering-heights/art/ch5-s9.webp",
+          "text": {
+            "en": "Meanwhile Hindley is trying to kill Heathcliff with actual weapons and Isabella is trapped in a nightmare marriage. The violence isn't metaphorical anymore — it's kitchen knives and loaded guns and locked doors. Wuthering Heights feels like a house possessed, full of people who want to destroy each other.",
+            "zh": "与此同时辛德利在试图拿着武器杀希斯克利夫，伊莎贝拉被困在噩梦般的婚姻里。暴力不再是隐喻了——是厨刀、上膛的枪和上锁的门。呼啸山庄像一栋被诅咒的房子，住满了想要互相毁灭的人。",
+            "es": "Mientras tanto Hindley intenta matar a Heathcliff con armas reales e Isabella está atrapada en un matrimonio pesadillesco. La violencia ya no es metafórica — son cuchillos de cocina y pistolas cargadas y puertas cerradas. Cumbres Borrascosas se siente como una casa poseída, llena de gente que quiere destruirse mutuamente."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wuthering-heights/art/ch5-s10.webp",
+          "text": {
+            "en": "Isabella eventually escapes — pregnant — and flees south. She'll have Heathcliff's son, Linton, far from the moors. Good for her honestly. She's one of the few characters smart enough to run. Everyone else just stays and suffers because that's apparently what people in this book DO.",
+            "zh": "伊莎贝拉最终逃了出去——怀着孕——逃到了南方。她会在远离荒原的地方生下希斯克利夫的儿子林顿。说实话对她来说是好事。她是少数几个聪明到知道要跑的角色之一。其他人都留下来继续受苦，因为这本书里的人显然就只会这样。",
+            "es": "Isabella finalmente escapa — embarazada — y huye al sur. Tendrá al hijo de Heathcliff, Linton, lejos de los páramos. Bien por ella sinceramente. Es uno de los pocos personajes lo suficientemente inteligentes para huir. Todos los demás se quedan y sufren porque aparentemente eso es lo que la gente HACE en este libro."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "Obsession and Cruelty",
+        "zh": "执念与残忍",
+        "es": "Obsesión y crueldad"
+      },
+      "coverImage": "/classic/wuthering-heights/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wuthering-heights/art/ch6-s1.webp",
+          "text": {
+            "en": "After Catherine's final scene with Heathcliff, she sinks deeper. She's pregnant, feverish, barely conscious. Edgar tends to her devotedly but he doesn't understand — she's not just physically ill. She's spiritually broken. She tore herself in half choosing between two worlds and the wound won't heal.",
+            "zh": "和希斯克利夫最后一次见面后，凯瑟琳越来越虚弱。她怀着孕，发着高烧，几乎失去意识。埃德加忠诚地照顾她但他不理解——她不只是身体上的病。她的灵魂碎了。她把自己撕成两半在两个世界之间选择，这个伤口无法愈合。",
+            "es": "Después de la última escena con Heathcliff, Catherine se hunde más. Está embarazada, febril, apenas consciente. Edgar la cuida devotamente pero no entiende — no solo está físicamente enferma. Está espiritualmente rota. Se desgarró por la mitad eligiendo entre dos mundos y la herida no sana."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wuthering-heights/art/ch6-s2.webp",
+          "text": {
+            "en": "With Catherine gone from his daily life, Heathcliff's revenge becomes his RELIGION. He takes over Wuthering Heights from the ruined Hindley. He gains legal control of the property, the land, everything. Hindley dies — drinking himself to death — and Heathcliff inherits it all. The abused boy now owns the house of his abuser.",
+            "zh": "凯瑟琳从他日常生活中消失后，复仇成了希斯克利夫的信仰。他从已经颓废的辛德利手中接管了呼啸山庄。他获得了房产、土地的法律控制权，一切。辛德利喝死了，希斯克利夫继承了所有。被虐待的男孩现在拥有了虐待者的房子。",
+            "es": "Con Catherine fuera de su vida diaria, la venganza de Heathcliff se convierte en su RELIGIÓN. Toma control de Cumbres Borrascosas del arruinado Hindley. Obtiene control legal de la propiedad, la tierra, todo. Hindley muere — bebiendo hasta morir — y Heathcliff lo hereda todo. El niño maltratado ahora es dueño de la casa de su maltratador."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wuthering-heights/art/ch6-s3.webp",
+          "text": {
+            "en": "And what does Heathcliff do with Hindley's son, little Hareton? He raises him EXACTLY how Hindley raised Heathcliff — uneducated, degraded, turned into a servant in his own home. He's recreating his own trauma on the next generation. It's the cruelest form of revenge because the victim is an innocent child.",
+            "zh": "那希斯克利夫怎么对待辛德利的儿子小海尔顿呢？他用辛德利养他的方式来养海尔顿——不让他受教育、贬低他、在自己家里变成仆人。他在下一代身上复制自己的创伤。这是最残忍的复仇形式因为受害者是一个无辜的孩子。",
+            "es": "¿Y qué hace Heathcliff con el hijo de Hindley, el pequeño Hareton? Lo cría EXACTAMENTE como Hindley crió a Heathcliff — sin educación, degradado, convertido en sirviente en su propia casa. Está recreando su propio trauma en la siguiente generación. Es la forma más cruel de venganza porque la víctima es un niño inocente."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wuthering-heights/art/ch6-s4.webp",
+          "text": {
+            "en": "Years pass. Edgar raises his daughter Cathy (yes, named after her mother — stay with me) at Thrushcross Grange. He keeps her sheltered, protected from everything dark. She grows up sweet, curious, and completely unaware of the hurricane named Heathcliff living just over the hill.",
+            "zh": "年复一年过去了。埃德加在画眉山庄养大了女儿小凯茜（对，和她妈妈同名——别晕）。他把她保护得好好的，远离一切黑暗。她长成了一个甜美、好奇、完全不知道山那边住着一场叫希斯克利夫的飓风的女孩。",
+            "es": "Pasan los años. Edgar cría a su hija Cathy (sí, con el nombre de su madre — sígueme) en la Granja de los Tordos. La mantiene protegida de todo lo oscuro. Crece dulce, curiosa y completamente ajena al huracán llamado Heathcliff que vive justo al otro lado de la colina."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wuthering-heights/art/ch6-s5.webp",
+          "text": {
+            "en": "Isabella dies down south and Heathcliff's son Linton is sent to live with his father. Linton is sickly, whiny, weak — everything Heathcliff despises. Heathcliff looks at his own son with CONTEMPT. He doesn't want a child. He wants a pawn. And he's about to get one.",
+            "zh": "伊莎贝拉在南方去世了，希斯克利夫的儿子林顿被送来和父亲一起住。林顿体弱多病、爱抱怨、软弱——希斯克利夫鄙视的一切。希斯克利夫用鄙夷的眼光看着自己的亲儿子。他不想要孩子。他想要一颗棋子。而他即将得到。",
+            "es": "Isabella muere en el sur y el hijo de Heathcliff, Linton, es enviado a vivir con su padre. Linton es enfermizo, quejumbroso, débil — todo lo que Heathcliff desprecia. Heathcliff mira a su propio hijo con DESPRECIO. No quiere un hijo. Quiere un peón. Y está a punto de conseguirlo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wuthering-heights/art/ch6-s6.webp",
+          "text": {
+            "en": "Heathcliff's master plan: force young Cathy to marry Linton. Why? Because when Edgar dies, Thrushcross Grange goes to Cathy. If Cathy marries Linton, and Linton dies (which he will — the kid is barely surviving), then Heathcliff inherits EVERYTHING. Both houses. Both families' wealth. Total domination.",
+            "zh": "希斯克利夫的终极计划：逼小凯茜嫁给林顿。为什么？因为埃德加一死，画眉山庄就归凯茜。如果凯茜嫁给林顿，林顿又死了（他会死的——这孩子命悬一线），那希斯克利夫就继承一切。两栋房子。两个家族的财富。彻底控制。",
+            "es": "El plan maestro de Heathcliff: forzar a la joven Cathy a casarse con Linton. ¿Por qué? Porque cuando Edgar muera, la Granja va a Cathy. Si Cathy se casa con Linton, y Linton muere (que lo hará — el chico apenas sobrevive), entonces Heathcliff hereda TODO. Ambas casas. La riqueza de ambas familias. Dominación total."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wuthering-heights/art/ch6-s7.webp",
+          "text": {
+            "en": "He lures young Cathy to Wuthering Heights and LOCKS HER IN. Literally imprisons her until she agrees to marry Linton. She's crying, her father is dying at Thrushcross Grange and she can't get to him, and Heathcliff doesn't care. He slaps her across the face when she resists. She's Catherine's daughter and he still hits her.",
+            "zh": "他把小凯茜骗到呼啸山庄然后把她锁起来。真的把她囚禁到她同意嫁给林顿为止。她在哭，她父亲在画眉山庄病危她却过不去，希斯克利夫毫不在意。她反抗的时候他打了她一巴掌。她是凯瑟琳的女儿他都下得了手。",
+            "es": "Atrae a la joven Cathy a Cumbres Borrascosas y LA ENCIERRA. Literalmente la aprisiona hasta que accede a casarse con Linton. Ella llora, su padre está muriendo en la Granja y no puede ir con él, y a Heathcliff no le importa. Le da una bofetada cuando se resiste. Es la hija de Catherine y aún así la golpea."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wuthering-heights/art/ch6-s8.webp",
+          "text": {
+            "en": "Young Cathy marries Linton under duress. Edgar dies without seeing his daughter one last time — she arrives just hours too late. Linton dies shortly after. And just like that, Heathcliff owns both Wuthering Heights AND Thrushcross Grange. Every Earnshaw and Linton property belongs to the orphan they once despised. Revenge: complete.",
+            "zh": "小凯茜被迫嫁给了林顿。埃德加没能最后见女儿一面就死了——她只晚到了几个小时。林顿不久后也死了。就这样，希斯克利夫同时拥有了呼啸山庄和画眉山庄。恩肖和林顿两个家族的所有财产都归了他们曾经鄙视的孤儿。复仇：完成。",
+            "es": "La joven Cathy se casa con Linton bajo coacción. Edgar muere sin ver a su hija una última vez — ella llega apenas unas horas tarde. Linton muere poco después. Y así, Heathcliff es dueño de Cumbres Borrascosas Y la Granja de los Tordos. Cada propiedad de los Earnshaw y Linton pertenece al huérfano que una vez despreciaron. Venganza: completada."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wuthering-heights/art/ch6-s9.webp",
+          "text": {
+            "en": "Nelly tells this part of the story and even SHE is horrified. She watched these families get systematically dismantled by one man's obsession. Heathcliff didn't just want payback. He wanted to become the thing that destroyed him and inflict it on everyone else. Cycle of abuse? This is the cycle of abuse turned into an ART FORM.",
+            "zh": "耐莉讲到这里连她自己都感到恐惧。她亲眼看着这些家族被一个人的执念系统性地拆毁。希斯克利夫不只是想报复。他想变成毁灭他的那个东西，然后施加在所有其他人身上。虐待循环？这是把虐待循环变成了一种艺术形式。",
+            "es": "Nelly cuenta esta parte de la historia y hasta ELLA está horrorizada. Vio cómo estas familias fueron sistemáticamente desmanteladas por la obsesión de un hombre. Heathcliff no solo quería venganza. Quería convertirse en lo que lo destruyó e infligirlo a todos los demás. ¿Ciclo de abuso? Este es el ciclo de abuso convertido en FORMA DE ARTE."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wuthering-heights/art/ch6-s10.webp",
+          "text": {
+            "en": "But here's the question Emily Bronte keeps asking: does Heathcliff ENJOY any of this? Does owning everything make him happy? You already know the answer. All the property in England can't replace what he really wants. And what he wants has been dead for years. Victory without Catherine is just a more comfortable form of hell.",
+            "zh": "但艾米莉·勃朗特一直在问的问题是：希斯克利夫享受这一切吗？拥有一切让他快乐了吗？你已经知道答案了。全英格兰的财产都无法替代他真正想要的。而他想要的已经死了好多年了。没有凯瑟琳的胜利不过是一种更舒适的地狱。",
+            "es": "Pero esta es la pregunta que Emily Brontë sigue haciendo: ¿DISFRUTA Heathcliff algo de esto? ¿Poseerlo todo lo hace feliz? Ya sabes la respuesta. Toda la propiedad de Inglaterra no puede reemplazar lo que realmente quiere. Y lo que quiere lleva años muerta. La victoria sin Catherine es solo una forma más cómoda de infierno."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Catherine's Fate",
+        "zh": "凯瑟琳的命运",
+        "es": "El destino de Catherine"
+      },
+      "coverImage": "/classic/wuthering-heights/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wuthering-heights/art/ch7-s1.webp",
+          "text": {
+            "en": "We need to talk about Catherine's death because it's not just sad — it's MYTHIC. She gives birth to baby Cathy and dies that same night. She never regains full consciousness. She slips from delirium into death like crossing from one moor to another. The woman who said 'I AM Heathcliff' simply stops existing in this world.",
+            "zh": "我们需要聊聊凯瑟琳的死因为它不只是悲伤——它是神话级的。她生下小凯茜后当晚就死了。她再也没有完全清醒过。她从神志不清滑入死亡，就像从一片荒原走到另一片。那个说'我就是希斯克利夫'的女人就这样停止了在这个世界上的存在。",
+            "es": "Necesitamos hablar de la muerte de Catherine porque no es solo triste — es MÍTICA. Da a luz a la bebé Cathy y muere esa misma noche. Nunca recupera la consciencia completa. Se desliza del delirio a la muerte como cruzando de un páramo a otro. La mujer que dijo 'YO SOY Heathcliff' simplemente deja de existir en este mundo."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wuthering-heights/art/ch7-s2.webp",
+          "text": {
+            "en": "When Heathcliff learns she's dead, he smashes his head against a tree until it bleeds. He howls: 'Catherine Earnshaw, may you not rest as long as I am living! Haunt me! Drive me mad! Only do not leave me in this abyss where I cannot find you!' That's not grief. That's a man ripping the universe apart because it dared to take her.",
+            "zh": "当希斯克利夫得知她死了，他把头撞向一棵树直到流血。他嚎叫：'凯瑟琳·恩肖，只要我活着你就别想安息！来缠着我！逼我疯！只是不要把我留在这个找不到你的深渊里！'这不是悲伤。这是一个男人在撕裂宇宙因为宇宙敢带走她。",
+            "es": "Cuando Heathcliff se entera de que murió, estrella su cabeza contra un árbol hasta sangrar. Aúlla: '¡Catherine Earnshaw, que no descanses mientras yo viva! ¡Persígueme! ¡Vuélveme loco! ¡Solo no me dejes en este abismo donde no puedo encontrarte!' Eso no es duelo. Es un hombre desgarrando el universo porque se atrevió a llevársela."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wuthering-heights/art/ch7-s3.webp",
+          "text": {
+            "en": "Catherine is buried not in the Linton family plot, not in the churchyard, but on the edge of the moors. Between civilization and wildness. Between the two worlds she tried to live in. Even in death she belongs to neither house. She's in the in-between. Where she always was.",
+            "zh": "凯瑟琳没有葬在林顿家的墓地，也没有葬在教堂，而是葬在荒原的边缘。在文明和荒野之间。在她试图同时生活的两个世界之间。即使死了她也不属于任何一栋房子。她在中间地带。她一直都在那里。",
+            "es": "Catherine no es enterrada en la parcela familiar de los Linton, ni en el cementerio de la iglesia, sino en el borde de los páramos. Entre civilización y lo salvaje. Entre los dos mundos en los que intentó vivir. Incluso en la muerte no pertenece a ninguna casa. Está en el intermedio. Donde siempre estuvo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wuthering-heights/art/ch7-s4.webp",
+          "text": {
+            "en": "Heathcliff opens her coffin. YEARS later, he opens it. He bribes the sexton to remove the side panel so that when he dies, he can be placed next to her and their dust can mingle together. This is beyond obsession. This is a love that has crossed into madness and death worship. And somehow Bronte makes you UNDERSTAND it.",
+            "zh": "希斯克利夫打开了她的棺材。好几年之后，他打开了。他贿赂墓地看守人拆掉棺材侧板，这样他死后可以被放在她旁边，让他们的尘土混合在一起。这已经超越了执念。这是一种跨入疯狂和死亡崇拜的爱。然而勃朗特居然让你理解了它。",
+            "es": "Heathcliff abre su ataúd. AÑOS después, lo abre. Soborna al sepulturero para que quite el panel lateral para que cuando él muera, pueda ser colocado junto a ella y su polvo pueda mezclarse. Esto va más allá de la obsesión. Es un amor que ha cruzado a la locura y el culto a la muerte. Y de alguna manera Brontë te hace ENTENDERLO."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wuthering-heights/art/ch7-s5.webp",
+          "text": {
+            "en": "He tells Nelly he can FEEL her presence everywhere. He senses her ghost but can never quite see her. She's always just beyond his reach. The cruelest haunting isn't the ghost that terrifies you. It's the ghost that's so close you can almost touch it but never quite can. That's his punishment. And maybe hers.",
+            "zh": "他告诉耐莉他能在所有地方感受到她的存在。他感觉到她的鬼魂但永远看不到。她总是差一点就能触及。最残忍的鬼魂不是吓你的那种。是那种近到你几乎能碰到但永远碰不到的。这是他的惩罚。也许也是她的。",
+            "es": "Le dice a Nelly que puede SENTIR su presencia en todas partes. Siente su fantasma pero nunca puede verla del todo. Siempre está justo fuera de su alcance. La aparición más cruel no es el fantasma que te aterroriza. Es el fantasma que está tan cerca que casi puedes tocarlo pero nunca del todo. Ese es su castigo. Y quizás el de ella."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wuthering-heights/art/ch7-s6.webp",
+          "text": {
+            "en": "Emily Bronte does something WILD with the timeline here. Catherine dies around the middle of the actual story but her presence dominates EVERYTHING after. She's more powerful as a ghost than she ever was alive. The whole second half of the book exists in her shadow. Death didn't end Catherine. It made her eternal.",
+            "zh": "艾米莉·勃朗特在时间线上做了一件很疯狂的事。凯瑟琳大约在故事正中间就死了但她的存在主宰了之后的一切。她作为鬼魂比活着的时候更强大。书的整个后半部分都活在她的阴影里。死亡没有终结凯瑟琳。它让她变成了永恒。",
+            "es": "Emily Brontë hace algo SALVAJE con la línea temporal aquí. Catherine muere alrededor de la mitad de la historia real pero su presencia domina TODO después. Es más poderosa como fantasma de lo que jamás fue en vida. Toda la segunda mitad del libro existe bajo su sombra. La muerte no terminó con Catherine. La hizo eterna."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wuthering-heights/art/ch7-s7.webp",
+          "text": {
+            "en": "And here's the thing that WRECKS me — Catherine died miserable. She didn't get a big romantic death scene where she confesses her love and everything is resolved. She died confused, delirious, and torn apart. The tragedy isn't that she died. It's that she never lived as her true self. She spent her whole life performing for one world while belonging to another.",
+            "zh": "最让我崩溃的是——凯瑟琳死得很痛苦。她没有一个浪漫的死亡场景让她表白然后一切释然。她死的时候混乱、神志不清、被撕裂。悲剧不是她死了。是她从来没有做过真正的自己。她一辈子都在为一个世界表演而灵魂属于另一个。",
+            "es": "Y esto es lo que me DESTRUYE — Catherine murió miserable. No tuvo una gran escena romántica de muerte donde confiesa su amor y todo se resuelve. Murió confundida, delirante y desgarrada. La tragedia no es que murió. Es que nunca vivió como su verdadero yo. Pasó toda su vida actuando para un mundo mientras pertenecía a otro."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wuthering-heights/art/ch7-s8.webp",
+          "text": {
+            "en": "The local people start whispering that they've seen two figures walking on the moors at night. A man and a woman, hand in hand. Catherine and Heathcliff, together at last — but only as ghosts. Only in death do they finally get to be together without society, without class, without the world telling them they can't. How messed up is that?",
+            "zh": "当地人开始传言夜晚在荒原上看到两个身影。一男一女，手牵手。凯瑟琳和希斯克利夫，终于在一起了——但只能是鬼魂。只有在死亡中他们才能真正在一起，没有社会、没有阶级、没有世界告诉他们不行。这有多讽刺？",
+            "es": "La gente local empieza a susurrar que han visto dos figuras caminando por los páramos de noche. Un hombre y una mujer, de la mano. Catherine y Heathcliff, juntos al fin — pero solo como fantasmas. Solo en la muerte logran estar juntos sin sociedad, sin clases, sin el mundo diciéndoles que no pueden. ¿Qué tan retorcido es eso?"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wuthering-heights/art/ch7-s9.webp",
+          "text": {
+            "en": "Can we appreciate that Emily Bronte wrote a love story where the lovers are TERRIBLE people? Catherine is selfish and manipulative. Heathcliff is abusive and vengeful. They ruin everyone around them. And yet — AND YET — you understand why they can't let go. That's genius. That's the scariest kind of love story. The kind that feels TRUE.",
+            "zh": "能不能欣赏一下艾米莉·勃朗特写了一个恋人都是可怕的人的爱情故事？凯瑟琳自私又爱操控人。希斯克利夫虐待人又充满报复心。他们毁了身边所有人。然而——然而——你理解他们为什么无法放手。这就是天才。这是最可怕的那种爱情故事。那种感觉是真实的。",
+            "es": "¿Podemos apreciar que Emily Brontë escribió una historia de amor donde los amantes son personas TERRIBLES? Catherine es egoísta y manipuladora. Heathcliff es abusivo y vengativo. Arruinan a todos a su alrededor. Y sin embargo — SIN EMBARGO — entiendes por qué no pueden soltar. Eso es genialidad. Es el tipo más aterrador de historia de amor. El tipo que se siente VERDADERO."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wuthering-heights/art/ch7-s10.webp",
+          "text": {
+            "en": "Edgar dies quietly, devotedly, never fully understanding the woman he married. He loved Catherine more than she ever loved him and he knew it. He gave her everything and it wasn't enough because he wasn't Heathcliff. The saddest character in the book isn't the dramatic ones. It's the gentle man who was never enough.",
+            "zh": "埃德加安静地死了，忠诚到最后，始终没有完全理解他娶的那个女人。他爱凯瑟琳超过她爱他的程度，他心里清楚。他给了她一切但还是不够因为他不是希斯克利夫。这本书里最悲伤的角色不是那些戏剧性的人物。是那个温柔的、永远不够好的人。",
+            "es": "Edgar muere tranquilamente, devotamente, sin entender completamente a la mujer con quien se casó. Amó a Catherine más de lo que ella lo amó y lo sabía. Le dio todo y no fue suficiente porque no era Heathcliff. El personaje más triste del libro no son los dramáticos. Es el hombre gentil que nunca fue suficiente."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "The Moors Remember",
+        "zh": "荒原记得",
+        "es": "Los páramos recuerdan"
+      },
+      "coverImage": "/classic/wuthering-heights/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/wuthering-heights/art/ch8-s1.webp",
+          "text": {
+            "en": "After everything — owning both houses, crushing both families — Heathcliff starts to unravel. He's won everything and it means NOTHING. He stops eating. He wanders the moors at night. He sees Catherine's ghost in every shadow. His revenge is complete but his grief is infinite.",
+            "zh": "在一切之后——拥有了两栋房子、碾碎了两个家族——希斯克利夫开始崩溃了。他赢得了一切但一切毫无意义。他不再吃东西。他在夜晚游荡在荒原上。他在每一个阴影里看到凯瑟琳的鬼魂。他的复仇完成了但他的悲伤是无限的。",
+            "es": "Después de todo — poseer ambas casas, aplastar ambas familias — Heathcliff empieza a desmoronarse. Ha ganado todo y no significa NADA. Deja de comer. Vaga por los páramos de noche. Ve el fantasma de Catherine en cada sombra. Su venganza está completa pero su dolor es infinito."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/wuthering-heights/art/ch8-s2.webp",
+          "text": {
+            "en": "Meanwhile something beautiful is happening right under his nose. Young Cathy and Hareton — Catherine's daughter and Hindley's son — are falling for each other. Cathy starts teaching Hareton to read. He blushes. She teases him. It's TENDER. It's everything the first generation's love was not: gentle, patient, growing.",
+            "zh": "与此同时一些美好的事情正在他眼皮底下发生。小凯茜和海尔顿——凯瑟琳的女儿和辛德利的儿子——开始互相喜欢了。凯茜教海尔顿读书。他脸红。她逗他。这很温柔。这是第一代人的爱情所不具备的一切：温和、耐心、成长中。",
+            "es": "Mientras tanto algo hermoso está pasando justo bajo sus narices. La joven Cathy y Hareton — la hija de Catherine y el hijo de Hindley — se están enamorando. Cathy empieza a enseñarle a Hareton a leer. Él se sonroja. Ella lo molesta juguetonamente. Es TIERNO. Es todo lo que el amor de la primera generación no fue: gentil, paciente, creciente."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/wuthering-heights/art/ch8-s3.webp",
+          "text": {
+            "en": "Heathcliff watches young Cathy and Hareton together and it BREAKS something in him. Because Cathy has her mother's eyes. And Hareton — rough, uneducated, fierce Hareton — reminds him of himself as a young man. He's watching a version of his own story that might actually end well. And he can't stand it.",
+            "zh": "希斯克利夫看着小凯茜和海尔顿在一起，他内心有什么东西碎了。因为凯茜有她母亲的眼睛。而海尔顿——粗犷、没受过教育、倔强的海尔顿——让他想起了年轻时的自己。他在看着自己故事的另一个版本，一个可能有好结局的版本。他受不了。",
+            "es": "Heathcliff ve a la joven Cathy y Hareton juntos y algo se QUIEBRA en él. Porque Cathy tiene los ojos de su madre. Y Hareton — rudo, sin educación, feroz Hareton — le recuerda a sí mismo de joven. Está viendo una versión de su propia historia que podría terminar bien. Y no lo soporta."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/wuthering-heights/art/ch8-s4.webp",
+          "text": {
+            "en": "He tells Nelly something incredible: he's lost the will to destroy. He COULD crush Hareton and Cathy. He has the power. But he looks at them and sees Catherine and himself, and the revenge just... drains out of him. 'I have lost the faculty of enjoying their destruction,' he says. The monster is tired of being a monster.",
+            "zh": "他对耐莉说了一件不可思议的事：他失去了毁灭的意愿。他可以碾碎海尔顿和凯茜。他有这个权力。但他看着他们就想到凯瑟琳和自己，然后复仇心就这么...流走了。'我已经失去了享受摧毁他们的能力，'他说。怪物已经厌倦了做怪物。",
+            "es": "Le dice a Nelly algo increíble: ha perdido la voluntad de destruir. PODRÍA aplastar a Hareton y Cathy. Tiene el poder. Pero los mira y ve a Catherine y a sí mismo, y la venganza simplemente... se drena de él. 'He perdido la facultad de disfrutar su destrucción,' dice. El monstruo está cansado de ser monstruo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/wuthering-heights/art/ch8-s5.webp",
+          "text": {
+            "en": "Heathcliff starts seeing Catherine's ghost more clearly. She's getting closer. He has this strange, wild look in his eyes — not fear, not sadness, but something like ANTICIPATION. He's looking forward to death. Not because he wants to stop living. Because he wants to start living WITH HER again.",
+            "zh": "希斯克利夫开始越来越清楚地看到凯瑟琳的鬼魂。她在靠近。他眼里有一种奇怪的、狂野的光——不是恐惧，不是悲伤，而是某种期待。他在期待死亡。不是因为他想停止活着。是因为他想重新和她一起活。",
+            "es": "Heathcliff empieza a ver el fantasma de Catherine más claramente. Se está acercando. Tiene una mirada extraña y salvaje en los ojos — no miedo, no tristeza, sino algo como ANTICIPACIÓN. Espera la muerte con ansias. No porque quiera dejar de vivir. Porque quiere empezar a vivir CON ELLA de nuevo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/wuthering-heights/art/ch8-s6.webp",
+          "text": {
+            "en": "He stops eating completely. He locks himself in Catherine's old room — the same room where Lockwood saw the ghost at the beginning. The story is circling back. He talks to someone no one else can see. He smiles. After decades of rage, Heathcliff is SMILING. And that's how you know the end is near.",
+            "zh": "他完全不吃东西了。他把自己锁在凯瑟琳的旧房间里——就是洛克伍德一开始看到鬼魂的那个房间。故事在兜回来。他在和一个没人能看见的人说话。他在笑。几十年的愤怒之后，希斯克利夫在微笑。你就知道结局近了。",
+            "es": "Deja de comer completamente. Se encierra en el antiguo cuarto de Catherine — el mismo cuarto donde Lockwood vio al fantasma al principio. La historia está cerrando el círculo. Habla con alguien que nadie más puede ver. Sonríe. Después de décadas de rabia, Heathcliff está SONRIENDO. Y así es como sabes que el final está cerca."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/wuthering-heights/art/ch8-s7.webp",
+          "text": {
+            "en": "They find him dead by the open window. Rain has blown in and soaked him. His hand is reaching out toward the moors. And on his face? A smile. The most terrifying, most heartbreaking smile. He finally got to her. After thirty years of rage and grief and destruction, the window is open and he's gone to Catherine.",
+            "zh": "他们发现他死在敞开的窗前。雨飘进来淋湿了他。他的手伸向荒原。他脸上呢？一个微笑。最可怕的、最心碎的微笑。他终于到她身边了。在三十年的愤怒、悲伤和毁灭之后，窗户开着，他去找凯瑟琳了。",
+            "es": "Lo encuentran muerto junto a la ventana abierta. La lluvia ha entrado y lo ha empapado. Su mano se extiende hacia los páramos. ¿Y en su cara? Una sonrisa. La sonrisa más aterradora y más desgarradora. Finalmente llegó a ella. Después de treinta años de rabia, dolor y destrucción, la ventana está abierta y se ha ido con Catherine."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/wuthering-heights/art/ch8-s8.webp",
+          "text": {
+            "en": "He's buried next to Catherine on the moor's edge, with the coffin panel removed so they can finally lie together. The sexton says the side of her coffin has already crumbled away. Their dust will mix. In death, they get what life refused them. Is that romantic or horrifying? Yes. The answer is yes.",
+            "zh": "他被葬在凯瑟琳旁边荒原的边上，棺材侧板被拆掉了，这样他们终于能躺在一起。墓地看守说她棺材的侧面已经碎了。他们的尘土会融合。在死亡中，他们得到了生前被拒绝的一切。这是浪漫还是恐怖？是的。两者都是。",
+            "es": "Lo entierran junto a Catherine al borde del páramo, con el panel del ataúd removido para que finalmente puedan yacer juntos. El sepulturero dice que el lado del ataúd de ella ya se ha desmoronado. Su polvo se mezclará. En la muerte obtienen lo que la vida les negó. ¿Es romántico u horroroso? Sí. La respuesta es sí."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/wuthering-heights/art/ch8-s9.webp",
+          "text": {
+            "en": "Young Cathy and Hareton inherit everything. They plan to marry on New Year's Day and move to Thrushcross Grange. Hareton is learning to read. Cathy is teaching him tenderly. They're breaking the cycle. The second generation is choosing love over revenge, kindness over cruelty, growth over destruction. FINALLY.",
+            "zh": "小凯茜和海尔顿继承了一切。他们计划元旦结婚搬到画眉山庄。海尔顿在学读书。凯茜温柔地教他。他们在打破循环。第二代选择了爱而不是复仇，善良而不是残忍，成长而不是毁灭。终于。",
+            "es": "La joven Cathy y Hareton heredan todo. Planean casarse en Año Nuevo y mudarse a la Granja de los Tordos. Hareton está aprendiendo a leer. Cathy le enseña con ternura. Están rompiendo el ciclo. La segunda generación elige amor sobre venganza, bondad sobre crueldad, crecimiento sobre destrucción. POR FIN."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/wuthering-heights/art/ch8-s10.webp",
+          "text": {
+            "en": "The book ends with Lockwood visiting the three graves — Edgar, Catherine, Heathcliff — on the quiet moor. He watches moths flutter over the heather and wonders how anyone could imagine 'unquiet slumbers for the sleepers in that quiet earth.' But WE know better. Those two were never quiet in life. Why would death be any different?",
+            "zh": "书的结尾洛克伍德来到那三座坟前——埃德加、凯瑟琳、希斯克利夫——在安静的荒原上。他看着飞蛾在石楠花上飞舞，心想怎么会有人觉得'在这片安静的土地上长眠的人会有不安的梦'。但我们知道得更多。那两个人活着的时候从来就没安静过。死了又怎么会呢？",
+            "es": "El libro termina con Lockwood visitando las tres tumbas — Edgar, Catherine, Heathcliff — en el páramo tranquilo. Observa las polillas revoloteando sobre el brezo y se pregunta cómo alguien podría imaginar 'sueños intranquilos para los que duermen en esa tierra tranquila.' Pero NOSOTROS sabemos mejor. Esos dos nunca estuvieron tranquilos en vida. ¿Por qué la muerte sería diferente?"
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/wuthering-heights/art/ch8-s11.webp",
+          "text": {
+            "en": "Emily Bronte published this book in 1847 under the name Ellis Bell. She died the next year at thirty. THIRTY. She wrote one novel. ONE. And it became one of the most important books in the English language. She never knew. She never saw its fame. Sometimes the most extraordinary voices get the shortest time.",
+            "zh": "艾米莉·勃朗特1847年以埃利斯·贝尔的笔名出版了这本书。第二年她就去世了，年仅三十岁。三十岁。她只写了一本小说。一本。就成了英语文学中最重要的作品之一。她从来不知道。她没有看到它的成名。有时候最非凡的声音只有最短暂的时间。",
+            "es": "Emily Brontë publicó este libro en 1847 bajo el nombre Ellis Bell. Murió al año siguiente a los treinta. TREINTA. Escribió una novela. UNA. Y se convirtió en uno de los libros más importantes de la lengua inglesa. Nunca lo supo. Nunca vio su fama. A veces las voces más extraordinarias tienen el tiempo más corto."
+          }
+        },
+        {
+          "id": 12,
+          "illustration": "/classic/wuthering-heights/art/ch8-s12.webp",
+          "text": {
+            "en": "Here's why this book will never leave you: it asks whether love that destroys everything is still love. And it answers YES. Terrible, beautiful, unforgivable yes. Heathcliff and Catherine are not role models. They're a warning. They're proof that the most powerful force in the universe isn't nuclear energy — it's two people who refuse to let go of each other, even when holding on burns the world down.",
+            "zh": "这本书为什么会永远留在你心里：它问了一个问题——毁灭一切的爱还是不是爱。答案是：是。可怕的、美丽的、不可原谅的是。希斯克利夫和凯瑟琳不是榜样。他们是警告。他们证明了宇宙中最强大的力量不是核能——是两个拒绝放手的人，即使紧紧抓着彼此会烧毁整个世界。",
+            "es": "Por esto el libro nunca te dejará: pregunta si el amor que destruye todo sigue siendo amor. Y responde SÍ. Un sí terrible, hermoso, imperdonable. Heathcliff y Catherine no son modelos a seguir. Son una advertencia. Son la prueba de que la fuerza más poderosa del universo no es la energía nuclear — son dos personas que se niegan a soltarse, incluso cuando aferrarse quema el mundo entero."
+          }
+        }
+      ]
+    }
+  ]
+}

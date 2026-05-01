@@ -1,0 +1,564 @@
+{
+  "slug": "little-women",
+  "title": {
+    "en": "Little Women",
+    "zh": "小妇人",
+    "es": "Mujercitas"
+  },
+  "author": "Louisa May Alcott",
+  "coverImage": "/classic/little-women/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Playing Pilgrims",
+        "zh": "朝圣者的游戏",
+        "es": "Jugando a los Peregrinos"
+      },
+      "coverImage": "/classic/little-women/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/little-women/art/ch1-s1.webp",
+          "text": {
+            "en": "Picture this: it's Christmas Eve, 1861. The country is at war, and in a small New England house, four sisters sit around the fireplace feeling very sorry for themselves. Their father is away serving as a chaplain, and their family has lost most of their money. \"Christmas won't be Christmas without any presents,\" sighs Jo, the second oldest, sprawled dramatically on the rug.",
+            "zh": "想象一下：1861年的平安夜。整个国家正在打仗，在新英格兰的一栋小房子里，四个姐妹围坐在壁炉旁，满心的委屈。她们的父亲在远方当随军牧师，家里的钱也所剩无几。“没有礼物的圣诞节算什么圣诞节嘛，”老二乔夸张地摊在地毯上叹气。",
+            "es": "Imagina esto: es Nochebuena de 1861. El país está en guerra, y en una pequeña casa de Nueva Inglaterra, cuatro hermanas están sentadas junto a la chimenea sintiéndose muy apenadas. Su padre está lejos sirviendo como capellán, y la familia ha perdido casi todo su dinero. \"La Navidad no será Navidad sin regalos,\" suspira Jo, la segunda, tirada dramáticamente en la alfombra."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/little-women/art/ch1-s2.webp",
+          "text": {
+            "en": "Let me introduce you to the March sisters. Meg, the eldest at sixteen, is the pretty one — she dreams of fancy parties and beautiful dresses. Jo, fifteen, is tall and fierce with a mane of chestnut hair she secretly treasures. She'd rather be a boy, honestly, and spends every spare moment writing wild stories.",
+            "zh": "让我来介绍一下马奇家的四姐妹。大姐梅格十六岁，是家里的大美人——她梦想着华丽的派对和漂亮的裙子。老二乔十五岁，又高又有个性，有一头她偷偷引以为豪的栗色长发。她其实更想当男孩，一有空就埋头写各种天马行空的故事。",
+            "es": "Déjame presentarte a las hermanas March. Meg, la mayor con dieciséis años, es la guapa: sueña con fiestas elegantes y vestidos hermosos. Jo, de quince, es alta y apasionada, con una melena castaña que secretamente adora. Honestamente, preferiría ser chico, y pasa cada momento libre escribiendo historias alocadas."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/little-women/art/ch1-s3.webp",
+          "text": {
+            "en": "Then there's Beth, thirteen, shy and sweet as a kitten. She barely leaves the house, but she fills every room with music from her old piano. And little Amy, twelve, is the baby — an aspiring artist who's very particular about her nose (she thinks it's too flat) and has this adorable habit of using big words she doesn't quite understand.",
+            "zh": "接下来是十三岁的贝丝，害羞又温柔，像只小猫咪。她几乎不出家门，却用那架旧钢琴的音乐填满了每个房间。最小的艾米才十二岁——一个立志当画家的小丫头，特别在意自己的鼻子（她嫌太塌了），还有个超可爱的习惯，就是爱用一些她自己都搞不太明白的大词。",
+            "es": "Luego está Beth, de trece, tímida y dulce como un gatito. Casi no sale de casa, pero llena cada habitación con la música de su viejo piano. Y la pequeña Amy, de doce, es la bebé: una aspirante a artista que es muy exigente con su nariz (cree que es demasiado chata) y tiene esa adorable costumbre de usar palabras grandes que no entiende del todo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/little-women/art/ch1-s4.webp",
+          "text": {
+            "en": "Their mother, Marmee, is basically the most incredible woman ever. Even though they're poor now, she's always reminding them that they're rich in what actually matters — love, each other, and their own strength. She comes home that Christmas Eve with a letter from their father, and honestly, it's the kind of letter that makes everyone cry.",
+            "zh": "她们的妈妈——马奇太太——简直是世界上最了不起的女人。虽然现在家里很穷，但她总是提醒女儿们，她们在真正重要的东西上是富有的——爱、彼此，还有自己的力量。平安夜她带回来一封爸爸的信，说真的，那种信读着读着大家都哭了。",
+            "es": "Su madre, Marmee, es básicamente la mujer más increíble del mundo. Aunque ahora son pobres, siempre les recuerda que son ricas en lo que realmente importa: amor, tenerse unas a otras, y su propia fortaleza. Esa Nochebuena llega a casa con una carta de su padre, y honestamente, es de esas cartas que hacen llorar a todo el mundo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/little-women/art/ch1-s5.webp",
+          "text": {
+            "en": "He writes about being brave and good, and asks his \"little women\" to fight their own battles at home — against selfishness, vanity, quick tempers, and laziness. It's like, even from far away, he knows exactly what each daughter struggles with. The sisters make a pact right there: they'll try to be better, each in their own way.",
+            "zh": "爸爸在信里写到要勇敢、要善良，还要他的“小妇人们”在家里打好自己的仗——对抗自私、虚荣、坏脾气和懒惰。他就算在千里之外，也好像完全知道每个女儿在和什么作斗争。姐妹们当场就定了个约定：每个人都要用自己的方式变得更好。",
+            "es": "Él escribe sobre ser valientes y buenas, y les pide a sus \"mujercitas\" que luchen sus propias batallas en casa, contra el egoísmo, la vanidad, el mal genio y la pereza. Es como si, incluso desde lejos, supiera exactamente con qué lucha cada hija. Las hermanas hacen un pacto ahí mismo: intentarán ser mejores, cada una a su manera."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/little-women/art/ch1-s6.webp",
+          "text": {
+            "en": "That night, instead of moping, the four sisters perform a play Jo wrote — she's obsessed with theater and always casts herself as the villain because the hero parts are too boring. They transform the living room into a stage with old curtains and cardboard props. It's chaotic and silly and absolutely perfect.",
+            "zh": "那天晚上，四姐妹没有继续闷闷不乐，而是表演了一出乔写的戏——她超迷话剧，总是让自己演反派，因为正面角色太无聊了。她们用旧窗帘和纸板道具把客厅变成了舞台。整个过程乱七八糟、傻乎乎的，但绝对完美。",
+            "es": "Esa noche, en vez de deprimirse, las cuatro hermanas representan una obra que Jo escribió. Ella está obsesionada con el teatro y siempre se asigna el papel del villano porque los papeles de héroe son demasiado aburridos. Transforman la sala en un escenario con cortinas viejas y accesorios de cartón. Es caótico, tonto y absolutamente perfecto."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/little-women/art/ch1-s7.webp",
+          "text": {
+            "en": "Here's the thing about the March sisters — they're not perfect, and that's what makes them so real. Meg wishes she were rich. Jo can't control her temper. Beth is almost too shy to function. Amy is vain and spoiled. But together? Together they're unstoppable. They have each other's backs no matter what.",
+            "zh": "马奇姐妹们有一点特别——她们并不完美，但正因如此才如此真实。梅格希望自己有钱。乔控制不住自己的脾气。贝丝害羞得几乎不敢和人交流。艾米又爱慕虚荣又被宠坏了。但她们在一起的时候？在一起的时候她们无敌。无论发生什么，她们都互相撑着。",
+            "es": "Lo que pasa con las hermanas March es que no son perfectas, y eso es lo que las hace tan reales. Meg desearía ser rica. Jo no puede controlar su temperamento. Beth es casi demasiado tímida para funcionar. Amy es vanidosa y consentida. Pero, ¿juntas? Juntas son imparables. Se cuidan las unas a las otras pase lo que pase."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/little-women/art/ch1-s8.webp",
+          "text": {
+            "en": "As they settle into bed that Christmas Eve, each sister quietly thinks about what kind of woman she wants to become. The journey is just beginning — and trust me, it's going to be one heck of a ride. Through love and loss, ambition and heartbreak, these four girls will figure out who they really are.",
+            "zh": "平安夜，当她们陆续上床的时候，每个姐妹都在心里默默想着自己想要成为什么样的女人。这段旅程才刚刚开始——相信我，接下来的路精彩极了。在爱与失去、野心与心碎之间，这四个女孩将找到真正的自己。",
+            "es": "Mientras se acuestan esa Nochebuena, cada hermana piensa en silencio en qué tipo de mujer quiere ser. El viaje apenas comienza, y créeme, va a ser toda una aventura. A través del amor y la pérdida, la ambición y el desamor, estas cuatro chicas descubrirán quiénes son realmente."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "A Merry Christmas",
+        "zh": "快乐圣诞",
+        "es": "Una Feliz Navidad"
+      },
+      "coverImage": "/classic/little-women/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/little-women/art/ch2-s1.webp",
+          "text": {
+            "en": "Christmas morning. The sisters wake up to find that Marmee has left each of them a little book — not a fancy gift, but a copy of Pilgrim's Progress with a personal note inside. It's basically their mom saying: \"I believe in you. Now go be amazing.\" And honestly? That hits harder than any expensive present ever could.",
+            "zh": "圣诞节早上。姐妹们醒来发现妈妈给每人留了一本小书——不是什么贵重礼物，而是一本《天路历程》，里面夹着写给各人的字条。基本上就是妈妈在说：“我相信你们。现在去变得了不起吧。”说真的？这比任何昂贵的礼物都更打动人心。",
+            "es": "Mañana de Navidad. Las hermanas despiertan y descubren que Marmee les ha dejado a cada una un librito, no un regalo elegante, sino una copia de El Progreso del Peregrino con una nota personal adentro. Es básicamente su mamá diciendo: \"Creo en ustedes. Ahora vayan a ser increíbles.\" ¿Y honestamente? Eso pega más fuerte que cualquier regalo caro."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/little-women/art/ch2-s2.webp",
+          "text": {
+            "en": "But then Marmee does something that changes everything. She tells the girls about a family nearby — the Hummels — who are literally starving. A mother with a newborn baby and several small children, no fire, no food, nothing. On Christmas Day. Marmee doesn't tell the girls what to do. She just tells them the story and waits.",
+            "zh": "但随后妈妈做了一件改变一切的事。她告诉女儿们，附近有一家人——赫梅尔一家——真的在挨饿。一个妈妈带着一个新生儿和几个小孩子，没有火、没有食物、什么都没有。在圣诞节。妈妈没有告诉她们该怎么做。她只是讲了这个故事，然后等着。",
+            "es": "Pero entonces Marmee hace algo que lo cambia todo. Les cuenta a las chicas sobre una familia cercana, los Hummel, que literalmente están muriendo de hambre. Una madre con un recién nacido y varios niños pequeños, sin fuego, sin comida, nada. En el día de Navidad. Marmee no les dice qué hacer. Solo les cuenta la historia y espera."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/little-women/art/ch2-s3.webp",
+          "text": {
+            "en": "And these four girls — who were just complaining about not having presents — immediately pack up their entire Christmas breakfast. All of it. The cream, the muffins, the bread, the fruit. They don't even hesitate. They march through the snow carrying baskets of food, and when they arrive at the Hummels' cold, bare room, they get to work like it's the most natural thing in the world.",
+            "zh": "然后这四个刚才还在抱怨没有礼物的女孩——立刻打包了她们全部的圣诞早餐。全部。奶油、松饼、面包、水果。她们连犹豫都没犹豫。她们踩着雪，提着一篮篮食物走了过去，到了赫梅尔家又冷又空的屋子，立刻动手干了起来，好像这是全世界最自然的事情。",
+            "es": "Y estas cuatro chicas, que justo se estaban quejando de no tener regalos, inmediatamente empaquetan todo su desayuno de Navidad. Todo. La crema, los panecillos, el pan, la fruta. Ni siquiera dudan. Marchan por la nieve cargando canastas de comida, y cuando llegan a la habitación fría y vacía de los Hummel, se ponen a trabajar como si fuera lo más natural del mundo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/little-women/art/ch2-s4.webp",
+          "text": {
+            "en": "Jo feeds the children. Meg covers the mother with blankets. Beth lights a fire. Amy arranges the food beautifully — because she's Amy and everything has to look aesthetic. The Hummel children look at them like they're angels. And in that cold, hungry room, the March sisters experience something money literally cannot buy: the joy of giving everything you have to someone who needs it more.",
+            "zh": "乔喂孩子们吃东西。梅格给那位妈妈盖上毯子。贝丝生起了火。艾米把食物摆得漂漂亮亮的——因为她是艾米嘛，什么都要有美感。赫梅尔家的孩子们看着她们，就像在看天使一样。在那个又冷又饿的房间里，马奇姐妹体验到了一种花钱根本买不到的东西：把你拥有的一切给予更需要的人的那种快乐。",
+            "es": "Jo alimenta a los niños. Meg cubre a la madre con mantas. Beth enciende un fuego. Amy arregla la comida bellamente, porque es Amy y todo tiene que verse estético. Los niños Hummel las miran como si fueran ángeles. Y en esa habitación fría y hambrienta, las hermanas March experimentan algo que el dinero literalmente no puede comprar: la alegría de dar todo lo que tienes a alguien que lo necesita más."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/little-women/art/ch2-s5.webp",
+          "text": {
+            "en": "When they come home to their own simple breakfast of bread and milk, nobody complains. Not even Amy. They spend the rest of the day putting on Jo's Christmas play for their mother, laughing until their sides hurt. That evening, a surprise arrives from their wealthy neighbor, old Mr. Laurence — a feast of ice cream, cake, and French bonbons.",
+            "zh": "回到家吃着简单的面包和牛奶早餐时，没有人抱怨。连艾米都没有。她们在剩下的时间里为妈妈表演了乔的圣诞话剧，笑得肚子疼。那天晚上，她们富有的邻居老劳伦斯先生送来了一个惊喜——冰淇淋、蛋糕和法式糖果的大餐。",
+            "es": "Cuando vuelven a casa a su propio desayuno simple de pan y leche, nadie se queja. Ni siquiera Amy. Pasan el resto del día representando la obra de Navidad de Jo para su madre, riendo hasta que les duelen los costados. Esa noche llega una sorpresa de su acaudalado vecino, el viejo señor Laurence: un festín de helado, pastel y bombones franceses."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/little-women/art/ch2-s6.webp",
+          "text": {
+            "en": "It's the best Christmas any of them can remember — not because of the surprise feast, but because of what they did that morning. They went to bed hungry and came home with full hearts. Marmee watches her daughters with this quiet pride, knowing they just took their first real steps on the pilgrim's journey she'd mapped out for them.",
+            "zh": "这是她们记忆中最好的圣诞节——不是因为那场意外的盛宴，而是因为那天早上她们做的事。她们饿着肚子出门，却满心欢喜地回了家。马奇太太静静地看着女儿们，带着那种安静的骄傲，知道她们刚刚迈出了她为她们规划的朝圣之旅的第一步。",
+            "es": "Es la mejor Navidad que cualquiera de ellas recuerda, no por la sorpresa del festín, sino por lo que hicieron esa mañana. Se fueron a la cama con hambre y volvieron a casa con el corazón lleno. Marmee observa a sus hijas con un orgullo silencioso, sabiendo que acaban de dar sus primeros pasos reales en la jornada de peregrinación que ella les había trazado."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Jo Meets Laurie",
+        "zh": "乔遇见劳里",
+        "es": "Jo Conoce a Laurie"
+      },
+      "coverImage": "/classic/little-women/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/little-women/art/ch3-s1.webp",
+          "text": {
+            "en": "Okay, so next door to the March family lives this mysterious boy. His name is Theodore Laurence — but if you call him that, he'll hate you forever. Everyone calls him Laurie. He's the grandson of old Mr. Laurence, the rich neighbor. He lives in this enormous house with just his grandfather and a tutor, and from his window he watches the March sisters laughing and playing and basically having all the fun he doesn't.",
+            "zh": "好啦，马奇家隔壁住着一个神秘男孩。他叫西奥多·劳伦斯——但你要是这么叫他，他会恨你一辈子。所有人都叫他劳里。他是有钱邻居老劳伦斯先生的孙子。他和爷爷以及一个家庭教师住在一栋大房子里，从窗户望出去能看到马奇姐妹们又笑又闹，享受着他所没有的一切快乐。",
+            "es": "Bueno, al lado de la familia March vive este chico misterioso. Se llama Theodore Laurence, pero si lo llamas así, te odiará para siempre. Todos lo llaman Laurie. Es el nieto del viejo señor Laurence, el vecino rico. Vive en esta casa enorme con solo su abuelo y un tutor, y desde su ventana observa a las hermanas March riendo y jugando, básicamente teniendo toda la diversión que él no tiene."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/little-women/art/ch3-s2.webp",
+          "text": {
+            "en": "Jo meets Laurie at a fancy party where she's hiding behind a curtain because she burned the back of her dress with a fireplace poker and doesn't want anyone to see. Laurie is hiding too — he's been sick and feels awkward. So these two awkward people find each other in the most perfect way possible. Jo makes him laugh until his headache goes away.",
+            "zh": "乔在一个派对上遇见了劳里，当时她正躲在窗帘后面，因为她用壁炉火钳烫坏了裙子背面，不想被人看见。劳里也在躲——他刚病过，觉得尴尬。就这样，两个不自在的人以最完美的方式找到了彼此。乔逗得他哈哈大笑，连头疼都忘了。",
+            "es": "Jo conoce a Laurie en una fiesta elegante donde ella está escondida detrás de una cortina porque quemó la espalda de su vestido con un atizador y no quiere que nadie lo vea. Laurie también se está escondiendo: ha estado enfermo y se siente incómodo. Así que estas dos personas incómodas se encuentran de la manera más perfecta posible. Jo lo hace reír hasta que se le quita el dolor de cabeza."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/little-women/art/ch3-s3.webp",
+          "text": {
+            "en": "From that night on, they're inseparable. Not in a romantic way — it's something better than that. Laurie is the brother Jo never had, and Jo is the fearless friend Laurie desperately needs. He starts sneaking over to the March house, joining their plays, their games, their ridiculous inside jokes. For the first time in his life, Laurie has a real family.",
+            "zh": "从那天晚上起，他们就形影不离了。不是那种浪漫的——是比浪漫更好的东西。劳里是乔从来没有的哥哥（或弟弟），乔是劳里急需的无畏朋友。他开始偷偷跑到马奇家，加入她们的话剧、游戏和各种莫名其妙的梗。劳里的生命中第一次有了真正的家。",
+            "es": "Desde esa noche, son inseparables. No de manera romántica; es algo mejor que eso. Laurie es el hermano que Jo nunca tuvo, y Jo es la amiga intrépida que Laurie necesita desesperadamente. Él empieza a escaparse a la casa March, uniéndose a sus obras, sus juegos, sus chistes internos ridículos. Por primera vez en su vida, Laurie tiene una familia de verdad."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/little-women/art/ch3-s4.webp",
+          "text": {
+            "en": "Jo introduces Laurie to her attic writing space — her sacred place where she scribbles stories and eats apples and dreams about becoming a famous author. Nobody else gets invited up there. But Laurie does, because he gets it. He gets her. They create a secret mailbox between their houses, passing letters back and forth like the world's best pen pals who happen to live ten feet apart.",
+            "zh": "乔带劳里去了她的阁楼写作空间——她的圣地，在那里她写故事、吃苹果、梦想成为著名作家。别的人都没被邀请去过。但劳里可以，因为他懂。他懂她。他们在两家之间建了一个秘密邮箱，像世界上最棒的笔友一样传递信件——虽然他们其实只住了三米远。",
+            "es": "Jo le presenta a Laurie su espacio de escritura en el ático, su lugar sagrado donde garabatea historias, come manzanas y sueña con ser una autora famosa. Nadie más es invitado ahí arriba. Pero Laurie sí, porque él lo entiende. La entiende a ella. Crean un buzón secreto entre sus casas, pasándose cartas como los mejores amigos por correspondencia del mundo que resulta que viven a tres metros de distancia."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/little-women/art/ch3-s5.webp",
+          "text": {
+            "en": "Old Mr. Laurence seems grumpy, but he's actually a softie. When he discovers that shy Beth loves music but is too terrified to play his grand piano, he basically tells her: \"That piano is lonely and needs someone to play it. Would you do me the favor?\" Beth nearly faints with joy. She starts visiting the Laurence house just to play, tiptoeing in when nobody's watching.",
+            "zh": "老劳伦斯先生看起来很严肃，但其实是个心软的人。当他发现害羞的贝丝热爱音乐却不敢弹他的三角钢琴时，他基本上就说：“那架钢琴很孤独，需要人弹。你能帮我这个忙吗？”贝丝高兴得差点晕过去。她开始去劳伦斯家弹琴，趁没人看的时候悄悄溜进去。",
+            "es": "El viejo señor Laurence parece gruñón, pero en realidad es un blando. Cuando descubre que la tímida Beth ama la música pero está demasiado aterrorizada para tocar su piano de cola, básicamente le dice: \"Ese piano está solo y necesita a alguien que lo toque. ¿Me harías el favor?\" Beth casi se desmaya de alegría. Empieza a visitar la casa Laurence solo para tocar, entrando de puntillas cuando nadie la ve."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/little-women/art/ch3-s6.webp",
+          "text": {
+            "en": "This friendship between the Marches and the Laurences becomes the heart of the whole story. Two families who are different in every way — one poor and full of girls, one rich and full of loneliness — complete each other perfectly. Laurie brings excitement and possibilities. The March sisters bring warmth and belonging. Together, they build something none of them could have alone.",
+            "zh": "马奇家和劳伦斯家之间的这份友谊成了整个故事的核心。两个在各方面都截然不同的家庭——一个贫穷但满是女孩，一个富有但满是孤独——完美地互补了彼此。劳里带来了兴奋和可能性。马奇姐妹们带来了温暖和归属感。在一起，他们建立起了谁也无法独自拥有的东西。",
+            "es": "Esta amistad entre los March y los Laurence se convierte en el corazón de toda la historia. Dos familias que son diferentes en todo: una pobre y llena de chicas, otra rica y llena de soledad, se complementan perfectamente. Laurie trae emoción y posibilidades. Las hermanas March traen calidez y pertenencia. Juntos, construyen algo que ninguno podría tener solo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Meg Goes to Vanity Fair",
+        "zh": "梅格去名利场",
+        "es": "Meg Va a la Feria de las Vanidades"
+      },
+      "coverImage": "/classic/little-women/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/little-women/art/ch4-s1.webp",
+          "text": {
+            "en": "Meg gets invited to spend two weeks at a rich friend's house — Annie Moffat, whose family basically lives in a magazine spread. Meg is thrilled. She's the sister who dreams about the things they can't afford: silk dresses, servants, carriages. She doesn't admit it out loud, but she's embarrassed about being poor. This visit is her chance to taste the life she wishes she had.",
+            "zh": "梅格被邀请到有钱朋友安妮·莫法特家住两周——安妮家基本上就像活在时尚杂志里一样。梅格兴奋极了。她就是那个总梦想着她们买不起的东西的姐姐：丝绸裙子、佣人、马车。她嘴上不说，但她对贫穷感到难为情。这次做客是她体验梦想生活的机会。",
+            "es": "Meg es invitada a pasar dos semanas en la casa de una amiga rica, Annie Moffat, cuya familia básicamente vive como en una revista. Meg está encantada. Ella es la hermana que sueña con las cosas que no pueden pagar: vestidos de seda, sirvientes, carruajes. No lo admite en voz alta, pero le avergüenza ser pobre. Esta visita es su oportunidad de probar la vida que desearía tener."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/little-women/art/ch4-s2.webp",
+          "text": {
+            "en": "At first, it's amazing. Then Meg sees the other girls' wardrobes and looks down at her plain cotton dress and wants to disappear. The Moffat girls give her a makeover for a big party — curling her hair, cinching her waist, putting her in a low-cut borrowed dress. \"You look stunning,\" they tell her. And Meg stares at herself in the mirror and barely recognizes the person looking back.",
+            "zh": "一开始，一切都很棒。但后来梅格看到其他女孩的衣橱，再低头看看自己朴素的棉布裙子，恨不得消失。莫法特家的女孩们为她在大派对前做了个大改造——卷发、束腰、让她穿上一条借来的低胸裙。“你美极了，”她们说。梅格看着镜子里的自己，几乎认不出望着她的那个人。",
+            "es": "Al principio es increíble. Luego Meg ve los guardarropas de las otras chicas, mira hacia abajo su sencillo vestido de algodón y quiere desaparecer. Las chicas Moffat le hacen un cambio de imagen para una gran fiesta: le rizan el pelo, le ajustan la cintura, la ponen en un vestido escotado prestado. \"Te ves impresionante,\" le dicen. Y Meg se mira en el espejo y apenas reconoce a la persona que le devuelve la mirada."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/little-women/art/ch4-s3.webp",
+          "text": {
+            "en": "At the party, Meg overhears people gossiping about the March family — how they're poor, how Marmee is probably scheming to marry her daughters off to rich Laurie. It stings. Instead of standing up for her family, Meg drinks champagne and flirts and plays the part of someone she's not. She lets them remake her because she's desperate to belong.",
+            "zh": "在派对上，梅格无意中听到人们在议论马奇家——她们多么穷，马奇太太大概在盘算着把女儿们嫁给有钱的劳里。这让她很受伤。但梅格没有为家人挺身而出，而是喝着香槟、和人调情、扮演着一个不是自己的人。她任由她们改造自己，因为她太渴望融入了。",
+            "es": "En la fiesta, Meg escucha a la gente chismeando sobre la familia March: lo pobres que son, cómo Marmee probablemente está maquinando para casar a sus hijas con el rico Laurie. Duele. En vez de defender a su familia, Meg bebe champán, coquetea y juega el papel de alguien que no es. Deja que la transformen porque está desesperada por pertenecer."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/little-women/art/ch4-s4.webp",
+          "text": {
+            "en": "Laurie sees her at the party and his face says everything. He's not mad — he's sad. Sad because the Meg he knows, the real Meg, is so much better than this painted, squeezed-in version. He tells her so, gently, and Meg feels the shame hit like a wave. She's been so busy trying to be someone else that she forgot who she actually is.",
+            "zh": "劳里在派对上看见了她，他的表情说明了一切。他不是生气——他是难过。难过是因为他认识的梅格、真正的梅格，比这个涂脂抹粉、束手束脚的版本好太多了。他温柔地告诉了她，梅格觉得羞耻像浪一样冲过来。她一直忙着扮演别人，都忘了自己到底是谁。",
+            "es": "Laurie la ve en la fiesta y su cara lo dice todo. No está enojado, está triste. Triste porque la Meg que él conoce, la verdadera Meg, es mucho mejor que esta versión pintada y apretada. Se lo dice suavemente, y Meg siente la vergüenza golpearla como una ola. Ha estado tan ocupada tratando de ser otra persona que olvidó quién es realmente."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/little-women/art/ch4-s5.webp",
+          "text": {
+            "en": "When Meg comes home and tells Marmee everything, her mother doesn't yell or lecture. She just says that being loved for who you really are is worth more than all the silk dresses in the world. Meg cries, because deep down she knows it's true. And here's the thing — Laurie's quiet tutor, John Brooke, has been watching Meg with kind eyes this whole time. He doesn't care about silk dresses. He just sees her. The fancy life was fun for a minute, but it cost her something she almost didn't get back: herself.",
+            "zh": "梅格回家后把一切都告诉了妈妈，妈妈没有大吼大叫或者说教。她只是说，因为真实的自己而被爱，比全世界所有的丝绸裙子都值。梅格哭了，因为在心底她知道这是真的。而且有一件事——劳里安静的家庭教师约翰·布鲁克，这段时间一直用温柔的目光看着梅格。他不在乎丝绸裙子。他只是看到了她这个人。奢华的生活短暂地有趣了一会儿，但代价差点是她自己。",
+            "es": "Cuando Meg llega a casa y le cuenta todo a Marmee, su madre no grita ni sermonea. Solo dice que ser amada por quien realmente eres vale más que todos los vestidos de seda del mundo. Meg llora, porque en el fondo sabe que es verdad. Y aquí está la cosa: el tranquilo tutor de Laurie, John Brooke, ha estado mirando a Meg con ojos amables todo este tiempo. No le importan los vestidos de seda. Solo la ve a ella. La vida elegante fue divertida por un momento, pero le costó algo que casi no recupera: a sí misma."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/little-women/art/ch4-s6.webp",
+          "text": {
+            "en": "This chapter is basically a masterclass in peer pressure. We've all been there, right? Wanting so badly to fit in that we start erasing the parts of ourselves that make us different. Meg learns the hard way that pretending to be someone else is exhausting and hollow. The real flex isn't having the nicest dress — it's being brave enough to show up as yourself.",
+            "zh": "这一章基本上就是一堂关于同伴压力的课。我们都经历过，对吧？太想要融入以至于开始抹去让自己与众不同的部分。梅格用痛苦的方式学到了一个道理：假装成别人是件又累又空虚的事。真正的厉害不是穿最好的裙子——而是勇敢地做自己。",
+            "es": "Este capítulo es básicamente una clase magistral sobre la presión social. Todas hemos estado ahí, ¿verdad? Queriendo tanto encajar que empezamos a borrar las partes de nosotras que nos hacen diferentes. Meg aprende por las malas que pretender ser otra persona es agotador y vacío. La verdadera grandeza no es tener el vestido más bonito, es ser lo suficientemente valiente para presentarte como tú misma."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Jo's Literary Ambitions",
+        "zh": "乔的文学野心",
+        "es": "Las Ambiciones Literarias de Jo"
+      },
+      "coverImage": "/classic/little-women/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/little-women/art/ch5-s1.webp",
+          "text": {
+            "en": "Jo March wants to be a writer more than she wants anything else in the entire world. She scribbles constantly — in her attic, at the kitchen table, in the margins of her schoolbooks. Her stories are wild and dramatic: haunted castles, dashing villains, women who save themselves. She doesn't write what's expected. She writes what burns inside her.",
+            "zh": "乔·马奇想当作家，比她想要这世界上任何其他东西都强烈。她不停地写——在阁楼上、在厨房桌边、在课本的空白处。她的故事狂野又戏剧性：闹鬼的城堡、迷人的反派、自我拯救的女性。她不写别人期待的东西。她写心中燃烧的东西。",
+            "es": "Jo March quiere ser escritora más de lo que quiere cualquier otra cosa en el mundo entero. Garabatea constantemente: en su ático, en la mesa de la cocina, en los márgenes de sus libros escolares. Sus historias son salvajes y dramáticas: castillos encantados, villanos apuestos, mujeres que se salvan a sí mismas. No escribe lo que se espera. Escribe lo que arde dentro de ella."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/little-women/art/ch5-s2.webp",
+          "text": {
+            "en": "One day, Jo does something incredibly brave. She secretly submits two of her stories to a newspaper. She doesn't tell anyone — not even Meg — because the fear of rejection is too much. Weeks go by. Nothing. More weeks. Still nothing. She starts to wonder if she was foolish to even try. Then one afternoon, the newspaper arrives, and there it is: her story, printed in actual ink, on actual paper, for actual people to read.",
+            "zh": "有一天，乔做了一件非常勇敢的事。她悄悄把两个故事投给了报社。她谁都没告诉——连梅格都没有——因为对被拒绝的恐惧太强烈了。几个星期过去了。没有消息。又过了几个星期。还是没有。她开始怀疑自己是不是太傻了。然后有一天下午，报纸到了，在那里：她的故事，用真正的墨水印在真正的纸上，让真正的人来读。",
+            "es": "Un día, Jo hace algo increíblemente valiente. Envía en secreto dos de sus historias a un periódico. No le dice a nadie, ni siquiera a Meg, porque el miedo al rechazo es demasiado. Pasan semanas. Nada. Más semanas. Todavía nada. Empieza a preguntarse si fue tonta al siquiera intentarlo. Entonces, una tarde, llega el periódico, y ahí está: su historia, impresa en tinta real, en papel real, para que personas reales la lean."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/little-women/art/ch5-s3.webp",
+          "text": {
+            "en": "The family goes absolutely wild. Beth hugs her. Amy pretends she's not impressed (she totally is). Meg cries proud tears. Even Laurie does a little victory dance. But the best part is Marmee's face — that look of \"I always knew.\" Jo doesn't get paid for this first story. She doesn't care. Someone out there read her words and thought they were worth printing. That's everything.",
+            "zh": "全家都疯了。贝丝抱住了她。艾米假装不以为然（其实超骄傲的）。梅格流下了自豪的眼泪。连劳里都跳了一小段胜利之舞。但最好的部分是妈妈的表情——那种“我一直知道的”的神情。乔的第一个故事没有稿费。她不在乎。有人在那里读了她写的字，觉得值得印出来。这就够了。",
+            "es": "La familia enloquece completamente. Beth la abraza. Amy finge que no está impresionada (totalmente lo está). Meg llora lágrimas de orgullo. Hasta Laurie hace un bailecito de victoria. Pero lo mejor es la cara de Marmee, esa mirada de \"siempre lo supe.\" Jo no cobra por esta primera historia. No le importa. Alguien ahí afuera leyó sus palabras y pensó que valían la pena imprimir. Eso lo es todo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/little-women/art/ch5-s4.webp",
+          "text": {
+            "en": "But here's where it gets real. Jo starts writing for money — sensational stories full of murder and revenge, because that's what the papers will pay for. She's good at it, and the money helps her family, but the work starts to change her. She's writing things she doesn't believe in, stories without soul. She becomes a machine churning out content instead of an artist creating from the heart.",
+            "zh": "但真正的考验来了。乔开始为钱写作——充满谋杀和复仇的耸人听闻的故事，因为那是报社愿意付钱买的。她写得很好，稿费也帮了家里，但这份工作开始改变她。她在写自己不相信的东西，没有灵魂的故事。她变成了一台量产内容的机器，而不是一个用心创作的艺术家。",
+            "es": "Pero aquí es donde se pone real. Jo empieza a escribir por dinero: historias sensacionalistas llenas de asesinatos y venganza, porque eso es lo que los periódicos pagan. Es buena en eso, y el dinero ayuda a su familia, pero el trabajo empieza a cambiarla. Está escribiendo cosas en las que no cree, historias sin alma. Se convierte en una máquina produciendo contenido en vez de una artista creando desde el corazón."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/little-women/art/ch5-s5.webp",
+          "text": {
+            "en": "A wise professor she meets later in the story tells Jo that she's wasting her talent on trash. It stings because he's right. Jo burns every sensational story she's written. All of them. She starts over with nothing but her own truth — writing about the things she knows: her sisters, her family, their little joys and big sorrows. And that's when her real work begins.",
+            "zh": "后来故事里她遇到的一位睿智教授告诉乔，她在把自己的才华浪费在垃圾上。这话很扎心，因为他说的对。乔烧掉了她写的每一个耸人听闻的故事。全部。她从零开始，只凭自己的真心——写她了解的东西：她的姐妹、她的家人、她们的小快乐和大悲伤。那才是她真正作品的起点。",
+            "es": "Un profesor sabio que conoce más adelante en la historia le dice a Jo que está desperdiciando su talento en basura. Duele porque tiene razón. Jo quema cada historia sensacionalista que ha escrito. Todas. Empieza de nuevo sin nada más que su propia verdad, escribiendo sobre las cosas que conoce: sus hermanas, su familia, sus pequeñas alegrías y grandes tristezas. Y ahí es cuando su verdadero trabajo comienza."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/little-women/art/ch5-s6.webp",
+          "text": {
+            "en": "Jo's journey as a writer is honestly the most inspiring part of the whole book. She shows us that creative dreams aren't straight lines. You try, you fail, you sell out, you find your way back. The point isn't being perfect from the start — it's staying true to your voice even when everyone wants you to sound like someone else. Write your truth, even if your hands are shaking.",
+            "zh": "乔的作家之路说真的是整本书最激励人心的部分。她告诉我们，创作的梦想不是一条直线。你尝试、你失败、你妥协、你找回自己。重点不是从一开始就完美——而是即使所有人都想让你变成别人的声音，你依然忠于自己。写下你的真实，即使你的手在发抖。",
+            "es": "El viaje de Jo como escritora es honestamente la parte más inspiradora de todo el libro. Nos muestra que los sueños creativos no son líneas rectas. Intentas, fallas, te vendes, encuentras el camino de regreso. El punto no es ser perfecta desde el principio, es mantenerte fiel a tu voz incluso cuando todos quieren que suenes como alguien más. Escribe tu verdad, aunque te tiemblen las manos."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Valley of the Shadow",
+        "zh": "死荫的幽谷",
+        "es": "El Valle de la Sombra"
+      },
+      "coverImage": "/classic/little-women/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/little-women/art/ch6-s1.webp",
+          "text": {
+            "en": "This is the chapter that breaks you. I'm warning you now. Beth — sweet, quiet, gentle Beth, who never asks for anything and loves everyone and plays her piano like an angel — Beth gets scarlet fever. She catches it from the Hummel family she's been visiting, the same family the sisters helped on that first Christmas. Life is cruel like that sometimes.",
+            "zh": "这是让你心碎的一章。我现在就提醒你。贝丝——甜蜜的、安静的、温柔的贝丝，从不要求任何东西，爱着每一个人，弹钢琴像天使一样——贝丝得了猩红热。她是从她一直在帮助的赫梅尔一家那里感染的，就是第一个圣诞节姐妹们帮过的那家人。生活有时候就是这么残酷。",
+            "es": "Este es el capítulo que te destroza. Te lo advierto ahora. Beth, la dulce, callada y gentil Beth, que nunca pide nada, ama a todos y toca su piano como un ángel, Beth contrae la fiebre escarlata. La contagia la familia Hummel que ha estado visitando, la misma familia que las hermanas ayudaron en esa primera Navidad. La vida es cruel así a veces."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/little-women/art/ch6-s2.webp",
+          "text": {
+            "en": "The timing couldn't be worse. Marmee is in Washington because their father collapsed from illness there. Meg is busy working, Jo can't bear to leave Beth's side, and Amy gets sent away to Aunt March's house so she doesn't get infected. The sisters are scattered when they need each other most. Jo sits by Beth's bed night after night, holding her burning hand, terrified.",
+            "zh": "时机再糟糕不过了。妈妈在华盛顿，因为她们的父亲在那里病倒了。梅格忙着工作，乔一刻都不肯离开贝丝身边，艾米被送去了马奇姑妈家以免被传染。在最需要彼此的时候，姐妹们却各分东西。乔夜复一夜地坐在贝丝床边，握着她滚烫的手，心里全是恐惧。",
+            "es": "El momento no podría ser peor. Marmee está en Washington porque su padre colapsó por enfermedad allí. Meg está ocupada trabajando, Jo no puede soportar dejar el lado de Beth, y Amy es enviada a la casa de la tía March para que no se contagie. Las hermanas están separadas cuando más se necesitan. Jo se sienta junto a la cama de Beth noche tras noche, sosteniendo su mano ardiente, aterrorizada."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/little-women/art/ch6-s3.webp",
+          "text": {
+            "en": "There's this one terrible night when the doctor comes and his face tells Jo everything she doesn't want to hear. Beth's fever is raging, and there's nothing more to do but wait. Jo has never prayed so hard in her life. She bargains with God, with the universe, with anything that will listen: take anything else, but please, please don't take Beth.",
+            "zh": "有一个可怕的夜晚，医生来了，他的表情告诉了乔她不想听到的一切。贝丝的烧很厉害，除了等待什么也做不了。乔这辈子从没这么认真地祈祷过。她向上帝、向宇宙、向任何愿意听的东西恳求：什么都可以拿走，但请、请不要带走贝丝。",
+            "es": "Hay una noche terrible en la que viene el doctor y su cara le dice a Jo todo lo que no quiere escuchar. La fiebre de Beth está descontrolada, y no hay nada más que hacer sino esperar. Jo nunca ha rezado tan fuerte en su vida. Negocia con Dios, con el universo, con cualquier cosa que escuche: llévense cualquier otra cosa, pero por favor, por favor, no se lleven a Beth."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/little-women/art/ch6-s4.webp",
+          "text": {
+            "en": "And then — like a miracle — the fever breaks. Beth survives. When Marmee arrives home, she finds Jo asleep on the floor next to Beth's bed, still holding her sister's hand. Beth is pale and thin but alive. The whole house exhales. But something has changed. Beth will never fully recover her health. She survived, but the scarlet fever took something from her that she'll never get back.",
+            "zh": "然后——像奇迹一样——烧退了。贝丝活下来了。妈妈到家时，发现乔在贝丝床边的地板上睡着了，手里还握着姐姐的手。贝丝很苍白很瘦，但活着。全家都松了口气。但有些东西变了。贝丝的健康再也无法完全恢复。她活下来了，但猩红热夺走了她一些永远回不来的东西。",
+            "es": "Y entonces, como un milagro, la fiebre cede. Beth sobrevive. Cuando Marmee llega a casa, encuentra a Jo dormida en el piso junto a la cama de Beth, todavía sosteniendo la mano de su hermana. Beth está pálida y delgada pero viva. Toda la casa exhala. Pero algo ha cambiado. Beth nunca recuperará completamente su salud. Sobrevivió, pero la fiebre escarlata le quitó algo que nunca recuperará."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/little-women/art/ch6-s5.webp",
+          "text": {
+            "en": "Months later, Beth quietly tells Jo that she knows she won't live to grow old. She says it calmly, like she's accepted it, and Jo absolutely falls apart. Beth isn't afraid of dying — she's just sorry to leave the people she loves. \"I've had my piano, my family, my cats,\" she says. \"I've been happy.\" If you're not crying right now, you're lying.",
+            "zh": "几个月后，贝丝平静地告诉乔，她知道自己活不到老。她很平静地说着，像是已经接受了，而乔完全崩溃了。贝丝不怕死——她只是舍不得离开她爱的人。“我有过我的钢琴、我的家人、我的猫，”她说。“我很幸福。”如果你现在没有在哭，那你一定在骗人。",
+            "es": "Meses después, Beth le dice tranquilamente a Jo que sabe que no vivirá hasta envejecer. Lo dice con calma, como si lo hubiera aceptado, y Jo se desmorona completamente. Beth no tiene miedo de morir, solo lamenta dejar a las personas que ama. \"He tenido mi piano, mi familia, mis gatos,\" dice. \"He sido feliz.\" Si no estás llorando ahora mismo, estás mintiendo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/little-women/art/ch6-s6.webp",
+          "text": {
+            "en": "Beth passes away on a spring morning, with the sunshine warming her face. Jo is right there beside her, as she always was. The piano falls silent. The house feels like it's missing a heartbeat. And Jo — fierce, brave, loud Jo — has to learn how to exist in a world without her gentlest sister. This loss shapes everything that comes after.",
+            "zh": "贝丝在一个春天的早晨去世了，阳光温暖着她的脸。乔就在她身边，一如既往。钢琴沉寂了。房子就像少了一个心跳。而乔——刚强的、勇敢的、大声的乔——必须学会在一个没有最温柔姐妹的世界里活下去。这个失去，影响了之后发生的一切。",
+            "es": "Beth fallece en una mañana de primavera, con el sol calentando su rostro. Jo está justo ahí a su lado, como siempre lo estuvo. El piano se queda en silencio. La casa se siente como si le faltara un latido. Y Jo, la feroz, valiente y ruidosa Jo, tiene que aprender a existir en un mundo sin su hermana más gentil. Esta pérdida moldea todo lo que viene después."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Heartbreak",
+        "zh": "心碎",
+        "es": "Corazón Roto"
+      },
+      "coverImage": "/classic/little-women/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/little-women/art/ch7-s1.webp",
+          "text": {
+            "en": "Okay, buckle up because this is the chapter that starts the biggest debate in all of literature: should Jo have married Laurie? Everyone has an opinion. Everyone is passionate about it. Here's what happens. Laurie has been in love with Jo for years — everyone can see it except Jo, who genuinely thinks they're just best friends. When he finally tells her, everything changes.",
+            "zh": "好的，做好准备，因为这一章开启了文学史上最大的争论：乔应该嫁给劳里吗？每个人都有自己的看法。每个人都特别激动。事情是这样的。劳里爱了乔很多年——除了乔之外所有人都看得出来，她是真心以为他们只是最好的朋友。当他终于说出来的时候，一切都变了。",
+            "es": "Bueno, abróchate el cinturón porque este es el capítulo que inicia el mayor debate en toda la literatura: ¿debería Jo haberse casado con Laurie? Todo el mundo tiene una opinión. Todo el mundo es apasionado al respecto. Esto es lo que pasa. Laurie ha estado enamorado de Jo durante años; todos pueden verlo excepto Jo, quien genuinamente cree que solo son mejores amigos. Cuando finalmente se lo dice, todo cambia."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/little-women/art/ch7-s2.webp",
+          "text": {
+            "en": "Laurie proposes. He puts his whole heart out there — trembling, hopeful, completely vulnerable. And Jo says no. Not because she doesn't love him — she loves him more than almost anyone. But she doesn't love him that way, and she knows that marrying him would be a lie. \"I can't change how I feel,\" she tells him. \"I'm sorry, Teddy. So sorry.\"",
+            "zh": "劳里求婚了。他把整颗心都掏了出来——颤抖着、充满希望、完全坦诚。而乔说了不。不是因为她不爱他——她爱他超过几乎所有人。但她不是那样爱他的，她知道嫁给他将是一个谎言。“我改变不了自己的感觉，”她告诉他。“对不起，泰迪。非常对不起。“",
+            "es": "Laurie le propone matrimonio. Pone todo su corazón ahí afuera: temblando, esperanzado, completamente vulnerable. Y Jo dice que no. No porque no lo ame, lo ama más que a casi cualquier persona. Pero no lo ama de esa manera, y sabe que casarse con él sería una mentira. \"No puedo cambiar lo que siento,\" le dice. \"Lo siento, Teddy. Lo siento mucho.\""
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/little-women/art/ch7-s3.webp",
+          "text": {
+            "en": "This scene is devastating. Laurie doesn't understand. He's angry, then he's begging, then he's just broken. Jo is crying too because she hates hurting him. But she holds firm, and here's why it matters: in 1868, when this book was written, women were supposed to say yes. A handsome, rich, kind man proposes? You say yes. You don't get to want something different. But Jo does. She chooses herself.",
+            "zh": "这一幕令人心碎。劳里不理解。他先是愤怒，然后恳求，最后只是心碎。乔也在哭，因为她讨厌伤害他。但她坚持了自己的决定，这就是为什么它如此重要：在1868年，写这本书的时候，女性应该说”好“。一个英俊、富有、善良的男人求婚？你该说好。你没有权利想要不同的东西。但乔做到了。她选择了自己。",
+            "es": "Esta escena es devastadora. Laurie no entiende. Está enojado, luego está suplicando, luego simplemente está roto. Jo también está llorando porque odia lastimarlo. Pero se mantiene firme, y he aquí por qué importa: en 1868, cuando se escribió este libro, se suponía que las mujeres debían decir que sí. ¿Un hombre guapo, rico y amable te propone? Dices que sí. No tienes derecho a querer algo diferente. Pero Jo lo hace. Se elige a sí misma."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/little-women/art/ch7-s4.webp",
+          "text": {
+            "en": "Laurie goes to Europe to nurse his broken heart. Grandfather sends him abroad hoping travel will heal him. At first it doesn't — he mopes around Europe being dramatic and sad, which, honestly, is very on-brand for Laurie. But then something unexpected happens: he runs into Amy, who's in Europe studying art. Amy, who has grown from a vain little girl into a thoughtful, elegant young woman.",
+            "zh": "劳里去了欧洲疗伤。爷爷送他出国，希望旅行能治愈他。一开始没有用——他在欧洲到处闷闷不乐、夸张又伤心，说实话，这很符合劳里的风格。但后来意想不到的事发生了：他遇到了正在欧洲学艺术的艾米。艾米已经从一个爱慕虚荣的小女孩成长为一个有思想的、优雅的年轻女性。",
+            "es": "Laurie se va a Europa a curar su corazón roto. El abuelo lo envía al extranjero esperando que el viaje lo sane. Al principio no funciona: anda por Europa siendo dramático y triste, lo cual, honestamente, es muy típico de Laurie. Pero entonces pasa algo inesperado: se encuentra con Amy, que está en Europa estudiando arte. Amy, que ha crecido de una niña vanidosa a una joven reflexiva y elegante."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/little-women/art/ch7-s5.webp",
+          "text": {
+            "en": "Amy does something no one else can: she tells Laurie the truth. She tells him to stop wallowing and do something with his life. \"Be the man Jo wanted you to be,\" she says. \"Stop wasting your potential.\" And slowly, through Amy's honesty and strength, Laurie starts to come alive again. He falls in love with her — not because she's a replacement for Jo, but because Amy challenges him in a completely different way.",
+            "zh": "艾米做了别人做不到的事：她告诉了劳里真话。她让他别再自怨自艾了，好好做点什么。”成为乔希望你成为的那种人，“她说。”别再浪费你的潜力了。“渐渐地，通过艾米的真诚和坚强，劳里重新活了过来。他爱上了她——不是因为她是乔的替代品，而是因为艾米以一种完全不同的方式激励着他。",
+            "es": "Amy hace algo que nadie más puede: le dice la verdad a Laurie. Le dice que deje de revolcarse y haga algo con su vida. \"Sé el hombre que Jo quería que fueras,\" le dice. \"Deja de desperdiciar tu potencial.\" Y lentamente, a través de la honestidad y la fuerza de Amy, Laurie empieza a revivir. Se enamora de ella, no porque sea un reemplazo de Jo, sino porque Amy lo desafía de una manera completamente diferente."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/little-women/art/ch7-s6.webp",
+          "text": {
+            "en": "Meanwhile, Jo is in New York, teaching and writing and trying to figure out who she is without Laurie, without Beth, without the family structure she always relied on. She meets Professor Bhaer — a rumpled, bookish German immigrant who isn't handsome or rich or charming. But he sees her. Really sees her. And he tells her the truth about her writing when no one else will.",
+            "zh": "与此同时，乔在纽约，教书、写作，努力搞清楚没有劳里、没有贝丝、没有她一直依赖的家庭结构的自己是谁。她遇到了贝尔教授——一个邋遢的、书呆子气的德国移民，不英俊、不富有、也不迷人。但他看到了她。真正看到了她。当没有人愿意说实话的时候，他告诉了她关于她写作的真话。",
+            "es": "Mientras tanto, Jo está en Nueva York, enseñando y escribiendo e intentando descubrir quién es sin Laurie, sin Beth, sin la estructura familiar en la que siempre se apoyó. Conoce al profesor Bhaer, un inmigrante alemán desaliñado y libresco que no es guapo, ni rico, ni encantador. Pero él la ve. Realmente la ve. Y le dice la verdad sobre su escritura cuando nadie más lo hará."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/little-women/art/ch7-s7.webp",
+          "text": {
+            "en": "This chapter teaches us something really important: love isn't a consolation prize. Amy isn't Laurie's second choice — she's his real choice, the one who makes him better. Jo isn't settling for the professor — she's choosing someone who matches the woman she's become. Everyone ends up where they're meant to be, even if it's not where anyone expected.",
+            "zh": "这一章教了我们一些很重要的东西：爱不是安慰奖。艾米不是劳里的第二选择——她是他真正的选择，那个让他变得更好的人。乔也不是将就着选了教授——她选择了一个配得上她已经成为的那种女人的人。每个人最终都在他们该在的地方，即使不是任何人预想的地方。",
+            "es": "Este capítulo nos enseña algo realmente importante: el amor no es un premio de consolación. Amy no es la segunda opción de Laurie, es su verdadera elección, la que lo hace mejor. Jo no se está conformando con el profesor, está eligiendo a alguien que coincide con la mujer en la que se ha convertido. Todos terminan donde deben estar, aunque no sea donde nadie esperaba."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "A New Beginning",
+        "zh": "新的开始",
+        "es": "Un Nuevo Comienzo"
+      },
+      "coverImage": "/classic/little-women/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/little-women/art/ch8-s1.webp",
+          "text": {
+            "en": "In the final chapter, years have passed and the March sisters have each found their path. Meg married John Brooke — not rich, not glamorous, just a good, honest man who adores her. They have twins (Daisy and Demi), a little house, and a life that's messy and real. Meg no longer envies the Moffats. She finally understands that love and laundry can coexist, and that's actually pretty beautiful.",
+            "zh": "在最后一章，好几年过去了，马奇姐妹们各自找到了自己的路。梅格嫁给了约翰·布鲁克——不富有、不光鲜，只是一个好的、诚实的、深爱她的人。他们有了双胞胎（黛西和德米）、一栋小房子，和一段真实而混乱的生活。梅格不再羡慕莫法特家了。她终于明白了爱和洗衣服可以并存，而且那其实挺美好的。",
+            "es": "En el capítulo final, han pasado años y las hermanas March han encontrado cada una su camino. Meg se casó con John Brooke, no rico, no glamuroso, solo un hombre bueno y honesto que la adora. Tienen gemelos (Daisy y Demi), una casita y una vida desordenada y real. Meg ya no envidia a los Moffat. Finalmente entiende que el amor y la ropa sucia pueden coexistir, y eso en realidad es bastante hermoso."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/little-women/art/ch8-s2.webp",
+          "text": {
+            "en": "Amy and Laurie return from Europe married and deeply in love. Amy has let go of her dream of being a great artist — not because anyone told her to, but because she honestly assessed her own talent and chose a different kind of life. She channels her artistic eye into creating a beautiful home and supporting Laurie's philanthropy. Some people call this giving up. Amy calls it growing up.",
+            "zh": "艾米和劳里从欧洲回来了，已经结婚，深深相爱。艾米放下了成为伟大艺术家的梦想——不是因为别人叫她这么做，而是因为她诚实地评估了自己的才华，选择了不同的生活方式。她把自己的艺术眼光用在了创建美丽的家和支持劳里的慈善事业上。有人说这是放弃。艾米说这是成长。",
+            "es": "Amy y Laurie regresan de Europa casados y profundamente enamorados. Amy ha dejado ir su sueño de ser una gran artista, no porque alguien se lo dijera, sino porque evaluó honestamente su propio talento y eligió un tipo diferente de vida. Canaliza su ojo artístico en crear un hogar hermoso y apoyar la filantropía de Laurie. Algunos lo llaman rendirse. Amy lo llama crecer."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/little-women/art/ch8-s3.webp",
+          "text": {
+            "en": "Beth is gone. That absence sits like a stone in every happy scene. There's always an empty chair, a silent piano, a pause where her soft voice used to be. The other sisters carry her with them in everything they do. Jo keeps Beth's old shawl draped over her writing desk. The grief doesn't go away — they just learn to build their lives around the shape of it.",
+            "zh": "贝丝已经走了。这个缺失像一块石头一样沉在每个幸福的场景中。总有一把空椅子、一架沉默的钢琴、一个她柔声细语曾经在的停顿。其他姐妹在做的每件事中都带着她。乔把贝丝的旧披肩搭在自己的写作桌上。悲伤不会消失——她们只是学会了围绕着悲伤的形状来建设自己的生活。",
+            "es": "Beth se ha ido. Esa ausencia se asienta como una piedra en cada escena feliz. Siempre hay una silla vacía, un piano silencioso, una pausa donde su voz suave solía estar. Las otras hermanas la llevan consigo en todo lo que hacen. Jo mantiene el viejo chal de Beth sobre su escritorio de escritura. El dolor no desaparece; simplemente aprenden a construir sus vidas alrededor de su forma."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/little-women/art/ch8-s4.webp",
+          "text": {
+            "en": "And Jo? Jo finally writes her real book — the one about her sisters, their childhood, their pilgrim's journey from girls to women. She marries Professor Bhaer, and together they open a school for boys at Aunt March's old estate, Plumfield. Jo becomes not just a writer but a teacher, a mother figure, a force of nature. She channels all that fierce energy into building something that matters.",
+            "zh": "乔呢？乔终于写了她真正的书——关于她的姐妹、她们的童年、她们从女孩到女人的朝圣之旅。她嫁给了贝尔教授，他们一起在马奇姑妈的旧庄园梅田开了一所男孩学校。乔不仅成了作家，还成了教师、母亲般的角色、一股不可阻挡的力量。她把所有的热情倾注到了建设有意义的事物中。",
+            "es": "¿Y Jo? Jo finalmente escribe su verdadero libro, el que trata sobre sus hermanas, su infancia, su jornada de peregrinación de niñas a mujeres. Se casa con el profesor Bhaer, y juntos abren una escuela para chicos en la antigua finca de la tía March, Plumfield. Jo se convierte no solo en escritora, sino en maestra, figura materna, fuerza de la naturaleza. Canaliza toda esa energía feroz en construir algo que importa."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/little-women/art/ch8-s5.webp",
+          "text": {
+            "en": "The final scene is Marmee's birthday. All the surviving sisters gather with their families at the old March house. Marmee sits in her chair, surrounded by grandchildren and love and the beautiful, complicated lives her daughters have built. She says she could never be prouder. And everyone believes her, because look at these women — they're not perfect, but they're real, and they're extraordinary.",
+            "zh": "最后一个场景是妈妈的生日。所有还在的姐妹带着各自的家庭聚集在马奇家的老房子里。妈妈坐在她的椅子上，被孙子孙女和爱以及女儿们建造的美丽而复杂的人生包围着。她说她从来没有这么骄傲过。每个人都相信她，因为看看这些女人吧——她们不完美，但她们真实，而且她们非凡。",
+            "es": "La escena final es el cumpleaños de Marmee. Todas las hermanas sobrevivientes se reúnen con sus familias en la vieja casa March. Marmee se sienta en su silla, rodeada de nietos, amor y las hermosas y complicadas vidas que sus hijas han construido. Dice que nunca podría estar más orgullosa. Y todos le creen, porque mira a estas mujeres: no son perfectas, pero son reales y son extraordinarias."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/little-women/art/ch8-s6.webp",
+          "text": {
+            "en": "Here's why Little Women still matters, over 150 years later. It's not about finding husbands or fitting into society's mold. It's about four girls figuring out who they are — each in her own way, at her own pace, making her own mistakes. Meg finds strength in simplicity. Jo finds freedom in truth. Beth finds grace in kindness. Amy finds wisdom in growth. Their stories are our stories. Every generation, girls read this book and see themselves.",
+            "zh": "这就是为什么150多年后，《小妇人》依然重要。它不是关于找丈夫或者迎合社会的模子。它是关于四个女孩发现自己是谁——每个人用自己的方式、按自己的节奏、犯自己的错误。梅格在简单中找到了力量。乔在真实中找到了自由。贝丝在善良中找到了优雅。艾米在成长中找到了智慧。她们的故事就是我们的故事。每一代人，女孩们读这本书时都能看到自己。",
+            "es": "He aquí por qué Mujercitas sigue importando, más de 150 años después. No se trata de encontrar maridos o encajar en el molde de la sociedad. Se trata de cuatro chicas descubriendo quiénes son, cada una a su manera, a su propio ritmo, cometiendo sus propios errores. Meg encuentra fortaleza en la simplicidad. Jo encuentra libertad en la verdad. Beth encuentra gracia en la bondad. Amy encuentra sabiduría en el crecimiento. Sus historias son nuestras historias. Cada generación, las chicas leen este libro y se ven a sí mismas."
+          }
+        }
+      ]
+    }
+  ]
+}

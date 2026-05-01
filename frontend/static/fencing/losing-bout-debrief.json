@@ -1,0 +1,203 @@
+{
+  "slug": "losing-bout-debrief",
+  "title": {
+    "en": "The Losing Bout Debrief"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "The Losing Bout Debrief"
+      },
+      "subheading": {
+        "en": "You lost. Now make it useful."
+      },
+      "bridge": {
+        "en": "The scoreboard says 5-2. Your stomach says something worse..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#0f172a'/><defs><linearGradient id='lbd-g1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.3'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#lbd-g1)'/><g transform='translate(170,90)'><rect x='-70' y='-25' width='140' height='50' rx='8' fill='#1e293b' stroke='#334155' stroke-width='1.5'/><text x='-30' y='8' fill='#ef4444' font-size='28' text-anchor='middle' font-weight='700' font-family='sans-serif'>2</text><text x='0' y='5' fill='#64748b' font-size='16' text-anchor='middle' font-family='sans-serif'>-</text><text x='30' y='8' fill='#2563eb' font-size='28' text-anchor='middle' font-weight='700' font-family='sans-serif'>5</text></g><g transform='translate(170,150)'><path d='M-20,0 L0,15 L20,0' fill='none' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='35' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>DEBRIEF</text></g><text x='170' y='205' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>every loss has data. extract it.</text></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why Losing Feels Worse Than It Should"
+      },
+      "quote": {
+        "en": "You didn't just lose a bout. Your brain thinks you lost part of yourself."
+      },
+      "attribution": {
+        "en": "Identity psychology"
+      },
+      "body": {
+        "en": "A loss on the strip hits harder than a bad grade or a missed goal in soccer. Why?\n\nBecause fencing is one-on-one. There's no team to share the blame. No luck of the draw. Someone stood across from you, you fought, and they won. Your brain reads that as a personal verdict.\n\nPsychologists call this an identity threat. You see yourself as a fencer. When you lose, your brain questions that identity. 'Am I actually good? Do I belong here? Maybe I'm not cut out for this.'\n\nThis is why a 5-2 loss can ruin your entire day even though it's just five touches on a strip. The score isn't the problem. The story your brain tells about the score -- that's the problem.\n\nThe debrief exists to replace that story with data."
+      },
+      "bridge": {
+        "en": "Let's look at what happens in your head right after..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>why it hits so hard</text><g transform='translate(170,110)'><circle cx='0' cy='0' r='50' fill='#1e293b' stroke='#ef4444' stroke-width='2' opacity='0.6'/><text x='0' y='-15' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>YOUR</text><text x='0' y='0' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>IDENTITY</text><text x='0' y='15' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>as a fencer</text><g opacity='0.6'><line x1='-55' y1='-30' x2='-40' y2='-20' stroke='#ef4444' stroke-width='2'/><line x1='55' y1='-30' x2='40' y2='-20' stroke='#ef4444' stroke-width='2'/><line x1='-55' y1='30' x2='-40' y2='20' stroke='#ef4444' stroke-width='2'/><line x1='55' y1='30' x2='40' y2='20' stroke='#ef4444' stroke-width='2'/></g><text x='-70' y='-35' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif'>threat</text><text x='70' y='-35' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif'>threat</text><text x='-70' y='40' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif'>doubt</text><text x='70' y='40' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif'>doubt</text></g><text x='170' y='195' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>the score isn't the problem. the story is.</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Emotional Spiral"
+      },
+      "quote": {
+        "en": "Frustration turns to self-doubt. Self-doubt turns to 'I suck.' That's not analysis. That's a spiral."
+      },
+      "attribution": {
+        "en": "Emotional regulation"
+      },
+      "body": {
+        "en": "Watch what happens in the minutes after a loss.\n\nPhase 1: FRUSTRATION. 'I should have won that. I had chances.' You replay the missed touches. The bad calls. The moments you hesitated.\n\nPhase 2: SELF-DOUBT. 'Maybe I'm not good enough. They were better.' The frustration turns inward. You stop blaming the bout and start blaming yourself.\n\nPhase 3: IDENTITY COLLAPSE. 'I suck. Why do I even do this.' The doubt generalizes. One lost bout becomes evidence that you're fundamentally flawed as a fencer.\n\nThis spiral takes about 3-5 minutes. By the time you sit down on the bench, you're in Phase 3 and your entire tournament feels over.\n\nThe debrief protocol interrupts this spiral before Phase 2. You replace emotion with structure."
+      },
+      "bridge": {
+        "en": "Here's the protocol that stops the spiral..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#ef4444' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>THE SPIRAL</text><g transform='translate(170,70)'><circle cx='0' cy='0' r='20' fill='#1e293b' stroke='#ef4444' stroke-width='2'/><text x='0' y='4' fill='#ef4444' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>FRUSTRATION</text></g><g transform='translate(170,120)'><circle cx='0' cy='0' r='22' fill='#1e293b' stroke='#ef4444' stroke-width='2'/><text x='0' y='4' fill='#ef4444' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>SELF-DOUBT</text></g><g transform='translate(170,175)'><circle cx='0' cy='0' r='25' fill='#1e293b' stroke='#ef4444' stroke-width='2.5'/><text x='0' y='-2' fill='#ef4444' font-size='7' text-anchor='middle' font-weight='700' font-family='sans-serif'>\"I SUCK\"</text><text x='0' y='10' fill='#64748b' font-size='6' text-anchor='middle' font-family='sans-serif'>identity collapse</text></g><path d='M170,92 L170,96' stroke='#ef4444' stroke-width='2' marker-end='url(#lbd-a1)'/><path d='M170,144 L170,148' stroke='#ef4444' stroke-width='2' marker-end='url(#lbd-a1)'/><text x='280' y='70' fill='#64748b' font-size='7' font-family='sans-serif'>~1 min</text><text x='280' y='120' fill='#64748b' font-size='7' font-family='sans-serif'>~3 min</text><text x='280' y='175' fill='#64748b' font-size='7' font-family='sans-serif'>~5 min</text><g transform='translate(60,120)'><line x1='0' y1='-30' x2='0' y2='30' stroke='#f59e0b' stroke-width='2' stroke-dasharray='4 3'/><text x='-5' y='0' fill='#f59e0b' font-size='7' text-anchor='end' font-weight='600' font-family='sans-serif'>INTERRUPT</text><text x='-5' y='10' fill='#f59e0b' font-size='7' text-anchor='end' font-family='sans-serif'>HERE</text></g><defs><marker id='lbd-a1' markerWidth='6' markerHeight='6' refX='3' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#ef4444'/></marker></defs></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The 3-Minute Debrief"
+      },
+      "quote": {
+        "en": "Three questions. Three minutes. Before the spiral takes over."
+      },
+      "attribution": {
+        "en": "Debrief protocol"
+      },
+      "body": {
+        "en": "Do this within 60 seconds of shaking hands. Not later. Not on the drive home. Now.\n\nMINUTE 1: WHAT WORKED?\nForce yourself to find two things you did well. Even in a 5-0 loss, something worked. A good parry in the second touch. Your footwork in the opening. Your composure after going down 0-2. Find it.\n\nMINUTE 2: WHAT DIDN'T WORK?\nBe specific, not emotional. Not 'everything.' Not 'I sucked.' What specific actions failed? 'My attacks were falling short.' 'I kept pulling my arm back.' 'I couldn't find their tempo.'\n\nMINUTE 3: ONE CHANGE FOR NEXT TIME.\nJust one. Not a list of ten things. What is the single most important adjustment? 'Start with more distance.' 'Commit to my attacks fully.' 'Watch their feet, not their blade.'\n\nThat's it. Three minutes. The spiral is broken."
+      },
+      "bridge": {
+        "en": "But you have to write it down..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='25' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='700' font-family='sans-serif'>3-MINUTE DEBRIEF</text><g transform='translate(57,85)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-8' fill='#2563eb' font-size='20' text-anchor='middle' font-weight='700' font-family='sans-serif'>1</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>WORKED</text></g><g transform='translate(170,85)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2.5'/><text x='0' y='-8' fill='#2563eb' font-size='20' text-anchor='middle' font-weight='700' font-family='sans-serif'>2</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>DIDN'T</text></g><g transform='translate(283,85)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-8' fill='#f59e0b' font-size='20' text-anchor='middle' font-weight='700' font-family='sans-serif'>3</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>CHANGE</text></g><line x1='88' y1='85' x2='139' y2='85' stroke='#334155' stroke-width='2' marker-end='url(#lbd-a2)'/><line x1='201' y1='85' x2='252' y2='85' stroke='#334155' stroke-width='2' marker-end='url(#lbd-a2)'/><g transform='translate(57,135)'><text x='0' y='0' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>find 2 positives</text></g><g transform='translate(170,135)'><text x='0' y='0' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>specific, not emotional</text></g><g transform='translate(283,135)'><text x='0' y='0' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>just ONE thing</text></g><g transform='translate(170,175)'><rect x='-80' y='-14' width='160' height='28' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><text x='0' y='4' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>do it within 60 seconds</text></g><defs><marker id='lbd-a2' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "Write It Down"
+      },
+      "quote": {
+        "en": "A debrief in your head disappears. A debrief on paper compounds."
+      },
+      "attribution": {
+        "en": "Competition journaling"
+      },
+      "body": {
+        "en": "Your phone. A small notebook. The notes app. It doesn't matter what you use. What matters is that you write it down.\n\nAfter every bout -- win or loss -- write:\n\nOPPONENT: Name or description. Left-handed sabre, tall foilist, fast epeeist.\nSCORE: What happened.\nWORKED: Your two positives.\nDIDN'T WORK: The specific failures.\nONE CHANGE: The adjustment.\n\nThis takes 90 seconds. Do it between bouts while you're waiting.\n\nWhy writing matters: your brain lies to you. An hour later, you'll remember the loss as worse than it was. The written record keeps it honest. Three tournaments later, you'll see patterns you never noticed in real time.\n\nThis is your competition journal. It's the most underused weapon in fencing."
+      },
+      "bridge": {
+        "en": "Now let's separate what happened from who you are..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>COMPETITION JOURNAL</text><g transform='translate(170,70)'><rect x='-100' y='-16' width='200' height='24' rx='5' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='-85' y='3' fill='#f59e0b' font-size='8' font-weight='600' font-family='sans-serif'>OPP:</text><text x='-45' y='3' fill='#94a3b8' font-size='8' font-family='sans-serif'>left-handed sabre</text></g><g transform='translate(170,100)'><rect x='-100' y='-16' width='200' height='24' rx='5' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='-85' y='3' fill='#f59e0b' font-size='8' font-weight='600' font-family='sans-serif'>SCORE:</text><text x='-40' y='3' fill='#94a3b8' font-size='8' font-family='sans-serif'>2-5 (pool bout)</text></g><g transform='translate(170,130)'><rect x='-100' y='-16' width='200' height='24' rx='5' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><text x='-85' y='3' fill='#2563eb' font-size='8' font-weight='600' font-family='sans-serif'>WORKED:</text><text x='-30' y='3' fill='#94a3b8' font-size='8' font-family='sans-serif'>parry-4, composure</text></g><g transform='translate(170,160)'><rect x='-100' y='-16' width='200' height='24' rx='5' fill='#1e293b' stroke='#ef4444' stroke-width='1.5'/><text x='-85' y='3' fill='#ef4444' font-size='8' font-weight='600' font-family='sans-serif'>FAILED:</text><text x='-30' y='3' fill='#94a3b8' font-size='8' font-family='sans-serif'>attacks fell short</text></g><g transform='translate(170,190)'><rect x='-100' y='-16' width='200' height='24' rx='5' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='-85' y='3' fill='#f59e0b' font-size='8' font-weight='600' font-family='sans-serif'>CHANGE:</text><text x='-25' y='3' fill='#f59e0b' font-size='8' font-family='sans-serif'>start closer distance</text></g></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "You Lost a Bout, Not Your Identity"
+      },
+      "quote": {
+        "en": "A bout is something that happened. It is not something you are."
+      },
+      "attribution": {
+        "en": "Identity separation"
+      },
+      "body": {
+        "en": "This is the most important slide in this deck.\n\nLosing a bout does not make you a loser. Losing five bouts does not make you a loser. Losing an entire tournament does not make you a loser.\n\nA bout is an event. It has a start time and an end time. It happened, and now it's over. It is data. It is feedback. It is not a verdict on your worth as a fencer or a person.\n\nThe language matters. Don't say 'I lost.' Say 'The bout went 2-5.' Don't say 'I choked.' Say 'My attacks weren't landing in that bout.' Don't say 'I'm bad at this.' Say 'I need to work on my distance.'\n\nSame facts. Different framing. One spirals you down. The other keeps you building."
+      },
+      "bridge": {
+        "en": "So what do the best fencers actually do after a loss..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><g transform='translate(170,65)'><rect x='-110' y='-25' width='220' height='50' rx='8' fill='#1e293b' stroke='#ef4444' stroke-width='2'/><text x='-70' y='-5' fill='#ef4444' font-size='9' font-weight='600' font-family='sans-serif'>\"I lost\"</text><text x='-70' y='10' fill='#ef4444' font-size='9' font-weight='600' font-family='sans-serif'>\"I choked\"</text><text x='-70' y='25' fill='#ef4444' font-size='9' font-weight='600' font-family='sans-serif'>\"I'm bad\"</text><text x='40' y='-5' fill='#64748b' font-size='8' font-family='sans-serif'>identity</text><text x='40' y='10' fill='#64748b' font-size='8' font-family='sans-serif'>language</text><line x1='-5' y1='-18' x2='-5' y2='28' stroke='#334155' stroke-width='1'/></g><g transform='translate(170,150)'><rect x='-110' y='-25' width='220' height='50' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='-70' y='-5' fill='#f59e0b' font-size='9' font-weight='600' font-family='sans-serif'>\"Bout went 2-5\"</text><text x='-70' y='10' fill='#f59e0b' font-size='9' font-weight='600' font-family='sans-serif'>\"Attacks fell short\"</text><text x='-70' y='25' fill='#f59e0b' font-size='9' font-weight='600' font-family='sans-serif'>\"Need more distance\"</text><text x='55' y='-5' fill='#64748b' font-size='8' font-family='sans-serif'>data</text><text x='55' y='10' fill='#64748b' font-size='8' font-family='sans-serif'>language</text><line x1='30' y1='-18' x2='30' y2='28' stroke='#334155' stroke-width='1'/></g><path d='M170,95 L170,120' stroke='#f59e0b' stroke-width='2' marker-end='url(#lbd-a3)'/><defs><marker id='lbd-a3' markerWidth='6' markerHeight='6' refX='3' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#f59e0b'/></marker></defs></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "What Elite Fencers Do After Losses"
+      },
+      "quote": {
+        "en": "The best fencers in the world lose all the time. The difference is what they do in the next five minutes."
+      },
+      "attribution": {
+        "en": "Elite performance"
+      },
+      "body": {
+        "en": "Watch Olympic fencers after a loss. They don't throw their mask. They don't sit in the corner spiraling. They have a process.\n\nFirst 30 seconds: physical release. Take the mask off slowly. Breathe out hard. Shake the hands out. The body holds tension -- release it deliberately.\n\nNext 2 minutes: the debrief. What worked, what didn't, one change. They often do this with a coach, but the framework is the same.\n\nThen: move forward. Not 'forget about it.' Not 'pretend it didn't happen.' Process it, extract the lesson, and shift focus to the next bout.\n\nElite fencers don't feel less after a loss. They feel the same things you do. They just have a system for processing it faster. The system is the 3-minute debrief. It's not talent. It's habit."
+      },
+      "bridge": {
+        "en": "Between bouts, your body and mind both need a reset..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>THE ELITE PROCESS</text><g transform='translate(57,80)'><circle cx='0' cy='0' r='25' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>30s</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>release</text></g><g transform='translate(170,80)'><circle cx='0' cy='0' r='25' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>2min</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>debrief</text></g><g transform='translate(283,80)'><circle cx='0' cy='0' r='25' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>then</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>forward</text></g><line x1='85' y1='80' x2='142' y2='80' stroke='#334155' stroke-width='2' marker-end='url(#lbd-a4)'/><line x1='198' y1='80' x2='255' y2='80' stroke='#334155' stroke-width='2' marker-end='url(#lbd-a4)'/><g transform='translate(170,145)'><rect x='-110' y='-20' width='220' height='55' rx='8' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='0' y='-2' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>elite fencers don't feel less</text><text x='0' y='12' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>they process faster</text><text x='0' y='28' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>it's habit, not talent</text></g><defs><marker id='lbd-a4' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Between-Bout Recovery"
+      },
+      "quote": {
+        "en": "You have 10 minutes between bouts. Use them or lose them."
+      },
+      "attribution": {
+        "en": "Tournament management"
+      },
+      "body": {
+        "en": "After the debrief, you still have to fence again. Maybe in 10 minutes. Maybe in 5. Your body and mind both need resetting.\n\nPHYSICAL RESET:\n-- Walk around. Don't sit down immediately. Keep blood moving.\n-- Drink water. Small sips, not a full bottle.\n-- Stretch your hand and forearm. Unclench.\n-- Roll your shoulders. Release the armor.\n\nMENTAL RESET:\n-- Close the book on that bout. The debrief captured everything useful.\n-- Shift focus to the next opponent. What do you know about them?\n-- Pick your game plan word. 'Distance.' 'Patience.' 'Attack.'\n-- Do your pre-bout check: where am I on the energy dial?\n\nThe physical reset takes 3 minutes. The mental reset takes 2. Together they put you back at zero -- ready for the next bout, not dragging the last one with you."
+      },
+      "bridge": {
+        "en": "Sometimes you need to talk. Sometimes you don't..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>reset before the next bout</text><g transform='translate(85,120)'><rect x='-65' y='-55' width='130' height='110' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-35' fill='#2563eb' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>PHYSICAL</text><text x='0' y='-15' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>walk around</text><text x='0' y='-2' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>drink water</text><text x='0' y='11' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>stretch hand</text><text x='0' y='24' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>roll shoulders</text><text x='0' y='42' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>3 minutes</text></g><g transform='translate(255,120)'><rect x='-65' y='-55' width='130' height='110' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-35' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>MENTAL</text><text x='0' y='-15' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>close the book</text><text x='0' y='-2' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>scout next opponent</text><text x='0' y='11' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>pick game plan word</text><text x='0' y='24' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>energy dial check</text><text x='0' y='42' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>2 minutes</text></g></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "Coach Talk vs Solo Processing"
+      },
+      "quote": {
+        "en": "Know when you need your coach's voice and when you need your own."
+      },
+      "attribution": {
+        "en": "Coach-athlete dynamics"
+      },
+      "body": {
+        "en": "After a loss, some fencers want to talk to their coach immediately. Others need space. Both are valid. The key is knowing which one YOU need.\n\nTALK TO YOUR COACH WHEN:\n-- You genuinely don't understand what happened tactically.\n-- You need help seeing a pattern you can't see yourself.\n-- You want a specific adjustment for the next bout.\n-- You're calm enough to listen.\n\nPROCESS ALONE WHEN:\n-- You're still in the frustration phase. A coach's feedback won't land.\n-- You need physical space to reset your energy.\n-- You already know what went wrong and just need to commit to fixing it.\n-- Your coach's style is intense and you need calm.\n\nTell your coach in advance: 'After a tough loss, give me two minutes before we talk.' Good coaches respect this. It makes the conversation better for both of you."
+      },
+      "bridge": {
+        "en": "Over time, your losses become your most valuable resource..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>know what you need</text><g transform='translate(85,120)'><rect x='-65' y='-55' width='130' height='105' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-35' fill='#2563eb' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>TALK TO COACH</text><text x='0' y='-15' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>don't understand tactics</text><text x='0' y='-2' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>need pattern help</text><text x='0' y='11' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>want specific fix</text><text x='0' y='24' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>calm enough to listen</text></g><g transform='translate(255,120)'><rect x='-65' y='-55' width='130' height='105' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-35' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='600' font-family='sans-serif'>PROCESS ALONE</text><text x='0' y='-15' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>still frustrated</text><text x='0' y='-2' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>need physical space</text><text x='0' y='11' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>already know the fix</text><text x='0' y='24' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>need calm, not intensity</text></g></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Learn From Every Bout"
+      },
+      "quote": {
+        "en": "Your losses are a library. Every entry makes you harder to beat."
+      },
+      "attribution": {
+        "en": "Identity close"
+      },
+      "body": {
+        "en": "Three tournaments from now, open your competition journal. Flip through the entries.\n\nYou'll see patterns. 'I keep losing to left-handers in the same way.' 'My second DE bout is always my worst.' 'I fall apart when I go down 0-3.'\n\nThese patterns are invisible in real time. They only emerge across multiple tournaments and multiple losses. This is your loss library -- and it's the most honest coach you'll ever have.\n\nEvery loss you debrief is a deposit. Every pattern you spot is a withdrawal. Over time, the library compounds. You stop making the same mistakes. You start seeing the adjustments before you need them.\n\nYou are a fencer who learns from every bout -- especially the ones you lose. The scoreboard shows a number. Your journal shows the growth.\n\nYou lost. You debriefed. You got better. That's the whole game."
+      },
+      "bridge": {
+        "en": "Lose the bout. Win the lesson. Build the library."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><defs><radialGradient id='lbd-rg' cx='50%' cy='50%' r='50%'><stop offset='0%' stop-color='#f59e0b' stop-opacity='0.15'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></radialGradient></defs><rect width='340' height='220' rx='18' fill='url(#lbd-rg)'/><g transform='translate(170,85)'><rect x='-45' y='-35' width='90' height='70' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-12' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>YOUR</text><text x='0' y='2' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>LOSS</text><text x='0' y='16' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>LIBRARY</text><line x1='-25' y1='-20' x2='25' y2='-20' stroke='#334155' stroke-width='0.5'/><line x1='-25' y1='-10' x2='25' y2='-10' stroke='#334155' stroke-width='0.5'/><line x1='-25' y1='22' x2='25' y2='22' stroke='#334155' stroke-width='0.5'/></g><g opacity='0.4'><rect x='55' y='55' width='20' height='25' rx='3' fill='#1e293b' stroke='#2563eb' stroke-width='1'/><rect x='80' y='60' width='20' height='25' rx='3' fill='#1e293b' stroke='#2563eb' stroke-width='1'/><rect x='240' y='55' width='20' height='25' rx='3' fill='#1e293b' stroke='#2563eb' stroke-width='1'/><rect x='265' y='60' width='20' height='25' rx='3' fill='#1e293b' stroke='#2563eb' stroke-width='1'/></g><text x='170' y='170' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>every loss you debrief is a deposit.</text><text x='170' y='185' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>every pattern you spot is a withdrawal.</text><text x='170' y='205' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>lose the bout. win the lesson.</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "slug": "competition-brain-on",
+  "title": {
+    "en": "Competition Brain ON"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Competition Brain ON"
+      },
+      "subheading": {
+        "en": "You fence great in practice. Let's fix that."
+      },
+      "bridge": {
+        "en": "You know the feeling: lights on, crowd watching, and suddenly you can't fence..."
+      },
+      "svg": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#0f172a'/><defs><linearGradient id='cbo-g1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.3'/><stop offset='100%' stop-color='#0f172a' stop-opacity='0'/></linearGradient></defs><rect width='340' height='230' rx='18' fill='url(#cbo-g1)'/><g transform='translate(170,100)'><circle cx='0' cy='-30' r='14' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><circle cx='-4' cy='-33' r='2' fill='#f59e0b'/><circle cx='4' cy='-33' r='2' fill='#f59e0b'/><path d='M-5,-26 Q0,-23 5,-26' fill='none' stroke='#f59e0b' stroke-width='1.5'/><line x1='0' y1='-16' x2='0' y2='15' stroke='#f59e0b' stroke-width='2.5'/><line x1='-12' y1='0' x2='0' y2='5' stroke='#f59e0b' stroke-width='2'/><line x1='12' y1='-5' x2='30' y2='-15' stroke='#f59e0b' stroke-width='2'/><line x1='-7' y1='30' x2='0' y2='15' stroke='#f59e0b' stroke-width='2.5'/><line x1='7' y1='30' x2='0' y2='15' stroke='#f59e0b' stroke-width='2.5'/></g><g transform='translate(170,55)' opacity='0.5'><circle cx='-40' cy='0' r='3' fill='#ef4444'/><circle cx='-20' cy='-8' r='3' fill='#ef4444'/><circle cx='25' cy='-5' r='3' fill='#ef4444'/><circle cx='45' cy='3' r='3' fill='#ef4444'/><circle cx='0' cy='8' r='3' fill='#ef4444'/><text x='-40' y='14' fill='#64748b' font-size='6' text-anchor='middle' font-family='sans-serif'>crowd</text><text x='0' y='22' fill='#64748b' font-size='6' text-anchor='middle' font-family='sans-serif'>score</text><text x='45' y='17' fill='#64748b' font-size='6' text-anchor='middle' font-family='sans-serif'>refs</text></g><g transform='translate(170,170)'><rect x='-55' y='-12' width='110' height='24' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='4' fill='#f59e0b' font-size='10' text-anchor='middle' font-weight='700' font-family='sans-serif'>SWITCH ON</text></g></svg>"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "Why Practice Doesn't Transfer"
+      },
+      "quote": {
+        "en": "Practice is safe. Competition is not. Your brain knows the difference."
+      },
+      "attribution": {
+        "en": "Performance psychology"
+      },
+      "body": {
+        "en": "In practice, you know the gym. You know your training partners. The stakes are zero. Your brain is relaxed, your body moves freely, and the touches flow.\n\nCompetition changes three things at once. The environment is unfamiliar -- new venue, strange lighting, loud sounds. The stakes are real -- results matter, people watch, there's a referee. And self-consciousness kicks in -- you start monitoring yourself instead of fencing.\n\nYour training brain runs on autopilot. Your competition brain runs on anxiety. Same body, same skills, completely different operating system. The fix isn't more practice. It's learning to switch your competition brain ON instead of letting it hijack you."
+      },
+      "bridge": {
+        "en": "Let's understand these two modes..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#94a3b8' font-size='10' text-anchor='middle' font-family='sans-serif'>same fencer, different brain</text><g transform='translate(85,110)'><rect x='-55' y='-35' width='110' height='80' rx='8' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-15' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>PRACTICE</text><text x='0' y='2' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>familiar gym</text><text x='0' y='15' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>zero stakes</text><text x='0' y='28' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>autopilot</text></g><g transform='translate(255,110)'><rect x='-55' y='-35' width='110' height='80' rx='8' fill='#1e293b' stroke='#ef4444' stroke-width='2'/><text x='0' y='-15' fill='#ef4444' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>COMPETITION</text><text x='0' y='2' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>unfamiliar venue</text><text x='0' y='15' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>real stakes</text><text x='0' y='28' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>self-conscious</text></g><text x='170' y='195' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>the fix: learn to switch modes</text></svg>"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Distraction Spiral"
+      },
+      "quote": {
+        "en": "The more you notice the noise, the less you notice the blade."
+      },
+      "attribution": {
+        "en": "Attentional control"
+      },
+      "body": {
+        "en": "Competition throws distractions at you in waves.\n\nWave 1: THE VENUE. Unfamiliar layout. Strange lighting. Echoing announcements. Your brain spends energy mapping the environment instead of fencing.\n\nWave 2: THE OPPONENT. Unknown style. You don't know their patterns. Anxiety fills the gaps with worst-case stories.\n\nWave 3: THE CROWD. People watching. Maybe your coach, your parents, your teammates. Suddenly you're performing instead of competing.\n\nEach distraction pulls attention away from the strip. One distraction is manageable. Three at once spiral into freeze mode. Your hands tighten, your feet get heavy, your timing dissolves."
+      },
+      "bridge": {
+        "en": "The antidote is making any strip feel like home..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#ef4444' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>THE DISTRACTION SPIRAL</text><g transform='translate(170,120)'><path d='M0,-60 Q30,-50 35,-30 Q40,-10 20,5 Q0,15 -10,30 Q-15,40 0,50' fill='none' stroke='#ef4444' stroke-width='2' stroke-dasharray='5 3'/><circle cx='0' cy='-60' r='5' fill='#ef4444' opacity='0.4'/><text x='20' y='-58' fill='#94a3b8' font-size='8' font-family='sans-serif'>venue</text><circle cx='35' cy='-30' r='5' fill='#ef4444' opacity='0.5'/><text x='55' y='-28' fill='#94a3b8' font-size='8' font-family='sans-serif'>opponent</text><circle cx='20' cy='5' r='5' fill='#ef4444' opacity='0.6'/><text x='42' y='8' fill='#94a3b8' font-size='8' font-family='sans-serif'>crowd</text><circle cx='0' cy='50' r='8' fill='#ef4444' opacity='0.3'/><text x='0' y='53' fill='#ef4444' font-size='7' text-anchor='middle' font-weight='600' font-family='sans-serif'>FREEZE</text></g></svg>"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "Make Any Strip Yours"
+      },
+      "quote": {
+        "en": "You don't need the venue to be familiar. You need YOUR routine to be familiar."
+      },
+      "attribution": {
+        "en": "Environment anchoring"
+      },
+      "body": {
+        "en": "Elite athletes don't need a friendly environment. They bring their own.\n\nEnvironment anchoring: create a bubble of familiarity wherever you are. Same warm-up. Same equipment check order. Same music in your headphones. Same spot to stretch.\n\nWhen you arrive at any venue, claim a space. Put your bag down. Lay out your equipment the same way you do at home. Do your footwork drill. The ritual creates a zone of familiarity inside the chaos.\n\nThe venue is different. Your routine is identical. And your brain follows the routine, not the venue."
+      },
+      "bridge": {
+        "en": "Routine anchors you. Now narrow your focus..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>YOUR PORTABLE HOME</text><g transform='translate(170,110)'><circle cx='0' cy='0' r='60' fill='none' stroke='#ef4444' stroke-width='1' stroke-dasharray='4 4' opacity='0.4'/><text x='0' y='-68' fill='#64748b' font-size='7' text-anchor='middle' font-family='sans-serif'>unfamiliar venue</text><circle cx='0' cy='0' r='35' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-10' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>YOUR</text><text x='0' y='4' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>ROUTINE</text><text x='0' y='18' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>same every time</text><circle cx='-50' cy='-40' r='3' fill='#ef4444' opacity='0.3'/><circle cx='55' cy='-25' r='3' fill='#ef4444' opacity='0.3'/><circle cx='-45' cy='35' r='3' fill='#ef4444' opacity='0.3'/><circle cx='50' cy='40' r='3' fill='#ef4444' opacity='0.3'/></g><text x='170' y='200' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>the venue changes. the routine never does.</text></svg>"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "One Touch at a Time"
+      },
+      "quote": {
+        "en": "You don't need to win the bout. You need to win this touch."
+      },
+      "attribution": {
+        "en": "Focus narrowing"
+      },
+      "body": {
+        "en": "The score is 3-4. You need two touches to win. Your brain starts doing math: \"If I score here, then I just need one more, but what if they score first, then it's 3-5 and--\"\n\nStop. All of that is noise.\n\nNarrowing means shrinking your world to this touch. Not the score. Not the bout. Not the tournament. Just this one action, right now.\n\nBefore each touch, say to yourself: \"This touch.\" Not \"I need to win.\" Not \"Don't lose this.\" Just: \"This touch.\"\n\nWhen the touch is over -- win or lose -- reset. Then: \"This touch.\" Again. Every single time. The bout takes care of itself when you take care of each touch."
+      },
+      "bridge": {
+        "en": "Visualization primes this narrowing before you ever step on the strip..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>NARROW THE WORLD</text><g transform='translate(170,75)'><circle cx='0' cy='0' r='40' fill='none' stroke='#334155' stroke-width='1' stroke-dasharray='4 4'/><text x='-45' y='-20' fill='#64748b' font-size='7' font-family='sans-serif'>tournament</text><circle cx='0' cy='0' r='28' fill='none' stroke='#2563eb' stroke-width='1.5' stroke-dasharray='4 3'/><text x='35' y='-5' fill='#64748b' font-size='7' font-family='sans-serif'>bout</text><circle cx='0' cy='0' r='14' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='4' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='700' font-family='sans-serif'>THIS</text></g><g transform='translate(170,155)'><rect x='-80' y='-15' width='160' height='40' rx='6' fill='#1e293b' stroke='#334155' stroke-width='1'/><text x='0' y='0' fill='#94a3b8' font-size='9' text-anchor='middle' font-family='sans-serif'>before each touch:</text><text x='0' y='16' fill='#f59e0b' font-size='12' text-anchor='middle' font-weight='700' font-family='sans-serif'>\"This touch.\"</text></g></svg>"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "Pre-Competition Visualization"
+      },
+      "quote": {
+        "en": "If your brain has already been to the tournament, the tournament isn't new."
+      },
+      "attribution": {
+        "en": "Mental rehearsal"
+      },
+      "body": {
+        "en": "The night before or morning of the competition, close your eyes for three minutes.\n\nPicture the venue. Any venue -- it doesn't matter if you've been there. See the strips, the scoring machines, the other fencers warming up. Place yourself in it.\n\nNow see yourself fencing. Not winning -- fencing. See clean actions. A solid parry-riposte. A well-timed advance. A confident lunge. See yourself between touches, running your reset, picking your focus word.\n\nYou're not predicting the future. You're pre-loading the experience. When you arrive and it looks familiar, that's because your brain has already been there."
+      },
+      "bridge": {
+        "en": "Mental prep is done. Now bridge it with physical warm-up..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>SEE IT FIRST</text><g transform='translate(170,100)'><rect x='-90' y='-40' width='180' height='80' rx='10' fill='#1e293b' stroke='#2563eb' stroke-width='1.5'/><rect x='-70' y='-25' width='140' height='50' rx='4' fill='#0f172a' stroke='#334155' stroke-width='1'/><rect x='-60' y='15' width='120' height='6' rx='1' fill='#334155'/><g transform='translate(0,0)'><circle cx='-20' cy='-8' r='4' fill='none' stroke='#2563eb' stroke-width='1' opacity='0.5'/><line x1='-20' y1='-4' x2='-20' y2='5' stroke='#2563eb' stroke-width='1' opacity='0.5'/><circle cx='20' cy='-8' r='4' fill='none' stroke='#f59e0b' stroke-width='1' opacity='0.5'/><line x1='20' y1='-4' x2='20' y2='5' stroke='#f59e0b' stroke-width='1' opacity='0.5'/></g><text x='0' y='-30' fill='#f59e0b' font-size='8' text-anchor='middle' font-family='sans-serif'>mental cinema</text></g><g transform='translate(170,170)'><text x='-60' y='0' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>see actions</text><text x='0' y='0' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>see resets</text><text x='60' y='0' fill='#f59e0b' font-size='8' text-anchor='middle' font-weight='600' font-family='sans-serif'>feel ready</text></g></svg>"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Bridging Warm-Up"
+      },
+      "quote": {
+        "en": "The warm-up is the bridge between practice brain and competition brain."
+      },
+      "attribution": {
+        "en": "Transition ritual"
+      },
+      "body": {
+        "en": "Your competition warm-up has a specific job: transition you from practice mode to competition mode. It's not about getting loose. It's about switching mental states.\n\nStart with your ignition sequence -- the five-minute pre-bout routine you've trained. Footwork, visualization, breathing, equipment check, walk.\n\nThen add competition-specific elements. Do your footwork drills at competition intensity -- full speed, full commitment. Have a training partner throw fast attacks at you. Score a few practice touches with real intent.\n\nThe warm-up should feel like the first few touches of a bout. By the time the real bout starts, you're not starting cold. You've already been competing for ten minutes."
+      },
+      "bridge": {
+        "en": "Body is bridged. Now arm your inner voice..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#f59e0b' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>THE BRIDGE</text><g transform='translate(60,110)'><rect x='-35' y='-25' width='70' height='50' rx='6' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>PRACTICE</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>autopilot</text></g><g transform='translate(170,110)'><rect x='-45' y='-30' width='90' height='60' rx='8' fill='#1e293b' stroke='#f59e0b' stroke-width='2.5'/><text x='0' y='-10' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='700' font-family='sans-serif'>WARM-UP</text><text x='0' y='5' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>ignition + speed</text><text x='0' y='18' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>+ real intent</text></g><g transform='translate(280,110)'><rect x='-35' y='-25' width='70' height='50' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>COMPETE</text><text x='0' y='8' fill='#94a3b8' font-size='7' text-anchor='middle' font-family='sans-serif'>switched on</text></g><path d='M98,110 L122,110' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-bw)'/><path d='M218,110 L242,110' stroke='#f59e0b' stroke-width='1.5' marker-end='url(#arr-bw2)'/><defs><marker id='arr-bw' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker><marker id='arr-bw2' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#f59e0b'/></marker></defs><text x='170' y='190' fill='#64748b' font-size='8' text-anchor='middle' font-family='sans-serif'>by bout time, you've already been competing</text></svg>"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "Self-Talk Scripts"
+      },
+      "quote": {
+        "en": "What you say to yourself between touches shapes the next touch."
+      },
+      "attribution": {
+        "en": "Inner dialogue"
+      },
+      "body": {
+        "en": "Your inner voice runs constantly during a bout. The question is whether it helps or hurts.\n\nHURTFUL: \"Don't miss.\" \"I always choke.\" \"They're better than me.\" These are anxiety scripts. They focus on what you don't want.\n\nHELPFUL: \"This touch.\" \"I see the opening.\" \"My distance is good.\" These are task scripts. They focus on what to do, not what to avoid.\n\nBuild three go-to phrases before the tournament. Write them down. Practice saying them in training bouts. When competition pressure hits, your brain will reach for whatever script is most rehearsed. Make sure it reaches for the right one."
+      },
+      "bridge": {
+        "en": "But sometimes even the right words aren't enough..."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='28' fill='#2563eb' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>YOUR INNER VOICE</text><g transform='translate(85,90)'><rect x='-60' y='-30' width='120' height='75' rx='6' fill='#1e293b' stroke='#ef4444' stroke-width='1.5'/><text x='0' y='-12' fill='#ef4444' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>ANXIETY SCRIPTS</text><text x='0' y='5' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>\"Don't miss\"</text><text x='0' y='18' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>\"I always choke\"</text><text x='0' y='31' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>\"They're better\"</text></g><g transform='translate(255,90)'><rect x='-60' y='-30' width='120' height='75' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-12' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>TASK SCRIPTS</text><text x='0' y='5' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>\"This touch\"</text><text x='0' y='18' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>\"I see the opening\"</text><text x='0' y='31' fill='#94a3b8' font-size='8' text-anchor='middle' font-family='sans-serif'>\"My distance is good\"</text></g><g transform='translate(170,185)'><text x='0' y='0' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>write 3 phrases. rehearse them. use them.</text></g></svg>"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "When Nothing Works"
+      },
+      "quote": {
+        "en": "Bad bouts happen. The question is what you do inside them."
+      },
+      "attribution": {
+        "en": "Resilience"
+      },
+      "body": {
+        "en": "Some days the switch doesn't flip. You run the routine, say the words, and your body still feels wrong. Your timing is off. Nothing lands.\n\nThis is normal. Even Olympic fencers have bad days. Here's what to do inside a bad bout:\n\nSIMPLIFY. Drop to your most reliable action. One attack, one defense. Don't try to be clever.\n\nSLOW DOWN. Take more time between touches. Walk slower to the line. Breathe longer. Refuse to let the bad momentum rush you.\n\nCOMPETE UGLY. You don't need to fence beautifully to win. Grind it out. One touch at a time, even when every touch feels hard. The fencer who stays in the fight longest wins."
+      },
+      "bridge": {
+        "en": "Whether it's a good day or a bad day, you show up the same way..."
+      },
+      "cards": [
+        {
+          "title": {
+            "en": "Simplify"
+          },
+          "body": {
+            "en": "Drop to your most reliable action. One good attack, one good defense. Stop trying to be creative. Be effective."
+          }
+        },
+        {
+          "title": {
+            "en": "Slow Down"
+          },
+          "body": {
+            "en": "Take more time between touches. Walk slower to the line. Breathe longer. Bad momentum thrives on speed."
+          }
+        },
+        {
+          "title": {
+            "en": "Compete Ugly"
+          },
+          "body": {
+            "en": "You don't need to fence beautifully. Grind. One touch at a time. The fencer who stays in the fight longest wins."
+          }
+        }
+      ],
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><text x='170' y='30' fill='#94a3b8' font-size='11' text-anchor='middle' font-weight='600' font-family='sans-serif'>BAD DAY PROTOCOL</text><g transform='translate(65,90)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='16' text-anchor='middle' font-weight='700' font-family='sans-serif'>1</text><text x='0' y='10' fill='#94a3b8' font-size='6' text-anchor='middle' font-family='sans-serif'>SIMPLIFY</text></g><g transform='translate(170,90)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#2563eb' stroke-width='2'/><text x='0' y='-5' fill='#2563eb' font-size='16' text-anchor='middle' font-weight='700' font-family='sans-serif'>2</text><text x='0' y='10' fill='#94a3b8' font-size='6' text-anchor='middle' font-family='sans-serif'>SLOW DOWN</text></g><g transform='translate(275,90)'><circle cx='0' cy='0' r='28' fill='#1e293b' stroke='#f59e0b' stroke-width='2'/><text x='0' y='-5' fill='#f59e0b' font-size='16' text-anchor='middle' font-weight='700' font-family='sans-serif'>3</text><text x='0' y='10' fill='#f59e0b' font-size='6' text-anchor='middle' font-weight='600' font-family='sans-serif'>COMPETE UGLY</text></g><line x1='96' y1='90' x2='139' y2='90' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-nw)'/><line x1='201' y1='90' x2='244' y2='90' stroke='#334155' stroke-width='1.5' marker-end='url(#arr-nw)'/><defs><marker id='arr-nw' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6' fill='#334155'/></marker></defs><g transform='translate(170,160)'><rect x='-100' y='-15' width='200' height='30' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='1'/><text x='0' y='4' fill='#f59e0b' font-size='9' text-anchor='middle' font-family='sans-serif'>stay in the fight. grind it out.</text></g></svg>"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You Are a Competitor"
+      },
+      "quote": {
+        "en": "Competition brain isn't something that happens to you. It's something you switch on."
+      },
+      "attribution": {
+        "en": "Competition identity"
+      },
+      "body": {
+        "en": "You fence great in practice because practice is easy on your brain. Competition is hard. Unfamiliar, high-stakes, self-conscious. That's not a flaw -- that's the challenge.\n\nThe tools: anchor your environment with routine. Narrow your focus to one touch. Visualize before you arrive. Bridge with a competition-intensity warm-up. Arm your inner voice with task scripts. And when nothing works, simplify, slow down, and grind.\n\nYou don't need to eliminate nerves. Nerves mean you care. You need to fence THROUGH them. That's what competitors do. Not fearless. Not relaxed. Just switched on and committed.\n\nCompetition brain ON. Go fence like it matters."
+      },
+      "bridge": {
+        "en": "You fence great in practice. Now you'll fence great when it counts."
+      },
+      "svg": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#0f172a'/><defs><linearGradient id='cbo-fin' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#2563eb' stop-opacity='0.15'/><stop offset='100%' stop-color='#f59e0b' stop-opacity='0.1'/></linearGradient></defs><rect width='340' height='220' rx='18' fill='url(#cbo-fin)'/><g transform='translate(170,80)'><circle cx='0' cy='-25' r='10' fill='none' stroke='#f59e0b' stroke-width='2.5'/><line x1='0' y1='-15' x2='0' y2='15' stroke='#f59e0b' stroke-width='2.5'/><line x1='-12' y1='0' x2='0' y2='5' stroke='#f59e0b' stroke-width='2'/><line x1='12' y1='-8' x2='30' y2='-20' stroke='#f59e0b' stroke-width='2.5'/><line x1='-7' y1='28' x2='0' y2='15' stroke='#f59e0b' stroke-width='2.5'/><line x1='7' y1='28' x2='0' y2='15' stroke='#f59e0b' stroke-width='2.5'/></g><text x='170' y='32' fill='#f59e0b' font-size='14' text-anchor='middle' font-weight='700' font-family='sans-serif'>SWITCHED ON</text><rect x='50' y='140' width='240' height='8' rx='2' fill='#1e293b' stroke='#334155' stroke-width='0.5'/><text x='85' y='170' fill='#2563eb' font-size='9' text-anchor='middle' font-family='sans-serif'>anchor</text><text x='125' y='170' fill='#2563eb' font-size='9' text-anchor='middle' font-family='sans-serif'>narrow</text><text x='165' y='170' fill='#2563eb' font-size='9' text-anchor='middle' font-family='sans-serif'>visualize</text><text x='210' y='170' fill='#f59e0b' font-size='9' text-anchor='middle' font-family='sans-serif'>bridge</text><text x='255' y='170' fill='#f59e0b' font-size='9' text-anchor='middle' font-weight='600' font-family='sans-serif'>compete</text><circle cx='85' cy='180' r='2' fill='#2563eb' opacity='0.4'/><circle cx='125' cy='180' r='2' fill='#2563eb' opacity='0.5'/><circle cx='165' cy='180' r='2' fill='#2563eb' opacity='0.6'/><circle cx='210' cy='180' r='2.5' fill='#f59e0b' opacity='0.7'/><circle cx='255' cy='180' r='3' fill='#f59e0b' opacity='0.9'/></svg>"
+    }
+  ]
+}

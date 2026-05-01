@@ -1,0 +1,116 @@
+{
+  "books": [
+    {
+      "slug": "the-other-side",
+      "title": {
+        "en": "Interstellar: The Other Side",
+        "zh": "星际穿越：另一边",
+        "es": "Interestelar: El Otro Lado"
+      },
+      "author": "Original Fiction",
+      "description": {
+        "en": "Cooper never left the Tesseract. At the 90-degree intersection where gravity's end meets time's beginning, a coin balances on its edge.",
+        "zh": "库珀从未离开过超正方体。在引力的终结与时间的起点以九十度相交之处，一枚硬币立在刀刃上。",
+        "es": "Cooper nunca salió del teseracto. En la intersección a noventa grados donde el fin de la gravedad se encuentra con el comienzo del tiempo, una moneda se equilibra sobre su canto."
+      },
+      "coverImage": "/fiction/the-other-side/cover.webp",
+      "publishedAt": "2026-03-14",
+      "chapterCount": 8,
+      "slideCount": 16,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "no-one-left-behind",
+      "title": {
+        "en": "Interstellar: No One Left Behind",
+        "zh": "星际穿越：不落一人",
+        "es": "Interestelar: Nadie Se Queda Atrás"
+      },
+      "author": "Original Fiction",
+      "description": {
+        "en": "The cheapest journey is the one where nothing is left behind. Plan D: widen the wormhole, drive Earth through, everyone onboard.",
+        "zh": "最便宜的旅程，是什么都不落下的那一次。D计划：拓宽虫洞，驶过地球，所有人上船。",
+        "es": "El viaje más barato es aquel en el que nada se deja atrás. Plan D: ensanchar el agujero de gusano, llevar la Tierra, todos a bordo."
+      },
+      "coverImage": "/fiction/no-one-left-behind/cover.webp",
+      "publishedAt": "2026-03-17",
+      "chapterCount": 8,
+      "slideCount": 16,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-number-three",
+      "title": {
+        "en": "Interstellar: LOVELESS",
+        "zh": "星际穿越：LOVELESS",
+        "es": "Interestelar: LOVELESS"
+      },
+      "author": "Original Fiction",
+      "description": {
+        "en": "Even if the morrow is barren of promises, nothing shall forestall my return.",
+        "zh": "即使明天不再有任何承诺，没有什么能阻止我的归来。",
+        "es": "Aunque el mañana esté vacío de promesas, nada impedirá mi regreso."
+      },
+      "coverImage": "/fiction/the-number-three/cover.webp",
+      "publishedAt": "2026-03-19",
+      "chapterCount": 8,
+      "slideCount": 16,
+      "languages": [
+        "en",
+        "zh",
+        "es"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "the-sutra",
+      "title": {
+        "en": "Interstellar: 经 (The Sutra)",
+        "zh": "星际穿越：经",
+        "es": "Interestelar: 经 (El Sutra)"
+      },
+      "author": "Original Fiction",
+      "description": {
+        "en": "Xuanzang walked west for the scriptures. Earth walked through a wormhole. The sutra was a field, planted four hundred years ago, waiting to be read.",
+        "zh": "玄奘西行取经。地球穿越虫洞。经文是一片田，四百年前种下，等人来读。",
+        "es": "Xuanzang caminó al oeste por las escrituras. La Tierra atravesó un agujero de gusano. El sutra era un campo, sembrado hace cuatrocientos años, esperando ser leído."
+      },
+      "coverImage": "/fiction/the-sutra/cover.webp",
+      "publishedAt": "2026-03-21",
+      "chapterCount": 2,
+      "slideCount": 4,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    },
+    {
+      "slug": "narrow-gate",
+      "title": {
+        "en": "Interstellar: Narrow Gate"
+      },
+      "author": "Original Fiction",
+      "description": {
+        "en": "The gate is narrow because only questions fit through. What was essential enough to survive the crossing? A fairy tale. A seed. A woman running in the rain. The wheel is turning."
+      },
+      "coverImage": "/fiction/narrow-gate/cover.webp",
+      "publishedAt": "2026-03-26",
+      "chapterCount": 10,
+      "slideCount": 20,
+      "languages": [
+        "en"
+      ],
+      "artComplete": true
+    }
+  ]
+}

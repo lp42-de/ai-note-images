@@ -1,0 +1,51 @@
+[
+  {
+    "heading": "Configuration: Why It Matters",
+    "body": "Configuration is the steering wheel for Claude Code. It decides which models you can reach, which tools Claude is allowed to run, and which tasks fire automatically through hooks. Three scopes—user, project, and enterprise—stack on top of each other, and they collide in ways that quietly break workflows. Learn the layers first, and the gotchas stop biting.",
+    "summary": "Configuration shapes everything Claude Code does: model access, tool permissions, automated hooks, and environment integration. It lives across user, project, and enterprise scopes that interact in non-obvious ways. Most workflow problems trace back to a setting in the wrong layer, a silent override, or an environment variable beating a file. Before tweaking JSON, understand the model: layers cascade, top wins, and deny rules are absolute.",
+    "bridge": "Next, let's unpack the five layers and how precedence really works.",
+    "image_ref": "intro-hero.svg"
+  },
+  {
+    "heading": "The 5 Settings Layers (Deep Dive)",
+    "body": "Precedence flows top-down. Managed enterprise policy wins everything. Below it: CLI flags for the current session. Then project local at .claude/settings.local.json, which is gitignored. Then project shared at .claude/settings.json, which is committed. Finally your user global at ~/.claude/settings.json. Top layer wins for scalars, but arrays merge across layers—and a project-level deny always beats a user-level allow.",
+    "summary": "Five layers stack from enterprise managed at the top down through CLI flags, project local, project shared, and user global at the bottom. Higher layers override lower ones for single values, but list-style settings like permissions merge across all layers. The critical asymmetry: deny rules are sticky—if any layer denies an action, no lower layer can re-enable it. This is why team-shared denies stay safe even when a user tries to bypass them.",
+    "bridge": "Now zoom into one file: settings.json holds far more than you think.",
+    "image_ref": "layers-cascade-full.svg"
+  },
+  {
+    "heading": "The settings.json Surface",
+    "body": "settings.json exposes 50+ keys. Permissions handle allow, deny, and defaultMode. Hooks fire on PreToolUse, PostToolUse, and Stop. Sandbox locks down filesystem and network. Then there's mcpServers, env vars, plugins, git attribution, storage, and voice. Only about ~13 of these are reachable from the /config UI—the rest live in hand-edited JSON, which is where most real customization happens.",
+    "summary": "The settings.json schema is wide: permissions, hooks, sandbox, MCP servers, environment variables, plugin config, git attribution, storage paths, and voice control. The /config command touches a small surface area—theme, model, a few toggles—so anything serious requires hand-editing JSON or using the update-config skill. Knowing which keys exist is half the battle; the schema is your map of what Claude Code can actually do.",
+    "bridge": "Powerful surface, but a minefield. Here are the ten ways it bites.",
+    "image_ref": "settings-tree.svg"
+  },
+  {
+    "heading": "The 10 Gotchas",
+    "body": "Project settings override your user settings without warning. Local settings are gitignored, so they vanish from PR review. Environment variables beat every file. Some toggles only apply after restart. Hooks fail silently when the script errors. Permissions placed in the wrong layer leak across repos. Managed enterprise rules override everything. Typos in keys fail silently. Arrays merge unexpectedly. CLI flags don't persist. Learn the list before it bites you.",
+    "summary": "Ten common traps: silent project overrides, invisible local files, env vars trumping JSON, restart-required toggles, silent hook failures, cross-repo permission leakage, managed settings overriding personal preference, silent typo failures, array merge surprises, and CLI flags that don't persist. Each one has cost real teams real hours. The pattern is consistent: failures are quiet, not loud. Claude Code rarely tells you a setting was ignored—it just behaves differently than you expected, and you blame the model.",
+    "bridge": "Knowing the traps, let's separate simple workflows from advanced ones.",
+    "image_ref": "gotchas-wall.svg"
+  },
+  {
+    "heading": "Workflows: Simple vs Advanced",
+    "body": "Simple path: use /config and slash commands like /theme, /model, and /vim. Done in seconds, safe to fumble. Advanced path: hand-edit settings.json for hooks, permission rules, MCP servers, and env vars. Reach for the update-config skill or claude-code settings commands when you want validation. Share team config by committing .claude/settings.json; keep secrets and personal tweaks in .local.json.",
+    "summary": "Two distinct workflows match two skill levels. Quick path users stay in the UI: /config plus slash commands cover theme, model, and basic toggles with zero JSON. Heavy customizers edit settings.json directly to wire up hooks, fine-grained permissions, MCP servers, and environment plumbing. The update-config skill and claude-code CLI commands add safety to manual edits by validating schema before write. Team workflows committed in .claude/settings.json travel with the repo; personal tweaks stay in .local.json.",
+    "bridge": "When editing, the real question is: which file does this setting belong in?",
+    "image_ref": "workflows-split.svg"
+  },
+  {
+    "heading": "Decision Tree: Where Does It Go?",
+    "body": "Ask five questions in order. Is it a secret or machine-specific? Put it in .local.json. Should the team inherit it? Commit it to .claude/settings.json. Is it your personal preference everywhere? User global at ~/.claude/settings.json. Is it organization policy? Managed enterprise. Just for one session? Use a CLI flag. This tree answers 90% of placement questions on the first pass.",
+    "summary": "Placement follows a simple decision tree based on scope and audience. Secrets, paths, and machine-specific values go in gitignored .local.json. Team-shared rules belong in committed .claude/settings.json so the repo carries its own policy. Personal preferences that follow you across projects live in ~/.claude/settings.json. Org-wide enforcement uses managed enterprise settings. Ephemeral one-off changes ride on CLI flags. Asking these questions before writing prevents the most common mistake: leaking personal config into a shared repo.",
+    "bridge": "Let's see the tree applied to a realistic team setup.",
+    "image_ref": "decision-tree.svg"
+  },
+  {
+    "heading": "Real-World Team Setup",
+    "body": "Committed .claude/settings.json allows safe tools like npm test and git status, and denies dangerous ones like rm -rf and git push to main. Each developer's .local.json sets personal model and theme. Managed enterprise locks model choice and disables bypassPermissionsMode. Environment variables carry API keys and workspace paths. Every layer has a clear job, and nothing important hides in the wrong file.",
+    "summary": "A well-organized team uses every layer for its strength. Committed project settings encode team policy: allowlists for safe commands, denylists for destructive ones, shared hook scripts. Personal .local.json holds individual taste—model, theme, vim mode—without polluting the repo. Managed enterprise enforces non-negotiables like model whitelists and disabled bypass modes. Environment variables hold secrets and per-machine paths. The result is a configuration system that scales from one developer to an entire org without anyone having to remember which file does what.",
+    "bridge": "You now have the layered model. Next deck: hooks, permissions, and automation.",
+    "image_ref": "team-setup-diagram.svg"
+  }
+]

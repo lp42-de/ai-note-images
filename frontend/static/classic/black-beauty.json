@@ -1,0 +1,569 @@
+{
+  "slug": "black-beauty",
+  "title": {
+    "en": "Black Beauty",
+    "zh": "黑骏马",
+    "es": "Belleza Negra"
+  },
+  "author": "Anna Sewell",
+  "coverImage": "/classic/black-beauty/cover.webp",
+  "languages": ["en", "zh", "es"],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "My Early Home",
+        "zh": "我的童年",
+        "es": "Mi primer hogar"
+      },
+      "coverImage": "/classic/black-beauty/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/black-beauty/art/ch1-s1.webp",
+          "text": {
+            "en": "Okay so this entire book is told from the perspective of a HORSE. And before you say that sounds weird — it's actually genius. Black Beauty is born on this gorgeous English farm with rolling green meadows and his mom right there beside him. Picture this: soft grass, warm sun, baby horse just living his best life.",
+            "zh": "好吧这整本书都是从一匹马的角度讲的。你先别觉得奇怪——其实超天才的。黑骏马出生在一个超美的英国农场，绿油油的草地连绵不断，妈妈就在他身边。想象一下：软软的草地，温暖的阳光，小马驹就在那里过着最美好的日子。",
+            "es": "Ok, todo este libro está contado desde la perspectiva de un CABALLO. Y antes de que digas que suena raro — es genial. Belleza Negra nace en una granja inglesa preciosa con praderas verdes y su mamá ahí a su lado. Imagínate: pasto suave, sol cálido, un potrillo viviendo su mejor vida."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/black-beauty/art/ch1-s2.webp",
+          "text": {
+            "en": "His mother, Duchess, is basically the wisest horse alive. She tells him: 'Always do your best. Never bite or kick. Be gentle even when humans aren't gentle with you.' And Beauty LISTENS. He's such a good kid. The kind of good that makes you want to protect him from everything coming next.",
+            "zh": "他妈妈公爵夫人基本上是世界上最聪明的马。她跟他说：“永远尽力而为。不要咬人踢人。即使人类对你不温柔，你也要温柔。”黑骏马真的听了。他就是那种超乖的孩子。乖到你想保护他不受接下来一切伤害的那种。",
+            "es": "Su mamá, Duquesa, es básicamente la yegua más sabia del mundo. Le dice: 'Siempre da lo mejor. Nunca muerdas ni patees. Sé gentil aunque los humanos no lo sean contigo.' Y Belleza ESCUCHA. Es un potro tan bueno. Del tipo de bueno que te hace querer protegerlo de todo lo que viene después."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/black-beauty/art/ch1-s3.webp",
+          "text": {
+            "en": "He runs around with the other colts all day — Merrylegs, Ginger, all of them. They play in the meadow, drink from the pond, sleep under the trees. It's literally horse paradise. And the farmer, Farmer Grey, is so kind he never uses a whip. Beauty doesn't even know whips exist yet.",
+            "zh": "他整天和其他小马跑来跑去——快乐腿、姜儿，所有小伙伴。在草地上玩耍，在池塘里喝水，在树下睡觉。简直就是马的天堂。农场主格雷先生非常和蔼，从不用鞭子。黑骏马那时候甚至不知道鞭子的存在。",
+            "es": "Corre todo el día con los otros potros — Piernitas Alegres, Jengibre, todos. Juegan en el prado, beben del estanque, duermen bajo los árboles. Es literalmente el paraíso de los caballos. Y el granjero, el Señor Grey, es tan amable que nunca usa un látigo. Belleza ni sabe que los látigos existen."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/black-beauty/art/ch1-s4.webp",
+          "text": {
+            "en": "Here's the thing about this opening though — it's setting you up. Anna Sewell is giving you the most perfect childhood possible so that when it all gets taken away, you FEEL it. She wrote this book to make people see horses as beings with feelings. And it worked. It literally changed laws in England.",
+            "zh": "但这个开头的重点是——在给你挖坑。安娜·西维尔给了你一个最完美的童年，这样等到一切被夺走的时候，你才会真的痛。她写这本书就是为了让人们把马看作有感情的生命。而且成功了。这本书真的改变了英国的法律。",
+            "es": "Pero aquí está la cosa con este inicio — te está preparando. Anna Sewell te da la infancia más perfecta posible para que cuando todo se derrumbe, lo SIENTAS. Escribió este libro para que la gente vea a los caballos como seres con sentimientos. Y funcionó. Literalmente cambió leyes en Inglaterra."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/black-beauty/art/ch1-s5.webp",
+          "text": {
+            "en": "Then comes the breaking in — when Beauty learns to wear a saddle and bridle and carry a rider. And the way he describes it? Having cold metal shoved in your mouth. Straps tightened around your head. A human sitting heavy on your back for the first time. He doesn't resist because his mother told him to be good. But you can feel how uncomfortable it is.",
+            "zh": "然后到了训练的时候——黑骏马学着戴马鞍和缰绳、驮人。他描述的方式呢？冷冰冰的金属塞进你嘴里。皮带勒紧你的头。一个人第一次重重地坐在你背上。他没有反抗因为妈妈叫他要乖。但你能感觉到那有多不舒服。",
+            "es": "Luego viene la doma — cuando Belleza aprende a llevar silla y brida y cargar un jinete. ¿Y cómo lo describe? Metal frío metido en tu boca. Correas apretadas alrededor de tu cabeza. Un humano sentándose pesado en tu lomo por primera vez. No se resiste porque su mamá le dijo que fuera bueno. Pero puedes sentir lo incómodo que es."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/black-beauty/art/ch1-s6.webp",
+          "text": {
+            "en": "And that's the whole book in miniature, right? Being good doesn't protect you. Being gentle doesn't guarantee people will be gentle back. Beauty learns that lesson over and over and over. But this first chapter? It's sunshine. It's innocence. Hold onto it because it doesn't last.",
+            "zh": "这就是整本书的缩影对吧？乖不能保护你。温柔不代表别人也会温柔对你。黑骏马一遍又一遍地学到这个教训。但这第一章？是阳光。是天真。好好珍惜吧因为它不会持续。",
+            "es": "Y eso es todo el libro en miniatura, ¿no? Ser bueno no te protege. Ser gentil no garantiza que la gente será gentil contigo. Belleza aprende esa lección una y otra y otra vez. Pero este primer capítulo? Es sol. Es inocencia. Aférrate a eso porque no dura."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Birtwick Park",
+        "zh": "伯特维克庄园",
+        "es": "Parque Birtwick"
+      },
+      "coverImage": "/classic/black-beauty/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/black-beauty/art/ch2-s1.webp",
+          "text": {
+            "en": "Beauty gets sold to Squire Gordon at Birtwick Park and honestly? He hits the jackpot. The squire is kind, his wife is lovely, and their coachman John Manly is literally the best horse person in the entire book. John talks to the horses, brushes them gently, makes sure their stalls are clean and warm.",
+            "zh": "黑骏马被卖到伯特维克庄园的戈登老爷家，说实话？他中了大奖。老爷很善良，太太很好，他们的马夫约翰·曼利简直是整本书里最棒的马倌。约翰会跟马说话，轻轻地给它们刷毛，确保马厩干净又暖和。",
+            "es": "Belleza es vendido al Señor Gordon en el Parque Birtwick y honestamente? Se sacó la lotería. El señor es amable, su esposa es encantadora, y su cochero John Manly es literalmente la mejor persona de caballos en todo el libro. John les habla a los caballos, los cepilla con cariño, se asegura de que sus establos estén limpios y tibios."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/black-beauty/art/ch2-s2.webp",
+          "text": {
+            "en": "He meets Merrylegs, this adorable little pony who carries the Gordon children around. Merrylegs is basically the class clown — always cheerful, always up for games. And then there's Ginger, a chestnut mare in the next stall who snaps and bites and has the WORST attitude. Beauty thinks she's terrifying at first.",
+            "zh": "他认识了快乐腿，一匹超可爱的小矮马，负责驮戈登家的小孩。快乐腿基本上就是班级搞笑担当——永远开心，随时准备玩。然后还有姜儿，隔壁马厩的一匹栗色母马，会咬人发脾气，态度超差。黑骏马一开始觉得她超可怕。",
+            "es": "Conoce a Piernitas Alegres, un poni adorable que lleva a los niños Gordon a pasear. Piernitas es básicamente el payaso del grupo — siempre alegre, siempre listo para jugar. Y luego está Jengibre, una yegua castaña en el establo de al lado que muerde y patea y tiene la PEOR actitud. Belleza al principio le tiene terror."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/black-beauty/art/ch2-s3.webp",
+          "text": {
+            "en": "But here's where Anna Sewell is brilliant — she shows you what a GOOD home looks like in detail. Clean water. Fresh hay. Blankets in winter. Freedom to move in the paddock. It sounds basic, right? But most horses in Victorian England didn't get any of this. That's the point.",
+            "zh": "但安娜·西维尔的天才之处就在这里——她详细展示了一个好的家是什么样的。干净的水。新鲜的干草。冬天的毯子。可以在围场里自由活动。听起来很基本对吧？但维多利亚时代的大多数马都没有这些。这就是重点。",
+            "es": "Pero aquí es donde Anna Sewell es brillante — te muestra en detalle cómo se ve un BUEN hogar. Agua limpia. Heno fresco. Mantas en invierno. Libertad para moverse en el corral. Suena básico, ¿no? Pero la mayoría de los caballos en la Inglaterra victoriana no tenían nada de esto. Ese es el punto."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/black-beauty/art/ch2-s4.webp",
+          "text": {
+            "en": "John Manly never uses a bearing rein — that's this cruel device that forces a horse's head up high so it looks 'fashionable.' It hurts like crazy and makes it hard to breathe. John thinks it's barbaric. Beauty has never experienced that kind of pain, and John makes sure he never will. At least while he's at Birtwick.",
+            "zh": "约翰·曼利从不用紧缰绳——就是那种强迫马把头抬得很高看起来'时尚'的残忍装置。疼得要命还让马呼吸困难。约翰觉得这太野蛮了。黑骏马从没经历过那种痛苦，约翰确保他永远不会。至少在伯特维克的时候不会。",
+            "es": "John Manly nunca usa rienda de porte — ese dispositivo cruel que fuerza la cabeza del caballo hacia arriba para que se vea 'elegante.' Duele muchísimo y dificulta la respiración. John piensa que es barbárico. Belleza nunca ha experimentado ese dolor, y John se asegura de que no lo haga. Al menos mientras esté en Birtwick."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/black-beauty/art/ch2-s5.webp",
+          "text": {
+            "en": "Lady Gordon rides Beauty side-saddle through the estate and he loves it. He describes the wind in his mane, the crunch of gravel under his hooves, the way she pats his neck when he does well. For a horse who narrates his own story, he's surprisingly poetic about the small pleasures.",
+            "zh": "戈登夫人骑着黑骏马用侧骑的方式穿过庄园，他超喜欢。他描述风吹过他的鬃毛，蹄子踩在碎石上的嘎吱声，她在他表现好的时候轻拍他的脖子。作为一匹自己讲述故事的马，他对这些小幸福出奇地有诗意。",
+            "es": "Lady Gordon monta a Belleza a mujeriegas por la finca y él lo ama. Describe el viento en su crin, el crujido de la grava bajo sus cascos, la forma en que ella le da palmaditas en el cuello cuando lo hace bien. Para un caballo que narra su propia historia, es sorprendentemente poético sobre los pequeños placeres."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/black-beauty/art/ch2-s6.webp",
+          "text": {
+            "en": "Birtwick Park is the standard against which everything else in the book gets measured. Every bad owner, every cruel stable, every painful bit — you compare it back to here. Beauty was happy once, fully and completely. And knowing that makes everything that follows hit different.",
+            "zh": "伯特维克庄园是整本书衡量一切的标准。每一个坏主人、每一个残忍的马厩、每一个痛苦的嚼子——你都会拿来跟这里比。黑骏马曾经完完全全地幸福过。知道这一点让后面发生的一切都不一样了。",
+            "es": "El Parque Birtwick es el estándar contra el cual se mide todo lo demás en el libro. Cada mal dueño, cada establo cruel, cada bocado doloroso — lo comparas con aquí. Belleza fue feliz una vez, completa y totalmente. Y saber eso hace que todo lo que sigue pegue diferente."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "Ginger's Story",
+        "zh": "姜儿的故事",
+        "es": "La historia de Jengibre"
+      },
+      "coverImage": "/classic/black-beauty/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/black-beauty/art/ch3-s1.webp",
+          "text": {
+            "en": "So remember how Ginger was all angry and snappy? One night she tells Beauty why. And honestly? It's one of the most heartbreaking chapters in the whole book. She wasn't BORN mean. She was MADE mean. There's a huge difference and Anna Sewell wants you to understand it.",
+            "zh": "还记得姜儿之前那么暴躁易怒吗？一天晚上她告诉了黑骏马原因。说实话？这是整本书里最让人心碎的章节之一。她不是天生就坏脾气的。是被逼成这样的。这有巨大的区别，安娜·西维尔要你明白。",
+            "es": "¿Recuerdas cómo Jengibre era toda enojona y agresiva? Una noche le cuenta a Belleza por qué. Y honestamente? Es uno de los capítulos más desgarradores de todo el libro. No NACIÓ mala. La HICIERON mala. Hay una diferencia enorme y Anna Sewell quiere que la entiendas."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/black-beauty/art/ch3-s2.webp",
+          "text": {
+            "en": "Ginger was taken from her mother too young. She never got that gentle voice saying 'be patient, be good.' Instead she got rough handlers who beat her when she didn't obey. She was tied down for shoeing. Whipped for being scared. Punished for being a HORSE with normal horse reactions.",
+            "zh": "姜儿太小就被从妈妈身边带走了。她从来没有听到过温柔的声音说“要有耐心，要乖”。取而代之的是粗暴的马夫，不听话就挨打。钉蹄铁的时候被绑住。害怕了就挨鞭子。因为做出一匹马正常的反应就被惩罚。",
+            "es": "Jengibre fue separada de su madre demasiado joven. Nunca tuvo esa voz gentil diciendo 'sé paciente, sé buena.' En cambio tuvo manejadores brutos que la golpeaban cuando no obedecía. La amarraban para herrarla. La azotaban por tener miedo. La castigaban por ser un CABALLO con reacciones normales de caballo."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/black-beauty/art/ch3-s3.webp",
+          "text": {
+            "en": "The worst part? The bearing rein. They strapped her head so high she could barely swallow. When she tried to lower her neck — which is a horse's natural position — they yanked it back up. For HOURS. In the rain. In the heat. Just so some rich person's carriage looked fancy from the street.",
+            "zh": "最惨的是什么？紧缰绳。他们把她的头勒得那么高，她几乎都咽不下东西。当她试图低下脖子——这是马的自然姿势——他们就猛地拉回去。好几个小时。在雨里。在烈日下。就为了让某个有钱人的马车从街上看起来体面。",
+            "es": "¿Lo peor? La rienda de porte. Le amarraban la cabeza tan alto que apenas podía tragar. Cuando intentaba bajar el cuello — que es la posición natural de un caballo — se lo jalaban de vuelta. Por HORAS. Bajo la lluvia. Bajo el sol. Solo para que el carruaje de algún rico se viera elegante desde la calle."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/black-beauty/art/ch3-s4.webp",
+          "text": {
+            "en": "So Ginger started fighting back. She kicked. She bit. She reared up and threw riders off. And here's what gets me — the humans called HER the problem. 'Difficult horse. Bad temperament.' Nobody ever asked WHY she was angry. Nobody looked at what had been done to her.",
+            "zh": "所以姜儿开始反抗。她踢。她咬。她会人立起来把骑手甩下去。最让我受不了的是——人类说她才是问题。'难搞的马。脾气不好。'没有人问过她为什么生气。没有人看看她经历了什么。",
+            "es": "Así que Jengibre empezó a pelear. Pateaba. Mordía. Se paraba en dos patas y tiraba a los jinetes. Y esto es lo que me destroza — los humanos la llamaban a ELLA el problema. 'Caballo difícil. Mal temperamento.' Nadie preguntó POR QUÉ estaba enojada. Nadie miró lo que le habían hecho."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/black-beauty/art/ch3-s5.webp",
+          "text": {
+            "en": "At Birtwick, Ginger slowly softens. John Manly doesn't force her. He earns her trust. She starts letting people touch her without flinching. Beauty and Ginger become real friends — standing together in the paddock, sharing the quiet. She's almost happy. ALMOST. And that 'almost' is going to destroy you later.",
+            "zh": "在伯特维克，姜儿慢慢变温柔了。约翰·曼利不强迫她。他赢得了她的信任。她开始让人摸她而不再畏缩。黑骏马和姜儿成了真正的朋友——一起站在围场里，分享安静的时光。她几乎幸福了。几乎。这个“几乎”后来会让你崩溃。",
+            "es": "En Birtwick, Jengibre se suaviza poco a poco. John Manly no la fuerza. Se gana su confianza. Empieza a dejar que la gente la toque sin encogerse. Belleza y Jengibre se vuelven verdaderos amigos — parados juntos en el corral, compartiendo el silencio. Casi es feliz. CASI. Y ese 'casi' te va a destruir después."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/black-beauty/art/ch3-s6.webp",
+          "text": {
+            "en": "Can we talk about how this chapter is really about trauma? Written in 1877, before anyone had that word for it. Ginger's story is about what happens when you hurt someone during the years they're forming. How pain becomes personality. How anger is just fear wearing armor. Anna Sewell understood this about horses AND about people.",
+            "zh": "我们能聊聊这一章其实是关于创伤的吗？写于1877年，那时候还没有人用这个词。姜儿的故事讲的是在一个生命成长的关键时期伤害它会怎样。疼痛如何变成性格。愤怒不过是穿着盔甲的恐惧。安娜·西维尔理解马的这一点，也理解人的这一点。",
+            "es": "¿Podemos hablar de cómo este capítulo en realidad es sobre el trauma? Escrito en 1877, antes de que nadie tuviera esa palabra. La historia de Jengibre es sobre lo que pasa cuando lastimas a alguien durante los años en que se está formando. Cómo el dolor se vuelve personalidad. Cómo la ira es solo miedo usando armadura. Anna Sewell entendió esto sobre los caballos Y sobre las personas."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/black-beauty/art/ch3-s7.webp",
+          "text": {
+            "en": "Beauty listens to all of this and says something so simple it wrecks me: 'I was sorry for Ginger, but I could not think how to comfort her.' That's it. He can't fix it. He can't undo what happened to her. All he can do is stand beside her in the dark and listen. Sometimes that's all any of us can do.",
+            "zh": "黑骏马听完这一切，说了一句简单到让我崩溃的话：“我为姜儿难过，但我不知道该怎么安慰她。”就这样。他修复不了。他无法撤销她经历的一切。他能做的只有在黑暗中站在她身边，倾听。有时候这也是我们所有人能做的全部了。",
+            "es": "Belleza escucha todo esto y dice algo tan simple que me destroza: 'Sentía lástima por Jengibre, pero no sabía cómo consolarla.' Eso es todo. No puede arreglarlo. No puede deshacer lo que le pasó. Solo puede pararse a su lado en la oscuridad y escuchar. A veces eso es todo lo que cualquiera de nosotros puede hacer."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Storm",
+        "zh": "暴风雨",
+        "es": "La tormenta"
+      },
+      "coverImage": "/classic/black-beauty/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/black-beauty/art/ch4-s1.webp",
+          "text": {
+            "en": "This chapter is WILD. John Manly is driving Beauty through a terrible storm at night. Wind screaming. Rain hammering down. Trees crashing everywhere. They need to cross a river over a wooden bridge to get home. Beauty is terrified but he trusts John, so he keeps going.",
+            "zh": "这章太疯了。约翰·曼利在夜里驾着黑骏马穿过一场可怕的暴风雨。狂风呼啸。大雨倾盆。到处都有树倒下。他们需要过一座木桥渡河才能回家。黑骏马吓坏了但他信任约翰，所以继续往前走。",
+            "es": "Este capítulo es SALVAJE. John Manly va manejando a Belleza a través de una tormenta terrible de noche. El viento aullando. La lluvia golpeando. Árboles cayendo por todos lados. Necesitan cruzar un río por un puente de madera para llegar a casa. Belleza está aterrorizado pero confía en John, así que sigue adelante."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/black-beauty/art/ch4-s2.webp",
+          "text": {
+            "en": "They reach the bridge. It's pitch dark. The river is roaring underneath, swollen from the rain. And Beauty stops. Just refuses to take one more step. John urges him forward — 'Come on, boy.' But Beauty won't move. Something feels wrong. He can feel it in his hooves.",
+            "zh": "他们到了桥边。漆黑一片。河水在下面咆哮，因为大雨涨了水。黑骏马停住了。就是不肯再往前走一步。约翰催促他——'走吧，好孩子。'但黑骏马就是不动。有什么不对。他用蹄子都能感觉到。",
+            "es": "Llegan al puente. Está oscuro como boca de lobo. El río ruge abajo, crecido por la lluvia. Y Belleza se detiene. Simplemente se niega a dar un paso más. John lo anima — 'Vamos, muchacho.' Pero Belleza no se mueve. Algo se siente mal. Lo puede sentir en sus cascos."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/black-beauty/art/ch4-s3.webp",
+          "text": {
+            "en": "Then a man comes running from the other side shouting 'STOP! STOP! The bridge is broken! The middle is washed out!' If Beauty had taken three more steps, they'd have plunged into the river and drowned. The horse KNEW. He sensed the danger when the human couldn't see it.",
+            "zh": "然后一个人从对面跑过来大喊'停下！停下！桥断了！中间被冲垮了！'如果黑骏马再多走三步，他们就会掉进河里淹死。这匹马知道。他在人类看不见危险的时候感知到了。",
+            "es": "Entonces un hombre viene corriendo del otro lado gritando '¡ALTO! ¡ALTO! ¡El puente está roto! ¡El centro se lo llevó el agua!' Si Belleza hubiera dado tres pasos más, habrían caído al río y se habrían ahogado. El caballo LO SABÍA. Sintió el peligro cuando el humano no podía verlo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/black-beauty/art/ch4-s4.webp",
+          "text": {
+            "en": "John Manly is shaking. He gets off, pats Beauty's neck, and says 'God has given you more sense than he has given many men.' And Beauty just stands there in the rain, steady and calm, waiting. The trust between them in this moment is everything.",
+            "zh": "约翰·曼利在发抖。他下了马，拍拍黑骏马的脖子说：“上帝给你的智慧比给许多人的都多。”黑骏马就那样站在雨中，稳稳的，平静的，等着。这一刻他们之间的信任就是一切。",
+            "es": "John Manly está temblando. Se baja, le da palmadas en el cuello a Belleza y dice 'Dios te ha dado más sentido común que a muchos hombres.' Y Belleza simplemente se queda ahí bajo la lluvia, firme y tranquilo, esperando. La confianza entre ellos en este momento lo es todo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/black-beauty/art/ch4-s5.webp",
+          "text": {
+            "en": "Here's what Anna Sewell is really saying: animals aren't stupid. They have instincts humans have lost. When a horse refuses to move, maybe LISTEN instead of whipping. Maybe the horse knows something you don't. This was revolutionary thinking in the 1800s. Some people still haven't caught on.",
+            "zh": "安娜·西维尔真正想说的是：动物不笨。它们有人类已经失去的本能。当一匹马拒绝走的时候，也许应该倾听而不是挥鞭子。也许马知道你不知道的事情。这在1800年代是革命性的想法。有些人到现在还没搞明白。",
+            "es": "Esto es lo que Anna Sewell realmente está diciendo: los animales no son tontos. Tienen instintos que los humanos han perdido. Cuando un caballo se niega a moverse, tal vez ESCUCHA en vez de azotarlo. Tal vez el caballo sabe algo que tú no. Esto era pensamiento revolucionario en el siglo XIX. Algunas personas todavía no lo entienden."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/black-beauty/art/ch4-s6.webp",
+          "text": {
+            "en": "They find another way home through the storm. Soaked, exhausted, but alive. John dries Beauty off himself, gives him warm water, tucks him into his stall with extra hay. And that night, Beauty sleeps knowing he saved his human's life. Not with strength. With instinct. With paying attention when it mattered most.",
+            "zh": "他们在暴风雨中找到了另一条回家的路。浑身湿透，精疲力竭，但活着。约翰亲自把黑骏马擦干，给他温水喝，在马厩里多放了干草。那一夜，黑骏马知道自己救了人类的命。不是靠力气。是靠本能。靠在最关键的时刻保持警觉。",
+            "es": "Encuentran otro camino a casa entre la tormenta. Empapados, exhaustos, pero vivos. John seca a Belleza él mismo, le da agua tibia, lo arropa en su establo con heno extra. Y esa noche, Belleza duerme sabiendo que salvó la vida de su humano. No con fuerza. Con instinto. Con prestar atención cuando más importaba."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "The Fire",
+        "zh": "大火",
+        "es": "El incendio"
+      },
+      "coverImage": "/classic/black-beauty/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/black-beauty/art/ch5-s1.webp",
+          "text": {
+            "en": "They stop at an inn for the night during a long journey. Beauty is put in a stable with other horses. Everything seems fine. Then in the middle of the night — smoke. Fire. The stable is burning and there are horses trapped inside.",
+            "zh": "在一次长途旅行中他们在一家旅店过夜。黑骏马被安排在马厩里和其他马在一起。一切看起来都好好的。然后半夜——烟。火。马厩在燃烧，里面困着马。",
+            "es": "Se detienen en una posada por la noche durante un viaje largo. Belleza es puesto en un establo con otros caballos. Todo parece bien. Luego en medio de la noche — humo. Fuego. El establo está ardiendo y hay caballos atrapados adentro."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/black-beauty/art/ch5-s2.webp",
+          "text": {
+            "en": "Here's something most people don't know about horses — they WON'T leave a burning building. Their instinct tells them the stable is safe, so they stay. Even when the flames are closing in. Even when someone opens the door. They just stand there frozen in terror. It's the most awful thing.",
+            "zh": "大多数人不知道关于马的一件事——它们不会离开着火的建筑。它们的本能告诉它们马厩是安全的，所以它们留在原地。即使火焰在逼近。即使有人打开了门。它们就站在那里吓得一动不动。这是最可怕的事情。",
+            "es": "Algo que la mayoría no sabe sobre los caballos — NO salen de un edificio en llamas. Su instinto les dice que el establo es seguro, así que se quedan. Aunque las llamas se acercan. Aunque alguien abra la puerta. Simplemente se quedan ahí congelados de terror. Es lo más horrible."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/black-beauty/art/ch5-s3.webp",
+          "text": {
+            "en": "A stable boy tries to drag the horses out but they won't budge. Then someone shouts for James — one of the Birtwick grooms — and he comes RUNNING into the burning stable. Smoke everywhere, timbers cracking overhead. He gets to Beauty first and covers his eyes with his coat so he can't see the flames.",
+            "zh": "一个马童试图把马拉出来但它们一动不动。然后有人喊詹姆斯——伯特维克的一个马夫——他直接冲进了着火的马厩。到处是烟，头顶的横梁在断裂。他先到了黑骏马身边，用外套蒙住他的眼睛让他看不到火焰。",
+            "es": "Un mozo de cuadra intenta arrastrar a los caballos afuera pero no se mueven. Entonces alguien grita por James — uno de los mozos de Birtwick — y él CORRE hacia el establo en llamas. Humo por todas partes, vigas crujiendo arriba. Llega primero a Belleza y le cubre los ojos con su abrigo para que no vea las llamas."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/black-beauty/art/ch5-s4.webp",
+          "text": {
+            "en": "With his eyes covered, Beauty follows James out. That's trust. That's a horse saying 'I can't see where I'm going but I know your voice and I'll follow you through fire.' James goes back in for Ginger. The roof is starting to collapse. He gets her out just in time.",
+            "zh": "被蒙住眼睛后，黑骏马跟着詹姆斯走了出来。这就是信任。这是一匹马在说'我看不到要去哪里但我认得你的声音我愿意跟着你穿过火海。'詹姆斯又回去救姜儿。屋顶开始塌了。他在最后一刻把她救了出来。",
+            "es": "Con los ojos cubiertos, Belleza sigue a James afuera. Eso es confianza. Es un caballo diciendo 'No puedo ver a dónde voy pero conozco tu voz y te seguiré a través del fuego.' James vuelve por Jengibre. El techo está empezando a colapsar. La saca justo a tiempo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/black-beauty/art/ch5-s5.webp",
+          "text": {
+            "en": "Not all the horses make it out. Two die in the fire. Beauty can hear them screaming — yes, horses scream — and it's the kind of detail Anna Sewell includes because she wants you to FEEL it. She doesn't let you look away. She's writing a book that's supposed to hurt so things change.",
+            "zh": "不是所有的马都逃出来了。两匹马在火中死去。黑骏马能听到它们的尖叫——是的，马会尖叫——这就是安娜·西维尔写出来的那种细节，因为她要你去感受。她不让你移开目光。她写的是一本让你心痛的书，这样世界才会改变。",
+            "es": "No todos los caballos logran salir. Dos mueren en el incendio. Belleza los puede escuchar gritando — sí, los caballos gritan — y es el tipo de detalle que Anna Sewell incluye porque quiere que lo SIENTAS. No te deja mirar hacia otro lado. Está escribiendo un libro que debe doler para que las cosas cambien."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/black-beauty/art/ch5-s6.webp",
+          "text": {
+            "en": "They find out later the fire was caused by a careless groom who brought a pipe into the stable. One man's laziness killed two horses. And NOBODY faces consequences. The horses are just property, after all. Animals that can be replaced. That casual cruelty — the not even noticing — is what the whole book is fighting against.",
+            "zh": "后来发现火灾是因为一个粗心的马夫把烟斗带进了马厩。一个人的疏忽杀死了两匹马。而且没有人承担后果。马只是财产嘛。可以替换的动物。那种随意的残忍——甚至不在意——就是这整本书在抗争的东西。",
+            "es": "Después descubren que el fuego fue causado por un mozo descuidado que llevó una pipa al establo. La pereza de un hombre mató a dos caballos. Y NADIE enfrenta consecuencias. Los caballos son solo propiedad, después de todo. Animales que pueden reemplazarse. Esa crueldad casual — el ni siquiera notarlo — es contra lo que pelea todo el libro."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/black-beauty/art/ch5-s7.webp",
+          "text": {
+            "en": "After the fire, Beauty stands outside in the cold night air, trembling. Ginger presses close to him. They survived. But they'll never feel completely safe in a stable again. And that's the thing about trauma — even when the fire is out, part of you stays burning.",
+            "zh": "火灾过后，黑骏马站在寒冷的夜风里，全身发抖。姜儿紧紧靠着他。他们活下来了。但他们再也不会在马厩里完全有安全感了。创伤就是这样——即使火灭了，你的一部分还在燃烧。",
+            "es": "Después del incendio, Belleza se queda afuera en el aire frío de la noche, temblando. Jengibre se acerca a él. Sobrevivieron. Pero nunca volverán a sentirse completamente seguros en un establo. Y eso es lo que pasa con el trauma — aunque el fuego se apague, una parte de ti sigue ardiendo."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "Sold Away",
+        "zh": "被卖掉",
+        "es": "Vendido"
+      },
+      "coverImage": "/classic/black-beauty/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/black-beauty/art/ch6-s1.webp",
+          "text": {
+            "en": "Lady Gordon gets sick. The doctor says she needs to move to a warmer climate. Just like that, the whole household is breaking up. Birtwick Park — the only good home Beauty has ever known — is over. John Manly has tears in his eyes as he puts Beauty's halter on for the last time.",
+            "zh": "戈登夫人病了。医生说她需要搬到温暖的地方。就这样，整个家庭要散了。伯特维克庄园——黑骏马唯一的好家——结束了。约翰·曼利最后一次给黑骏马戴上笼头的时候眼里含着泪。",
+            "es": "Lady Gordon se enferma. El doctor dice que necesita mudarse a un clima más cálido. Así nada más, todo el hogar se deshace. El Parque Birtwick — el único buen hogar que Belleza ha conocido — se acabó. John Manly tiene lágrimas en los ojos cuando le pone el cabestro a Belleza por última vez."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/black-beauty/art/ch6-s2.webp",
+          "text": {
+            "en": "Beauty is sold to the Earl of W—. Sounds fancy, right? But the earl's wife is ALL about fashion. And fashionable horses wear the bearing rein. Remember that? The cruel strap that forces their heads up? Now it's Beauty's turn. For the first time in his life, he feels that horrible strain on his neck.",
+            "zh": "黑骏马被卖给了W伯爵。听起来挺高级对吧？但伯爵夫人完全是个时尚控。时尚的马要戴紧缰绳。还记得那个吗？那个强迫马仰头的残忍皮带？现在轮到黑骏马了。他人生中第一次感受到脖子上那种可怕的拉扯。",
+            "es": "Belleza es vendido al Conde de W—. Suena elegante, ¿no? Pero la esposa del conde es TODO sobre la moda. Y los caballos de moda llevan rienda de porte. ¿Recuerdas eso? La correa cruel que les fuerza la cabeza hacia arriba. Ahora le toca a Belleza. Por primera vez en su vida, siente esa horrible tensión en su cuello."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/black-beauty/art/ch6-s3.webp",
+          "text": {
+            "en": "From there he goes to a series of owners, each worse than the last. A man who doesn't know how to ride and saws at Beauty's mouth with the reins. A livery stable where he's worked every single day with no rest. He goes from treasured companion to tool. From someone to something.",
+            "zh": "从那以后他辗转于一系列主人之间，一个比一个差。一个不会骑马的人用缰绳锯他的嘴。一个出租马厩，他每天都要干活，没有休息。他从被珍视的伙伴变成了工具。从某个人变成了某个东西。",
+            "es": "De ahí pasa a una serie de dueños, cada uno peor que el anterior. Un hombre que no sabe montar y le sierra la boca con las riendas. Un establo de alquiler donde trabaja todos los días sin descanso. Pasa de compañero querido a herramienta. De alguien a algo."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/black-beauty/art/ch6-s4.webp",
+          "text": {
+            "en": "And Ginger? They get separated. Beauty sees her once, pulling a heavy cart, ribs showing, head down. She doesn't even recognize him at first. Then she does, and what she says is the most devastating line in the entire book: 'I wish I was dead. My troubles will all be over then.'",
+            "zh": "那姜儿呢？他们被分开了。黑骏马有一次看到她在拉一辆沉重的车，肋骨都看得见，头低着。她一开始都没认出他。然后她认出来了，她说的话是整本书里最令人心碎的一句：“我希望我死了。那样我的痛苦就都结束了。”",
+            "es": "¿Y Jengibre? Las separan. Belleza la ve una vez, tirando de un carro pesado, las costillas marcadas, la cabeza baja. Ni lo reconoce al principio. Luego sí, y lo que dice es la línea más devastadora de todo el libro: 'Ojalá estuviera muerta. Así todos mis problemas se acabarían.'"
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/black-beauty/art/ch6-s5.webp",
+          "text": {
+            "en": "Later, Beauty sees a dead horse being carried away on a cart. A chestnut mare with a white stripe on her forehead. He recognizes her. It's Ginger. And he says he hopes it's true — that her troubles really are over now. That silence after he says it? You can hear your own heart breaking.",
+            "zh": "后来，黑骏马看到一匹死去的马被装在车上拉走。一匹额头上有白色条纹的栗色母马。他认出了她。是姜儿。他说他希望那是真的——她的痛苦现在真的结束了。他说完之后的那片沉默？你能听到自己心碎的声音。",
+            "es": "Después, Belleza ve un caballo muerto siendo llevado en una carreta. Una yegua castaña con una raya blanca en la frente. La reconoce. Es Jengibre. Y dice que espera que sea verdad — que sus problemas realmente terminaron. ¿Ese silencio después de que lo dice? Puedes escuchar tu propio corazón rompiéndose."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/black-beauty/art/ch6-s6.webp",
+          "text": {
+            "en": "This is Anna Sewell refusing to give you a fairy tale. Ginger doesn't get rescued. Ginger doesn't get a second chance. Some damage is too deep. Some stories don't end happy. And that refusal to sugarcoat it is what makes this book hit like a truck 150 years after it was written.",
+            "zh": "这就是安娜·西维尔拒绝给你写童话。姜儿没有被拯救。姜儿没有得到第二次机会。有些伤害太深了。有些故事没有好结局。这种拒绝粉饰的态度是为什么这本书在写成150年后仍然有如重锤。",
+            "es": "Esto es Anna Sewell negándose a darte un cuento de hadas. Jengibre no es rescatada. Jengibre no tiene una segunda oportunidad. Algunos daños son demasiado profundos. Algunas historias no terminan bien. Y esa negativa a endulzarlo es lo que hace que este libro golpee como un camión 150 años después de ser escrito."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Cab Horse",
+        "zh": "出租马车",
+        "es": "El caballo de alquiler"
+      },
+      "coverImage": "/classic/black-beauty/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/black-beauty/art/ch7-s1.webp",
+          "text": {
+            "en": "Beauty ends up in London as a cab horse. This is the lowest point. He's pulling a heavy cab through filthy streets all day, every day. His driver, Jerry Barker, is actually decent — one of the only kind cab drivers in the city. But the WORK is brutal.",
+            "zh": "黑骏马最后在伦敦当了出租马车的马。这是最低谷。他每天在肮脏的街道上拉着沉重的马车。他的车夫杰瑞·巴克其实是个好人——全城唯一善良的出租车夫之一。但这活儿太残酷了。",
+            "es": "Belleza termina en Londres como caballo de alquiler. Este es el punto más bajo. Tira de un pesado carruaje por calles sucias todo el día, todos los días. Su conductor, Jerry Barker, es realmente decente — uno de los únicos conductores amables de la ciudad. Pero el TRABAJO es brutal."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/black-beauty/art/ch7-s2.webp",
+          "text": {
+            "en": "The streets of Victorian London are basically horse hell. Cobblestones that wreck your hooves. Fog so thick you can't see. Other drivers cracking whips at you. Passengers who want you to go faster, always faster. And the hills — imagine pulling a loaded cab up a steep hill with worn-out horseshoes and an empty stomach.",
+            "zh": "维多利亚时代伦敦的街道基本上就是马的地狱。碎石路毁你的蹄子。雾浓得看不见路。别的车夫对你抽鞭子。乘客要你跑快点，永远要更快。还有坡——想象一下穿着磨损的马蹄铁、空着肚子拉着满载的马车爬陡坡。",
+            "es": "Las calles del Londres victoriano son básicamente el infierno para caballos. Adoquines que destrozan tus cascos. Niebla tan espesa que no puedes ver. Otros conductores azotándote. Pasajeros que quieren que vayas más rápido, siempre más rápido. Y las colinas — imagina tirar de un carruaje cargado cuesta arriba con herraduras gastadas y el estómago vacío."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/black-beauty/art/ch7-s3.webp",
+          "text": {
+            "en": "Jerry treats Beauty well — he feeds him properly, doesn't work Sundays, talks to him like a friend. But Jerry is poor. He can't afford a second horse. So Beauty works six days a week, standing in all weather waiting for fares. Even kindness has limits when poverty is involved.",
+            "zh": "杰瑞对黑骏马很好——好好喂他，周日不干活，像朋友一样跟他说话。但杰瑞很穷。他养不起第二匹马。所以黑骏马每周干六天，在各种天气里站着等客。当贫穷介入时，即使是善良也有极限。",
+            "es": "Jerry trata bien a Belleza — lo alimenta bien, no trabaja los domingos, le habla como a un amigo. Pero Jerry es pobre. No puede pagar un segundo caballo. Así que Belleza trabaja seis días a la semana, parado en cualquier clima esperando pasajeros. Incluso la bondad tiene límites cuando hay pobreza de por medio."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/black-beauty/art/ch7-s4.webp",
+          "text": {
+            "en": "Beauty watches other cab horses being destroyed. Whipped until they stagger. Worked until they collapse in the street. When a horse falls, nobody helps — they just shout at it to get up. And if it can't? It gets sold to the knacker's yard. That's the glue factory. That's how horses die in this world.",
+            "zh": "黑骏马眼睁睁看着其他出租马车的马被毁掉。被鞭打到踉跄。被使役到倒在街上。一匹马倒下时没有人帮忙——他们只是喊着让它站起来。如果站不起来呢？就被卖到屠马场。就是做胶水的工厂。在这个世界里马就是这样死的。",
+            "es": "Belleza observa a otros caballos de alquiler siendo destruidos. Azotados hasta que tambalean. Trabajados hasta que colapsan en la calle. Cuando un caballo cae, nadie ayuda — solo le gritan que se levante. ¿Y si no puede? Lo venden al matadero. Así es como mueren los caballos en este mundo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/black-beauty/art/ch7-s5.webp",
+          "text": {
+            "en": "One night, on New Year's Eve, Jerry waits for hours in the freezing cold for a fare. He gets terribly sick — pneumonia. He can't drive anymore. And here's the cruel irony: the one good driver is broken by the same system that breaks the horses. Jerry has to sell Beauty. The cycle starts again.",
+            "zh": "一天晚上，除夕夜，杰瑞在刺骨的寒冷中等了好几个小时等客。他病得很重——肺炎。他不能再开车了。讽刺的是：唯一的好车夫被同一个体系击倒了，就像马一样被击倒。杰瑞不得不卖掉黑骏马。循环又开始了。",
+            "es": "Una noche, en Nochevieja, Jerry espera horas en el frío helado por un pasajero. Se enferma gravemente — neumonía. Ya no puede conducir. Y aquí está la cruel ironía: el único buen conductor es destruido por el mismo sistema que destruye a los caballos. Jerry tiene que vender a Belleza. El ciclo empieza de nuevo."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/black-beauty/art/ch7-s6.webp",
+          "text": {
+            "en": "After Jerry, Beauty falls even further. He gets a driver who overloads the cab and whips him uphill. His knees give out. He stumbles and falls in the street. They pour cold water on him to get him up. He's skin and bones now. Beautiful Black Beauty — the colt who ran in meadows — is barely alive.",
+            "zh": "杰瑞之后，黑骏马跌落得更深。他遇到一个装货超重的车夫，上坡就抽他鞭子。他的膝盖撑不住了。在街上绊倒摔倒。他们用冷水浇他让他起来。他现在只剩皮包骨了。漂亮的黑骏马——那个在草地上奔跑的小马驹——已经奄奄一息了。",
+            "es": "Después de Jerry, Belleza cae aún más bajo. Le toca un conductor que sobrecarga el carruaje y lo azota cuesta arriba. Sus rodillas ceden. Tropieza y cae en la calle. Le echan agua fría para que se levante. Ya es piel y huesos. El hermoso Belleza Negra — el potro que corría en las praderas — apenas está vivo."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/black-beauty/art/ch7-s7.webp",
+          "text": {
+            "en": "This section of the book was designed to make Victorian readers sick to their stomachs. Every cab horse they passed on the street — Anna Sewell wanted them to think: that horse has a story. That horse was a foal once. That horse feels pain. And it WORKED. People read this book and demanded change.",
+            "zh": "这本书的这部分就是为了让维多利亚时代的读者恶心到反胃。他们在街上经过的每一匹出租马车的马——安娜·西维尔想让他们想：那匹马有故事。那匹马曾经是小马驹。那匹马会感受到疼痛。而且成功了。人们读了这本书然后要求改变。",
+            "es": "Esta parte del libro fue diseñada para revolverle el estómago a los lectores victorianos. Cada caballo de alquiler que pasaran en la calle — Anna Sewell quería que pensaran: ese caballo tiene una historia. Ese caballo fue un potro una vez. Ese caballo siente dolor. Y FUNCIONÓ. La gente leyó este libro y exigió cambios."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "My Last Home",
+        "zh": "我最后的家",
+        "es": "Mi último hogar"
+      },
+      "coverImage": "/classic/black-beauty/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/black-beauty/art/ch8-s1.webp",
+          "text": {
+            "en": "Beauty is at a horse sale. He's thin, scarred, broken down. Nobody wants him. He's standing in the auction yard with the old horses and the lame horses, the ones nobody bids on. After everything he's been through — the good home, the fire, the storm, London — it might end here.",
+            "zh": "黑骏马在一个马市上。他很瘦，满身伤疤，虚弱不堪。没有人要他。他站在拍卖场里，跟老马和瘸马在一起，那些没人出价的马。经历了一切——好的家、大火、暴风雨、伦敦——可能就要在这里结束了。",
+            "es": "Belleza está en una venta de caballos. Está flaco, lleno de cicatrices, deteriorado. Nadie lo quiere. Está parado en el patio de subastas con los caballos viejos y los cojos, los que nadie puja. Después de todo lo que ha pasado — el buen hogar, el incendio, la tormenta, Londres — podría terminar aquí."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/black-beauty/art/ch8-s2.webp",
+          "text": {
+            "en": "Then a farmer's grandson looks at him. Really LOOKS at him — not at his scars or his bad knees, but at him. The boy says 'There's something about this horse, Grandpa. Look at his eyes. He's a good one, I can tell.' And the grandfather, bless him, trusts the kid and buys Beauty for almost nothing.",
+            "zh": "然后一个农夫的孙子看了看他。真正地看了他——不是看他的伤疤或坏掉的膝盖，而是看他。男孩说：'这匹马有什么特别的，爷爷。看他的眼睛。他是匹好马，我能看出来。'爷爷，感谢他，相信了孩子，几乎白送一样买下了黑骏马。",
+            "es": "Entonces el nieto de un granjero lo mira. Realmente lo MIRA — no sus cicatrices o sus rodillas malas, sino a él. El chico dice 'Hay algo en este caballo, abuelo. Mira sus ojos. Es bueno, lo puedo ver.' Y el abuelo, bendito sea, confía en el niño y compra a Belleza por casi nada."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/black-beauty/art/ch8-s3.webp",
+          "text": {
+            "en": "They take him to a small country farm. Quiet fields. A warm stable. And they do something no one has done in years — they let him REST. Good food. Fresh water. No whip. No bearing rein. No overloaded carts. Just peace. Slowly, slowly, Beauty starts to come back to life.",
+            "zh": "他们把他带到一个小乡村农场。安静的田野。温暖的马厩。他们做了一件多年来没人做过的事——让他休息。好吃的食物。新鲜的水。没有鞭子。没有紧缰绳。没有超重的车。只有安宁。慢慢地，慢慢地，黑骏马开始恢复生机。",
+            "es": "Lo llevan a una pequeña granja en el campo. Campos tranquilos. Un establo cálido. Y hacen algo que nadie ha hecho en años — lo dejan DESCANSAR. Buena comida. Agua fresca. Sin látigo. Sin rienda de porte. Sin carretas sobrecargadas. Solo paz. Lentamente, lentamente, Belleza empieza a volver a la vida."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/black-beauty/art/ch8-s4.webp",
+          "text": {
+            "en": "His coat starts to shine again. His eyes brighten. He can lift his head without pain. The girls at the farm brush him every day and bring him apples. One of them looks at him and says 'Black Beauty — why, that's a lovely name.' And he perks up because he hasn't heard it in so long.",
+            "zh": "他的毛又开始发亮了。眼睛变得明亮了。他能不痛地抬头了。农场的女孩们每天给他刷毛，带苹果给他。其中一个看着他说：'黑骏马——哇，多好听的名字。'他的耳朵竖了起来因为他已经好久没听到这个名字了。",
+            "es": "Su pelo empieza a brillar de nuevo. Sus ojos se iluminan. Puede levantar la cabeza sin dolor. Las chicas de la granja lo cepillan todos los días y le traen manzanas. Una de ellas lo mira y dice 'Belleza Negra — vaya, qué nombre tan bonito.' Y él se anima porque no lo ha escuchado en tanto tiempo."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/black-beauty/art/ch8-s5.webp",
+          "text": {
+            "en": "Then one day, a new groom comes to the farm. He starts brushing Beauty and stops. He looks at a small white star on Beauty's forehead. He checks his knees. He whispers 'Black Beauty? Is that you?' It's Joe Green — the boy who worked at Birtwick Park years ago, all grown up now. And he REMEMBERS.",
+            "zh": "然后有一天，一个新马夫来到农场。他开始给黑骏马刷毛然后停下了。他看着黑骏马额头上的小白星。他检查了他的膝盖。他低声说：'黑骏马？是你吗？'是乔·格林——多年前在伯特维克庄园工作的那个男孩，现在长大了。他记得。",
+            "es": "Entonces un día, un nuevo mozo llega a la granja. Empieza a cepillar a Belleza y se detiene. Mira una pequeña estrella blanca en la frente de Belleza. Le revisa las rodillas. Susurra 'Belleza Negra? ¿Eres tú?' Es Joe Green — el chico que trabajaba en el Parque Birtwick hace años, ya crecido. Y lo RECUERDA."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/black-beauty/art/ch8-s6.webp",
+          "text": {
+            "en": "Joe promises: 'You'll never be sold again. I'll take care of you for the rest of your days.' And Beauty says — the horse literally says — 'I have nothing to fear, and my story ends here.' After a life of being passed from hand to hand, he finally has a forever home.",
+            "zh": "乔承诺：'你再也不会被卖了。余生我来照顾你。'黑骏马说——这匹马真的说了——'我没有什么好怕的了，我的故事到这里结束。'在一生被转手来转手去之后，他终于有了一个永远的家。",
+            "es": "Joe promete: 'Nunca más serás vendido. Yo te cuidaré por el resto de tus días.' Y Belleza dice — el caballo literalmente dice — 'No tengo nada que temer, y mi historia termina aquí.' Después de una vida siendo pasado de mano en mano, finalmente tiene un hogar para siempre."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/black-beauty/art/ch8-s7.webp",
+          "text": {
+            "en": "Here's what gets me about this ending. Anna Sewell was dying when she wrote it. She knew she was dying. She published Black Beauty and died five months later. This was her only book. Her one shot to change the world. And she did — it became one of the best-selling novels of all time and transformed how England treated horses. One woman. One book. One horse's voice. Sometimes that's enough.",
+            "zh": "这个结尾让我最受触动的是什么。安娜·西维尔写这本书的时候正在走向死亡。她知道自己快死了。她出版了《黑骏马》，五个月后就去世了。这是她唯一的一本书。她改变世界的唯一机会。而她做到了——它成为了有史以来最畅销的小说之一，彻底改变了英国对待马的方式。一个女人。一本书。一匹马的声音。有时候这就够了。",
+            "es": "Esto es lo que me llega de este final. Anna Sewell estaba muriendo cuando lo escribió. Sabía que se estaba muriendo. Publicó Belleza Negra y murió cinco meses después. Este fue su único libro. Su única oportunidad de cambiar el mundo. Y lo hizo — se convirtió en una de las novelas más vendidas de todos los tiempos y transformó cómo Inglaterra trataba a los caballos. Una mujer. Un libro. La voz de un caballo. A veces eso es suficiente."
+          }
+        }
+      ]
+    }
+  ]
+}

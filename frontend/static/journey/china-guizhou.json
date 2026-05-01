@@ -1,0 +1,386 @@
+{
+  "slug": "china-guizhou",
+  "title": {
+    "en": "Fog and Terraces"
+  },
+  "subtitle": {
+    "en": "A journey through Guizhou and Shanghai"
+  },
+  "coverImage": "/journey/china-guizhou-cover.webp",
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "image": "/journey/china-guizhou-1.jpg",
+      "caption": {
+        "en": "Shanghai didn't care that I was leaving"
+      },
+      "story": {
+        "en": "The Bund at night. Colonial facades lit up like a stage set, the Pearl Tower across the water doing its light show for no one in particular. Crowds move past me in both directions.\n\nTomorrow I head west. Into the mountains. Into whatever comes next."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "The city fades behind the glass."
+      },
+      "cutouts": {
+        "character": "cj1-haku-city.webp"
+      }
+    },
+    {
+      "id": 2,
+      "image": "/journey/china-guizhou-2.jpg",
+      "caption": {
+        "en": "Somewhere between the milk tea and the sunset"
+      },
+      "story": {
+        "en": "Last city moments. A bubble tea, a sunset over high-rises, a group photo I wasn't planning on. The golden light hits the buildings and for a second the whole city looks like it's on fire.\n\nI find the rhythm — move slow while everything moves fast."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "The rivers get smaller from here."
+      },
+      "cutouts": {
+        "character": "cj2-calcifer-sunset.webp"
+      }
+    },
+    {
+      "id": 3,
+      "image": "/journey/china-guizhou-3.jpg",
+      "caption": {
+        "en": "Every city has a river it forgot about"
+      },
+      "story": {
+        "en": "River towns. Red banners over pedestrian streets. A sign I can't quite read. The lobby of a hotel I'll forget by next week. People walking through corridors with purpose.\n\nI'm in transit. That space between leaving and arriving where you belong to no city at all."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "The rain finds me first."
+      },
+      "cutouts": {
+        "character": "cj3-mahito-transit.webp"
+      }
+    },
+    {
+      "id": 4,
+      "image": "/journey/china-guizhou-4.jpg",
+      "caption": {
+        "en": "The rain emptied the streets for me"
+      },
+      "story": {
+        "en": "Cobblestones shine after the rain. I have the whole old town to myself — stone walls, traditional gates, wet leaves. I duck into a restaurant and point at a picture on the menu.\n\nThe dish arrives. I can't name it. I eat every bite."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "Night falls on the river."
+      },
+      "cutouts": {
+        "character": "cj4-totoro-rain.webp"
+      }
+    },
+    {
+      "id": 5,
+      "image": "/journey/china-guizhou-5.jpg",
+      "caption": {
+        "en": "The river held the lights like a promise"
+      },
+      "story": {
+        "en": "Golden reflections on dark water. Lantern-lit alleyways pulling me deeper. Street food skewers hissing on a grill. I eat standing up, alone, watching the river hold the town's lights.\n\nThis is the part of travel no one photographs well. The part that tastes like smoke and chili oil."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "The night market has its own gravity."
+      },
+      "cutouts": {
+        "character": "cj5-calcifer-lantern.webp"
+      }
+    },
+    {
+      "id": 6,
+      "image": "/journey/china-guizhou-6.jpg",
+      "caption": {
+        "en": "Everyone was writing wishes on the wall"
+      },
+      "story": {
+        "en": "The night market along the canal. Lanterns in every color. Families posing for photos. A wall of wooden slats covered in handwritten wishes — health, love, success, a better year.\n\nI stood in front of it for a long time. I didn't know what to write. Maybe that was the wish."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "The landscape changes by morning."
+      },
+      "cutouts": {
+        "character": "cj6-noface-market.webp"
+      }
+    },
+    {
+      "id": 7,
+      "image": "/journey/china-guizhou-7.jpg",
+      "caption": {
+        "en": "Mountains that don't belong to postcards"
+      },
+      "story": {
+        "en": "The karst peaks rise straight from jade-green water. A stone bridge. A waterfall I hear before I see. Towns built into cliffs like they dared the mountain to notice.\n\nThis is the China they don't put in the travel brochures. It doesn't fit in a brochure."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "The cliffs get closer."
+      },
+      "cutouts": {
+        "character": "cj7-ashitaka-mountain.webp"
+      }
+    },
+    {
+      "id": 8,
+      "image": "/journey/china-guizhou-8.jpg",
+      "caption": {
+        "en": "They hung lanterns across the gorge like it was theirs"
+      },
+      "story": {
+        "en": "Red lanterns strung over the river between cliff faces. A waterfall pouring down sheer rock. Someone in yellow traditional dress poses for a photo at the base.\n\nThe mountain doesn't care. It was here before the lanterns, before the bridge, before the language. It'll be here after."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "The fog takes the peaks."
+      },
+      "cutouts": {
+        "character": "cj8-heron-cliff.webp"
+      }
+    },
+    {
+      "id": 9,
+      "image": "/journey/china-guizhou-9.jpg",
+      "caption": {
+        "en": "The fog took the mountains so I kept walking"
+      },
+      "story": {
+        "en": "A trail into cloud. The karst peaks vanish one by one — swallowed whole. The stone path is wet and I'm the only one on it. A temple appears through the mist and disappears again.\n\nThe world shrinks to what's ten feet ahead. There's freedom in that."
+      },
+      "sentiment": "melancholy",
+      "bridge": {
+        "en": "Above the clouds, a clearing."
+      },
+      "cutouts": {
+        "character": "cj9-kodama-fog.webp"
+      }
+    },
+    {
+      "id": 10,
+      "image": "/journey/china-guizhou-10.jpg",
+      "caption": {
+        "en": "No signal, no schedule, just sky"
+      },
+      "story": {
+        "en": "I pitched the tent where the valley opened up. A pink scooter parked by the path. Tiny clay figurines someone left on a wall. The mountains rolling out in every direction under a sky that goes on forever.\n\nI sat in a camp chair and did nothing. It was the best hour of the trip."
+      },
+      "sentiment": "peaceful",
+      "bridge": {
+        "en": "Morning comes with terraces."
+      },
+      "cutouts": {
+        "character": "cj10-nausicaa-camp.webp"
+      }
+    },
+    {
+      "id": 11,
+      "image": "/journey/china-guizhou-11.jpg",
+      "caption": {
+        "en": "I sat on that balcony until the coffee went cold"
+      },
+      "story": {
+        "en": "Sun through the terrace umbrella. Rice paddies in every shade of green cascading down the mountainside. The Eresma — no, this is a different river, a different country, but the feeling is the same.\n\nI watched the light change for an hour. Missed nothing. Gained everything."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "The window frames it perfectly."
+      },
+      "cutouts": {
+        "character": "cj11-ponyo-terrace.webp"
+      }
+    },
+    {
+      "id": 12,
+      "image": "/journey/china-guizhou-12.jpg",
+      "caption": {
+        "en": "This is why I came"
+      },
+      "story": {
+        "en": "Through the wooden window frame — rice terraces glowing green under white clouds, dark timber rooftops cascading below. A tea house sign hangs nearby.\n\nI ordered tea and sat by the window. Some views don't need commentary. You just sit and let them change you."
+      },
+      "sentiment": "joyful",
+      "bridge": {
+        "en": "A thousand homes climb the hill."
+      },
+      "cutouts": {
+        "character": "cj12-howl-window.webp"
+      }
+    },
+    {
+      "id": 13,
+      "image": "/journey/china-guizhou-13.jpg",
+      "caption": {
+        "en": "A thousand homes climbing toward the clouds"
+      },
+      "story": {
+        "en": "The Miao village spreads up the hillside — wooden stilted houses stacked like a shelf of dark books. A tree-lined path. A bridge over the gorge. Scooters puttering through narrow lanes.\n\nA thousand years of building into the mountain. And it still works."
+      },
+      "sentiment": "peaceful",
+      "bridge": {
+        "en": "From higher up, the river tells the whole story."
+      },
+      "cutouts": {
+        "character": "cj13-catbus-village.webp"
+      }
+    },
+    {
+      "id": 14,
+      "image": "/journey/china-guizhou-14.jpg",
+      "caption": {
+        "en": "The river knew exactly where it was going"
+      },
+      "story": {
+        "en": "From the high point, the river winds through the valley like a sentence that never ends. Terraces step down in every direction. A balcony with two chairs. One is empty.\n\nI sat in the other one and envied the river. It never wonders where it's headed."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "The light turns everything gold."
+      },
+      "cutouts": {
+        "character": "cj14-haku-river.webp"
+      }
+    },
+    {
+      "id": 15,
+      "image": "/journey/china-guizhou-15.jpg",
+      "caption": {
+        "en": "For a moment I forgot I was a visitor"
+      },
+      "story": {
+        "en": "Golden hour over the wind-and-rain bridge. Layered mountain silhouettes going from dark to pale. A woman at a market stall wrapping something in leaves.\n\nThe light turned everything gold. For a moment — just a moment — this place felt like somewhere I'd been before."
+      },
+      "sentiment": "peaceful",
+      "bridge": {
+        "en": "The temple breathes across the water."
+      },
+      "cutouts": {
+        "character": "cj15-ashitaka-bridge.webp"
+      }
+    },
+    {
+      "id": 16,
+      "image": "/journey/china-guizhou-16.jpg",
+      "caption": {
+        "en": "She held the umbrella like she was part of the painting"
+      },
+      "story": {
+        "en": "A temple reflected in green water. Hydrangeas in purple. Someone with a red umbrella standing at the lake's edge like a figure in a silk scroll. A sleeping cat on a bench.\n\nBeauty that aches a little. The kind you can't bring home."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "The village teaches with its hands."
+      },
+      "cutouts": {
+        "character": "cj16-ponyo-umbrella.webp"
+      }
+    },
+    {
+      "id": 17,
+      "image": "/journey/china-guizhou-17.jpg",
+      "caption": {
+        "en": "The cloth remembers the hands that made it"
+      },
+      "story": {
+        "en": "Indigo batik hanging in a wooden workshop, patterns made by pressing hot wax and dipping in dye. A corridor in a traditional house, light falling in slats. Lanterns. Rice paddies beyond the railing.\n\nSomeone made this cloth by hand. Someone's grandmother, probably. The pattern is a kind of language."
+      },
+      "sentiment": "warm",
+      "bridge": {
+        "en": "The dog in the doorway has the right idea."
+      },
+      "cutouts": {
+        "character": "cj17-soot-sprites.webp"
+      }
+    },
+    {
+      "id": 18,
+      "image": "/journey/china-guizhou-18.jpg",
+      "caption": {
+        "en": "The dog slept like it had all the time in the world"
+      },
+      "story": {
+        "en": "A white dog curled up in a guesthouse doorway. Flowers growing from old stone. A glass skywalk I was too tired to walk across. A page of Chinese characters I couldn't read but liked looking at.\n\nThe small things. The things you notice when you stop trying to see everything."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "The mist returns with morning."
+      },
+      "cutouts": {
+        "character": "cj18-totoro-sleep.webp"
+      }
+    },
+    {
+      "id": 19,
+      "image": "/journey/china-guizhou-19.jpg",
+      "caption": {
+        "en": "The village floated in the mist like a memory"
+      },
+      "story": {
+        "en": "Fog over rice paddies. Dark wooden houses reflected in the water. The village looks the same as it did centuries ago — or so I tell myself, standing at the edge.\n\nTime is different here. It pools. It doesn't rush."
+      },
+      "sentiment": "serene",
+      "bridge": {
+        "en": "Night brings a thousand lights."
+      },
+      "cutouts": {
+        "character": "cj19-mahito-mist.webp"
+      }
+    },
+    {
+      "id": 20,
+      "image": "/journey/china-guizhou-20.jpg",
+      "caption": {
+        "en": "A thousand lights and none of them mine"
+      },
+      "story": {
+        "en": "The hillside village at night from the balcony. Every house lit, every window a small life. I eat dinner by the window — just me and a cat who showed up uninvited.\n\nA thousand families. A thousand evenings. I sit above them all, a stranger who feels strangely at home."
+      },
+      "sentiment": "dramatic",
+      "bridge": {
+        "en": "Morning brings the quietest thing."
+      },
+      "cutouts": {
+        "character": "cj20-calcifer-night.webp"
+      }
+    },
+    {
+      "id": 21,
+      "image": "/journey/china-guizhou-21.jpg",
+      "caption": {
+        "en": "The egret stood alone in the field. I understood."
+      },
+      "story": {
+        "en": "Fog over the paddies. A single white egret standing in the water, perfectly still. A lone tree. A river winding out of sight. The guesthouse sign creaking behind me.\n\nI watched the bird for ten minutes. It never moved. Neither did I. We had an understanding."
+      },
+      "sentiment": "peaceful",
+      "bridge": {
+        "en": "The path leads back down."
+      },
+      "cutouts": {
+        "character": "cj21-kodama-paddy.webp"
+      }
+    },
+    {
+      "id": 22,
+      "image": "/journey/china-guizhou-22.jpg",
+      "caption": {
+        "en": "The town waited below like a question"
+      },
+      "story": {
+        "en": "Walking down through corn and clouds. The village below is half-hidden in fog. Stone steps. Narrow passages between buildings. A figure on a distant path — me, from tomorrow, already leaving.\n\nThe mountains don't say goodbye. They just disappear behind you, one ridge at a time."
+      },
+      "sentiment": "melancholy",
+      "cutouts": {
+        "character": "cj22-heron-farewell.webp"
+      }
+    }
+  ]
+}

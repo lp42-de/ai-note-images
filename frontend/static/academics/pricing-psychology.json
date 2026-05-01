@@ -1,0 +1,245 @@
+{
+  "slug": "pricing-psychology",
+  "title": {
+    "en": "Why Brands Charge That Much"
+  },
+  "languages": ["en"],
+  "slides": [
+    {
+      "id": 1,
+      "type": "title",
+      "heading": {
+        "en": "Why Brands Charge That Much"
+      },
+      "subheading": {
+        "en": "A $5 white t-shirt and a $450 white t-shirt are made in the same factory. Here's the math of why you'll pay 90x more for one of them."
+      },
+      "bridge": {
+        "en": "Start with a number that shouldn't work..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#faf9ff'/><g transform='translate(170,105)'><g transform='translate(-70,-10)'><rect x='-30' y='-40' width='60' height='70' rx='6' fill='#e5e7eb' stroke='#d1d5db' stroke-width='1.5'/><text x='0' y='-8' fill='#6b7280' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$5</text><rect x='-18' y='5' width='36' height='12' rx='3' fill='#d1d5db'/></g><text x='0' y='-5' fill='#6b7280' font-size='16' text-anchor='middle' font-family='sans-serif'>=</text><g transform='translate(70,-10)'><rect x='-30' y='-40' width='60' height='70' rx='6' fill='#7c3aed' opacity='0.12' stroke='#7c3aed' stroke-width='2'/><text x='0' y='-8' fill='#7c3aed' font-size='14' text-anchor='middle' font-family='sans-serif' font-weight='700'>$450</text><rect x='-18' y='5' width='36' height='12' rx='3' fill='#7c3aed' opacity='0.2'/></g><text x='0' y='50' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>same factory. same cotton. 90x the price.</text></g><g fill='#7c3aed' opacity='0.15'><circle cx='50' cy='40' r='3'/><circle cx='290' cy='50' r='4'/></g><g fill='#ec4899' opacity='0.12'><circle cx='55' cy='190' r='4'/><circle cx='285' cy='185' r='3'/></g></svg>"
+      }
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "heading": {
+        "en": "The $9.99 Trick"
+      },
+      "quote": {
+        "en": "Your brain reads $9.99 as 'nine dollars and change.' It reads $10.00 as 'ten dollars.' That one penny is worth millions."
+      },
+      "attribution": {
+        "en": "Charm pricing, retail psychology"
+      },
+      "body": {
+        "en": "Why does almost everything end in .99? Because your brain reads numbers left to right and anchors to the first digit. $9.99 feels like $9. $10.00 feels like $10. The difference is one cent, but the perceived difference is a full dollar.\n\nThis is called charm pricing, and it's been tested exhaustively. In one study, a women's clothing item was priced at $34, $39, and $44. The $39 version outsold both others -- even the cheaper $34 option. The brain processes .99 as a deal signal, regardless of the actual price.\n\nEvery grocery store, every app, every subscription service uses this. $4.99/month. $199 headphones. $29,999 car. The penny they leave off is the most profitable penny in retail. Next time you see a .99, ask yourself: what am I actually comparing this to?"
+      },
+      "bridge": {
+        "en": "But the .99 trick is just the warmup..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>CHARM PRICING</text><g transform='translate(170,80)'><g transform='translate(-80,0)'><rect x='-50' y='-30' width='100' height='50' rx='8' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='0' y='0' fill='#7c3aed' font-size='24' text-anchor='middle' font-family='sans-serif' font-weight='700'>$9<tspan font-size='14'>.99</tspan></text><text x='0' y='16' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>brain reads: ~$9</text></g><g transform='translate(80,0)'><rect x='-50' y='-30' width='100' height='50' rx='8' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1.5'/><text x='0' y='0' fill='#ec4899' font-size='24' text-anchor='middle' font-family='sans-serif' font-weight='700'>$10<tspan font-size='14'>.00</tspan></text><text x='0' y='16' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>brain reads: $10</text></g></g><g transform='translate(40,135)'><rect width='260' height='25' rx='5' fill='#7c3aed' opacity='0.05'/><text x='130' y='16' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Real difference: $0.01. Perceived difference: $1.00</text></g><g transform='translate(40,170)'><text x='0' y='10' fill='#6b7280' font-size='8' font-family='sans-serif' font-weight='600'>$39 outsold $34 for the same item.</text><text x='0' y='25' fill='#ec4899' font-size='8' font-family='sans-serif'>The .99 IS the deal signal.</text></g></svg>"
+      }
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "heading": {
+        "en": "The Anchor Drop"
+      },
+      "quote": {
+        "en": "The first number you see becomes the ruler you measure everything else against."
+      },
+      "attribution": {
+        "en": "Anchoring effect, Tversky & Kahneman"
+      },
+      "body": {
+        "en": "Walk into any Apple Store. The first thing you see isn't the cheapest product. It's the $3,499 MacBook Pro or the $1,599 iPhone Ultra Max. That's not an accident -- it's called anchoring.\n\nOnce your brain processes a high number, every smaller number that follows feels reasonable by comparison. A $199 pair of AirPods feels cheap after you've been looking at a $3,499 laptop. But would $199 for earbuds feel cheap if you saw it first?\n\nRestaurants do this too. That $85 steak on the menu isn't there because they expect you to order it. It's there so the $38 salmon feels like a bargain. Real estate agents show you an overpriced house first so the second house feels like a steal.\n\nThe anchor isn't the product. The anchor is the price that resets your expectations."
+      },
+      "bridge": {
+        "en": "Now add urgency to the anchor..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE ANCHORING EFFECT</text><g transform='translate(40,50)'><g><rect width='120' height='65' rx='8' fill='#7c3aed' opacity='0.1' stroke='#7c3aed' stroke-width='1.5'/><text x='60' y='22' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>ANCHOR</text><text x='60' y='42' fill='#7c3aed' font-size='18' text-anchor='middle' font-family='sans-serif' font-weight='700'>$3,499</text><text x='60' y='56' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>MacBook Pro</text></g><g transform='translate(140,10)'><rect width='120' height='55' rx='8' fill='#ec4899' opacity='0.08' stroke='#ec4899' stroke-width='1'/><text x='60' y='18' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif'>feels cheap now</text><text x='60' y='38' fill='#ec4899' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$199</text><text x='60' y='50' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>AirPods</text></g></g><g transform='translate(40,135)'><text x='0' y='10' fill='#6b7280' font-size='8' font-family='sans-serif' font-weight='600'>The menu trick:</text><g transform='translate(0,18)'><rect width='125' height='25' rx='5' fill='#7c3aed' opacity='0.06'/><text x='8' y='16' fill='#7c3aed' font-size='8' font-family='sans-serif'>$85 steak (anchor)</text></g><g transform='translate(135,18)'><rect width='125' height='25' rx='5' fill='#ec4899' opacity='0.06'/><text x='8' y='16' fill='#ec4899' font-size='8' font-family='sans-serif'>$38 salmon (feels cheap)</text></g></g><text x='170' y='205' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>The anchor resets your expectations.</text></svg>"
+      }
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "heading": {
+        "en": "The Scarcity Lie"
+      },
+      "quote": {
+        "en": "'Only 3 left in stock!' They said that yesterday. And the day before. And last month."
+      },
+      "attribution": {
+        "en": "Artificial scarcity tactics"
+      },
+      "body": {
+        "en": "You're browsing online and see: \"Only 3 left in stock!\" or \"12 people are looking at this right now!\" or \"Sale ends in 2:14:33.\" Your heart rate bumps. You feel the urge to buy NOW before it's gone.\n\nThat's artificial scarcity, and most of it is fake. Those countdown timers reset when they hit zero. The \"only 3 left\" restocks overnight. The \"limited edition\" drops restocked three times. Brands manufacture urgency because urgency bypasses the thinking part of your brain and activates the fear-of-missing-out part.\n\nBooking.com is famous for this: \"Only 1 room left at this price!\" They've been fined by regulators in multiple countries for misleading urgency claims. But the tactic works so well that everyone copies it.\n\nReal scarcity exists -- concert tickets and limited sneaker drops do sell out. But when a website needs you to panic, ask: would this product still be here tomorrow?"
+      },
+      "bridge": {
+        "en": "Now for the sneakiest trick of all..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>MANUFACTURED URGENCY</text><g transform='translate(30,48)'><g><rect width='280' height='35' rx='6' fill='#ef4444' opacity='0.08' stroke='#ef4444' stroke-width='1.5'/><text x='15' y='15' fill='#ef4444' font-size='9' font-family='sans-serif' font-weight='700'>Only 3 left in stock!</text><text x='15' y='28' fill='#6b7280' font-size='7' font-family='sans-serif'>restocks overnight, every night</text></g><g transform='translate(0,42)'><rect width='280' height='35' rx='6' fill='#ef4444' opacity='0.06' stroke='#ef4444' stroke-width='1'/><text x='15' y='15' fill='#ef4444' font-size='9' font-family='sans-serif' font-weight='700'>Sale ends in 2:14:33</text><text x='15' y='28' fill='#6b7280' font-size='7' font-family='sans-serif'>timer resets when it hits zero</text></g><g transform='translate(0,84)'><rect width='280' height='35' rx='6' fill='#ef4444' opacity='0.04' stroke='#ef4444' stroke-width='1'/><text x='15' y='15' fill='#ef4444' font-size='9' font-family='sans-serif' font-weight='700'>12 people looking at this now!</text><text x='15' y='28' fill='#6b7280' font-size='7' font-family='sans-serif'>often inflated or fabricated</text></g></g><g transform='translate(30,180)'><rect width='280' height='28' rx='6' fill='#7c3aed' opacity='0.06'/><text x='140' y='18' fill='#7c3aed' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>Real test: would this product still be here tomorrow?</text></g></svg>"
+      }
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "heading": {
+        "en": "The Decoy Effect"
+      },
+      "quote": {
+        "en": "The medium popcorn at the movies exists for one reason: to make the large look like a steal."
+      },
+      "attribution": {
+        "en": "Asymmetric dominance, behavioral economics"
+      },
+      "body": {
+        "en": "Imagine a movie theater offers two popcorn sizes: Small for $3, Large for $7. Most people pick Small -- the Large seems overpriced.\n\nNow add a third option: Small $3, Medium $6.50, Large $7. Suddenly the Large outsells everything. The Medium is the decoy -- it's intentionally bad value. It exists only to make the Large look like an incredible deal by comparison.\n\nThis is called the decoy effect (or asymmetric dominance), and it's everywhere:\n\nSubscription plans: Basic $5/mo, Pro $12/mo, Premium $14/mo. The Pro is the decoy -- it makes Premium look like \"only $2 more for so much more.\"\n\nThe Economist famously offered: digital-only $59, print-only $125, print + digital $125. Nobody chose print-only. But removing it changed people's choices -- without the decoy, fewer people bought the expensive bundle."
+      },
+      "bridge": {
+        "en": "Now let's talk about the ads you don't even know are ads..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE DECOY EFFECT</text><g transform='translate(30,50)'><g><rect width='85' height='80' rx='8' fill='#7c3aed' opacity='0.08' stroke='#7c3aed' stroke-width='1.5'/><text x='42' y='22' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>SMALL</text><text x='42' y='42' fill='#7c3aed' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$3</text><text x='42' y='58' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>reasonable</text><text x='42' y='72' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>choice</text></g><g transform='translate(95,0)'><rect width='85' height='80' rx='8' fill='#ec4899' opacity='0.06' stroke='#ec4899' stroke-width='1' stroke-dasharray='4,3'/><text x='42' y='22' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>MEDIUM</text><text x='42' y='42' fill='#ec4899' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$6.50</text><text x='42' y='58' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>THE DECOY</text><text x='42' y='72' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>bad value</text></g><g transform='translate(190,0)'><rect width='85' height='80' rx='8' fill='#7c3aed' opacity='0.12' stroke='#7c3aed' stroke-width='2'/><text x='42' y='22' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>LARGE</text><text x='42' y='42' fill='#7c3aed' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>$7</text><text x='42' y='58' fill='#7c3aed' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>WINNER</text><text x='42' y='72' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>feels like a steal</text></g></g><g transform='translate(30,150)'><rect width='280' height='50' rx='8' fill='#7c3aed' opacity='0.05'/><text x='140' y='16' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif'>Without the medium: most people buy small.</text><text x='140' y='30' fill='#ec4899' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>With the medium: most people buy large.</text><text x='140' y='44' fill='#6b7280' font-size='7' text-anchor='middle' font-family='sans-serif'>The decoy exists only to change your choice.</text></g></svg>"
+      }
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "heading": {
+        "en": "The Influencer Illusion"
+      },
+      "quote": {
+        "en": "When your favorite creator says 'I love this product,' what they mean is 'I was paid to say I love this product.'"
+      },
+      "attribution": {
+        "en": "FTC influencer marketing guidelines"
+      },
+      "body": {
+        "en": "Influencer marketing is a $21 billion industry. And the entire business model relies on one illusion: that a sponsored recommendation feels like a friend's recommendation.\n\nBrands pay influencers specifically because ads that look like personal endorsements bypass your skepticism filter. A TV commercial screams \"I'm trying to sell you something.\" An influencer casually holding a product in their morning routine video feels organic. That's the point.\n\nThe FTC requires influencers to disclose paid partnerships, but the disclosure is often buried -- a tiny #ad hashtag at the end of a 500-word caption, or a \"paid partnership\" label you've trained yourself to ignore.\n\nHere's the test: would this person use this product if they weren't being paid? Sometimes yes. Often no. The ones who are honest about it earn your trust. The ones who hide it are selling you a fiction."
+      },
+      "bridge": {
+        "en": "Let's do the actual math on what you're paying for..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE HIDDEN AD</text><g transform='translate(170,90)'><g transform='translate(-80,0)'><rect x='-50' y='-35' width='100' height='60' rx='8' fill='#e5e7eb' stroke='#d1d5db' stroke-width='1.5'/><text x='0' y='-10' fill='#6b7280' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>TV COMMERCIAL</text><text x='0' y='8' fill='#6b7280' font-size='8' text-anchor='middle' font-family='sans-serif'>clearly an ad</text><text x='0' y='20' fill='#9ca3af' font-size='7' text-anchor='middle' font-family='sans-serif'>skepticism: ON</text></g><g transform='translate(80,0)'><rect x='-50' y='-35' width='100' height='60' rx='8' fill='#ec4899' opacity='0.12' stroke='#ec4899' stroke-width='2'/><text x='0' y='-10' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>INFLUENCER</text><text x='0' y='8' fill='#ec4899' font-size='8' text-anchor='middle' font-family='sans-serif'>feels like a friend</text><text x='0' y='20' fill='#ef4444' font-size='7' text-anchor='middle' font-family='sans-serif' font-weight='600'>skepticism: OFF</text></g></g><g transform='translate(40,145)'><rect width='260' height='22' rx='5' fill='#7c3aed' opacity='0.05'/><text x='130' y='15' fill='#374151' font-size='9' text-anchor='middle' font-family='sans-serif'>Industry size: $21 billion/year</text></g><g transform='translate(40,175)'><rect width='260' height='30' rx='6' fill='#ec4899' opacity='0.06'/><text x='130' y='12' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>The test: would they use it if they weren't paid?</text><text x='130' y='24' fill='#ec4899' font-size='8' text-anchor='middle' font-family='sans-serif'>Sometimes yes. Often no.</text></g></svg>"
+      }
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "heading": {
+        "en": "The Brand Tax"
+      },
+      "quote": {
+        "en": "You're not paying for the product. You're paying for the logo, the story, and what owning it says about you."
+      },
+      "attribution": {
+        "en": "Brand premium economics"
+      },
+      "body": {
+        "en": "Let's break down what you're actually buying:\n\nA Stanley cup costs about $45. The stainless steel, insulation, and manufacturing cost roughly $5-8. The rest is marketing, retail markup, and brand premium. A nearly identical insulated tumbler from a no-name brand costs $12.\n\nLululemon leggings: $98. Manufacturing cost: about $8-12. Similar quality from Target's All in Motion line: $30.\n\nThe brand tax isn't always irrational -- some premium brands genuinely have better quality, better customer service, or longer durability. But often you're paying for the feeling the brand gives you, not the product itself. The question isn't \"is this product good?\" It's \"is this product $70 better than the alternative?\" Usually, no. Sometimes, for you specifically, yes. The key is knowing you're making that choice consciously."
+      },
+      "bridge": {
+        "en": "And then there's the psychology of the 'deal'..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE BRAND TAX</text><g transform='translate(30,48)'><g><text x='0' y='0' fill='#6b7280' font-size='8' font-family='sans-serif' font-weight='600'>Stanley Cup</text><rect x='0' y='6' width='280' height='20' rx='4' fill='#e5e7eb'/><rect x='0' y='6' width='40' height='20' rx='4' fill='#7c3aed' opacity='0.6'/><rect x='40' y='6' width='240' height='20' rx='4' fill='#ec4899' opacity='0.3'/><text x='20' y='20' fill='white' font-size='7' text-anchor='middle' font-family='sans-serif'>$5-8</text><text x='160' y='20' fill='#ec4899' font-size='7' text-anchor='middle' font-family='sans-serif'>brand tax: $37-40</text><text x='275' y='20' fill='#374151' font-size='7' text-anchor='end' font-family='sans-serif'>$45</text></g><g transform='translate(0,40)'><text x='0' y='0' fill='#6b7280' font-size='8' font-family='sans-serif' font-weight='600'>Lululemon Leggings</text><rect x='0' y='6' width='280' height='20' rx='4' fill='#e5e7eb'/><rect x='0' y='6' width='35' height='20' rx='4' fill='#7c3aed' opacity='0.6'/><rect x='35' y='6' width='245' height='20' rx='4' fill='#ec4899' opacity='0.3'/><text x='17' y='20' fill='white' font-size='7' text-anchor='middle' font-family='sans-serif'>$8-12</text><text x='157' y='20' fill='#ec4899' font-size='7' text-anchor='middle' font-family='sans-serif'>brand tax: $86-90</text><text x='275' y='20' fill='#374151' font-size='7' text-anchor='end' font-family='sans-serif'>$98</text></g></g><g transform='translate(30,150)'><rect x='0' y='0' width='18' height='10' rx='2' fill='#7c3aed' opacity='0.6'/><text x='22' y='9' fill='#6b7280' font-size='7' font-family='sans-serif'>manufacturing cost</text><rect x='130' y='0' width='18' height='10' rx='2' fill='#ec4899' opacity='0.3'/><text x='152' y='9' fill='#6b7280' font-size='7' font-family='sans-serif'>brand + marketing + retail</text></g><g transform='translate(30,175)'><rect width='280' height='30' rx='6' fill='#7c3aed' opacity='0.05'/><text x='140' y='12' fill='#374151' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>The question isn&apos;t &quot;is this good?&quot;</text><text x='140' y='24' fill='#ec4899' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>It&apos;s &quot;is this $70 better than the alternative?&quot;</text></g></svg>"
+      }
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "heading": {
+        "en": "The 'Deal' That Isn't"
+      },
+      "quote": {
+        "en": "A shirt that's 'originally $120, now $40' was never worth $120. The $120 was invented so $40 would feel like a steal."
+      },
+      "attribution": {
+        "en": "Reference pricing psychology"
+      },
+      "body": {
+        "en": "Stores create fake \"original\" prices just so the \"sale\" price feels like a deal. This is called reference pricing, and it's shockingly common.\n\nJ.Crew was sued for pricing items at inflated \"original\" prices that no one ever actually paid, then permanently \"marking them down.\" Kohl's was fined for the same thing. The \"original price\" was a fiction designed to make the real price feel like a bargain.\n\nBlack Friday works the same way. Studies show that many \"doorbuster\" deals are the same price as the product's average price over the prior three months. The \"70% OFF\" sign is doing the selling, not the actual price.\n\nHere's the defense: before buying anything on \"sale,\" check the price history. Tools like CamelCamelCamel (for Amazon) or Honey show you what the item actually sold for over time. If the \"original\" price was never real, the deal isn't real either."
+      },
+      "bridge": {
+        "en": "So how do you fight back against all of this?"
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='28' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>THE FAKE ORIGINAL PRICE</text><g transform='translate(170,85)'><rect x='-120' y='-35' width='240' height='60' rx='10' fill='#ec4899' opacity='0.06' stroke='#ec4899' stroke-width='1.5'/><text x='-50' y='-8' fill='#9ca3af' font-size='14' text-anchor='middle' font-family='sans-serif' text-decoration='line-through'>$120</text><text x='30' y='-8' fill='#ec4899' font-size='18' text-anchor='middle' font-family='sans-serif' font-weight='700'>$40</text><text x='-10' y='12' fill='#ef4444' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>\"67% OFF!\"</text></g><g transform='translate(40,125)'><rect width='260' height='22' rx='5' fill='#ef4444' opacity='0.06'/><text x='130' y='15' fill='#ef4444' font-size='8' text-anchor='middle' font-family='sans-serif' font-weight='600'>The $120 was invented. Nobody ever paid it.</text></g><g transform='translate(40,160)'><text x='0' y='10' fill='#6b7280' font-size='8' font-family='sans-serif' font-weight='600'>Your defense:</text><text x='0' y='25' fill='#374151' font-size='8' font-family='sans-serif'>Check price history (CamelCamelCamel, Honey)</text><text x='0' y='40' fill='#ec4899' font-size='8' font-family='sans-serif'>If the &quot;original&quot; was never real, the deal isn&apos;t either.</text></g></svg>"
+      }
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "heading": {
+        "en": "The Smart Shopping Framework"
+      },
+      "quote": {
+        "en": "You don't need to stop buying things. You just need to know when the price is talking to your brain instead of your wallet."
+      },
+      "attribution": {
+        "en": "Consumer defense"
+      },
+      "body": {
+        "en": "Now that you see the tricks, here's a framework for every purchase:\n\n1. The 24-hour rule: Want something? Wait a day. If you still want it tomorrow, the desire is real. If you forgot about it, the urgency was manufactured.\n2. Cost per use: A $100 jacket you wear 200 times costs $0.50/wear. A $30 jacket you wear 5 times costs $6/wear. Sometimes the expensive thing IS the smart buy.\n3. The generic test: Can you get 90% of the quality for 30% of the price? For basics (white tees, cleaning supplies, cables), almost always yes.\n4. Check the anchor: What was the FIRST price you saw? That number is manipulating every price that follows.\n5. Unfollow the trigger: If an influencer makes you want to buy things constantly, they're not your friend. They're a storefront."
+      },
+      "cards": [
+        {
+          "title": { "en": "The 24-hour rule" },
+          "body": { "en": "Wait a day. If you still want it, the desire is real. If you forgot, the urgency was fake." }
+        },
+        {
+          "title": { "en": "Cost per use" },
+          "body": { "en": "$100 worn 200x = $0.50/wear. $30 worn 5x = $6/wear. Do the actual math." }
+        },
+        {
+          "title": { "en": "The generic test" },
+          "body": { "en": "Can you get 90% of the quality for 30% of the price? For basics, almost always yes." }
+        },
+        {
+          "title": { "en": "Check the anchor" },
+          "body": { "en": "What was the first price you saw? That number is manipulating everything that follows." }
+        },
+        {
+          "title": { "en": "Unfollow the trigger" },
+          "body": { "en": "If a creator makes you want to buy constantly, they're a storefront, not a friend." }
+        }
+      ],
+      "bridge": {
+        "en": "One last thing to remember..."
+      },
+      "svg": {
+        "en": "<svg width='340' height='220' viewBox='0 0 340 220'><rect width='340' height='220' rx='18' fill='#faf9ff'/><text x='170' y='25' fill='#7c3aed' font-size='11' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR DEFENSE TOOLKIT</text><g transform='translate(30,40)'><g><rect width='135' height='35' rx='6' fill='#7c3aed' opacity='0.08'/><circle cx='15' cy='17' r='9' fill='#7c3aed' opacity='0.2'/><text x='15' y='21' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>1</text><text x='32' y='14' fill='#374151' font-size='8' font-family='sans-serif'>24-hour</text><text x='32' y='26' fill='#374151' font-size='8' font-family='sans-serif'>rule</text></g><g transform='translate(145,0)'><rect width='135' height='35' rx='6' fill='#ec4899' opacity='0.08'/><circle cx='15' cy='17' r='9' fill='#ec4899' opacity='0.2'/><text x='15' y='21' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>2</text><text x='32' y='14' fill='#374151' font-size='8' font-family='sans-serif'>Cost per</text><text x='32' y='26' fill='#374151' font-size='8' font-family='sans-serif'>use</text></g><g transform='translate(0,45)'><rect width='135' height='35' rx='6' fill='#7c3aed' opacity='0.08'/><circle cx='15' cy='17' r='9' fill='#7c3aed' opacity='0.2'/><text x='15' y='21' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>3</text><text x='32' y='14' fill='#374151' font-size='8' font-family='sans-serif'>Generic</text><text x='32' y='26' fill='#374151' font-size='8' font-family='sans-serif'>test</text></g><g transform='translate(145,45)'><rect width='135' height='35' rx='6' fill='#ec4899' opacity='0.08'/><circle cx='15' cy='17' r='9' fill='#ec4899' opacity='0.2'/><text x='15' y='21' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>4</text><text x='32' y='14' fill='#374151' font-size='8' font-family='sans-serif'>Check the</text><text x='32' y='26' fill='#374151' font-size='8' font-family='sans-serif'>anchor</text></g><g transform='translate(72,90)'><rect width='135' height='35' rx='6' fill='#7c3aed' opacity='0.1'/><circle cx='15' cy='17' r='9' fill='#7c3aed' opacity='0.25'/><text x='15' y='21' fill='#7c3aed' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='700'>5</text><text x='32' y='14' fill='#374151' font-size='8' font-family='sans-serif'>Unfollow</text><text x='32' y='26' fill='#374151' font-size='8' font-family='sans-serif'>the trigger</text></g></g><g transform='translate(30,175)'><rect width='280' height='30' rx='6' fill='#ec4899' opacity='0.06'/><text x='140' y='19' fill='#ec4899' font-size='9' text-anchor='middle' font-family='sans-serif' font-weight='600'>Buy what you want. Just know when you're being played.</text></g></svg>"
+      }
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "heading": {
+        "en": "You See the Price Tags Now"
+      },
+      "quote": {
+        "en": "The most expensive thing you can buy is something you purchased because someone else decided you should want it."
+      },
+      "attribution": {
+        "en": "A truth worth remembering"
+      },
+      "body": {
+        "en": "You now see what most shoppers never notice: the invisible architecture behind every price tag.\n\nYou know why things end in .99. You know the anchor drop, the decoy effect, and the scarcity lie. You know that influencer recommendations are ads wearing a friend costume. You know the brand tax and the fake \"original\" price.\n\nThis doesn't mean you should never buy brand-name things or shop at sales. Some premium products are genuinely better. Some sales are genuinely good. The point isn't to be suspicious of everything -- it's to be aware of when a price is designed to bypass your thinking.\n\nThe $450 white t-shirt and the $5 white t-shirt might come from the same factory. But now you know that the $445 difference isn't paying for cotton. It's paying for a story. And whether that story is worth it to you -- that's your call to make, not theirs."
+      },
+      "bridge": {
+        "en": "Your money. Your rules."
+      },
+      "svg": {
+        "en": "<svg width='340' height='230' viewBox='0 0 340 230'><rect width='340' height='230' rx='18' fill='#faf9ff'/><g transform='translate(170,80)'><circle cx='0' cy='0' r='50' fill='#7c3aed' opacity='0.06' stroke='#7c3aed' stroke-width='1.5' stroke-dasharray='6,4'/><text x='0' y='-18' fill='#7c3aed' font-size='8' text-anchor='middle' font-family='sans-serif' opacity='0.5'>anchors</text><text x='0' y='-4' fill='#7c3aed' font-size='8' text-anchor='middle' font-family='sans-serif' opacity='0.5'>decoys</text><text x='0' y='10' fill='#7c3aed' font-size='8' text-anchor='middle' font-family='sans-serif' opacity='0.5'>scarcity</text><text x='0' y='24' fill='#9ca3af' font-size='7' text-anchor='middle' font-family='sans-serif'>their playbook</text><circle cx='0' cy='0' r='65' fill='none' stroke='#ec4899' stroke-width='2.5' opacity='0.5'/><text x='0' y='-72' fill='#ec4899' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>YOUR AWARENESS</text><g fill='#ec4899' font-size='7' text-anchor='middle' font-family='sans-serif' opacity='0.7'><text x='-58' y='-28'>24-hour rule</text><text x='62' y='-22'>cost per use</text><text x='-60' y='30'>price history</text><text x='58' y='35'>generic test</text><text x='0' y='55'>your choice</text></g></g><text x='170' y='180' fill='#374151' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>The $445 difference isn't cotton.</text><text x='170' y='198' fill='#7c3aed' font-size='10' text-anchor='middle' font-family='sans-serif' font-weight='700'>It's a story. You decide if it's worth it.</text></svg>"
+      }
+    }
+  ]
+}

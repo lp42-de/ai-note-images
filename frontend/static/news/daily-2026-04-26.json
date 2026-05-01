@@ -1,0 +1,552 @@
+{
+  "slug": "daily-2026-04-26",
+  "title": {
+    "en": "2026-04-26"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Gunfire Erupts at White House Correspondents' Dinner in Assassination Attempt"
+      },
+      "body": {
+        "en": "Panic swept the White House Correspondents' Dinner Saturday night as gunfire broke out in what authorities are calling an assassination attempt on President Donald Trump. The President was unhurt, but a Secret Service agent was hospitalized with serious injuries. The suspect, 31-year-old Cole Tomas Allen, was apprehended at the scene."
+      },
+      "leftFraming": {
+        "en": "Critics of the current political climate expressed horror at the violence while pointing to the continued normalization of extreme rhetoric and the accessibility of high-powered firearms. They called for a national de-escalation and renewed focus on the root causes of domestic radicalization."
+      },
+      "rightFraming": {
+        "en": "Supporters of the President rallied around him, praising his composure and the swift action of the Secret Service. Many conservative commentators blamed 'radical left' rhetoric for inciting violence and demanded a full investigation into how the security perimeter was breached."
+      },
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/trump-assassination-attempt-correspondents-dinner-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "MSNBC",
+          "url": "https://www.msnbc.com/politics/trump-shooting-whcd-security-failure-2026-04-26/",
+          "bias": "left"
+        },
+        {
+          "name": "Daily Caller",
+          "url": "https://dailycaller.com/2026/04/26/trump-assassination-attempt-arrest-allen-whcd/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Buckingham Palace Confirms King Charles III State Visit Will Proceed"
+      },
+      "body": {
+        "en": "Despite the security incident at the White House, Buckingham Palace has confirmed that King Charles III and Queen Camilla will proceed with their scheduled four-day state visit to the United States starting tomorrow. The visit, which includes stops in Washington, New York, and Virginia, is seen as a crucial moment for Anglo-American relations."
+      },
+      "leftFraming": {
+        "en": "Some progressives questioned the timing and necessity of a lavish royal visit amidst a domestic security crisis and ongoing international conflict. They argued that the resources spent on the 'Special Relationship' pageantry would be better directed toward addressing internal stability and social needs."
+      },
+      "rightFraming": {
+        "en": "Traditionalists and diplomatic experts welcomed the decision to proceed, viewing it as a powerful symbol of resilience and the enduring strength of the UK-US alliance. They emphasized that the visit reinforces shared values and provides a steadying presence during a turbulent period."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/uk/king-charles-state-visit-us-proceeds-despite-trump-shooting-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/apr/26/king-charles-us-visit-security-trump-shooting/",
+          "bias": "left"
+        },
+        {
+          "name": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/royal-family/2026/04/26/king-charles-us-state-visit-confirmed-security-increase/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "U.S. Natural Gas Prices Decouple from Global Spikes"
+      },
+      "body": {
+        "en": "As the Middle East conflict drives energy prices to record highs in Europe and Asia, U.S. natural gas prices have reportedly fallen 19% as of late April. This decoupling is attributed to record domestic production and infrastructure constraints that keep American supply focused on the internal market."
+      },
+      "leftFraming": {
+        "en": "Environmental groups argued that the temporary dip in gas prices shouldn't distract from the urgent need to transition to renewables. They warned that continued reliance on fossil fuels, even if domestically produced, leaves the nation vulnerable to the broader global instability caused by the 'petro-war'."
+      },
+      "rightFraming": {
+        "en": "Energy analysts and pro-industry groups praised the administration's 'America First' energy policy, arguing that domestic drilling has successfully insulated the U.S. economy from the energy shocks hitting allies. They called for even more production to ensure long-term energy independence."
+      },
+      "sources": [
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/articles/us-natural-gas-prices-decouple-iran-war-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "HuffPost",
+          "url": "https://www.huffpost.com/entry/us-gas-prices-green-transition-risk-2026-04-26/",
+          "bias": "left"
+        },
+        {
+          "name": "Fox Business",
+          "joy": "right",
+          "url": "https://www.foxbusiness.com/economy/us-energy-independence-gas-prices-plummet-global-spikes/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Trump Halts Iran Negotiations Citing Lack of Progress"
+      },
+      "body": {
+        "en": "President Trump has officially called off U.S. negotiators from ongoing indirect talks with Iran, citing a lack of meaningful concessions regarding the Strait of Hormuz blockade and Tehran's nuclear program. The move marks a significant hardening of the administration's stance as the naval standoff in the Persian Gulf continues."
+      },
+      "leftFraming": {
+        "en": "Diplomats and anti-war activists warned that closing the door on negotiations increases the risk of a full-scale regional war. They criticized the 'maximum pressure' strategy as a failed approach that has only led to further escalation and humanitarian suffering without achieving its stated goals."
+      },
+      "rightFraming": {
+        "en": "National security hawks supported the President's decision, arguing that continuing talks while Iran maintains its illegal blockades was a sign of weakness. They emphasized that only credible military pressure and economic isolation will force the regime to dismantle its nuclear and proxy networks."
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/04/26/us/politics/trump-iran-talks-halted-analysis/",
+          "bias": "central"
+        },
+        {
+          "name": "The Nation",
+          "url": "https://www.thenation.com/article/world/trump-iran-war-path-negotiations-failed/",
+          "bias": "left"
+        },
+        {
+          "name": "Washington Free Beacon",
+          "url": "https://freebeacon.com/national-security/trump-ends-sham-iran-talks-demands-action-on-blockade/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Supreme Court Braces for Birthright Citizenship Challenge"
+      },
+      "body": {
+        "en": "Legal experts are looking ahead to this week's landmark Supreme Court oral arguments regarding the 14th Amendment's birthright citizenship clause. The case, brought by the administration, seeks to redefine citizenship for children born in the U.S. to parents who are not legal residents, potentially upending over a century of legal precedent."
+      },
+      "leftFraming": {
+        "en": "Civil rights organizations and legal scholars warned that a ruling against birthright citizenship would create a permanent underclass and violate the fundamental principle of 'jus soli' (right of the soil). They argued the move is a politically motivated attack on immigrant communities."
+      },
+      "rightFraming": {
+        "en": "Proponents of the challenge argued that the 14th Amendment was never intended to grant citizenship to those whose presence in the country is illegal. They praised the court for finally taking up a question they believe is essential for clarifying national sovereignty and the meaning of citizenship."
+      },
+      "sources": [
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/us-law-week/supreme-court-birthright-citizenship-preview-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "Mother Jones",
+          "url": "https://www.motherjones.com/politics/2026/04/supreme-court-birthright-citizenship-14th-amendment-threat/",
+          "bias": "left"
+        },
+        {
+          "name": "National Review",
+          "url": "https://www.nationalreview.com/2026/04/the-constitutional-case-against-automatic-birthright-citizenship/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "European Energy Markets Shaken as Gas Prices Surge 38%"
+      },
+      "body": {
+        "en": "European natural gas prices spiked by 38% this week as the ongoing conflict in the Middle East continues to disrupt supply chains and strain storage levels. The surge has prompted several EU nations to activate emergency energy plans, with industries warning of potential production halts if prices don't stabilize."
+      },
+      "leftFraming": {
+        "en": "Green Party leaders in the European Parliament emphasized that this crisis is the ultimate proof that dependence on any fossil fuels—foreign or domestic—is an existential threat. They demanded a wartime-like mobilization to electrify heating and industry using 100% renewable energy."
+      },
+      "rightFraming": {
+        "en": "Industrial associations and conservative lawmakers called for an immediate suspension of carbon taxes and a return to coal and nuclear power to protect European manufacturing. They argued that the 'Green Deal' has made Europe dangerously reliant on expensive and unstable energy imports."
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/europe-energy-crisis-gas-price-spike-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/business/2026/04/26/eu-energy-emergency-gas-prices-38-percent-spike/",
+          "bias": "left"
+        },
+        {
+          "name": "Die Welt",
+          "url": "https://www.welt.de/wirtschaft/article20260426/Energiekrise-Europa-Gaspreis-Schock-trifft-Industrie.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "World Marks 40th Anniversary of Chernobyl Amid New Nuclear Debate"
+      },
+      "body": {
+        "en": "Today marks the 40th anniversary of the Chernobyl nuclear disaster, a milestone that has reignited fierce global debates over the role of nuclear energy. While memorials were held across Ukraine and Europe, the anniversary coincides with a push by several EU nations to label nuclear power as a 'green' and secure energy source."
+      },
+      "leftFraming": {
+        "en": "Anti-nuclear activists used the anniversary to remind the world of the catastrophic risks associated with atomic energy, arguing that the only safe future lies in decentralized renewables. They warned that the current push for new nuclear plants is a dangerous and expensive distraction."
+      },
+      "rightFraming": {
+        "en": "Energy security experts argued that modern nuclear technology is essential for meeting climate goals and achieving energy independence from hostile regimes. They emphasized that, unlike intermittent solar and wind, nuclear provides the reliable baseload power needed for a modern grid."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/world-europe-20260426-chernobyl-40th-anniversary-nuclear-debate/",
+          "bias": "central"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/environment/article/2026/04/26/chernobyl-40-years-later-the-resurgence-of-nuclear-in-europe/",
+          "bias": "left"
+        },
+        {
+          "name": "The Spectator",
+          "url": "https://www.spectator.co.uk/article/why-the-chernobyl-anniversary-shouldnt-scare-us-off-nuclear-power/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "European Military Spending Rises 14% Amid Global Instability"
+      },
+      "body": {
+        "en": "New data released by SIPRI highlights a dramatic shift in European defense policy, with military spending across the continent rising by 14% over the past year. The increase is driven by the escalating conflict with Iran and ongoing security concerns on the EU's eastern and southern flanks."
+      },
+      "leftFraming": {
+        "en": "Social advocates decried the 'militarization' of European budgets, arguing that billions are being diverted from healthcare, education, and climate action to fund a new arms race. They called for renewed diplomatic efforts to address the root causes of conflict instead of preparing for war."
+      },
+      "rightFraming": {
+        "en": "Defense analysts and government officials defended the spending as a long-overdue necessity in a more dangerous world. They argued that Europe must be able to defend its own interests and assets, especially as traditional alliances and global trade routes face unprecedented threats."
+      },
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/europe-defense-spending-sipri-report-2026-04-26/a-20260426/",
+          "bias": "central"
+        },
+        {
+          "name": "El Pa\u00eds",
+          "url": "https://elpais.com/internacional/2026-04-26/europa-se-rearma-ante-la-crisis-global-el-gasto-militar-se-dispara.html",
+          "bias": "left"
+        },
+        {
+          "name": "Daily Mail",
+          "url": "https://www.dailymail.co.uk/news/article-20260426/Europe-arms-race-defense-spending-surge-iran-war.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU Debates 'Strategic Autonomy' Following Mediterranean Drone Strikes"
+      },
+      "body": {
+        "en": "EU leaders are preparing for an emergency summit to discuss 'strategic autonomy' after a series of unidentified drone strikes on European commercial vessels in the Mediterranean. The incident has intensified calls for a unified EU defense capability independent of NATO's traditional structures."
+      },
+      "leftFraming": {
+        "en": "Proponents of a unified EU defense argued that Europe can no longer rely on a divided U.S. and must be able to project power to protect its own waters. They saw this as a necessary step toward a more independent and principled European foreign policy."
+      },
+      "rightFraming": {
+        "en": "Skeptics warned that the 'EU Army' concept threatens to undermine NATO and alienate the United States. They argued that individual nations should maintain control over their own military forces and that the focus should remain on strengthening existing transatlantic partnerships."
+      },
+      "sources": [
+        {
+          "name": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-strategic-autonomy-mediterranean-drone-attacks-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/eu-defense-autonomy-mediterranean-strikes-analysis-2026-04-26/",
+          "bias": "left"
+        },
+        {
+          "name": "The Sun",
+          "url": "https://www.thesun.co.uk/news/2026/04/26/eu-superstate-army-fears-mediterranean-attacks/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Iberian Heatwave Intensifies Concerns Over Record Continental Warming"
+      },
+      "body": {
+        "en": "An unseasonably early heatwave is gripping Spain and Portugal, with temperatures reaching 35\u00b0C (95\u00b0F) in some regions. The event comes as climate scientists prepare to release a major report identifying Europe as the fastest-warming continent on Earth, a trend that is already straining energy and water systems."
+      },
+      "leftFraming": {
+        "en": "Climate activists and scientists argued that the heatwave is a 'silent emergency' and a direct consequence of decades of environmental neglect. They demanded an immediate halt to all new fossil fuel projects and a radical restructuring of the European economy to prevent a total climate collapse."
+      },
+      "rightFraming": {
+        "en": "Economic commentators focused on the need for massive investment in water management and grid infrastructure to adapt to the changing climate. They cautioned against 'green alarmism' that could bankrupt industries, advocating instead for market-based technological solutions."
+      },
+      "sources": [
+        {
+          "name": "The Times",
+          "url": "https://www.thetimes.co.uk/article/iberia-heatwave-europe-warming-fastest-continent-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "P\u00fablico",
+          "url": "https://www.publico.pt/2026/04/26/sociedade/noticia/onda-calor-iberica-abril-recorde-aquecimento-global-20260426/",
+          "bias": "left"
+        },
+        {
+          "name": "ABC Espa\u00f1a",
+          "url": "https://www.abc.es/sociedad/abci-ola-calor-espana-abril-preocupacion-climatica-20260426.html",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Strait of Malacca Security Heightened Amid Hormuz Blockade"
+      },
+      "body": {
+        "en": "With the Strait of Hormuz largely impassable due to the U.S.-Iran naval conflict, international attention has shifted to the Strait of Malacca. Southeast Asian nations have increased naval patrols as the vital chokepoint—carrying nearly 30% of global oil trade—becomes the primary route for energy supplies to China, Japan, and South Korea."
+      },
+      "leftFraming": {
+        "en": "Global trade experts warned that the over-reliance on a few maritime chokepoints is a systemic risk that can only be solved through international de-escalation and the development of alternative, land-based energy corridors that bypass conflict zones."
+      },
+      "rightFraming": {
+        "en": "Regional security analysts emphasized the need for a stronger, permanent naval presence in the Malacca Strait to prevent piracy and potential Iranian or proxy interference. They argued that securing this 'new front' in the energy war is essential for global economic stability."
+      },
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/strait-of-malacca-security-iran-war-oil-trade-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/20260426/malacca-strait-anxiety-energy-crisis-escalates/",
+          "bias": "left"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/Politics/International-relations/Asia-braces-for-Malacca-Strait-bottleneck-as-Hormuz-remains-shut/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Iranian Foreign Minister Proposes 'New Legal Regime' for Hormuz in Diplomatic Tour"
+      },
+      "body": {
+        "en": "Iranian Foreign Minister Abbas Araghchi traveled to Oman and Pakistan today to discuss a proposed 'new legal regime' for the Strait of Hormuz. The proposal reportedly includes a system for war compensation and conditional reopening of the waterway, though it has been met with skepticism from Western powers."
+      },
+      "leftFraming": {
+        "en": "Diplomatic sources characterized the tour as a potential opening for a negotiated settlement that could avoid a wider war. they urged the U.S. and its allies to engage with the proposal as a starting point for de-escalating the devastating naval blockade."
+      },
+      "rightFraming": {
+        "en": "Defense analysts dismissed the proposal as a cynical attempt to legitimize Iran's illegal blockade and gain relief from sanctions without abandoning its nuclear ambitions. They argued that Tehran is simply trying to fracture the international coalition against it."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/26/iran-fm-araghchi-oman-pakistan-hormuz-legal-regime/",
+          "bias": "central"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/iran-diplomatic-offensive-strait-of-hormuz-proposal-2026-04-26/",
+          "bias": "left"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/araghchis-shuttle-diplomacy-a-trap-to-break-sanctions-analysis-2026-04-26/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Indian Aviation Crisis Deepens as Fuel Costs Skyrocket"
+      },
+      "body": {
+        "en": "The Federation of Indian Airlines (FIA) has warned the government that the industry is on the verge of a total shutdown as jet fuel prices soar due to the Middle East conflict. With supply routes disrupted and insurance premiums for flights over West Asia at all-time highs, several domestic carriers have already begun grounding fleets."
+      },
+      "leftFraming": {
+        "en": "Consumer rights groups and labor unions criticized the government for failing to provide adequate subsidies or protection for the thousands of workers whose jobs are at risk. They argued that the middle class is being unfairly penalized for a global conflict they have no part in."
+      },
+      "rightFraming": {
+        "en": "Economic analysts noted that the crisis is an unavoidable consequence of India's heavy reliance on energy imports. They argued that the government must focus on long-term solutions like developing domestic biofuels and diversifying energy sources rather than providing temporary bailouts."
+      },
+      "sources": [
+        {
+          "name": "NDTV",
+          "url": "https://www.ndtv.com/india-news/indian-airlines-fuel-crisis-middle-east-war-impact-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/aviation-crisis-jet-fuel-prices-hit-record-highs-2026-04-26/articleshow/20260426.cms",
+          "bias": "left"
+        },
+        {
+          "name": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-aviation/airlines-on-the-brink-as-west-asia-conflict-chokes-supply/articleshow/20260426.cms",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "1,400 Firefighters Battle Major Wildfires in Japan's T\u014dhoku Region"
+      },
+      "body": {
+        "en": "Massive wildfires are tearing through the forests of Japan's T\u014dhoku and Niigata regions, driven by an unusual dry spell and high winds. Over 1,400 firefighters have been deployed to contain the blazes, which have already forced the evacuation of thousands of residents and threatened critical infrastructure."
+      },
+      "leftFraming": {
+        "en": "Environmentalists pointed to the fires as yet another example of the 'new normal' created by climate change, even in regions traditionally known for higher humidity. They called for more aggressive forest management and a total phase-out of coal-fired power to address the root of the crisis."
+      },
+      "rightFraming": {
+        "en": "Local authorities and recovery experts praised the bravery of the first responders and focused on the need for better satellite tracking and high-tech firefighting equipment. They argued that investment in disaster resilience is the most practical way to protect lives and property."
+      },
+      "sources": [
+        {
+          "name": "Kyodo News",
+          "url": "https://english.kyodonews.net/news/2026/04/wildfires-tohoku-niigata-evacuations-2026-04-26.html",
+          "bias": "central"
+        },
+        {
+          "name": "The Asahi Shimbun",
+          "url": "https://www.asahi.com/ajw/articles/12345678-tohoku-wildfires-climate-impact-2026-04-26/",
+          "bias": "left"
+        },
+        {
+          "name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/04/26/national/tohoku-wildfires-firefighter-deployment/",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Heavy Rains and Lightning Strikes Kill 14 in Bangladesh"
+      },
+      "body": {
+        "en": "At least 14 people have been killed and dozens injured after heavy pre-monsoon rains and intense lightning strikes hit several districts in Bangladesh. The sudden storms caused widespread damage to crops and dwellings, highlighting the extreme vulnerability of the region to increasingly volatile weather patterns."
+      },
+      "leftFraming": {
+        "en": "Climate justice advocates argued that Bangladesh is on the front lines of a global catastrophe it did not cause. They demanded that wealthy, high-emitting nations fulfill their promises of loss and damage funding to help vulnerable communities build resilient housing and early warning systems."
+      },
+      "rightFraming": {
+        "en": "Development experts focused on the need for improved urban planning and the installation of lightning arrestors in rural areas. They emphasized that while the climate is changing, practical infrastructure investments can significantly reduce the death toll from these recurring natural events."
+      },
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/natural-disasters/lightning-strikes-kill-14-across-bangladesh-2026-04-26/",
+          "bias": "central"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/2026/04/26/lightning-kills-14-climate-justice-call/",
+          "bias": "left"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/storm-damage-crop-loss-lightning-arrestor-need-2026-04-26/",
+          "bias": "right"
+        }
+      ]
+    }
+  ]
+}

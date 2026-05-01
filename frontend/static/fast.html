@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1">
+<title>Fast Editor — CM5 vs CM6</title>
+
+<!-- CM5 from CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/codemirror.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/mode/markdown/markdown.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/addon/edit/continuelist.min.js"></script>
+
+<!-- CM6 importmap — pin shared deps to prevent duplicates -->
+<script type="importmap">
+{
+  "imports": {
+    "@codemirror/state": "https://esm.sh/@codemirror/state@6.5.2",
+    "@codemirror/view": "https://esm.sh/@codemirror/view@6.35.3?external=@codemirror/state",
+    "@codemirror/commands": "https://esm.sh/@codemirror/commands@6.7.1?external=@codemirror/state,@codemirror/view",
+    "@codemirror/language": "https://esm.sh/@codemirror/language@6.10.8?external=@codemirror/state,@codemirror/view",
+    "@codemirror/lang-markdown": "https://esm.sh/@codemirror/lang-markdown@6.3.1?external=@codemirror/state,@codemirror/view,@codemirror/language",
+    "@codemirror/search": "https://esm.sh/@codemirror/search@6.5.10?external=@codemirror/state,@codemirror/view",
+    "@codemirror/autocomplete": "https://esm.sh/@codemirror/autocomplete@6.18.6?external=@codemirror/state,@codemirror/view",
+    "@lezer/highlight": "https://esm.sh/@lezer/highlight@1.2.1"
+  }
+}
+</script>
+
+<style>
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #111214;
+  color: #e4e4e7;
+  font-family: -apple-system, system-ui, sans-serif;
+}
+* { -webkit-tap-highlight-color: rgba(0,0,0,0); box-sizing: border-box; }
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #333;
+  background: #1a1b1e;
+  flex-shrink: 0;
+}
+.tab {
+  flex: 1;
+  padding: 10px 6px;
+  text-align: center;
+  font-size: 13px;
+  color: #71717a;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+.tab.active {
+  color: #22c55e;
+  border-bottom-color: #22c55e;
+}
+
+.panels {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  inset: 0;
+  display: none;
+}
+.panel.active { display: flex; flex-direction: column; }
+
+/* Shared wrapper */
+.editor-wrapper {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border: 2px solid #333;
+}
+
+/* CM5 styles */
+.CodeMirror {
+  background: #111214 !important;
+  color: #e4e4e7 !important;
+  border: 0 !important;
+  font-family: -apple-system, 'Inter', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+}
+.CodeMirror-scroll { padding: 8px; }
+.CodeMirror-cursor { border-color: #e4e4e7 !important; border-left-width: 2.5px !important; }
+.CodeMirror-selected { background: rgba(34,197,94,0.3) !important; }
+.CodeMirror-focused .CodeMirror-selected { background: rgba(34,197,94,0.3) !important; }
+.CodeMirror-gutters { display: none !important; }
+.cm-header { color: #22c55e !important; font-weight: 600; }
+.cm-link, .cm-url { color: #22c55e !important; }
+
+/* CM6 styles */
+#cm6-wrapper .cm-editor {
+  height: 100% !important;
+  background: #111214;
+  color: #e4e4e7;
+}
+#cm6-wrapper .cm-editor.cm-focused { outline: none; }
+#cm6-wrapper .cm-scroller {
+  font-family: -apple-system, 'Inter', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  padding: 8px;
+  overflow: auto;
+}
+#cm6-wrapper .cm-cursor { border-left-color: #e4e4e7; border-left-width: 2.5px; }
+#cm6-wrapper .cm-activeLine { background: transparent; }
+#cm6-wrapper .cm-selectionBackground, #cm6-wrapper ::selection { background: rgba(34,197,94,0.3); }
+/* Hide CM6 scrollbar on mobile */
+#cm6-wrapper .cm-scroller { scrollbar-width: none; }
+#cm6-wrapper .cm-scroller::-webkit-scrollbar { display: none; }
+
+/* Fix CM5 double scrollbar */
+.CodeMirror-vscrollbar, .CodeMirror-hscrollbar { display: none !important; }
+.CodeMirror-scroll { scrollbar-width: none; }
+.CodeMirror-scroll::-webkit-scrollbar { display: none; }
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="tabs">
+    <button class="tab active" onclick="switchTab('cm5')">CM5 (Fast Editor)</button>
+    <button class="tab" onclick="switchTab('cm6')">CM6 (latest)</button>
+  </div>
+
+  <div class="panels">
+    <!-- CM5 Panel -->
+    <div class="panel active" id="panel-cm5">
+      <div class="editor-wrapper">
+        <textarea id="cm5-code">
+# CodeMirror 5 — Fast Editor style
+
+This is CM5 (5.65.18) from CDN.
+Same setup as standard-notes-fast-editor.
+
+## Test on mobile
+- Open keyboard, type text
+- Scroll up and down
+- Check for scrollbar
+- Try select-all (Cmd+A / Ctrl+A)
+
+## Features
+- Markdown highlighting
+- Line wrapping
+- Auto-continue lists (press Enter after this line)
+- 16px font (prevents iOS auto-zoom)
+
+Try typing here on your phone.
+</textarea>
+      </div>
+    </div>
+
+    <!-- CM6 Panel -->
+    <div class="panel" id="panel-cm6">
+      <div class="editor-wrapper" id="cm6-wrapper"></div>
+    </div>
+  </div>
+</div>
+
+<!-- CM5 init -->
+<script>
+var isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+var cm5 = CodeMirror.fromTextArea(document.getElementById('cm5-code'), {
+  mode: 'markdown',
+  lineWrapping: true,
+  lineNumbers: false,
+  scrollbarStyle: 'null',
+  indentUnit: 2,
+  tabSize: 2,
+  extraKeys: {
+    'Enter': 'newlineAndIndentContinueMarkdownList',
+    'Tab': function(cm) { cm.execCommand('indentMore'); },
+    'Shift-Tab': function(cm) { cm.execCommand('indentLess'); },
+    'Cmd-A': function(cm) { cm.execCommand('selectAll'); },
+    'Ctrl-A': function(cm) { cm.execCommand('selectAll'); }
+  },
+  viewportMargin: isMobile ? 50 : Infinity,
+  inputStyle: 'contenteditable'
+});
+cm5.focus();
+
+function switchTab(name) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  if (name === 'cm5') {
+    document.querySelectorAll('.tab')[0].classList.add('active');
+    document.getElementById('panel-cm5').classList.add('active');
+    cm5.refresh();
+    cm5.focus();
+  } else {
+    document.querySelectorAll('.tab')[1].classList.add('active');
+    document.getElementById('panel-cm6').classList.add('active');
+    if (window._cm6view) window._cm6view.focus();
+  }
+}
+</script>
+
+<!-- CM6 init (ES modules with importmap) -->
+<script type="module">
+import {EditorView, keymap, placeholder, lineNumbers} from "@codemirror/view";
+import {EditorState} from "@codemirror/state";
+import {defaultKeymap, history, historyKeymap} from "@codemirror/commands";
+import {markdown} from "@codemirror/lang-markdown";
+import {bracketMatching, syntaxHighlighting, HighlightStyle} from "@codemirror/language";
+import {highlightSelectionMatches, searchKeymap} from "@codemirror/search";
+import {tags} from "@lezer/highlight";
+
+const cm6Theme = EditorView.theme({
+  '&': { height: '100%' },
+  '.cm-scroller': { overflow: 'auto' },
+});
+
+const highlight = HighlightStyle.define([
+  { tag: tags.heading, color: '#22c55e', fontWeight: '600' },
+  { tag: tags.emphasis, fontStyle: 'italic' },
+  { tag: tags.strong, fontWeight: '700' },
+  { tag: tags.url, color: '#22c55e', textDecoration: 'underline' },
+  { tag: tags.monospace, color: '#f59e0b' },
+]);
+
+const doc = `# CodeMirror 6 — Latest
+
+This is CM6 (6.35.3) loaded via importmap.
+Single native scrollable element — no dual-scroll hack.
+
+## Test on mobile
+- Open keyboard, type text
+- Scroll up and down
+- Check for scrollbar — CM6 uses a single native scroll
+- Try select-all (Cmd+A / Ctrl+A)
+
+## Why CM6 is better for mobile
+- Single scroll container (no -50px margin trick)
+- Native contenteditable handling
+- Built-in virtual rendering (no viewportMargin hack)
+- Better touch scroll physics
+- No custom scrollbar overlays
+
+## Features
+- Markdown highlighting
+- Line wrapping
+- History (undo/redo)
+- Search (Cmd+F)
+
+Try typing here on your phone.
+`;
+
+const view = new EditorView({
+  state: EditorState.create({
+    doc: doc,
+    extensions: [
+      history(),
+      bracketMatching(),
+      highlightSelectionMatches(),
+      markdown(),
+      cm6Theme,
+      syntaxHighlighting(highlight),
+      keymap.of([...defaultKeymap, ...historyKeymap, ...searchKeymap]),
+      EditorView.lineWrapping,
+      placeholder('Write something...'),
+    ]
+  }),
+  parent: document.getElementById('cm6-wrapper')
+});
+
+window._cm6view = view;
+</script>
+
+</body>
+</html>

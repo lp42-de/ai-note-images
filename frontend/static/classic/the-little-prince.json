@@ -1,0 +1,825 @@
+{
+  "slug": "the-little-prince",
+  "title": {
+    "en": "The Little Prince",
+    "zh": "小王子",
+    "es": "El Principito"
+  },
+  "author": "Antoine de Saint-Exupéry",
+  "coverImage": "/classic/the-little-prince/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "The Crash",
+        "zh": "坠落",
+        "es": "El accidente"
+      },
+      "coverImage": "/classic/the-little-prince/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-little-prince/art/ch1-s1.webp",
+          "text": {
+            "en": "So this pilot crashes his plane in the Sahara Desert. Middle of NOWHERE. He's got like eight days of water and a broken engine. Not great. But here's where it gets weird — a tiny boy just... appears. Out of thin air. In the desert. And his first words aren't 'are you okay' or 'need help?' No. He says: 'Please draw me a sheep.'",
+            "zh": "一个飞行员的飞机坠落在撒哈拉沙漠。前不着村后不着店。水只够八天，发动机也坏了。够惨的。但离谱的来了——一个小男孩就这么......凭空出现了。在沙漠里。他开口说的不是“你还好吗”也不是“需要帮忙吗”。他说的是：“请给我画一只羊。”",
+            "es": "Un piloto estrella su avión en el Sahara. En medio de la NADA. Tiene como ocho días de agua y un motor roto. No pinta bien. Pero aquí se pone raro — un niño pequeño simplemente... aparece. De la nada. En el desierto. Y sus primeras palabras no son '¿estás bien?' ni '¿necesitas ayuda?' No. Dice: 'Por favor, dibújame un cordero.'"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-little-prince/art/ch1-s2.webp",
+          "text": {
+            "en": "The pilot tries drawing sheep but they're all wrong. Too sick, too old, too ram-like. Finally he just draws a box and says 'the sheep is inside.' And the little prince LOVES it. He's like 'yes, that's perfect!' This kid gets imagination in a way adults have completely forgotten.",
+            "zh": "飞行员试着画羊，但每只都不对。太病恹恹了、太老了、太像公羊了。最后他画了个箱子说“羊在里面”。小王子超级开心，说“对对对！就是这个！”这孩子对想象力的理解，是大人们早就忘光了的。",
+            "es": "El piloto intenta dibujar corderos pero todos salen mal. Muy enfermo, muy viejo, muy carnero. Al final dibuja una caja y dice 'el cordero está adentro.' Y al principito le ENCANTA. Dice '¡sí, es perfecto!' Este niño entiende la imaginación de una forma que los adultos olvidaron por completo."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-little-prince/art/ch1-s3.webp",
+          "text": {
+            "en": "The pilot remembers being six and drawing a boa constrictor digesting an elephant. Every adult looked at it and said 'nice hat.' A HAT. They couldn't see what was really there. That's the whole thesis of this book, honestly — grown-ups have lost the ability to truly see.",
+            "zh": "飞行员回忆起六岁时画了一条正在消化大象的蟒蛇。每个大人看了都说“好看的帽子”。帽子！！他们根本看不到真实的东西。说实话这就是这本书的核心观点——大人们已经失去了真正“看见”的能力。",
+            "es": "El piloto recuerda que a los seis años dibujó una boa constrictor digiriendo un elefante. Cada adulto lo miró y dijo 'qué lindo sombrero.' UN SOMBRERO. No podían ver lo que realmente era. Esa es la tesis completa de este libro, la verdad — los adultos han perdido la capacidad de ver de verdad."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-little-prince/art/ch1-s4.webp",
+          "text": {
+            "en": "Slowly, through their conversations, the pilot learns where this strange little boy comes from. Asteroid B-612 — a planet so small you can watch the sunset just by moving your chair a few steps. The little prince has watched the sunset forty-four times in one day. Because he was sad. And sunsets are for when you're sad.",
+            "zh": "通过他们的对话，飞行员慢慢知道了这个奇怪的小男孩来自哪里。B-612小行星——一个小到只要挪几步椅子就能看日落的星球。小王子一天看了四十四次日落。因为他难过。日落是给难过的人看的。",
+            "es": "Poco a poco, a través de sus conversaciones, el piloto descubre de dónde viene este extraño niño. El asteroide B-612 — un planeta tan pequeño que puedes ver la puesta de sol solo moviendo tu silla unos pasos. El principito ha visto la puesta de sol cuarenta y cuatro veces en un día. Porque estaba triste. Y los atardeceres son para cuando estás triste."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-little-prince/art/ch1-s5.webp",
+          "text": {
+            "en": "His planet has two active volcanoes and one extinct one. He sweeps them out regularly like chimneys. He pulls up baobab seedlings before they can grow and split the planet apart. It's adorable. It's also about responsibility — you take care of your world, no matter how small it is.",
+            "zh": "他的星球有两座活火山和一座死火山。他定期像清烟囱一样打扫它们。他还会在猴面包树苗长大、把星球撑裂之前拔掉它们。超级可爱。但也在讲责任——你要照顾好你的世界，不管它有多小。",
+            "es": "Su planeta tiene dos volcanes activos y uno extinto. Los limpia regularmente como chimeneas. Arranca los brotes de baobab antes de que crezcan y partan el planeta en pedazos. Es adorable. También es sobre responsabilidad — cuidas tu mundo, sin importar lo pequeño que sea."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-little-prince/art/ch1-s6.webp",
+          "text": {
+            "en": "But the real reason the little prince left his planet? A flower. Not just any flower — a rose. She's beautiful and she's vain and she's EXHAUSTING. She coughs to make him feel guilty. She lies about having thorns for protection. She plays mind games. But also... she's his. And he was too young to understand that love isn't always easy.",
+            "zh": "但小王子离开星球的真正原因？一朵花。不是随便什么花——一朵玫瑰。她很美，也很自负，而且让人精疲力尽。她装咳嗽让他内疚。她撒谎说自己有刺可以自保。她玩心理战。但同时......她是他的。而他太小了，不懂爱并不总是容易的。",
+            "es": "Pero la verdadera razón por la que el principito dejó su planeta? Una flor. No cualquier flor — una rosa. Es hermosa, vanidosa y AGOTADORA. Tose para hacerlo sentir culpable. Miente sobre tener espinas para protegerse. Juega juegos mentales. Pero también... es suya. Y él era demasiado joven para entender que el amor no siempre es fácil."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-little-prince/art/ch1-s7.webp",
+          "text": {
+            "en": "He should have judged her by her actions, not her words, he says later. She perfumed his planet and lit up his life. But he was too inexperienced to know how to love her. So he ran. Classic. We've all been there, honestly.",
+            "zh": "他后来说，他应该看她的行为而不是听她的话。她让他的星球充满了芬芳，照亮了他的生活。但他太没经验了，不知道怎么去爱她。所以他逃走了。太经典了。说实话我们都经历过。",
+            "es": "Debió haberla juzgado por sus acciones, no por sus palabras, dice después. Ella perfumó su planeta e iluminó su vida. Pero era demasiado inexperto para saber cómo amarla. Así que huyó. Clásico. Todos hemos estado ahí, la verdad."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/the-little-prince/art/ch1-s8.webp",
+          "text": {
+            "en": "When he leaves, the rose finally drops her act. She tells him she's been silly. She says she loves him. She tells him to be happy. And then she says 'don't linger like this, it's embarrassing.' Because even in her goodbye, she can't fully be vulnerable. I'm not crying YOU'RE crying.",
+            "zh": "他离开的时候，玫瑰终于放下了伪装。她说她一直很傻。她说她爱他。她说要他快乐。然后她说“别这样磨蹭了，怪难为情的。”因为即使在告别时，她也不能完全展示脆弱。我没哭是你在哭好吗。",
+            "es": "Cuando se va, la rosa finalmente deja de actuar. Le dice que ha sido tonta. Le dice que lo ama. Le dice que sea feliz. Y luego dice 'no te quedes así parado, es vergonzoso.' Porque incluso en su despedida, no puede ser completamente vulnerable. No estoy llorando, TÚ estás llorando."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/the-little-prince/art/ch1-s9.webp",
+          "text": {
+            "en": "So the little prince sets off to explore other planets. Each one has exactly one adult on it. And each one is weirder than the last. What he's really doing is cataloguing all the absurd ways grown-ups lose themselves. It's devastating and hilarious at the same time.",
+            "zh": "于是小王子出发去探索其他星球。每个星球上刚好住着一个大人。一个比一个离谱。他其实在做的是记录大人们迷失自己的各种荒唐方式。又扎心又好笑。",
+            "es": "Así que el principito sale a explorar otros planetas. Cada uno tiene exactamente un adulto. Y cada uno es más raro que el anterior. Lo que realmente está haciendo es catalogar todas las formas absurdas en que los adultos se pierden a sí mismos. Es devastador y gracioso al mismo tiempo."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/the-little-prince/art/ch1-s10.webp",
+          "text": {
+            "en": "And the whole time, while the pilot listens to these stories, he's fixing his engine in the desert. Water is running out. Time is running out. But the prince's stories feel more urgent than survival. Because what's the point of surviving if you've forgotten how to really live?",
+            "zh": "而这一切发生的同时，飞行员在沙漠里修飞机。水快没了。时间快到了。但小王子的故事感觉比生存更紧迫。因为如果你已经忘了怎么真正地活着，活下来又有什么意义呢？",
+            "es": "Y todo el tiempo, mientras el piloto escucha estas historias, está arreglando su motor en el desierto. El agua se acaba. El tiempo se acaba. Pero las historias del príncipe se sienten más urgentes que sobrevivir. Porque ¿cuál es el punto de sobrevivir si has olvidado cómo vivir de verdad?"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "The King and the Vain Man",
+        "zh": "国王和爱虚荣的人",
+        "es": "El rey y el vanidoso"
+      },
+      "coverImage": "/classic/the-little-prince/art/ch2-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-little-prince/art/ch2-s1.webp",
+          "text": {
+            "en": "First planet: a king. He sits alone on his tiny planet wearing a massive ermine robe that covers the whole surface. He claims to rule everything — the stars, the sunset, the universe. But he only gives orders that will be obeyed anyway. 'I order the sun to set.' At sunset. Convenient.",
+            "zh": "第一颗星球：一个国王。他独自坐在小星球上，穿着覆盖整个星球的貂皮长袍。他声称统治一切——星星、日落、宇宙。但他只下那些本来就会被执行的命令。“我命令太阳落下。”在日落的时候。真方便啊。",
+            "es": "Primer planeta: un rey. Sentado solo en su diminuto planeta con una enorme capa de armiño que cubre toda la superficie. Dice gobernar todo — las estrellas, la puesta de sol, el universo. Pero solo da órdenes que se obedecerán de todas formas. 'Ordeno que el sol se ponga.' Al atardecer. Qué conveniente."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-little-prince/art/ch2-s2.webp",
+          "text": {
+            "en": "The king wants the prince to stay and be his subject. His ONLY subject. He even offers to make him Minister of Justice. 'But there's no one to judge,' the prince says. 'Then you can judge yourself,' the king replies. 'That is the hardest thing of all.' Okay wait, that's actually kind of profound?",
+            "zh": "国王想让小王子留下来当他的臣民。他唯一的臣民。他甚至要封小王子当司法大臣。“但这里没人可以审判啊，”小王子说。“那你可以审判你自己，”国王回答。“那是最难的事情。”等一下，这话其实还挺深刻的？",
+            "es": "El rey quiere que el príncipe se quede y sea su súbdito. Su ÚNICO súbdito. Incluso le ofrece ser Ministro de Justicia. 'Pero no hay nadie a quién juzgar,' dice el príncipe. 'Entonces puedes juzgarte a ti mismo,' responde el rey. 'Eso es lo más difícil.' Espera, ¿eso es bastante profundo?"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-little-prince/art/ch2-s3.webp",
+          "text": {
+            "en": "The prince leaves. The king quickly shouts after him: 'I make you my ambassador!' He needs to turn even a departure into something he commanded. That's the thing about people obsessed with power — they'd rather have fake authority than real connection. Sound familiar?",
+            "zh": "小王子离开了。国王赶紧冲他喊：“我任命你为大使！”他需要把连离开都变成他下的命令。迷恋权力的人就是这样——他们宁愿要虚假的权威，也不要真正的联系。是不是很熟悉？",
+            "es": "El príncipe se va. El rey le grita rápidamente: '¡Te nombro mi embajador!' Necesita convertir hasta una partida en algo que él ordenó. Eso pasa con la gente obsesionada con el poder — prefieren tener autoridad falsa que conexión real. ¿Les suena?"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-little-prince/art/ch2-s4.webp",
+          "text": {
+            "en": "Second planet: a vain man. The SECOND the prince arrives, the guy goes 'Ah, a visit from an admirer!' He tips his hat whenever someone claps. That's ALL he does. He lives for applause. From literally anyone. Even a confused child who wandered onto his planet.",
+            "zh": "第二颗星球：一个爱虚荣的人。小王子刚到，这人就说“啊，一个崇拜者来了！”只要有人鼓掌他就举帽子致意。他就只干这个。他为掌声而活。来自任何人的。哪怕是一个迷路到他星球上的困惑小孩。",
+            "es": "Segundo planeta: un vanidoso. En el SEGUNDO en que el príncipe llega, el tipo dice '¡Ah, la visita de un admirador!' Se quita el sombrero cada vez que alguien aplaude. Es TODO lo que hace. Vive para los aplausos. De literalmente cualquiera. Incluso un niño confundido que llegó a su planeta por casualidad."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-little-prince/art/ch2-s5.webp",
+          "text": {
+            "en": "'Do you really admire me very much?' he keeps asking. The prince asks what 'admire' even means. 'It means you think I'm the handsomest, best-dressed, richest, and most intelligent person on the planet.' '...But you're the only person on the planet.' 'Just humor me.' INCREDIBLE energy. This man is every social media influencer.",
+            "zh": "“你真的很崇拜我吗？”他反复问。小王子问“崇拜”是什么意思。“就是承认我是这个星球上最帅、穿得最好、最有钱、最聪明的人。”“……但你是这个星球上唯一的人啊。”“别管了快夸我。”绝了。这人就是每一个社交媒体网红。",
+            "es": "'¿De verdad me admiras mucho?' sigue preguntando. El príncipe pregunta qué significa 'admirar.' 'Significa que piensas que soy el más guapo, mejor vestido, más rico y más inteligente del planeta.' '...Pero eres la única persona en el planeta.' 'Solo sígueme la corriente.' Energía INCREÍBLE. Este hombre es cada influencer de redes sociales."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-little-prince/art/ch2-s6.webp",
+          "text": {
+            "en": "The prince claps a few times out of politeness. The vain man tips his hat. Over and over. After five minutes this gets boring. The prince leaves, thinking: 'Grown-ups are certainly very odd.' He doesn't even say it meanly. He's genuinely confused. Why would anyone choose to live like that?",
+            "zh": "小王子出于礼貌鼓了几下掌。爱虚荣的人举帽子。反复如此。五分钟后就无聊了。小王子离开了，心想：“大人们真的好奇怪。”他说这话甚至不是在损人。他是真的困惑。为什么有人会选择这样活着？",
+            "es": "El príncipe aplaude unas veces por cortesía. El vanidoso se quita el sombrero. Una y otra vez. Después de cinco minutos se aburre. El príncipe se va, pensando: 'Los adultos son realmente muy raros.' Ni siquiera lo dice con maldad. Está genuinamente confundido. ¿Por qué alguien elegiría vivir así?"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-little-prince/art/ch2-s7.webp",
+          "text": {
+            "en": "Here's what kills me about these two planets. The king and the vain man are both ALONE. They've built entire identities around things that require other people — ruling and being admired — but they've driven everyone away. Their need for validation is the exact thing that guarantees they'll never have it. That's... painfully real.",
+            "zh": "这两颗星球最让我心痛的是什么。国王和爱虚荣的人都是孤独的。他们的整个身份都建立在需要别人的事情上——统治和被崇拜——但他们把所有人都赶走了。他们对认可的需求恰恰保证了他们永远得不到认可。这……真实得让人心疼。",
+            "es": "Lo que me mata de estos dos planetas. El rey y el vanidoso están SOLOS. Han construido identidades enteras alrededor de cosas que requieren otras personas — gobernar y ser admirados — pero han alejado a todos. Su necesidad de validación es exactamente lo que garantiza que nunca la tendrán. Eso es... dolorosamente real."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/the-little-prince/art/ch2-s8.webp",
+          "text": {
+            "en": "The little prince is collecting grown-up archetypes like Pokemon cards at this point. The king taught him about empty authority. The vain man taught him about hollow validation. Each planet is a mirror showing him a different way adults lose their way. And he's only just getting started.",
+            "zh": "小王子这时候就像在集宝可梦卡片一样收集大人的典型。国王教他看到了空洞的权威。爱虚荣的人教他看到了虚假的认可。每个星球都是一面镜子，展示大人迷失自己的不同方式。而他才刚刚开始。",
+            "es": "El principito está coleccionando arquetipos de adultos como cartas de Pokémon a estas alturas. El rey le enseñó sobre la autoridad vacía. El vanidoso le enseñó sobre la validación hueca. Cada planeta es un espejo que le muestra una forma diferente en que los adultos pierden el camino. Y apenas está empezando."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/the-little-prince/art/ch2-s9.webp",
+          "text": {
+            "en": "What I love is that the prince never judges. He doesn't say 'you're pathetic' or 'your life is meaningless.' He just observes, gets confused, and leaves. And somehow that's MORE devastating than any criticism. A child's quiet bewilderment is the harshest review possible.",
+            "zh": "我喜欢的是小王子从不评判。他不会说“你真可悲”或“你的人生毫无意义”。他只是观察、困惑，然后离开。而某种程度上这比任何批评都更有杀伤力。一个孩子安静的困惑就是最尖锐的批评。",
+            "es": "Lo que me encanta es que el príncipe nunca juzga. No dice 'eres patético' ni 'tu vida no tiene sentido.' Solo observa, se confunde y se va. Y de alguna forma eso es MÁS devastador que cualquier crítica. La perplejidad silenciosa de un niño es la peor reseña posible."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/the-little-prince/art/ch2-s10.webp",
+          "text": {
+            "en": "Also can we talk about how Saint-Exupéry drew all the illustrations himself? They're these simple, wobbly little watercolors and they're PERFECT. The boa eating an elephant, the prince on his tiny planet, the rose under glass. They look like a child drew them. And that's entirely the point.",
+            "zh": "另外我们能聊聊圣-埃克苏佩里自己画了所有插图吗？就是那种简单的、歪歪扭扭的小水彩画，但它们完美极了。蟒蛇吞大象、小王子站在小星球上、玻璃罩下的玫瑰。看起来像小孩画的。而这就是重点。",
+            "es": "Además ¿podemos hablar de que Saint-Exupéry dibujó todas las ilustraciones él mismo? Son estas acuarelas simples, temblorosas y son PERFECTAS. La boa comiendo un elefante, el príncipe en su diminuto planeta, la rosa bajo el cristal. Parecen hechas por un niño. Y ese es exactamente el punto."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Drunkard and the Businessman",
+        "zh": "酒鬼和商人",
+        "es": "El borracho y el hombre de negocios"
+      },
+      "coverImage": "/classic/the-little-prince/art/ch3-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-little-prince/art/ch3-s1.webp",
+          "text": {
+            "en": "Third planet: a drunkard. The prince finds him surrounded by empty and full bottles. 'What are you doing?' 'Drinking.' 'Why?' 'To forget.' 'Forget what?' 'That I'm ashamed.' 'Ashamed of what?' 'Of drinking.' That's it. That's the whole conversation. It's a perfect circle of self-destruction in like three sentences.",
+            "zh": "第三颗星球：一个酒鬼。小王子发现他被空瓶子和满瓶子包围。“你在干什么？”“喝酒。”“为什么？”“为了忘掉。”“忘掉什么？”“忘掉我的羞耻。”“为什么羞耻？”“因为喝酒。”就这样。对话结束。三句话就画出了一个完美的自我毁灭闭环。",
+            "es": "Tercer planeta: un borracho. El príncipe lo encuentra rodeado de botellas vacías y llenas. '¿Qué haces?' 'Bebo.' '¿Por qué?' 'Para olvidar.' '¿Olvidar qué?' 'Que tengo vergüenza.' '¿Vergüenza de qué?' 'De beber.' Eso es todo. Esa es toda la conversación. Es un círculo perfecto de autodestrucción en como tres frases."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-little-prince/art/ch3-s2.webp",
+          "text": {
+            "en": "The prince leaves that planet deeply sad. Not confused like with the others — genuinely SAD. Because the drunkard isn't ridiculous. He's tragic. He knows exactly what he's doing and he can't stop. The other adults were oblivious. This one is aware and trapped. That's so much worse.",
+            "zh": "小王子离开那颗星球时深深地难过了。不是像其他星球一样困惑——是真的难过。因为酒鬼并不荒谬。他是悲剧性的。他完全知道自己在做什么，但停不下来。其他大人是浑然不知的。这个人是清醒着被困住的。那糟糕太多了。",
+            "es": "El príncipe deja ese planeta profundamente triste. No confundido como con los otros — genuinamente TRISTE. Porque el borracho no es ridículo. Es trágico. Sabe exactamente lo que hace y no puede parar. Los otros adultos eran inconscientes. Este es consciente y está atrapado. Eso es mucho peor."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-little-prince/art/ch3-s3.webp",
+          "text": {
+            "en": "Fourth planet: a businessman. He's counting stars. Why? Because he OWNS them. He was the first person to think of owning stars, so they're his. He counts them, writes the number on a paper, and locks the paper in a drawer. That's his whole life. Counting things he 'owns' but can't touch, use, or enjoy.",
+            "zh": "第四颗星球：一个商人。他在数星星。为什么？因为他拥有它们。他是第一个想到拥有星星的人，所以它们是他的。他数完就把数字写在纸上，锁进抽屉里。这就是他的全部生活。数着他“拥有”但无法触摸、使用或享受的东西。",
+            "es": "Cuarto planeta: un hombre de negocios. Está contando estrellas. ¿Por qué? Porque las POSEE. Fue la primera persona en pensar en ser dueño de las estrellas, así que son suyas. Las cuenta, escribe el número en un papel y guarda el papel en un cajón. Esa es toda su vida. Contando cosas que 'posee' pero que no puede tocar, usar ni disfrutar."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-little-prince/art/ch3-s4.webp",
+          "text": {
+            "en": "'I own five hundred and one million, six hundred and twenty-two thousand, seven hundred and thirty-one stars.' He's counted them three times. He gets annoyed because the prince's questions keep making him lose count. This man has literally reduced the INFINITE BEAUTY OF THE COSMOS to an accounting problem.",
+            "zh": "“我拥有五亿一千六百二十二万七百三十一颗星星。”他已经数了三遍。他很烦因为小王子的问题老让他数错。这人真的把无限美丽的宇宙变成了一道会计题。",
+            "es": "'Poseo quinientos un millones seiscientas veintidós mil setecientas treinta y una estrellas.' Las ha contado tres veces. Se molesta porque las preguntas del príncipe le hacen perder la cuenta. Este hombre ha reducido literalmente la BELLEZA INFINITA DEL COSMOS a un problema de contabilidad."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-little-prince/art/ch3-s5.webp",
+          "text": {
+            "en": "The prince asks: 'What do you do with the stars?' Nothing. He just owns them. 'What good does owning them do?' It makes him rich. 'And what good does being rich do?' It lets him buy more stars. ANOTHER perfect circle. Acquisition for the sake of acquisition. The prince is like '...this is useless.'",
+            "zh": "小王子问：“你用这些星星干什么？”什么也不干。他就是拥有它们。“拥有它们有什么用？”这让他变得富有。“富有有什么用？”这让他能买更多星星。又一个完美闭环。为了拥有而拥有。小王子直接说了“……这毫无意义。”",
+            "es": "El príncipe pregunta: '¿Qué haces con las estrellas?' Nada. Solo las posee. '¿De qué te sirve poseerlas?' Lo hace rico. '¿Y de qué te sirve ser rico?' Le permite comprar más estrellas. OTRO círculo perfecto. Adquisición por el gusto de adquirir. El príncipe piensa '...esto es inútil.'"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-little-prince/art/ch3-s6.webp",
+          "text": {
+            "en": "The prince hits him with the best line: 'I own a flower and three volcanoes. I water my flower. I clean my volcanoes. I am useful to them. But you are not useful to the stars.' DESTROYED. Ownership without care isn't ownership. It's hoarding. And hoarding isn't love.",
+            "zh": "小王子放出了最佳台词：“我有一朵花和三座火山。我给花浇水。我打扫火山。我对它们有用。但你对星星毫无用处。”秒杀。没有关爱的拥有不是拥有。是囤积。而囤积不是爱。",
+            "es": "El príncipe le suelta la mejor línea: 'Tengo una flor y tres volcanes. Riego mi flor. Limpio mis volcanes. Les soy útil. Pero tú no eres útil para las estrellas.' DESTRUIDO. La posesión sin cuidado no es posesión. Es acumulación. Y acumular no es amar."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-little-prince/art/ch3-s7.webp",
+          "text": {
+            "en": "You know what's wild? Saint-Exupéry wrote this in 1943. Before social media, before hustle culture, before billionaires launching rockets at the stars they claim to love. The businessman on his tiny planet counting stars he can't touch is basically a prophecy of modern capitalism.",
+            "zh": "你知道最疯狂的是什么吗？圣-埃克苏佩里1943年就写了这些。在社交媒体之前、在内卷文化之前、在亿万富翁们向他们声称热爱的星星发射火箭之前。那个在小星球上数着摸不到的星星的商人，基本就是现代资本主义的预言。",
+            "es": "¿Saben qué es lo más loco? Saint-Exupéry escribió esto en 1943. Antes de las redes sociales, antes de la cultura del hustle, antes de que los billonarios lanzaran cohetes a las estrellas que dicen amar. El hombre de negocios en su planeta diminuto contando estrellas que no puede tocar es básicamente una profecía del capitalismo moderno."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/the-little-prince/art/ch3-s8.webp",
+          "text": {
+            "en": "The drunkard and the businessman together paint this picture: one is trapped by what he consumes, the other by what he accumulates. Neither one DOES anything. Neither one connects with anyone. They're alive but not living. The prince sees through both of them instantly because he's still young enough to recognize what matters.",
+            "zh": "酒鬼和商人放在一起画出了这样一幅图：一个被他消耗的东西困住，另一个被他积累的东西困住。两个人都什么也没做。两个人都没有和任何人建立联系。他们活着但没有在生活。小王子一眼就看穿了他们，因为他还足够年轻，能认出什么才是重要的。",
+            "es": "El borracho y el hombre de negocios juntos pintan este cuadro: uno está atrapado por lo que consume, el otro por lo que acumula. Ninguno HACE nada. Ninguno se conecta con nadie. Están vivos pero no viven. El príncipe los ve a ambos al instante porque todavía es lo suficientemente joven para reconocer lo que importa."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/the-little-prince/art/ch3-s9.webp",
+          "text": {
+            "en": "The prince keeps moving. Each planet makes him a little sadder, a little wiser. He's not just traveling through space — he's traveling through all the ways a person can lose their soul while thinking they're living a good life. And the scariest part? These aren't exaggerations. We all know these people. Sometimes we ARE these people.",
+            "zh": "小王子继续前行。每一颗星球让他多了一点悲伤，多了一点智慧。他不只是在宇宙中旅行——他在穿越一个人可以在自以为活得好好的同时失去灵魂的所有方式。最可怕的是？这些都不夸张。我们都认识这样的人。有时候我们就是这样的人。",
+            "es": "El príncipe sigue adelante. Cada planeta lo pone un poco más triste, un poco más sabio. No solo viaja por el espacio — viaja a través de todas las formas en que una persona puede perder su alma mientras cree que vive una buena vida. ¿Y lo más aterrador? No son exageraciones. Todos conocemos a estas personas. A veces SOMOS estas personas."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/the-little-prince/art/ch3-s10.webp",
+          "text": {
+            "en": "Meanwhile back in the desert, the pilot is running dangerously low on water. But he doesn't interrupt the prince's story. He's learning something he'd forgotten as a grown-up. Something about seeing clearly. About what really matters. The desert is teaching him too.",
+            "zh": "与此同时在沙漠里，飞行员的水危险地少了。但他没有打断小王子的故事。他正在重新学习他作为大人已经忘掉的东西。关于清晰地看见。关于什么才真正重要。沙漠也在教他。",
+            "es": "Mientras tanto en el desierto, el piloto se está quedando peligrosamente sin agua. Pero no interrumpe la historia del príncipe. Está aprendiendo algo que había olvidado como adulto. Algo sobre ver con claridad. Sobre lo que realmente importa. El desierto también le está enseñando."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Lamplighter and the Geographer",
+        "zh": "点灯人和地理学家",
+        "es": "El farolero y el geógrafo"
+      },
+      "coverImage": "/classic/the-little-prince/art/ch4-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-little-prince/art/ch4-s1.webp",
+          "text": {
+            "en": "Fifth planet: the lamplighter. He lights his lamp and puts it out, lights it and puts it out, over and over. His planet spins so fast now that a day lasts one minute. So he lights it. Puts it out. Lights it. Puts it out. No rest. EVER. But he's the only grown-up the prince respects.",
+            "zh": "第五颗星球：点灯人。他点灯然后灭灯，点灯然后灭灯，一遍又一遍。他的星球现在转得太快了，一天只有一分钟。所以他点灯。灭灯。点灯。灭灯。永远没有休息。但他是小王子唯一尊敬的大人。",
+            "es": "Quinto planeta: el farolero. Enciende su farol y lo apaga, lo enciende y lo apaga, una y otra vez. Su planeta gira tan rápido ahora que un día dura un minuto. Así que lo enciende. Lo apaga. Lo enciende. Lo apaga. Sin descanso. NUNCA. Pero es el único adulto que el príncipe respeta."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-little-prince/art/ch4-s2.webp",
+          "text": {
+            "en": "Why does the prince respect him? Because the lamplighter is the only one doing something for someone OTHER than himself. His work is absurd, yes. But it has purpose beyond ego. He lights the lamp because that's his duty. 'When he lights his lamp, it's as if he brings one more star to life.' There's something beautiful about that.",
+            "zh": "为什么小王子尊敬他？因为点灯人是唯一一个在为自己以外的人做事的人。他的工作是荒谬的，没错。但它有超越自我的意义。他点灯是因为那是他的职责。“当他点亮灯的时候，就像又让一颗星星活了过来。”这其中有某种美。",
+            "es": "¿Por qué el príncipe lo respeta? Porque el farolero es el único que hace algo por alguien que no sea él mismo. Su trabajo es absurdo, sí. Pero tiene un propósito más allá del ego. Enciende el farol porque es su deber. 'Cuando enciende su farol, es como si hiciera nacer una estrella más.' Hay algo hermoso en eso."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-little-prince/art/ch4-s3.webp",
+          "text": {
+            "en": "But the lamplighter is also trapped. The orders were made when the planet spun slowly. Now it spins fast and the orders never changed. He can't adapt. He can't question. He just follows the rule. It's loyalty without flexibility, duty without thinking. Admirable but also... kind of heartbreaking?",
+            "zh": "但点灯人也是被困住的。命令是星球转得慢的时候定的。现在转快了，命令却没变。他无法适应。不能质疑。只是遵守规则。忠诚但没有灵活性，尽责但不思考。令人敬佩但同时……也挺让人心碎的？",
+            "es": "Pero el farolero también está atrapado. Las órdenes se hicieron cuando el planeta giraba lento. Ahora gira rápido y las órdenes nunca cambiaron. No puede adaptarse. No puede cuestionar. Solo sigue la regla. Es lealtad sin flexibilidad, deber sin pensar. Admirable pero también... ¿un poco desgarrador?"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-little-prince/art/ch4-s4.webp",
+          "text": {
+            "en": "The prince suggests the lamplighter could just walk slowly and always stay in the sunset. The lamplighter says that won't work because what he really loves is sleeping. He can't even enjoy the one beautiful thing his situation offers. He's too exhausted. If that's not a metaphor for modern burnout culture, I don't know what is.",
+            "zh": "小王子建议点灯人可以慢慢走，永远待在日落里。点灯人说不行，因为他真正喜欢的是睡觉。他甚至无法享受他处境中唯一美好的东西。他太累了。如果这不是现代内卷文化的隐喻，我不知道什么才是。",
+            "es": "El príncipe sugiere que el farolero podría caminar lentamente y siempre quedarse en la puesta de sol. El farolero dice que no funcionará porque lo que realmente ama es dormir. Ni siquiera puede disfrutar la única cosa hermosa que su situación ofrece. Está demasiado agotado. Si eso no es una metáfora del burnout moderno, no sé qué lo es."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-little-prince/art/ch4-s5.webp",
+          "text": {
+            "en": "The prince leaves sadly. He could have been friends with the lamplighter — they could have watched sunsets together. But the planet is too small for two people. It's the first time the prince feels the pain of almost-connection. Finding someone worth staying for but being unable to stay.",
+            "zh": "小王子难过地离开了。他本可以和点灯人做朋友——他们可以一起看日落。但星球太小了容不下两个人。这是小王子第一次感受到“差一点就能连接”的痛苦。找到了值得留下来的人，却无法留下。",
+            "es": "El príncipe se va triste. Podría haber sido amigo del farolero — podrían haber visto puestas de sol juntos. Pero el planeta es demasiado pequeño para dos personas. Es la primera vez que el príncipe siente el dolor de la casi-conexión. Encontrar a alguien por quien vale la pena quedarse pero no poder quedarse."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-little-prince/art/ch4-s6.webp",
+          "text": {
+            "en": "Sixth planet: a geographer. He sits at a huge desk writing enormous books about oceans, mountains, and rivers he has NEVER SEEN. He says it's beneath him to go explore. He sends explorers out and writes down what they tell him. He's never left his desk.",
+            "zh": "第六颗星球：一个地理学家。他坐在巨大的书桌前写关于海洋、山脉和河流的厚书，但他从未见过它们。他说亲自去探索有失他的身份。他派探险家出去，然后记下他们说的。他从没离开过书桌。",
+            "es": "Sexto planeta: un geógrafo. Sentado en un escritorio enorme escribiendo libros enormes sobre océanos, montañas y ríos que NUNCA HA VISTO. Dice que explorar está por debajo de él. Envía exploradores afuera y anota lo que le cuentan. Nunca ha dejado su escritorio."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-little-prince/art/ch4-s7.webp",
+          "text": {
+            "en": "The prince tells the geographer about his flower. The geographer says he doesn't record flowers because they're 'ephemeral.' Temporary. Fleeting. The prince is SHOCKED. 'My flower is ephemeral?' It's the first time he realizes his rose won't last forever. And suddenly, distance hits different.",
+            "zh": "小王子告诉地理学家关于他的花。地理学家说他不记录花因为花是“短暂的”。临时的。转瞬即逝的。小王子震惊了。“我的花是短暂的？”这是他第一次意识到他的玫瑰不会永远存在。突然之间，距离变得不一样了。",
+            "es": "El príncipe le cuenta al geógrafo sobre su flor. El geógrafo dice que no registra flores porque son 'efímeras.' Temporales. Fugaces. El príncipe está IMPACTADO. '¿Mi flor es efímera?' Es la primera vez que se da cuenta de que su rosa no durará para siempre. Y de repente, la distancia se siente diferente."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/the-little-prince/art/ch4-s8.webp",
+          "text": {
+            "en": "This moment WRECKS me every time. He left his rose because she was difficult. And now he learns she's temporary. She could be gone already. He left something precious because it was imperfect, and he might never get it back. If that's not the most human mistake in the world, what is?",
+            "zh": "这个瞬间每次都把我击碎。他因为玫瑰太难相处就离开了她。现在他发现她是短暂的。她可能已经不在了。他因为不完美就离开了珍贵的东西，而他可能再也回不去了。如果这不是世界上最人类的错误，那什么才是？",
+            "es": "Este momento me DESTRUYE cada vez. Dejó a su rosa porque era difícil. Y ahora descubre que es temporal. Podría ya no estar. Dejó algo precioso porque era imperfecto, y quizá nunca pueda recuperarlo. Si eso no es el error más humano del mundo, ¿qué lo es?"
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/the-little-prince/art/ch4-s9.webp",
+          "text": {
+            "en": "The geographer is the opposite of the lamplighter. The lamplighter does everything but understands nothing. The geographer understands everything but does nothing. Knowledge without experience versus experience without knowledge. Both incomplete. Both missing the point.",
+            "zh": "地理学家和点灯人完全相反。点灯人做了一切但什么都不理解。地理学家理解一切但什么都不做。没有体验的知识对比没有知识的体验。都不完整。都没抓到重点。",
+            "es": "El geógrafo es lo opuesto al farolero. El farolero hace todo pero no entiende nada. El geógrafo entiende todo pero no hace nada. Conocimiento sin experiencia versus experiencia sin conocimiento. Ambos incompletos. Ambos perdiendo el punto."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/the-little-prince/art/ch4-s10.webp",
+          "text": {
+            "en": "The geographer recommends Earth. 'It has a good reputation,' he says. So the little prince heads to our planet. But he's changed. He's no longer just exploring out of curiosity. Now he's carrying something heavy — the knowledge that his rose is ephemeral, and the regret of leaving her behind. The journey is no longer fun. It's urgent.",
+            "zh": "地理学家推荐了地球。“口碑不错，”他说。于是小王子向我们的星球出发了。但他变了。他不再只是出于好奇探索。现在他带着沉重的东西——他的玫瑰是短暂的这个认知，和离开她的遗憾。旅程不再好玩了。变得紧迫了。",
+            "es": "El geógrafo recomienda la Tierra. 'Tiene buena reputación,' dice. Así que el principito se dirige a nuestro planeta. Pero ha cambiado. Ya no explora solo por curiosidad. Ahora carga algo pesado — el conocimiento de que su rosa es efímera, y el arrepentimiento de haberla dejado. El viaje ya no es divertido. Es urgente."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Arrival on Earth",
+        "zh": "降落地球",
+        "es": "Llegada a la Tierra"
+      },
+      "coverImage": "/classic/the-little-prince/art/ch5-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-little-prince/art/ch5-s1.webp",
+          "text": {
+            "en": "The prince lands in the desert. Africa. No people anywhere. He meets a snake first — a golden one, thin as a finger. The snake speaks in riddles. 'Whom do you go to see among men? It's a bit lonely.' The snake says he can send anyone back where they came from with a single bite. Remember that. It's important later.",
+            "zh": "小王子降落在沙漠里。非洲。到处都没有人。他先遇到了一条蛇——一条金色的、手指一样细的蛇。蛇说着谜语。“你去找人？有点孤独啊。”蛇说他只要咬一口就能把任何人送回他来的地方。记住这个。后面很重要。",
+            "es": "El príncipe aterriza en el desierto. África. Ninguna persona a la vista. Primero se encuentra con una serpiente — una dorada, delgada como un dedo. La serpiente habla en acertijos. '¿A quién vas a buscar entre los hombres? Es un poco solitario.' La serpiente dice que puede enviar a cualquiera de vuelta a donde vino con una sola mordida. Recuerden eso. Es importante después."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-little-prince/art/ch5-s2.webp",
+          "text": {
+            "en": "He wanders across the desert and finds a flower with three petals. She's seen a caravan pass once. 'People? I think there are six or seven. I saw them years ago. But you never know where to find them. The wind blows them along.' Even the flowers think humans are lost and rootless. Ouch.",
+            "zh": "他穿过沙漠，发现了一朵三瓣花。她见过一次商队经过。“人？我觉得有六七个吧。很多年前见过。但你永远不知道在哪里能找到他们。风把他们吹来吹去。”连花都觉得人类是迷失的、无根的。扎心了。",
+            "es": "Cruza el desierto y encuentra una flor con tres pétalos. Ella vio pasar una caravana una vez. '¿Personas? Creo que hay seis o siete. Las vi hace años. Pero nunca sabes dónde encontrarlas. El viento se las lleva.' Hasta las flores piensan que los humanos están perdidos y sin raíces. Auch."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-little-prince/art/ch5-s3.webp",
+          "text": {
+            "en": "He climbs a mountain and shouts 'Hello!' The echo comes back: 'Hello... hello... hello...' He thinks it's people answering him but it's just his own voice bouncing back. 'What a funny planet,' he says. 'It's all dried up and pointy and salty. And people have no imagination. They repeat whatever you say.'",
+            "zh": "他爬上一座山喊“你好！”回声传来：“你好……你好……你好……”他以为是人在回答他，但其实只是他自己的声音弹回来。“多奇怪的星球，”他说。“又干又尖又咸。而且人们没有想象力。你说什么他们就重复什么。”",
+            "es": "Sube una montaña y grita '¡Hola!' El eco regresa: 'Hola... hola... hola...' Cree que son personas respondiéndole pero es solo su propia voz rebotando. 'Qué planeta tan raro,' dice. 'Todo seco, puntiagudo y salado. Y la gente no tiene imaginación. Repiten todo lo que dices.'"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-little-prince/art/ch5-s4.webp",
+          "text": {
+            "en": "Then he finds a garden of roses. FIVE THOUSAND roses. All identical to his flower. His unique, special, one-of-a-kind rose is... ordinary. There are thousands of her everywhere. He lies down in the grass and cries. Everything he believed about his rose being special just shattered.",
+            "zh": "然后他发现了一个玫瑰花园。五千朵玫瑰。和他的花一模一样。他那独特的、特别的、独一无二的玫瑰……是普通的。到处都有成千上万朵。他躺在草地上哭了。他以为他的玫瑰是特别的，这个信念刚刚碎了。",
+            "es": "Entonces encuentra un jardín de rosas. CINCO MIL rosas. Todas idénticas a su flor. Su rosa única, especial, irrepetible es... ordinaria. Hay miles de ella por todas partes. Se acuesta en la hierba y llora. Todo lo que creía sobre que su rosa era especial acaba de romperse."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-little-prince/art/ch5-s5.webp",
+          "text": {
+            "en": "'I thought I was rich because I had a unique flower,' he says. 'But I only had an ordinary rose. That and my three volcanoes that come up to my knees. I'm not a great prince at all.' He's having a full identity crisis in a rose garden. The small prince with the small planet suddenly feels truly small.",
+            "zh": "“我以为我很富有因为我有一朵独一无二的花，”他说。“但我只有一朵普通的玫瑰。加上三座到我膝盖的火山。我根本不是什么了不起的王子。”他在玫瑰花园里经历了一场完整的身份危机。小星球上的小王子突然觉得自己真的很渺小。",
+            "es": "'Pensé que era rico porque tenía una flor única,' dice. 'Pero solo tenía una rosa ordinaria. Eso y mis tres volcanes que me llegan a las rodillas. No soy un gran príncipe para nada.' Está teniendo una crisis de identidad completa en un jardín de rosas. El pequeño príncipe del pequeño planeta de repente se siente verdaderamente pequeño."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-little-prince/art/ch5-s6.webp",
+          "text": {
+            "en": "This is the lowest moment in the book. The prince's whole world has collapsed. His rose isn't special. His planet is tiny. His journey through the adult planets showed him how empty grown-up life can be. And now he can't even retreat to the comfort of 'at least my rose is unique.' He has nothing.",
+            "zh": "这是全书最低谷的时刻。小王子的整个世界崩塌了。他的玫瑰不特别。他的星球很小。穿越大人星球的旅程让他看到大人的生活可以多么空虚。现在他甚至无法退回到“至少我的玫瑰是独一无二的”这个安慰里。他什么都没有了。",
+            "es": "Este es el momento más bajo del libro. El mundo entero del príncipe se ha derrumbado. Su rosa no es especial. Su planeta es diminuto. Su viaje por los planetas adultos le mostró lo vacía que puede ser la vida adulta. Y ahora ni siquiera puede refugiarse en el consuelo de 'al menos mi rosa es única.' No tiene nada."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-little-prince/art/ch5-s7.webp",
+          "text": {
+            "en": "But here's the thing this book does so brilliantly. It breaks you down completely before building you back up. The prince has to lose everything he thought he knew about love and meaning BEFORE he can discover what they really are. The rose garden isn't the ending. It's the beginning.",
+            "zh": "但这本书做得超级精彩的地方在这里。它先把你完全击碎，然后再重建。小王子必须先失去他以为的关于爱和意义的一切，才能发现它们真正是什么。玫瑰花园不是结局。是开始。",
+            "es": "Pero aquí está lo que este libro hace tan brillantemente. Te destroza completamente antes de reconstruirte. El príncipe tiene que perder todo lo que creía saber sobre el amor y el significado ANTES de descubrir lo que realmente son. El jardín de rosas no es el final. Es el comienzo."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/the-little-prince/art/ch5-s8.webp",
+          "text": {
+            "en": "Earth is different from the other planets because it's not a one-person world. It has billions of people, all doing the same absurd things the prince saw in concentrated form on those tiny planets. Kings, vain men, drunks, businessmen, everywhere. But Earth also has something the other planets didn't. It has a fox.",
+            "zh": "地球和其他星球不同，因为它不是一个人的世界。有几十亿人，都在做小王子在那些小星球上看到的集中版荒唐事。国王、爱虚荣的人、酒鬼、商人，到处都是。但地球也有其他星球没有的东西。它有一只狐狸。",
+            "es": "La Tierra es diferente de los otros planetas porque no es un mundo de una persona. Tiene miles de millones de personas, todas haciendo las mismas cosas absurdas que el príncipe vio en forma concentrada en esos diminutos planetas. Reyes, vanidosos, borrachos, hombres de negocios, por todas partes. Pero la Tierra también tiene algo que los otros planetas no tenían. Tiene un zorro."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/the-little-prince/art/ch5-s9.webp",
+          "text": {
+            "en": "And the fox is going to change EVERYTHING.",
+            "zh": "而狐狸将改变一切。",
+            "es": "Y el zorro va a cambiarlo TODO."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Fox",
+        "zh": "狐狸",
+        "es": "El zorro"
+      },
+      "coverImage": "/classic/the-little-prince/art/ch6-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-little-prince/art/ch6-s1.webp",
+          "text": {
+            "en": "The fox appears under an apple tree. 'Come play with me,' the prince says. 'I can't,' says the fox. 'I'm not tamed.' 'What does tamed mean?' And THIS is the conversation that makes this book immortal. This is the part people get tattooed. This is the part that makes you text your best friend at 2 AM.",
+            "zh": "狐狸出现在一棵苹果树下。“来和我玩吧，”小王子说。“我不能，”狐狸说。“我没有被驯服。”“驯服是什么意思？”这就是让这本书不朽的对话。这就是人们纹在身上的部分。这就是让你凌晨两点给闺蜜发消息的部分。",
+            "es": "El zorro aparece bajo un manzano. 'Ven a jugar conmigo,' dice el príncipe. 'No puedo,' dice el zorro. 'No estoy domesticado.' '¿Qué significa domesticar?' Y ESTA es la conversación que hace inmortal a este libro. Esta es la parte que la gente se tatúa. Esta es la parte que te hace escribirle a tu mejor amiga a las 2 AM."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-little-prince/art/ch6-s2.webp",
+          "text": {
+            "en": "'To tame means to establish ties,' the fox explains. 'Right now you're just a little boy, like a hundred thousand other little boys. And I'm just a fox like a hundred thousand other foxes. But if you tame me, we'll need each other. You'll be unique in all the world to me. I'll be unique in all the world to you.'",
+            "zh": "“驯服就是建立联系，”狐狸解释。“现在你对我来说只是一个小男孩，和其他十万个小男孩没什么两样。我对你来说也只是一只狐狸，和其他十万只狐狸没什么两样。但如果你驯服了我，我们就会彼此需要。你对我来说将是世界上独一无二的。我对你来说也将是独一无二的。”",
+            "es": "'Domesticar significa crear lazos,' explica el zorro. 'Ahora mismo eres solo un niño pequeño, como cien mil otros niños pequeños. Y yo soy solo un zorro como cien mil otros zorros. Pero si me domesticas, nos necesitaremos. Serás único en el mundo para mí. Yo seré único en el mundo para ti.'"
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-little-prince/art/ch6-s3.webp",
+          "text": {
+            "en": "The fox says something incredible: 'My life is monotonous. I chase chickens, men chase me. But if you tame me, my life will be full of sunshine. I'll know your footsteps from all others. Other footsteps send me underground. Yours will call me out like music.' He's describing what it means to LOVE someone, and I'm not okay.",
+            "zh": "狐狸说了一段令人难以置信的话：“我的生活很单调。我追鸡，人追我。但如果你驯服了我，我的生活就会充满阳光。我会从所有脚步声中认出你的。其他脚步声让我钻进地下。你的会像音乐一样把我叫出来。”他在描述爱一个人是什么意思，我不太好。",
+            "es": "El zorro dice algo increíble: 'Mi vida es monótona. Cazo gallinas, los hombres me cazan. Pero si me domesticas, mi vida se llenará de sol. Conoceré tus pasos entre todos los demás. Otros pasos me hacen esconderme bajo tierra. Los tuyos me llamarán afuera como música.' Está describiendo lo que significa AMAR a alguien, y no estoy bien."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-little-prince/art/ch6-s4.webp",
+          "text": {
+            "en": "And then THE line. 'The wheat fields mean nothing to me. That's sad. But you have golden hair. So when you tame me, the wheat, which is golden, will remind me of you. And I'll love the sound of the wind in the wheat.' Love doesn't just change how you see the person. It changes how you see the WORLD.",
+            "zh": "然后是那句名言。“麦田对我毫无意义。这很悲哀。但你有金色的头发。所以当你驯服了我，金色的麦子会让我想起你。我会爱上风吹过麦田的声音。”爱不仅改变你看那个人的方式。它改变你看整个世界的方式。",
+            "es": "Y luego LA frase. 'Los campos de trigo no significan nada para mí. Es triste. Pero tú tienes cabello dorado. Así que cuando me domestiques, el trigo, que es dorado, me recordará a ti. Y amaré el sonido del viento en el trigo.' El amor no solo cambia cómo ves a la persona. Cambia cómo ves el MUNDO."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-little-prince/art/ch6-s5.webp",
+          "text": {
+            "en": "The fox teaches the prince about rituals. 'Come at the same time every day,' he says. 'If you come at four, by three I'll start being happy. But if you come at any old time, I'll never know when to prepare my heart.' Rituals make one day different from another. One hour different from other hours. That's not restriction — it's anticipation. It's love having a SCHEDULE.",
+            "zh": "狐狸教小王子关于仪式感。“每天同一个时间来，”他说。“如果你下午四点来，三点我就开始幸福了。但如果你随便什么时候来，我永远不知道什么时候该准备好我的心。”仪式让一天和别的日子不同。一小时和别的小时不同。这不是限制——是期待。是爱有了时间表。",
+            "es": "El zorro le enseña al príncipe sobre los rituales. 'Ven a la misma hora todos los días,' dice. 'Si vienes a las cuatro, a las tres empezaré a ser feliz. Pero si vienes a cualquier hora, nunca sabré cuándo preparar mi corazón.' Los rituales hacen que un día sea diferente de otro. Una hora diferente de otras horas. Eso no es restricción — es anticipación. Es el amor teniendo un HORARIO."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-little-prince/art/ch6-s6.webp",
+          "text": {
+            "en": "So the prince tames the fox. They spend time together. They become important to each other. And then the prince has to leave. The fox cries. 'Then it has done you no good,' the prince says. 'It has done me good,' the fox replies, 'because of the color of the wheat.' BECAUSE OF THE COLOR OF THE WHEAT. I'm done. I'm finished.",
+            "zh": "于是小王子驯服了狐狸。他们在一起度过时光。他们对彼此变得重要。然后小王子必须离开。狐狸哭了。“那驯服对你没有好处，”小王子说。“有好处的，”狐狸回答，“因为麦子的颜色。”因为麦子的颜色！！我不行了。我彻底完了。",
+            "es": "Así que el príncipe domestica al zorro. Pasan tiempo juntos. Se vuelven importantes el uno para el otro. Y luego el príncipe tiene que irse. El zorro llora. 'Entonces no te ha servido de nada,' dice el príncipe. 'Me ha servido,' responde el zorro, 'por el color del trigo.' POR EL COLOR DEL TRIGO. Ya no puedo. Se acabó."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-little-prince/art/ch6-s7.webp",
+          "text": {
+            "en": "Before the prince leaves, the fox tells him to go look at the roses again. The prince goes back to the garden. And now he understands. 'You're beautiful but you're empty,' he tells the five thousand roses. 'No one has tamed you and you've tamed no one. You're like my fox was before — just one fox among a hundred thousand.'",
+            "zh": "小王子离开前，狐狸让他再去看看那些玫瑰。小王子回到花园。现在他明白了。“你们很美但你们是空的，”他对五千朵玫瑰说。“没有人驯服你们，你们也没有驯服任何人。你们就像我的狐狸以前一样——十万只中的普通一只。”",
+            "es": "Antes de irse, el zorro le dice que vaya a ver las rosas otra vez. El príncipe vuelve al jardín. Y ahora entiende. 'Son hermosas pero están vacías,' les dice a las cinco mil rosas. 'Nadie las ha domesticado y ustedes no han domesticado a nadie. Son como mi zorro era antes — solo un zorro entre cien mil.'"
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/the-little-prince/art/ch6-s8.webp",
+          "text": {
+            "en": "'But my rose — she's more important than all of you together. Because she's the one I watered. She's the one I sheltered behind a screen. She's the one I listened to when she complained. She's MINE. Not because I own her. Because I gave her my time.' THIS. This is the entire book in one paragraph.",
+            "zh": "“但我的玫瑰——她比你们所有加在一起都重要。因为她是我浇过水的那朵。她是我用屏风挡过风的那朵。她是我听她抱怨的那朵。她是我的。不是因为我拥有她。是因为我给了她我的时间。”就是这个。整本书浓缩在一段话里。",
+            "es": "'Pero mi rosa — ella es más importante que todas ustedes juntas. Porque es la que yo regué. Es la que protegí con un biombo. Es la que escuché cuando se quejaba. Es MÍA. No porque la posea. Porque le di mi tiempo.' ESTO. Este es el libro entero en un párrafo."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/the-little-prince/art/ch6-s9.webp",
+          "text": {
+            "en": "The fox's parting secret — the one everyone quotes: 'What is essential is invisible to the eye.' You can only see clearly with the heart. The important things — love, connection, the time you invest in someone — you can't photograph them. You can't count them like the businessman counts stars. They exist in the invisible space between people.",
+            "zh": "狐狸临别的秘密——人人都在引用的那句：“最重要的东西是眼睛看不见的。”只有用心才能看清。重要的东西——爱、连接、你在一个人身上投入的时间——你拍不下来。你像商人数星星一样数不了它们。它们存在于人与人之间看不见的空间里。",
+            "es": "El secreto de despedida del zorro — el que todos citan: 'Lo esencial es invisible a los ojos.' Solo se ve bien con el corazón. Las cosas importantes — el amor, la conexión, el tiempo que inviertes en alguien — no puedes fotografiarlas. No puedes contarlas como el hombre de negocios cuenta estrellas. Existen en el espacio invisible entre las personas."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/the-little-prince/art/ch6-s10.webp",
+          "text": {
+            "en": "'You become responsible forever for what you've tamed,' the fox adds. And THERE it is. Love isn't a feeling. It's a commitment. You chose this person, this flower, this fox. And choosing means showing up, even when it's hard. ESPECIALLY when it's hard. The prince finally understands his rose. He finally understands love.",
+            "zh": "“你对你驯服的东西永远负有责任，”狐狸补充道。就是这句。爱不是感觉。是承诺。你选择了这个人、这朵花、这只狐狸。选择意味着出现，即使很难。尤其是在很难的时候。小王子终于理解了他的玫瑰。他终于理解了爱。",
+            "es": "'Eres responsable para siempre de lo que has domesticado,' agrega el zorro. Y AHÍ está. El amor no es un sentimiento. Es un compromiso. Elegiste a esta persona, esta flor, este zorro. Y elegir significa estar presente, incluso cuando es difícil. ESPECIALMENTE cuando es difícil. El príncipe finalmente entiende a su rosa. Finalmente entiende el amor."
+          }
+        },
+        {
+          "id": 11,
+          "illustration": "/classic/the-little-prince/art/ch6-s11.webp",
+          "text": {
+            "en": "The fox chapter is only a few pages long but it contains more wisdom about love than most 400-page romance novels. Love is investment. Love is ritual. Love is choosing someone imperfect and making them irreplaceable through your devotion. Not because they're the best. Because they're YOURS.",
+            "zh": "狐狸这章只有几页，但它包含的关于爱的智慧比大多数400页的言情小说都多。爱是投入。爱是仪式。爱是选择一个不完美的人，通过你的付出让他们变得不可替代。不是因为他们最好。是因为他们是你的。",
+            "es": "El capítulo del zorro tiene solo unas páginas pero contiene más sabiduría sobre el amor que la mayoría de las novelas románticas de 400 páginas. El amor es inversión. El amor es ritual. El amor es elegir a alguien imperfecto y hacerlo irremplazable con tu devoción. No porque sean los mejores. Porque son TUYOS."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "The Snake and the Well",
+        "zh": "蛇和水井",
+        "es": "La serpiente y el pozo"
+      },
+      "coverImage": "/classic/the-little-prince/art/ch7-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-little-prince/art/ch7-s1.webp",
+          "text": {
+            "en": "The prince meets other people on Earth too. A railway switchman who watches trains full of passengers rush past. 'They're never satisfied where they are,' the switchman says. Adults and children press their faces to the glass. Only the children know what they're looking for. 'Only the children,' the prince agrees softly.",
+            "zh": "小王子在地球上还遇到了其他人。一个铁路扳道工看着满载乘客的火车飞驰而过。“他们从来不满意自己待的地方，”扳道工说。大人和孩子把脸贴在窗玻璃上。只有孩子知道自己在找什么。“只有孩子，”小王子轻声说。",
+            "es": "El príncipe también conoce a otras personas en la Tierra. Un guardagujas que ve trenes llenos de pasajeros pasar rápidamente. 'Nunca están satisfechos donde están,' dice el guardagujas. Adultos y niños pegan sus caras al cristal. Solo los niños saben lo que buscan. 'Solo los niños,' concuerda el príncipe suavemente."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-little-prince/art/ch7-s2.webp",
+          "text": {
+            "en": "He meets a merchant selling pills that quench thirst so people can save fifty-three minutes a week. The prince says: 'If I had fifty-three minutes, I'd walk very slowly toward a spring of water.' Adults are so busy saving time they've forgotten what to DO with time. The prince would use it to EXPERIENCE something. To be present. To walk slowly.",
+            "zh": "他遇到一个商人在卖止渴药片，这样人们每周能省五十三分钟。小王子说：“如果我有五十三分钟，我会慢慢地走向一口泉水。”大人们忙着节省时间，却忘了拿时间来做什么。小王子会用它来体验。活在当下。慢慢走。",
+            "es": "Conoce a un comerciante que vende pastillas que quitan la sed para que la gente ahorre cincuenta y tres minutos por semana. El príncipe dice: 'Si yo tuviera cincuenta y tres minutos, caminaría muy lentamente hacia una fuente de agua.' Los adultos están tan ocupados ahorrando tiempo que han olvidado qué HACER con el tiempo. El príncipe lo usaría para EXPERIMENTAR algo. Para estar presente. Para caminar lento."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-little-prince/art/ch7-s3.webp",
+          "text": {
+            "en": "Back with the pilot in the desert. Eight days in. Water is gone. They're going to die. The pilot is in despair. But the little prince says: 'Let's go look for a well.' In the SAHARA DESERT. The pilot thinks it's crazy but they start walking anyway. What else is there to do?",
+            "zh": "回到沙漠里和飞行员在一起。第八天。水没了。他们要死了。飞行员绝望了。但小王子说：“我们去找一口井吧。”在撒哈拉沙漠。飞行员觉得这太疯狂了但他们还是开始走了。还能做什么呢？",
+            "es": "De vuelta con el piloto en el desierto. Octavo día. Se acabó el agua. Van a morir. El piloto está desesperado. Pero el principito dice: 'Vamos a buscar un pozo.' En el DESIERTO DEL SAHARA. El piloto piensa que es una locura pero empiezan a caminar de todas formas. ¿Qué más pueden hacer?"
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-little-prince/art/ch7-s4.webp",
+          "text": {
+            "en": "The prince falls asleep. The pilot carries him through the desert under the stars. 'What I see is only a shell,' the pilot thinks. 'The most important thing is invisible.' He's applying the fox's lesson without even realizing it. This sleeping child in his arms is fragile and precious and REAL in a way nothing else is.",
+            "zh": "小王子睡着了。飞行员抱着他在星空下穿越沙漠。“我看到的只是外壳，”飞行员想。“最重要的东西是看不见的。”他在不知不觉中应用了狐狸的教导。他怀里这个沉睡的孩子是脆弱的、珍贵的，以一种其他任何东西都比不了的方式，是真实的。",
+            "es": "El príncipe se queda dormido. El piloto lo carga a través del desierto bajo las estrellas. 'Lo que veo es solo una cáscara,' piensa el piloto. 'Lo más importante es invisible.' Está aplicando la lección del zorro sin darse cuenta. Este niño dormido en sus brazos es frágil, precioso y REAL de una forma que nada más lo es."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-little-prince/art/ch7-s5.webp",
+          "text": {
+            "en": "At dawn, they find a well. In the middle of the Sahara. The pilot draws the water up, its pulley singing. They drink. And the prince says: 'Water can be good for the heart too.' This water tastes different because of the walk under the stars, the weight of the sleeping prince, the song of the pulley. It's not H2O. It's a sacrament.",
+            "zh": "黎明时分，他们找到了一口井。在撒哈拉沙漠中央。飞行员打上水来，辘轳唱着歌。他们喝了。小王子说：“水也能对心灵有好处。”这水味道不同，因为在星空下行走、因为沉睡小王子的重量、因为辘轳的歌声。这不是H2O。这是圣餐。",
+            "es": "Al amanecer, encuentran un pozo. En medio del Sahara. El piloto saca el agua, la polea cantando. Beben. Y el príncipe dice: 'El agua también puede ser buena para el corazón.' Esta agua sabe diferente por la caminata bajo las estrellas, el peso del príncipe dormido, el canto de la polea. No es H2O. Es un sacramento."
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-little-prince/art/ch7-s6.webp",
+          "text": {
+            "en": "The pilot realizes the prince is planning something. He's counting days. He asks strange questions. 'You will look at the stars at night,' the prince tells him. 'Since I live on one of them, since I laugh on one of them, it will be as if all the stars are laughing for you.' What does that mean? WHERE is this going?",
+            "zh": "飞行员意识到小王子在计划什么。他在数日子。问一些奇怪的问题。“你会在夜里看星星，”小王子告诉他。“因为我住在其中一颗上，因为我在其中一颗上笑，对你来说就好像所有星星都在笑。”这是什么意思？这要去哪里？",
+            "es": "El piloto se da cuenta de que el príncipe está planeando algo. Está contando días. Hace preguntas extrañas. 'Mirarás las estrellas por la noche,' le dice el príncipe. 'Como yo vivo en una de ellas, como yo río en una de ellas, será como si todas las estrellas rieran para ti.' ¿Qué significa eso? ¿A DÓNDE va esto?"
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-little-prince/art/ch7-s7.webp",
+          "text": {
+            "en": "The prince has been on Earth for exactly one year. It's the anniversary of his arrival. And the pilot discovers the prince has made an arrangement — with the snake. The golden snake from the desert. The one who said it could send anyone back where they came from. Oh no. Oh NO.",
+            "zh": "小王子来到地球刚好一年了。是他到达的周年纪念日。飞行员发现小王子做了一个安排——和蛇。沙漠里那条金色的蛇。那条说过可以把任何人送回来的地方的蛇。不会吧。不会吧不会吧。",
+            "es": "El príncipe lleva exactamente un año en la Tierra. Es el aniversario de su llegada. Y el piloto descubre que el príncipe ha hecho un arreglo — con la serpiente. La serpiente dorada del desierto. La que dijo que podía enviar a cualquiera de vuelta a donde vino. Oh no. OH NO."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/the-little-prince/art/ch7-s8.webp",
+          "text": {
+            "en": "The prince explains: his body is too heavy to take back to his star. The snake can help. It's the only way home. He has to go back to his rose. He promised. 'You become responsible forever for what you've tamed.' He tamed the rose. He has to return.",
+            "zh": "小王子解释：他的身体太重了，带不回他的星球。蛇可以帮忙。这是唯一回家的路。他必须回到他的玫瑰身边。他答应过的。“你对你驯服的东西永远负有责任。”他驯服了玫瑰。他必须回去。",
+            "es": "El príncipe explica: su cuerpo es demasiado pesado para llevarlo de vuelta a su estrella. La serpiente puede ayudar. Es el único camino a casa. Tiene que volver con su rosa. Lo prometió. 'Eres responsable para siempre de lo que has domesticado.' Él domesticó a la rosa. Tiene que volver."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/the-little-prince/art/ch7-s9.webp",
+          "text": {
+            "en": "The pilot begs him not to go. He's just fixed his engine. They could leave together. But the prince smiles sadly. This isn't the pilot's journey. 'You'll have the stars,' the prince says. 'I'll give you stars that know how to laugh.' When you look up at night and hear laughter in the sky — that's me. That's us.",
+            "zh": "飞行员求他不要走。他刚修好了发动机。他们可以一起离开。但小王子悲伤地笑了。这不是飞行员的旅程。“你会有星星的，”小王子说。“我送你会笑的星星。”当你晚上抬头看到天上有笑声——那就是我。那就是我们。",
+            "es": "El piloto le ruega que no se vaya. Acaba de arreglar su motor. Podrían irse juntos. Pero el príncipe sonríe tristemente. Este no es el viaje del piloto. 'Tendrás las estrellas,' dice el príncipe. 'Te daré estrellas que saben reír.' Cuando mires al cielo de noche y escuches risa — ese soy yo. Somos nosotros."
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/the-little-prince/art/ch7-s10.webp",
+          "text": {
+            "en": "'People have stars but they're not the same. For travelers, stars are guides. For businessmen, they're gold. For scientists, they're problems to solve. But for you, the stars will be something no one else has. You'll have stars that laugh.' This is the most beautiful gift in all of literature. Not a thing. A way of seeing.",
+            "zh": "“人们都有星星，但含义不同。对旅行者，星星是向导。对商人，是金子。对科学家，是要解决的问题。但对你，星星将是别人都没有的东西。你会有会笑的星星。”这是文学史上最美的礼物。不是一个东西。是一种看法。",
+            "es": "'La gente tiene estrellas pero no son lo mismo. Para los viajeros, las estrellas son guías. Para los hombres de negocios, son oro. Para los científicos, son problemas por resolver. Pero para ti, las estrellas serán algo que nadie más tiene. Tendrás estrellas que ríen.' Este es el regalo más hermoso de toda la literatura. No una cosa. Una forma de ver."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "The Farewell",
+        "zh": "告别",
+        "es": "La despedida"
+      },
+      "coverImage": "/classic/the-little-prince/art/ch8-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-little-prince/art/ch8-s1.webp",
+          "text": {
+            "en": "The last night. The prince walks to the spot where he first landed. The pilot follows. They don't talk much. What is there to say? The prince tells him: 'It will look as if I'm dying. It will look as if I'm suffering. But don't believe it. It's too far. I can't take this body with me. It's too heavy.'",
+            "zh": "最后一夜。小王子走向他最初降落的地方。飞行员跟着。他们没有多说话。还能说什么呢？小王子告诉他：“看起来会像我死了。看起来会像我很痛苦。但不要相信。太远了。我带不走这具身体。太重了。”",
+            "es": "La última noche. El príncipe camina hasta el lugar donde aterrizó. El piloto lo sigue. No hablan mucho. ¿Qué hay que decir? El príncipe le dice: 'Parecerá que me muero. Parecerá que sufro. Pero no lo creas. Es muy lejos. No puedo llevarme este cuerpo. Es demasiado pesado.'"
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-little-prince/art/ch8-s2.webp",
+          "text": {
+            "en": "'It'll just be like an old shed I'm leaving behind,' he says about his body. 'Old sheds aren't sad.' He's trying to make the pilot feel better. He's a child comforting a grown-up about death. The reversal is gutting. The prince isn't afraid. The pilot is TERRIFIED.",
+            "zh": "“就像我丢掉一个旧壳子，”他说的是自己的身体。“旧壳子没什么好难过的。”他在试图让飞行员好受点。一个孩子在安慰大人关于死亡的事。这个反转太让人心碎了。小王子不害怕。飞行员吓坏了。",
+            "es": "'Será como un viejo caparazón que dejo atrás,' dice sobre su cuerpo. 'Los viejos caparazones no son tristes.' Está tratando de hacer sentir mejor al piloto. Es un niño consolando a un adulto sobre la muerte. La inversión es desgarradora. El príncipe no tiene miedo. El piloto está ATERRORIZADO."
+          }
+        },
+        {
+          "id": 3,
+          "illustration": "/classic/the-little-prince/art/ch8-s3.webp",
+          "text": {
+            "en": "The prince laughs. It's a small, quiet laugh. 'When you look at the sky at night, since I'll be living on one of those stars, since I'll be laughing on one of those stars, it'll be as if all the stars are laughing. You'll have stars that know how to laugh!' He's turning his departure into a gift. He's turning grief into wonder.",
+            "zh": "小王子笑了。一个小小的、安静的笑。“当你晚上看天空，因为我住在其中一颗星星上，因为我在其中一颗上笑，对你来说就好像所有星星都在笑。你会有会笑的星星！”他把他的离去变成了礼物。把悲伤变成了奇迹。",
+            "es": "El príncipe ríe. Es una risa pequeña, tranquila. 'Cuando mires el cielo por la noche, como yo estaré viviendo en una de esas estrellas, como yo estaré riendo en una de ellas, será como si todas las estrellas rieran. ¡Tendrás estrellas que saben reír!' Está convirtiendo su partida en un regalo. Está convirtiendo el duelo en asombro."
+          }
+        },
+        {
+          "id": 4,
+          "illustration": "/classic/the-little-prince/art/ch8-s4.webp",
+          "text": {
+            "en": "A flash of yellow near his ankle. The snake. The prince doesn't cry out. He falls gently, slowly, the way a tree falls. Without a sound. Into the sand. The pilot reaches him. And the prince is gone. Not dead — gone. His body is there but... lighter. As if emptied.",
+            "zh": "脚踝旁闪过一道黄光。蛇。小王子没有叫出声。他轻轻地、慢慢地倒下，像一棵树倒下那样。没有声音。倒在沙子上。飞行员跑到他身边。小王子不在了。不是死了——是走了。身体还在但……更轻了。好像被清空了。",
+            "es": "Un destello amarillo cerca de su tobillo. La serpiente. El príncipe no grita. Cae suavemente, lentamente, como cae un árbol. Sin hacer ruido. En la arena. El piloto llega hasta él. Y el príncipe se ha ido. No muerto — ido. Su cuerpo está ahí pero... más ligero. Como vaciado."
+          }
+        },
+        {
+          "id": 5,
+          "illustration": "/classic/the-little-prince/art/ch8-s5.webp",
+          "text": {
+            "en": "The next morning, the pilot can't find the prince's body. It's vanished. He fixed his engine. He survived. He went home. But nothing was the same. Every night he looks at the stars and hears laughter. And he wonders: did the sheep eat the rose? Is she okay?",
+            "zh": "第二天早上，飞行员找不到小王子的身体了。消失了。他修好了发动机。他活了下来。他回了家。但一切都不一样了。每天晚上他看着星星，听到笑声。他想：那只羊吃掉玫瑰了吗？她还好吗？",
+            "es": "A la mañana siguiente, el piloto no puede encontrar el cuerpo del príncipe. Ha desaparecido. Arregló su motor. Sobrevivió. Volvió a casa. Pero nada fue igual. Cada noche mira las estrellas y escucha risa. Y se pregunta: ¿el cordero se comió la rosa? ¿Está bien?"
+          }
+        },
+        {
+          "id": 6,
+          "illustration": "/classic/the-little-prince/art/ch8-s6.webp",
+          "text": {
+            "en": "He drew the sheep in a box, remember? Without a muzzle. He forgot the muzzle. Did the sheep eat the flower? The whole universe changes depending on the answer. One missing detail on a drawing, and everything beautiful hangs in the balance. That's the most Saint-Exupéry thing ever. Details MATTER.",
+            "zh": "他画了一只箱子里的羊，记得吗？没画口罩。他忘了画口罩。羊吃掉花了吗？整个宇宙因为答案不同而改变。画上少了一个细节，一切美好的东西就悬在了天平上。这太圣-埃克苏佩里了。细节很重要。",
+            "es": "Dibujó al cordero en una caja, ¿recuerdan? Sin bozal. Olvidó el bozal. ¿El cordero se comió la flor? Todo el universo cambia dependiendo de la respuesta. Un detalle faltante en un dibujo, y todo lo hermoso queda en la balanza. Eso es lo más Saint-Exupéry posible. Los detalles IMPORTAN."
+          }
+        },
+        {
+          "id": 7,
+          "illustration": "/classic/the-little-prince/art/ch8-s7.webp",
+          "text": {
+            "en": "Saint-Exupéry wrote this book in New York in 1942, homesick for France during World War II. He was a pilot himself. He dedicated the book to his best friend. And then a year after publication, he disappeared on a reconnaissance flight over the Mediterranean. They never found him. He became his own little prince — gone, but looking down from the stars.",
+            "zh": "圣-埃克苏佩里1942年在纽约写了这本书，二战期间他思念法国。他本人就是飞行员。他把这本书献给了他最好的朋友。出版一年后，他在地中海上空执行侦察任务时失踪了。再也没找到他。他成了自己笔下的小王子——走了，但从星星上望着我们。",
+            "es": "Saint-Exupéry escribió este libro en Nueva York en 1942, con nostalgia de Francia durante la Segunda Guerra Mundial. Él mismo era piloto. Dedicó el libro a su mejor amigo. Y un año después de la publicación, desapareció en un vuelo de reconocimiento sobre el Mediterráneo. Nunca lo encontraron. Se convirtió en su propio principito — ido, pero mirando desde las estrellas."
+          }
+        },
+        {
+          "id": 8,
+          "illustration": "/classic/the-little-prince/art/ch8-s8.webp",
+          "text": {
+            "en": "This book is 83 pages. It's a children's book that destroys adults. It's about a flower, a fox, a snake, and a sheep in a box. It's about how grown-ups count things instead of caring about them. It's about how love means showing up. It's about how the most important things are invisible. And it's about how sometimes you have to leave to understand why you should have stayed.",
+            "zh": "这本书83页。它是一本摧毁大人的儿童书。它讲的是一朵花、一只狐狸、一条蛇和一只箱子里的羊。讲的是大人们如何数东西而不是关心它们。讲的是爱意味着出现。讲的是最重要的东西是看不见的。讲的是有时候你必须离开才能明白你本该留下。",
+            "es": "Este libro tiene 83 páginas. Es un libro para niños que destruye adultos. Es sobre una flor, un zorro, una serpiente y un cordero en una caja. Es sobre cómo los adultos cuentan cosas en vez de cuidarlas. Es sobre cómo amar significa estar presente. Es sobre cómo las cosas más importantes son invisibles. Y es sobre cómo a veces tienes que irte para entender por qué debiste haberte quedado."
+          }
+        },
+        {
+          "id": 9,
+          "illustration": "/classic/the-little-prince/art/ch8-s9.webp",
+          "text": {
+            "en": "The last page of the book is a drawing. Just a landscape — a single star above a desert horizon. No prince. No fox. No rose. Just emptiness and one star. And Saint-Exupéry writes: 'If a little boy appears, if he laughs, if he has golden hair, if he doesn't answer when you ask him questions — you'll know who he is. Be kind. Write to me quickly. Tell me he's come back.'",
+            "zh": "书的最后一页是一幅画。只是一片风景——沙漠地平线上的一颗星星。没有小王子。没有狐狸。没有玫瑰。只有空旷和一颗星星。圣-埃克苏佩里写道：“如果一个小男孩出现了，如果他在笑，如果他有金色的头发，如果你问他问题他不回答——你就知道他是谁了。请善待他。快写信告诉我。告诉我他回来了。”",
+            "es": "La última página del libro es un dibujo. Solo un paisaje — una estrella solitaria sobre un horizonte desértico. Sin príncipe. Sin zorro. Sin rosa. Solo vacío y una estrella. Y Saint-Exupéry escribe: 'Si un niño pequeño aparece, si ríe, si tiene cabello dorado, si no responde cuando le hacen preguntas — sabrán quién es. Sean amables. Escríbanme rápido. Díganme que ha vuelto.'"
+          }
+        },
+        {
+          "id": 10,
+          "illustration": "/classic/the-little-prince/art/ch8-s10.webp",
+          "text": {
+            "en": "You will never look at the night sky the same way after reading this book. Some stars will laugh. Some wheat fields will glow golden and remind you of someone. And somewhere on a tiny planet, a vain little flower is waiting for a boy who promised to come back. That's The Little Prince. 83 pages. A lifetime of understanding. Go read it. Right now. I mean it.",
+            "zh": "读完这本书，你看星空再也不会一样了。有些星星会笑。有些麦田会闪着金光让你想起某个人。而在某个小星球上，一朵骄傲的小花正在等一个答应回来的男孩。这就是《小王子》。83页。一辈子的领悟。快去读。现在就去。我说真的。",
+            "es": "Nunca volverán a ver el cielo nocturno de la misma forma después de leer este libro. Algunas estrellas reirán. Algunos campos de trigo brillarán dorados y les recordarán a alguien. Y en algún lugar en un planeta diminuto, una flor vanidosa está esperando a un niño que prometió volver. Ese es El Principito. 83 páginas. Toda una vida de comprensión. Vayan a leerlo. Ahora mismo. Lo digo en serio."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "the-ramayana",
+  "title": {
+    "en": "The Ramayana",
+    "zh": "罗摩衍那",
+    "es": "El Ramayana"
+  },
+  "author": "Valmiki",
+  "coverImage": "/classic/the-ramayana/cover.webp",
+  "languages": [
+    "en",
+    "zh",
+    "es"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Exile and Abduction",
+        "zh": "流放与绑架",
+        "es": "Exilio y secuestro"
+      },
+      "coverImage": "/classic/the-ramayana/art/ch1-cover.webp",
+      "slides": [
+        {
+          "id": 1,
+          "illustration": "/classic/the-ramayana/art/ch1-s1.webp",
+          "text": {
+            "en": "Prince Rama is the perfect hero — brave, righteous, beloved. He’s about to become king when court politics exile him to the forest for 14 years. His wife Sita and brother Lakshmana go with him. Then the demon king Ravana kidnaps Sita and takes her to his island kingdom of Lanka. Rama will move HEAVEN AND EARTH to get her back.",
+            "zh": "罗摩王子是完美的英雄——勇敢、正直、受人爱戴。他即将成为国王时宫廷政治把他流放到森林十四年。妻子惉多和弟弟拉克什曼跟他一起去。然后魔王拉万那绑架了惉多，带到他的岛国兰卡。罗摩会翻天覆地把她带回来。",
+            "es": "El Príncipe Rama es el héroe perfecto — valiente, justo, amado. Está por convertirse en rey cuando la política lo exilia al bosque por 14 años. Su esposa Sita y su hermano lo acompañan. Entonces el rey demonio Ravana secuestra a Sita y la lleva a su reino insular de Lanka. Rama moverá CIELO Y TIERRA para recuperarla."
+          }
+        },
+        {
+          "id": 2,
+          "illustration": "/classic/the-ramayana/art/ch1-s2.webp",
+          "text": {
+            "en": "Hanuman the monkey god is the MVP of this entire story. He flies to Lanka, finds Sita, sets the whole city ON FIRE with his burning tail, then flies back. He and his monkey army BUILD A BRIDGE across the ocean. The final battle is Rama vs Ravana — god vs demon — and it shakes the heavens.",
+            "zh": "猴神哈奴曼是整个故事的MVP。他飞到兰卡，找到惉多，用燃烧的尾巴烧了整座城市，然后飞回来。他和猴子军队在海上建了一座桥。最终之战是罗摩对拉万那——神对魔——天地为之震动。",
+            "es": "Hanuman el dios mono es el MVP de toda esta historia. Vuela a Lanka, encuentra a Sita, prende fuego a toda la ciudad con su cola ardiente, y vuela de regreso. Él y su ejército de monos CONSTRUYEN UN PUENTE sobre el océano. La batalla final es Rama vs Ravana — dios vs demonio — y sacude los cielos."
+          }
+        }
+      ]
+    }
+  ]
+}

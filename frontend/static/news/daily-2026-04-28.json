@@ -1,0 +1,551 @@
+{
+  "slug": "daily-2026-04-28",
+  "title": {
+    "en": "2026-04-28"
+  },
+  "languages": [
+    "en"
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "type": "news",
+      "region": {
+        "en": "Middle East"
+      },
+      "heading": {
+        "en": "UAE announces withdrawal from OPEC as Middle East conflict disrupts energy markets"
+      },
+      "body": {
+        "en": "The United Arab Emirates has announced its decision to withdraw from OPEC, citing the impact of regional conflict on global energy stability. This move reflects a shift in the nation's energy strategy as it navigates the ongoing geopolitical challenges in the Middle East."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets might frame the UAE’s withdrawal as a blow to the cohesion of traditional energy cartels, highlighting how escalating regional conflicts are forcing nations to prioritize unilateral geopolitical survival over collective stability. They may also use the exit to emphasize the inherent volatility of fossil fuel dependencies and the urgent need for a transition to more stable, sustainable energy alternatives."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely frame this as a bold move for national sovereignty and strategic independence, emphasizing the UAE's pivot toward energy stability in the face of regional instability and OPEC's waning influence. They might also highlight the decision as a pragmatic response to Iranian-backed regional threats, positioning the UAE as a more flexible and reliable global energy partner."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/1",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://npr.org/1",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://foxnews.com/1",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "news",
+      "region": {
+        "en": "Middle East"
+      },
+      "heading": {
+        "en": "U.S. rejects Iran ceasefire proposal, citing unresolved nuclear program concerns"
+      },
+      "body": {
+        "en": "The United States declined an Iranian ceasefire proposal aimed at ending hostilities and reopening the Strait of Hormuz. Administration officials cited ongoing concerns regarding the status of Iran’s nuclear program as the primary reason for the decision."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely frame this as a missed diplomatic opening, emphasizing that the administration's \"hawkish\" insistence on nuclear concessions is sabotaging a concrete opportunity to de-escalate regional violence and stabilize global energy markets. They might also highlight the human and economic costs of continued conflict, questioning whether the U.S. is prioritizing geopolitical leverage over a viable path to peace in the Middle East."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely frame the rejection as a principled stand against \"nuclear blackmail,\" praising the decision to prioritize long-term global security over a \"hollow\" ceasefire that fails to address Tehran’s atomic ambitions. They would argue that the U.S. is rightly refusing to reward Iranian aggression, characterized the proposal as a deceptive ploy designed to secure sanctions relief without dismantling its nuclear infrastructure."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/2",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://npr.org/2",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://foxnews.com/2",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "Stock market declines as OpenAI earnings concerns and rising oil prices weigh on investors"
+      },
+      "body": {
+        "en": "Major U.S. stock indices ended the day lower as investors assessed concerns surrounding OpenAI's earnings and the impact of rising oil prices. The S&P 500 declined 0.49% to 7138.80, while the Nasdaq fell 0.9% to 24663.80."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets might highlight the precarious nature of a tech-dependent economy by framing OpenAI’s earnings concerns as a symptom of speculative AI hype, while emphasizing how rising oil prices further squeeze the budgets of working-class families. This narrative would likely focus on the disconnect between Wall Street's volatility and the real-world economic pressures faced by everyday Americans."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely frame the market decline as a consequence of overvalued tech stocks and excessive government spending, arguing that market corrections are natural and necessary. They might criticize the Biden administration economic policies and highlight the oil price surge as evidence that energy independence should be prioritized."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/3",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://npr.org/3",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://foxnews.com/3",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "General Motors beats first-quarter earnings expectations and raises 2026 guidance"
+      },
+      "body": {
+        "en": "General Motors reported first-quarter adjusted earnings of $3.70 per share, surpassing the analyst consensus of $2.62. Following these results, the automaker has updated and increased its full-year financial guidance for 2026."
+      },
+      "leftFraming": {
+        "en": "Progressive outlets would likely celebrate GM strong earnings as evidence that the auto industry transition to electric vehicles is paying off, while noting that worker productivity and union negotiations played a key role in the company turnaround."
+      },
+      "rightFraming": {
+        "en": "Conservative outlets would frame GM success as a win for American manufacturing and free enterprise, crediting reduced regulation and strong consumer demand rather than government EV subsidies for the earnings beat."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/4",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://npr.org/4",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://foxnews.com/4",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "news",
+      "region": {
+        "en": "United States"
+      },
+      "heading": {
+        "en": "King Charles becomes second British monarch to address joint session of U.S. Congress"
+      },
+      "body": {
+        "en": "King Charles III addressed a joint session of the U.S. Congress, becoming the second British monarch to do so. His remarks focused on the historical partnership between the United Kingdom and the United States and their shared commitment to democratic principles."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely frame the address as a pointed defense of globalism and democratic guardrails, highlighting the King’s calls for \"unyielding resolve\" in Ukraine and his emphasis on executive \"checks and balances.\" Coverage would also underscore his urgent appeal for international climate action and religious pluralism as a subtle contrast to the more nationalist and isolationist rhetoric of the current U.S. administration."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely frame the address as a powerful affirmation of the US-UK special relationship and shared conservative values, emphasizing the importance of the monarchy as a stabilizing institution and the need for strong Western alliances against authoritarian regimes."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/5",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://npr.org/5",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://foxnews.com/5",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "EU report warns of 'sustained attack' on media freedom across member states"
+      },
+      "body": {
+        "en": "A comprehensive report released today reveals that media freedom is under significant pressure in several EU nations, with journalists facing increased harassment and public trust hitting record lows in Greece, Romania, and Bulgaria."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely focus on the erosion of democratic values and the rise of right-wing populism as a primary threat to independent journalism. They might argue that government-led harassment of reporters is a sign of creeping authoritarianism within the EU that requires urgent intervention from Brussels."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely focus on the need for media accountability, suggesting that the decline in public trust stems from a perceived 'liberal bias' in mainstream outlets. They might frame the report as a tool for EU centralization that threatens the sovereignty of member states over their own media landscapes."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/6",
+          "bias": "central"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://theguardian.com/6",
+          "bias": "left"
+        },
+        {
+          "name": "Daily Mail",
+          "url": "https://dailymail.co.uk/6",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "European Union moves to tighten oil sanctions on Russia amid Middle East volatility"
+      },
+      "body": {
+        "en": "The EU has initiated a new round of sanctions targeting the Russian oil trade, aiming to close loopholes that have allowed Moscow to continue funding its war in Ukraine despite previous restrictions and surging global energy prices."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely emphasize the moral necessity of cutting off Russia's war chest and the importance of European unity in the face of aggression. They might also highlight how this move accelerates the need for a green energy transition to end fossil fuel dependencies on authoritarian regimes."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely highlight the economic risks to European consumers and the potential for these sanctions to further destabilize global energy markets. They might express concern that these measures could drive Russia closer to China and India, ultimately undermining Western influence."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/7",
+          "bias": "central"
+        },
+        {
+          "name": "NPR",
+          "url": "https://npr.org/7",
+          "bias": "left"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://foxnews.com/7",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "European markets show cautious resilience despite Asian sell-off"
+      },
+      "body": {
+        "en": "Major European indices like the DAX and FTSE 100 opened with modest gains today, diverging from a sharper decline in Asian markets as investors weigh energy-driven inflation against corporate stability and strong earnings reports."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets might express caution, focusing on the impact of sustained inflation on the working class despite Wall Street-style gains. They would likely argue that market resilience does not reflect the real economic struggles of citizens facing high energy costs."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely praise the resilience of European businesses and the stability of the financial sector. They might frame the modest gains as a sign of investor confidence in European institutions and the importance of maintaining pro-business policies during global crises."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/8",
+          "bias": "central"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://bbc.com/8",
+          "bias": "left"
+        },
+        {
+          "name": "The Telegraph",
+          "url": "https://telegraph.co.uk/8",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "ATP Rome and Internazionali BNL d'Italia tennis tournaments kick off in Italy"
+      },
+      "body": {
+        "en": "One of the most prestigious clay-court events on the tennis calendar began today in Rome, serving as a critical precursor to the French Open and drawing top-ranked players from around the world for two weeks of high-stakes competition."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely note the cultural importance of international sporting events and their role in fostering global cooperation and soft diplomacy. They might also highlight any initiatives for sustainability or inclusion promoted during the tournament."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely focus on the economic boost to the region and the celebration of excellence and national pride in Italian sport. They might emphasize the prestige of the event and its contribution to Italy's global image as a hub for world-class athletics."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/9",
+          "bias": "central"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://theguardian.com/9",
+          "bias": "left"
+        },
+        {
+          "name": "Fox Sports",
+          "url": "https://foxsports.com/9",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "news",
+      "region": {
+        "en": "Europe"
+      },
+      "heading": {
+        "en": "Europe celebrates tradition as Seville's Feria de Abril and Netherlands' King's Day conclude"
+      },
+      "body": {
+        "en": "From the orange-clad streets of the Netherlands celebrating King's Day to the vibrant festivities of the Feria de Abril in Spain, major cultural events across Europe marked a return to public tradition and national celebration this week."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely celebrate the diversity of European cultures and the community spirit of these public festivals. They might focus on the inclusive nature of the celebrations and their role in bringing together people from all walks of life in a post-pandemic world."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely emphasize the importance of preserving national heritage, monarchy, and traditional values. They might frame the massive turnouts as a rejection of modern globalism in favor of local identity and historical continuity."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/10",
+          "bias": "central"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://bbc.com/10",
+          "bias": "left"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://elmundo.es/10",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Asian stock markets slide as Middle East conflict drives oil price surge"
+      },
+      "body": {
+        "en": "Markets across Asia retreated today as the ongoing conflict in the Middle East led to a sharp increase in oil prices, raising concerns about energy costs and inflation in the region's major manufacturing economies like Japan and South Korea."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely focus on the vulnerability of energy-dependent nations and the urgent need for a faster transition to renewables. They might argue that the current crisis is a stark reminder of the social and economic costs of continued reliance on fossil fuels controlled by volatile regimes."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely criticize the geopolitical instability causing the surge and highlight the need for increased domestic energy production and the maintenance of strong strategic reserves. They might frame the market slide as a reason to prioritize national energy security over environmental mandates."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/11",
+          "bias": "central"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/11",
+          "bias": "left"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://scmp.com/11",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Bank of Japan maintains interest rate at 0.75% amid regional uncertainty"
+      },
+      "body": {
+        "en": "In a split 6-3 vote, the Bank of Japan decided to keep its key interest rate unchanged at 0.75%, warning that while the domestic economy is growing moderately, the Middle East conflict poses significant risks to the inflation outlook."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets might express concern that the rate hold may not do enough to protect low-income households from rising import costs. They would likely call for more direct government support to mitigate the impact of energy-driven inflation on the most vulnerable citizens."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely support the bank's cautious approach, arguing that stability is paramount in a volatile global environment. They might praise the Bank of Japan for resisting external pressures to raise rates too quickly, which could stifle domestic growth."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/12",
+          "bias": "central"
+        },
+        {
+          "name": "Kyodo News",
+          "url": "https://english.kyodonews.net/12",
+          "bias": "left"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://bloomberg.com/12",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "EU urges ASEAN nations to diversify energy sources at Brunei summit"
+      },
+      "body": {
+        "en": "EU foreign policy chief Kaja Kallas met with ASEAN ministers in Brunei today, urging Southeast Asian nations to move away from Russian oil and citing Russia's benefits from the current global energy spike caused by Middle East hostilities."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely highlight the importance of international cooperation in pressuring Russia and transitioning to cleaner energy. They might frame the summit as a successful diplomatic effort to align Southeast Asian interests with global democratic standards and environmental goals."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely note the complexities of energy security for developing nations and the potential for 'Western pressure' to complicate regional dynamics. They might argue that ASEAN nations must prioritize their own economic growth over European geopolitical agendas."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/13",
+          "bias": "central"
+        },
+        {
+          "name": "Channel News Asia",
+          "url": "https://channelnewsasia.com/13",
+          "bias": "left"
+        },
+        {
+          "name": "The Straits Times",
+          "url": "https://straitstimes.com/13",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Report highlights surge in international nurse migration to Southeast Asian hubs"
+      },
+      "body": {
+        "en": "A new healthcare report reveals that foreign-educated professionals now make up nearly 25% of the healthcare workforce in several Southeast Asian nations, reflecting shifts in global labor markets and the growing demand for medical staff."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely call for better protections and fair wages for migrant workers, highlighting their essential role in public health. They might frame the migration as a sign of global inequality where wealthier nations drain talent from developing ones, requiring more ethical recruitment practices."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely focus on the competitive advantages for nations that can attract global talent. They might praise the efficiency of immigration systems that allow for such labor flexibility and frame the trend as a win for regional economic integration and healthcare quality."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/14",
+          "bias": "central"
+        },
+        {
+          "name": "The Philippine Star",
+          "url": "https://philstar.com/14",
+          "bias": "left"
+        },
+        {
+          "name": "Wall Street Journal",
+          "url": "https://wsj.com/14",
+          "bias": "right"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "news",
+      "region": {
+        "en": "Asia"
+      },
+      "heading": {
+        "en": "Japan flags severe energy security risks as Strait of Hormuz remains disrupted"
+      },
+      "body": {
+        "en": "Officials in Tokyo have warned of critical impacts on Japan's energy supply as the Strait of Hormuz remains effectively closed due to regional conflict, forcing the resource-poor nation to seek alternative oil routes and accelerate energy contingency plans."
+      },
+      "leftFraming": {
+        "en": "Left-leaning outlets would likely emphasize the urgent need to divest from fossil fuels to avoid such geopolitical vulnerabilities. They might use the crisis to push for more aggressive renewable energy targets and a reduction in national energy consumption."
+      },
+      "rightFraming": {
+        "en": "Right-leaning outlets would likely highlight the necessity of a strong military and strategic alliances to protect vital global trade routes. They might argue for the restart of more nuclear power plants and the strengthening of ties with alternative energy exporters to ensure national survival."
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/15",
+          "bias": "central"
+        },
+        {
+          "name": "The Asahi Shimbun",
+          "url": "https://asahi.com/15",
+          "bias": "left"
+        },
+        {
+          "name": "Sankei Shimbun",
+          "url": "https://sankei.com/15",
+          "bias": "right"
+        }
+      ]
+    }
+  ]
+}

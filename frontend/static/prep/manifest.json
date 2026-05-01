@@ -1,0 +1,57 @@
+{
+  "decks": [
+    {
+      "slug": "macbook-dev-setup",
+      "title": { "en": "Mac Developer Toolkit" },
+      "description": { "en": "A complete map of one MacBook's developer configuration — swap space, battery settings, SSH keys and scripts, ccd and ggd AI launchers, Claude settings, CLAUDE.md project memory, and iTerm2 setup. 12 slides." },
+      "publishedAt": "2026-04-30T00:00:00Z",
+      "slideCount": 12,
+      "languages": ["en"],
+      "artComplete": true,
+      "coverImage": "/prep/img/macbook-dev-setup-01-title.webp"
+    },
+    {
+      "slug": "dayforce-hr",
+      "title": { "en": "The People Platform", "zh": "人才平台" },
+      "description": {
+        "en": "Dayforce's bet: one real-time data model to replace every legacy HR system on earth. A 16-slide intelligence brief on the $1.76B revenue platform racing to own enterprise payroll.",
+        "zh": "Dayforce的赌注：一个实时数据模型，替代全球每一个遗留HR系统。一份关于这家营收17.6亿美元平台的16幻灯片情报简报。"
+      },
+      "publishedAt": "2026-04-29T00:00:00Z",
+      "slideCount": 16,
+      "languages": ["en", "zh"],
+      "artComplete": true,
+      "coverImage": "/prep/img/dayforce-hr-01-title.webp"
+    },
+    {
+      "slug": "gcp-vs-aws",
+      "title": { "en": "The Cloud Symmetry Map" },
+      "description": { "en": "Every GCP concept has an AWS parallel. A 16-slide engineering comparison focused on data engineering and ML/AI — mapping BigQuery to Redshift, Vertex AI to SageMaker, TPUs to Trainium, and 100+ service pairs with practitioner commentary." },
+      "publishedAt": "2026-04-29T12:00:00Z",
+      "slideCount": 16,
+      "languages": ["en"],
+      "coverImage": "/prep/img/gcp-vs-aws-01-title.webp",
+      "artComplete": true
+    },
+    {
+      "slug": "orita-ai",
+      "title": { "en": "The Inbox Arbiter" },
+      "description": { "en": "Orita.ai is an AI-native customer segmentation platform for DTC brands — custom ML models per brand, synced daily to Klaviyo, with a Klaviyo Premier Partnership and a race against the platform it depends on." },
+      "publishedAt": "2026-04-28T14:00:00Z",
+      "slideCount": 16,
+      "languages": ["en"],
+      "coverImage": "/prep/img/orita-ai-01-title.webp",
+      "artComplete": true
+    },
+    {
+      "slug": "lime",
+      "title": { "en": "Lime: The Last Scooter Standing" },
+      "description": { "en": "The only micro-mobility operator that survived the shakeout — and learned to make money doing it. A 16-slide company prep deck covering Lime's business model, financials, competitive moat, and 2026 IPO candidacy." },
+      "publishedAt": "2026-04-28T12:00:00Z",
+      "slideCount": 16,
+      "languages": ["en"],
+      "coverImage": "/prep/img/lime-01-cover.webp",
+      "artComplete": true
+    }
+  ]
+}
